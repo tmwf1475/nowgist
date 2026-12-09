@@ -8,7 +8,7 @@ This repo is a public static site. Read `docs/superpowers/specs/2026-12-09-subsi
 - Every key value (amount, deadline, age limits, counties, statuses, children, renting, income bands) needs an `evidence` entry whose `quote` is copied verbatim from the official page. `npm run validate` enforces that the field is covered; YOU must make sure the quote really appears on the page.
 - NEVER put sample or test data in `data/subsidies/`. Fixtures belong in `tests/fixtures/`.
 - NEVER commit secrets, tokens, or personal data.
-- Do not edit files outside `data/`, `sources.json`, and `docs/agent/` during a drafting run.
+- Do not edit files outside `data/`, `sources.json`, `docs/agent/`, and the git branch `state` (it holds only `data/state/failures.json`) during a drafting run.
 
 ## Before opening any PR
 `npm run validate && npm test && npm run build && npm run smoke -- dist` must all pass.
