@@ -1,0 +1,25 @@
+{
+  "id": "national-pension-funeral-benefit",
+  "name": "國民年金喪葬給付",
+  "agency": "勞動部勞工保險局",
+  "category": "other",
+  "sourceUrl": "https://www.bli.gov.tw/0013615.html",
+  "summary": "國民年金被保險人在 65 歲前死亡時，由支出殯葬費的人請領喪葬給付。",
+  "amount": "按被保險人死亡當月的月投保金額一次發給 5 個月；例如 115 年 1 月死亡，月投保金額 21,103 元，給付 105,515 元",
+  "deadline": null,
+  "howToApply": "由支出殯葬費的人向勞保局請領，詳見勞保局「喪葬給付」請領手續頁。",
+  "eligibility": {
+    "manualChecks": [
+      "須為被保險人於參加國民年金保險期間（65 歲前）死亡",
+      "由支出殯葬費的人請領"
+    ]
+  },
+  "lastVerified": "2026-12-09",
+  "status": "active",
+  "evidence": [
+    {
+      "field": "amount",
+      "quote": "給付金額是按被保險人死亡當月之月投保金額一次發給喪葬給付5個月"
+    }
+  ]
+}
