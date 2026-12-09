@@ -1,5 +1,5 @@
-import { describe, expect, it } from 'vitest';
-import { daysBetween, isExpired, isStale, STALE_AFTER_DAYS } from '../src/lib/dates';
+import { afterEach, describe, expect, it } from 'vitest';
+import { daysBetween, isExpired, isStale, STALE_AFTER_DAYS, today } from '../src/lib/dates';
 
 describe('daysBetween', () => {
   it('counts whole days', () => {
@@ -30,5 +30,21 @@ describe('isStale', () => {
   });
   it('is stale at 91 days', () => {
     expect(isStale('2026-01-01', '2026-04-02')).toBe(true);
+  });
+});
+
+describe('today', () => {
+  const orig = process.env.NOWGIST_TODAY;
+  afterEach(() => {
+    if (orig === undefined) delete process.env.NOWGIST_TODAY;
+    else process.env.NOWGIST_TODAY = orig;
+  });
+  it('honours the NOWGIST_TODAY override', () => {
+    process.env.NOWGIST_TODAY = '2030-01-02';
+    expect(today()).toBe('2030-01-02');
+  });
+  it('falls back to a YYYY-MM-DD date', () => {
+    delete process.env.NOWGIST_TODAY;
+    expect(today()).toMatch(/^\d{4}-\d{2}-\d{2}$/);
   });
 });

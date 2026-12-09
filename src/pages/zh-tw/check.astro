@@ -16,7 +16,9 @@ const payload = JSON.stringify(items).replace(/</g, '\\u003c');
   <h1>補助資格檢查</h1>
   <p>回答下列問題，不確定的可以留白。<strong>你的答案只在這個瀏覽器中運算，不會上傳或儲存。</strong></p>
 
-  <form id="check-form">
+  <noscript><p class="notice">此工具需要啟用 JavaScript 才能使用；你的答案不會被送出。</p></noscript>
+
+  <form id="check-form" autocomplete="off">
     <p><label>年齡 <input name="age" type="number" min="0" max="120" inputmode="numeric" /></label></p>
     <p><label>戶籍縣市
       <select name="county">
@@ -40,7 +42,7 @@ const payload = JSON.stringify(items).replace(/</g, '\\u003c');
         <option value="">（不確定／不填）</option>
         {Object.entries(INCOME_LABELS).map(([v, l]) => <option value={v}>{l}</option>)}
       </select></label></p>
-    <p><button type="submit">查看結果</button></p>
+    <p><button type="submit" disabled>查看結果</button></p>
   </form>
 
   <div id="results" aria-live="polite"></div>
@@ -55,6 +57,7 @@ const payload = JSON.stringify(items).replace(/</g, '\\u003c');
   import { evaluate, type Verdict } from '../../lib/eligibility';
   import type { Eligibility } from '../../lib/schema';
   import { buildProfile } from '../../lib/profile';
+  import { isExpired } from '../../lib/dates';
 
   interface Item {
     id: string; name: string; agency: string; amount: string;
@@ -62,7 +65,9 @@ const payload = JSON.stringify(items).replace(/</g, '\\u003c');
   }
   type Row = { item: Item; reasons: string[] };
 
-  const items: Item[] = JSON.parse(document.getElementById('subsidy-data')?.textContent ?? '[]');
+  const todayStr = new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Taipei' }).format(new Date());
+  const items: Item[] = (JSON.parse(document.getElementById('subsidy-data')?.textContent ?? '[]') as Item[])
+    .filter((i) => !isExpired(i.deadline, todayStr));
   const form = document.getElementById('check-form') as HTMLFormElement;
   const out = document.getElementById('results') as HTMLElement;
 
@@ -101,6 +106,8 @@ const payload = JSON.stringify(items).replace(/</g, '\\u003c');
     return section;
   }
 
+  const submitButton = form.querySelector('button[type="submit"]') as HTMLButtonElement | null;
+
   form.addEventListener('submit', (ev) => {
     ev.preventDefault();
     const fields: Record<string, string> = {};
@@ -118,4 +125,6 @@ const payload = JSON.stringify(items).replace(/</g, '\\u003c');
       renderGroup('no', groups.no),
     );
   });
+
+  if (submitButton) submitButton.disabled = false;
 </script>

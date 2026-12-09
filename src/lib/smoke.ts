@@ -40,3 +40,14 @@ export function missingPages(distDir: string, subsidyIds: string[]): string[] {
   const wanted = [...REQUIRED, ...subsidyIds.map((id) => `zh-tw/subsidies/${id}/index.html`)];
   return wanted.filter((p) => !existsSync(join(distDir, p)));
 }
+
+export function checkFormIsInert(distDir: string): string[] {
+  const file = join(distDir, 'zh-tw/check/index.html');
+  if (!existsSync(file)) return ['check page missing: zh-tw/check/index.html'];
+  const html = readFileSync(file, 'utf8');
+  const buttons = [...html.matchAll(/<button\b[^>]*>/g)].map((m) => m[0]).filter((b) => /\btype=["']?submit/.test(b));
+  if (buttons.length === 0 || buttons.some((b) => !/\sdisabled(?=[\s=>/])/.test(b))) {
+    return ['check page submit button must be disabled in static HTML'];
+  }
+  return [];
+}

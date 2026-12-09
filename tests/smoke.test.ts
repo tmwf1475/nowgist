@@ -2,7 +2,7 @@ import { mkdirSync, mkdtempSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { dirname, join } from 'node:path';
 import { describe, expect, it } from 'vitest';
-import { findBrokenLinks, missingPages } from '../src/lib/smoke';
+import { checkFormIsInert, findBrokenLinks, missingPages } from '../src/lib/smoke';
 
 function site(files: Record<string, string>) {
   const dir = mkdtempSync(join(tmpdir(), 'nowgist-dist-'));
@@ -60,5 +60,24 @@ describe('missingPages', () => {
   it('returns nothing when all pages exist', () => {
     const dir = site(Object.fromEntries([...required, 'zh-tw/subsidies/sample-rent/index.html'].map((p) => [p, ''])));
     expect(missingPages(dir, ['sample-rent'])).toEqual([]);
+  });
+});
+
+describe('checkFormIsInert', () => {
+  it('passes when the submit button is disabled in static HTML', () => {
+    const dir = site({ 'zh-tw/check/index.html': '<form><button type="submit" disabled>go</button></form>' });
+    expect(checkFormIsInert(dir)).toEqual([]);
+  });
+  it('passes when disabled comes before type or has attribute value', () => {
+    const dir = site({ 'zh-tw/check/index.html': '<form><button class="x" disabled="" type="submit">go</button></form>' });
+    expect(checkFormIsInert(dir)).toEqual([]);
+  });
+  it('reports an enabled submit button', () => {
+    const dir = site({ 'zh-tw/check/index.html': '<form><button type="submit">go</button></form>' });
+    expect(checkFormIsInert(dir)).toEqual(['check page submit button must be disabled in static HTML']);
+  });
+  it('reports a missing page', () => {
+    const dir = site({ 'index.html': '' });
+    expect(checkFormIsInert(dir)).toHaveLength(1);
   });
 });
