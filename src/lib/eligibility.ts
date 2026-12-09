@@ -19,10 +19,12 @@ export interface Result {
 export function evaluate(e: Eligibility, p: Profile): Result {
   const fails: string[] = [];
   const unknown: string[] = [];
+  let passed = 0;
 
   const check = (known: boolean, ok: boolean, failMsg: string, unknownMsg: string) => {
     if (!known) unknown.push(unknownMsg);
     else if (!ok) fails.push(failMsg);
+    else passed += 1;
   };
 
   if (e.minAge !== undefined) {
@@ -48,7 +50,14 @@ export function evaluate(e: Eligibility, p: Profile): Result {
     check(p.incomeBand !== null, p.incomeBand !== null && e.incomeBands.includes(p.incomeBand), '所得級距不符', '請選擇所得級距');
   }
 
+  // A definite failure always wins.
   if (fails.length > 0) return { verdict: 'no', reasons: fails };
-  const reasons = [...unknown, ...e.manualChecks];
-  return { verdict: reasons.length > 0 ? 'verify' : 'likely', reasons };
+  // Anything unanswered means we cannot say yet; list it together with the manual checks.
+  if (unknown.length > 0) return { verdict: 'verify', reasons: [...unknown, ...e.manualChecks] };
+  // Every machine-checkable condition passed. Manual checks are listed for the user to
+  // confirm, but they do not downgrade the answer: "likely" is never a promise.
+  if (passed > 0) return { verdict: 'likely', reasons: [...e.manualChecks] };
+  // Nothing machine-checkable at all: with manual checks we know nothing about this person.
+  if (e.manualChecks.length > 0) return { verdict: 'verify', reasons: [...e.manualChecks] };
+  return { verdict: 'likely', reasons: [] };
 }
