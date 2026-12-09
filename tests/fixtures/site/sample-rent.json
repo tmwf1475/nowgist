@@ -1,0 +1,26 @@
+{
+  "id": "sample-rent",
+  "name": "【範例】租屋補助",
+  "agency": "範例機關",
+  "category": "housing",
+  "sourceUrl": "https://example.com/sample-rent",
+  "summary": "這是測試用的範例資料，不是真實補助。",
+  "amount": "每月最高 3,000 元",
+  "deadline": "2099-12-31",
+  "howToApply": "至範例機關網站線上申請。",
+  "eligibility": {
+    "minAge": 20,
+    "counties": ["臺北市", "新北市"],
+    "requiresRenting": true,
+    "manualChecks": ["需無自有住宅"]
+  },
+  "lastVerified": "2026-12-01",
+  "status": "active",
+  "evidence": [
+    { "field": "amount", "quote": "每月最高補助三千元" },
+    { "field": "deadline", "quote": "受理至二零九九年十二月三十一日" },
+    { "field": "minAge", "quote": "年滿二十歲" },
+    { "field": "counties", "quote": "設籍臺北市或新北市" },
+    { "field": "requiresRenting", "quote": "於本市租屋" }
+  ]
+}

@@ -1,0 +1,50 @@
+---
+import Base from '../../layouts/Base.astro';
+import { daysBetween, today } from '../../lib/dates';
+import { CATEGORY_LABELS } from '../../lib/labels';
+import { loadSubsidies } from '../../lib/load';
+
+const all = loadSubsidies();
+const now = today();
+const closingSoon = all.filter(
+  (s) => !s.expired && s.deadline !== null && daysBetween(now, s.deadline) <= 30,
+);
+const groups = Object.entries(CATEGORY_LABELS)
+  .map(([key, label]) => ({ key, label, items: all.filter((s) => s.category === key) }))
+  .filter((g) => g.items.length > 0);
+---
+<Base
+  title="台灣補助與福利查詢 | NowGist"
+  description="整理台灣政府補助與福利的金額、資格與截止日，並提供資格檢查工具。"
+  lang="zh-Hant-TW"
+>
+  <h1>台灣補助與福利</h1>
+  <p>整理官方公開資訊，附上原文依據與核對日期。<a href="/zh-tw/check/">→ 資格檢查：我可能符合哪些補助？</a></p>
+
+  {all.length === 0 && <p>資料整理中，敬請期待。</p>}
+
+  {closingSoon.length > 0 && (
+    <section>
+      <h2>即將截止（30 天內）</h2>
+      <ul>
+        {closingSoon.map((s) => (
+          <li><a href={`/zh-tw/subsidies/${s.id}/`}>{s.name}</a>（截止 {s.deadline}）</li>
+        ))}
+      </ul>
+    </section>
+  )}
+
+  {groups.map((g) => (
+    <section>
+      <h2>{g.label}</h2>
+      <ul>
+        {g.items.map((s) => (
+          <li>
+            <a href={`/zh-tw/subsidies/${s.id}/`}>{s.name}</a>
+            {s.expired && <span class="badge">已截止</span>}
+          </li>
+        ))}
+      </ul>
+    </section>
+  ))}
+</Base>

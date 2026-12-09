@@ -1,0 +1,53 @@
+import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs';
+import { join, relative } from 'node:path';
+
+function listHtml(dir: string): string[] {
+  const out: string[] = [];
+  for (const name of readdirSync(dir)) {
+    const full = join(dir, name);
+    if (statSync(full).isDirectory()) out.push(...listHtml(full));
+    else if (name.endsWith('.html')) out.push(full);
+  }
+  return out;
+}
+
+export function findBrokenLinks(distDir: string): string[] {
+  const broken: string[] = [];
+  for (const file of listHtml(distDir)) {
+    const html = readFileSync(file, 'utf8');
+    for (const m of html.matchAll(/(?:href|src)="(\/[^"#?]*)[^"]*"/g)) {
+      const path = m[1];
+      if (path.startsWith('//')) continue;
+      // trailingSlash: 'always' means a slashless path is only valid if it is a real file
+      const ok = path.endsWith('/')
+        ? existsSync(join(distDir, path, 'index.html'))
+        : existsSync(join(distDir, path)) && statSync(join(distDir, path)).isFile();
+      if (!ok) broken.push(`${relative(distDir, file)} -> ${path}`);
+    }
+  }
+  return broken;
+}
+
+const REQUIRED = [
+  'index.html',
+  'about/index.html',
+  'privacy/index.html',
+  'zh-tw/index.html',
+  'zh-tw/check/index.html',
+];
+
+export function missingPages(distDir: string, subsidyIds: string[]): string[] {
+  const wanted = [...REQUIRED, ...subsidyIds.map((id) => `zh-tw/subsidies/${id}/index.html`)];
+  return wanted.filter((p) => !existsSync(join(distDir, p)));
+}
+
+export function checkFormIsInert(distDir: string): string[] {
+  const file = join(distDir, 'zh-tw/check/index.html');
+  if (!existsSync(file)) return ['check page missing: zh-tw/check/index.html'];
+  const html = readFileSync(file, 'utf8');
+  const buttons = [...html.matchAll(/<button\b[^>]*>/g)].map((m) => m[0]).filter((b) => /\btype=["']?submit/.test(b));
+  if (buttons.length === 0 || buttons.some((b) => !/\sdisabled(?=[\s=>/])/.test(b))) {
+    return ['check page submit button must be disabled in static HTML'];
+  }
+  return [];
+}

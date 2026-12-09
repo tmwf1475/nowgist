@@ -1,0 +1,18 @@
+{
+  "id": "sample-senior",
+  "name": "【範例】長者交通補助",
+  "agency": "範例機關",
+  "category": "senior",
+  "sourceUrl": "https://example.com/sample-senior",
+  "summary": "這是測試用的範例資料，不是真實補助。",
+  "amount": "每年 1,200 點",
+  "deadline": null,
+  "howToApply": "持身分證至範例機關櫃檯申請。",
+  "eligibility": { "minAge": 65, "manualChecks": [] },
+  "lastVerified": "2026-01-01",
+  "status": "active",
+  "evidence": [
+    { "field": "amount", "quote": "每年發給一千二百點" },
+    { "field": "minAge", "quote": "年滿六十五歲" }
+  ]
+}

@@ -1,0 +1,83 @@
+import { mkdirSync, mkdtempSync, writeFileSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { dirname, join } from 'node:path';
+import { describe, expect, it } from 'vitest';
+import { checkFormIsInert, findBrokenLinks, missingPages } from '../src/lib/smoke';
+
+function site(files: Record<string, string>) {
+  const dir = mkdtempSync(join(tmpdir(), 'nowgist-dist-'));
+  for (const [path, content] of Object.entries(files)) {
+    mkdirSync(dirname(join(dir, path)), { recursive: true });
+    writeFileSync(join(dir, path), content);
+  }
+  return dir;
+}
+
+describe('findBrokenLinks', () => {
+  it('passes when every internal link resolves', () => {
+    const dir = site({
+      'index.html': '<a href="/about/">a</a><link href="/favicon.svg"><a href="https://example.com/x">x</a>',
+      'about/index.html': '<a href="/#top">home</a><a href="//cdn.example.com/x.js">cdn</a>',
+      'favicon.svg': '<svg/>',
+    });
+    expect(findBrokenLinks(dir)).toEqual([]);
+  });
+
+  it('reports links to missing pages and files', () => {
+    const dir = site({ 'index.html': '<a href="/nope/">n</a><img src="/missing.png">' });
+    expect(findBrokenLinks(dir)).toEqual([
+      'index.html -> /nope/',
+      'index.html -> /missing.png',
+    ]);
+  });
+});
+
+describe('findBrokenLinks (directory and query handling)', () => {
+  it('reports a slashless link that resolves to a directory', () => {
+    const dir = site({ 'index.html': '<a href="/about">a</a>', 'about/index.html': '' });
+    expect(findBrokenLinks(dir)).toEqual(['index.html -> /about']);
+  });
+  it('accepts a slashless link to an existing file', () => {
+    const dir = site({ 'index.html': '<a href="/favicon.svg">f</a>', 'favicon.svg': '<svg/>' });
+    expect(findBrokenLinks(dir)).toEqual([]);
+  });
+  it('ignores the query string when resolving', () => {
+    const dir = site({ 'index.html': '<a href="/about/?x=1">a</a>', 'about/index.html': '' });
+    expect(findBrokenLinks(dir)).toEqual([]);
+  });
+});
+
+describe('missingPages', () => {
+  const required = ['index.html', 'about/index.html', 'privacy/index.html', 'zh-tw/index.html', 'zh-tw/check/index.html'];
+  it('lists absent required pages and subsidy detail pages', () => {
+    const dir = site(Object.fromEntries(required.slice(0, 3).map((p) => [p, ''])));
+    expect(missingPages(dir, ['sample-rent'])).toEqual([
+      'zh-tw/index.html',
+      'zh-tw/check/index.html',
+      'zh-tw/subsidies/sample-rent/index.html',
+    ]);
+  });
+  it('returns nothing when all pages exist', () => {
+    const dir = site(Object.fromEntries([...required, 'zh-tw/subsidies/sample-rent/index.html'].map((p) => [p, ''])));
+    expect(missingPages(dir, ['sample-rent'])).toEqual([]);
+  });
+});
+
+describe('checkFormIsInert', () => {
+  it('passes when the submit button is disabled in static HTML', () => {
+    const dir = site({ 'zh-tw/check/index.html': '<form><button type="submit" disabled>go</button></form>' });
+    expect(checkFormIsInert(dir)).toEqual([]);
+  });
+  it('passes when disabled comes before type or has attribute value', () => {
+    const dir = site({ 'zh-tw/check/index.html': '<form><button class="x" disabled="" type="submit">go</button></form>' });
+    expect(checkFormIsInert(dir)).toEqual([]);
+  });
+  it('reports an enabled submit button', () => {
+    const dir = site({ 'zh-tw/check/index.html': '<form><button type="submit">go</button></form>' });
+    expect(checkFormIsInert(dir)).toEqual(['check page submit button must be disabled in static HTML']);
+  });
+  it('reports a missing page', () => {
+    const dir = site({ 'index.html': '' });
+    expect(checkFormIsInert(dir)).toHaveLength(1);
+  });
+});

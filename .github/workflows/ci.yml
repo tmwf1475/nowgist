@@ -1,0 +1,41 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - run: npm run typecheck
+      - name: Validate real data
+        run: npm run validate
+      - name: Validate fixture data
+        run: DATA_DIR=tests/fixtures/site npm run validate
+      - run: npm test
+      - name: Build (real data)
+        run: npm run build
+      # NOTE: DATA_DIR for `smoke` must equal the DATA_DIR used for the build
+      # (it decides which subsidy detail pages are expected).
+      - name: Smoke (real data)
+        run: npm run smoke -- dist
+      - name: Build (fixtures)
+        run: npm run build:fixtures
+      - name: Smoke (fixtures)
+        run: DATA_DIR=tests/fixtures/site npm run smoke -- dist-fixtures

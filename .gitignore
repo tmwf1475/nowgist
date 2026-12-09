@@ -6,3 +6,5 @@ dist/
 *.pem
 *.key
 .claude/settings.local.json
+.superpowers/
+dist-fixtures/
