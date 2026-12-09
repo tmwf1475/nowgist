@@ -1,0 +1,44 @@
+{
+  "id": "tuition-waiver-low-income-students",
+  "name": "低收入戶及中低收入戶學生學雜費減免（高中以上）",
+  "agency": "教育部",
+  "category": "education",
+  "sourceUrl": "https://edu.law.moe.gov.tw/LawContent.aspx?id=GL000545",
+  "summary": "就讀國立或教育部主管私立高級中等以上學校、具學籍的低收入戶與中低收入戶學生，於修業年限內可減免學雜費。",
+  "amount": "低收入戶學生免除全部學雜費；中低收入戶學生減免學雜費 60%",
+  "deadline": null,
+  "howToApply": "於就讀學校所定申請期限內，填具申請表並檢附低收入戶或中低收入戶證明文件，向就讀學校提出；未檢附者由學校經衛生福利部電子查驗系統查驗身分。",
+  "eligibility": {
+    "statuses": [
+      "student"
+    ],
+    "incomeBands": [
+      "low",
+      "midlow"
+    ],
+    "manualChecks": [
+      "須經戶籍所在地主管機關審核認定為低收入戶或中低收入戶",
+      "僅限修業年限內；延長修業年限、重修及補修之學雜費不予減免"
+    ]
+  },
+  "lastVerified": "2026-12-09",
+  "status": "active",
+  "evidence": [
+    {
+      "field": "amount",
+      "quote": "低收入戶學生：免除全部學雜費"
+    },
+    {
+      "field": "amount",
+      "quote": "中低收入戶學生：減免學雜費百分之六十"
+    },
+    {
+      "field": "statuses",
+      "quote": "就讀國立與教育部（以下簡稱本部）主管之私立高級中等以上學校，具有學籍之學生"
+    },
+    {
+      "field": "incomeBands",
+      "quote": "審核認定為低收入戶及中低收入戶之家庭成員"
+    }
+  ]
+}
