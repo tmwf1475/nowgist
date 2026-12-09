@@ -1,0 +1,30 @@
+{
+  "id": "childcare-allowance-under-2",
+  "name": "育兒津貼（未滿 2 歲）",
+  "agency": "衛生福利部",
+  "category": "family",
+  "sourceUrl": "https://www.mohw.gov.tw/cp-5130-58003-1.html",
+  "summary": "未滿 2 歲、已完成出生登記或初設戶籍登記的幼兒，不限家庭所得，每月可領育兒津貼，但不能同時領托育補助或公費安置。",
+  "amount": "第 1 名子女每月 5,000 元、第 2 名子女每月 6,000 元、第 3 名（含）以上子女每月 7,000 元",
+  "deadline": null,
+  "howToApply": "衛福部專區提供「育有未滿2歲兒童育兒津貼申領作業要點」、問答集與線上申辦懶人包，請依專區說明辦理。",
+  "eligibility": {
+    "requiresChildren": true,
+    "manualChecks": [
+      "幼兒須未滿 2 歲，並已在我國完成出生登記或初設戶籍登記",
+      "不得同時請領托育補助或公費安置"
+    ]
+  },
+  "lastVerified": "2026-12-09",
+  "status": "active",
+  "evidence": [
+    {
+      "field": "amount",
+      "quote": "第1名子女5,000元/月、第2名子女6,000元/月、第3名(含)以上子女7,000元/月"
+    },
+    {
+      "field": "requiresChildren",
+      "quote": "只要是未滿2歲之幼兒，在我國完成出生登記或初設戶籍登記"
+    }
+  ]
+}
