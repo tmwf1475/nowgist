@@ -1,0 +1,30 @@
+{
+  "id": "public-prenatal-checkups",
+  "name": "孕婦 14 次公費產檢（含 3 次超音波）",
+  "agency": "衛生福利部國民健康署",
+  "category": "family",
+  "sourceUrl": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=4878&pid=19370",
+  "summary": "國民健康署提供孕婦 14 次公費產檢，含 3 次公費超音波、貧血檢驗、妊娠糖尿病篩檢與產前乙型鏈球菌篩檢等項目。",
+  "amount": "14 次公費產前檢查（免費），其中超音波檢查 3 次（孕期前、中、後各一次）",
+  "deadline": null,
+  "howToApply": "至產檢院所就診，每次攜帶孕媽咪健康手冊及健保卡即可，免申請；詳細項目與適用院所請洽國民健康署或孕產兒關懷網站。",
+  "eligibility": {
+    "manualChecks": [
+      "須為懷孕婦女並至提供公費產檢的院所就診",
+      "未納健保的新住民懷孕婦女另有產檢補助計畫，請洽國民健康署",
+      "各次檢查的建議孕週與項目請依孕媽咪健康手冊"
+    ]
+  },
+  "lastVerified": "2026-12-09",
+  "status": "active",
+  "evidence": [
+    {
+      "field": "amount",
+      "quote": "國民健康署提供孕婦14次公費產檢服務"
+    },
+    {
+      "field": "amount",
+      "quote": "國民健康署提供孕婦3次公費超音波檢查"
+    }
+  ]
+}
