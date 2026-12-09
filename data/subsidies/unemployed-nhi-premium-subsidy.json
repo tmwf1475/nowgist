@@ -1,0 +1,32 @@
+{
+  "id": "unemployed-nhi-premium-subsidy",
+  "name": "失業者及眷屬全民健康保險保險費補助",
+  "agency": "勞動部（勞工保險局承辦）",
+  "category": "employment",
+  "sourceUrl": "https://www.mol.gov.tw/1607/28162/28472/28480/28482/29192/post",
+  "summary": "被保險人在請領失業給付或職業訓練生活津貼期間，其本人及隨同加保眷屬的全民健保自付保險費可獲全額補助。",
+  "amount": "全額補助失業勞工及其眷屬參加全民健康保險自付部分的保險費",
+  "deadline": null,
+  "howToApply": "官方頁面未載明申請手續。勞保局「給付業務」頁另有「補助全民健康保險費」的說明與常見問答，請以該頁及勞保局答覆為準。",
+  "eligibility": {
+    "statuses": [
+      "jobseeker"
+    ],
+    "manualChecks": [
+      "須在請領失業給付或職業訓練生活津貼期間",
+      "眷屬須隨同被保險人辦理加保（詳見官方補助辦法）"
+    ]
+  },
+  "lastVerified": "2026-12-09",
+  "status": "active",
+  "evidence": [
+    {
+      "field": "amount",
+      "quote": "全額補助失業勞工及其眷屬參加健保自付部分之保險費"
+    },
+    {
+      "field": "statuses",
+      "quote": "被保險人於請領失業給付或職業訓練生活津貼期間"
+    }
+  ]
+}
