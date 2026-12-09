@@ -17,6 +17,9 @@ export function loadSubsidies(
   for (const file of readdirSync(dir).filter((f) => f.endsWith('.json')).sort()) {
     const raw = JSON.parse(readFileSync(join(dir, file), 'utf8'));
     const s = subsidySchema.parse(raw); // 無效就丟錯，建置失敗
+    if (`${s.id}.json` !== file) {
+      throw new Error(`${file}: id "${s.id}" must match the filename (expected ${s.id}.json); ids must be unique`);
+    }
     if (s.status === 'needs-review') continue;
     views.push({
       ...s,

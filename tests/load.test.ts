@@ -48,3 +48,25 @@ describe('loadSubsidies', () => {
     expect(() => loadSubsidies(dir, '2026-12-09')).toThrow();
   });
 });
+
+describe('loadSubsidies integrity', () => {
+  it('throws when the id does not match the filename', () => {
+    const dir = mkdtempSync(join(tmpdir(), 'nowgist-load-'));
+    writeFileSync(join(dir, 'foo.json'), JSON.stringify(makeSubsidy({ id: 'sample-rent' })));
+    expect(() => loadSubsidies(dir, '2026-12-09')).toThrow(/foo\.json.*must match/);
+  });
+  it('throws for needs-review files too', () => {
+    const dir = mkdtempSync(join(tmpdir(), 'nowgist-load-'));
+    writeFileSync(join(dir, 'foo.json'), JSON.stringify(makeSubsidy({ id: 'bar', status: 'needs-review', evidence: [] })));
+    expect(() => loadSubsidies(dir, '2026-12-09')).toThrow(/must match/);
+  });
+  it('throws on duplicate ids across files', () => {
+    const dir = mkdtempSync(join(tmpdir(), 'nowgist-load-'));
+    for (const f of ['a.json', 'b.json']) writeFileSync(join(dir, f), JSON.stringify(makeSubsidy({ id: 'a' })));
+    expect(() => loadSubsidies(dir, '2026-12-09')).toThrow(/must match/);
+  });
+  it('still loads correctly named files', () => {
+    const dir = dirWith([makeSubsidy({ id: 'a-one' })]);
+    expect(loadSubsidies(dir, '2026-12-09').map((s) => s.id)).toEqual(['a-one']);
+  });
+});
