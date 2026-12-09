@@ -1,0 +1,45 @@
+---
+import Base from '../../../layouts/Base.astro';
+import { CATEGORY_LABELS } from '../../../lib/labels';
+import { loadSubsidies } from '../../../lib/load';
+
+export function getStaticPaths() {
+  return loadSubsidies().map((s) => ({ params: { slug: s.id }, props: { s } }));
+}
+
+const { s } = Astro.props;
+const reportUrl = `https://github.com/tmwf1475/nowgist/issues/new?title=${encodeURIComponent('資料更正：' + s.name)}`;
+const FIELD_LABELS: Record<string, string> = {
+  amount: '金額', deadline: '截止日', minAge: '最低年齡', maxAge: '最高年齡', counties: '適用縣市',
+  statuses: '身分', requiresChildren: '子女條件', requiresRenting: '租屋條件', incomeBands: '所得級距',
+};
+---
+<Base title={`${s.name} | NowGist`} description={s.summary} lang="zh-Hant-TW">
+  <p><a href="/zh-tw/">← 所有補助</a></p>
+  <h1>{s.name} {s.expired && <span class="badge">已截止</span>}</h1>
+  <p>{CATEGORY_LABELS[s.category]}｜主管機關：{s.agency}</p>
+
+  {s.stale && (
+    <p class="notice">資料最後核對於 {s.lastVerified}，距今已超過 90 天，內容可能已過時，請以官方公告為準。</p>
+  )}
+
+  <p>{s.summary}</p>
+  <h2>金額</h2>
+  <p>{s.amount}</p>
+  <h2>截止日</h2>
+  <p>{s.deadline ?? '無固定截止日（請依官方公告）'}</p>
+  <h2>如何申請</h2>
+  <p>{s.howToApply}</p>
+
+  <h2>原文依據</h2>
+  {s.evidence.map((e) => (
+    <blockquote><strong>{FIELD_LABELS[e.field] ?? e.field}：</strong>{e.quote}</blockquote>
+  ))}
+
+  <p>
+    官方來源：<a href={s.sourceUrl} rel="nofollow noopener">{s.sourceUrl}</a><br />
+    最後核對日期：{s.lastVerified}
+  </p>
+  <p class="notice">本頁為民間整理，實際資格與金額以主管機關審核為準。</p>
+  <p><a href={reportUrl}>回報資料錯誤</a></p>
+</Base>
