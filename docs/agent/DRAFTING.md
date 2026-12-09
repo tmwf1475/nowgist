@@ -4,6 +4,12 @@ You are the scheduled NowGist drafting agent. Follow these steps exactly.
 
 ## Assumptions and rules
 - The cloud checkout has `git push` credentials for `origin` and an authenticated `gh` CLI. Every `gh` step has a fallback in case `gh` is missing or unauthenticated (steps 5, 9 and 10).
+- Git committer identity: `git commit` and `git commit-tree` fail without `user.name` and `user.email`. Before step 1, run these two lines inside the checkout (local config only, never `--global`). They set nothing if an identity is already configured:
+```bash
+git config user.name >/dev/null || git config user.name "tmwf1475"
+git config user.email >/dev/null || git config user.email "115680765+tmwf1475@users.noreply.github.com"
+```
+  If `git config user.name` or `git config user.email` is still empty after that, stop and report it. Do not guess or invent another identity.
 - Use Node 22 for every npm command.
 - Run each fenced shell block as ONE shell command. Shell variables do not carry over between separate commands.
 - The fetch report is `{date, changed:[{id,kind,url}], failed:[{id,error}], alerts:[ids]}`. Its `date` is today (YYYY-MM-DD, Asia/Taipei). Use that value for `lastVerified`, for the branch name `draft/<date>`, and in titles. Never compute the date yourself.
@@ -18,7 +24,7 @@ You are the scheduled NowGist drafting agent. Follow these steps exactly.
 
 2. Load the persisted failure counts before fetching (one command):
 ```bash
-git fetch origin state 2>/dev/null || true
+git fetch origin +refs/heads/state:refs/remotes/origin/state 2>/dev/null || true
 if git rev-parse -q --verify origin/state >/dev/null; then
   git checkout origin/state -- data/state/failures.json
 fi
@@ -49,7 +55,7 @@ Replace `<date from the fetch report>` with the literal date first. If the push 
       - Check for an existing issue: `gh issue list --state open --search "All sources unreachable in:title" --json title`. If an open issue has exactly the title `All sources unreachable`, do not open another one. Stop.
       - Otherwise run `gh issue create --title "All sources unreachable" --body "<date>: every source failed. Failed sources:"` and add one line per entry of `failed`: `<id>: <error>`.
       - If `gh` is missing or unauthenticated, print the title and the failed list prominently as the run's final output, then stop.
-   b. **Nothing to do**: `changed` is empty and `alerts` is empty. Stop. Do not open a PR or an issue.
+   b. **Nothing to do**: `changed` is empty and `alerts` is empty. Run `git checkout -- data/state/snapshots.json` (it only has new fetch timestamps), so the checkout is not left dirty. Then stop. Do not open a PR or an issue.
    c. Otherwise continue with step 6.
 
 6. For each entry in `changed`, open its `url` and read the official announcements. Decide whether the subsidy is new, changed, or withdrawn.
@@ -77,10 +83,12 @@ git checkout main -- data/state/snapshots.json
 git switch -C draft/<date>
 git add data/subsidies data/state/snapshots.json
 git commit -m "draft: subsidy updates <date>" -m "Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>"
-git push -u origin draft/<date>
 git show --stat HEAD
 ```
-   Check the `--stat` output: `data/state/failures.json` must NOT appear. If it does, stop and report.
+   Check the `--stat` output before pushing: `data/state/failures.json` must NOT appear. If it does, stop and report. Do not push.
+```bash
+git push -u origin draft/<date>
+```
    Then run `gh pr create --base main --head draft/<date> --title "Draft <date>: subsidy updates" --body "<body>"`. The body has these parts, in this order:
    - `## Needs review`: a list of each subsidy marked `needs-review`, if any.
    - `## Source alerts`: each id in `alerts`, with its `lastError` from `data/state/failures.json`, if any.
