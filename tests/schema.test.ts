@@ -92,3 +92,24 @@ describe('subsidySchema', () => {
     expect(subsidySchema.safeParse(makeSubsidy({ eligibility: { minAge: 20 } })).success).toBe(true);
   });
 });
+
+describe('subsidySchema real calendar dates', () => {
+  for (const field of ['deadline', 'lastVerified'] as const) {
+    for (const bad of ['2026-13-45', '2026-31-12', '2026-02-30', '2026-00-10']) {
+      it(`rejects ${field} ${bad}`, () => {
+        const r = subsidySchema.safeParse(makeSubsidy({ [field]: bad }));
+        expect(r.success).toBe(false);
+        if (!r.success) {
+          expect(r.error.issues.some((i) => i.path.includes(field) && /real calendar date/.test(i.message))).toBe(true);
+        }
+      });
+    }
+    it(`accepts ${field} leap day and year end`, () => {
+      expect(subsidySchema.safeParse(makeSubsidy({ [field]: '2028-02-29' })).success).toBe(true);
+      expect(subsidySchema.safeParse(makeSubsidy({ [field]: '2026-12-31' })).success).toBe(true);
+    });
+  }
+  it('still accepts a null deadline', () => {
+    expect(subsidySchema.safeParse(makeSubsidy({ deadline: null })).success).toBe(true);
+  });
+});

@@ -19,7 +19,13 @@ export type IncomeBand = (typeof INCOME_BANDS)[number];
 export type Category = (typeof CATEGORIES)[number];
 export type EvidenceField = (typeof EVIDENCE_FIELDS)[number];
 
-const isoDate = z.string().regex(/^\d{4}-\d{2}-\d{2}$/, 'must be YYYY-MM-DD');
+const isoDate = z
+  .string()
+  .regex(/^\d{4}-\d{2}-\d{2}$/, 'must be YYYY-MM-DD')
+  .refine((s) => {
+    const d = new Date(`${s}T00:00:00Z`);
+    return !Number.isNaN(+d) && d.toISOString().slice(0, 10) === s;
+  }, 'must be a real calendar date');
 
 export const eligibilitySchema = z.object({
   minAge: z.number().int().min(0).max(120).optional(),
