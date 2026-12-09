@@ -1,0 +1,121 @@
+---
+import Base from '../../layouts/Base.astro';
+import { INCOME_LABELS, STATUS_LABELS } from '../../lib/labels';
+import { loadSubsidies } from '../../lib/load';
+import { COUNTIES } from '../../lib/schema';
+
+const items = loadSubsidies()
+  .filter((s) => !s.expired)
+  .map((s) => ({
+    id: s.id, name: s.name, agency: s.agency, amount: s.amount,
+    deadline: s.deadline, eligibility: s.eligibility,
+  }));
+const payload = JSON.stringify(items).replace(/</g, '\\u003c');
+---
+<Base title="補助資格檢查 | NowGist" description="回答幾個問題，看看你可能符合哪些補助。答案只在你的瀏覽器中處理，不會上傳。" lang="zh-Hant-TW">
+  <h1>補助資格檢查</h1>
+  <p>回答下列問題，不確定的可以留白。<strong>你的答案只在這個瀏覽器中運算，不會上傳或儲存。</strong></p>
+
+  <form id="check-form">
+    <p><label>年齡 <input name="age" type="number" min="0" max="120" inputmode="numeric" /></label></p>
+    <p><label>戶籍縣市
+      <select name="county">
+        <option value="">（不確定／不填）</option>
+        {COUNTIES.map((c) => <option value={c}>{c}</option>)}
+      </select></label></p>
+    <p><label>身分
+      <select name="status">
+        <option value="">（不確定／不填）</option>
+        {Object.entries(STATUS_LABELS).map(([v, l]) => <option value={v}>{l}</option>)}
+      </select></label></p>
+    <p><label>子女人數 <input name="childCount" type="number" min="0" max="30" inputmode="numeric" /></label></p>
+    <p><label>是否租屋
+      <select name="isRenting">
+        <option value="">（不確定／不填）</option>
+        <option value="yes">是</option>
+        <option value="no">否</option>
+      </select></label></p>
+    <p><label>所得級距
+      <select name="incomeBand">
+        <option value="">（不確定／不填）</option>
+        {Object.entries(INCOME_LABELS).map(([v, l]) => <option value={v}>{l}</option>)}
+      </select></label></p>
+    <p><button type="submit">查看結果</button></p>
+  </form>
+
+  <div id="results" aria-live="polite"></div>
+  <p class="notice">結果僅供參考，實際資格與金額以主管機關審核為準。</p>
+
+  {items.length === 0 && <p>目前尚無可檢查的補助資料。</p>}
+
+  <script is:inline type="application/json" id="subsidy-data" set:html={payload}></script>
+</Base>
+
+<script>
+  import { evaluate, type Verdict } from '../../lib/eligibility';
+  import type { Eligibility } from '../../lib/schema';
+  import { buildProfile } from '../../lib/profile';
+
+  interface Item {
+    id: string; name: string; agency: string; amount: string;
+    deadline: string | null; eligibility: Eligibility;
+  }
+  type Row = { item: Item; reasons: string[] };
+
+  const items: Item[] = JSON.parse(document.getElementById('subsidy-data')?.textContent ?? '[]');
+  const form = document.getElementById('check-form') as HTMLFormElement;
+  const out = document.getElementById('results') as HTMLElement;
+
+  const TITLES: Record<Verdict, string> = {
+    likely: '可能符合',
+    verify: '需要再確認',
+    no: '不符合',
+  };
+
+  function el(tag: string, text?: string): HTMLElement {
+    const node = document.createElement(tag);
+    if (text !== undefined) node.textContent = text;
+    return node;
+  }
+
+  function renderGroup(verdict: Verdict, rows: Row[]): HTMLElement {
+    const section = verdict === 'no' ? el('details') : el('section');
+    const heading = verdict === 'no' ? el('summary', `${TITLES[verdict]}（${rows.length}）`) : el('h2', `${TITLES[verdict]}（${rows.length}）`);
+    section.appendChild(heading);
+    if (rows.length === 0) section.appendChild(el('p', '無'));
+    const list = el('ul');
+    for (const { item, reasons } of rows) {
+      const li = el('li');
+      const a = el('a', item.name) as HTMLAnchorElement;
+      a.href = `/zh-tw/subsidies/${item.id}/`;
+      li.appendChild(a);
+      li.appendChild(el('span', `｜${item.agency}｜${item.amount}｜截止：${item.deadline ?? '無固定截止日'}`));
+      if (reasons.length > 0) {
+        const ul = el('ul');
+        for (const r of reasons) ul.appendChild(el('li', r));
+        li.appendChild(ul);
+      }
+      list.appendChild(li);
+    }
+    section.appendChild(list);
+    return section;
+  }
+
+  form.addEventListener('submit', (ev) => {
+    ev.preventDefault();
+    const fields: Record<string, string> = {};
+    new FormData(form).forEach((v, k) => { if (typeof v === 'string') fields[k] = v; });
+    const profile = buildProfile(fields);
+
+    const groups: Record<Verdict, Row[]> = { likely: [], verify: [], no: [] };
+    for (const item of items) {
+      const r = evaluate(item.eligibility, profile);
+      groups[r.verdict].push({ item, reasons: r.reasons });
+    }
+    out.replaceChildren(
+      renderGroup('likely', groups.likely),
+      renderGroup('verify', groups.verify),
+      renderGroup('no', groups.no),
+    );
+  });
+</script>
