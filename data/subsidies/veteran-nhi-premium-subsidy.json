@@ -1,0 +1,30 @@
+{
+  "id": "veteran-nhi-premium-subsidy",
+  "name": "無職榮民健保費補助",
+  "agency": "國軍退除役官兵輔導委員會",
+  "category": "other",
+  "sourceUrl": "https://www.vac.gov.tw/lp-3132-1.html",
+  "summary": "投保健保第六類第一目的無職榮民及其依附投保之無職業眷屬，健保一般保險費（不含補充保費）由輔導會補助。",
+  "amount": "無職榮民健保費每人每月 1,377 元全額補助；依附之無職業眷屬補助 70%（每人每月 964 元），另可補助健保部分負擔",
+  "deadline": null,
+  "howToApply": "以無職業狀態持榮民證或遺眷家戶代表證至投保單位辦理加保，由輔導會按月補助，不需另外申請；詳情請洽榮民服務處。",
+  "eligibility": {
+    "manualChecks": [
+      "須為榮民或遺眷家戶代表，且健保身分為第六類第一目（無職業）",
+      "眷屬須為依附榮民投保的無職業眷屬",
+      "補助不含補充保險費"
+    ]
+  },
+  "lastVerified": "2026-12-09",
+  "status": "active",
+  "evidence": [
+    {
+      "field": "amount",
+      "quote": "健保費(每人每月新臺幣1,377元)"
+    },
+    {
+      "field": "amount",
+      "quote": "無職業眷屬70%健保費(每人每月新臺幣964元)"
+    }
+  ]
+}
