@@ -1,0 +1,41 @@
+{
+  "id": "college-disadvantaged-student-grant",
+  "name": "大專校院弱勢學生助學計畫（助學金、生活助學金）",
+  "agency": "教育部",
+  "category": "education",
+  "sourceUrl": "https://www.edu.tw/helpdreams/cp.aspx?n=294130B70B308624&s=A8A03607552A5F17",
+  "summary": "家庭年所得較低的大專校院學生，可申請助學金補助學雜費；學校另可核發生活助學金、緊急紓困助學金及住宿優惠。",
+  "amount": "助學金：學士班及專科班（含二專及五專後二年）學生補助 15,000 元或 20,000 元；碩博士及其他學生補助 5,000～35,000 元。生活助學金：學校得核發每生每月 6,000 元以上（可安排生活服務學習），或 3,000 元以上未達 6,000 元（不得安排生活服務學習）",
+  "deadline": null,
+  "howToApply": "向就讀學校申請，各校受理時間與細節以學校公告為準。",
+  "eligibility": {
+    "statuses": [
+      "student"
+    ],
+    "manualChecks": [
+      "助學金資格：家庭年所得 70 萬元以下（學士班 90 萬元以下）",
+      "年利息所得 2 萬元以下",
+      "不動產公告現值 650 萬元以內"
+    ]
+  },
+  "lastVerified": "2026-12-09",
+  "status": "active",
+  "evidence": [
+    {
+      "field": "amount",
+      "quote": "補助金額為15,000元或20,000元"
+    },
+    {
+      "field": "amount",
+      "quote": "補助金額為5,000～35,000元"
+    },
+    {
+      "field": "amount",
+      "quote": "核發每生每月6,000元以上之生活助學金者"
+    },
+    {
+      "field": "statuses",
+      "quote": "讓家庭年所得約在後40％的大專校院學生均能獲得政府或學校之就學補助"
+    }
+  ]
+}

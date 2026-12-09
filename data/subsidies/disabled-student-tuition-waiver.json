@@ -1,0 +1,33 @@
+{
+  "id": "disabled-student-tuition-waiver",
+  "name": "身心障礙學生及身心障礙人士子女學雜費減免",
+  "agency": "教育部",
+  "category": "education",
+  "sourceUrl": "https://www.edu.tw/helpdreams/cp.aspx?n=B99F77007C45EA0F&s=4810D2C08B273D5E",
+  "summary": "家庭所得未超過標準，且學生本人或父母（法定監護人）持有身心障礙手冊（或學生持有鑑輔會證明）者，可依障礙程度申請減免學雜費。",
+  "amount": "重度或極重度：學雜費全免；中度：減免 70%；輕度：減免 40%",
+  "deadline": null,
+  "howToApply": "約每年 2 月及 9 月，依學校規定期限辦理。新生到校註冊時檢具證明文件向學校提出；舊生於上學期末向學校提出，並於下學期註冊繳費單中直接減免。受理單位為就讀學校。",
+  "eligibility": {
+    "statuses": [
+      "student"
+    ],
+    "manualChecks": [
+      "最近一年度家庭所得總額須未超過新臺幣 220 萬元",
+      "學生或父母（法定監護人）須持有身心障礙手冊，或學生持有鑑輔會證明文件",
+      "身障人士子女減免不含研究所在職專班學生"
+    ]
+  },
+  "lastVerified": "2026-12-09",
+  "status": "active",
+  "evidence": [
+    {
+      "field": "amount",
+      "quote": "重度或極重度：學雜費全免，中度：學雜費減免70%，輕度：學雜費減免40%"
+    },
+    {
+      "field": "statuses",
+      "quote": "身心障礙學生及身心障礙人士子女就學費用減免辦法"
+    }
+  ]
+}
