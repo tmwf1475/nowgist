@@ -18,8 +18,11 @@ export function findBrokenLinks(distDir: string): string[] {
     for (const m of html.matchAll(/(?:href|src)="(\/[^"#?]*)[^"]*"/g)) {
       const path = m[1];
       if (path.startsWith('//')) continue;
-      const target = path.endsWith('/') ? join(distDir, path, 'index.html') : join(distDir, path);
-      if (!existsSync(target)) broken.push(`${relative(distDir, file)} -> ${path}`);
+      // trailingSlash: 'always' means a slashless path is only valid if it is a real file
+      const ok = path.endsWith('/')
+        ? existsSync(join(distDir, path, 'index.html'))
+        : existsSync(join(distDir, path)) && statSync(join(distDir, path)).isFile();
+      if (!ok) broken.push(`${relative(distDir, file)} -> ${path}`);
     }
   }
   return broken;

@@ -32,6 +32,21 @@ describe('findBrokenLinks', () => {
   });
 });
 
+describe('findBrokenLinks (directory and query handling)', () => {
+  it('reports a slashless link that resolves to a directory', () => {
+    const dir = site({ 'index.html': '<a href="/about">a</a>', 'about/index.html': '' });
+    expect(findBrokenLinks(dir)).toEqual(['index.html -> /about']);
+  });
+  it('accepts a slashless link to an existing file', () => {
+    const dir = site({ 'index.html': '<a href="/favicon.svg">f</a>', 'favicon.svg': '<svg/>' });
+    expect(findBrokenLinks(dir)).toEqual([]);
+  });
+  it('ignores the query string when resolving', () => {
+    const dir = site({ 'index.html': '<a href="/about/?x=1">a</a>', 'about/index.html': '' });
+    expect(findBrokenLinks(dir)).toEqual([]);
+  });
+});
+
 describe('missingPages', () => {
   const required = ['index.html', 'about/index.html', 'privacy/index.html', 'zh-tw/index.html', 'zh-tw/check/index.html'];
   it('lists absent required pages and subsidy detail pages', () => {
