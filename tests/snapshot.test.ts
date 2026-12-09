@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import {
-  diffSnapshots, extractText, hashText, idsNeedingAlert, recordFailure, recordSuccess,
+  diffSnapshots, extractText, hashText, idsNeedingAlert, pruneToSources, recordFailure, recordSuccess,
   type Snapshot,
 } from '../src/lib/snapshot';
 
@@ -58,5 +58,19 @@ describe('failure tracking', () => {
     const before = {};
     recordFailure(before, 'x', 'e', '2026-12-09');
     expect(before).toEqual({});
+  });
+});
+
+describe('pruneToSources', () => {
+  it('removes unknown keys and keeps known ones', () => {
+    expect(pruneToSources({ a: 1, b: 2, c: 3 }, ['a', 'c'])).toEqual({ a: 1, c: 3 });
+  });
+  it('does not mutate its input', () => {
+    const input = { a: 1, b: 2 };
+    pruneToSources(input, ['a']);
+    expect(input).toEqual({ a: 1, b: 2 });
+  });
+  it('returns {} for empty sourceIds', () => {
+    expect(pruneToSources({ a: 1 }, [])).toEqual({});
   });
 });

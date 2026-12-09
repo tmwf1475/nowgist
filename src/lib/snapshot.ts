@@ -50,3 +50,8 @@ export function recordSuccess(state: FailureState, id: string): FailureState {
 export function idsNeedingAlert(state: FailureState, threshold = 3): string[] {
   return Object.entries(state).filter(([, v]) => v.count >= threshold).map(([id]) => id);
 }
+
+export function pruneToSources<T>(state: Record<string, T>, sourceIds: string[]): Record<string, T> {
+  const keep = new Set(sourceIds);
+  return Object.fromEntries(Object.entries(state).filter(([id]) => keep.has(id)));
+}

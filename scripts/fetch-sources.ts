@@ -1,7 +1,7 @@
 import { readFileSync, writeFileSync } from 'node:fs';
 import { today } from '../src/lib/dates';
 import {
-  diffSnapshots, extractText, hashText, idsNeedingAlert, recordFailure, recordSuccess,
+  diffSnapshots, extractText, hashText, idsNeedingAlert, pruneToSources, recordFailure, recordSuccess,
   type FailureState, type Snapshot,
 } from '../src/lib/snapshot';
 
@@ -12,8 +12,9 @@ const FAIL_FILE = 'data/state/failures.json';
 interface Source { id: string; name: string; url: string; selector?: string }
 
 const sources: Source[] = JSON.parse(readFileSync('sources.json', 'utf8'));
-const prev: Record<string, Snapshot> = JSON.parse(readFileSync(SNAP_FILE, 'utf8'));
-let failures: FailureState = JSON.parse(readFileSync(FAIL_FILE, 'utf8'));
+const ids = sources.map((s) => s.id);
+const prev: Record<string, Snapshot> = pruneToSources(JSON.parse(readFileSync(SNAP_FILE, 'utf8')), ids);
+let failures: FailureState = pruneToSources(JSON.parse(readFileSync(FAIL_FILE, 'utf8')) as FailureState, ids);
 const date = today();
 
 const fetched: Snapshot[] = [];
