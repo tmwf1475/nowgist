@@ -68,4 +68,27 @@ describe('subsidySchema', () => {
     const r = subsidySchema.parse(makeSubsidy({ eligibility: { minAge: 20 } }));
     expect(r.eligibility.manualChecks).toEqual([]);
   });
+
+  it('rejects non-http(s) sourceUrl values', () => {
+    for (const bad of ['javascript:alert(1)', 'data:text/html,hi', 'file:///etc/passwd', 'ftp://example.com/x']) {
+      const m = messages(makeSubsidy({ sourceUrl: bad }));
+      expect(m.length, bad).toBeGreaterThan(0);
+      expect(m.join(), bad).toContain('sourceUrl');
+    }
+  });
+
+  it('accepts http and https sourceUrl values', () => {
+    for (const ok of ['https://example.com/x', 'http://example.com/x']) {
+      expect(subsidySchema.safeParse(makeSubsidy({ sourceUrl: ok })).success, ok).toBe(true);
+    }
+  });
+
+  it('rejects empty restriction arrays but allows omitting them', () => {
+    for (const field of ['counties', 'statuses', 'incomeBands']) {
+      const m = messages(makeSubsidy({ eligibility: { [field]: [] } }));
+      expect(m.length, field).toBeGreaterThan(0);
+      expect(m.join(), field).toContain(field);
+    }
+    expect(subsidySchema.safeParse(makeSubsidy({ eligibility: { minAge: 20 } })).success).toBe(true);
+  });
 });

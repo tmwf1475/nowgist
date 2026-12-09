@@ -30,4 +30,14 @@ describe('buildProfile', () => {
     expect(p.status).toBeNull();
     expect(p.incomeBand).toBeNull();
   });
+
+  it('parses numbers strictly', () => {
+    for (const bad of ['1e1', '0x1E', '+5', '3.0', '١٢']) {
+      expect(buildProfile({ age: bad }).age, bad).toBeNull();
+      expect(buildProfile({ childCount: bad }).childCount, bad).toBeNull();
+    }
+    expect(buildProfile({ age: ' 30 ' }).age).toBe(30);
+    expect(buildProfile({ age: '30' }).age).toBe(30);
+    expect(buildProfile({ age: '0' }).age).toBe(0);
+  });
 });

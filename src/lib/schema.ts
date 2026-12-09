@@ -24,11 +24,11 @@ const isoDate = z.string().regex(/^\d{4}-\d{2}-\d{2}$/, 'must be YYYY-MM-DD');
 export const eligibilitySchema = z.object({
   minAge: z.number().int().min(0).max(120).optional(),
   maxAge: z.number().int().min(0).max(120).optional(),
-  counties: z.array(z.enum(COUNTIES)).optional(),
-  statuses: z.array(z.enum(STATUSES)).optional(),
+  counties: z.array(z.enum(COUNTIES)).min(1, 'counties must list at least one value or be omitted').optional(),
+  statuses: z.array(z.enum(STATUSES)).min(1, 'statuses must list at least one value or be omitted').optional(),
   requiresChildren: z.boolean().optional(),
   requiresRenting: z.boolean().optional(),
-  incomeBands: z.array(z.enum(INCOME_BANDS)).optional(),
+  incomeBands: z.array(z.enum(INCOME_BANDS)).min(1, 'incomeBands must list at least one value or be omitted').optional(),
   manualChecks: z.array(z.string().min(1)).default([]),
 });
 export type Eligibility = z.infer<typeof eligibilitySchema>;
@@ -44,7 +44,10 @@ export const subsidySchema = z
     name: z.string().min(1),
     agency: z.string().min(1),
     category: z.enum(CATEGORIES),
-    sourceUrl: z.string().url(),
+    sourceUrl: z
+      .string()
+      .url()
+      .refine((u) => /^https?:\/\//i.test(u), 'sourceUrl must start with http:// or https://'),
     summary: z.string().min(10),
     amount: z.string().min(1),
     deadline: isoDate.nullable(),

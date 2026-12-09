@@ -2,9 +2,11 @@ import type { Profile } from './eligibility';
 import { COUNTIES, INCOME_BANDS, STATUSES } from './schema';
 
 function wholeNumber(v: string | undefined, max: number): number | null {
-  if (v === undefined || v.trim() === '') return null;
-  const n = Number(v);
-  return Number.isInteger(n) && n >= 0 && n <= max ? n : null;
+  if (v === undefined) return null;
+  const t = v.trim();
+  if (!/^\d+$/.test(t)) return null;
+  const n = Number(t);
+  return n <= max ? n : null;
 }
 
 function oneOf<T extends string>(v: string | undefined, allowed: readonly T[]): T | null {
