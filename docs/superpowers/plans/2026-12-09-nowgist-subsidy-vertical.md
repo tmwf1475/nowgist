@@ -1940,7 +1940,8 @@ import {
 describe('extractText', () => {
   const html = `<html><body>
     <nav>選單</nav>
-    <div id="list"><p>公告一</p><p>公告二</p><script>var x=1</script></div>
+    <div id="list"><p>公告一</p>
+    <p>公告二</p><script>var x=1</script></div>
     <footer>瀏覽人次 12345</footer></body></html>`;
   it('drops scripts, nav and footer and collapses whitespace', () => {
     expect(extractText(html)).toBe('公告一 公告二');
