@@ -96,6 +96,7 @@ const payload = JSON.stringify(items).replace(/</g, '\\u003c');
       li.appendChild(a);
       li.appendChild(el('span', `｜${item.agency}｜${item.amount}｜截止：${item.deadline ?? '無固定截止日'}`));
       if (reasons.length > 0) {
+        if (verdict === 'likely') li.appendChild(el('p', '符合您填寫的條件，但仍請確認：'));
         const ul = el('ul');
         for (const r of reasons) ul.appendChild(el('li', r));
         li.appendChild(ul);

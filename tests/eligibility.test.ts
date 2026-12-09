@@ -79,11 +79,27 @@ describe('evaluate: precedence and manual checks', () => {
     expect(out.verdict).toBe('no');
     expect(out.reasons.join()).toContain('65');
   });
-  it('manual checks turn a pass into verify and are listed', () => {
+  it('manual checks keep a passing rule likely, and are listed for the user to confirm', () => {
     const r = rule({ minAge: 20, manualChecks: ['需無自有住宅'] });
     const out = evaluate(r, person({ age: 30 }));
-    expect(out.verdict).toBe('verify');
+    expect(out.verdict).toBe('likely');
     expect(out.reasons).toContain('需無自有住宅');
+  });
+  it('manual checks never hide a definite failure', () => {
+    const r = rule({ minAge: 65, manualChecks: ['需無自有住宅'] });
+    expect(evaluate(r, person({ age: 30 })).verdict).toBe('no');
+  });
+  it('an unanswered question still means verify, and manual checks are listed too', () => {
+    const r = rule({ minAge: 20, manualChecks: ['需無自有住宅'] });
+    const out = evaluate(r, person({ age: null }));
+    expect(out.verdict).toBe('verify');
+    expect(out.reasons.join()).toContain('年齡');
+    expect(out.reasons).toContain('需無自有住宅');
+  });
+  it('with only manual checks and nothing machine-checkable, the answer is verify, not likely', () => {
+    const r = rule({ manualChecks: ['須為 115 年 1 月 1 日以後生產'] });
+    expect(evaluate(r, person()).verdict).toBe('verify');
+    expect(evaluate(r, everyoneUnknown).verdict).toBe('verify');
   });
   it('lists every unanswered question', () => {
     const r = rule({ minAge: 20, counties: ['臺北市'] });
