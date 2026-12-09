@@ -1,0 +1,49 @@
+import { mkdirSync, mkdtempSync, writeFileSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { dirname, join } from 'node:path';
+import { describe, expect, it } from 'vitest';
+import { findBrokenLinks, missingPages } from '../src/lib/smoke';
+
+function site(files: Record<string, string>) {
+  const dir = mkdtempSync(join(tmpdir(), 'nowgist-dist-'));
+  for (const [path, content] of Object.entries(files)) {
+    mkdirSync(dirname(join(dir, path)), { recursive: true });
+    writeFileSync(join(dir, path), content);
+  }
+  return dir;
+}
+
+describe('findBrokenLinks', () => {
+  it('passes when every internal link resolves', () => {
+    const dir = site({
+      'index.html': '<a href="/about/">a</a><link href="/favicon.svg"><a href="https://example.com/x">x</a>',
+      'about/index.html': '<a href="/#top">home</a><a href="//cdn.example.com/x.js">cdn</a>',
+      'favicon.svg': '<svg/>',
+    });
+    expect(findBrokenLinks(dir)).toEqual([]);
+  });
+
+  it('reports links to missing pages and files', () => {
+    const dir = site({ 'index.html': '<a href="/nope/">n</a><img src="/missing.png">' });
+    expect(findBrokenLinks(dir)).toEqual([
+      'index.html -> /nope/',
+      'index.html -> /missing.png',
+    ]);
+  });
+});
+
+describe('missingPages', () => {
+  const required = ['index.html', 'about/index.html', 'privacy/index.html', 'zh-tw/index.html', 'zh-tw/check/index.html'];
+  it('lists absent required pages and subsidy detail pages', () => {
+    const dir = site(Object.fromEntries(required.slice(0, 3).map((p) => [p, ''])));
+    expect(missingPages(dir, ['sample-rent'])).toEqual([
+      'zh-tw/index.html',
+      'zh-tw/check/index.html',
+      'zh-tw/subsidies/sample-rent/index.html',
+    ]);
+  });
+  it('returns nothing when all pages exist', () => {
+    const dir = site(Object.fromEntries([...required, 'zh-tw/subsidies/sample-rent/index.html'].map((p) => [p, ''])));
+    expect(missingPages(dir, ['sample-rent'])).toEqual([]);
+  });
+});
