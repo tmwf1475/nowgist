@@ -1,0 +1,39 @@
+{
+  "id": "charge-up-in-service-training",
+  "name": "充電起飛計畫（在職勞工訓練補助）",
+  "agency": "勞動部勞動力發展署",
+  "category": "employment",
+  "sourceUrl": "https://laws.mol.gov.tw/FLAW/PrintFLAWDAT0201.aspx?id=FL059208",
+  "summary": "在職勞工及自營作業者參加經分署核定的在職訓練課程，可依訓練單位收費標準獲補助全額訓練費用，每人三年內最高補助 7 萬元。",
+  "amount": "以訓練單位辦理訓練收費標準補助全額訓練費用，每人三年內最高補助 7 萬元",
+  "deadline": null,
+  "howToApply": "向辦理課程的訓練單位報名參訓，課程須為勞動力發展署分署核定開辦的班次，詳見勞動力發展署及各分署公告。",
+  "eligibility": {
+    "statuses": [
+      "worker"
+    ],
+    "manualChecks": [
+      "須為在職勞工或自營作業者",
+      "須參加分署核定的在職訓練課程，不受理托育人員及照顧服務員訓練課程",
+      "同一時段重疊的課程以參加一班次為限",
+      "三年計算期間自初次課程開訓日起算，與產業人才投資方案等其他補助合併計算",
+      "本項依「充電起飛計畫」條文，實際當年度補助規定請以勞動力發展署最新公告為準"
+    ]
+  },
+  "lastVerified": "2026-12-09",
+  "status": "active",
+  "evidence": [
+    {
+      "field": "amount",
+      "quote": "每人三年內最高補助金額為新臺幣（以下同）七萬元"
+    },
+    {
+      "field": "amount",
+      "quote": "以訓練單位辦理訓練收費標準，補助全額訓練費用"
+    },
+    {
+      "field": "statuses",
+      "quote": "在職勞工及自營作業者參加在職訓練課程之補助標準如下"
+    }
+  ]
+}

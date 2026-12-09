@@ -1,0 +1,36 @@
+{
+  "id": "preschool-5y-subsidy",
+  "name": "5 歲至入國小前幼兒就學補助",
+  "agency": "教育部",
+  "category": "family",
+  "sourceUrl": "https://www.ece.moe.edu.tw/ch/subsidy/ece-for-5y-1/",
+  "summary": "5 歲至入國民小學前的我國籍幼兒，不論是否就學，依出生次序每月領取補助，申請及撥付方式與育兒津貼相同。115 學年度適用 110 年 9 月 1 日（含）以前出生的幼兒。",
+  "amount": "111 年 8 月以後依出生次序每月補助：第 1 胎 5,000 元、第 2 胎 6,000 元、第 3 胎（含）以上 7,000 元",
+  "deadline": null,
+  "howToApply": "115 年 7 月已領育兒津貼者直接銜接，不用申請；未領者可線上申請（e-service.k12ea.gov.tw）或郵寄、親送至幼兒戶籍地公所，核定後次月撥入家長帳戶。",
+  "eligibility": {
+    "requiresChildren": true,
+    "manualChecks": [
+      "幼兒須為我國籍，115 學年度為 110 年 9 月 1 日（含）以前出生至入國民小學前",
+      "由雙親雙方或監護人自行申請",
+      "就讀一般私立教保服務機構或未就學均可申請",
+      "經濟弱勢幼兒另可申請學費以外之就學費用補助"
+    ]
+  },
+  "lastVerified": "2026-12-09",
+  "status": "active",
+  "evidence": [
+    {
+      "field": "amount",
+      "quote": "第 1 胎 補助約 2,500元 /月 補助 3,500元 /月 補助 5,000元 /月"
+    },
+    {
+      "field": "amount",
+      "quote": "第 3 胎(含)以上 補助約 2,500元 /月 補助 4,500元 /月 補助 7,000元 /月"
+    },
+    {
+      "field": "requiresChildren",
+      "quote": "5歲至國民小學前幼兒就學補助"
+    }
+  ]
+}
