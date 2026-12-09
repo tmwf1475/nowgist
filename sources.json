@@ -1,0 +1,6 @@
+[
+  { "id": "mol", "name": "勞動部", "url": "https://www.mol.gov.tw/" },
+  { "id": "mohw", "name": "衛生福利部", "url": "https://www.mohw.gov.tw/" },
+  { "id": "moe", "name": "教育部", "url": "https://www.moe.gov.tw/" },
+  { "id": "datagov", "name": "政府資料開放平臺", "url": "https://data.gov.tw/" }
+]
