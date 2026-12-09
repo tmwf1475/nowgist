@@ -1,6 +1,20 @@
 [
-  { "id": "mol", "name": "勞動部", "url": "https://www.mol.gov.tw/" },
-  { "id": "mohw", "name": "衛生福利部", "url": "https://www.mohw.gov.tw/" },
-  { "id": "moe", "name": "教育部", "url": "https://www.moe.gov.tw/" },
-  { "id": "datagov", "name": "政府資料開放平臺", "url": "https://data.gov.tw/" }
+  {
+    "id": "mol-press",
+    "name": "勞動部 新聞稿",
+    "url": "https://www.mol.gov.tw/1607/1632/1633/lpsimplelist",
+    "selector": ".item_listblock"
+  },
+  {
+    "id": "mol-board",
+    "name": "勞動部 公布欄",
+    "url": "https://www.mol.gov.tw/1607/1632/2665/",
+    "selector": ".item_listblock"
+  },
+  {
+    "id": "moe-news",
+    "name": "教育部 即時新聞",
+    "url": "https://www.moe.gov.tw/News.aspx?n=9E7AC85F1954DDA8&sms=169B8E91BB75571F",
+    "selector": "#ContentPlaceHolder1_gvIndex"
+  }
 ]
