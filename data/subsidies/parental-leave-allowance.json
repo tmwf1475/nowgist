@@ -1,0 +1,46 @@
+{
+  "id": "parental-leave-allowance",
+  "name": "育嬰留職停薪津貼",
+  "agency": "勞動部（勞工保險局承辦）",
+  "category": "family",
+  "sourceUrl": "https://www.mol.gov.tw/1607/28162/28472/28480/28482/47898/post",
+  "summary": "就業保險被保險人依性別平等工作法辦理育嬰留職停薪，且子女未滿 3 歲時，可按月領取津貼，每名子女最長 6 個月。",
+  "amount": "育嬰留職停薪當月起前 6 個月平均月投保薪資的 60%，按月發給，每一子女合計最長 6 個月；另有政府加發 20% 薪資補助，與津貼合併發給，無須另行申請",
+  "deadline": null,
+  "howToApply": "須先依性別平等工作法向投保單位辦妥育嬰留職停薪請假手續，才能申請津貼。請求權時效為 2 年，自得請領之日起算。申請書（育嬰留職停薪津貼及續保申請書）可在勞保局網站「育嬰留職停薪津貼」頁的書表下載取得。",
+  "eligibility": {
+    "statuses": [
+      "worker"
+    ],
+    "requiresChildren": true,
+    "manualChecks": [
+      "保險年資合計滿 1 年以上",
+      "子女須未滿 3 歲",
+      "須已依性別平等工作法辦理育嬰留職停薪"
+    ]
+  },
+  "lastVerified": "2026-12-09",
+  "status": "active",
+  "evidence": [
+    {
+      "field": "amount",
+      "quote": "按被保險人育嬰留職停薪之當月起前6個月平均月投保薪資60%計算"
+    },
+    {
+      "field": "amount",
+      "quote": "每一子女合計最長發給6個月"
+    },
+    {
+      "field": "amount",
+      "quote": "政府加發20%育嬰留職停薪薪資補助，與育嬰留職停薪津貼合併發給，無須另行申請"
+    },
+    {
+      "field": "statuses",
+      "quote": "被保險人同時具備下列條件，得請領育嬰留職停薪津貼"
+    },
+    {
+      "field": "requiresChildren",
+      "quote": "子女滿3歲前。"
+    }
+  ]
+}
