@@ -38,6 +38,10 @@ export const NAV: NavItem[] = [
         links: [{ label: '一般資格檢查', href: '/zh-tw/check/', desc: '回答幾個問題，看你可能符合哪些補助' }, ...SCENARIO_LINKS],
       },
       {
+        title: '情境規劃',
+        links: [{ label: '我要生小孩', href: '/zh-tw/plan/birth/', desc: '輸入預產期或出生日，產出時間軸與截止日' }],
+      },
+      {
         title: '依分類',
         links: Object.entries(CATEGORY_LABELS).map(([key, label]) => ({ label, href: `/zh-tw/category/${key}/` })),
       },
