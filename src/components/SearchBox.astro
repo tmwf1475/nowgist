@@ -29,18 +29,24 @@ const { id = 'site-search' } = Astro.props;
     const list = form.querySelector('ul') as HTMLUListElement;
     let active = -1;
 
-    const close = () => { list.hidden = true; input.setAttribute('aria-expanded', 'false'); active = -1; };
-    const options = () => [...list.querySelectorAll<HTMLAnchorElement>('a')];
-    const mark = () => options().forEach((a, i) => a.setAttribute('aria-selected', String(i === active)));
+    const close = () => { list.hidden = true; input.setAttribute('aria-expanded', 'false'); input.removeAttribute('aria-activedescendant'); active = -1; };
+    const options = () => [...list.querySelectorAll<HTMLLIElement>('li')];
+    const mark = () => {
+      options().forEach((li, i) => li.setAttribute('aria-selected', String(i === active)));
+      if (active >= 0) input.setAttribute('aria-activedescendant', options()[active].id);
+      else input.removeAttribute('aria-activedescendant');
+    };
 
     async function render() {
       const q = input.value.trim();
       if (q === '') return close();
       const hits = search(await load(), q, 8);
       list.replaceChildren(
-        ...hits.map((h) => {
+        ...hits.map((h, i) => {
           const li = document.createElement('li');
+          li.id = `${list.id}-opt-${i}`;
           li.setAttribute('role', 'option');
+          li.setAttribute('aria-selected', 'false');
           const a = document.createElement('a');
           a.href = `/zh-tw/subsidies/${h.id}/`;
           a.textContent = h.counties.length > 0 ? `${h.name}（${h.counties.join('、')}）` : h.name;
@@ -51,6 +57,7 @@ const { id = 'site-search' } = Astro.props;
       list.hidden = hits.length === 0;
       input.setAttribute('aria-expanded', String(hits.length > 0));
       active = -1;
+      input.removeAttribute('aria-activedescendant');
     }
 
     input.addEventListener('focus', () => { void load(); });
@@ -59,7 +66,7 @@ const { id = 'site-search' } = Astro.props;
       const opts = options();
       if (ev.key === 'ArrowDown' && opts.length) { ev.preventDefault(); active = (active + 1) % opts.length; mark(); }
       else if (ev.key === 'ArrowUp' && opts.length) { ev.preventDefault(); active = (active - 1 + opts.length) % opts.length; mark(); }
-      else if (ev.key === 'Enter' && active >= 0) { ev.preventDefault(); opts[active].click(); }
+      else if (ev.key === 'Enter' && active >= 0) { ev.preventDefault(); opts[active].querySelector('a')?.click(); }
       else if (ev.key === 'Escape') close();
     });
     document.addEventListener('click', (ev) => { if (!form.contains(ev.target as Node)) close(); });

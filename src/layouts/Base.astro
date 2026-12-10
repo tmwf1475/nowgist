@@ -19,6 +19,7 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
 <html lang={lang}>
   <head>
     <meta charset="utf-8" />
+    <script is:inline>document.documentElement.classList.add('js');</script>
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <title>{title}</title>
     <meta name="description" content={description} />
@@ -58,15 +59,16 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
   .suggest[hidden] { display: none; }
   .suggest a { display: block; padding: 0.45rem 0.7rem; color: #1d2733; }
   .suggest a:hover, .suggest a[aria-selected='true'] { background: #e8f0f6; }
-  .main-nav { background: #163a52; }
+  .main-nav { background: #163a52; position: relative; }
   .menu { display: flex; list-style: none; margin: 0 auto; padding: 0; max-width: 70rem; }
-  .menu-item { position: relative; display: flex; align-items: center; }
+  .menu-item { position: static; display: flex; align-items: center; }
   .menu-item > .top { padding: 0.7rem 0.9rem; display: inline-block; }
   .menu-toggle { background: none; border: 0; color: #fff; cursor: pointer; padding: 0.4rem 0.5rem 0.4rem 0; }
   .soon { margin-left: 0.4rem; font-size: 0.7rem; background: #55606e; border-radius: 3px; padding: 0 0.3rem; }
   a.soon { color: #aab4c0; }
-  .panel { position: absolute; top: 100%; left: 0; z-index: 20; display: flex; gap: 2rem; min-width: 16rem; padding: 1rem 1.4rem; background: #fff; color: #1d2733; border: 1px solid #c7d0da; box-shadow: 0 6px 18px rgba(0,0,0,.15); visibility: hidden; opacity: 0; transition: opacity .1s, visibility 0s .15s; }
+  .panel { position: absolute; top: 100%; left: 0; right: 0; z-index: 20; display: flex; gap: 2rem; justify-content: flex-start; box-sizing: border-box; padding: 1rem max(1.4rem, calc((100% - 70rem) / 2)); background: #fff; color: #1d2733; border: 1px solid #c7d0da; box-shadow: 0 6px 18px rgba(0,0,0,.15); visibility: hidden; opacity: 0; transition: opacity .1s, visibility 0s .15s; }
   .menu-item:hover > .panel, .menu-item:focus-within > .panel, .menu-item.open > .panel { visibility: visible; opacity: 1; }
+  .menu-item.closed > .panel { visibility: hidden; opacity: 0; transition: none; }
   .panel a { color: #1b4965; }
   .panel h3 { margin: 0 0 .4rem; font-size: .85rem; color: #55606e; }
   .panel ul { list-style: none; margin: 0; padding: 0; }
@@ -74,15 +76,16 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
   .panel small { display: block; color: #55606e; }
   .menu-btn { display: none; }
   @media (max-width: 767px) {
-    .menu-btn { display: block; margin: 0 1rem .6rem; padding: .4rem .8rem; }
-    .main-nav { display: none; }
-    .main-nav.open { display: block; }
+    .js .menu-btn { display: block; margin: 0 1rem .6rem; padding: .4rem .8rem; }
+    .js .main-nav { display: none; }
+    .js .main-nav.open { display: block; }
     .menu { flex-direction: column; }
     .menu-item { flex-wrap: wrap; }
     .menu-item > .top { flex: 1; }
-    .panel { position: static; flex-direction: column; gap: .6rem; width: 100%; display: none; visibility: visible; opacity: 1; box-shadow: none; border: 0; }
+    .panel { position: static; padding: 1rem 1.4rem; flex-direction: column; gap: .6rem; width: 100%; display: none; visibility: visible; opacity: 1; box-shadow: none; border: 0; }
     .menu-item:hover > .panel, .menu-item:focus-within > .panel { display: none; }
     .menu-item.open > .panel { display: flex; }
+    .menu-item.closed > .panel { display: none; }
   }
   .site-footer { max-width: 46rem; margin: 0 auto; padding: 1rem; font-size: 0.85rem; color: #55606e; border-top: 1px solid #dde3ea; }
   .notice { background: #fff6e0; border-left: 4px solid #e0a800; padding: 0.6rem 0.9rem; }

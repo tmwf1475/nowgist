@@ -38,19 +38,32 @@ import { NAV } from '../lib/nav';
   const items = [...document.querySelectorAll<HTMLElement>('[data-menu]')];
   const btn = document.getElementById('menu-btn') as HTMLButtonElement;
   const nav = document.getElementById('main-nav') as HTMLElement;
+  const toggleOf = (item: HTMLElement) => item.querySelector<HTMLButtonElement>('.menu-toggle');
 
   function setOpen(item: HTMLElement | null, open: boolean) {
     if (!item) return;
     item.classList.toggle('open', open);
-    item.querySelector('.menu-toggle')?.setAttribute('aria-expanded', String(open));
+    toggleOf(item)?.setAttribute('aria-expanded', String(open));
   }
-  const closeAll = () => items.forEach((i) => setOpen(i, false));
+  // Sync aria-expanded with the real state (hover/focus open panels via CSS).
+  function sync(item: HTMLElement) {
+    const shown = !item.classList.contains('closed') &&
+      (item.classList.contains('open') || item.matches(':hover') || item.matches(':focus-within'));
+    toggleOf(item)?.setAttribute('aria-expanded', String(shown));
+  }
+  const closeAll = () => items.forEach((i) => { setOpen(i, false); i.classList.remove('closed'); });
 
   for (const item of items) {
-    item.querySelector('.menu-toggle')?.addEventListener('click', () => {
-      const willOpen = !item.classList.contains('open');
+    item.addEventListener('mouseenter', () => { item.classList.remove('closed'); sync(item); });
+    item.addEventListener('focusin', () => { item.classList.remove('closed'); sync(item); });
+    item.addEventListener('mouseleave', () => { item.classList.remove('closed'); sync(item); });
+    item.addEventListener('focusout', () => setTimeout(() => sync(item), 0));
+    toggleOf(item)?.addEventListener('click', () => {
+      const willOpen = toggleOf(item)?.getAttribute('aria-expanded') !== 'true';
       closeAll();
+      item.classList.remove('closed');
       setOpen(item, willOpen);
+      if (!willOpen) item.classList.add('closed');
     });
   }
   btn.addEventListener('click', () => {
@@ -59,7 +72,18 @@ import { NAV } from '../lib/nav';
     btn.setAttribute('aria-expanded', String(open));
   });
   document.addEventListener('keydown', (ev) => {
-    if (ev.key === 'Escape') { closeAll(); nav.classList.remove('open'); btn.setAttribute('aria-expanded', 'false'); }
+    if (ev.key !== 'Escape') return;
+    for (const item of items) {
+      const visible = toggleOf(item)?.getAttribute('aria-expanded') === 'true';
+      if (!visible) continue;
+      const hadFocus = item.contains(document.activeElement);
+      setOpen(item, false);
+      item.classList.add('closed');
+      toggleOf(item)?.setAttribute('aria-expanded', 'false');
+      if (hadFocus) toggleOf(item)?.focus();
+    }
+    nav.classList.remove('open');
+    btn.setAttribute('aria-expanded', 'false');
   });
   document.addEventListener('click', (ev) => {
     if (!(ev.target as HTMLElement).closest('[data-menu]')) closeAll();
