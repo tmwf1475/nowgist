@@ -1,0 +1,67 @@
+---
+import { NAV } from '../lib/nav';
+---
+<button id="menu-btn" class="menu-btn" aria-expanded="false" aria-controls="main-nav">選單</button>
+<nav id="main-nav" class="main-nav" aria-label="主選單">
+  <ul class="menu">
+    {NAV.map((item, i) => (
+      <li class="menu-item" data-menu>
+        <a class="top" href={item.href}>{item.label}{item.soon && <span class="soon">即將推出</span>}</a>
+        <button class="menu-toggle" aria-expanded="false" aria-controls={`panel-${i}`} aria-label={`展開${item.label}選單`}>▾</button>
+        <div class="panel" id={`panel-${i}`}>
+          {item.groups.map((g) => (
+            <div class="group">
+              <h3>{g.title}</h3>
+              <ul>
+                {g.links.map((l) => (
+                  <li>
+                    <a
+                      href={l.href}
+                      class:list={{ soon: l.soon }}
+                      {...(l.external ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
+                    >
+                      {l.label}{l.external && <span aria-hidden="true"> ↗</span>}{l.external && <span class="sr-only">（開新分頁）</span>}
+                    </a>
+                    {l.desc && <small>{l.desc}</small>}
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ))}
+        </div>
+      </li>
+    ))}
+  </ul>
+</nav>
+
+<script>
+  const items = [...document.querySelectorAll<HTMLElement>('[data-menu]')];
+  const btn = document.getElementById('menu-btn') as HTMLButtonElement;
+  const nav = document.getElementById('main-nav') as HTMLElement;
+
+  function setOpen(item: HTMLElement | null, open: boolean) {
+    if (!item) return;
+    item.classList.toggle('open', open);
+    item.querySelector('.menu-toggle')?.setAttribute('aria-expanded', String(open));
+  }
+  const closeAll = () => items.forEach((i) => setOpen(i, false));
+
+  for (const item of items) {
+    item.querySelector('.menu-toggle')?.addEventListener('click', () => {
+      const willOpen = !item.classList.contains('open');
+      closeAll();
+      setOpen(item, willOpen);
+    });
+  }
+  btn.addEventListener('click', () => {
+    const open = !nav.classList.contains('open');
+    nav.classList.toggle('open', open);
+    btn.setAttribute('aria-expanded', String(open));
+  });
+  document.addEventListener('keydown', (ev) => {
+    if (ev.key === 'Escape') { closeAll(); nav.classList.remove('open'); btn.setAttribute('aria-expanded', 'false'); }
+  });
+  document.addEventListener('click', (ev) => {
+    if (!(ev.target as HTMLElement).closest('[data-menu]')) closeAll();
+  });
+</script>

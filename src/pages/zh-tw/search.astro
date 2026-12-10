@@ -1,0 +1,41 @@
+---
+import Base from '../../layouts/Base.astro';
+---
+<Base title="搜尋補助 | NowGist" description="搜尋台灣政府補助與福利。" lang="zh-Hant-TW" noindex>
+  <h1>搜尋結果</h1>
+  <noscript><p class="notice">搜尋需要啟用 JavaScript；你輸入的內容不會被送出。你也可以改用<a href="/zh-tw/subsidies/">全部補助列表</a>。</p></noscript>
+  <p id="search-summary" aria-live="polite"></p>
+  <ul id="search-results"></ul>
+  <p id="search-empty" hidden>找不到符合的補助。試試別的關鍵字，或使用<a href="/zh-tw/check/">資格檢查</a>、<a href="/zh-tw/subsidies/">全部補助列表</a>。</p>
+</Base>
+
+<script>
+  import { search, type SearchEntry } from '../../lib/search';
+
+  const q = new URLSearchParams(location.search).get('q')?.trim() ?? '';
+  const summary = document.getElementById('search-summary')!;
+  const list = document.getElementById('search-results')!;
+  const empty = document.getElementById('search-empty')!;
+  const input = document.querySelector<HTMLInputElement>('form[data-search] input');
+  if (input) input.value = q;
+
+  async function run() {
+    if (q === '') { summary.textContent = '請在上方輸入關鍵字。'; return; }
+    const r = await fetch('/zh-tw/search-index.json');
+    const hits = search(r.ok ? ((await r.json()) as SearchEntry[]) : [], q);
+    summary.textContent = `「${q}」共 ${hits.length} 筆`;
+    empty.hidden = hits.length > 0;
+    list.replaceChildren(
+      ...hits.map((h) => {
+        const li = document.createElement('li');
+        const a = document.createElement('a');
+        a.href = `/zh-tw/subsidies/${h.id}/`;
+        a.textContent = h.name;
+        li.appendChild(a);
+        li.appendChild(document.createTextNode(`｜${h.agency}｜${h.summary}`));
+        return li;
+      }),
+    );
+  }
+  void run();
+</script>

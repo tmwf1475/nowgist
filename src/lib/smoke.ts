@@ -44,7 +44,8 @@ export function missingPages(distDir: string, subsidyIds: string[]): string[] {
 export function checkFormIsInert(distDir: string): string[] {
   const file = join(distDir, 'zh-tw/check/index.html');
   if (!existsSync(file)) return ['check page missing: zh-tw/check/index.html'];
-  const html = readFileSync(file, 'utf8');
+  // The header search form (data-search) legitimately has an enabled submit button.
+  const html = readFileSync(file, 'utf8').replace(/<form\b[^>]*\bdata-search\b[^>]*>[\s\S]*?<\/form>/g, '');
   const buttons = [...html.matchAll(/<button\b[^>]*>/g)].map((m) => m[0]).filter((b) => /\btype=["']?submit/.test(b));
   if (buttons.length === 0 || buttons.some((b) => !/\sdisabled(?=[\s=>/])/.test(b))) {
     return ['check page submit button must be disabled in static HTML'];

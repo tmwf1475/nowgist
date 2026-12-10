@@ -1,0 +1,67 @@
+---
+interface Props { id?: string }
+const { id = 'site-search' } = Astro.props;
+---
+<form class="search" role="search" action="/zh-tw/search/" method="get" data-search>
+  <label class="sr-only" for={id}>搜尋補助</label>
+  <input id={id} name="q" type="search" autocomplete="off" placeholder="搜尋補助，例如：生育、租金、長者" role="combobox" aria-expanded="false" aria-controls={`${id}-list`} aria-autocomplete="list" />
+  <button type="submit">搜尋</button>
+  <ul id={`${id}-list`} class="suggest" role="listbox" hidden></ul>
+</form>
+
+<script>
+  import { search, type SearchEntry } from '../lib/search';
+
+  let index: SearchEntry[] | null = null;
+  async function load(): Promise<SearchEntry[]> {
+    if (index) return index;
+    try {
+      const r = await fetch('/zh-tw/search-index.json');
+      index = r.ok ? ((await r.json()) as SearchEntry[]) : [];
+    } catch {
+      index = [];
+    }
+    return index;
+  }
+
+  for (const form of document.querySelectorAll<HTMLFormElement>('form[data-search]')) {
+    const input = form.querySelector('input') as HTMLInputElement;
+    const list = form.querySelector('ul') as HTMLUListElement;
+    let active = -1;
+
+    const close = () => { list.hidden = true; input.setAttribute('aria-expanded', 'false'); active = -1; };
+    const options = () => [...list.querySelectorAll<HTMLAnchorElement>('a')];
+    const mark = () => options().forEach((a, i) => a.setAttribute('aria-selected', String(i === active)));
+
+    async function render() {
+      const q = input.value.trim();
+      if (q === '') return close();
+      const hits = search(await load(), q, 8);
+      list.replaceChildren(
+        ...hits.map((h) => {
+          const li = document.createElement('li');
+          li.setAttribute('role', 'option');
+          const a = document.createElement('a');
+          a.href = `/zh-tw/subsidies/${h.id}/`;
+          a.textContent = h.counties.length > 0 ? `${h.name}（${h.counties.join('、')}）` : h.name;
+          li.appendChild(a);
+          return li;
+        }),
+      );
+      list.hidden = hits.length === 0;
+      input.setAttribute('aria-expanded', String(hits.length > 0));
+      active = -1;
+    }
+
+    input.addEventListener('focus', () => { void load(); });
+    input.addEventListener('input', () => { void render(); });
+    input.addEventListener('keydown', (ev) => {
+      const opts = options();
+      if (ev.key === 'ArrowDown' && opts.length) { ev.preventDefault(); active = (active + 1) % opts.length; mark(); }
+      else if (ev.key === 'ArrowUp' && opts.length) { ev.preventDefault(); active = (active - 1 + opts.length) % opts.length; mark(); }
+      else if (ev.key === 'Enter' && active >= 0) { ev.preventDefault(); opts[active].click(); }
+      else if (ev.key === 'Escape') close();
+    });
+    document.addEventListener('click', (ev) => { if (!form.contains(ev.target as Node)) close(); });
+  }
+</script>

@@ -1,13 +1,17 @@
 ---
+import Nav from '../components/Nav.astro';
+import SearchBox from '../components/SearchBox.astro';
 interface Props {
   title: string;
   description?: string;
   lang?: string;
+  noindex?: boolean;
 }
 const {
   title,
   description = 'NowGist — the gist of what you need to know, now.',
   lang = 'en',
+  noindex = false,
 } = Astro.props;
 const canonical = new URL(Astro.url.pathname, Astro.site);
 ---
@@ -20,15 +24,15 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
     <meta name="description" content={description} />
     <link rel="icon" href="/favicon.svg" />
     <link rel="canonical" href={canonical} />
+    {noindex && <meta name="robots" content="noindex" />}
   </head>
   <body>
     <header class="site-header">
-      <a class="brand" href="/">NowGist</a>
-      <nav>
-        <a href="/zh-tw/">補助 Subsidies (繁中)</a>
-        <a href="/about/">About</a>
-        <a href="/privacy/">Privacy</a>
-      </nav>
+      <div class="header-top">
+        <a class="brand" href="/">NowGist</a>
+        <SearchBox />
+      </div>
+      <Nav />
     </header>
     <main>
       <slot />
@@ -42,9 +46,44 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
 <style is:global>
   body { font-family: system-ui, -apple-system, "Noto Sans TC", sans-serif; line-height: 1.7; margin: 0; color: #1d2733; }
   main { max-width: 46rem; margin: 0 auto; padding: 1.5rem 1rem 3rem; }
-  .site-header { display: flex; flex-wrap: wrap; gap: 1rem; justify-content: space-between; align-items: center; padding: 0.8rem 1rem; background: #1b4965; }
-  .site-header a { color: #fff; text-decoration: none; margin-right: 1rem; }
-  .site-header .brand { font-weight: 700; font-size: 1.2rem; margin-right: 0; }
+  .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  .site-header { background: #1b4965; color: #fff; position: relative; }
+  .site-header a { color: #fff; text-decoration: none; }
+  .header-top { display: flex; flex-wrap: wrap; gap: 1rem; align-items: center; padding: 0.7rem 1rem; max-width: 70rem; margin: 0 auto; }
+  .brand { font-weight: 700; font-size: 1.3rem; }
+  .search { position: relative; flex: 1 1 18rem; display: flex; gap: 0.4rem; }
+  .search input { flex: 1; padding: 0.5rem 0.7rem; border: 0; border-radius: 4px; font: inherit; }
+  .search button { padding: 0.5rem 0.9rem; border: 0; border-radius: 4px; background: #e0a800; color: #1d2733; font: inherit; cursor: pointer; }
+  .suggest { position: absolute; top: 100%; left: 0; right: 4rem; margin: 0.2rem 0 0; padding: 0; list-style: none; background: #fff; color: #1d2733; border: 1px solid #c7d0da; border-radius: 4px; z-index: 30; }
+  .suggest[hidden] { display: none; }
+  .suggest a { display: block; padding: 0.45rem 0.7rem; color: #1d2733; }
+  .suggest a:hover, .suggest a[aria-selected='true'] { background: #e8f0f6; }
+  .main-nav { background: #163a52; }
+  .menu { display: flex; list-style: none; margin: 0 auto; padding: 0; max-width: 70rem; }
+  .menu-item { position: relative; display: flex; align-items: center; }
+  .menu-item > .top { padding: 0.7rem 0.9rem; display: inline-block; }
+  .menu-toggle { background: none; border: 0; color: #fff; cursor: pointer; padding: 0.4rem 0.5rem 0.4rem 0; }
+  .soon { margin-left: 0.4rem; font-size: 0.7rem; background: #55606e; border-radius: 3px; padding: 0 0.3rem; }
+  a.soon { color: #aab4c0; }
+  .panel { position: absolute; top: 100%; left: 0; z-index: 20; display: flex; gap: 2rem; min-width: 16rem; padding: 1rem 1.4rem; background: #fff; color: #1d2733; border: 1px solid #c7d0da; box-shadow: 0 6px 18px rgba(0,0,0,.15); visibility: hidden; opacity: 0; transition: opacity .1s, visibility 0s .15s; }
+  .menu-item:hover > .panel, .menu-item:focus-within > .panel, .menu-item.open > .panel { visibility: visible; opacity: 1; }
+  .panel a { color: #1b4965; }
+  .panel h3 { margin: 0 0 .4rem; font-size: .85rem; color: #55606e; }
+  .panel ul { list-style: none; margin: 0; padding: 0; }
+  .panel li { margin-bottom: .45rem; }
+  .panel small { display: block; color: #55606e; }
+  .menu-btn { display: none; }
+  @media (max-width: 767px) {
+    .menu-btn { display: block; margin: 0 1rem .6rem; padding: .4rem .8rem; }
+    .main-nav { display: none; }
+    .main-nav.open { display: block; }
+    .menu { flex-direction: column; }
+    .menu-item { flex-wrap: wrap; }
+    .menu-item > .top { flex: 1; }
+    .panel { position: static; flex-direction: column; gap: .6rem; width: 100%; display: none; visibility: visible; opacity: 1; box-shadow: none; border: 0; }
+    .menu-item:hover > .panel, .menu-item:focus-within > .panel { display: none; }
+    .menu-item.open > .panel { display: flex; }
+  }
   .site-footer { max-width: 46rem; margin: 0 auto; padding: 1rem; font-size: 0.85rem; color: #55606e; border-top: 1px solid #dde3ea; }
   .notice { background: #fff6e0; border-left: 4px solid #e0a800; padding: 0.6rem 0.9rem; }
   .badge { display: inline-block; background: #b00020; color: #fff; border-radius: 4px; padding: 0 0.5rem; font-size: 0.85rem; }
