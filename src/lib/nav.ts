@@ -29,7 +29,19 @@ const SCENARIO_LINKS: NavLink[] = [
 
 const CITY_LINKS: NavLink[] = MAIN_CITIES.map((c) => ({ label: c, href: `/zh-tw/county/${COUNTY_SLUGS[c]}/` }));
 
-export const NAV: NavItem[] = [
+export const PLAN_LINKS: Record<string, NavLink> = {
+  birth: { label: '我要生小孩', href: '/zh-tw/plan/birth/', desc: '輸入預產期或出生日，產出時間軸與截止日' },
+};
+
+export function buildNav(planIds: readonly string[]): NavItem[] {
+  const planLinks = planIds.flatMap((id) => (PLAN_LINKS[id] ? [PLAN_LINKS[id]] : []));
+  return NAV_BASE.map((item) => ({
+    ...item,
+    groups: item.groups.flatMap((g) => (g.title === '情境規劃' ? (planLinks.length ? [{ ...g, links: planLinks }] : []) : [g])),
+  }));
+}
+
+const NAV_BASE: NavItem[] = [
   {
     label: '補助查詢', href: '/zh-tw/subsidies/',
     groups: [
@@ -39,7 +51,7 @@ export const NAV: NavItem[] = [
       },
       {
         title: '情境規劃',
-        links: [{ label: '我要生小孩', href: '/zh-tw/plan/birth/', desc: '輸入預產期或出生日，產出時間軸與截止日' }],
+        links: [],
       },
       {
         title: '依分類',
@@ -73,3 +85,6 @@ export const NAV: NavItem[] = [
     }],
   },
 ];
+
+// Full nav as shipped when every known plan exists (used by tests).
+export const NAV: NavItem[] = buildNav(Object.keys(PLAN_LINKS));
