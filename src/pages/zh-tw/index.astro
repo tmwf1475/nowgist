@@ -25,16 +25,18 @@ const recent = recentlyVerified(all, 6);
 
   {all.length === 0 && <p>資料整理中，敬請期待。</p>}
 
-  {closing.length > 0 && (
-    <section id="closing">
-      <h2>即將截止（30 天內）</h2>
+  <section id="closing">
+    <h2>即將截止（30 天內）</h2>
+    {closing.length > 0 ? (
       <ul class="cards">
         {closing.map((s) => (
           <li><a href={`/zh-tw/subsidies/${s.id}/`}>{s.name}</a><small>截止 {s.deadline}</small></li>
         ))}
       </ul>
-    </section>
-  )}
+    ) : (
+      <p>30 天內沒有即將截止的補助。</p>
+    )}
+  </section>
 
   <section>
     <h2>你的情況是？</h2>
@@ -69,8 +71,9 @@ const recent = recentlyVerified(all, 6);
 
 <style>
   .hero { padding: 1rem 0 0.5rem; }
-  .hero :global(.search) { max-width: 36rem; }
-  .hero :global(.search input) { border: 1px solid #c7d0da; }
+  .hero :global(.search) { max-width: 40rem; }
+  .hero :global(.search input) { border: 1px solid #c7d0da; font-size: 1.1rem; padding: .8rem 1rem; }
+  .hero :global(.search button) { font-size: 1.1rem; padding: .8rem 1.2rem; }
   .cta { display: inline-block; margin-top: .8rem; padding: .6rem 1rem; background: #1b4965; color: #fff; border-radius: 4px; text-decoration: none; }
   .cards { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(12rem, 1fr)); gap: .6rem; }
   .cards li { border: 1px solid #dde3ea; border-radius: 6px; padding: .6rem .8rem; }
