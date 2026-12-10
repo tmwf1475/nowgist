@@ -55,7 +55,13 @@ import { NAV } from '../lib/nav';
 
   for (const item of items) {
     item.addEventListener('mouseenter', () => { item.classList.remove('closed'); sync(item); });
-    item.addEventListener('focusin', () => { item.classList.remove('closed'); sync(item); });
+    item.addEventListener('focusin', (ev) => {
+      // Focus moving within the same item (e.g. Escape returning focus to the toggle) must not reopen it.
+      const from = ev.relatedTarget as Node | null;
+      if (!(from && item.contains(from))) item.classList.remove('closed');
+      for (const other of items) if (other !== item) other.classList.remove('closed');
+      sync(item);
+    });
     item.addEventListener('mouseleave', () => { item.classList.remove('closed'); sync(item); });
     item.addEventListener('focusout', () => setTimeout(() => sync(item), 0));
     toggleOf(item)?.addEventListener('click', () => {
