@@ -1,0 +1,40 @@
+{
+  "id": "tainan-midlow-elder-hospital-caregiver-subsidy",
+  "name": "臺南市中低收入老人重病住院看護費用補助",
+  "agency": "臺南市政府社會局（由各區公所受理）",
+  "category": "senior",
+  "sourceUrl": "https://law01.tainan.gov.tw/glrsnewsout/LawContent.aspx?id=FL060682",
+  "summary": "因重傷病住院治療而聘僱看護的臺南市中低收入老人，符合中低收入老人生活津貼資格、且未請領特別照顧津貼者，可補助看護費用。",
+  "amount": "核實補助，每人每 24 小時最高 850 元；每年度最高 9 萬元",
+  "deadline": null,
+  "howToApply": "於就醫後或出院日起三個月內，備申請書、中低收入老人生活津貼證明、診斷證明書正本、看護費用收據正本、看護員資格證明與存摺封面影本，向戶籍所在地區公所申請。",
+  "eligibility": {
+    "counties": [
+      "臺南市"
+    ],
+    "incomeBands": [
+      "midlow"
+    ],
+    "manualChecks": [
+      "須符合中低收入老人生活津貼發給辦法第二條規定",
+      "已請領中低收入老人特別照顧津貼者不補助",
+      "聘僱的看護須具照顧服務員資格，且不得為申請人三親等以內親屬"
+    ]
+  },
+  "lastVerified": "2026-12-10",
+  "status": "active",
+  "evidence": [
+    {
+      "field": "counties",
+      "quote": "協助因重傷病住院治療之本市中低收入老人獲得妥適之照護"
+    },
+    {
+      "field": "incomeBands",
+      "quote": "符合中低收入老人生活津貼發給辦法第二條規定"
+    },
+    {
+      "field": "amount",
+      "quote": "每人每二十四小時最高補助新臺幣八百五十元；每年度最高補助新臺幣九萬元"
+    }
+  ]
+}
