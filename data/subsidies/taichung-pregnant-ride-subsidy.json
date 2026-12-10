@@ -1,0 +1,33 @@
+{
+  "id": "taichung-pregnant-ride-subsidy",
+  "name": "臺中市孕婦乘車補助",
+  "agency": "臺中市政府社會局",
+  "category": "family",
+  "sourceUrl": "https://law.taichung.gov.tw/LawContent.aspx?id=GL004569",
+  "summary": "設籍臺中市的孕婦（或配偶設籍臺中市的非本國籍孕婦），領有孕婦健康手冊者，每次懷孕可申請一次電子乘車金，用於產檢、產後回診等搭乘合作計程車。",
+  "amount": "每次懷孕補助電子乘車金 1 萬點（1 點折算 1 元），補助 40 趟次，單趟上限 250 點",
+  "deadline": null,
+  "howToApply": "於預產期前線上申請，備身分證、孕婦健康手冊、最近一次產檢收據或診斷證明書；乘車金透過台中通 APP 派發，使用效期至預產期後六個月止。",
+  "eligibility": {
+    "counties": [
+      "臺中市"
+    ],
+    "manualChecks": [
+      "須領有孕婦健康手冊且經醫療院所檢查出妊娠中",
+      "設籍臺中市的孕婦，或配偶設籍臺中市的非本國籍孕婦，每次懷孕限申請一次",
+      "乘車範圍限臺中市、苗栗縣、彰化縣及南投縣內的合作計程車"
+    ]
+  },
+  "lastVerified": "2026-12-10",
+  "status": "active",
+  "evidence": [
+    {
+      "field": "counties",
+      "quote": "設籍本市之孕婦"
+    },
+    {
+      "field": "amount",
+      "quote": "每次懷孕補助電子乘車金一萬點，每一點折算新臺幣一元，補助四十趟次，單趟補助上限為二百五十點"
+    }
+  ]
+}

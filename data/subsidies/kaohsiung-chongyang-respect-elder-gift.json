@@ -1,0 +1,46 @@
+{
+  "id": "kaohsiung-chongyang-respect-elder-gift",
+  "name": "高雄市重陽節敬老禮金",
+  "agency": "高雄市政府社會局（由各區公所發放）",
+  "category": "senior",
+  "sourceUrl": "https://outlaw.kcg.gov.tw/LawContent.aspx?id=GL000381",
+  "summary": "發給當年 12 月 31 日以前年滿 65 歲（原住民年滿 55 歲）、當年 6 月 30 日前已設籍高雄市且至重陽節 30 日前仍在籍的市民，每年重陽節前發給敬老禮金。",
+  "amount": "未滿 90 歲每人 1,500 元；90 歲以上未滿 100 歲每人 5,000 元；100 歲以上每人 1 萬元",
+  "deadline": null,
+  "howToApply": "未滿 100 歲由區公所轉帳或由里幹事送達；未於重陽節前領取者，可於當年 12 月 31 日以前向戶籍所在地區公所申請補發。",
+  "eligibility": {
+    "minAge": 65,
+    "counties": [
+      "高雄市"
+    ],
+    "manualChecks": [
+      "原住民年滿 55 歲即可",
+      "須於當年 6 月 30 日前已設籍高雄市，至重陽節 30 日前仍持續在籍",
+      "年齡與原住民身分以戶籍資料為準"
+    ]
+  },
+  "lastVerified": "2026-12-10",
+  "status": "active",
+  "evidence": [
+    {
+      "field": "minAge",
+      "quote": "年滿六十五歲或原住民年滿五十五歲"
+    },
+    {
+      "field": "counties",
+      "quote": "當年六月三十日前已設籍本市"
+    },
+    {
+      "field": "amount",
+      "quote": "未滿九十歲者，每人新臺幣一千五百元"
+    },
+    {
+      "field": "amount",
+      "quote": "九十歲以上未滿一百歲者，每人新臺幣五千元"
+    },
+    {
+      "field": "amount",
+      "quote": "一百歲以上者，每人新臺幣一萬元"
+    }
+  ]
+}
