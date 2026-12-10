@@ -1,5 +1,8 @@
 ---
-import { NAV } from '../lib/nav';
+import { buildNav } from '../lib/nav';
+import { loadPlans } from '../lib/plans';
+
+const NAV = buildNav(loadPlans().map((p) => p.id));
 ---
 <button id="menu-btn" class="menu-btn" aria-expanded="false" aria-controls="main-nav">選單</button>
 <nav id="main-nav" class="main-nav" aria-label="主選單">
