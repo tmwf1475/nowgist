@@ -1,0 +1,47 @@
+{
+  "id": "newtaipei-disadvantaged-preschool-allowance",
+  "name": "新北市弱勢幼兒教育津貼",
+  "agency": "新北市政府教育局",
+  "category": "education",
+  "sourceUrl": "https://web.law.ntpc.gov.tw/Scripts/FLAWDAT01.aspx?lncode=1C0050181",
+  "summary": "設籍新北市、就讀新北市立案私立幼兒園（不含準公共與非營利幼兒園）、當年度 9 月 1 日為二歲以上未滿五歲的低收入戶、中低收入戶等弱勢幼兒，每學期可領教育津貼。",
+  "amount": "每學期補助 9,000 元；每學期實際繳費未達 9,000 元者，依實際繳費金額補助",
+  "deadline": null,
+  "howToApply": "由幼兒園先登載幼生資料並在校務行政系統確認後線上申請，再檢附家長申請書、繳費收據正本、領款收據與申請清冊，依教育局期程送件。",
+  "eligibility": {
+    "counties": [
+      "新北市"
+    ],
+    "incomeBands": [
+      "low",
+      "midlow"
+    ],
+    "requiresChildren": true,
+    "manualChecks": [
+      "幼兒須就讀新北市立案私立幼兒園（不含準公共及非營利幼兒園），年齡以當年度 9 月 1 日計算為二歲以上未滿五歲",
+      "資格含低收入戶、中低收入戶、領有新北市弱勢兒童及少年生活扶助、特殊境遇家庭扶助或安置寄養家庭的幼兒",
+      "已領其他性質相同補助者不重複補助，部分情形補助差額",
+      "中途離園者須繳回"
+    ]
+  },
+  "lastVerified": "2026-12-10",
+  "status": "active",
+  "evidence": [
+    {
+      "field": "counties",
+      "quote": "設籍新北市（以下簡稱本市）就讀本市立案之私立幼兒園"
+    },
+    {
+      "field": "incomeBands",
+      "quote": "本府列冊有案之低收入戶或中低收入戶幼兒"
+    },
+    {
+      "field": "requiresChildren",
+      "quote": "其年齡於當年度九月一日為二歲以上未滿五歲"
+    },
+    {
+      "field": "amount",
+      "quote": "就讀本市私立幼兒園幼兒每學期補助新臺幣（以下同）九千元"
+    }
+  ]
+}

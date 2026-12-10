@@ -1,0 +1,50 @@
+{
+  "id": "newtaipei-disability-rent-subsidy",
+  "name": "新北市身心障礙者房屋租金補貼",
+  "agency": "新北市政府社會局（由各區公所受理）",
+  "category": "housing",
+  "sourceUrl": "https://web.law.ntpc.gov.tw/Scripts/FLAWDAT01.aspx?lncode=1C0060061",
+  "summary": "設籍並實際居住新北市、領有身心障礙手冊或證明、租賃新北市合法非社會住宅並實際居住者，可申請房屋租金補貼，每年須複查。",
+  "amount": "每月每坪最高 330 元且不超過租金總額 50%；單身最高每月 2,400 元、二人家庭 3,200 元、三人以上家庭 4,400 元，低於上限者核實補貼",
+  "deadline": null,
+  "howToApply": "備申請表、租賃契約書影本、郵局存簿封面影本等文件，向戶籍所在地區公所提出；區公所三十日內初審，補貼期限依租約最長一年。",
+  "eligibility": {
+    "counties": [
+      "新北市"
+    ],
+    "requiresRenting": true,
+    "manualChecks": [
+      "須領有身心障礙手冊或證明",
+      "租賃房屋須在新北市、具合法房屋證明、非社會住宅並實際居住",
+      "租屋保證金與公共管理費不予補貼"
+    ]
+  },
+  "lastVerified": "2026-12-10",
+  "status": "active",
+  "evidence": [
+    {
+      "field": "counties",
+      "quote": "設籍並實際居住新北市（以下簡稱本市），並領有身心障礙手冊或證明者"
+    },
+    {
+      "field": "requiresRenting",
+      "quote": "租賃房屋座落於新北市且具有合法房屋證明"
+    },
+    {
+      "field": "amount",
+      "quote": "房屋租金補貼按月每坪最高新臺幣（以下同）三百三十元，並以租金總額百分之五十為上限"
+    },
+    {
+      "field": "amount",
+      "quote": "單身租屋者按月最高補貼二千四百元"
+    },
+    {
+      "field": "amount",
+      "quote": "二人家庭按月最高補貼三千二百元"
+    },
+    {
+      "field": "amount",
+      "quote": "三人以上家庭按月最高補貼四千四百元"
+    }
+  ]
+}
