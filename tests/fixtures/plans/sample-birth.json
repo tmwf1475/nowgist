@@ -1,0 +1,63 @@
+{
+  "id": "sample-birth",
+  "name": "範例生育規劃（測試用）",
+  "anchors": ["dueDate", "birthDate"],
+  "phases": [
+    { "id": "pregnancy", "label": "懷孕期" },
+    { "id": "first-60-days", "label": "出生後前 60 天" },
+    { "id": "first-year", "label": "出生後第一年" }
+  ],
+  "partnerNote": { "mother": "測試用：給爸爸看的媽媽方面提示。", "father": "測試用：給媽媽看的爸爸方面提示。" },
+  "notCovered": ["測試用：未涵蓋項目甲", "測試用：未涵蓋項目乙"],
+  "steps": [
+    {
+      "id": "prepare-leave",
+      "title": "提出請假申請（測試）",
+      "summary": "測試用：預產期前提出請假申請的範例步驟。",
+      "phase": "pregnancy",
+      "appliesTo": { "roles": ["mother"] },
+      "timing": { "kind": "dated", "anchor": "dueDate", "offset": { "amount": 30, "unit": "days", "direction": "before" }, "bound": "deadline" },
+      "evidence": { "quote": "測試用引文：預產期前三十日", "sourceUrl": "https://example.com/leave" },
+      "lastVerified": "2026-12-01"
+    },
+    {
+      "id": "register-birth",
+      "title": "辦理出生登記（測試）",
+      "summary": "測試用：向戶政事務所辦理新生兒出生登記的範例步驟。",
+      "phase": "first-60-days",
+      "timing": { "kind": "dated", "anchor": "birthDate", "offset": { "amount": 60, "unit": "days", "direction": "after" }, "bound": "deadline" },
+      "evidence": { "quote": "測試用引文：出生後六十日內", "sourceUrl": "https://example.com/birth" },
+      "lastVerified": "2026-12-01"
+    },
+    {
+      "id": "father-leave",
+      "title": "陪產假（測試）",
+      "summary": "測試用：男性被保險人出生當日起可請的範例假別。",
+      "phase": "first-60-days",
+      "appliesTo": { "roles": ["father"] },
+      "timing": { "kind": "dated", "anchor": "birthDate", "offset": { "amount": 0, "unit": "days", "direction": "after" }, "bound": "opens" },
+      "evidence": { "quote": "測試用引文：分娩事實發生之日起", "sourceUrl": "https://example.com/father" },
+      "lastVerified": "2026-12-01"
+    },
+    {
+      "id": "maternity-grant",
+      "title": "生育給付（測試）",
+      "summary": "測試用：勞保被保險人申請生育給付的範例步驟。",
+      "phase": "first-year",
+      "subsidyId": "sample-rent",
+      "appliesTo": { "insurance": ["labor"] },
+      "timing": { "kind": "dated", "anchor": "birthDate", "offset": { "amount": 6, "unit": "months", "direction": "after" }, "bound": "deadline" },
+      "evidence": { "quote": "測試用引文：出生之日起六個月內", "sourceUrl": "https://example.com/grant" },
+      "lastVerified": "2026-12-01"
+    },
+    {
+      "id": "county-grant",
+      "title": "地方生育津貼（測試）",
+      "summary": "測試用：臺北市設籍者的範例地方津貼，沒有明確期限。",
+      "phase": "first-year",
+      "appliesTo": { "counties": ["臺北市"] },
+      "timing": { "kind": "none" },
+      "lastVerified": "2026-12-01"
+    }
+  ]
+}

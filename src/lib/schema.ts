@@ -19,7 +19,7 @@ export type IncomeBand = (typeof INCOME_BANDS)[number];
 export type Category = (typeof CATEGORIES)[number];
 export type EvidenceField = (typeof EVIDENCE_FIELDS)[number];
 
-const isoDate = z
+export const isoDate = z
   .string()
   .regex(/^\d{4}-\d{2}-\d{2}$/, 'must be YYYY-MM-DD')
   .refine((s) => {

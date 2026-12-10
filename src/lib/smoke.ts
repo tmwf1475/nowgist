@@ -88,3 +88,21 @@ export function unexpectedNoindex(distDir: string, files: string[]): string[] {
   }
   return bad;
 }
+
+export function planFormsAreInert(distDir: string, planIds: string[]): string[] {
+  const problems: string[] = [];
+  for (const id of planIds) {
+    const rel = `zh-tw/plan/${id}/index.html`;
+    const file = join(distDir, rel);
+    if (!existsSync(file)) {
+      problems.push(`plan page missing: ${rel}`);
+      continue;
+    }
+    const html = readFileSync(file, 'utf8').replace(/<form\b[^>]*\bdata-search\b[^>]*>[\s\S]*?<\/form>/g, '');
+    const buttons = [...html.matchAll(/<button\b[^>]*>/g)].map((m) => m[0]).filter((b) => /\btype=["']?submit/.test(b));
+    if (buttons.length === 0 || buttons.some((b) => !/\sdisabled(?=[\s=>/])/.test(b))) {
+      problems.push(`plan page ${rel}: submit button must be disabled in static HTML`);
+    }
+  }
+  return problems;
+}

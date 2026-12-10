@@ -1,14 +1,24 @@
+import { subsidyIdsIn, validatePlansDir } from '../src/lib/plans';
 import { validateDir } from '../src/lib/validate';
 
 const dir = process.env.DATA_DIR ?? 'data/subsidies';
-const failures = validateDir(dir);
+const plansDir = process.env.PLANS_DIR ?? 'data/plans';
 
-if (failures.length === 0) {
-  console.log(`✓ ${dir}: all data files valid`);
-} else {
+const groups = [
+  { label: dir, failures: validateDir(dir) },
+  { label: plansDir, failures: validatePlansDir(plansDir, subsidyIdsIn(dir)) },
+];
+
+let bad = false;
+for (const { label, failures } of groups) {
+  if (failures.length === 0) {
+    console.log(`✓ ${label}: all data files valid`);
+    continue;
+  }
+  bad = true;
   for (const f of failures) {
-    console.error(`✗ ${dir}/${f.file}`);
+    console.error(`✗ ${label}/${f.file}`);
     for (const e of f.errors) console.error(`    ${e}`);
   }
-  process.exit(1);
 }
+if (bad) process.exit(1);

@@ -1,4 +1,5 @@
 import type { Category, IncomeBand, Status } from './schema';
+import type { Insurance, Role } from './plan-schema';
 
 export const CATEGORY_LABELS: Record<Category, string> = {
   housing: '住宅與租屋',
@@ -21,4 +22,17 @@ export const INCOME_LABELS: Record<IncomeBand, string> = {
   low: '低收入戶',
   midlow: '中低收入戶',
   general: '一般戶',
+};
+
+export const ROLE_LABELS: Record<Role, string> = {
+  mother: '媽媽',
+  father: '爸爸',
+};
+
+export const INSURANCE_LABELS: Record<Insurance, string> = {
+  labor: '勞保',
+  civil: '公保',
+  military: '軍保',
+  farmer: '農保',
+  other: '其他或無投保',
 };

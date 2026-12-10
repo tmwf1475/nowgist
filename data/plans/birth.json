@@ -1,0 +1,878 @@
+{
+  "id": "birth",
+  "name": "我要生小孩：時間軸規劃",
+  "anchors": [
+    "dueDate",
+    "birthDate"
+  ],
+  "phases": [
+    {
+      "id": "pregnancy",
+      "label": "懷孕期"
+    },
+    {
+      "id": "first-60-days",
+      "label": "出生後前 60 天"
+    },
+    {
+      "id": "first-year",
+      "label": "出生後第一年"
+    },
+    {
+      "id": "early-childhood",
+      "label": "幼兒階段"
+    }
+  ],
+  "partnerNote": {
+    "father": "配偶（爸爸）可能可請陪產檢及陪產假與育兒留職停薪，詳見「產假、產檢假與陪產檢及陪產假」與留職停薪津貼的說明，實際資格請爸爸本人查看。",
+    "mother": "配偶（媽媽）可能可請產假並領生育給付，詳見各項說明，實際資格請媽媽本人查看。"
+  },
+  "notCovered": [
+    "收養、死產、流產與出生登記以外的特殊登記情形",
+    "未設籍或外籍父母的個案",
+    "六都以外縣市的地方生育補助（尚未收錄）",
+    "自費疫苗（如輪狀病毒）與每年 10 月起接種的流感疫苗",
+    "無補助的髖關節與大便卡篩檢，以及兒童牙齒塗氟補助（尚未收錄）"
+  ],
+  "steps": [
+    {
+      "id": "prenatal-checkups",
+      "title": "公費產檢與超音波",
+      "summary": "國民健康署提供孕婦 14 次公費產檢與 3 次公費超音波檢查；免申請，每次就診攜帶孕媽咪健康手冊及健保卡即可。",
+      "phase": "pregnancy",
+      "subsidyId": "public-prenatal-checkups",
+      "timing": {
+        "kind": "none"
+      },
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "leave-for-childbirth",
+      "title": "產假、產檢假與陪產檢及陪產假",
+      "summary": "受僱者分娩前後可請產假，妊娠期間有產檢假，配偶陪伴產檢或分娩前後可請陪產檢及陪產假。性別平等工作法於 115 年 11 月 13 日修正，修正條文的施行日期由行政院另定，實際天數與適用時間請洽雇主或勞動部。",
+      "phase": "pregnancy",
+      "timing": {
+        "kind": "none"
+      },
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "register-birth",
+      "title": "辦理新生兒出生登記",
+      "summary": "向戶政事務所辦理出生登記，法定至遲在出生後 60 日內；逾期戶政事務所仍會受理，並以書面催告。後面多項補助都要先完成出生登記。",
+      "phase": "first-60-days",
+      "timing": {
+        "kind": "dated",
+        "anchor": "birthDate",
+        "offset": {
+          "amount": 60,
+          "unit": "days",
+          "direction": "after"
+        },
+        "bound": "deadline"
+      },
+      "evidence": {
+        "quote": "戶籍登記之申請，應於事件發生或確定後三十日內為之。但出生登記至遲應於六十日內為之。前項戶籍登記之申請逾期者，戶政事務所仍應受理。",
+        "sourceUrl": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0030006"
+      },
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "newborn-health-insurance",
+      "title": "新生兒全民健保",
+      "summary": "辦理出生登記時表明寶寶依附的投保對象並申請健保卡，健保署收到通報後會主動為寶寶加保並寄發健保卡；出生 60 日內尚未加保者，可依附母親或父親就醫（國民健康署兒童健康手冊）。",
+      "phase": "first-60-days",
+      "timing": {
+        "kind": "none"
+      },
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "apply-taipei-birth-subsidy",
+      "title": "申請臺北市生育補助",
+      "summary": "出生日次日起 60 日內申請，有正當理由並經戶政事務所核准可延長為一年；初設戶籍登記者另為一年內。",
+      "phase": "first-60-days",
+      "subsidyId": "taipei-birth-subsidy",
+      "appliesTo": {
+        "counties": [
+          "臺北市"
+        ]
+      },
+      "timing": {
+        "kind": "dated",
+        "anchor": "birthDate",
+        "offset": {
+          "amount": 60,
+          "unit": "days",
+          "direction": "after"
+        },
+        "bound": "deadline"
+      },
+      "evidence": {
+        "quote": "完成新生兒出生登記者，應於新生兒出生日之次日起六十日內提出申請。但有正當理由，並經戶政事務所核准者，得延長為一年。",
+        "sourceUrl": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL081869"
+      },
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "apply-newtaipei-birth-subsidy",
+      "title": "申請新北市生育獎勵金",
+      "summary": "出生次日起一年內至戶政事務所申請，逾期不受理，且須先在 60 日內辦妥出生登記。",
+      "phase": "first-year",
+      "subsidyId": "newtaipei-birth-subsidy",
+      "appliesTo": {
+        "counties": [
+          "新北市"
+        ]
+      },
+      "timing": {
+        "kind": "dated",
+        "anchor": "birthDate",
+        "offset": {
+          "amount": 12,
+          "unit": "months",
+          "direction": "after"
+        },
+        "bound": "deadline"
+      },
+      "evidence": {
+        "quote": "申請人應於新生兒出生之次日起六十日內辦妥出生登記，並於出生之次日起一年內，備妥國民身分證、印章及存摺影本，至各戶所申辦，逾期不受理。",
+        "sourceUrl": "https://web.law.ntpc.gov.tw/Scripts/FLAWDAT01.aspx?lncode=1C0020004"
+      },
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "apply-taoyuan-birth-subsidy",
+      "title": "申請桃園市生育津貼",
+      "summary": "符合出生前設籍條件者，出生次日起六個月內向戶政事務所申請；採「出生後連續設籍滿一年」方式者，申請期限另計，請洽戶政事務所。",
+      "phase": "first-year",
+      "subsidyId": "taoyuan-birth-subsidy",
+      "appliesTo": {
+        "counties": [
+          "桃園市"
+        ]
+      },
+      "timing": {
+        "kind": "dated",
+        "anchor": "birthDate",
+        "offset": {
+          "amount": 6,
+          "unit": "months",
+          "direction": "after"
+        },
+        "bound": "deadline"
+      },
+      "evidence": {
+        "quote": "應於新生兒出生之次日起六個月內，檢附申請表及相關證明文件",
+        "sourceUrl": "https://law.tycg.gov.tw/LawContent.aspx?id=GL001382"
+      },
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "apply-taichung-birth-subsidy",
+      "title": "申請臺中市生育津貼",
+      "summary": "出生次日起六個月內至戶政事務所申請，逾期視為放棄權利。",
+      "phase": "first-year",
+      "subsidyId": "taichung-birth-subsidy",
+      "appliesTo": {
+        "counties": [
+          "臺中市"
+        ]
+      },
+      "timing": {
+        "kind": "dated",
+        "anchor": "birthDate",
+        "offset": {
+          "amount": 6,
+          "unit": "months",
+          "direction": "after"
+        },
+        "bound": "deadline"
+      },
+      "evidence": {
+        "quote": "申請人應於新生兒出生之次日起六個月內，持申請人之國民身分證、印章至本市各區戶政事務所提出申請，逾期視為放棄權利。",
+        "sourceUrl": "https://law.taichung.gov.tw/LawContent.aspx?id=GL004113"
+      },
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "apply-tainan-birth-subsidy",
+      "title": "申請臺南市生育獎勵金",
+      "summary": "出生後 180 日內向戶政所申請，有正當理由經核准者不在此限。",
+      "phase": "first-year",
+      "subsidyId": "tainan-birth-subsidy",
+      "appliesTo": {
+        "counties": [
+          "臺南市"
+        ]
+      },
+      "timing": {
+        "kind": "dated",
+        "anchor": "birthDate",
+        "offset": {
+          "amount": 180,
+          "unit": "days",
+          "direction": "after"
+        },
+        "bound": "deadline"
+      },
+      "evidence": {
+        "quote": "申請人應於新生兒出生後一百八十日內，持國民身分證及印章，向申辦新生兒出生或初設戶籍登記之戶政所提出生育獎勵金之申請。但有正當理由經戶政所核准者，不在此限。",
+        "sourceUrl": "https://law01.tainan.gov.tw/glrsnewsout/LawContent.aspx?id=FL059800"
+      },
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "apply-kaohsiung-birth-subsidy",
+      "title": "申請高雄市生育津貼",
+      "summary": "出生之日起一年內向主管機關或受委託的戶政事務所申請，逾期不受理；收養等特殊情形的期限不同，請洽主管機關。",
+      "phase": "first-year",
+      "subsidyId": "kaohsiung-birth-subsidy",
+      "appliesTo": {
+        "counties": [
+          "高雄市"
+        ]
+      },
+      "timing": {
+        "kind": "dated",
+        "anchor": "birthDate",
+        "offset": {
+          "amount": 12,
+          "unit": "months",
+          "direction": "after"
+        },
+        "bound": "deadline"
+      },
+      "evidence": {
+        "quote": "申請生育津貼者，應於新生兒出生之日起一年內，繕具申請書及檢附申請人之身分證明文件、印章及郵政儲金簿或金融機構存摺封面影本，向主管機關提出申請，逾期不予受理。",
+        "sourceUrl": "https://outlaw.kcg.gov.tw/LawContent.aspx?id=GL000578"
+      },
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "claim-labor-maternity",
+      "title": "勞保生育給付與生育補助",
+      "summary": "女性勞保被保險人加保滿一定日數後分娩或早產，可領生育給付，政府加計生育補助合併發給至 10 萬元；請求權時效依勞工保險條例第 30 條為五年，自得請領之日起算。",
+      "phase": "first-year",
+      "subsidyId": "labor-insurance-maternity-benefit",
+      "appliesTo": {
+        "roles": [
+          "mother"
+        ],
+        "insurance": [
+          "labor"
+        ]
+      },
+      "timing": {
+        "kind": "none"
+      },
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "claim-birth-grant",
+      "title": "國民年金或未參加社會保險者的生育補助",
+      "summary": "115 年 1 月 1 日以後生產或早產的母親，若為國民年金被保險人或未參加相關社會保險，每胎可領 10 萬元生育補助；可在辦理出生登記時於戶政事務所一併申請。",
+      "phase": "first-year",
+      "subsidyId": "birth-grant",
+      "appliesTo": {
+        "roles": [
+          "mother"
+        ],
+        "insurance": [
+          "other"
+        ]
+      },
+      "timing": {
+        "kind": "none"
+      },
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "claim-civil-servant-maternity",
+      "title": "公教人員保險生育給付",
+      "summary": "公教人員保險被保險人本人在保險有效期間分娩或早產可領生育給付；同時符合其他社會保險生育給付條件者，僅得擇一請領。",
+      "phase": "first-year",
+      "subsidyId": "civil-servant-insurance-family-and-parental-benefits",
+      "appliesTo": {
+        "roles": [
+          "mother"
+        ],
+        "insurance": [
+          "civil"
+        ]
+      },
+      "timing": {
+        "kind": "none"
+      },
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "claim-farmer-maternity",
+      "title": "農民健康保險生育給付",
+      "summary": "農民健康保險被保險人分娩或早產，按事故發生當月投保金額一次給與三個月；同時符合其他社會保險生育給付條件時僅得擇一請領。",
+      "phase": "first-year",
+      "subsidyId": "farmer-health-insurance",
+      "appliesTo": {
+        "roles": [
+          "mother"
+        ],
+        "insurance": [
+          "farmer"
+        ]
+      },
+      "timing": {
+        "kind": "none"
+      },
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "parental-leave-allowance-step",
+      "title": "育兒（育嬰）留職停薪津貼",
+      "summary": "就業保險被保險人須先向投保單位辦妥留職停薪手續，再向勞保局申請津貼，請求權時效為 2 年。就業保險法已於 115 年 11 月 13 日三讀修正，給付月數與適用條件的施行日期請以勞動部公告為準。",
+      "phase": "first-year",
+      "subsidyId": "parental-leave-allowance",
+      "appliesTo": {
+        "insurance": [
+          "labor"
+        ]
+      },
+      "timing": {
+        "kind": "none"
+      },
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "childcare-allowance",
+      "title": "育兒津貼（未滿 2 歲）",
+      "summary": "未滿 2 歲、已完成出生登記的幼兒，不限家庭所得，每月可領育兒津貼；不能同時領托育補助或公費安置。",
+      "phase": "first-year",
+      "subsidyId": "childcare-allowance-under-2",
+      "timing": {
+        "kind": "none"
+      },
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "childcare-subsidy",
+      "title": "托育補助（未滿 2 歲）",
+      "summary": "送托公共化或準公共托育服務的未滿 2 歲幼兒可領托育費用補助；與育兒津貼擇一，不能同時領取。",
+      "phase": "first-year",
+      "subsidyId": "childcare-subsidy-under-2",
+      "timing": {
+        "kind": "none"
+      },
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "child-future-education-account-step",
+      "title": "兒童少年未來教育與發展帳戶",
+      "summary": "105 年 1 月 1 日以後出生的低收入戶或中低收入戶兒童，可開立未來教育與發展帳戶；縣市政府知悉符合條件後一個月內會通知申請。",
+      "phase": "early-childhood",
+      "subsidyId": "child-future-education-account",
+      "appliesTo": {
+        "incomeBands": [
+          "low",
+          "midlow"
+        ]
+      },
+      "timing": {
+        "kind": "none"
+      },
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "preschool-5y-allowance",
+      "title": "5 歲至入國小前幼兒就學補助",
+      "summary": "5 歲至入國民小學前的我國籍幼兒，不論是否就學，依出生次序每月領取補助；申請及撥付方式與育兒津貼相同。",
+      "phase": "early-childhood",
+      "subsidyId": "preschool-5y-subsidy",
+      "timing": {
+        "kind": "none"
+      },
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "newborn-metabolic-screening",
+      "title": "新生兒先天性代謝異常疾病篩檢",
+      "summary": "兒童健康手冊的補助時程為出生一個月內，建議出生滿 48 小時且哺乳滿 24 小時後採腳跟血；早產兒、禁食或輸血等特殊個案採檢時間不同，請依院所指示。",
+      "phase": "first-60-days",
+      "timing": {
+        "kind": "dated",
+        "anchor": "birthDate",
+        "offset": {
+          "amount": 1,
+          "unit": "months",
+          "direction": "after"
+        },
+        "bound": "deadline"
+      },
+      "evidence": {
+        "quote": "一般個案出生一個月內／出生滿48小時，且哺乳滿24小時",
+        "sourceUrl": "https://www.cdc.gov.tw/File/Get/Gzoe9N95YYOEslEnuKCQEA"
+      },
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "newborn-hearing-screening",
+      "title": "新生兒聽力篩檢",
+      "summary": "兒童健康手冊的補助時程為出生 3 個月內，建議時間為出生 72 小時。",
+      "phase": "first-year",
+      "timing": {
+        "kind": "dated",
+        "anchor": "birthDate",
+        "offset": {
+          "amount": 3,
+          "unit": "months",
+          "direction": "after"
+        },
+        "bound": "deadline"
+      },
+      "evidence": {
+        "quote": "新生兒聽力篩檢出生3個月內／出生72小時",
+        "sourceUrl": "https://www.cdc.gov.tw/File/Get/Gzoe9N95YYOEslEnuKCQEA"
+      },
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "vaccine-hepb-birth",
+      "title": "B 型肝炎免疫球蛋白與疫苗第一劑",
+      "summary": "手冊時程表列出出生 24 小時內儘速接種；母親為 B 型肝炎 s 抗原陽性者，寶寶滿 12 個月時另需檢測。實際接種安排請依醫師與院所指示。",
+      "phase": "first-60-days",
+      "timing": {
+        "kind": "dated",
+        "anchor": "birthDate",
+        "offset": {
+          "amount": 1,
+          "unit": "days",
+          "direction": "after"
+        },
+        "bound": "deadline"
+      },
+      "evidence": {
+        "quote": "出生24小時內儘速接種B型肝炎免疫球蛋白一劑",
+        "sourceUrl": "https://www.cdc.gov.tw/File/Get/Gzoe9N95YYOEslEnuKCQEA"
+      },
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "vaccine-hepb-1m",
+      "title": "B 型肝炎疫苗第二劑",
+      "summary": "出生滿 1 個月接種。兒童健康手冊預防接種時程表列為目前由政府提供之預防接種項目，請依手冊與接種院所的安排預約。",
+      "phase": "first-60-days",
+      "timing": {
+        "kind": "dated",
+        "anchor": "birthDate",
+        "offset": {
+          "amount": 1,
+          "unit": "months",
+          "direction": "after"
+        },
+        "bound": "opens"
+      },
+      "evidence": {
+        "quote": "出生滿1個月B型肝炎疫苗第二劑",
+        "sourceUrl": "https://www.cdc.gov.tw/File/Get/Gzoe9N95YYOEslEnuKCQEA"
+      },
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "vaccine-2m",
+      "title": "肺炎鏈球菌與五合一疫苗第一劑",
+      "summary": "出生滿 2 個月接種 13 價結合型肺炎鏈球菌疫苗第一劑，以及白喉、破傷風、非細胞性百日咳、b 型嗜血桿菌與不活化小兒麻痺五合一疫苗第一劑。兒童健康手冊預防接種時程表列為目前由政府提供之預防接種項目，請依手冊與接種院所的安排預約。",
+      "phase": "first-year",
+      "timing": {
+        "kind": "dated",
+        "anchor": "birthDate",
+        "offset": {
+          "amount": 2,
+          "unit": "months",
+          "direction": "after"
+        },
+        "bound": "opens"
+      },
+      "evidence": {
+        "quote": "出生滿2個月13價結合型肺炎鏈球菌疫苗第一劑白喉破傷風非細胞性百日咳、b型嗜血桿菌及不活化小兒麻痺五合一疫苗第一劑",
+        "sourceUrl": "https://www.cdc.gov.tw/File/Get/Gzoe9N95YYOEslEnuKCQEA"
+      },
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "vaccine-4m",
+      "title": "肺炎鏈球菌與五合一疫苗第二劑",
+      "summary": "出生滿 4 個月接種 13 價結合型肺炎鏈球菌疫苗第二劑與五合一疫苗第二劑。兒童健康手冊預防接種時程表列為目前由政府提供之預防接種項目，請依手冊與接種院所的安排預約。",
+      "phase": "first-year",
+      "timing": {
+        "kind": "dated",
+        "anchor": "birthDate",
+        "offset": {
+          "amount": 4,
+          "unit": "months",
+          "direction": "after"
+        },
+        "bound": "opens"
+      },
+      "evidence": {
+        "quote": "出生滿4個月13價結合型肺炎鏈球菌疫苗第二劑白喉破傷風非細胞性百日咳、b型嗜血桿菌及不活化小兒麻痺五合一疫苗第二劑",
+        "sourceUrl": "https://www.cdc.gov.tw/File/Get/Gzoe9N95YYOEslEnuKCQEA"
+      },
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "vaccine-bcg",
+      "title": "卡介苗",
+      "summary": "手冊註明卡介苗建議接種時間為出生滿 5 至 8 個月。兒童健康手冊預防接種時程表列為目前由政府提供之預防接種項目，請依手冊與接種院所的安排預約。",
+      "phase": "first-year",
+      "timing": {
+        "kind": "dated",
+        "anchor": "birthDate",
+        "offset": {
+          "amount": 5,
+          "unit": "months",
+          "direction": "after"
+        },
+        "bound": "opens"
+      },
+      "evidence": {
+        "quote": "卡介苗建議接種時間為出生滿5-8個月",
+        "sourceUrl": "https://www.cdc.gov.tw/File/Get/Gzoe9N95YYOEslEnuKCQEA"
+      },
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "vaccine-6m",
+      "title": "B 型肝炎疫苗與五合一疫苗第三劑",
+      "summary": "出生滿 6 個月接種 B 型肝炎疫苗第三劑與五合一疫苗第三劑。兒童健康手冊預防接種時程表列為目前由政府提供之預防接種項目，請依手冊與接種院所的安排預約。",
+      "phase": "first-year",
+      "timing": {
+        "kind": "dated",
+        "anchor": "birthDate",
+        "offset": {
+          "amount": 6,
+          "unit": "months",
+          "direction": "after"
+        },
+        "bound": "opens"
+      },
+      "evidence": {
+        "quote": "出生滿6個月B型肝炎疫苗第三劑白喉破傷風非細胞性百日咳、b型嗜血桿菌及不活化小兒麻痺五合一疫苗第三劑",
+        "sourceUrl": "https://www.cdc.gov.tw/File/Get/Gzoe9N95YYOEslEnuKCQEA"
+      },
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "vaccine-mmr-varicella",
+      "title": "麻疹腮腺炎德國麻疹疫苗第一劑與水痘疫苗",
+      "summary": "出生滿 12 個月接種。兒童健康手冊預防接種時程表列為目前由政府提供之預防接種項目，請依手冊與接種院所的安排預約。",
+      "phase": "first-year",
+      "timing": {
+        "kind": "dated",
+        "anchor": "birthDate",
+        "offset": {
+          "amount": 12,
+          "unit": "months",
+          "direction": "after"
+        },
+        "bound": "opens"
+      },
+      "evidence": {
+        "quote": "出生滿12個月麻疹腮腺炎德國麻疹混合疫苗第一劑水痘疫苗一劑",
+        "sourceUrl": "https://www.cdc.gov.tw/File/Get/Gzoe9N95YYOEslEnuKCQEA"
+      },
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "vaccine-pcv3",
+      "title": "肺炎鏈球菌疫苗第三劑",
+      "summary": "手冊時程為出生滿 12 至 15 個月接種。兒童健康手冊預防接種時程表列為目前由政府提供之預防接種項目，請依手冊與接種院所的安排預約。",
+      "phase": "first-year",
+      "timing": {
+        "kind": "dated",
+        "anchor": "birthDate",
+        "offset": {
+          "amount": 12,
+          "unit": "months",
+          "direction": "after"
+        },
+        "bound": "opens"
+      },
+      "evidence": {
+        "quote": "出生滿12至15個月13價結合型肺炎鏈球菌疫苗第三劑",
+        "sourceUrl": "https://www.cdc.gov.tw/File/Get/Gzoe9N95YYOEslEnuKCQEA"
+      },
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "vaccine-je1",
+      "title": "日本腦炎疫苗第一劑",
+      "summary": "出生滿 15 個月接種活性減毒日本腦炎疫苗第一劑。兒童健康手冊預防接種時程表列為目前由政府提供之預防接種項目，請依手冊與接種院所的安排預約。",
+      "phase": "early-childhood",
+      "timing": {
+        "kind": "dated",
+        "anchor": "birthDate",
+        "offset": {
+          "amount": 15,
+          "unit": "months",
+          "direction": "after"
+        },
+        "bound": "opens"
+      },
+      "evidence": {
+        "quote": "出生滿15個月日本腦炎疫苗(活性減毒)第一劑",
+        "sourceUrl": "https://www.cdc.gov.tw/File/Get/Gzoe9N95YYOEslEnuKCQEA"
+      },
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "vaccine-18m",
+      "title": "五合一疫苗第四劑與 A 型肝炎疫苗第一劑",
+      "summary": "出生滿 18 個月接種。A 型肝炎疫苗的實施對象為民國 106 年（含）以後出生的幼兒，114 年 1 月 1 日起調整為滿 18 個月、27 個月接種第 1、2 劑。兒童健康手冊預防接種時程表列為目前由政府提供之預防接種項目，請依手冊與接種院所的安排預約。",
+      "phase": "early-childhood",
+      "timing": {
+        "kind": "dated",
+        "anchor": "birthDate",
+        "offset": {
+          "amount": 18,
+          "unit": "months",
+          "direction": "after"
+        },
+        "bound": "opens"
+      },
+      "evidence": {
+        "quote": "出生滿18個月白喉破傷風非細胞性百日咳、b型嗜血桿菌及不活化小兒麻痺五合一疫苗第四劑A型肝炎疫苗*第一劑",
+        "sourceUrl": "https://www.cdc.gov.tw/File/Get/Gzoe9N95YYOEslEnuKCQEA"
+      },
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "vaccine-27m",
+      "title": "日本腦炎疫苗與 A 型肝炎疫苗第二劑",
+      "summary": "出生滿 2 歲 3 個月（27 個月）接種，日本腦炎疫苗至少與第一劑相隔 12 個月，A 型肝炎疫苗至少與第一劑相隔 6 個月。兒童健康手冊預防接種時程表列為目前由政府提供之預防接種項目，請依手冊與接種院所的安排預約。",
+      "phase": "early-childhood",
+      "timing": {
+        "kind": "dated",
+        "anchor": "birthDate",
+        "offset": {
+          "amount": 27,
+          "unit": "months",
+          "direction": "after"
+        },
+        "bound": "opens"
+      },
+      "evidence": {
+        "quote": "出生滿2歲3個月日本腦炎疫苗（活性減毒）至少隔12個月第二劑A型肝炎疫苗*至少隔6個月第二劑",
+        "sourceUrl": "https://www.cdc.gov.tw/File/Get/Gzoe9N95YYOEslEnuKCQEA"
+      },
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "vaccine-5y",
+      "title": "白喉破傷風百日咳小兒麻痺混合疫苗與麻疹腮腺炎德國麻疹疫苗第二劑",
+      "summary": "出生滿 5 歲至入國小前接種。兒童健康手冊預防接種時程表列為目前由政府提供之預防接種項目，請依手冊與接種院所的安排預約。",
+      "phase": "early-childhood",
+      "timing": {
+        "kind": "dated",
+        "anchor": "birthDate",
+        "offset": {
+          "amount": 60,
+          "unit": "months",
+          "direction": "after"
+        },
+        "bound": "opens"
+      },
+      "evidence": {
+        "quote": "出生滿5歲至入國小前白喉破傷風非細胞性百日咳及不活化小兒麻痺混合疫苗一劑麻疹腮腺炎德國麻疹混合疫苗第二劑",
+        "sourceUrl": "https://www.cdc.gov.tw/File/Get/Gzoe9N95YYOEslEnuKCQEA"
+      },
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "child-health-visit-1",
+      "title": "兒童預防保健第 1 次",
+      "summary": "補助時程為出生後 2 週至 2 個月，國民健康署補助的兒童預防保健服務（含衛教指導與發展篩檢）；手冊註明兒童超過適用月或年齡的次數即作廢，需帶手冊就診。",
+      "phase": "first-60-days",
+      "timing": {
+        "kind": "dated",
+        "anchor": "birthDate",
+        "offset": {
+          "amount": 2,
+          "unit": "months",
+          "direction": "after"
+        },
+        "bound": "deadline"
+      },
+      "evidence": {
+        "quote": "出生後2週至2個月第1次",
+        "sourceUrl": "https://www.cdc.gov.tw/File/Get/Gzoe9N95YYOEslEnuKCQEA"
+      },
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "child-health-visit-2",
+      "title": "兒童預防保健第 2 次",
+      "summary": "補助時程為2 至 4 個月，國民健康署補助的兒童預防保健服務（含衛教指導與發展篩檢）；手冊註明兒童超過適用月或年齡的次數即作廢，需帶手冊就診。",
+      "phase": "first-year",
+      "timing": {
+        "kind": "dated",
+        "anchor": "birthDate",
+        "offset": {
+          "amount": 4,
+          "unit": "months",
+          "direction": "after"
+        },
+        "bound": "deadline"
+      },
+      "evidence": {
+        "quote": "2至4個月第2次",
+        "sourceUrl": "https://www.cdc.gov.tw/File/Get/Gzoe9N95YYOEslEnuKCQEA"
+      },
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "child-health-visit-3",
+      "title": "兒童預防保健第 3 次",
+      "summary": "補助時程為4 至 6 個月，國民健康署補助的兒童預防保健服務（含衛教指導與發展篩檢）；手冊註明兒童超過適用月或年齡的次數即作廢，需帶手冊就診。",
+      "phase": "first-year",
+      "timing": {
+        "kind": "dated",
+        "anchor": "birthDate",
+        "offset": {
+          "amount": 6,
+          "unit": "months",
+          "direction": "after"
+        },
+        "bound": "deadline"
+      },
+      "evidence": {
+        "quote": "4至6個月第3次",
+        "sourceUrl": "https://www.cdc.gov.tw/File/Get/Gzoe9N95YYOEslEnuKCQEA"
+      },
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "child-health-visit-4",
+      "title": "兒童預防保健第 4 次",
+      "summary": "補助時程為6 個月至 1 歲，國民健康署補助的兒童預防保健服務（含衛教指導與發展篩檢）；手冊註明兒童超過適用月或年齡的次數即作廢，需帶手冊就診。",
+      "phase": "first-year",
+      "timing": {
+        "kind": "dated",
+        "anchor": "birthDate",
+        "offset": {
+          "amount": 12,
+          "unit": "months",
+          "direction": "after"
+        },
+        "bound": "deadline"
+      },
+      "evidence": {
+        "quote": "6個月至1歲第4次",
+        "sourceUrl": "https://www.cdc.gov.tw/File/Get/Gzoe9N95YYOEslEnuKCQEA"
+      },
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "child-health-visit-5",
+      "title": "兒童預防保健第 5 次",
+      "summary": "補助時程為1 歲至 1 歲半，國民健康署補助的兒童預防保健服務（含衛教指導與發展篩檢）；手冊註明兒童超過適用月或年齡的次數即作廢，需帶手冊就診。",
+      "phase": "early-childhood",
+      "timing": {
+        "kind": "dated",
+        "anchor": "birthDate",
+        "offset": {
+          "amount": 18,
+          "unit": "months",
+          "direction": "after"
+        },
+        "bound": "deadline"
+      },
+      "evidence": {
+        "quote": "1歲至1歲半第5次",
+        "sourceUrl": "https://www.cdc.gov.tw/File/Get/Gzoe9N95YYOEslEnuKCQEA"
+      },
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "child-health-visit-6",
+      "title": "兒童預防保健第 6 次",
+      "summary": "補助時程為1 歲半至 2 歲，國民健康署補助的兒童預防保健服務（含衛教指導與發展篩檢）；手冊註明兒童超過適用月或年齡的次數即作廢，需帶手冊就診。",
+      "phase": "early-childhood",
+      "timing": {
+        "kind": "dated",
+        "anchor": "birthDate",
+        "offset": {
+          "amount": 24,
+          "unit": "months",
+          "direction": "after"
+        },
+        "bound": "deadline"
+      },
+      "evidence": {
+        "quote": "1歲半至2歲第6次",
+        "sourceUrl": "https://www.cdc.gov.tw/File/Get/Gzoe9N95YYOEslEnuKCQEA"
+      },
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "child-health-visit-7",
+      "title": "兒童預防保健第 7 次",
+      "summary": "補助時程為2 歲至 3 歲，國民健康署補助的兒童預防保健服務（含衛教指導與發展篩檢）；手冊註明兒童超過適用月或年齡的次數即作廢，需帶手冊就診。",
+      "phase": "early-childhood",
+      "timing": {
+        "kind": "dated",
+        "anchor": "birthDate",
+        "offset": {
+          "amount": 36,
+          "unit": "months",
+          "direction": "after"
+        },
+        "bound": "deadline"
+      },
+      "evidence": {
+        "quote": "2歲至3歲第7次",
+        "sourceUrl": "https://www.cdc.gov.tw/File/Get/Gzoe9N95YYOEslEnuKCQEA"
+      },
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "child-health-visit-8",
+      "title": "兒童預防保健第 8 次",
+      "summary": "補助時程為3 歲至 5 歲，國民健康署補助的兒童預防保健服務（含衛教指導與發展篩檢）；手冊註明兒童超過適用月或年齡的次數即作廢，需帶手冊就診。",
+      "phase": "early-childhood",
+      "timing": {
+        "kind": "dated",
+        "anchor": "birthDate",
+        "offset": {
+          "amount": 60,
+          "unit": "months",
+          "direction": "after"
+        },
+        "bound": "deadline"
+      },
+      "evidence": {
+        "quote": "3歲至5歲第8次",
+        "sourceUrl": "https://www.cdc.gov.tw/File/Get/Gzoe9N95YYOEslEnuKCQEA"
+      },
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "child-health-visit-9",
+      "title": "兒童預防保健第 9 次",
+      "summary": "補助時程為 5 歲至未滿 7 歲，國民健康署補助的兒童預防保健服務（含衛教指導與發展篩檢）；手冊註明兒童超過適用月或年齡的次數即作廢，需帶手冊就診。",
+      "phase": "early-childhood",
+      "timing": {
+        "kind": "dated",
+        "anchor": "birthDate",
+        "offset": {
+          "amount": 60,
+          "unit": "months",
+          "direction": "after"
+        },
+        "bound": "opens"
+      },
+      "evidence": {
+        "quote": "5歲至未滿7歲第9次",
+        "sourceUrl": "https://www.cdc.gov.tw/File/Get/Gzoe9N95YYOEslEnuKCQEA"
+      },
+      "lastVerified": "2026-12-10"
+    }
+  ]
+}

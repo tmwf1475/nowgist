@@ -27,15 +27,16 @@ jobs:
       - name: Validate real data
         run: npm run validate
       - name: Validate fixture data
-        run: DATA_DIR=tests/fixtures/site npm run validate
+        run: PLANS_DIR=tests/fixtures/plans DATA_DIR=tests/fixtures/site npm run validate
       - run: npm test
       - name: Build (real data)
         run: npm run build
       # NOTE: DATA_DIR for `smoke` must equal the DATA_DIR used for the build
-      # (it decides which subsidy detail pages are expected).
+      # (it decides which subsidy detail pages are expected); PLANS_DIR must
+      # match the fixture build too (it decides which plan pages are expected).
       - name: Smoke (real data)
         run: npm run smoke -- dist
       - name: Build (fixtures)
         run: npm run build:fixtures
       - name: Smoke (fixtures)
-        run: DATA_DIR=tests/fixtures/site npm run smoke -- dist-fixtures
+        run: PLANS_DIR=tests/fixtures/plans DATA_DIR=tests/fixtures/site npm run smoke -- dist-fixtures

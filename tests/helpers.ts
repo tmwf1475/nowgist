@@ -1,3 +1,4 @@
+import { readFileSync } from 'node:fs';
 export function makeSubsidy(overrides: Record<string, unknown> = {}) {
   return {
     id: 'sample-rent',
@@ -26,4 +27,9 @@ export function makeSubsidy(overrides: Record<string, unknown> = {}) {
     ],
     ...overrides,
   };
+}
+
+export function makePlan(overrides: Record<string, unknown> = {}) {
+  const base = JSON.parse(readFileSync(new URL('./fixtures/plans/sample-birth.json', import.meta.url), 'utf8'));
+  return { ...base, ...overrides };
 }
