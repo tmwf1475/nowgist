@@ -20,8 +20,6 @@ const extra = [
   'zh-tw/search/index.html',
   'zh-tw/search-index.json',
   'zh-tw/subsidies/index.html',
-  'zh-tw/news/index.html',
-  'zh-tw/entertainment/index.html',
   ...plans.map((p) => `zh-tw/plan/${p.id}/index.html`),
   ...Object.keys(CATEGORY_LABELS).map((k) => `zh-tw/category/${k}/index.html`),
   ...COUNTIES.map((c) => `zh-tw/county/${COUNTY_SLUGS[c]}/index.html`),
@@ -32,7 +30,7 @@ const { empty, filled } = splitByEmpty([
   ...COUNTIES.map((c) => ({ file: `zh-tw/county/${COUNTY_SLUGS[c]}/index.html`, count: byCounty(all, c).length })),
 ]);
 const noindexBad = [
-  ...missingNoindex(distDir, ['zh-tw/news/index.html', 'zh-tw/entertainment/index.html', 'zh-tw/search/index.html', ...empty]),
+  ...missingNoindex(distDir, ['zh-tw/search/index.html', ...empty]),
   ...unexpectedNoindex(distDir, filled),
 ];
 

@@ -6,7 +6,7 @@ import { NAV } from '../lib/nav';
   <ul class="menu">
     {NAV.map((item, i) => (
       <li class="menu-item" data-menu>
-        <a class="top" href={item.href}>{item.label}{item.soon && <span class="soon">即將推出</span>}</a>
+        <a class="top" href={item.href}>{item.label}</a>
         <button class="menu-toggle" aria-expanded="false" aria-controls={`panel-${i}`} aria-label={`展開${item.label}選單`}>▾</button>
         <div class="panel" id={`panel-${i}`}>
           {item.groups.map((g) => (
@@ -17,7 +17,6 @@ import { NAV } from '../lib/nav';
                   <li>
                     <a
                       href={l.href}
-                      class:list={{ soon: l.soon }}
                       {...(l.external ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
                     >
                       {l.label}{l.external && <span aria-hidden="true"> ↗</span>}{l.external && <span class="sr-only">（開新分頁）</span>}

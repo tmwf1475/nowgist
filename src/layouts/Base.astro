@@ -64,8 +64,6 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
   .menu-item { position: static; display: flex; align-items: center; }
   .menu-item > .top { padding: 0.7rem 0.9rem; display: inline-block; }
   .menu-toggle { background: none; border: 0; color: #fff; cursor: pointer; padding: 0.4rem 0.5rem 0.4rem 0; }
-  .soon { margin-left: 0.4rem; font-size: 0.7rem; background: #55606e; border-radius: 3px; padding: 0 0.3rem; }
-  a.soon { color: #6b7684; }
   .panel { position: absolute; top: 100%; left: 0; right: 0; z-index: 20; display: flex; gap: 2rem; justify-content: flex-start; box-sizing: border-box; padding: 1rem max(1.4rem, calc((100% - 70rem) / 2)); background: #fff; color: #1d2733; border: 1px solid #c7d0da; box-shadow: 0 6px 18px rgba(0,0,0,.15); visibility: hidden; opacity: 0; transition: opacity .1s, visibility 0s .15s; }
   .menu-item:hover > .panel, .menu-item:focus-within > .panel, .menu-item.open > .panel { visibility: visible; opacity: 1; }
   .menu-item.closed > .panel { visibility: hidden; opacity: 0; transition: none; }
