@@ -1,0 +1,26 @@
+{
+  "id": "veteran-living-allowance",
+  "name": "榮民公費就養給付",
+  "agency": "國軍退除役官兵輔導委員會",
+  "category": "senior",
+  "sourceUrl": "https://www.vac.gov.tw/lp-3132-1.html",
+  "summary": "榮民服役期間因戰（公）傷殘且無固定職業，或年滿 61 歲且無固定職業、全戶所得低於一定標準並經核定就養者，每月可領就養給付，並得依意願公費進住榮家。",
+  "amount": "每月就養給付 15,471 元，並得依意願公費進住榮民之家",
+  "deadline": null,
+  "howToApply": "向戶籍所在地或居住地的榮民服務處提出申請，詳細條件與應備文件請洽榮民服務處。",
+  "eligibility": {
+    "manualChecks": [
+      "須具榮民身分",
+      "服役期間因戰（公）傷殘且無固定職業，或年滿 61 歲且無固定職業",
+      "全戶所得須低於一定標準並經核定就養"
+    ]
+  },
+  "lastVerified": "2026-12-09",
+  "status": "active",
+  "evidence": [
+    {
+      "field": "amount",
+      "quote": "每月可領取就養給付1萬5,471元"
+    }
+  ]
+}
