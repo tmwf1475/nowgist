@@ -19,16 +19,19 @@ describe('county slugs', () => {
 });
 
 describe('NAV', () => {
-  it('has the five top-level items in order', () => {
-    expect(NAV.map((n) => n.label)).toEqual(['資格審查', '補助查詢', '時事新聞', '娛樂消息', '關於']);
+  it('lists only sections that have content, in order', () => {
+    expect(NAV.map((n) => n.label)).toEqual(['補助查詢', '關於本站']);
   });
   it('uses only ASCII, root-relative internal hrefs', () => {
     for (const item of NAV) for (const g of item.groups) for (const l of g.links) {
       if (!l.external) expect(l.href).toMatch(/^\/[A-Za-z0-9\-_/?=&#]*$/);
     }
   });
-  it('marks news and entertainment as coming soon', () => {
-    expect(NAV.find((n) => n.label === '時事新聞')!.soon).toBe(true);
-    expect(NAV.find((n) => n.label === '娛樂消息')!.soon).toBe(true);
+  it('has links in every group and no placeholder sections', () => {
+    for (const item of NAV) {
+      expect(item.groups.length).toBeGreaterThan(0);
+      for (const g of item.groups) expect(g.links.length).toBeGreaterThan(0);
+    }
   });
+
 });

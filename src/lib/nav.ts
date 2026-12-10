@@ -15,9 +15,9 @@ export function countyFromSlug(slug: string): County | null {
   return COUNTIES.find((c) => COUNTY_SLUGS[c] === slug) ?? null;
 }
 
-export interface NavLink { label: string; href: string; desc?: string; external?: boolean; soon?: boolean }
+export interface NavLink { label: string; href: string; desc?: string; external?: boolean }
 export interface NavGroup { title: string; links: NavLink[] }
-export interface NavItem { label: string; href: string; groups: NavGroup[]; soon?: boolean }
+export interface NavItem { label: string; href: string; groups: NavGroup[] }
 
 const SCENARIO_LINKS: NavLink[] = [
   { label: '育兒家庭', href: '/zh-tw/check/?scenario=family', desc: '生育、托育、育兒津貼' },
@@ -31,15 +31,12 @@ const CITY_LINKS: NavLink[] = MAIN_CITIES.map((c) => ({ label: c, href: `/zh-tw/
 
 export const NAV: NavItem[] = [
   {
-    label: '資格審查', href: '/zh-tw/check/',
-    groups: [
-      { title: '資格檢查', links: [{ label: '一般資格檢查', href: '/zh-tw/check/', desc: '回答幾個問題，看你可能符合哪些補助' }] },
-      { title: '依情境', links: SCENARIO_LINKS },
-    ],
-  },
-  {
     label: '補助查詢', href: '/zh-tw/subsidies/',
     groups: [
+      {
+        title: '資格檢查',
+        links: [{ label: '一般資格檢查', href: '/zh-tw/check/', desc: '回答幾個問題，看你可能符合哪些補助' }, ...SCENARIO_LINKS],
+      },
       {
         title: '依分類',
         links: Object.entries(CATEGORY_LABELS).map(([key, label]) => ({ label, href: `/zh-tw/category/${key}/` })),
@@ -61,22 +58,7 @@ export const NAV: NavItem[] = [
     ],
   },
   {
-    label: '時事新聞', href: '/zh-tw/news/', soon: true,
-    groups: [{
-      title: '即將推出',
-      links: [
-        { label: '補助新規', href: '/zh-tw/news/', soon: true },
-        { label: '法規修正', href: '/zh-tw/news/', soon: true },
-        { label: '截止提醒', href: '/zh-tw/news/', soon: true },
-      ],
-    }],
-  },
-  {
-    label: '娛樂消息', href: '/zh-tw/entertainment/', soon: true,
-    groups: [{ title: '即將推出', links: [{ label: '敬請期待', href: '/zh-tw/entertainment/', soon: true }] }],
-  },
-  {
-    label: '關於', href: '/about/',
+    label: '關於本站', href: '/about/',
     groups: [{
       title: '關於本站',
       links: [
