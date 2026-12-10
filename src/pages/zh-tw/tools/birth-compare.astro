@@ -1,0 +1,31 @@
+---
+import Base from '../../../layouts/Base.astro';
+import { loadSubsidies } from '../../../lib/load';
+import { compareRows } from '../../../lib/compare';
+import { loadPlans } from '../../../lib/plans';
+
+const rows = compareRows(loadSubsidies());
+const hasBirthPlan = loadPlans().some((p) => p.id === 'birth');
+---
+<Base title="六都生育補助比較 | NowGist" description="並列六都生育補助的金額與申請方式，附官方來源與核對日期。" lang="zh-Hant-TW">
+  <h1>六都生育補助比較</h1>
+  <p>以下為各市官方規定的原文摘要。實際金額可能依出生胎次、設籍年限而不同，請點進各項補助看完整條件。</p>
+  {rows.length === 0 ? <p>資料整理中。</p> : (
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>縣市</th><th>金額</th><th>申請方式</th><th>核對日期</th></tr></thead>
+        <tbody>
+          {rows.map((r) => (
+            <tr>
+              <th scope="row"><a href={`/zh-tw/subsidies/${r.id}/`}>{r.city}</a></th>
+              <td>{r.amount}</td>
+              <td>{r.howToApply}</td>
+              <td>{r.lastVerified}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  )}
+  {hasBirthPlan && <p><a href="/zh-tw/plan/birth/">我要生小孩：產生專屬時間軸</a></p>}
+</Base>
