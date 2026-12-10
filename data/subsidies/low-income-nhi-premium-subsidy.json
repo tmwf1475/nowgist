@@ -1,0 +1,33 @@
+{
+  "id": "low-income-nhi-premium-subsidy",
+  "name": "低收入戶與中低收入戶健保保費補助",
+  "agency": "衛生福利部",
+  "category": "other",
+  "sourceUrl": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0050078",
+  "summary": "依社會救助法，低收入戶參加全民健康保險的保險費由中央編列預算補助；中低收入戶應自付的保險費由中央補助二分之一。",
+  "amount": "低收入戶：保險費由中央補助；中低收入戶：應自付保險費由中央補助二分之一",
+  "deadline": null,
+  "howToApply": "取得低收入戶或中低收入戶資格後，由戶籍所在地縣市政府與健保署作業辦理，請洽戶籍所在地縣市政府社會局（處）。",
+  "eligibility": {
+    "incomeBands": [
+      "low",
+      "midlow"
+    ],
+    "manualChecks": [
+      "須經戶籍所在地縣市政府審核認定為低收入戶或中低收入戶",
+      "其他法令有性質相同的補助時，不得重複補助"
+    ]
+  },
+  "lastVerified": "2026-12-10",
+  "status": "active",
+  "evidence": [
+    {
+      "field": "incomeBands",
+      "quote": "低收入戶參加全民健康保險之保險費，由中央主管機關編列預算補助"
+    },
+    {
+      "field": "amount",
+      "quote": "中低收入戶參加全民健康保險應自付之保險費，由中央主管機關補助二分之一"
+    }
+  ]
+}
