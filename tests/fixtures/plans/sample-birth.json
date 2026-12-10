@@ -7,6 +7,8 @@
     { "id": "first-60-days", "label": "出生後前 60 天" },
     { "id": "first-year", "label": "出生後第一年" }
   ],
+  "partnerNote": { "mother": "測試用：給爸爸看的媽媽方面提示。", "father": "測試用：給媽媽看的爸爸方面提示。" },
+  "notCovered": ["測試用：未涵蓋項目甲", "測試用：未涵蓋項目乙"],
   "steps": [
     {
       "id": "prepare-leave",

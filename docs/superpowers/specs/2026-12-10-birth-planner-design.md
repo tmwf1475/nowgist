@@ -32,6 +32,8 @@ A step has:
 - `evidence`: required whenever `timing.kind` is not `none`: `{ quote, sourceUrl }`; the quote is copied verbatim from the official page. As with subsidies, `npm run validate` only enforces that the evidence field is present; the drafter must make sure the quote really appears on the page (CLAUDE.md rule).
 - `lastVerified` date.
 
+A plan may also have two optional fields: `partnerNote` (`{ mother?, father? }`, text shown to the other role; the key is the role of the partner being described, so `father` is shown to mothers) and `notCovered` (a list of things the plan deliberately leaves out, listed in the page footer).
+
 Build-time checks (`npm run validate` and the page loader): referenced `subsidyId` exists as a file in `data/subsidies/`; every dated step has evidence; each step's phase is declared; each dated step's anchor is listed in the plan's `anchors`; step ids are unique. Steps are sorted by phase order and date when rendered, so file order is not significant. A `lastVerified` older than 90 days is shown to visitors as the plan's verification date, not hidden.
 
 ## Questionnaire (browser)
@@ -43,8 +45,9 @@ Build-time checks (`npm run validate` and the page loader): referenced `subsidyI
 Without JavaScript the page shows an explanation, like the eligibility checker. The submit button is disabled in static HTML (smoke-checked).
 
 ## Timeline (browser)
-- Computed by a pure function `buildTimeline(plan, answers, today)` in `src/lib/planner.ts`: filters steps by `appliesTo`, resolves dates from the anchor and offset, assigns a status (`overdue`, `soon` within 30 days, `upcoming`, `undated`), and sorts by phase then date.
+- Computed by a pure function `buildTimeline(plan, answers, today)` in `src/lib/planner.ts`: filters steps by `appliesTo`, resolves dates from the anchor and offset, assigns a status (`overdue`, `soon` within 30 days, `upcoming`, `open`, `undated`; `open` = an "opens" step whose date has arrived, while an "opens" date within 30 days is shown as `upcoming`), and sorts by phase then date.
 - Anchors: a step anchored on the birth date uses the entered birth date; if only a due date was entered, it uses the due date and the card says 「以預產期估算」. A step anchored on the due date is dropped once a birth date is entered. If neither date is entered, every step is shown without a date.
+- The page requires one date (due or birth); the engine can build an undated list, but the page does not offer it.
 - Display: four phase sections; each step is a card with date and the rule in words (e.g. 「出生日起算，期限內申請」 built from the offset), the subsidy name, amount and agency, and links to the subsidy page and official source. Status colors: gray (overdue), orange (within 30 days), green (upcoming), blue (undated, 「請洽主管機關」).
 - Summary at the top: number of steps and the nearest dated one.
 - Export: `.ics` calendar file generated in the browser for dated steps; print stylesheet for a clean printed list.

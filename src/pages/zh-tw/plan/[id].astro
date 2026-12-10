@@ -66,7 +66,15 @@ const payload = JSON.stringify({ plan, subsidies }).replace(/</g, '\\u003c');
   <p id="plan-error" class="notice" role="alert" hidden></p>
   <div id="plan-results" aria-live="polite"></div>
 
-  <p class="notice">資料依官方公告整理，核對日期：{verified}。結果僅供參考，以主管機關公告為準；特殊情況與需個案審查的項目未納入。</p>
+  <div class="notice">
+    <p>資料依官方公告整理，核對日期：{verified}。結果僅供參考，以主管機關公告為準；特殊情況與需個案審查的項目未納入。</p>
+    {plan.notCovered && plan.notCovered.length > 0 && (
+      <>
+        <p>本時間軸未涵蓋：</p>
+        <ul id="plan-not-covered">{plan.notCovered.map((t) => <li>{t}</li>)}</ul>
+      </>
+    )}
+  </div>
 
   <script is:inline type="application/json" id="plan-data" set:html={payload}></script>
 </Base>
@@ -91,13 +99,19 @@ const payload = JSON.stringify({ plan, subsidies }).replace(/</g, '\\u003c');
 
 <script>
   import { buildIcs } from '../../../lib/ics';
-  import { INSURANCE_LABELS, ROLE_LABELS } from '../../../lib/labels';
+  import { INCOME_LABELS, INSURANCE_LABELS, ROLE_LABELS } from '../../../lib/labels';
   import type { Plan } from '../../../lib/plan-schema';
+  import { isoDate } from '../../../lib/schema';
   import { buildTimeline, type Answers, type StepStatus, type TimelineItem } from '../../../lib/planner';
 
   interface SubsidyLite { name: string; agency: string; amount: string }
   const raw = document.getElementById('plan-data')?.textContent;
-  const data = raw ? (JSON.parse(raw) as { plan: Plan; subsidies: Record<string, SubsidyLite> }) : null;
+  let data: { plan: Plan; subsidies: Record<string, SubsidyLite> } | null = null;
+  try {
+    data = raw ? (JSON.parse(raw) as { plan: Plan; subsidies: Record<string, SubsidyLite> }) : null;
+  } catch {
+    data = null;
+  }
   const form = document.getElementById('plan-form') as HTMLFormElement | null;
   const out = document.getElementById('plan-results') as HTMLElement | null;
   const errorBox = document.getElementById('plan-error') as HTMLElement | null;
@@ -132,7 +146,7 @@ const payload = JSON.stringify({ plan, subsidies }).replace(/</g, '\\u003c');
     if (f.roles) parts.push(f.roles.map((r) => ROLE_LABELS[r]).join('、'));
     if (f.insurance) parts.push(f.insurance.map((x) => INSURANCE_LABELS[x]).join('、'));
     if (f.counties) parts.push(f.counties.join('、'));
-    if (f.incomeBands) parts.push(f.incomeBands.map((b) => ({ low: '低收入戶', midlow: '中低收入戶', general: '一般戶' })[b]).join('、'));
+    if (f.incomeBands) parts.push(f.incomeBands.map((b) => INCOME_LABELS[b]).join('、'));
     return parts.length ? `適用：${parts.join('｜')}` : '';
   }
 
@@ -167,10 +181,14 @@ const payload = JSON.stringify({ plan, subsidies }).replace(/</g, '\\u003c');
     return c;
   }
 
+  if (!data && errorBox) {
+    errorBox.textContent = '資料載入失敗，請重新整理頁面。';
+    errorBox.hidden = false;
+  }
+
   if (data && form && out && errorBox) {
     const { plan, subsidies } = data;
     const submit = form.querySelector('button[type="submit"]') as HTMLButtonElement | null;
-    const todayStr = new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Taipei' }).format(new Date());
 
     const field = (name: string): string => {
       const v = new FormData(form).get(name);
@@ -179,16 +197,23 @@ const payload = JSON.stringify({ plan, subsidies }).replace(/</g, '\\u003c');
     const syncMode = () => {
       if (dateLabel) dateLabel.textContent = field('mode') === 'birth' ? '出生日' : '預產期';
     };
+    const clearResults = () => {
+      out.replaceChildren();
+      errorBox.hidden = true;
+    };
     form.addEventListener('change', (ev) => {
       if ((ev.target as HTMLInputElement).name === 'mode') syncMode();
+      clearResults();
     });
+    form.addEventListener('input', clearResults);
 
     form.addEventListener('submit', (ev) => {
       ev.preventDefault();
       errorBox.hidden = true;
+      const todayStr = new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Taipei' }).format(new Date());
       const date = field('date');
-      if (!/^\d{4}-\d{2}-\d{2}$/.test(date)) {
-        errorBox.textContent = `請先填${field('mode') === 'birth' ? '出生日' : '預產期'}。`;
+      if (!date || !isoDate.safeParse(date).success) {
+        errorBox.textContent = date ? '請填入有效的日期。' : `請先填${field('mode') === 'birth' ? '出生日' : '預產期'}。`;
         errorBox.hidden = false;
         out.replaceChildren();
         return;
@@ -209,6 +234,8 @@ const payload = JSON.stringify({ plan, subsidies }).replace(/</g, '\\u003c');
           ? `共 ${tl.total} 項要處理；最近一項：${dateLine(tl.next)}　${tl.next.step.title}`
           : `共 ${tl.total} 項要處理。`;
         nodes.push(el('p', summary, 'plan-summary'));
+        const note = plan.partnerNote?.[answers.role === 'mother' ? 'father' : 'mother'];
+        if (note) nodes.push(el('p', `${answers.role === 'mother' ? '配偶（爸爸）' : '配偶（媽媽）'}：${note}`, 'notice'));
 
         const all = tl.phases.flatMap((p) => p.items);
         const ics = buildIcs(all, { planName: plan.name, now: new Date().toISOString() });

@@ -14,6 +14,17 @@ describe('planSchema', () => {
     expect(messages(makePlan())).toEqual([]);
   });
 
+  it('accepts partnerNote and notCovered and rejects empty strings', () => {
+    const p = makePlan();
+    expect(p.partnerNote.father).toBeTruthy();
+    expect(p.notCovered.length).toBeGreaterThan(0);
+    expect(planSchema.safeParse(p).success).toBe(true);
+    expect(planSchema.safeParse({ ...p, partnerNote: { father: '' } }).success).toBe(false);
+    expect(planSchema.safeParse({ ...p, notCovered: [''] }).success).toBe(false);
+    const { partnerNote, notCovered, ...bare } = p;
+    expect(planSchema.safeParse(bare).success).toBe(true);
+  });
+
   it('accepts an undated step that has no evidence', () => {
     const p = makePlan();
     expect(find(p, 'county-grant').evidence).toBeUndefined();

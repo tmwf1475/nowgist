@@ -30,7 +30,7 @@ export function foldLine(line: string): string {
 const compact = (date: string) => date.replace(/-/g, '');
 
 export function buildIcs(items: TimelineItem[], opts: { planName: string; now: string }): string | null {
-  const dated = items.filter((i) => i.date !== null && i.status !== 'overdue');
+  const dated = items.filter((i) => i.date !== null && i.status !== 'overdue' && i.status !== 'open');
   if (dated.length === 0) return null;
   const stamp = opts.now.replace(/[-:]/g, '').replace(/\.\d+Z$/, 'Z');
   const lines = [

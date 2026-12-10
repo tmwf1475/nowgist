@@ -42,6 +42,13 @@ describe('buildIcs', () => {
     expect(buildIcs(only, opts)).toBeNull();
   });
 
+  it('does not export an already-open step', () => {
+    const items = timeline({ role: 'father', birthDate: '2027-01-01' });
+    const fl = items.find((i) => i.step.id === 'father-leave')!;
+    expect(fl.status).toBe('open');
+    expect(buildIcs(items, opts)).not.toContain('father-leave');
+  });
+
   it('emits one all-day event per dated, non-overdue item with CRLF endings', () => {
     const ics = buildIcs(timeline({ role: 'mother', dueDate: '2027-06-15' }), opts)!;
     expect(ics.startsWith('BEGIN:VCALENDAR\r\nVERSION:2.0\r\n')).toBe(true);

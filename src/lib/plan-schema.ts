@@ -68,6 +68,11 @@ export const planSchema = z
     anchors: z.array(z.enum(ANCHORS)).min(1),
     phases: z.array(z.object({ id: slug, label: z.string().min(1) })).min(1),
     steps: z.array(stepSchema).min(1),
+    // Text shown to the OTHER role. The key is the role of the partner being
+    // described: `father` is shown to mothers (as 配偶（爸爸） info), `mother` to fathers.
+    partnerNote: z.object({ mother: z.string().min(1).optional(), father: z.string().min(1).optional() }).optional(),
+    // Things the plan deliberately does not cover; listed in the page footer.
+    notCovered: z.array(z.string().min(1)).optional(),
   })
   .superRefine((p, ctx) => {
     const phaseIds = new Set<string>();
