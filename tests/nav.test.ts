@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { COUNTIES } from '../src/lib/schema';
-import { COUNTY_SLUGS, MAIN_CITIES, NAV, countyFromSlug } from '../src/lib/nav';
+import { COUNTY_SLUGS, MAIN_CITIES, NAV, buildNav, countyFromSlug } from '../src/lib/nav';
 
 describe('county slugs', () => {
   it('covers every county with a unique ASCII slug', () => {
@@ -34,4 +34,15 @@ describe('NAV', () => {
     }
   });
 
+});
+
+describe('buildNav', () => {
+  it('omits the 情境規劃 group when no known plan exists', () => {
+    const titles = buildNav(['sample-birth']).flatMap((n) => n.groups.map((g) => g.title));
+    expect(titles).not.toContain('情境規劃');
+  });
+  it('lists the birth plan link when that plan exists', () => {
+    const links = buildNav(['birth']).flatMap((n) => n.groups.flatMap((g) => g.links.map((l) => l.href)));
+    expect(links).toContain('/zh-tw/plan/birth/');
+  });
 });

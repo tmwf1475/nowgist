@@ -4,10 +4,12 @@ import SearchBox from '../../components/SearchBox.astro';
 import { closingSoon, recentlyVerified } from '../../lib/browse';
 import { today } from '../../lib/dates';
 import { loadSubsidies } from '../../lib/load';
+import { loadPlans } from '../../lib/plans';
 import { COUNTY_SLUGS, MAIN_CITIES } from '../../lib/nav';
 import { SCENARIOS } from '../../lib/scenarios';
 
 const all = loadSubsidies();
+const hasBirthPlan = loadPlans().some((p) => p.id === 'birth');
 const closing = closingSoon(all, today(), 30);
 const recent = recentlyVerified(all, 6);
 ---
@@ -21,6 +23,7 @@ const recent = recentlyVerified(all, 6);
     <p>整理官方公開資訊，附上原文依據與核對日期。</p>
     <SearchBox id="hero-search" label="搜尋補助" />
     <p><a class="cta" href="/zh-tw/check/">資格檢查：我可能符合哪些補助？</a></p>
+    {hasBirthPlan && <p><a href="/zh-tw/plan/birth/">我要生小孩：依預產期或出生日產出待辦時間軸</a></p>}
   </section>
 
   {all.length === 0 && <p>資料整理中，敬請期待。</p>}

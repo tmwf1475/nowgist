@@ -32,7 +32,8 @@
     "未設籍或外籍父母的個案",
     "六都以外縣市的地方生育補助（尚未收錄）",
     "自費疫苗（如輪狀病毒）與每年 10 月起接種的流感疫苗",
-    "無補助的髖關節與大便卡篩檢，以及兒童牙齒塗氟補助（尚未收錄）"
+    "無補助的髖關節與大便卡篩檢，以及兒童牙齒塗氟補助（尚未收錄）",
+    "軍人保險：條例所列給付項目不含生育給付，未建立對應步驟；軍職人員請洽服務單位"
   ],
   "steps": [
     {
@@ -49,7 +50,7 @@
     {
       "id": "leave-for-childbirth",
       "title": "產假、產檢假與陪產檢及陪產假",
-      "summary": "受僱者分娩前後可請產假，妊娠期間有產檢假，配偶陪伴產檢或分娩前後可請陪產檢及陪產假。性別平等工作法於 115 年 11 月 13 日修正，修正條文的施行日期由行政院另定，實際天數與適用時間請洽雇主或勞動部。",
+      "summary": "受僱者分娩前後可請產假，妊娠期間有產檢假，配偶陪伴產檢或分娩前後可請陪產檢及陪產假。性別平等工作法修正條文已於 115 年 12 月 2 日公布，但全國法規資料庫載明施行日期由行政院另定，目前尚未公布，實際天數與適用時間請洽雇主或勞動部。",
       "phase": "pregnancy",
       "timing": {
         "kind": "none"
@@ -252,7 +253,7 @@
     {
       "id": "claim-labor-maternity",
       "title": "勞保生育給付與生育補助",
-      "summary": "女性勞保被保險人加保滿一定日數後分娩或早產，可領生育給付，政府加計生育補助合併發給至 10 萬元；請求權時效依勞工保險條例第 30 條為五年，自得請領之日起算。",
+      "summary": "女性勞保被保險人加保滿一定日數後分娩或早產，可領生育給付，政府加計生育補助合併發給至 10 萬元；請求權時效依勞工保險條例第 30 條為五年。（時間軸以出生日起算，實際以得請領之日為準。）",
       "phase": "first-year",
       "subsidyId": "labor-insurance-maternity-benefit",
       "appliesTo": {
@@ -264,9 +265,20 @@
         ]
       },
       "timing": {
-        "kind": "none"
+        "kind": "dated",
+        "anchor": "birthDate",
+        "offset": {
+          "amount": 60,
+          "unit": "months",
+          "direction": "after"
+        },
+        "bound": "deadline"
       },
-      "lastVerified": "2026-12-10"
+      "lastVerified": "2026-12-10",
+      "evidence": {
+        "quote": "領取保險給付之請求權，自得請領之日起，因五年間不行使而消滅",
+        "sourceUrl": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0050001"
+      }
     },
     {
       "id": "claim-birth-grant",
@@ -290,7 +302,7 @@
     {
       "id": "claim-civil-servant-maternity",
       "title": "公教人員保險生育給付",
-      "summary": "公教人員保險被保險人本人在保險有效期間分娩或早產可領生育給付；同時符合其他社會保險生育給付條件者，僅得擇一請領。",
+      "summary": "公教人員保險被保險人本人在保險有效期間分娩或早產可領生育給付；同時符合其他社會保險生育給付條件者，僅得擇一請領。請領權利時效依公教人員保險法第 38 條為十年，時間軸以出生日起算，實際以請求權可行使之日為準。",
       "phase": "first-year",
       "subsidyId": "civil-servant-insurance-family-and-parental-benefits",
       "appliesTo": {
@@ -302,14 +314,25 @@
         ]
       },
       "timing": {
-        "kind": "none"
+        "kind": "dated",
+        "anchor": "birthDate",
+        "offset": {
+          "amount": 120,
+          "unit": "months",
+          "direction": "after"
+        },
+        "bound": "deadline"
       },
-      "lastVerified": "2026-12-10"
+      "lastVerified": "2026-12-10",
+      "evidence": {
+        "quote": "請領本保險給付之權利，自請求權可行使之日起，因十年間不行使而當然消滅",
+        "sourceUrl": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=S0070001"
+      }
     },
     {
       "id": "claim-farmer-maternity",
       "title": "農民健康保險生育給付",
-      "summary": "農民健康保險被保險人分娩或早產，按事故發生當月投保金額一次給與三個月；同時符合其他社會保險生育給付條件時僅得擇一請領。",
+      "summary": "農民健康保險被保險人分娩或早產，按事故發生當月投保金額一次給與三個月；同時符合其他社會保險生育給付條件時僅得擇一請領。請求權時效依農民健康保險條例第 23 條為五年，時間軸以出生日起算，實際以得請領之日為準。",
       "phase": "first-year",
       "subsidyId": "farmer-health-insurance",
       "appliesTo": {
@@ -321,9 +344,20 @@
         ]
       },
       "timing": {
-        "kind": "none"
+        "kind": "dated",
+        "anchor": "birthDate",
+        "offset": {
+          "amount": 60,
+          "unit": "months",
+          "direction": "after"
+        },
+        "bound": "deadline"
       },
-      "lastVerified": "2026-12-10"
+      "lastVerified": "2026-12-10",
+      "evidence": {
+        "quote": "領取保險給付之請求權，自得請領之日起，因五年間不行使而消滅",
+        "sourceUrl": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0050084"
+      }
     },
     {
       "id": "parental-leave-allowance-step",
