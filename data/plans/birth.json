@@ -1,0 +1,394 @@
+{
+  "id": "birth",
+  "name": "我要生小孩：時間軸規劃",
+  "anchors": [
+    "dueDate",
+    "birthDate"
+  ],
+  "phases": [
+    {
+      "id": "pregnancy",
+      "label": "懷孕期"
+    },
+    {
+      "id": "first-60-days",
+      "label": "出生後前 60 天"
+    },
+    {
+      "id": "first-year",
+      "label": "出生後第一年"
+    },
+    {
+      "id": "early-childhood",
+      "label": "幼兒階段"
+    }
+  ],
+  "partnerNote": {
+    "father": "配偶（爸爸）可能可請陪產檢及陪產假與育兒留職停薪，詳見「產假、產檢假與陪產檢及陪產假」與留職停薪津貼的說明，實際資格請爸爸本人查看。",
+    "mother": "配偶（媽媽）可能可請產假並領生育給付，詳見各項說明，實際資格請媽媽本人查看。"
+  },
+  "notCovered": [
+    "收養、死產、流產與出生登記以外的特殊登記情形",
+    "未設籍或外籍父母的個案",
+    "六都以外縣市的地方生育補助（尚未收錄）",
+    "兒童預防接種與新生兒篩檢的時程（尚未收錄）"
+  ],
+  "steps": [
+    {
+      "id": "prenatal-checkups",
+      "title": "公費產檢與超音波",
+      "summary": "國民健康署提供孕婦 14 次公費產檢與 3 次公費超音波檢查；免申請，每次就診攜帶孕媽咪健康手冊及健保卡即可。",
+      "phase": "pregnancy",
+      "subsidyId": "public-prenatal-checkups",
+      "timing": {
+        "kind": "none"
+      },
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "leave-for-childbirth",
+      "title": "產假、產檢假與陪產檢及陪產假",
+      "summary": "受僱者分娩前後可請產假，妊娠期間有產檢假，配偶陪伴產檢或分娩前後可請陪產檢及陪產假。性別平等工作法於 115 年 11 月 13 日修正，修正條文的施行日期由行政院另定，實際天數與適用時間請洽雇主或勞動部。",
+      "phase": "pregnancy",
+      "timing": {
+        "kind": "none"
+      },
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "register-birth",
+      "title": "辦理新生兒出生登記",
+      "summary": "向戶政事務所辦理出生登記，法定至遲在出生後 60 日內；逾期戶政事務所仍會受理，並以書面催告。後面多項補助都要先完成出生登記。",
+      "phase": "first-60-days",
+      "timing": {
+        "kind": "dated",
+        "anchor": "birthDate",
+        "offset": {
+          "amount": 60,
+          "unit": "days",
+          "direction": "after"
+        },
+        "bound": "deadline"
+      },
+      "evidence": {
+        "quote": "戶籍登記之申請，應於事件發生或確定後三十日內為之。但出生登記至遲應於六十日內為之。前項戶籍登記之申請逾期者，戶政事務所仍應受理。",
+        "sourceUrl": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0030006"
+      },
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "newborn-health-insurance",
+      "title": "新生兒全民健保",
+      "summary": "在臺灣地區出生的新生嬰兒屬於全民健康保險的保險對象（全民健康保險法第 8 條）；加保與保費事宜請洽投保單位或健保署。",
+      "phase": "first-60-days",
+      "timing": {
+        "kind": "none"
+      },
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "apply-taipei-birth-subsidy",
+      "title": "申請臺北市生育補助",
+      "summary": "出生日次日起 60 日內申請，有正當理由並經戶政事務所核准可延長為一年；初設戶籍登記者另為一年內。",
+      "phase": "first-60-days",
+      "subsidyId": "taipei-birth-subsidy",
+      "appliesTo": {
+        "counties": [
+          "臺北市"
+        ]
+      },
+      "timing": {
+        "kind": "dated",
+        "anchor": "birthDate",
+        "offset": {
+          "amount": 60,
+          "unit": "days",
+          "direction": "after"
+        },
+        "bound": "deadline"
+      },
+      "evidence": {
+        "quote": "完成新生兒出生登記者，應於新生兒出生日之次日起六十日內提出申請。但有正當理由，並經戶政事務所核准者，得延長為一年。",
+        "sourceUrl": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL081869"
+      },
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "apply-newtaipei-birth-subsidy",
+      "title": "申請新北市生育獎勵金",
+      "summary": "出生次日起一年內至戶政事務所申請，逾期不受理，且須先在 60 日內辦妥出生登記。",
+      "phase": "first-year",
+      "subsidyId": "newtaipei-birth-subsidy",
+      "appliesTo": {
+        "counties": [
+          "新北市"
+        ]
+      },
+      "timing": {
+        "kind": "dated",
+        "anchor": "birthDate",
+        "offset": {
+          "amount": 12,
+          "unit": "months",
+          "direction": "after"
+        },
+        "bound": "deadline"
+      },
+      "evidence": {
+        "quote": "申請人應於新生兒出生之次日起六十日內辦妥出生登記，並於出生之次日起一年內，備妥國民身分證、印章及存摺影本，至各戶所申辦，逾期不受理。",
+        "sourceUrl": "https://web.law.ntpc.gov.tw/Scripts/FLAWDAT01.aspx?lncode=1C0020004"
+      },
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "apply-taoyuan-birth-subsidy",
+      "title": "申請桃園市生育津貼",
+      "summary": "符合出生前設籍條件者，出生次日起六個月內向戶政事務所申請；採「出生後連續設籍滿一年」方式者，申請期限另計，請洽戶政事務所。",
+      "phase": "first-year",
+      "subsidyId": "taoyuan-birth-subsidy",
+      "appliesTo": {
+        "counties": [
+          "桃園市"
+        ]
+      },
+      "timing": {
+        "kind": "dated",
+        "anchor": "birthDate",
+        "offset": {
+          "amount": 6,
+          "unit": "months",
+          "direction": "after"
+        },
+        "bound": "deadline"
+      },
+      "evidence": {
+        "quote": "應於新生兒出生之次日起六個月內，檢附申請表及相關證明文件",
+        "sourceUrl": "https://law.tycg.gov.tw/LawContent.aspx?id=GL001382"
+      },
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "apply-taichung-birth-subsidy",
+      "title": "申請臺中市生育津貼",
+      "summary": "出生次日起六個月內至戶政事務所申請，逾期視為放棄權利。",
+      "phase": "first-year",
+      "subsidyId": "taichung-birth-subsidy",
+      "appliesTo": {
+        "counties": [
+          "臺中市"
+        ]
+      },
+      "timing": {
+        "kind": "dated",
+        "anchor": "birthDate",
+        "offset": {
+          "amount": 6,
+          "unit": "months",
+          "direction": "after"
+        },
+        "bound": "deadline"
+      },
+      "evidence": {
+        "quote": "申請人應於新生兒出生之次日起六個月內，持申請人之國民身分證、印章至本市各區戶政事務所提出申請，逾期視為放棄權利。",
+        "sourceUrl": "https://law.taichung.gov.tw/LawContent.aspx?id=GL004113"
+      },
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "apply-tainan-birth-subsidy",
+      "title": "申請臺南市生育獎勵金",
+      "summary": "出生後 180 日內向戶政所申請，有正當理由經核准者不在此限。",
+      "phase": "first-year",
+      "subsidyId": "tainan-birth-subsidy",
+      "appliesTo": {
+        "counties": [
+          "臺南市"
+        ]
+      },
+      "timing": {
+        "kind": "dated",
+        "anchor": "birthDate",
+        "offset": {
+          "amount": 180,
+          "unit": "days",
+          "direction": "after"
+        },
+        "bound": "deadline"
+      },
+      "evidence": {
+        "quote": "申請人應於新生兒出生後一百八十日內，持國民身分證及印章，向申辦新生兒出生或初設戶籍登記之戶政所提出生育獎勵金之申請。但有正當理由經戶政所核准者，不在此限。",
+        "sourceUrl": "https://law01.tainan.gov.tw/glrsnewsout/LawContent.aspx?id=FL059800"
+      },
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "apply-kaohsiung-birth-subsidy",
+      "title": "申請高雄市生育津貼",
+      "summary": "出生之日起一年內向主管機關或受委託的戶政事務所申請，逾期不受理；收養等特殊情形的期限不同，請洽主管機關。",
+      "phase": "first-year",
+      "subsidyId": "kaohsiung-birth-subsidy",
+      "appliesTo": {
+        "counties": [
+          "高雄市"
+        ]
+      },
+      "timing": {
+        "kind": "dated",
+        "anchor": "birthDate",
+        "offset": {
+          "amount": 12,
+          "unit": "months",
+          "direction": "after"
+        },
+        "bound": "deadline"
+      },
+      "evidence": {
+        "quote": "申請生育津貼者，應於新生兒出生之日起一年內，繕具申請書及檢附申請人之身分證明文件、印章及郵政儲金簿或金融機構存摺封面影本，向主管機關提出申請，逾期不予受理。",
+        "sourceUrl": "https://outlaw.kcg.gov.tw/LawContent.aspx?id=GL000578"
+      },
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "claim-labor-maternity",
+      "title": "勞保生育給付與生育補助",
+      "summary": "女性勞保被保險人加保滿一定日數後分娩或早產，可領生育給付，政府加計生育補助合併發給至 10 萬元；請求權時效依勞工保險條例第 30 條為五年，自得請領之日起算。",
+      "phase": "first-year",
+      "subsidyId": "labor-insurance-maternity-benefit",
+      "appliesTo": {
+        "roles": [
+          "mother"
+        ],
+        "insurance": [
+          "labor"
+        ]
+      },
+      "timing": {
+        "kind": "none"
+      },
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "claim-birth-grant",
+      "title": "國民年金或未參加社會保險者的生育補助",
+      "summary": "115 年 1 月 1 日以後生產或早產的母親，若為國民年金被保險人或未參加相關社會保險，每胎可領 10 萬元生育補助；可在辦理出生登記時於戶政事務所一併申請。",
+      "phase": "first-year",
+      "subsidyId": "birth-grant",
+      "appliesTo": {
+        "roles": [
+          "mother"
+        ],
+        "insurance": [
+          "other"
+        ]
+      },
+      "timing": {
+        "kind": "none"
+      },
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "claim-civil-servant-maternity",
+      "title": "公教人員保險生育給付",
+      "summary": "公教人員保險被保險人本人在保險有效期間分娩或早產可領生育給付；同時符合其他社會保險生育給付條件者，僅得擇一請領。",
+      "phase": "first-year",
+      "subsidyId": "civil-servant-insurance-family-and-parental-benefits",
+      "appliesTo": {
+        "roles": [
+          "mother"
+        ],
+        "insurance": [
+          "civil"
+        ]
+      },
+      "timing": {
+        "kind": "none"
+      },
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "claim-farmer-maternity",
+      "title": "農民健康保險生育給付",
+      "summary": "農民健康保險被保險人分娩或早產，按事故發生當月投保金額一次給與三個月；同時符合其他社會保險生育給付條件時僅得擇一請領。",
+      "phase": "first-year",
+      "subsidyId": "farmer-health-insurance",
+      "appliesTo": {
+        "roles": [
+          "mother"
+        ],
+        "insurance": [
+          "farmer"
+        ]
+      },
+      "timing": {
+        "kind": "none"
+      },
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "parental-leave-allowance-step",
+      "title": "育兒（育嬰）留職停薪津貼",
+      "summary": "就業保險被保險人須先向投保單位辦妥留職停薪手續，再向勞保局申請津貼，請求權時效為 2 年。就業保險法已於 115 年 11 月 13 日三讀修正，給付月數與適用條件的施行日期請以勞動部公告為準。",
+      "phase": "first-year",
+      "subsidyId": "parental-leave-allowance",
+      "appliesTo": {
+        "insurance": [
+          "labor"
+        ]
+      },
+      "timing": {
+        "kind": "none"
+      },
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "childcare-allowance",
+      "title": "育兒津貼（未滿 2 歲）",
+      "summary": "未滿 2 歲、已完成出生登記的幼兒，不限家庭所得，每月可領育兒津貼；不能同時領托育補助或公費安置。",
+      "phase": "first-year",
+      "subsidyId": "childcare-allowance-under-2",
+      "timing": {
+        "kind": "none"
+      },
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "childcare-subsidy",
+      "title": "托育補助（未滿 2 歲）",
+      "summary": "送托公共化或準公共托育服務的未滿 2 歲幼兒可領托育費用補助；與育兒津貼擇一，不能同時領取。",
+      "phase": "first-year",
+      "subsidyId": "childcare-subsidy-under-2",
+      "timing": {
+        "kind": "none"
+      },
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "child-future-education-account-step",
+      "title": "兒童少年未來教育與發展帳戶",
+      "summary": "105 年 1 月 1 日以後出生的低收入戶或中低收入戶兒童，可開立未來教育與發展帳戶；縣市政府知悉符合條件後一個月內會通知申請。",
+      "phase": "early-childhood",
+      "subsidyId": "child-future-education-account",
+      "appliesTo": {
+        "incomeBands": [
+          "low",
+          "midlow"
+        ]
+      },
+      "timing": {
+        "kind": "none"
+      },
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "preschool-5y-allowance",
+      "title": "5 歲至入國小前幼兒就學補助",
+      "summary": "5 歲至入國民小學前的我國籍幼兒，不論是否就學，依出生次序每月領取補助；申請及撥付方式與育兒津貼相同。",
+      "phase": "early-childhood",
+      "subsidyId": "preschool-5y-subsidy",
+      "timing": {
+        "kind": "none"
+      },
+      "lastVerified": "2026-12-10"
+    }
+  ]
+}
