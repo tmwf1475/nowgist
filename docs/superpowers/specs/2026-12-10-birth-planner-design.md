@@ -28,22 +28,23 @@ A step has:
 - `id`, `title`, `summary`, `phase`.
 - `subsidyId` (optional): must exist in `data/subsidies/`; the step links to that page and shows its amount.
 - `appliesTo`: optional filters `roles` (mother, father), `insurance` (labor, civil, military, farmer, other), `incomeBands`, `counties`. Missing filter means "everyone".
-- `timing`: either `{ kind: "none" }` (no computable date; renders 「期限請洽主管機關」) or `{ anchor, offset: { amount, unit: "days"|"weeks"|"months" , direction: "before"|"after" }, bound: "deadline"|"opens" }`.
-- `evidence`: required whenever `timing.kind` is not `none`: `{ quote, sourceUrl }`; the quote is copied verbatim from the official page and checked by the same quote-verification helper used for subsidies.
+- `timing`: either `{ kind: "none" }` (no computable date; renders 「期限請洽主管機關」) or `{ kind: "dated", anchor, offset: { amount, unit: "days"|"weeks"|"months", direction: "before"|"after" }, bound: "deadline"|"opens" }`.
+- `evidence`: required whenever `timing.kind` is not `none`: `{ quote, sourceUrl }`; the quote is copied verbatim from the official page. As with subsidies, `npm run validate` only enforces that the evidence field is present; the drafter must make sure the quote really appears on the page (CLAUDE.md rule).
 - `lastVerified` date.
 
-Build-time checks: referenced `subsidyId` exists; every dated step has evidence; phases and anchors referenced exist; steps ordered consistently; stale `lastVerified` (more than 90 days) is flagged like subsidies.
+Build-time checks (`npm run validate` and the page loader): referenced `subsidyId` exists as a file in `data/subsidies/`; every dated step has evidence; each step's phase is declared; each dated step's anchor is listed in the plan's `anchors`; step ids are unique. Steps are sorted by phase order and date when rendered, so file order is not significant. A `lastVerified` older than 90 days is shown to visitors as the plan's verification date, not hidden.
 
 ## Questionnaire (browser)
 1. 角色：媽媽或爸爸.
 2. 日期：預產期, or choose 已出生 and enter the birth date (switches to post-birth mode).
 3. 設籍縣市 (22 counties, optional).
-4. 投保身分：勞保, 公保, 軍保, 農保, 其他或無投保 (optional; unanswered shows steps for all insurers grouped under "依你的投保身分").
+4. 投保身分：勞保, 公保, 軍保, 農保, 其他或無投保 (optional; an unanswered filter matches every step, and each card shows which insurance or county it applies to).
 5. 低收入戶或中低收入戶 (optional).
 Without JavaScript the page shows an explanation, like the eligibility checker. The submit button is disabled in static HTML (smoke-checked).
 
 ## Timeline (browser)
 - Computed by a pure function `buildTimeline(plan, answers, today)` in `src/lib/planner.ts`: filters steps by `appliesTo`, resolves dates from the anchor and offset, assigns a status (`overdue`, `soon` within 30 days, `upcoming`, `undated`), and sorts by phase then date.
+- Anchors: a step anchored on the birth date uses the entered birth date; if only a due date was entered, it uses the due date and the card says 「以預產期估算」. A step anchored on the due date is dropped once a birth date is entered. If neither date is entered, every step is shown without a date.
 - Display: four phase sections; each step is a card with date and the rule in words (e.g. 「出生日起算，期限內申請」 built from the offset), the subsidy name, amount and agency, and links to the subsidy page and official source. Status colors: gray (overdue), orange (within 30 days), green (upcoming), blue (undated, 「請洽主管機關」).
 - Summary at the top: number of steps and the nearest dated one.
 - Export: `.ics` calendar file generated in the browser for dated steps; print stylesheet for a clean printed list.
