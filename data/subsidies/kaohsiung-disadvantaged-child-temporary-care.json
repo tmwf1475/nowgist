@@ -1,0 +1,46 @@
+{
+  "id": "kaohsiung-disadvantaged-child-temporary-care",
+  "name": "高雄市弱勢兒童托育補助與臨時托育補助",
+  "agency": "高雄市政府社會局",
+  "category": "family",
+  "sourceUrl": "https://outlaw.kcg.gov.tw/LawContent.aspx?id=GL000577",
+  "summary": "設籍並實際居住高雄市、符合低收入戶或中低收入戶等資格的未滿二歲兒童，送托合規定的居家托育人員、托嬰中心或托育家園，可申請托育補助；因求職、職訓或家庭變故等臨時送托者可申請臨時托育補助。",
+  "amount": "臨時托育補助：每位兒童每小時 100 元，每年最高 240 小時；發展遲緩或身心障礙兒童每小時 120 元，每年最高 240 小時；托育補助金額依其他辦法與準公共要點標準核給",
+  "deadline": null,
+  "howToApply": "於送托之日起十五日內，備申請書、申請人與兒童身分文件、托育契約書或費用收據、存摺封面影本，向社會局提出。",
+  "eligibility": {
+    "counties": [
+      "高雄市"
+    ],
+    "incomeBands": [
+      "low",
+      "midlow"
+    ],
+    "requiresChildren": true,
+    "manualChecks": [
+      "兒童須未滿二歲（部分情形準用至滿三歲），設籍並實際居住高雄市",
+      "資格含高雄市列冊低收入戶、中低收入戶、因懷孕或生育遭遇困境的未成年人，或經評估認有必要者",
+      "同時符合準公共托育要點補助者，應優先申請準公共要點的補助"
+    ]
+  },
+  "lastVerified": "2026-12-10",
+  "status": "active",
+  "evidence": [
+    {
+      "field": "counties",
+      "quote": "設籍並實際居住本市"
+    },
+    {
+      "field": "incomeBands",
+      "quote": "本市列冊低收入戶或中低收入戶"
+    },
+    {
+      "field": "requiresChildren",
+      "quote": "未滿二歲兒童之父母雙方、單親一方、監護人或實際照顧者"
+    },
+    {
+      "field": "amount",
+      "quote": "依實際托育時數覈實補助每位兒童每小時新臺幣一百元；每位兒童每年最高補助二百四十小時"
+    }
+  ]
+}

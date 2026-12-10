@@ -1,0 +1,33 @@
+{
+  "id": "kaohsiung-birth-subsidy",
+  "name": "高雄市生育津貼",
+  "agency": "高雄市政府社會局（由各區戶政事務所受理）",
+  "category": "family",
+  "sourceUrl": "https://outlaw.kcg.gov.tw/LawContent.aspx?id=GL000578",
+  "summary": "在高雄市辦理出生登記或初設戶籍的新生兒，其父或母已設籍並實際居住高雄市滿十個月且申請時仍設籍者，可申請生育津貼，112 年 4 月 1 日以後出生每名新生兒 3 萬元。",
+  "amount": "每名新生兒新臺幣 3 萬元（112 年 4 月 1 日以後所生）",
+  "deadline": null,
+  "howToApply": "於新生兒出生之日起一年內，備申請書、申請人身分證明文件、印章與存摺封面影本，向主管機關或受委託的戶政事務所提出，逾期不受理。",
+  "eligibility": {
+    "counties": [
+      "高雄市"
+    ],
+    "manualChecks": [
+      "新生兒須在高雄市辦理出生登記或初設戶籍",
+      "新生兒出生當日，父或母須已設籍並實際居住高雄市滿十個月，且申請時仍設籍高雄市",
+      "已領取政府機關相同性質的其他補助或津貼者，不得重複申請"
+    ]
+  },
+  "lastVerified": "2026-12-10",
+  "status": "active",
+  "evidence": [
+    {
+      "field": "counties",
+      "quote": "新生兒出生當日，其父或母已設籍並實際居住本市滿十個月"
+    },
+    {
+      "field": "amount",
+      "quote": "每名新生兒之生育津貼發給新臺幣三萬元"
+    }
+  ]
+}

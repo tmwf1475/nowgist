@@ -1,0 +1,33 @@
+{
+  "id": "taoyuan-senior-love-card-medical-subsidy",
+  "name": "桃園市敬老愛心卡醫療費用補助",
+  "agency": "桃園市政府衛生局",
+  "category": "senior",
+  "sourceUrl": "https://law.tycg.gov.tw/LawContent.aspx?id=GL002744",
+  "summary": "設籍桃園市且持有有效敬老愛心卡的長者及身心障礙者，至特約醫療機構就醫時，可用卡內醫療點數折抵掛號費、門診基本部分負擔及醫療自費項目。",
+  "amount": "每人每月 100 點醫療點數，1 點折算新臺幣 1 元，當月用不完不得遞延",
+  "deadline": null,
+  "howToApply": "持敬老愛心卡至桃園市特約醫療機構就醫時出示卡片，由機構扣點折抵；敬老愛心卡的申請請洽桃園市政府。",
+  "eligibility": {
+    "counties": [
+      "桃園市"
+    ],
+    "manualChecks": [
+      "須持有桃園市政府核發、仍在有效期間的敬老愛心卡",
+      "補助對象為長者及身心障礙者，須本人就醫使用",
+      "須至桃園市的特約醫療機構就醫，點數不足的費用需另付"
+    ]
+  },
+  "lastVerified": "2026-12-10",
+  "status": "active",
+  "evidence": [
+    {
+      "field": "counties",
+      "quote": "設籍本市且持有桃園市政府核發有效期間之敬老愛心卡之長者及身心障礙者"
+    },
+    {
+      "field": "amount",
+      "quote": "每人每月補助醫療點數一百點，一點折算新臺幣一元"
+    }
+  ]
+}

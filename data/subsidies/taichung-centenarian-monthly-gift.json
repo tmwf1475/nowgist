@@ -1,0 +1,38 @@
+{
+  "id": "taichung-centenarian-monthly-gift",
+  "name": "臺中市百歲人瑞敬老禮金",
+  "agency": "臺中市政府社會局（由各區公所受理）",
+  "category": "senior",
+  "sourceUrl": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000345",
+  "summary": "年滿 100 歲、設籍臺中市且實際居住六個月以上、未經政府公費收容安置的市民，每月發給敬老禮金。",
+  "amount": "每月新臺幣 6,000 元",
+  "deadline": null,
+  "howToApply": "於屆滿百歲的生日當月，備身分證影本、戶口名簿或電子戶籍謄本、印章與郵局存簿影本，至各區公所申請，自申請當月起發給。",
+  "eligibility": {
+    "minAge": 100,
+    "counties": [
+      "臺中市"
+    ],
+    "manualChecks": [
+      "須實際居住臺中市六個月以上，虛設戶籍者不得申請",
+      "未經政府公費收容安置",
+      "死亡、戶籍遷出、出境逾六個月未入境等情形須由家屬申報並停發"
+    ]
+  },
+  "lastVerified": "2026-12-10",
+  "status": "active",
+  "evidence": [
+    {
+      "field": "minAge",
+      "quote": "年滿一百歲，設籍本市且實際居住六個月以上之市民"
+    },
+    {
+      "field": "counties",
+      "quote": "設籍本市且實際居住六個月以上"
+    },
+    {
+      "field": "amount",
+      "quote": "每月發給新臺幣六千元"
+    }
+  ]
+}
