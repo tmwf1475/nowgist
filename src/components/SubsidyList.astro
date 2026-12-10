@@ -1,0 +1,14 @@
+---
+import type { SubsidyView } from '../lib/load';
+interface Props { items: SubsidyView[] }
+const { items } = Astro.props;
+---
+{items.length === 0
+  ? <p>目前沒有符合的補助資料。</p>
+  : <ul>{items.map((s) => (
+      <li>
+        <a href={`/zh-tw/subsidies/${s.id}/`}>{s.name}</a>
+        {s.expired && <span class="badge">已截止</span>}
+        <small>｜{s.agency}｜{s.amount}</small>
+      </li>
+    ))}</ul>}
