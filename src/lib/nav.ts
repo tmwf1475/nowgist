@@ -31,6 +31,7 @@ const CITY_LINKS: NavLink[] = MAIN_CITIES.map((c) => ({ label: c, href: `/zh-tw/
 
 export const PLAN_LINKS: Record<string, NavLink> = {
   birth: { label: '我要生小孩', href: '/zh-tw/plan/birth/', desc: '輸入預產期或出生日，產出時間軸與截止日' },
+  'laid-off': { label: '被資遣了', href: '/zh-tw/plan/laid-off/', desc: '輸入離職日，列出失業給付等申請期限' },
 };
 
 export function buildNav(planIds: readonly string[]): NavItem[] {

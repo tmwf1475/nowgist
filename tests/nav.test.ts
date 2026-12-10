@@ -46,3 +46,10 @@ describe('buildNav', () => {
     expect(links).toContain('/zh-tw/plan/birth/');
   });
 });
+
+describe('buildNav: laid-off', () => {
+  it('lists the laid-off plan link when that plan exists', () => {
+    const links = buildNav(['birth', 'laid-off']).flatMap((n) => n.groups.flatMap((g) => g.links.map((l) => l.href)));
+    expect(links).toContain('/zh-tw/plan/laid-off/');
+  });
+});
