@@ -8,6 +8,7 @@ export interface Answers {
   role: Role;
   dueDate?: string;
   birthDate?: string;
+  separationDate?: string;
   county?: County;
   insurance?: Insurance;
   incomeBand?: IncomeBand;
@@ -26,7 +27,7 @@ export interface TimelineItem {
 export interface TimelinePhase { id: string; label: string; items: TimelineItem[] }
 export interface Timeline { phases: TimelinePhase[]; total: number; next: TimelineItem | null }
 
-const ANCHOR_LABELS = { dueDate: '預產期', birthDate: '出生日' } as const;
+const ANCHOR_LABELS = { dueDate: '預產期', birthDate: '出生日', separationDate: '離職日' } as const;
 const UNIT_LABELS = { days: '天', weeks: '週', months: '個月' } as const;
 const SOON_DAYS = 30;
 
@@ -58,6 +59,7 @@ function shift(date: string, o: DatedTiming['offset']): string {
 type Resolved = 'skip' | { date: string | null; estimated: boolean };
 
 function resolveAnchor(anchor: DatedTiming['anchor'], a: Answers): Resolved {
+  if (anchor === 'separationDate') return { date: a.separationDate ?? null, estimated: false };
   if (anchor === 'birthDate') {
     if (a.birthDate) return { date: a.birthDate, estimated: false };
     if (a.dueDate) return { date: a.dueDate, estimated: true };

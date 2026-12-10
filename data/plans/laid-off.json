@@ -1,0 +1,102 @@
+{
+  "id": "laid-off",
+  "name": "被資遣了：失業補助時間軸",
+  "anchors": [
+    "separationDate"
+  ],
+  "phases": [
+    {
+      "id": "right-after",
+      "label": "離職後"
+    },
+    {
+      "id": "job-search",
+      "label": "求職期間"
+    }
+  ],
+  "steps": [
+    {
+      "id": "apply-unemployment-benefit",
+      "title": "申請失業給付",
+      "summary": "非自願離職者向公立就業服務機構辦理求職登記，申請失業認定；初次申請須在離職退保後 2 年內提出，時間軸以離職日估算，實際以退保日為準。是否屬於非自願離職、投保年資是否足夠，請依勞動部說明確認。",
+      "phase": "right-after",
+      "subsidyId": "unemployment-benefit",
+      "timing": {
+        "kind": "dated",
+        "anchor": "separationDate",
+        "offset": {
+          "amount": 24,
+          "unit": "months",
+          "direction": "after"
+        },
+        "bound": "deadline"
+      },
+      "evidence": {
+        "quote": "初次申請失業給付者，應於離職退保後2年內提出",
+        "sourceUrl": "https://www.mol.gov.tw/1607/28162/28472/28480/28482/29195/post"
+      },
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "unemployed-nhi-premium",
+      "title": "失業期間健保費補助",
+      "summary": "領取失業給付期間，本人及隨同加保的眷屬，健保自付保險費可獲補助，請洽勞保局確認申請方式。",
+      "phase": "job-search",
+      "subsidyId": "unemployed-nhi-premium-subsidy",
+      "timing": {
+        "kind": "none"
+      },
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "early-reemployment-bonus-step",
+      "title": "提早就業獎助津貼",
+      "summary": "領失業給付期間若在請領期限屆滿前找到工作並參加就業保險滿 3 個月，可請領尚未領取失業給付的 50%，一次發給。",
+      "phase": "job-search",
+      "subsidyId": "early-reemployment-bonus",
+      "timing": {
+        "kind": "none"
+      },
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "midage-employment-subsidies",
+      "title": "中高齡失業者訓練與創業貸款補貼",
+      "summary": "年滿 45 歲的失業者，可到公立就業服務機構登記求職並詢問職業訓練、創業貸款利息補貼與跨域就業補助。",
+      "phase": "job-search",
+      "subsidyId": "midage-unemployed-employment-subsidies",
+      "timing": {
+        "kind": "none"
+      },
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "mass-layoff-living-subsidy",
+      "title": "大量解僱訴訟期間必要生活費用補助",
+      "summary": "僅適用大量解僱勞工提起訴訟的情形；生活費用補助至遲應自解僱之日起六個月內申請，時間軸以離職日代替解僱日估算。",
+      "phase": "job-search",
+      "subsidyId": "mass-layoff-litigation-living-subsidy",
+      "timing": {
+        "kind": "dated",
+        "anchor": "separationDate",
+        "offset": {
+          "amount": 6,
+          "unit": "months",
+          "direction": "after"
+        },
+        "bound": "deadline"
+      },
+      "evidence": {
+        "quote": "申請前項補助者，至遲應自解僱之日起六個月內為之",
+        "sourceUrl": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0020011"
+      },
+      "lastVerified": "2026-12-10"
+    }
+  ],
+  "notCovered": [
+    "資遣費、預告期間與特休折算等勞基法權益（尚未收錄）",
+    "自願離職或投保年資不足者是否符合失業給付，請向就業服務機構確認",
+    "離職後健保與勞保的轉換加保（尚未收錄）",
+    "六都以外地方政府的失業或就業補助（尚未收錄）"
+  ]
+}

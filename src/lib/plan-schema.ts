@@ -3,7 +3,7 @@ import { COUNTIES, INCOME_BANDS, isoDate } from './schema';
 
 export const ROLES = ['mother', 'father'] as const;
 export const INSURANCES = ['labor', 'civil', 'military', 'farmer', 'other'] as const;
-export const ANCHORS = ['dueDate', 'birthDate'] as const;
+export const ANCHORS = ['dueDate', 'birthDate', 'separationDate'] as const;
 export const UNITS = ['days', 'weeks', 'months'] as const;
 
 export type Role = (typeof ROLES)[number];
