@@ -1,0 +1,41 @@
+{
+  "id": "military-insurance-family-and-parental-benefits",
+  "name": "軍人保險育嬰留職停薪津貼與眷屬喪葬津貼",
+  "agency": "國防部（軍人保險）",
+  "category": "family",
+  "sourceUrl": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=F0050001",
+  "summary": "軍人保險被保險人保險年資滿一年、子女滿三歲前辦理育嬰留職停薪並選擇繼續加保者，可領育嬰留職停薪津貼；眷屬因疾病或意外傷害死亡時，可領眷屬喪葬津貼。",
+  "amount": "育嬰留職停薪津貼按前六個月平均保險基數的 60% 計算，按月發給，最長 6 個月；眷屬喪葬津貼：父母及配偶 3 個基數，12 歲以上未滿 25 歲子女 2 個基數，已出生登記且未滿 12 歲子女 1 個基數",
+  "deadline": null,
+  "howToApply": "向所屬部隊與承保機構辦理；育嬰留職停薪可遞延三年繳納自付保險費。請領文件請洽承保機構。",
+  "eligibility": {
+    "statuses": [
+      "worker"
+    ],
+    "manualChecks": [
+      "須為軍人保險被保險人",
+      "育嬰津貼須保險年資滿一年、子女未滿三歲，並選擇繼續加保；同時撫育二名以上子女以請領一人為限",
+      "眷屬喪葬津貼同一眷屬有多名被保險人符合時，須協商推由一人請領，被保險人的父母或養父母死亡時僅能擇一請領"
+    ]
+  },
+  "lastVerified": "2026-12-10",
+  "status": "active",
+  "evidence": [
+    {
+      "field": "statuses",
+      "quote": "本條例所稱之軍人，係指現役軍官、士官、士兵"
+    },
+    {
+      "field": "amount",
+      "quote": "以被保險人育嬰留職停薪當月起，前六個月平均保險基數百分之六十計算"
+    },
+    {
+      "field": "amount",
+      "quote": "最長發給六個月"
+    },
+    {
+      "field": "amount",
+      "quote": "父母及配偶，給付三個基數"
+    }
+  ]
+}
