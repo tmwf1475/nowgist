@@ -47,8 +47,10 @@ import { NAV } from '../lib/nav';
   }
   // Sync aria-expanded with the real state (hover/focus open panels via CSS).
   function sync(item: HTMLElement) {
+    // Below 768px the panels are an accordion: hover/focus do not show them (see Base.astro).
+    const hoverOpens = !window.matchMedia('(max-width: 767px)').matches;
     const shown = !item.classList.contains('closed') &&
-      (item.classList.contains('open') || item.matches(':hover') || item.matches(':focus-within'));
+      (item.classList.contains('open') || (hoverOpens && (item.matches(':hover') || item.matches(':focus-within'))));
     toggleOf(item)?.setAttribute('aria-expanded', String(shown));
   }
   const closeAll = () => items.forEach((i) => { setOpen(i, false); i.classList.remove('closed'); });
@@ -62,7 +64,11 @@ import { NAV } from '../lib/nav';
       for (const other of items) if (other !== item) other.classList.remove('closed');
       sync(item);
     });
-    item.addEventListener('mouseleave', () => { item.classList.remove('closed'); sync(item); });
+    item.addEventListener('mouseleave', () => {
+      // A panel closed while its toggle still has focus must stay closed, else :focus-within reopens it.
+      if (!item.contains(document.activeElement)) item.classList.remove('closed');
+      sync(item);
+    });
     item.addEventListener('focusout', () => setTimeout(() => sync(item), 0));
     toggleOf(item)?.addEventListener('click', () => {
       const willOpen = toggleOf(item)?.getAttribute('aria-expanded') !== 'true';
