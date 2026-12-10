@@ -1,50 +1,83 @@
 ---
 import Base from '../../layouts/Base.astro';
-import { daysBetween, today } from '../../lib/dates';
-import { CATEGORY_LABELS } from '../../lib/labels';
+import SearchBox from '../../components/SearchBox.astro';
+import { closingSoon, recentlyVerified } from '../../lib/browse';
+import { today } from '../../lib/dates';
 import { loadSubsidies } from '../../lib/load';
+import { COUNTY_SLUGS, MAIN_CITIES } from '../../lib/nav';
+import { SCENARIOS } from '../../lib/scenarios';
 
 const all = loadSubsidies();
-const now = today();
-const closingSoon = all.filter(
-  (s) => !s.expired && s.deadline !== null && daysBetween(now, s.deadline) <= 30,
-);
-const groups = Object.entries(CATEGORY_LABELS)
-  .map(([key, label]) => ({ key, label, items: all.filter((s) => s.category === key) }))
-  .filter((g) => g.items.length > 0);
+const closing = closingSoon(all, today(), 30);
+const recent = recentlyVerified(all, 6);
 ---
 <Base
   title="台灣補助與福利查詢 | NowGist"
   description="整理台灣政府補助與福利的金額、資格與截止日，並提供資格檢查工具。"
   lang="zh-Hant-TW"
 >
-  <h1>台灣補助與福利</h1>
-  <p>整理官方公開資訊，附上原文依據與核對日期。<a href="/zh-tw/check/">→ 資格檢查：我可能符合哪些補助？</a></p>
+  <section class="hero">
+    <h1>台灣補助與福利</h1>
+    <p>整理官方公開資訊，附上原文依據與核對日期。</p>
+    <SearchBox id="hero-search" label="搜尋補助" />
+    <p><a class="cta" href="/zh-tw/check/">資格檢查：我可能符合哪些補助？</a></p>
+  </section>
 
   {all.length === 0 && <p>資料整理中，敬請期待。</p>}
 
-  {closingSoon.length > 0 && (
-    <section>
-      <h2>即將截止（30 天內）</h2>
-      <ul>
-        {closingSoon.map((s) => (
-          <li><a href={`/zh-tw/subsidies/${s.id}/`}>{s.name}</a>（截止 {s.deadline}）</li>
+  <section id="closing">
+    <h2>即將截止（30 天內）</h2>
+    {closing.length > 0 ? (
+      <ul class="cards">
+        {closing.map((s) => (
+          <li><a href={`/zh-tw/subsidies/${s.id}/`}>{s.name}</a><small>截止 {s.deadline}</small></li>
         ))}
       </ul>
-    </section>
-  )}
+    ) : (
+      <p>30 天內沒有即將截止的補助。</p>
+    )}
+  </section>
 
-  {groups.map((g) => (
-    <section>
-      <h2>{g.label}</h2>
-      <ul>
-        {g.items.map((s) => (
-          <li>
-            <a href={`/zh-tw/subsidies/${s.id}/`}>{s.name}</a>
-            {s.expired && <span class="badge">已截止</span>}
-          </li>
+  <section>
+    <h2>你的情況是？</h2>
+    <ul class="cards">
+      {Object.entries(SCENARIOS).map(([key, s]) => (
+        <li><a href={`/zh-tw/check/?scenario=${key}`}>{s.label}</a></li>
+      ))}
+    </ul>
+  </section>
+
+  <section>
+    <h2>依縣市看</h2>
+    <ul class="cards">
+      {MAIN_CITIES.map((c) => <li><a href={`/zh-tw/county/${COUNTY_SLUGS[c]}/`}>{c}</a></li>)}
+      <li><a href="/zh-tw/subsidies/#counties">其他縣市</a></li>
+    </ul>
+  </section>
+
+  <section id="recent">
+    <h2>最近新增</h2>
+    {recent.length > 0 ? (
+      <ul class="cards">
+        {recent.map((s) => (
+          <li><a href={`/zh-tw/subsidies/${s.id}/`}>{s.name}</a><small>核對日期 {s.lastVerified}</small></li>
         ))}
       </ul>
-    </section>
-  ))}
+    ) : (
+      <p>目前還沒有新增的補助資料。</p>
+    )}
+  </section>
+
+  <p class="notice">每筆資料都來自官方原文並附核對日期；本站為民間整理，非政府網站，實際資格與金額以主管機關審核為準。</p>
 </Base>
+
+<style>
+  .hero { padding: 1rem 0 0.5rem; }
+  .hero :global(.search) { max-width: 40rem; }
+  .hero :global(.search input) { border: 1px solid #c7d0da; font-size: 1.1rem; padding: .8rem 1rem; }
+  .hero :global(.search button) { font-size: 1.1rem; padding: .8rem 1.2rem; }
+  .cta { display: inline-block; margin-top: .8rem; padding: .6rem 1rem; background: #1b4965; color: #fff; border-radius: 4px; text-decoration: none; }
+  .cards { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(12rem, 1fr)); gap: .6rem; }
+  .cards li { border: 1px solid #dde3ea; border-radius: 6px; padding: .6rem .8rem; }
+  .cards small { display: block; color: #55606e; }
+</style>

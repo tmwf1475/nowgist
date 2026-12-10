@@ -1,0 +1,89 @@
+---
+interface Props { id?: string; label?: string }
+const { id = 'site-search', label = '全站搜尋' } = Astro.props;
+---
+<form class="search" role="search" aria-label={label} action="/zh-tw/search/" method="get" data-search>
+  <label class="sr-only" for={id}>搜尋補助</label>
+  <input id={id} name="q" type="search" autocomplete="off" placeholder="搜尋補助，例如：生育、租金、長者" role="combobox" aria-expanded="false" aria-controls={`${id}-list`} aria-autocomplete="list" />
+  <button type="submit">搜尋</button>
+  <ul id={`${id}-list`} class="suggest" role="listbox" hidden></ul>
+</form>
+
+<script>
+  import { search, type SearchEntry } from '../lib/search';
+
+  let pending: Promise<SearchEntry[]> | null = null;
+  function load(): Promise<SearchEntry[]> {
+    pending ??= fetch('/zh-tw/search-index.json')
+      .then((r) => {
+        if (!r.ok) throw new Error(String(r.status));
+        return r.json() as Promise<SearchEntry[]>;
+      })
+      .catch(() => {
+        pending = null; // allow a retry after a transient failure
+        return [] as SearchEntry[];
+      });
+    return pending;
+  }
+
+  for (const form of document.querySelectorAll<HTMLFormElement>('form[data-search]')) {
+    const input = form.querySelector('input') as HTMLInputElement;
+    const list = form.querySelector('ul') as HTMLUListElement;
+    let active = -1;
+
+    const close = () => { list.hidden = true; input.setAttribute('aria-expanded', 'false'); input.removeAttribute('aria-activedescendant'); active = -1; };
+    const options = () => [...list.querySelectorAll<HTMLLIElement>('li')];
+    const mark = () => {
+      options().forEach((li, i) => li.setAttribute('aria-selected', String(i === active)));
+      if (active >= 0) input.setAttribute('aria-activedescendant', options()[active].id);
+      else input.removeAttribute('aria-activedescendant');
+    };
+
+    async function render() {
+      const q = input.value.trim();
+      if (q === '') return close();
+      const data = await load();
+      if (input.value.trim() !== q) return; // input changed while loading
+      const hits = search(data, q, 8);
+      list.replaceChildren(
+        ...hits.map((h, i) => {
+          const li = document.createElement('li');
+          li.id = `${list.id}-opt-${i}`;
+          li.setAttribute('role', 'option');
+          li.setAttribute('aria-selected', 'false');
+          const a = document.createElement('a');
+          a.href = `/zh-tw/subsidies/${h.id}/`;
+          a.textContent = h.counties.length > 0 ? `${h.name}（${h.counties.join('、')}）` : h.name;
+          li.appendChild(a);
+          return li;
+        }),
+      );
+      list.hidden = hits.length === 0;
+      input.setAttribute('aria-expanded', String(hits.length > 0));
+      active = -1;
+      input.removeAttribute('aria-activedescendant');
+    }
+
+    form.addEventListener('submit', (ev) => {
+      ev.preventDefault();
+      const q = input.value.trim();
+      // Fragment, not query string: it is never sent to the server.
+      location.assign(`/zh-tw/search/#q=${encodeURIComponent(q)}`);
+    });
+    list.addEventListener('mousedown', (ev) => ev.preventDefault()); // keep focus so a click on a suggestion is not lost
+    form.addEventListener('focusout', (ev) => {
+      const to = ev.relatedTarget as Node | null;
+      if (!to || !form.contains(to)) close();
+    });
+    input.addEventListener('focus', () => { void load(); });
+    input.addEventListener('input', () => { void render(); });
+    input.addEventListener('keydown', (ev) => {
+      const opts = options();
+      if (ev.key === 'ArrowDown' && opts.length) { ev.preventDefault(); active = (active + 1) % opts.length; mark(); }
+      else if (ev.key === 'ArrowUp' && opts.length) { ev.preventDefault(); active = (active - 1 + opts.length) % opts.length; mark(); }
+      else if (ev.key === 'Enter' && active >= 0) { ev.preventDefault(); opts[active].querySelector('a')?.click(); }
+      else if (ev.key === 'Escape') close();
+    });
+    document.addEventListener('click', (ev) => { if (!form.contains(ev.target as Node)) close(); });
+  }
+</script>

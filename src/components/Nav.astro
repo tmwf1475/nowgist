@@ -1,0 +1,108 @@
+---
+import { NAV } from '../lib/nav';
+---
+<button id="menu-btn" class="menu-btn" aria-expanded="false" aria-controls="main-nav">選單</button>
+<nav id="main-nav" class="main-nav" aria-label="主選單">
+  <ul class="menu">
+    {NAV.map((item, i) => (
+      <li class="menu-item" data-menu>
+        <a class="top" href={item.href}>{item.label}{item.soon && <span class="soon">即將推出</span>}</a>
+        <button class="menu-toggle" aria-expanded="false" aria-controls={`panel-${i}`} aria-label={`展開${item.label}選單`}>▾</button>
+        <div class="panel" id={`panel-${i}`}>
+          {item.groups.map((g) => (
+            <div class="group">
+              <p class="group-title">{g.title}</p>
+              <ul>
+                {g.links.map((l) => (
+                  <li>
+                    <a
+                      href={l.href}
+                      class:list={{ soon: l.soon }}
+                      {...(l.external ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
+                    >
+                      {l.label}{l.external && <span aria-hidden="true"> ↗</span>}{l.external && <span class="sr-only">（開新分頁）</span>}
+                    </a>
+                    {l.desc && <small>{l.desc}</small>}
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ))}
+        </div>
+      </li>
+    ))}
+  </ul>
+</nav>
+
+<script>
+  const items = [...document.querySelectorAll<HTMLElement>('[data-menu]')];
+  const btn = document.getElementById('menu-btn') as HTMLButtonElement;
+  const nav = document.getElementById('main-nav') as HTMLElement;
+  const toggleOf = (item: HTMLElement) => item.querySelector<HTMLButtonElement>('.menu-toggle');
+
+  function setOpen(item: HTMLElement | null, open: boolean) {
+    if (!item) return;
+    item.classList.toggle('open', open);
+    toggleOf(item)?.setAttribute('aria-expanded', String(open));
+  }
+  // Sync aria-expanded with the real state (hover/focus open panels via CSS).
+  function sync(item: HTMLElement) {
+    // Below 768px the panels are an accordion: hover/focus do not show them (see Base.astro).
+    const hoverOpens = !window.matchMedia('(max-width: 767px)').matches;
+    const shown = !item.classList.contains('closed') &&
+      (item.classList.contains('open') || (hoverOpens && (item.matches(':hover') || item.matches(':focus-within'))));
+    toggleOf(item)?.setAttribute('aria-expanded', String(shown));
+  }
+  const closeAll = () => items.forEach((i) => { setOpen(i, false); i.classList.remove('closed'); });
+
+  for (const item of items) {
+    item.addEventListener('mouseenter', () => { item.classList.remove('closed'); sync(item); });
+    item.addEventListener('focusin', (ev) => {
+      // Focus moving within the same item (e.g. Escape returning focus to the toggle) must not reopen it.
+      const from = ev.relatedTarget as Node | null;
+      if (!(from && item.contains(from))) item.classList.remove('closed');
+      for (const other of items) if (other !== item) other.classList.remove('closed');
+      sync(item);
+    });
+    item.addEventListener('mouseleave', () => {
+      // A panel closed while its toggle still has focus must stay closed, else :focus-within reopens it.
+      if (!item.contains(document.activeElement)) item.classList.remove('closed');
+      sync(item);
+    });
+    item.addEventListener('focusout', () => setTimeout(() => sync(item), 0));
+    toggleOf(item)?.addEventListener('click', () => {
+      const willOpen = toggleOf(item)?.getAttribute('aria-expanded') !== 'true';
+      closeAll();
+      item.classList.remove('closed');
+      setOpen(item, willOpen);
+      if (!willOpen) item.classList.add('closed');
+    });
+  }
+  btn.addEventListener('click', () => {
+    const open = !nav.classList.contains('open');
+    nav.classList.toggle('open', open);
+    btn.setAttribute('aria-expanded', String(open));
+  });
+  document.addEventListener('keydown', (ev) => {
+    if (ev.key !== 'Escape') return;
+    const inSearch = !!(ev.target as HTMLElement).closest('form[data-search]');
+    const focusInNav = nav.contains(document.activeElement);
+    for (const item of items) {
+      const visible = toggleOf(item)?.getAttribute('aria-expanded') === 'true';
+      if (!visible) continue;
+      const hadFocus = item.contains(document.activeElement);
+      setOpen(item, false);
+      item.classList.add('closed');
+      toggleOf(item)?.setAttribute('aria-expanded', 'false');
+      if (hadFocus) toggleOf(item)?.focus();
+    }
+    if (inSearch) return; // Escape in the search box must not close the mobile nav
+    const wasOpen = nav.classList.contains('open');
+    nav.classList.remove('open');
+    btn.setAttribute('aria-expanded', 'false');
+    if (wasOpen && focusInNav && window.matchMedia('(max-width: 767px)').matches) btn.focus();
+  });
+  document.addEventListener('click', (ev) => {
+    if (!(ev.target as HTMLElement).closest('[data-menu]')) closeAll();
+  });
+</script>

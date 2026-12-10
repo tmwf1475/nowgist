@@ -1,0 +1,10 @@
+---
+import Base from '../layouts/Base.astro';
+interface Props { title: string; description: string }
+const { title, description } = Astro.props;
+---
+<Base title={`${title} | NowGist`} description={description} lang="zh-Hant-TW" noindex>
+  <h1>{title}</h1>
+  <p class="notice">{description}</p>
+  <p>目前可以先使用：<a href="/zh-tw/check/">資格檢查</a>、<a href="/zh-tw/subsidies/">補助查詢</a>。</p>
+</Base>

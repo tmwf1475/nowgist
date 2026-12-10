@@ -44,10 +44,47 @@ export function missingPages(distDir: string, subsidyIds: string[]): string[] {
 export function checkFormIsInert(distDir: string): string[] {
   const file = join(distDir, 'zh-tw/check/index.html');
   if (!existsSync(file)) return ['check page missing: zh-tw/check/index.html'];
-  const html = readFileSync(file, 'utf8');
+  // The header search form (data-search) legitimately has an enabled submit button.
+  const html = readFileSync(file, 'utf8').replace(/<form\b[^>]*\bdata-search\b[^>]*>[\s\S]*?<\/form>/g, '');
   const buttons = [...html.matchAll(/<button\b[^>]*>/g)].map((m) => m[0]).filter((b) => /\btype=["']?submit/.test(b));
   if (buttons.length === 0 || buttons.some((b) => !/\sdisabled(?=[\s=>/])/.test(b))) {
     return ['check page submit button must be disabled in static HTML'];
   }
   return [];
+}
+
+export function missingExtraPages(distDir: string, paths: string[]): string[] {
+  return paths.filter((p) => !existsSync(join(distDir, p)));
+}
+
+export function missingNoindex(distDir: string, files: string[]): string[] {
+  const bad: string[] = [];
+  for (const f of files) {
+    const full = join(distDir, f);
+    const html = existsSync(full) ? readFileSync(full, 'utf8') : '';
+    if (!/<meta[^>]+name="robots"[^>]+content="[^"]*noindex/.test(html)) {
+      bad.push(`${f} must carry <meta name="robots" content="noindex">`);
+    }
+  }
+  return bad;
+}
+
+/** Pages whose subsidy list is empty must be noindex; pages with items must stay indexable. */
+export function splitByEmpty(pages: { file: string; count: number }[]): { empty: string[]; filled: string[] } {
+  return {
+    empty: pages.filter((p) => p.count === 0).map((p) => p.file),
+    filled: pages.filter((p) => p.count > 0).map((p) => p.file),
+  };
+}
+
+export function unexpectedNoindex(distDir: string, files: string[]): string[] {
+  const bad: string[] = [];
+  for (const f of files) {
+    const full = join(distDir, f);
+    if (!existsSync(full)) continue;
+    if (/<meta[^>]+name="robots"[^>]+content="[^"]*noindex/.test(readFileSync(full, 'utf8'))) {
+      bad.push(`${f} has items and must not be noindex`);
+    }
+  }
+  return bad;
 }

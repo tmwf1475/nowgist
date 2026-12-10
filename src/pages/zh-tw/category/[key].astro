@@ -1,0 +1,19 @@
+---
+import Base from '../../../layouts/Base.astro';
+import SubsidyList from '../../../components/SubsidyList.astro';
+import { CATEGORY_LABELS } from '../../../lib/labels';
+import { loadSubsidies } from '../../../lib/load';
+import { byCategory } from '../../../lib/browse';
+
+export function getStaticPaths() {
+  return Object.keys(CATEGORY_LABELS).map((key) => ({ params: { key } }));
+}
+const { key } = Astro.params;
+const label = CATEGORY_LABELS[key as keyof typeof CATEGORY_LABELS];
+const items = byCategory(loadSubsidies(), key as string);
+---
+<Base title={`${label} | NowGist`} description={`${label}相關的補助與福利。`} lang="zh-Hant-TW" noindex={items.length === 0}>
+  <p><a href="/zh-tw/subsidies/">← 全部補助</a></p>
+  <h1>{label}</h1>
+  <SubsidyList items={items} scope={`${label}類補助`} />
+</Base>

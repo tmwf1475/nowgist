@@ -1,0 +1,14 @@
+---
+import type { SubsidyView } from '../lib/load';
+interface Props { items: SubsidyView[]; scope?: string }
+const { items, scope = '這個分類的補助' } = Astro.props;
+---
+{items.length === 0
+  ? <p class="notice"><strong>即將推出</strong>：{scope}尚未整理完成。你可以先看<a href="/zh-tw/subsidies/">全部補助</a>，或使用<a href="/zh-tw/check/">資格檢查</a>。</p>
+  : <ul>{items.map((s) => (
+      <li>
+        <a href={`/zh-tw/subsidies/${s.id}/`}>{s.name}</a>
+        {s.expired && <span class="badge">已截止</span>}
+        <small>｜{s.agency}｜{s.amount}</small>
+      </li>
+    ))}</ul>}

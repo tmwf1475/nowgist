@@ -1,0 +1,60 @@
+---
+import Base from '../../layouts/Base.astro';
+---
+<Base title="搜尋補助 | NowGist" description="搜尋台灣政府補助與福利。" lang="zh-Hant-TW" noindex>
+  <h1>搜尋結果</h1>
+  <noscript><p class="notice">搜尋需要啟用 JavaScript。你也可以改用<a href="/zh-tw/subsidies/">全部補助列表</a>。</p></noscript>
+  <p id="search-summary" aria-live="polite"></p>
+  <ul id="search-results"></ul>
+  <p id="search-empty" hidden>找不到符合的補助。試試別的關鍵字，或使用<a href="/zh-tw/check/">資格檢查</a>、<a href="/zh-tw/subsidies/">全部補助列表</a>。</p>
+</Base>
+
+<script>
+  import { search, type SearchEntry } from '../../lib/search';
+
+  const summary = document.getElementById('search-summary')!;
+  const list = document.getElementById('search-results')!;
+  const empty = document.getElementById('search-empty')!;
+  const inputs = document.querySelectorAll<HTMLInputElement>('form[data-search] input');
+
+  // Prefer #q= (never sent to the server); fall back to ?q= for old links.
+  function readQuery(): string {
+    const fromHash = new URLSearchParams(location.hash.replace(/^#/, '')).get('q');
+    return (fromHash ?? new URLSearchParams(location.search).get('q') ?? '').trim();
+  }
+
+  async function run() {
+    const q = readQuery();
+    inputs.forEach((i) => { i.value = q; });
+    empty.hidden = true;
+    list.replaceChildren();
+    if (q === '') { summary.textContent = '請在上方輸入關鍵字。'; return; }
+    try {
+      const r = await fetch('/zh-tw/search-index.json');
+      if (!r.ok) throw new Error(String(r.status));
+      const hits = search((await r.json()) as SearchEntry[], q);
+      if (readQuery() !== q) return; // a newer search started meanwhile
+      summary.textContent = `「${q}」共 ${hits.length} 筆`;
+      empty.hidden = hits.length > 0;
+      list.replaceChildren(
+        ...hits.map((h) => {
+          const li = document.createElement('li');
+          const a = document.createElement('a');
+          a.href = `/zh-tw/subsidies/${h.id}/`;
+          a.textContent = h.name;
+          li.appendChild(a);
+          li.appendChild(document.createTextNode(`｜${h.agency}｜${h.summary}`));
+          return li;
+        }),
+      );
+    } catch {
+      summary.textContent = '';
+      const a = document.createElement('a');
+      a.href = '/zh-tw/subsidies/';
+      a.textContent = '全部補助列表';
+      summary.append('搜尋暫時無法使用，請改用', a, '。');
+    }
+  }
+  window.addEventListener('hashchange', () => { void run(); });
+  void run();
+</script>

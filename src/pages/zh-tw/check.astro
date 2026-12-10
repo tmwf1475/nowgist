@@ -18,6 +18,8 @@ const payload = JSON.stringify(items).replace(/</g, '\\u003c');
 
   <noscript><p class="notice">此工具需要啟用 JavaScript 才能使用；你的答案不會被送出。</p></noscript>
 
+  <p id="scenario-note" class="notice" hidden></p>
+
   <form id="check-form" autocomplete="off">
     <p><label>年齡 <input name="age" type="number" min="0" max="120" inputmode="numeric" /></label></p>
     <p><label>戶籍縣市
@@ -58,6 +60,7 @@ const payload = JSON.stringify(items).replace(/</g, '\\u003c');
   import type { Eligibility } from '../../lib/schema';
   import { buildProfile } from '../../lib/profile';
   import { isExpired } from '../../lib/dates';
+  import { scenarioFields } from '../../lib/scenarios';
 
   interface Item {
     id: string; name: string; agency: string; amount: string;
@@ -70,6 +73,17 @@ const payload = JSON.stringify(items).replace(/</g, '\\u003c');
     .filter((i) => !isExpired(i.deadline, todayStr));
   const form = document.getElementById('check-form') as HTMLFormElement;
   const out = document.getElementById('results') as HTMLElement;
+
+  const scenario = scenarioFields(new URLSearchParams(location.search).get('scenario'));
+  for (const [name, value] of Object.entries(scenario.fields)) {
+    const field = form.elements.namedItem(name);
+    if (field instanceof HTMLInputElement || field instanceof HTMLSelectElement) field.value = value;
+  }
+  if (scenario.note) {
+    const note = document.getElementById('scenario-note')!;
+    note.textContent = scenario.note;
+    note.hidden = false;
+  }
 
   const TITLES: Record<Verdict, string> = {
     likely: '可能符合',

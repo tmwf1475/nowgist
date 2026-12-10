@@ -1,0 +1,23 @@
+---
+import Base from '../../../layouts/Base.astro';
+import SubsidyList from '../../../components/SubsidyList.astro';
+import { CATEGORY_LABELS } from '../../../lib/labels';
+import { loadSubsidies } from '../../../lib/load';
+import { COUNTY_SLUGS } from '../../../lib/nav';
+import { COUNTIES } from '../../../lib/schema';
+import { byCategory } from '../../../lib/browse';
+
+const all = loadSubsidies();
+---
+<Base title="全部補助 | NowGist" description="依分類與縣市瀏覽所有補助。" lang="zh-Hant-TW">
+  <h1>補助查詢</h1>
+  <p>共 {all.length} 筆。也可以用上方搜尋框，或<a href="/zh-tw/check/">資格檢查</a>。</p>
+  <h2 id="counties">依縣市</h2>
+  <p>{COUNTIES.map((c) => <a href={`/zh-tw/county/${COUNTY_SLUGS[c]}/`}>{c}</a>).flatMap((a, i) => (i === 0 ? [a] : [' ｜ ', a]))}</p>
+  {Object.entries(CATEGORY_LABELS).map(([key, label]) => (
+    <section>
+      <h2><a href={`/zh-tw/category/${key}/`}>{label}</a></h2>
+      <SubsidyList items={byCategory(all, key)} />
+    </section>
+  ))}
+</Base>
