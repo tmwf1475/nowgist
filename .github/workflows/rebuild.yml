@@ -1,0 +1,27 @@
+name: Daily rebuild
+
+# Deadlines and "expired" flags are computed at build time, so the site must be
+# rebuilt every day even when nothing was pushed. This only pings the
+# Cloudflare Pages deploy hook; it builds nothing and has no write access.
+on:
+  schedule:
+    - cron: '10 16 * * *' # 00:10 Asia/Taipei
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Trigger Cloudflare Pages build
+        env:
+          HOOK: ${{ secrets.CF_PAGES_DEPLOY_HOOK }}
+        run: |
+          if [ -z "$HOOK" ]; then
+            echo "CF_PAGES_DEPLOY_HOOK is not set; skipping."
+            exit 0
+          fi
+          curl --fail --silent --show-error -X POST "$HOOK" > /dev/null
+          echo "Deploy hook triggered."
