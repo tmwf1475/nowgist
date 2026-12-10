@@ -2,7 +2,7 @@ import { mkdirSync, mkdtempSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { dirname, join } from 'node:path';
 import { describe, expect, it } from 'vitest';
-import { checkFormIsInert, findBrokenLinks, missingExtraPages, missingNoindex, missingPages, splitByEmpty, unexpectedNoindex } from '../src/lib/smoke';
+import { checkFormIsInert, planFormsAreInert, findBrokenLinks, missingExtraPages, missingNoindex, missingPages, splitByEmpty, unexpectedNoindex } from '../src/lib/smoke';
 
 function site(files: Record<string, string>) {
   const dir = mkdtempSync(join(tmpdir(), 'nowgist-dist-'));
@@ -115,5 +115,31 @@ describe('splitByEmpty / unexpectedNoindex', () => {
   it('reports pages with items that are noindex', () => {
     const dir = site({ 'a/index.html': '<meta name="robots" content="noindex">', 'b/index.html': '<html></html>' });
     expect(unexpectedNoindex(dir, ['a/index.html', 'b/index.html'])).toEqual(['a/index.html has items and must not be noindex']);
+  });
+});
+
+describe('planFormsAreInert', () => {
+  const page = (button: string, header = '') => `<html>${header}<form id="plan-form">${button}</form></html>`;
+  it('passes when the plan form submit button is disabled', () => {
+    const dir = site({ 'zh-tw/plan/sample-birth/index.html': page('<button type="submit" disabled>看時間軸</button>') });
+    expect(planFormsAreInert(dir, ['sample-birth'])).toEqual([]);
+  });
+  it('fails when the submit button is enabled', () => {
+    const dir = site({ 'zh-tw/plan/sample-birth/index.html': page('<button type="submit">看時間軸</button>') });
+    expect(planFormsAreInert(dir, ['sample-birth'])).toEqual([
+      'plan page zh-tw/plan/sample-birth/index.html: submit button must be disabled in static HTML',
+    ]);
+  });
+  it('fails when the plan page is missing', () => {
+    const dir = site({});
+    expect(planFormsAreInert(dir, ['sample-birth'])).toEqual(['plan page missing: zh-tw/plan/sample-birth/index.html']);
+  });
+  it('ignores the header search form', () => {
+    const header = '<form data-search><button type="submit">搜尋</button></form>';
+    const dir = site({ 'zh-tw/plan/sample-birth/index.html': page('<button type="submit" disabled>看時間軸</button>', header) });
+    expect(planFormsAreInert(dir, ['sample-birth'])).toEqual([]);
+  });
+  it('checks nothing when there are no plans', () => {
+    expect(planFormsAreInert(site({}), [])).toEqual([]);
   });
 });
