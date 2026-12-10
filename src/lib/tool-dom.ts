@@ -1,0 +1,28 @@
+export function el(tag: string, text?: string, cls?: string): HTMLElement {
+  const n = document.createElement(tag);
+  if (text !== undefined) n.textContent = text;
+  if (cls) n.className = cls;
+  return n;
+}
+
+export const fmtMoney = (n: number): string => `${n.toLocaleString('zh-TW')} 元`;
+
+export function numberField(form: HTMLFormElement, name: string): number | null {
+  const v = new FormData(form).get(name);
+  if (typeof v !== 'string' || v.trim() === '') return null;
+  const n = Number(v);
+  return Number.isFinite(n) && n >= 0 ? n : null;
+}
+
+export function textField(form: HTMLFormElement, name: string): string {
+  const v = new FormData(form).get(name);
+  return typeof v === 'string' ? v : '';
+}
+
+export function todayTaipei(): string {
+  return new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Taipei' }).format(new Date());
+}
+
+export function showResult(out: HTMLElement, nodes: HTMLElement[]): void {
+  out.replaceChildren(...nodes);
+}

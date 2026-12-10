@@ -1,0 +1,62 @@
+---
+import Base from '../../../layouts/Base.astro';
+---
+<Base title="特休天數與未休工資試算 | NowGist" description="輸入到職日，依勞動基準法第 38 條算出特別休假天數，並估算未休日數的工資。輸入的內容只在你的瀏覽器處理。" lang="zh-Hant-TW">
+  <h1>特休天數與未休工資試算</h1>
+  <p>依《勞動基準法》第 38 條，由到職日算出目前的特別休假天數。<strong>你輸入的內容只在這個瀏覽器中運算，不會上傳或儲存。</strong></p>
+  <noscript><p class="notice">此工具需要啟用 JavaScript 才能使用。</p></noscript>
+  <form id="tool-form" autocomplete="off">
+    <p><label>到職日 <input name="start" type="date" /></label></p>
+    <p><label>計算日期（預設今天） <input name="asOf" type="date" /></label></p>
+    <p><label>未休特休日數（選填） <input name="unused" type="number" min="0" step="0.5" inputmode="decimal" /></label></p>
+    <p><label>月薪（選填，算未休工資用） <input name="wage" type="number" min="0" step="1" inputmode="numeric" /></label></p>
+    <p><button type="submit" disabled>試算</button></p>
+  </form>
+  <p id="tool-error" class="notice" role="alert" hidden></p>
+  <div id="tool-out" aria-live="polite"></div>
+  <div class="notice">
+    <p>特休日數依《勞動基準法》第 38 條第 1 項：六個月以上一年未滿 3 日；一年以上兩年未滿 7 日；兩年以上三年未滿 10 日；三年以上五年未滿每年 14 日；五年以上十年未滿每年 15 日；十年以上每一年加給一日，最多 30 日。未休工資依《勞動基準法施行細則》第 24-1 條，以未休日數乘以一日工資，月薪制的一日工資為月薪除以 30。</p>
+    <p>年資從到職日起算整月數；若有留職停薪、轉換雇主等特殊情形，或勞雇雙方約定不同的年度計算方式，結果可能不同。本工具僅供參考，以主管機關與勞動契約為準。
+      <a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0030001" target="_blank" rel="noopener noreferrer">勞動基準法原文（開新分頁）</a></p>
+  </div>
+</Base>
+<script>
+  import { annualLeave, unusedLeavePay } from '../../../lib/labor';
+  import { isoDate } from '../../../lib/schema';
+  import { el, fmtMoney, numberField, showResult, textField, todayTaipei } from '../../../lib/tool-dom';
+
+  const form = document.getElementById('tool-form') as HTMLFormElement | null;
+  const out = document.getElementById('tool-out');
+  const err = document.getElementById('tool-error');
+  if (form && out && err) {
+    const submit = form.querySelector('button[type="submit"]') as HTMLButtonElement | null;
+    form.addEventListener('input', () => { out.replaceChildren(); err.hidden = true; });
+    form.addEventListener('submit', (ev) => {
+      ev.preventDefault();
+      err.hidden = true;
+      const start = textField(form, 'start');
+      const asOf = textField(form, 'asOf') || todayTaipei();
+      if (!isoDate.safeParse(start).success || !isoDate.safeParse(asOf).success) {
+        err.textContent = '請填入有效的到職日與計算日期。';
+        err.hidden = false; out.replaceChildren(); return;
+      }
+      if (asOf < start) {
+        err.textContent = '計算日期不能早於到職日。';
+        err.hidden = false; out.replaceChildren(); return;
+      }
+      const r = annualLeave(start, asOf);
+      const nodes: HTMLElement[] = [];
+      const years = Math.floor(r.months / 12);
+      const span = `${years} 年 ${r.months % 12} 個月`;
+      nodes.push(el('h2', r.days > 0 ? `目前可休特休：${r.days} 日` : '目前年資未滿六個月，尚未取得特休'));
+      nodes.push(el('p', `年資（整月計）：${span}`));
+      const unused = numberField(form, 'unused');
+      const wage = numberField(form, 'wage');
+      if (unused !== null && wage !== null) {
+        nodes.push(el('p', `未休 ${unused} 日，以月薪 ${fmtMoney(wage)} 估算的未休工資：${fmtMoney(unusedLeavePay(unused, wage))}`));
+      }
+      showResult(out, nodes);
+    });
+    if (submit) submit.disabled = false;
+  }
+</script>

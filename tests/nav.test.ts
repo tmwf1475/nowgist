@@ -20,7 +20,7 @@ describe('county slugs', () => {
 
 describe('NAV', () => {
   it('lists only sections that have content, in order', () => {
-    expect(NAV.map((n) => n.label)).toEqual(['補助查詢', '關於本站']);
+    expect(NAV.map((n) => n.label)).toEqual(['補助查詢', '工具與試算', '關於本站']);
   });
   it('uses only ASCII, root-relative internal hrefs', () => {
     for (const item of NAV) for (const g of item.groups) for (const l of g.links) {
