@@ -10,7 +10,7 @@ Builds on: `2026-12-09-subsidy-site-design.md`. Scope: header navigation, site s
 
 ## Global constraints
 - Static Astro site; no runtime server, no external search service.
-- Search and menus run in the browser; nothing a visitor types is sent or stored (same rule as the eligibility checker).
+- Search and menus run in the browser; search keywords and checker answers stay in the browser (search uses a URL fragment, not a query string).
 - Menus work with keyboard and touch, and the top-level items are real links so the site is usable without JavaScript.
 - New-tab rule: only links to external (official) sites open in a new tab, with an external-link icon and `rel="noopener"`. Internal links open in the same tab.
 - Pages for sections with no content are labeled "即將推出", carry `noindex`, and show an explanation, never an empty list.
@@ -32,7 +32,7 @@ Desktop: hovering a top-level item for about 150 ms opens a full-width panel wit
 ## Search
 - Build step generates `/zh-tw/search-index.json` from the validated data: `id`, `name`, `agency`, `summary`, `category`, `counties`, and a `keywords` array.
 - Matching is substring on the lower-cased, NFKC-normalised query over name, agency, summary and keywords. A small synonym table maps everyday words to terms (for example 生小孩 → 生育, 房租 → 租金). Name matches rank above summary matches. No tokenizer library.
-- While typing: up to 8 suggestions (name and county), arrow keys to select, Enter to open. Enter with no selection goes to `/zh-tw/search/?q=<query>`.
+- While typing: up to 8 suggestions (name and county), arrow keys to select, Enter to open. Enter with no selection goes to `/zh-tw/search/#q=<query>` (a URL fragment, so the query is never sent to the server); the results page reads `#q=` first and falls back to `?q=` for old links. Without JavaScript the plain form falls back to `?q=`, which the page cannot use (search needs JavaScript).
 - Results page lists all matches. With no matches it says so and links to the eligibility check and the category pages.
 
 ## Homepage (`/zh-tw/`)

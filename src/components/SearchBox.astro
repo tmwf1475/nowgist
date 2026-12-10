@@ -1,8 +1,8 @@
 ---
-interface Props { id?: string }
-const { id = 'site-search' } = Astro.props;
+interface Props { id?: string; label?: string }
+const { id = 'site-search', label = '全站搜尋' } = Astro.props;
 ---
-<form class="search" role="search" action="/zh-tw/search/" method="get" data-search>
+<form class="search" role="search" aria-label={label} action="/zh-tw/search/" method="get" data-search>
   <label class="sr-only" for={id}>搜尋補助</label>
   <input id={id} name="q" type="search" autocomplete="off" placeholder="搜尋補助，例如：生育、租金、長者" role="combobox" aria-expanded="false" aria-controls={`${id}-list`} aria-autocomplete="list" />
   <button type="submit">搜尋</button>
@@ -12,16 +12,18 @@ const { id = 'site-search' } = Astro.props;
 <script>
   import { search, type SearchEntry } from '../lib/search';
 
-  let index: SearchEntry[] | null = null;
-  async function load(): Promise<SearchEntry[]> {
-    if (index) return index;
-    try {
-      const r = await fetch('/zh-tw/search-index.json');
-      index = r.ok ? ((await r.json()) as SearchEntry[]) : [];
-    } catch {
-      index = [];
-    }
-    return index;
+  let pending: Promise<SearchEntry[]> | null = null;
+  function load(): Promise<SearchEntry[]> {
+    pending ??= fetch('/zh-tw/search-index.json')
+      .then((r) => {
+        if (!r.ok) throw new Error(String(r.status));
+        return r.json() as Promise<SearchEntry[]>;
+      })
+      .catch(() => {
+        pending = null; // allow a retry after a transient failure
+        return [] as SearchEntry[];
+      });
+    return pending;
   }
 
   for (const form of document.querySelectorAll<HTMLFormElement>('form[data-search]')) {
@@ -40,7 +42,9 @@ const { id = 'site-search' } = Astro.props;
     async function render() {
       const q = input.value.trim();
       if (q === '') return close();
-      const hits = search(await load(), q, 8);
+      const data = await load();
+      if (input.value.trim() !== q) return; // input changed while loading
+      const hits = search(data, q, 8);
       list.replaceChildren(
         ...hits.map((h, i) => {
           const li = document.createElement('li');
@@ -60,6 +64,17 @@ const { id = 'site-search' } = Astro.props;
       input.removeAttribute('aria-activedescendant');
     }
 
+    form.addEventListener('submit', (ev) => {
+      ev.preventDefault();
+      const q = input.value.trim();
+      // Fragment, not query string: it is never sent to the server.
+      location.assign(`/zh-tw/search/#q=${encodeURIComponent(q)}`);
+    });
+    list.addEventListener('mousedown', (ev) => ev.preventDefault()); // keep focus so a click on a suggestion is not lost
+    form.addEventListener('focusout', (ev) => {
+      const to = ev.relatedTarget as Node | null;
+      if (!to || !form.contains(to)) close();
+    });
     input.addEventListener('focus', () => { void load(); });
     input.addEventListener('input', () => { void render(); });
     input.addEventListener('keydown', (ev) => {

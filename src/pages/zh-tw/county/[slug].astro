@@ -12,9 +12,9 @@ export function getStaticPaths() {
 const county = countyFromSlug(Astro.params.slug as string)!;
 const items = byCounty(loadSubsidies(), county);
 ---
-<Base title={`${county}補助 | NowGist`} description={`${county}的地方補助與福利。`} lang="zh-Hant-TW">
+<Base title={`${county}補助 | NowGist`} description={`${county}的地方補助與福利。`} lang="zh-Hant-TW" noindex={items.length === 0}>
   <p><a href="/zh-tw/subsidies/">← 全部補助</a></p>
   <h1>{county}</h1>
   <p>這裡列出{county}專屬的補助；全國適用的補助請看<a href="/zh-tw/subsidies/">全部補助</a>。</p>
-  <SubsidyList items={items} />
+  <SubsidyList items={items} scope={`${county}的地方補助`} />
 </Base>

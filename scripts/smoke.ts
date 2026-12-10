@@ -2,10 +2,12 @@ import { CATEGORY_LABELS } from '../src/lib/labels';
 import { loadSubsidies } from '../src/lib/load';
 import { COUNTY_SLUGS } from '../src/lib/nav';
 import { COUNTIES } from '../src/lib/schema';
-import { checkFormIsInert, findBrokenLinks, missingExtraPages, missingNoindex, missingPages } from '../src/lib/smoke';
+import { byCategory, byCounty } from '../src/lib/browse';
+import { checkFormIsInert, findBrokenLinks, missingExtraPages, missingNoindex, missingPages, splitByEmpty, unexpectedNoindex } from '../src/lib/smoke';
 
 const distDir = process.argv[2] ?? 'dist';
-const ids = loadSubsidies().map((s) => s.id);
+const all = loadSubsidies();
+const ids = all.map((s) => s.id);
 
 const missing = missingPages(distDir, ids);
 const broken = findBrokenLinks(distDir);
@@ -22,7 +24,14 @@ const extra = [
   ...COUNTIES.map((c) => `zh-tw/county/${COUNTY_SLUGS[c]}/index.html`),
 ];
 const missingExtra = missingExtraPages(distDir, extra);
-const noindexBad = missingNoindex(distDir, ['zh-tw/news/index.html', 'zh-tw/entertainment/index.html', 'zh-tw/search/index.html']);
+const { empty, filled } = splitByEmpty([
+  ...Object.keys(CATEGORY_LABELS).map((k) => ({ file: `zh-tw/category/${k}/index.html`, count: byCategory(all, k).length })),
+  ...COUNTIES.map((c) => ({ file: `zh-tw/county/${COUNTY_SLUGS[c]}/index.html`, count: byCounty(all, c).length })),
+]);
+const noindexBad = [
+  ...missingNoindex(distDir, ['zh-tw/news/index.html', 'zh-tw/entertainment/index.html', 'zh-tw/search/index.html', ...empty]),
+  ...unexpectedNoindex(distDir, filled),
+];
 
 for (const p of missing) console.error(`✗ missing page: ${p}`);
 for (const p of missingExtra) console.error(`✗ missing page: ${p}`);

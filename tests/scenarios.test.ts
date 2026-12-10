@@ -1,4 +1,5 @@
 import { describe, expect, it } from 'vitest';
+import { NAV } from '../src/lib/nav';
 import { SCENARIOS, scenarioFields } from '../src/lib/scenarios';
 
 describe('scenarioFields', () => {
@@ -21,5 +22,15 @@ describe('scenarioFields', () => {
   });
   it('keeps keys in sync with the nav shortcuts', () => {
     expect(Object.keys(SCENARIOS).sort()).toEqual(['disability', 'employment', 'family', 'housing', 'senior', 'student']);
+  });
+});
+
+describe('NAV scenario links', () => {
+  it('only point at known scenarios', () => {
+    const keys = NAV.flatMap((n) => n.groups.flatMap((g) => g.links))
+      .map((l) => l.href.match(/[?&]scenario=([^&#]+)/)?.[1])
+      .filter((k): k is string => !!k);
+    expect(keys.length).toBeGreaterThan(0);
+    for (const k of keys) expect(Object.keys(SCENARIOS)).toContain(k);
   });
 });

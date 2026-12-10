@@ -68,3 +68,23 @@ export function missingNoindex(distDir: string, files: string[]): string[] {
   }
   return bad;
 }
+
+/** Pages whose subsidy list is empty must be noindex; pages with items must stay indexable. */
+export function splitByEmpty(pages: { file: string; count: number }[]): { empty: string[]; filled: string[] } {
+  return {
+    empty: pages.filter((p) => p.count === 0).map((p) => p.file),
+    filled: pages.filter((p) => p.count > 0).map((p) => p.file),
+  };
+}
+
+export function unexpectedNoindex(distDir: string, files: string[]): string[] {
+  const bad: string[] = [];
+  for (const f of files) {
+    const full = join(distDir, f);
+    if (!existsSync(full)) continue;
+    if (/<meta[^>]+name="robots"[^>]+content="[^"]*noindex/.test(readFileSync(full, 'utf8'))) {
+      bad.push(`${f} has items and must not be noindex`);
+    }
+  }
+  return bad;
+}

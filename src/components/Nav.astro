@@ -11,7 +11,7 @@ import { NAV } from '../lib/nav';
         <div class="panel" id={`panel-${i}`}>
           {item.groups.map((g) => (
             <div class="group">
-              <h3>{g.title}</h3>
+              <p class="group-title">{g.title}</p>
               <ul>
                 {g.links.map((l) => (
                   <li>
@@ -85,6 +85,8 @@ import { NAV } from '../lib/nav';
   });
   document.addEventListener('keydown', (ev) => {
     if (ev.key !== 'Escape') return;
+    const inSearch = !!(ev.target as HTMLElement).closest('form[data-search]');
+    const focusInNav = nav.contains(document.activeElement);
     for (const item of items) {
       const visible = toggleOf(item)?.getAttribute('aria-expanded') === 'true';
       if (!visible) continue;
@@ -94,8 +96,11 @@ import { NAV } from '../lib/nav';
       toggleOf(item)?.setAttribute('aria-expanded', 'false');
       if (hadFocus) toggleOf(item)?.focus();
     }
+    if (inSearch) return; // Escape in the search box must not close the mobile nav
+    const wasOpen = nav.classList.contains('open');
     nav.classList.remove('open');
     btn.setAttribute('aria-expanded', 'false');
+    if (wasOpen && focusInNav && window.matchMedia('(max-width: 767px)').matches) btn.focus();
   });
   document.addEventListener('click', (ev) => {
     if (!(ev.target as HTMLElement).closest('[data-menu]')) closeAll();

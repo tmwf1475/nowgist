@@ -2,7 +2,7 @@ import { mkdirSync, mkdtempSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { dirname, join } from 'node:path';
 import { describe, expect, it } from 'vitest';
-import { checkFormIsInert, findBrokenLinks, missingExtraPages, missingNoindex, missingPages } from '../src/lib/smoke';
+import { checkFormIsInert, findBrokenLinks, missingExtraPages, missingNoindex, missingPages, splitByEmpty, unexpectedNoindex } from '../src/lib/smoke';
 
 function site(files: Record<string, string>) {
   const dir = mkdtempSync(join(tmpdir(), 'nowgist-dist-'));
@@ -76,6 +76,13 @@ describe('checkFormIsInert', () => {
     const dir = site({ 'zh-tw/check/index.html': '<form><button type="submit">go</button></form>' });
     expect(checkFormIsInert(dir)).toEqual(['check page submit button must be disabled in static HTML']);
   });
+  it('ignores a data-search form but still requires the check submit to be disabled', () => {
+    const search = '<form role="search" data-search><button type="submit">搜尋</button></form>';
+    const ok = site({ 'zh-tw/check/index.html': `${search}<form><button type="submit" disabled>go</button></form>` });
+    expect(checkFormIsInert(ok)).toEqual([]);
+    const bad = site({ 'zh-tw/check/index.html': `${search}<form><button type="submit">go</button></form>` });
+    expect(checkFormIsInert(bad)).toHaveLength(1);
+  });
   it('reports a missing page', () => {
     const dir = site({ 'index.html': '' });
     expect(checkFormIsInert(dir)).toHaveLength(1);
@@ -98,5 +105,15 @@ describe('missingNoindex', () => {
     expect(missingNoindex(dir, ['zh-tw/news/index.html', 'zh-tw/entertainment/index.html'])).toEqual([
       'zh-tw/entertainment/index.html must carry <meta name="robots" content="noindex">',
     ]);
+  });
+});
+
+describe('splitByEmpty / unexpectedNoindex', () => {
+  it('splits pages by item count', () => {
+    expect(splitByEmpty([{ file: 'a', count: 0 }, { file: 'b', count: 2 }])).toEqual({ empty: ['a'], filled: ['b'] });
+  });
+  it('reports pages with items that are noindex', () => {
+    const dir = site({ 'a/index.html': '<meta name="robots" content="noindex">', 'b/index.html': '<html></html>' });
+    expect(unexpectedNoindex(dir, ['a/index.html', 'b/index.html'])).toEqual(['a/index.html has items and must not be noindex']);
   });
 });

@@ -19,7 +19,7 @@ const recent = recentlyVerified(all, 6);
   <section class="hero">
     <h1>台灣補助與福利</h1>
     <p>整理官方公開資訊，附上原文依據與核對日期。</p>
-    <SearchBox id="hero-search" />
+    <SearchBox id="hero-search" label="搜尋補助" />
     <p><a class="cta" href="/zh-tw/check/">資格檢查：我可能符合哪些補助？</a></p>
   </section>
 
@@ -55,16 +55,18 @@ const recent = recentlyVerified(all, 6);
     </ul>
   </section>
 
-  {recent.length > 0 && (
-    <section id="recent">
-      <h2>最近新增</h2>
+  <section id="recent">
+    <h2>最近新增</h2>
+    {recent.length > 0 ? (
       <ul class="cards">
         {recent.map((s) => (
           <li><a href={`/zh-tw/subsidies/${s.id}/`}>{s.name}</a><small>核對日期 {s.lastVerified}</small></li>
         ))}
       </ul>
-    </section>
-  )}
+    ) : (
+      <p>目前還沒有新增的補助資料。</p>
+    )}
+  </section>
 
   <p class="notice">每筆資料都來自官方原文並附核對日期；本站為民間整理，非政府網站，實際資格與金額以主管機關審核為準。</p>
 </Base>
