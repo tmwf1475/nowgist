@@ -2,7 +2,7 @@ import { mkdirSync, mkdtempSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { dirname, join } from 'node:path';
 import { describe, expect, it } from 'vitest';
-import { checkFormIsInert, findBrokenLinks, missingPages } from '../src/lib/smoke';
+import { checkFormIsInert, findBrokenLinks, missingExtraPages, missingNoindex, missingPages } from '../src/lib/smoke';
 
 function site(files: Record<string, string>) {
   const dir = mkdtempSync(join(tmpdir(), 'nowgist-dist-'));
@@ -79,5 +79,24 @@ describe('checkFormIsInert', () => {
   it('reports a missing page', () => {
     const dir = site({ 'index.html': '' });
     expect(checkFormIsInert(dir)).toHaveLength(1);
+  });
+});
+
+describe('missingExtraPages', () => {
+  it('reports absent pages only', () => {
+    const dir = site({ 'zh-tw/news/index.html': '' });
+    expect(missingExtraPages(dir, ['zh-tw/news/index.html', 'zh-tw/search/index.html'])).toEqual(['zh-tw/search/index.html']);
+  });
+});
+
+describe('missingNoindex', () => {
+  it('reports pages without a noindex robots tag', () => {
+    const dir = site({
+      'zh-tw/news/index.html': '<meta name="robots" content="noindex">',
+      'zh-tw/entertainment/index.html': '<html></html>',
+    });
+    expect(missingNoindex(dir, ['zh-tw/news/index.html', 'zh-tw/entertainment/index.html'])).toEqual([
+      'zh-tw/entertainment/index.html must carry <meta name="robots" content="noindex">',
+    ]);
   });
 });

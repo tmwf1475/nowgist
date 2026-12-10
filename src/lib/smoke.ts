@@ -52,3 +52,19 @@ export function checkFormIsInert(distDir: string): string[] {
   }
   return [];
 }
+
+export function missingExtraPages(distDir: string, paths: string[]): string[] {
+  return paths.filter((p) => !existsSync(join(distDir, p)));
+}
+
+export function missingNoindex(distDir: string, files: string[]): string[] {
+  const bad: string[] = [];
+  for (const f of files) {
+    const full = join(distDir, f);
+    const html = existsSync(full) ? readFileSync(full, 'utf8') : '';
+    if (!/<meta[^>]+name="robots"[^>]+content="[^"]*noindex/.test(html)) {
+      bad.push(`${f} must carry <meta name="robots" content="noindex">`);
+    }
+  }
+  return bad;
+}
