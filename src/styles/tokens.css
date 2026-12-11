@@ -1,0 +1,31 @@
+:root {
+  --ink: #14202b;          /* body text */
+  --ink-soft: #3d4a57;     /* secondary text */
+  --paper: #ffffff;
+  --paper-alt: #f1f5f9;    /* alternating section background */
+  --brand: #164560;        /* header, primary buttons */
+  --brand-deep: #0a2536;   /* nav bar, hero gradient end */
+  --on-brand: #ffffff;
+  --accent: #f2b705;       /* highlights, search button */
+  --on-accent: #14202b;
+  --link: #0b4f7c;
+  --warn-bg: #fff3cd;
+  --on-warn: #4a3500;
+  --danger: #a4001c;
+  --on-danger: #ffffff;
+  --border: #7b8794;       /* UI borders, >= 3:1 on paper */
+}
+/* pair: body --ink --paper 4.5 */
+/* pair: secondary --ink-soft --paper 4.5 */
+/* pair: secondary-alt --ink-soft --paper-alt 4.5 */
+/* pair: body-alt --ink --paper-alt 4.5 */
+/* pair: on-brand --on-brand --brand 4.5 */
+/* pair: on-brand-deep --on-brand --brand-deep 4.5 */
+/* pair: accent-button --on-accent --accent 4.5 */
+/* pair: link --link --paper 4.5 */
+/* pair: link-alt --link --paper-alt 4.5 */
+/* pair: warning --on-warn --warn-bg 4.5 */
+/* pair: danger --on-danger --danger 4.5 */
+/* pair: border --border --paper 3 */
+/* pair: nav-vs-header --on-brand --brand-deep 4.5 */
+/* pair: header-vs-nav --brand --brand-deep 1.3 */
