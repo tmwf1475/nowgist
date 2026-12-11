@@ -20,6 +20,7 @@ export const TOOLS: ToolDef[] = [
   { id: 'area', group: 'convert', locales: ['zh', 'en'] },
   { id: 'text-stats', group: 'file', locales: ['zh', 'en'] },
   { id: 'image-convert', group: 'file', locales: ['zh', 'en'] },
+  { id: 'qr-code', group: 'file', locales: ['zh', 'en'] },
   { id: 'world-clock', group: 'travel', locales: ['zh', 'en'] },
 ];
 
