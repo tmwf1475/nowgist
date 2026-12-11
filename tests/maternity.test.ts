@@ -36,6 +36,10 @@ describe('RULES and INFO match the verified research file', () => {
       expect(en.maternity[k]).toBe(zh.maternity[k]);
     }
   });
+  it('both 要點 name 勞動部 as issuer (backs the page wording)', () => {
+    expect(INFO.topUpIssuer.quote.startsWith('一、勞動部')).toBe(true);
+    expect(INFO.subsidyIssuer.quote.startsWith('一、勞動部')).toBe(true);
+  });
   it('the in-force 就業保險法 articles are the 111-01-12 (歷史法規) text, not the amended text', () => {
     expect(RULES.parentalRate.quote.startsWith('育嬰留職停薪津貼')).toBe(true);
     expect(INFO.parentalConditions.quote).toContain('育嬰留職停薪津貼：被保險人之保險年資合計滿一年以上，子女滿三歲前');
@@ -65,13 +69,13 @@ describe('maternityBenefit (勞工保險條例 §31, §32, §76-1, §19; 施行�
   it('insured-days condition not met -> not-eligible, no amount', () => {
     for (const event of ['birth', 'premature'] as const) {
       const r = m({ event, insuredDaysMet: false });
-      expect(r).toMatchObject({ ok: false, reason: 'not-eligible' });
+      expect(r).toMatchObject({ ok: false, reason: 'not-eligible', field: null });
       expect(r).not.toHaveProperty('amount');
     }
   });
   it('insured under one year -> needs-review (第19條第4項 unclear), no amount', () => {
     const r = m({ insuredFullYear: false });
-    expect(r).toMatchObject({ ok: false, reason: 'needs-review' });
+    expect(r).toMatchObject({ ok: false, reason: 'needs-review', field: null });
     expect(r).not.toHaveProperty('amount');
     expect(m({ insuredFullYear: false, event: 'premature' })).toMatchObject({ ok: false, reason: 'needs-review' });
   });
@@ -80,9 +84,9 @@ describe('maternityBenefit (勞工保險條例 §31, §32, §76-1, §19; 施行�
   });
   it('invalid salary or event', () => {
     for (const avgInsuredSalary of [0, -1, 0.99, Number.NaN, Number.POSITIVE_INFINITY, 30000.555]) {
-      expect(m({ avgInsuredSalary })).toMatchObject({ ok: false, reason: 'invalid' });
+      expect(m({ avgInsuredSalary })).toMatchObject({ ok: false, reason: 'invalid', field: 'salary' });
     }
-    expect(m({ event: 'miscarriage' as never })).toMatchObject({ ok: false, reason: 'invalid' });
+    expect(m({ event: 'miscarriage' as never })).toMatchObject({ ok: false, reason: 'invalid', field: 'event' });
     expect(m({ avgInsuredSalary: 1 })).toMatchObject({ ok: true, amount: 2 });
   });
   it('rejects salaries too large to calculate exactly (overflow guard)', () => {
@@ -125,13 +129,15 @@ describe('parentalLeaveAllowance (就業保險法 §19-2 in force; 育嬰留職�
   it('months must be a whole number from 1 to 6', () => {
     for (const months of [1, 2, 3, 4, 5, 6]) expect(p({ months })).toMatchObject({ ok: true, months });
     for (const months of [0, 7, 1.5, -1, Number.NaN, Number.POSITIVE_INFINITY]) {
-      expect(p({ months })).toMatchObject({ ok: false, reason: 'invalid' });
+      expect(p({ months })).toMatchObject({ ok: false, reason: 'invalid', field: 'months' });
     }
   });
   it('invalid salary', () => {
     for (const avgInsuredSalary of [0, -1, 0.5, Number.NaN, Number.POSITIVE_INFINITY, 30000.555]) {
-      expect(p({ avgInsuredSalary })).toMatchObject({ ok: false, reason: 'invalid' });
+      expect(p({ avgInsuredSalary })).toMatchObject({ ok: false, reason: 'invalid', field: 'salary' });
     }
+    // Salary is checked before months.
+    expect(p({ avgInsuredSalary: 0, months: 7 })).toMatchObject({ field: 'salary' });
   });
   it('rejects salaries too large to calculate exactly (overflow guard)', () => {
     for (const avgInsuredSalary of [1e307, Number.MAX_VALUE, 1e15]) {

@@ -1,7 +1,7 @@
 ---
 import { jsonForScript, t, type Locale } from '../../lib/i18n';
 import { loadPlans } from '../../lib/plans';
-import { INFO } from '../../lib/maternity';
+import { INFO, SOURCE_URLS as U } from '../../lib/maternity';
 interface Props { locale: Locale }
 const { locale } = Astro.props;
 const s = t(locale).maternity;
@@ -19,6 +19,9 @@ const i18n = {
   condBirth: s.condBirth,
   condPremature: s.condPremature,
   mNotEligible: s.mNotEligible,
+  mNotEligibleTopUp: s.mNotEligibleTopUp,
+  linkTopUp: s.linkTopUp,
+  newTab: s.newTab,
   mNeedsReviewHeading: s.mNeedsReviewHeading,
   mNeedsReview: s.mNeedsReview,
   pResultMonthly: s.pResultMonthly,
@@ -50,17 +53,6 @@ const i18n = {
 };
 const isEn = locale === 'en';
 const zhLink = isEn ? 'zh-Hant-TW' : undefined;
-const LI = 'https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0050001';
-const LI_RULES = 'https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0050002';
-const EI = 'https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0050021';
-const EI_OLD = 'https://law.moj.gov.tw/LawClass/LawOldVer.aspx?pcode=N0050021';
-const SUBSIDY = 'https://laws.mol.gov.tw/FLAW/FLAWDAT0202.aspx?id=FL096621';
-const BLI_M = 'https://www.bli.gov.tw/0004845.html';
-const BLI_M_CALC = 'https://www.bli.gov.tw/0100393.html';
-const BLI_P = 'https://www.bli.gov.tw/0015727.html';
-const BLI_P_CALC = 'https://www.bli.gov.tw/0100408.html';
-const GOV = 'https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=S0070001';
-const FARMER = 'https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0050084';
 const hasBirthPlan = !isEn && loadPlans().some((p) => p.id === 'birth');
 ---
 <h1>{s.heading}</h1>
@@ -70,29 +62,29 @@ const hasBirthPlan = !isEn && loadPlans().some((p) => p.id === 'birth');
   <fieldset data-calc="maternity">
     <legend>{s.mLegend}</legend>
     <p>{s.mIntro}</p>
-    <p><label>{s.mSalary} <input name="m-salary" type="number" min="0" step="any" inputmode="decimal" /></label></p>
-    <p>{s.mSalaryHelp}</p>
+    <p><label>{s.mSalary} <input name="m-salary" type="number" min="1" step="any" inputmode="decimal" aria-describedby="m-salary-help maternity-error" /></label></p>
+    <p id="m-salary-help">{s.mSalaryHelp}</p>
     <blockquote lang="zh-Hant-TW">{s.salaryQuoteM}</blockquote>
-    <p><a href={BLI_M_CALC} target="_blank" rel="noopener noreferrer" hreflang={zhLink}>{s.salarySourceM}</a>{s.newTab}</p>
-    <p><label>{s.event} <select name="event">
+    <p><a href={U.bliMCalc} target="_blank" rel="noopener noreferrer" hreflang={zhLink}>{s.salarySourceM}</a>{s.newTab}</p>
+    <p><label>{s.event} <select name="event" aria-describedby="event-help maternity-error">
       <option value="">{s.choose}</option>
       <option value="birth">{s.eventBirth}</option>
       <option value="premature">{s.eventPremature}</option>
     </select></label></p>
-    <p>{s.prematureHelp}</p>
+    <p id="event-help">{s.prematureHelp}</p>
     <blockquote lang="zh-Hant-TW">{s.prematureQuote}</blockquote>
-    <p><label>{s.days} <select name="days">
+    <p><label>{s.days} <select name="days" aria-describedby="days-help maternity-error">
       <option value="">{s.choose}</option>
       <option value="yes">{s.yes}</option>
       <option value="no">{s.no}</option>
     </select></label></p>
-    <p>{s.daysHelp}</p>
-    <p><label>{s.fullYear} <select name="full-year">
+    <p id="days-help">{s.daysHelp}</p>
+    <p><label>{s.fullYear} <select name="full-year" aria-describedby="full-year-help maternity-error">
       <option value="">{s.choose}</option>
       <option value="yes">{s.yes}</option>
       <option value="no">{s.no}</option>
     </select></label></p>
-    <p>{s.fullYearHelp}</p>
+    <p id="full-year-help">{s.fullYearHelp}</p>
     <p><button type="submit" name="calc" value="maternity" disabled>{s.mSubmit}</button></p>
     <p id="maternity-error" class="notice" role="alert" hidden></p>
     <div id="maternity-out" aria-live="polite"></div>
@@ -102,12 +94,12 @@ const hasBirthPlan = !isEn && loadPlans().some((p) => p.id === 'birth');
     <p>{s.pIntro}</p>
     <p>{s.conditionsHelp}</p>
     <blockquote lang="zh-Hant-TW">{INFO.parentalConditions.quote}</blockquote>
-    <p><label>{s.pSalary} <input name="p-salary" type="number" min="0" step="any" inputmode="decimal" /></label></p>
-    <p>{s.pSalaryHelp}</p>
+    <p><label>{s.pSalary} <input name="p-salary" type="number" min="1" step="any" inputmode="decimal" aria-describedby="p-salary-help parental-error" /></label></p>
+    <p id="p-salary-help">{s.pSalaryHelp}</p>
     <blockquote lang="zh-Hant-TW">{s.salaryQuoteP}</blockquote>
-    <p><a href={BLI_P_CALC} target="_blank" rel="noopener noreferrer" hreflang={zhLink}>{s.salarySourceP}</a>{s.newTab}</p>
-    <p><label>{s.months} <input name="months" type="number" min="1" max="6" step="1" value="6" inputmode="numeric" /></label></p>
-    <p>{s.monthsHelp}</p>
+    <p><a href={U.bliPCalc} target="_blank" rel="noopener noreferrer" hreflang={zhLink}>{s.salarySourceP}</a>{s.newTab}</p>
+    <p><label>{s.months} <input name="months" type="number" min="1" max="6" step="1" value="6" inputmode="numeric" aria-describedby="months-help parental-error" /></label></p>
+    <p id="months-help">{s.monthsHelp}</p>
     <p><button type="submit" name="calc" value="parental" disabled>{s.pSubmit}</button></p>
     <p id="parental-error" class="notice" role="alert" hidden></p>
     <div id="parental-out" aria-live="polite"></div>
@@ -144,34 +136,32 @@ const hasBirthPlan = !isEn && loadPlans().some((p) => p.id === 'birth');
   </ul>
   <h3>{s.otherHeading}</h3>
   <ul>
-    <li><a href={GOV} target="_blank" rel="noopener noreferrer" hreflang={zhLink}>{s.otherGov}</a>{s.newTab}</li>
-    <li><a href={FARMER} target="_blank" rel="noopener noreferrer" hreflang={zhLink}>{s.otherFarmer}</a>{s.newTab}</li>
+    <li><a href={U.gov} target="_blank" rel="noopener noreferrer" hreflang={zhLink}>{s.otherGov}<span lang="zh-Hant-TW">{s.otherGovLaw}</span></a>{s.newTab}</li>
+    <li><a href={U.farmer} target="_blank" rel="noopener noreferrer" hreflang={zhLink}>{s.otherFarmer}<span lang="zh-Hant-TW">{s.otherFarmerLaw}</span></a>{s.newTab}</li>
   </ul>
 </section>
 <section>
   <h2>{s.officialHeading}</h2>
   <ul>
-    <li><a href={LI} target="_blank" rel="noopener noreferrer" hreflang={zhLink}>{s.linkLI}</a>{s.newTab}</li>
-    <li><a href={LI_RULES} target="_blank" rel="noopener noreferrer" hreflang={zhLink}>{s.linkLIRules}</a>{s.newTab}</li>
-    <li><a href={EI_OLD} target="_blank" rel="noopener noreferrer" hreflang={zhLink}>{s.linkEIOld}</a>{s.newTab}</li>
-    <li><a href={EI} target="_blank" rel="noopener noreferrer" hreflang={zhLink}>{s.linkEI}</a>{s.newTab}</li>
-    <li><a href={SUBSIDY} target="_blank" rel="noopener noreferrer" hreflang={zhLink}>{s.linkSubsidy}</a>{s.newTab}</li>
-    <li><a href={BLI_M} target="_blank" rel="noopener noreferrer" hreflang={zhLink}>{s.linkBliM}</a>{s.newTab}</li>
-    <li><a href={BLI_M_CALC} target="_blank" rel="noopener noreferrer" hreflang={zhLink}>{s.linkBliMCalc}</a>{s.newTab}</li>
-    <li><a href={BLI_P} target="_blank" rel="noopener noreferrer" hreflang={zhLink}>{s.linkBliP}</a>{s.newTab}</li>
-    <li><a href={BLI_P_CALC} target="_blank" rel="noopener noreferrer" hreflang={zhLink}>{s.linkBliPCalc}</a>{s.newTab}</li>
+    <li><a href={U.li} target="_blank" rel="noopener noreferrer" hreflang={zhLink}>{s.linkLI}</a>{s.newTab}</li>
+    <li><a href={U.liRules} target="_blank" rel="noopener noreferrer" hreflang={zhLink}>{s.linkLIRules}</a>{s.newTab}</li>
+    <li><a href={U.eiOld} target="_blank" rel="noopener noreferrer" hreflang={zhLink}>{s.linkEIOld}</a>{s.newTab}</li>
+    <li><a href={U.ei} target="_blank" rel="noopener noreferrer" hreflang={zhLink}>{s.linkEI}</a>{s.newTab}</li>
+    <li><a href={U.subsidy} target="_blank" rel="noopener noreferrer" hreflang={zhLink}>{s.linkSubsidy}</a>{s.newTab}</li>
+    <li><a href={U.topUp} target="_blank" rel="noopener noreferrer" hreflang={zhLink}>{s.linkTopUp}</a>{s.newTab}</li>
+    <li><a href={U.bliM} target="_blank" rel="noopener noreferrer" hreflang={zhLink}>{s.linkBliM}</a>{s.newTab}</li>
+    <li><a href={U.bliMCalc} target="_blank" rel="noopener noreferrer" hreflang={zhLink}>{s.linkBliMCalc}</a>{s.newTab}</li>
+    <li><a href={U.bliP} target="_blank" rel="noopener noreferrer" hreflang={zhLink}>{s.linkBliP}</a>{s.newTab}</li>
+    <li><a href={U.bliPCalc} target="_blank" rel="noopener noreferrer" hreflang={zhLink}>{s.linkBliPCalc}</a>{s.newTab}</li>
   </ul>
 </section>
 <script type="application/json" data-i18n set:html={jsonForScript(i18n)} />
 <script>
-  import { INFO, RULES, maternityBenefit, parentalLeaveAllowance, type Rule } from '../../lib/maternity';
+  import { INFO, RULES, SOURCE_URLS as U, maternityBenefit, parentalLeaveAllowance, type Rule } from '../../lib/maternity';
   import { fmt, plural } from '../../lib/i18n';
   import { el, fmtMoney, pageLocale, showResult, textField } from '../../lib/tool-dom';
 
-  const LI = 'https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0050001';
-  const LI_RULES = 'https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0050002';
-  const EI_OLD = 'https://law.moj.gov.tw/LawClass/LawOldVer.aspx?pcode=N0050021';
-  const SUBSIDY = 'https://laws.mol.gov.tw/FLAW/FLAWDAT0202.aspx?id=FL096621';
+  type Calc = 'maternity' | 'parental';
   const form = document.getElementById('tool-form') as HTMLFormElement | null;
   const raw = document.querySelector('script[data-i18n]')?.textContent;
   const mOut = document.getElementById('maternity-out');
@@ -184,32 +174,35 @@ const hasBirthPlan = !isEn && loadPlans().some((p) => p.id === 'birth');
     const money = (n: number) => fmtMoney(n, locale, 2);
     // article -> [label, paraphrase, href, link note]
     const ruleText = new Map<string, [string, string, string, string]>([
-      [RULES.maternityEligibility.article, [m.ruleEligLabel!, m.ruleEligPara!, LI, m.lawLinkNote!]],
-      [RULES.maternityStandard.article, [m.ruleStdLabel!, m.ruleStdPara!, LI, m.lawLinkNote!]],
-      [RULES.maternityStopped.article, [m.ruleStoppedLabel!, m.ruleStoppedPara!, LI, m.lawLinkNote!]],
-      [RULES.dailyUnit.article, [m.ruleDailyLabel!, m.ruleDailyPara!, LI, m.lawLinkNote!]],
-      [RULES.rounding.article, [m.ruleRoundLabel!, m.ruleRoundPara!, LI_RULES, m.lawLinkNote!]],
-      [RULES.parentalRate.article, [m.rulePRateLabel!, m.rulePRatePara!, EI_OLD, m.lawLinkNote!]],
-      [RULES.subsidyScope.article, [m.ruleSubScopeLabel!, m.ruleSubScopePara!, SUBSIDY, m.adminLinkNote!]],
-      [RULES.subsidyRate.article, [m.ruleSubRateLabel!, m.ruleSubRatePara!, SUBSIDY, m.adminLinkNote!]],
+      [RULES.maternityEligibility.article, [m.ruleEligLabel!, m.ruleEligPara!, U.li, m.lawLinkNote!]],
+      [RULES.maternityStandard.article, [m.ruleStdLabel!, m.ruleStdPara!, U.li, m.lawLinkNote!]],
+      [RULES.maternityStopped.article, [m.ruleStoppedLabel!, m.ruleStoppedPara!, U.li, m.lawLinkNote!]],
+      [RULES.dailyUnit.article, [m.ruleDailyLabel!, m.ruleDailyPara!, U.li, m.lawLinkNote!]],
+      [RULES.rounding.article, [m.ruleRoundLabel!, m.ruleRoundPara!, U.liRules, m.lawLinkNote!]],
+      [RULES.parentalRate.article, [m.rulePRateLabel!, m.rulePRatePara!, U.eiOld, m.lawLinkNote!]],
+      [RULES.subsidyScope.article, [m.ruleSubScopeLabel!, m.ruleSubScopePara!, U.subsidy, m.adminLinkNote!]],
+      [RULES.subsidyRate.article, [m.ruleSubRateLabel!, m.ruleSubRatePara!, U.subsidy, m.adminLinkNote!]],
     ]);
     const quote = (text: string) => {
       const q = el('blockquote', text);
       q.lang = 'zh-Hant-TW';
       return q;
     };
+    const link = (label: string, href: string) => {
+      const a = el('a', label) as HTMLAnchorElement;
+      a.href = href;
+      a.target = '_blank';
+      a.rel = 'noopener noreferrer';
+      if (locale === 'en') a.hreflang = 'zh-Hant-TW';
+      return a;
+    };
     const rulesList = (rules: Rule[]): HTMLElement[] => {
       const list = el('ul');
       for (const rule of rules) {
-        const [label, para, href, note] = ruleText.get(rule.article) ?? [rule.article, '', LI, m.lawLinkNote!];
+        const [label, para, href, note] = ruleText.get(rule.article) ?? [rule.article, '', U.li, m.lawLinkNote!];
         const li = el('li');
-        const a = el('a', label) as HTMLAnchorElement;
-        a.href = href;
-        a.target = '_blank';
-        a.rel = 'noopener noreferrer';
-        if (locale === 'en') a.hreflang = 'zh-Hant-TW';
         const head = el('p');
-        head.append(a, document.createTextNode(note));
+        head.append(link(label, href), document.createTextNode(note));
         li.append(head);
         if (para) li.append(el('p', para));
         li.append(quote(rule.quote));
@@ -217,16 +210,21 @@ const hasBirthPlan = !isEn && loadPlans().some((p) => p.id === 'birth');
       }
       return [el('h3', m.rulesHeading!), list];
     };
+    const control = (name: string) => form.querySelector<HTMLElement>(`[name="${name}"]`);
     const salaryOf = (name: string) => {
       const v = textField(form, name).trim();
       return v === '' ? Number.NaN : Number(v);
     };
-    const section = (which: string) => (which === 'parental' ? { out: pOut, err: pErr } : { out: mOut, err: mErr });
-    const fail = (which: string, msg: string) => {
-      const { out, err } = section(which);
+    const section = (calc: Calc) => (calc === 'parental' ? { out: pOut, err: pErr } : { out: mOut, err: mErr });
+    const clearInvalid = (calc: Calc) => {
+      for (const c of form.querySelectorAll(`fieldset[data-calc="${calc}"] [aria-invalid]`)) c.removeAttribute('aria-invalid');
+    };
+    const fail = (calc: Calc, field: string, msg: string) => {
+      const { out, err } = section(calc);
       err.textContent = msg;
       err.hidden = false;
       out.replaceChildren();
+      control(field)?.setAttribute('aria-invalid', 'true');
     };
 
     const runMaternity = () => {
@@ -235,15 +233,26 @@ const hasBirthPlan = !isEn && loadPlans().some((p) => p.id === 'birth');
       const days = textField(form, 'days');
       const fullYear = textField(form, 'full-year');
       // Salary is validated by the library; the three questions must be answered first.
-      if (event !== 'birth' && event !== 'premature') return fail('maternity', m.errEvent!);
-      if (days !== 'yes' && days !== 'no') return fail('maternity', m.errDays!);
-      if (fullYear !== 'yes' && fullYear !== 'no') return fail('maternity', m.errFullYear!);
+      if (event !== 'birth' && event !== 'premature') return fail('maternity', 'event', m.errEvent!);
+      if (days !== 'yes' && days !== 'no') return fail('maternity', 'days', m.errDays!);
+      if (fullYear !== 'yes' && fullYear !== 'no') return fail('maternity', 'full-year', m.errFullYear!);
       const r = maternityBenefit({ avgInsuredSalary: salary, event, insuredDaysMet: days === 'yes', insuredFullYear: fullYear === 'yes' });
       if (!r.ok) {
-        if (r.reason === 'invalid') return fail('maternity', m.errSalary!);
+        if (r.reason === 'invalid') {
+          return r.field === 'event' ? fail('maternity', 'event', m.errEvent!) : fail('maternity', 'm-salary', m.errSalary!);
+        }
         if (r.reason === 'not-eligible') {
           const cond = event === 'birth' ? m.condBirth! : m.condPremature!;
-          return showResult(mOut, [el('p', fmt(m.mNotEligible!, { cond }), 'notice'), ...rulesList([RULES.maternityEligibility])]);
+          const src = el('p');
+          src.append(link(m.linkTopUp!, U.topUp), document.createTextNode(m.newTab!));
+          return showResult(mOut, [
+            el('p', fmt(m.mNotEligible!, { cond }), 'notice'),
+            el('p', m.mNotEligibleTopUp!, 'notice'),
+            quote(INFO.topUpNoDays.quote),
+            quote(INFO.topUpNoDaysAmount.quote),
+            src,
+            ...rulesList([RULES.maternityEligibility]),
+          ]);
         }
         return showResult(mOut, [el('h2', m.mNeedsReviewHeading!), el('p', m.mNeedsReview!, 'notice'), quote(INFO.underOneYear.quote)]);
       }
@@ -265,7 +274,7 @@ const hasBirthPlan = !isEn && loadPlans().some((p) => p.id === 'birth');
       const monthsRaw = textField(form, 'months').trim();
       const months = monthsRaw === '' ? Number.NaN : Number(monthsRaw);
       const r = parentalLeaveAllowance({ avgInsuredSalary: salaryOf('p-salary'), months });
-      if (!r.ok) return fail('parental', r.note.startsWith('months') ? m.errMonths! : m.errSalary!);
+      if (!r.ok) return r.field === 'months' ? fail('parental', 'months', m.errMonths!) : fail('parental', 'p-salary', m.errSalary!);
       const monthUnit = plural(r.months, m.month!, m.months!);
       const list = el('ul');
       list.append(
@@ -282,21 +291,26 @@ const hasBirthPlan = !isEn && loadPlans().some((p) => p.id === 'birth');
       ]);
     };
 
-    const which = (node: EventTarget | null): string =>
-      (node instanceof Element ? node.closest('fieldset')?.getAttribute('data-calc') : null) ?? 'maternity';
-    const run = (calc: string) => {
+    const which = (node: EventTarget | null): Calc =>
+      node instanceof Element && node.closest('fieldset')?.getAttribute('data-calc') === 'parental' ? 'parental' : 'maternity';
+    const run = (calc: Calc) => {
       section(calc).err.hidden = true;
+      clearInvalid(calc);
       if (calc === 'parental') runParental();
       else runMaternity();
     };
-    form.addEventListener('input', (ev) => {
-      const { out, err } = section(which(ev.target));
+    const reset = (ev: Event) => {
+      const calc = which(ev.target);
+      const { out, err } = section(calc);
       out.replaceChildren();
       err.hidden = true;
-    });
-    // Enter in a field submits that field's own calculator (not the form's first button).
+      clearInvalid(calc);
+    };
+    form.addEventListener('input', reset);
+    form.addEventListener('change', reset);
+    // Enter in a field submits that field's own calculator (not the form's first button); ignore IME composition.
     form.addEventListener('keydown', (ev) => {
-      if (ev.key !== 'Enter' || !(ev.target instanceof HTMLInputElement)) return;
+      if (ev.key !== 'Enter' || ev.isComposing || !(ev.target instanceof HTMLInputElement)) return;
       ev.preventDefault();
       run(which(ev.target));
     });

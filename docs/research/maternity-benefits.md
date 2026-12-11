@@ -256,6 +256,12 @@ Note: `data/plans/birth.json` step `claim-labor-maternity` quotes 「領取保�
 
 > 八、同一分娩或早產事故，同時符合本要點、相關社會保險或未參加社會保險者之同性質生育補助請領條件者，僅得擇一請領。
 
+### 勞工生育補助要點 第一點: issuer (added 2026-12-11, fix round 1)
+- Source: https://www.bli.gov.tw/0109619.html
+- Article: 勞工生育補助要點 第一點 (as reproduced by 勞保局; page re-fetched 2026-12-11)
+
+> 一、勞動部（以下簡稱本部）為執行「我國少子女化對策計畫」，鼓勵國人生育，減輕家庭育兒經濟負擔，以發給勞工生育補助（以下簡稱本補助）予以協助，特訂定本要點。
+
 ### 補助方式 (勞保局)
 - Source: https://www.bli.gov.tw/0109620.html
 - Article: 勞保局「勞工生育補助-補助方式」(page 最後更新日期：2025-12-19)
@@ -441,6 +447,12 @@ Note: `data/plans/birth.json` step `claim-labor-maternity` quotes 「領取保�
 > 六、被保險人請領育嬰津貼期間跨越本要點生效日者，其生效日以後之日數依前點規定，按比例計給。
 
 > 法規資料截止日：民國 115 年 11 月 30 日
+
+### 育嬰留職停薪薪資補助要點 第一點: issuer (added 2026-12-11, fix round 1)
+- Source: https://laws.mol.gov.tw/FLAW/FLAWDAT0202.aspx?id=FL096621
+- Article: 育嬰留職停薪薪資補助要點 第一點 (page re-fetched 2026-12-11; the page hard-wraps the point, the lines are joined with no added characters)
+
+> 一、勞動部（以下簡稱本部）為落實「國家跟你一起養」政策，提升就業保險法之被保險人於育嬰留職停薪期間之生活，加強經濟安全，以發給育嬰留職停薪薪資補助（以下簡稱本補助）予以協助，特訂定本要點。
 
 ### 補助方式 (勞保局)
 - Source: https://www.bli.gov.tw/0105471.html
@@ -687,3 +699,13 @@ Extra checks run on the same day:
 - Quotes in sections marked "same wording in both versions" (就業保險法 第22-1、24、40條, taken from the current page) were also checked against the 歷史法規 (111-01-12) page text: 3 of 3 found.
 - 勞工保險條例 第30條, 第31條第1項第1款, 第32條第1項第2款 and 第19條第3項第2款 were also found unchanged in the 勞工保險條例 歷史法規 page (修正日期 民國 110 年 04 月 28 日): 4 of 4 found.
 - Negative control: changing one character in one quote (勞工保險條例第31條 八十四日 → 八十五日) made the script report `FAIL` for that quote (`TOTAL 121 PASS 120 FAIL 1`), so the check does detect altered text.
+
+### Fix round 1 re-check (2026-12-11)
+Method: the three pages below were downloaded again on 2026-12-11 into a new empty directory `/tmp/claude-1000/s/683543053449/scratchpad/research-mat2/` (`curl -sL`), converted to text with the same HTML-to-text method (script `/tmp/claude-1000/s/683543053449/scratchpad/h2t.py`, run with `python3 -I`), and each quote was checked to be a substring of the page text after removing all whitespace from both sides (script `/tmp/claude-1000/s/683543053449/scratchpad/verify_mat2.py`, `python3 -I`).
+- 勞工生育補助要點 第一點 (bli.gov.tw 0109619): found. It names 勞動部 as the issuer (「勞動部（以下簡稱本部）…特訂定本要點」).
+- 育嬰留職停薪薪資補助要點 第一點 (laws.mol.gov.tw FL096621): found. It names 勞動部 as the issuer.
+- 0015727 「但請領期間子女滿3歲者，計至子女滿3歲之前1日止」 (already quoted above in the 0015727 section, page 最後更新日期 2026-10-27): still found on the re-fetched page. It is newer than FAQ 9 (0102817, 2023-06-17), which says 「發放至子女滿3歲前1日之當期止」.
+- 勞工生育補助要點 第四點（二） and 第五點（二） (quoted above in the A2 section): still found on the re-fetched 0109619 page.
+- Result: `TOTAL 5 FAIL 0`.
+- English law titles: https://law.moj.gov.tw/ENG/LawClass/LawAll.aspx?pcode=D0050084 shows the title 「Farmer Health Insurance Act」. The English page for S0070001 (公教人員保險法) returned an empty body, and an English-site keyword search for 公教人員保險法 returned 「No Data」; no official English title was confirmed for it.
+

@@ -68,12 +68,30 @@ export const INFO = {
     quote: '領取保險給付之請求權，自得請領之日起，因五年間不行使而消滅。',
   },
   parentalConditions: {
-    article: `${EI}第11條第1項第4款（民國111年1月12日修正之現行條文）`,
+    article: `${EI}第11條第1項第4款（現行條文，即111年1月12日修正之版本）`,
     quote: '四、育嬰留職停薪津貼：被保險人之保險年資合計滿一年以上，子女滿三歲前，依性別工作平等法之規定，辦理育嬰留職停薪。',
   },
   parentalMultiChild: {
     article: `${EI}第19-2條第2項（民國111年1月12日修正之現行條文）`,
     quote: '前項津貼，於同時撫育子女二人以上之情形，以發給一人為限。',
+  },
+  /** 勞工生育補助要點 case for insured women who do not meet the 第31條 days (shown on the not-eligible path). */
+  topUpNoDays: {
+    article: '勞工生育補助要點第四點（二）',
+    quote: '（二） 在勞工保險有效期間分娩或早產，未合於本條例第三十一條第一項第一款或第二款規定而無法請領生育給付，且未符合本條例第三十二條第三項所定相關社會保險生育給付或因軍公教身分請領國家給與之生育補助請領條件。',
+  },
+  topUpNoDaysAmount: {
+    article: '勞工生育補助要點第五點（二）',
+    quote: '（二） 前點第一項第二款之補助對象：發給十萬元。',
+  },
+  /** Back the page's statement that 勞動部 issued both 要點 (not rendered). */
+  topUpIssuer: {
+    article: '勞工生育補助要點第一點',
+    quote: '一、勞動部（以下簡稱本部）為執行「我國少子女化對策計畫」，鼓勵國人生育，減輕家庭育兒經濟負擔，以發給勞工生育補助（以下簡稱本補助）予以協助，特訂定本要點。',
+  },
+  subsidyIssuer: {
+    article: `${SUBSIDY}第一點`,
+    quote: '一、勞動部（以下簡稱本部）為落實「國家跟你一起養」政策，提升就業保險法之被保險人於育嬰留職停薪期間之生活，加強經濟安全，以發給育嬰留職停薪薪資補助（以下簡稱本補助）予以協助，特訂定本要點。',
   },
   parentalTimeLimit: {
     article: `${EI}第24條`,
@@ -81,21 +99,43 @@ export const INFO = {
   },
 } as const satisfies Record<string, Rule>;
 
-export type Fail = { ok: false; reason: 'invalid' | 'needs-review' | 'not-eligible'; note: string };
+/** Official pages linked from the tool (single source for the page frontmatter and its script). */
+export const SOURCE_URLS = {
+  li: 'https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0050001',
+  liRules: 'https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0050002',
+  ei: 'https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0050021',
+  eiOld: 'https://law.moj.gov.tw/LawClass/LawOldVer.aspx?pcode=N0050021',
+  subsidy: 'https://laws.mol.gov.tw/FLAW/FLAWDAT0202.aspx?id=FL096621',
+  topUp: 'https://www.bli.gov.tw/0109619.html',
+  bliM: 'https://www.bli.gov.tw/0004845.html',
+  bliMCalc: 'https://www.bli.gov.tw/0100393.html',
+  bliP: 'https://www.bli.gov.tw/0015727.html',
+  bliPCalc: 'https://www.bli.gov.tw/0100408.html',
+  gov: 'https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=S0070001',
+  farmer: 'https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0050084',
+} as const;
+
+/** `field` names the offending input for reason 'invalid'; it is null for the other reasons. */
+export type Fail = {
+  ok: false;
+  reason: 'invalid' | 'needs-review' | 'not-eligible';
+  field: 'salary' | 'event' | 'months' | null;
+  note: string;
+};
 
 /** Salary in integer cents, or a Fail. `maxFactor` is the largest integer the cents are multiplied by. */
 function salaryCents(s: number, maxFactor: number, extra = 0): number | Fail {
   if (!Number.isFinite(s) || s < 1) {
-    return { ok: false, reason: 'invalid', note: 'avgInsuredSalary must be a finite number of at least 1' };
+    return { ok: false, reason: 'invalid', field: 'salary', note: 'avgInsuredSalary must be a finite number of at least 1' };
   }
   const cents = Math.round(s * 100);
   // Arithmetic guard only (every intermediate value must stay a safe integer), not a legal bound:
   // the 投保薪資分級表 is not used (research file, Unclear #11).
   if (!Number.isSafeInteger(cents * maxFactor + extra)) {
-    return { ok: false, reason: 'invalid', note: 'avgInsuredSalary is too large to calculate exactly' };
+    return { ok: false, reason: 'invalid', field: 'salary', note: 'avgInsuredSalary is too large to calculate exactly' };
   }
   if (cents / 100 !== s) {
-    return { ok: false, reason: 'invalid', note: 'avgInsuredSalary must have at most two decimal places' };
+    return { ok: false, reason: 'invalid', field: 'salary', note: 'avgInsuredSalary must have at most two decimal places' };
   }
   return cents;
 }
@@ -109,7 +149,11 @@ const HALF_YUAN_CENTS = 50; // 角以下四捨五入 (施行細則第55條): rou
 export interface MaternityInput {
   /** 平均月投保薪資, supplied by the user (the tool does not average monthly figures). */
   avgInsuredSalary: number;
-  /** 分娩 or 早產 by the insured woman herself (spouse cases and 流產 are not payable: 第76-1條). */
+  /**
+   * 分娩 or 早產 by the insured woman herself. Spouse cases and 流產 are not computed: under
+   * 第32條第1項第1款 they were paid only the 分娩費 (流產 減半), and 第76-1條 stopped the 分娩費 after
+   * 全民健康保險; 勞保局 0004844 and FAQ 6 (0102655) state these cases are not payable.
+   */
   event: 'birth' | 'premature';
   /** User's answer: 參加保險滿二百八十日 (分娩) / 滿一百八十一日 (早產) before the event (第31條). */
   insuredDaysMet: boolean;
@@ -125,12 +169,13 @@ export function maternityBenefit(i: MaternityInput): MaternityResult {
   const cents = salaryCents(i.avgInsuredSalary, MATERNITY_DAYS, HALF_YUAN_CENTS);
   if (typeof cents !== 'number') return cents;
   if (i.event !== 'birth' && i.event !== 'premature') {
-    return { ok: false, reason: 'invalid', note: 'event must be birth (分娩) or premature (早產)' };
+    return { ok: false, reason: 'invalid', field: 'event', note: 'event must be birth (分娩) or premature (早產)' };
   }
   if (!i.insuredDaysMet) {
     return {
       ok: false,
       reason: 'not-eligible',
+      field: null,
       note: i.event === 'birth'
         ? '勞工保險條例第31條第1項第1款: 參加保險滿二百八十日後分娩 is required'
         : '勞工保險條例第31條第1項第2款: 參加保險滿一百八十一日後早產 is required',
@@ -140,6 +185,7 @@ export function maternityBenefit(i: MaternityInput): MaternityResult {
     return {
       ok: false,
       reason: 'needs-review',
+      field: null,
       note: '勞工保險條例第19條第4項 (保險年資未滿一年者，依其實際加保月數按比例計算) may apply; no official page says whether it applies to 生育給付',
     };
   }
@@ -185,7 +231,7 @@ export function parentalLeaveAllowance(i: ParentalInput): ParentalResult {
   const cents = salaryCents(i.avgInsuredSalary, (LAW_PCT + SUBSIDY_PCT) * MAX_MONTHS);
   if (typeof cents !== 'number') return cents;
   if (!Number.isInteger(i.months) || i.months < 1 || i.months > MAX_MONTHS) {
-    return { ok: false, reason: 'invalid', note: 'months must be a whole number from 1 to 6' };
+    return { ok: false, reason: 'invalid', field: 'months', note: 'months must be a whole number from 1 to 6' };
   }
   // Integer cents x integer percent (x months) stay exact; one division by 10000 (100 for percent,
   // 100 for cents). No rounding: the law states none for this allowance (research file, Unclear #7).
