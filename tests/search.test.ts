@@ -53,3 +53,18 @@ describe('buildSearchIndex', () => {
     expect(rent.counties).toEqual(['臺北市', '新北市']);
   });
 });
+
+describe('buildSearchIndex (search-name aliases)', () => {
+  it('adds the common search name as a keyword so searching it finds the subsidy', () => {
+    const idx = buildSearchIndex(loadSubsidies('data/subsidies', '2026-12-10'));
+    const rent = idx.find((x) => x.id === 'central-rent-subsidy-300b')!;
+    expect(rent.keywords).toContain('中央擴大租金補貼');
+    expect(search(idx, '租金補貼').map((x) => x.id)).toContain('central-rent-subsidy-300b');
+    expect(search(idx, '長照服務').map((x) => x.id)).toContain('long-term-care-services');
+    expect(search(idx, '農職保')[0].id).toBe('farmer-occupational-accident-insurance');
+  });
+  it('fixture entries without a search name keep only category and county keywords', () => {
+    const idx = buildSearchIndex(loadSubsidies('tests/fixtures/site', '2026-12-10'));
+    expect(idx.find((x) => x.id === 'sample-senior')!.keywords).toEqual(['長者照顧']);
+  });
+});
