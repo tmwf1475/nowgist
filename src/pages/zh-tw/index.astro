@@ -1,89 +1,68 @@
 ---
 import Base from '../../layouts/Base.astro';
-import SearchBox from '../../components/SearchBox.astro';
+import '../../components/home/home.css';
+import Hero from '../../components/home/Hero.astro';
+import Stats from '../../components/home/Stats.astro';
+import DeadlineCards from '../../components/home/DeadlineCards.astro';
+import PlannerCards from '../../components/home/PlannerCards.astro';
+import ToolCards from '../../components/home/ToolCards.astro';
+import ScenarioCards from '../../components/home/ScenarioCards.astro';
+import CountyCards from '../../components/home/CountyCards.astro';
+import RecentCards from '../../components/home/RecentCards.astro';
+import HowWeWork from '../../components/home/HowWeWork.astro';
 import { closingSoon, recentlyVerified } from '../../lib/browse';
 import { today } from '../../lib/dates';
+import { homeSections, homeStats, type HomeInput } from '../../lib/home-sections';
 import { loadSubsidies } from '../../lib/load';
 import { loadPlans } from '../../lib/plans';
-import { COUNTY_SLUGS, MAIN_CITIES } from '../../lib/nav';
+import { PLAN_LINKS, TOOL_LINKS } from '../../lib/nav';
 import { SCENARIOS } from '../../lib/scenarios';
 
+const CLOSING_WINDOW_DAYS = 30;
+const now = today();
 const all = loadSubsidies();
 const planIds = loadPlans().map((p) => p.id);
-const hasBirthPlan = planIds.includes('birth');
-const hasLaidOffPlan = planIds.includes('laid-off');
-const closing = closingSoon(all, today(), 30);
+const plans = Object.keys(PLAN_LINKS).filter((id) => planIds.includes(id)).map((id) => PLAN_LINKS[id]);
+const closing = closingSoon(all, now, CLOSING_WINDOW_DAYS);
 const recent = recentlyVerified(all, 6);
+
+const input: HomeInput = {
+  subsidyCount: all.length,
+  closingCount: closing.length,
+  recentCount: recent.length,
+  planIds,
+  toolCount: TOOL_LINKS.length,
+};
+const sections = homeSections(input);
+const stats = homeStats(input);
 ---
 <Base
   title="台灣補助與福利查詢 | NowGist"
   description="整理台灣政府補助與福利的金額、資格與截止日，並提供資格檢查工具。"
   lang="zh-Hant-TW"
+  wide
 >
-  <section class="hero">
-    <h1>台灣補助與福利</h1>
-    <p>整理官方公開資訊，附上原文依據與核對日期。</p>
-    <SearchBox id="hero-search" label="搜尋補助" />
-    <p><a class="cta" href="/zh-tw/check/">資格檢查：我可能符合哪些補助？</a></p>
-    {hasBirthPlan && <p><a href="/zh-tw/plan/birth/">我要生小孩：依預產期或出生日產出待辦時間軸</a></p>}
-    {hasLaidOffPlan && <p><a href="/zh-tw/plan/laid-off/">被資遣了：依離職日列出失業補助的申請期限</a></p>}
-  </section>
+  {sections.map((id) => {
+    switch (id) {
+      case 'hero': return <Hero plan={plans[0] ?? null} />;
+      case 'stats': return (
+        <Stats stats={stats}>
+          {all.length === 0 && <p class="empty-note">資料整理中，敬請期待。</p>}
+          {!sections.includes('closing') && <p class="empty-note" id="closing">{CLOSING_WINDOW_DAYS} 天內沒有即將截止的補助。</p>}
+          {!sections.includes('recent') && <p class="empty-note" id="recent">目前還沒有新增的補助資料。</p>}
+        </Stats>
+      );
+      case 'closing': return <DeadlineCards items={closing} today={now} windowDays={CLOSING_WINDOW_DAYS} />;
+      case 'planners': return <PlannerCards plans={plans} />;
+      case 'toolbox': return <ToolCards tools={TOOL_LINKS} />;
+      case 'scenarios': return <ScenarioCards scenarios={SCENARIOS} />;
+      case 'counties': return <CountyCards />;
+      // Future travel guides: add `case 'travel': return <TravelCards ... />;` once
+      // 'travel' is registered in src/lib/home-sections.ts.
+      case 'recent': return <RecentCards items={recent} />;
+      case 'how': return <HowWeWork />;
+    }
+  })}
 
-  {all.length === 0 && <p>資料整理中，敬請期待。</p>}
-
-  <section id="closing">
-    <h2>即將截止（30 天內）</h2>
-    {closing.length > 0 ? (
-      <ul class="cards">
-        {closing.map((s) => (
-          <li><a href={`/zh-tw/subsidies/${s.id}/`}>{s.name}</a><small>截止 {s.deadline}</small></li>
-        ))}
-      </ul>
-    ) : (
-      <p>30 天內沒有即將截止的補助。</p>
-    )}
-  </section>
-
-  <section>
-    <h2>你的情況是？</h2>
-    <ul class="cards">
-      {Object.entries(SCENARIOS).map(([key, s]) => (
-        <li><a href={`/zh-tw/check/?scenario=${key}`}>{s.label}</a></li>
-      ))}
-    </ul>
-  </section>
-
-  <section>
-    <h2>依縣市看</h2>
-    <ul class="cards">
-      {MAIN_CITIES.map((c) => <li><a href={`/zh-tw/county/${COUNTY_SLUGS[c]}/`}>{c}</a></li>)}
-      <li><a href="/zh-tw/subsidies/#counties">其他縣市</a></li>
-    </ul>
-  </section>
-
-  <section id="recent">
-    <h2>最近新增</h2>
-    {recent.length > 0 ? (
-      <ul class="cards">
-        {recent.map((s) => (
-          <li><a href={`/zh-tw/subsidies/${s.id}/`}>{s.name}</a><small>核對日期 {s.lastVerified}</small></li>
-        ))}
-      </ul>
-    ) : (
-      <p>目前還沒有新增的補助資料。</p>
-    )}
-  </section>
-
-  <p class="notice">每筆資料都來自官方原文並附核對日期；本站為民間整理，非政府網站，實際資格與金額以主管機關審核為準。</p>
+  <p class="notice home-notice">每筆資料都來自官方原文並附核對日期；本站為民間整理，非政府網站，實際資格與金額以主管機關審核為準。</p>
 </Base>
-
-<style>
-  .hero { padding: 1rem 0 0.5rem; }
-  .hero :global(.search) { max-width: 40rem; }
-  .hero :global(.search input) { border: 1px solid #c7d0da; font-size: 1.1rem; padding: .8rem 1rem; }
-  .hero :global(.search button) { font-size: 1.1rem; padding: .8rem 1.2rem; }
-  .cta { display: inline-block; margin-top: .8rem; padding: .6rem 1rem; background: #1b4965; color: #fff; border-radius: 4px; text-decoration: none; }
-  .cards { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(12rem, 1fr)); gap: .6rem; }
-  .cards li { border: 1px solid #dde3ea; border-radius: 6px; padding: .6rem .8rem; }
-  .cards small { display: block; color: #55606e; }
-</style>

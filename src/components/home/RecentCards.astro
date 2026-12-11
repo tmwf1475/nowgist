@@ -1,0 +1,16 @@
+---
+import type { SubsidyView } from '../../lib/load';
+interface Props { items: SubsidyView[] }
+const { items } = Astro.props;
+---
+<section class="band" id="recent" aria-labelledby="recent-title">
+  <h2 id="recent-title">最近新增</h2>
+  <ul class="card-grid">
+    {items.map((s) => (
+      <li class="card">
+        <a class="card-link" href={`/zh-tw/subsidies/${s.id}/`}><span class="label">{s.name}</span><span class="go" aria-hidden="true">→</span></a>
+        <span class="meta">核對日期 {s.lastVerified}</span>
+      </li>
+    ))}
+  </ul>
+</section>

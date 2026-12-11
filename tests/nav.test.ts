@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { COUNTIES } from '../src/lib/schema';
-import { COUNTY_SLUGS, MAIN_CITIES, NAV, buildNav, countyFromSlug } from '../src/lib/nav';
+import { COUNTY_SLUGS, MAIN_CITIES, NAV, TOOL_LINKS, buildNav, countyFromSlug } from '../src/lib/nav';
 
 describe('county slugs', () => {
   it('covers every county with a unique ASCII slug', () => {
@@ -51,5 +51,14 @@ describe('buildNav: laid-off', () => {
   it('lists the laid-off plan link when that plan exists', () => {
     const links = buildNav(['birth', 'laid-off']).flatMap((n) => n.groups.flatMap((g) => g.links.map((l) => l.href)));
     expect(links).toContain('/zh-tw/plan/laid-off/');
+  });
+});
+
+describe('TOOL_LINKS', () => {
+  it('flattens every link of the tools menu, all under /zh-tw/tools/', () => {
+    const tools = NAV.find((n) => n.href === '/zh-tw/tools/')!;
+    expect(TOOL_LINKS).toEqual(tools.groups.flatMap((g) => g.links));
+    expect(TOOL_LINKS.length).toBeGreaterThan(0);
+    for (const l of TOOL_LINKS) expect(l.href.startsWith('/zh-tw/tools/')).toBe(true);
   });
 });

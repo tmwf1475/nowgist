@@ -1,0 +1,18 @@
+---
+import type { HomeStats } from '../../lib/home-sections';
+interface Props { stats: HomeStats }
+const { stats } = Astro.props;
+const items = [
+  { n: stats.subsidies, label: '筆補助' },
+  { n: stats.counties, label: '個縣市' },
+  { n: stats.plans, label: '個情境規劃' },
+  { n: stats.tools, label: '個試算工具' },
+].filter((i) => !(i.label === '個情境規劃' && i.n === 0));
+---
+<section class="band" id="stats" aria-labelledby="stats-title">
+  <h2 id="stats-title" class="sr-only">本站收錄</h2>
+  <ul class="stats-list">
+    {items.map((i) => <li class="stat"><strong>{i.n}</strong><span>{i.label}</span></li>)}
+  </ul>
+  <slot />
+</section>

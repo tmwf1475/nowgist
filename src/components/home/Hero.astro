@@ -1,0 +1,32 @@
+---
+import SearchBox from '../SearchBox.astro';
+import Icon, { type IconName } from './Icon.astro';
+import type { NavLink } from '../../lib/nav';
+
+interface Props { plan?: NavLink | null }
+const { plan = null } = Astro.props;
+
+interface Entry { title: string; desc: string; href: string; icon: IconName }
+const entries: Entry[] = [
+  { title: '找補助', desc: '回答幾個問題，看你可能符合哪些補助', href: '/zh-tw/check/', icon: 'search' },
+  ...(plan ? [{ title: '規劃時間軸', desc: `${plan.label}：${plan.desc ?? ''}`, href: plan.href, icon: 'calendar' as const }] : []),
+  { title: '試算', desc: '勞工權益試算與補助比較', href: '/zh-tw/tools/', icon: 'calculator' },
+];
+---
+<section class="home-hero" id="hero" aria-labelledby="hero-title">
+  <div class="hero-deco" aria-hidden="true"></div>
+  <p class="hero-kicker"><Icon name="source" size={16} />官方原文・核對日期</p>
+  <h1 id="hero-title">台灣補助與福利</h1>
+  <p class="subtitle">整理官方公開資訊，附上原文依據與核對日期。</p>
+  <SearchBox id="hero-search" label="搜尋補助" />
+  <h2 class="sr-only">從這裡開始</h2>
+  <ul class="entry-grid">
+    {entries.map((e) => (
+      <li class="card entry">
+        <span class="icon-wrap"><Icon name={e.icon} size={26} /></span>
+        <a class="card-link" href={e.href}><span class="label">{e.title}</span><span class="go" aria-hidden="true">→</span></a>
+        <p>{e.desc}</p>
+      </li>
+    ))}
+  </ul>
+</section>

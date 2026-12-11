@@ -1,0 +1,21 @@
+---
+import { daysBetween } from '../../lib/dates';
+import type { SubsidyView } from '../../lib/load';
+interface Props { items: SubsidyView[]; today: string; windowDays: number }
+const { items, today, windowDays } = Astro.props;
+const URGENT_DAYS = 7;
+const cards = items.map((s) => ({ s, left: daysBetween(today, s.deadline!) }));
+---
+<section class="band" id="closing" aria-labelledby="closing-title">
+  <h2 id="closing-title">即將截止（{windowDays} 天內）</h2>
+  <p class="lead">依截止日排序，申請前請到官方頁面確認。</p>
+  <ul class="card-grid">
+    {cards.map(({ s, left }) => (
+      <li class:list={['card', 'deadline', { 'is-urgent': left <= URGENT_DAYS }]}>
+        <span class:list={['days', { urgent: left <= URGENT_DAYS }]}>{left === 0 ? '今天截止' : `剩 ${left} 天`}</span>
+        <a class="card-link" href={`/zh-tw/subsidies/${s.id}/`}><span class="label">{s.name}</span><span class="go" aria-hidden="true">→</span></a>
+        <span class="meta">截止 {s.deadline}</span>
+      </li>
+    ))}
+  </ul>
+</section>
