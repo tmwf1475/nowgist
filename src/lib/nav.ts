@@ -75,6 +75,23 @@ const NAV_BASE: NavItem[] = [
     ],
   },
   {
+    label: '工具與試算', href: '/zh-tw/tools/',
+    groups: [
+      {
+        title: '勞工權益試算',
+        links: [
+          { label: '特休天數與未休工資', href: '/zh-tw/tools/annual-leave/', desc: '依到職日算特休天數' },
+          { label: '資遣費', href: '/zh-tw/tools/severance/', desc: '新制、舊制資遣費估算' },
+          { label: '平日加班費', href: '/zh-tw/tools/overtime/', desc: '依勞基法第 24 條計算' },
+        ],
+      },
+      {
+        title: '比較',
+        links: [{ label: '六都生育補助比較', href: '/zh-tw/tools/birth-compare/', desc: '金額與申請方式並列' }],
+      },
+    ],
+  },
+  {
     label: '關於本站', href: '/about/',
     groups: [{
       title: '關於本站',

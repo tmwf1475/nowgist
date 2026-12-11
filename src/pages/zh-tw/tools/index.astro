@@ -1,0 +1,28 @@
+---
+import Base from '../../../layouts/Base.astro';
+import { NAV, PLAN_LINKS } from '../../../lib/nav';
+import { loadPlans } from '../../../lib/plans';
+
+const groups = NAV.find((n) => n.href === '/zh-tw/tools/')?.groups ?? [];
+const plans = loadPlans().flatMap((p) => (PLAN_LINKS[p.id] ? [PLAN_LINKS[p.id]] : []));
+---
+<Base title="工具與試算 | NowGist" description="勞工權益試算、情境規劃與補助比較。輸入的內容只在你的瀏覽器處理，不會上傳。" lang="zh-Hant-TW">
+  <h1>工具與試算</h1>
+  <p>所有計算都在你的瀏覽器中完成，輸入的內容不會上傳或儲存。結果僅供參考，以主管機關公告為準。</p>
+  {plans.length > 0 && (
+    <section>
+      <h2>情境規劃</h2>
+      <ul class="cards">
+        {plans.map((l) => <li><a href={l.href}>{l.label}</a><small>{l.desc}</small></li>)}
+      </ul>
+    </section>
+  )}
+  {groups.map((g) => (
+    <section>
+      <h2>{g.title}</h2>
+      <ul class="cards">
+        {g.links.map((l) => <li><a href={l.href}>{l.label}</a><small>{l.desc}</small></li>)}
+      </ul>
+    </section>
+  ))}
+</Base>

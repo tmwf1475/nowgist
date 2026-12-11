@@ -21,7 +21,11 @@ const extra = [
   'zh-tw/search-index.json',
   'zh-tw/subsidies/index.html',
   ...plans.map((p) => `zh-tw/plan/${p.id}/index.html`),
+  'zh-tw/tools/index.html',
   'zh-tw/tools/birth-compare/index.html',
+  'zh-tw/tools/annual-leave/index.html',
+  'zh-tw/tools/severance/index.html',
+  'zh-tw/tools/overtime/index.html',
   ...Object.keys(CATEGORY_LABELS).map((k) => `zh-tw/category/${k}/index.html`),
   ...COUNTIES.map((c) => `zh-tw/county/${COUNTY_SLUGS[c]}/index.html`),
 ];
