@@ -10,10 +10,11 @@ import ScenarioCards from '../../components/home/ScenarioCards.astro';
 import CountyCards from '../../components/home/CountyCards.astro';
 import RecentCards from '../../components/home/RecentCards.astro';
 import HowWeWork from '../../components/home/HowWeWork.astro';
-import { closingSoon, recentlyVerified } from '../../lib/browse';
+import { byCounty, closingSoon, recentlyVerified } from '../../lib/browse';
 import { today } from '../../lib/dates';
 import { homeSections, homeStats, type HomeInput } from '../../lib/home-sections';
 import { loadSubsidies } from '../../lib/load';
+import { COUNTIES } from '../../lib/schema';
 import { loadPlans } from '../../lib/plans';
 import { PLAN_LINKS, TOOL_LINKS } from '../../lib/nav';
 import { SCENARIOS } from '../../lib/scenarios';
@@ -34,7 +35,7 @@ const input: HomeInput = {
   toolCount: TOOL_LINKS.length,
 };
 const sections = homeSections(input);
-const stats = homeStats(input);
+const stats = homeStats({ ...input, countiesWithData: COUNTIES.filter((c) => byCounty(all, c).length > 0).length });
 ---
 <Base
   title="台灣補助與福利查詢 | NowGist"
@@ -61,6 +62,10 @@ const stats = homeStats(input);
       // 'travel' is registered in src/lib/home-sections.ts.
       case 'recent': return <RecentCards items={recent} />;
       case 'how': return <HowWeWork />;
+      default: {
+        const unhandled: never = id;
+        throw new Error(`No homepage case for section id: ${unhandled}`);
+      }
     }
   })}
 

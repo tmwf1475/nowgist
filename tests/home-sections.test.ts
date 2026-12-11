@@ -27,9 +27,12 @@ describe('homeSections', () => {
 });
 
 describe('homeStats', () => {
-  it('counts plans in PLAN_LINKS only and 22 counties', () => {
-    expect(homeStats({ subsidyCount: 7, planIds: ['birth', 'laid-off', 'x'], toolCount: 4 })).toEqual({
-      subsidies: 7, counties: 22, plans: 2, tools: 4,
+  it('counts plans in PLAN_LINKS only and passes counties through', () => {
+    expect(homeStats({ subsidyCount: 7, countiesWithData: 6, planIds: ['birth', 'laid-off', 'x'], toolCount: 4 })).toEqual({
+      subsidies: 7, counties: 6, plans: 2, tools: 4,
     });
+  });
+  it('reports 0 counties when none have data', () => {
+    expect(homeStats({ subsidyCount: 0, countiesWithData: 0, planIds: [], toolCount: 4 }).counties).toBe(0);
   });
 });
