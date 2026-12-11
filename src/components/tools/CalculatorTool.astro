@@ -21,8 +21,8 @@ const keys: [string, string, string][] = [
 <h1>{s.heading}</h1>
 <p>{s.intro}<strong>{s.privacy}</strong></p>
 <noscript><p class="notice">{s.noscript}</p></noscript>
-<form id="tool-form" autocomplete="off">
-  <p><label>{s.expr} <input name="expr" type="text" autocomplete="off" spellcheck="false" /></label></p>
+<form id="tool-form" autocomplete="off" novalidate>
+  <p><label>{s.expr} <input name="expr" type="text" autocomplete="off" spellcheck="false" aria-describedby="tool-error" /></label></p>
   <div class="calc-keys" role="group" aria-label={s.keypad}>
     {keys.map(([label, ins, name]) => <button type="button" disabled data-ins={ins} aria-label={name}>{label}</button>)}
     <button type="button" disabled data-act="back" aria-label={s.backspace}>⌫</button>
@@ -36,7 +36,7 @@ const keys: [string, string, string][] = [
   <h2>{s.historyTitle}</h2>
   <ol></ol>
 </section>
-<div class="notice"><p>{s.note}</p></div>
+<div class="notice"><p>{s.notePercent}</p><p>{s.note}</p></div>
 <script type="application/json" data-i18n set:html={jsonForScript(i18n)} />
 <style is:global>
   #tool-form .calc-keys { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.5rem; max-width: 22rem; }
@@ -69,18 +69,27 @@ const keys: [string, string, string][] = [
       const b = (ev.target as HTMLElement).closest('button[data-ins], button[data-act]') as HTMLButtonElement | null;
       if (!b) return;
       clearErr();
-      if (b.dataset.ins) field.value += b.dataset.ins;
-      else if (b.dataset.act === 'back') field.value = field.value.slice(0, -1);
-      else if (b.dataset.act === 'clear') { field.value = ''; out.replaceChildren(); }
-      field.focus();
+      const v = field.value;
+      const a = field.selectionStart ?? v.length;
+      const z = field.selectionEnd ?? v.length;
+      let caret = a;
+      if (b.dataset.ins) { field.value = v.slice(0, a) + b.dataset.ins + v.slice(z); caret = a + b.dataset.ins.length; }
+      else if (b.dataset.act === 'back') {
+        if (a !== z) field.value = v.slice(0, a) + v.slice(z);
+        else if (a > 0) { field.value = v.slice(0, a - 1) + v.slice(a); caret = a - 1; }
+      } else if (b.dataset.act === 'clear') { field.value = ''; out.replaceChildren(); caret = 0; }
+      if (window.matchMedia('(pointer:fine)').matches) { field.focus(); field.setSelectionRange(caret, caret); }
+      else field.setSelectionRange(caret, caret);
     });
+    field.addEventListener('keydown', (ev) => { if (ev.key === 'Enter' && ev.isComposing) ev.preventDefault(); });
     form.addEventListener('submit', (ev) => {
       ev.preventDefault();
       clearErr();
       const expr = field.value;
       const r = evaluate(expr);
       if (!r.ok) return fail(errMsg(r.error));
-      const value = r.value.toLocaleString(locale === 'en' ? 'en-US' : 'zh-TW', { maximumFractionDigits: 12 });
+      const shown = r.value.toLocaleString(locale === 'en' ? 'en-US' : 'zh-TW', { maximumFractionDigits: 12 });
+      const value = r.value !== 0 && Math.abs(r.value) < 5e-13 ? r.value.toPrecision(6) : shown;
       const line = fmt(m.resultLine!, { expr: expr.trim(), value });
       showResult(out, [el('h2', value)]);
       history.unshift(line);

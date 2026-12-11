@@ -13,19 +13,19 @@ const i18n = {
 <h1>{s.heading}</h1>
 <p>{s.intro}<strong>{s.privacy}</strong></p>
 <noscript><p class="notice">{s.noscript}</p></noscript>
-<form id="tool-form" autocomplete="off">
+<form id="tool-form" autocomplete="off" novalidate>
   <fieldset>
     <legend>{s.modeLegend}</legend>
     <p><label><input type="radio" name="mode" value="between" checked /> {s.modeBetween}</label></p>
     <p><label><input type="radio" name="mode" value="add" /> {s.modeAdd}</label></p>
   </fieldset>
   <div data-mode="between">
-    <p><label>{s.from} <input name="from" type="date" /></label></p>
-    <p><label>{s.to} <input name="to" type="date" /></label></p>
+    <p><label>{s.from} <input name="from" type="date" aria-describedby="tool-error" /></label></p>
+    <p><label>{s.to} <input name="to" type="date" aria-describedby="tool-error" /></label></p>
   </div>
   <div data-mode="add">
-    <p><label>{s.base} <input name="base" type="date" /></label></p>
-    <p><label>{s.daysLabel} <input name="count" type="number" step="1" inputmode="numeric" /></label></p>
+    <p><label>{s.base} <input name="base" type="date" aria-describedby="tool-error" /></label></p>
+    <p><label>{s.daysLabel} <input name="count" type="number" step="1" inputmode="numeric" aria-describedby="tool-error" /></label></p>
   </div>
   <p><button type="submit" disabled>{s.submit}</button></p>
 </form>

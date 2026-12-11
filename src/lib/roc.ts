@@ -2,7 +2,7 @@ import { isValidIsoDate } from './datecalc';
 
 const OFFSET = 1911;
 
-export type RocFormat = { ok: true; zh: string; en: string } | { ok: false; error: string };
+export type RocFormat = { ok: true; zh: string; en: string } | { ok: false; error: string; reason: 'invalid' | 'before-roc' };
 
 export function rocToCe(r: number): number {
   return r + OFFSET;
@@ -14,10 +14,10 @@ export function ceToRoc(y: number): number | null {
 }
 
 export function formatRoc(iso: string): RocFormat {
-  if (!isValidIsoDate(iso)) return { ok: false, error: 'invalid date' };
+  if (!isValidIsoDate(iso)) return { ok: false, error: 'invalid date', reason: 'invalid' };
   const [y, m, d] = iso.split('-').map(Number);
   const roc = ceToRoc(y);
-  if (roc === null) return { ok: false, error: 'before ROC year 1 (民國前 not supported)' };
+  if (roc === null) return { ok: false, error: 'before ROC year 1 (民國前 not supported)', reason: 'before-roc' };
   return {
     ok: true,
     zh: `民國 ${roc} 年 ${m} 月 ${d} 日`,

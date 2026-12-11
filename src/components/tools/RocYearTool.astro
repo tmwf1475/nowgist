@@ -11,14 +11,14 @@ const i18n = {
 <h1>{s.heading}</h1>
 <p>{s.intro}<strong>{s.privacy}</strong></p>
 <noscript><p class="notice">{s.noscript}</p></noscript>
-<form id="tool-form" autocomplete="off">
+<form id="tool-form" autocomplete="off" novalidate>
   <p><label>{s.direction}
     <select name="direction">
       <option value="roc">{s.dirRocToCe}</option>
       <option value="ce">{s.dirCeToRoc}</option>
     </select></label></p>
-  <p><label>{s.year} <input name="year" type="number" step="1" inputmode="numeric" /></label></p>
-  <p><label>{s.date} <input name="date" type="date" /></label></p>
+  <p><label>{s.year} <input name="year" type="number" step="1" inputmode="numeric" aria-describedby="tool-error" /></label></p>
+  <p><label>{s.date} <input name="date" type="date" aria-describedby="tool-error" /></label></p>
   <p><button type="submit" disabled>{s.submit}</button></p>
 </form>
 <p id="tool-error" class="notice" role="alert" hidden></p>
@@ -55,7 +55,7 @@ const i18n = {
       const nodes: HTMLElement[] = [];
       if (yearText !== '') {
         const y = Number(yearText);
-        if (!Number.isInteger(y)) return fail(m.errYear!, yearIn);
+        if (!Number.isInteger(y) || Math.abs(y) >= 1e6) return fail(m.errYear!, yearIn);
         if (textField(form, 'direction') === 'ce') {
           const roc = ceToRoc(y);
           if (roc === null) return fail(m.unsupported!, yearIn);
@@ -67,7 +67,7 @@ const i18n = {
       }
       if (date !== '') {
         const f = formatRoc(date);
-        if (!f.ok) return fail(f.error.startsWith('before') ? m.unsupported! : m.errDate!, dateIn);
+        if (!f.ok) return fail(f.reason === 'before-roc' ? m.unsupported! : m.errDate!, dateIn);
         nodes.push(el(nodes.length ? 'p' : 'h2', fmt(m.resultDate!, { date: locale === 'en' ? f.en : f.zh })));
       }
       showResult(out, nodes);

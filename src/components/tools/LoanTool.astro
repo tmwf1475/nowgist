@@ -5,25 +5,25 @@ const { locale } = Astro.props;
 const s = t(locale).loan;
 const i18n = {
   errPrincipal: s.errPrincipal, errRate: s.errRate, errYears: s.errYears, errTermMonths: s.errTermMonths,
-  errTooLong: s.errTooLong, errGeneric: s.errGeneric,
+  errTooLong: s.errTooLong, errPrincipalMax: s.errPrincipalMax, unitOne: s.unitOne, unitMany: s.unitMany, errGeneric: s.errGeneric,
   resultMonthly: s.resultMonthly, resultTotal: s.resultTotal, resultInterest: s.resultInterest,
   scheduleSummary: s.scheduleSummary, scheduleCaption: s.scheduleCaption,
   colMonth: s.colMonth, colInterest: s.colInterest, colPrincipal: s.colPrincipal, colBalance: s.colBalance,
 };
 ---
 <h1>{s.heading}</h1>
-<p>{s.intro}<strong>{s.privacy}</strong></p>
+<p>{s.intro}{locale === 'en' && <> <span lang="zh-Hant-TW">{s.termZh}</span>.</>} <strong>{s.privacy}</strong></p>
 <noscript><p class="notice">{s.noscript}</p></noscript>
-<form id="tool-form" autocomplete="off">
-  <p><label>{s.principal} <input name="principal" type="number" min="0" step="any" inputmode="decimal" /></label></p>
-  <p><label>{s.rate} <input name="rate" type="number" min="0" step="any" inputmode="decimal" /></label></p>
-  <p><label>{s.years} <input name="years" type="number" min="0" step="any" inputmode="decimal" /></label></p>
+<form id="tool-form" autocomplete="off" novalidate>
+  <p><label>{s.principal} <input name="principal" type="number" min="0" step="any" inputmode="decimal" aria-describedby="tool-error" /></label></p>
+  <p><label>{s.rate} <input name="rate" type="number" min="0" step="any" inputmode="decimal" aria-describedby="tool-error" /></label></p>
+  <p><label>{s.years} <input name="years" type="number" min="0" step="any" inputmode="decimal" aria-describedby="tool-error" /></label></p>
   <p><button type="submit" disabled>{s.submit}</button></p>
 </form>
 <p id="tool-error" class="notice" role="alert" hidden></p>
 <div id="tool-out" aria-live="polite"></div>
 <div class="notice">
-  <p>{s.note1}</p>
+  <p>{s.note1}{locale === 'en' && <> <span lang="zh-Hant-TW">{s.termZh}</span>.</>} {s.note1b}</p>
   <p>{s.note2}</p>
 </div>
 <script type="application/json" data-i18n set:html={jsonForScript(i18n)} />
@@ -70,8 +70,9 @@ const i18n = {
       ev.preventDefault();
       clearErr();
       const input = { principal: num('principal'), annualRatePct: num('rate'), years: num('years') };
-      if (Number.isNaN(input.annualRatePct)) return fail(m.errRate!, rateIn);
       if (Number.isNaN(input.principal)) return fail(m.errPrincipal!, principalIn);
+      if (input.principal > 1e12) return fail(m.errPrincipalMax!, principalIn);
+      if (Number.isNaN(input.annualRatePct)) return fail(m.errRate!, rateIn);
       if (Number.isNaN(input.years)) return fail(m.errYears!, yearsIn);
       const r = amortize(input);
       if ('error' in r) {
@@ -80,6 +81,8 @@ const i18n = {
       }
       const money = (n: number) => fmtMoney(n, locale, 0);
       const head = el('tr');
+      const shownN = Math.min(12, r.schedule.length);
+      const unit = shownN === 1 ? m.unitOne! : m.unitMany!;
       for (const k of ['colMonth', 'colInterest', 'colPrincipal', 'colBalance']) {
         const th = el('th', m[k]!);
         th.setAttribute('scope', 'col');
@@ -93,13 +96,13 @@ const i18n = {
         return tr;
       });
       const table = el('table', undefined, 'loan-table');
-      table.append(el('caption', m.scheduleCaption!), el('thead'), el('tbody'));
+      table.append(el('caption', fmt(m.scheduleCaption!, { n: shownN, unit })), el('thead'), el('tbody'));
       table.querySelector('thead')!.append(head);
       table.querySelector('tbody')!.append(...body);
       const wrap = el('div', undefined, 'loan-wrap');
       wrap.append(table);
       const details = el('details');
-      details.append(el('summary', m.scheduleSummary!), wrap);
+      details.append(el('summary', fmt(m.scheduleSummary!, { n: shownN, unit })), wrap);
       showResult(out, [
         el('h2', fmt(m.resultMonthly!, { monthly: money(r.monthly) })),
         el('p', fmt(m.resultTotal!, { total: money(r.totalPaid) })),

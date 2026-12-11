@@ -19,6 +19,8 @@ describe('roc', () => {
     expect(formatRoc('1911-12-31').ok).toBe(false);
     expect(formatRoc('2026-02-30').ok).toBe(false);
     expect(formatRoc('abc').ok).toBe(false);
+    expect(formatRoc('1911-12-31')).toMatchObject({ ok: false, reason: 'before-roc' });
+    expect(formatRoc('2026-02-30')).toMatchObject({ ok: false, reason: 'invalid' });
   });
   it('ceToRoc returns null before 1912', () => {
     expect(ceToRoc(1911)).toBeNull();
