@@ -3,13 +3,10 @@ import Base from '../../layouts/Base.astro';
 import Icon, { type IconName } from '../../components/home/Icon.astro';
 import '../../components/home/home.css';
 import { t } from '../../lib/i18n';
+import { toolHref, toolsFor } from '../../lib/tools';
 const s = t('en');
 const h = s.home;
-const calcs = [
-  { label: s.tools.annualLeaveLabel, desc: s.tools.annualLeaveDesc, href: '/en/tools/annual-leave/' },
-  { label: s.tools.severanceLabel, desc: s.tools.severanceDesc, href: '/en/tools/severance/' },
-  { label: s.tools.overtimeLabel, desc: s.tools.overtimeDesc, href: '/en/tools/overtime/' },
-];
+const calcs = toolsFor('en').map((x) => ({ label: s.tools.items[x.id]!.name, desc: s.tools.items[x.id]!.desc, href: toolHref(x.id, 'en') }));
 const how: { icon: IconName; text: string }[] = [
   { icon: 'sparkle', text: h.how1 },
   { icon: 'check', text: h.how2 },

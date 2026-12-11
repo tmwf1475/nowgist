@@ -1,5 +1,6 @@
 import { en } from './en';
 import { zh, type Strings } from './zh';
+import { TOOLS } from '../tools';
 
 export type { Strings };
 export type Locale = 'zh' | 'en';
@@ -35,7 +36,7 @@ export function formatMoney(n: number, locale: Locale): string {
 }
 
 const SHARED = new Set(['/', '/about/', '/privacy/']);
-const TOOL_SLUGS = ['annual-leave', 'severance', 'overtime'];
+const TOOL_SLUGS = TOOLS.filter((x) => x.locales.includes('zh') && x.locales.includes('en')).map((x) => x.id);
 
 function mapPrefix(pathname: string, from: string, to: string): string | null {
   if (!pathname.startsWith(from)) return null;

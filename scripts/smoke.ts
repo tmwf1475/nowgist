@@ -1,6 +1,7 @@
 import { CATEGORY_LABELS } from '../src/lib/labels';
 import { loadSubsidies } from '../src/lib/load';
 import { COUNTY_SLUGS } from '../src/lib/nav';
+import { TOOLS } from '../src/lib/tools';
 import { COUNTIES } from '../src/lib/schema';
 import { byCategory, byCounty } from '../src/lib/browse';
 import { loadPlans } from '../src/lib/plans';
@@ -23,14 +24,10 @@ const extra = [
   ...plans.map((p) => `zh-tw/plan/${p.id}/index.html`),
   'zh-tw/tools/index.html',
   'zh-tw/tools/birth-compare/index.html',
-  'zh-tw/tools/annual-leave/index.html',
-  'zh-tw/tools/severance/index.html',
-  'zh-tw/tools/overtime/index.html',
+  ...TOOLS.filter((x) => x.locales.includes('zh')).map((x) => `zh-tw/tools/${x.id}/index.html`),
   'en/index.html',
   'en/tools/index.html',
-  'en/tools/annual-leave/index.html',
-  'en/tools/severance/index.html',
-  'en/tools/overtime/index.html',
+  ...TOOLS.filter((x) => x.locales.includes('en')).map((x) => `en/tools/${x.id}/index.html`),
   ...Object.keys(CATEGORY_LABELS).map((k) => `zh-tw/category/${k}/index.html`),
   ...COUNTIES.map((c) => `zh-tw/county/${COUNTY_SLUGS[c]}/index.html`),
 ];
