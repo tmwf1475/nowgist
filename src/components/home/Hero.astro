@@ -10,7 +10,7 @@ interface Entry { title: string; desc: string; href: string; icon: IconName }
 const entries: Entry[] = [
   { title: '找補助', desc: '回答幾個問題，看你可能符合哪些補助', href: '/zh-tw/check/', icon: 'search' },
   ...(plan ? [{ title: '規劃時間軸', desc: `${plan.label}：${plan.desc ?? ''}`, href: plan.href, icon: 'calendar' as const }] : []),
-  { title: '試算', desc: '勞工權益試算與補助比較', href: '/zh-tw/tools/', icon: 'calculator' },
+  { title: '試算', desc: '勞工權益試算、六都生育補助比較，以及計算機、貸款、日期、換算、文字與圖片、QR Code、世界時鐘等工具', href: '/zh-tw/tools/', icon: 'calculator' },
 ];
 ---
 <section class="home-hero" id="hero" aria-labelledby="hero-title">

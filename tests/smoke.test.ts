@@ -2,7 +2,7 @@ import { mkdirSync, mkdtempSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { dirname, join } from 'node:path';
 import { describe, expect, it } from 'vitest';
-import { englishPageProblems, checkFormIsInert, planFormsAreInert, findBrokenLinks, missingExtraPages, missingNoindex, missingPages, splitByEmpty, unexpectedNoindex } from '../src/lib/smoke';
+import { sitemapLocs, sitemapProblems, englishPageProblems, checkFormIsInert, planFormsAreInert, findBrokenLinks, homeToolCardProblems, toolFormsAreInert, toolsIndexProblems, missingExtraPages, missingNoindex, missingPages, splitByEmpty, unexpectedNoindex } from '../src/lib/smoke';
 
 function site(files: Record<string, string>) {
   const dir = mkdtempSync(join(tmpdir(), 'nowgist-dist-'));
@@ -204,5 +204,85 @@ describe('englishPageProblems', () => {
 
   it('reports a missing en/ directory', () => {
     expect(englishPageProblems(site({ 'index.html': '' }))).toEqual(['en/ directory missing']);
+  });
+});
+
+describe('sitemap and robots checks', () => {
+  const xml = (locs: string[]) => `<?xml version="1.0"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${locs.map((l) => `<url><loc>${l}</loc></url>`).join('')}</urlset>`;
+  const ok = (extra: Record<string, string> = {}) => site({
+    'index.html': '<html></html>',
+    'zh-tw/subsidies/a/index.html': '<html></html>',
+    '404.html': '<meta name="robots" content="noindex">',
+    'robots.txt': 'User-agent: *\nSitemap: https://e.test/sitemap.xml\n',
+    'sitemap.xml': xml(['https://e.test/', 'https://e.test/zh-tw/subsidies/a/']),
+    ...extra,
+  });
+
+  it('passes for a consistent dist', () => {
+    expect(sitemapProblems(ok(), ['a'], 'https://e.test')).toEqual([]);
+  });
+  it('lists sitemap locs', () => {
+    expect(sitemapLocs(xml(['https://e.test/a&amp;b/']))).toEqual(['https://e.test/a&b/']);
+  });
+  it('flags missing files, home, subsidy, missing pages and noindex pages', () => {
+    const dir = ok({
+      'sitemap.xml': xml(['https://e.test/gone/', 'https://e.test/n/']),
+      'n/index.html': '<meta name="robots" content="noindex">',
+    });
+    const p = sitemapProblems(dir, ['a'], 'https://e.test').join('\n');
+    expect(p).toContain('home URL');
+    expect(p).toContain('/zh-tw/subsidies/a/');
+    expect(p).toContain('/gone/');
+    expect(p).toContain('/n/');
+  });
+  it('flags absent sitemap, robots, 404 and a 404 without noindex or robots without Sitemap', () => {
+    const dir = site({ 'index.html': '', '404.html': '<p>x</p>', 'robots.txt': 'User-agent: *\n' });
+    const p = sitemapProblems(dir, [], 'https://e.test').join('\n');
+    expect(p).toContain('sitemap.xml missing');
+    expect(p).toContain('404.html must carry');
+    expect(p).toContain('robots.txt must contain');
+    expect(sitemapProblems(site({}), [], 'https://e.test').join('\n')).toContain('404.html missing');
+  });
+});
+
+describe('toolsIndexProblems', () => {
+  const page = (body: string) => site({ 'x/index.html': `<main>${body}</main>` });
+  it('passes when every tool is linked and no group is empty', () => {
+    const dir = page('<section><h2>G</h2><ul><li><a href="/a/">a</a></li><li><a href="/b/">b</a></li></ul></section>');
+    expect(toolsIndexProblems(dir, 'x/index.html', ['/a/', '/b/'])).toEqual([]);
+  });
+  it('reports a missing link and an empty group heading', () => {
+    const dir = page('<section><h2>G</h2><ul><li><a href="/a/">a</a></li></ul></section><section><h2>Empty</h2></section>');
+    const p = toolsIndexProblems(dir, 'x/index.html', ['/a/', '/b/']);
+    expect(p.some((x) => x.includes('no link to /b/'))).toBe(true);
+    expect(p.some((x) => x.includes('empty group heading "Empty"'))).toBe(true);
+  });
+});
+
+describe('homeToolCardProblems', () => {
+  const home = (n: number, more: boolean) => site({ 'h/index.html': `<section id="toolbox"><ul>${'<li class="card">c</li>'.repeat(n)}</ul>${more ? '<p class="section-more"><a href="/t/">all</a></p>' : ''}</section>` });
+  it('accepts up to the limit with the all-tools link', () => {
+    expect(homeToolCardProblems(home(8, true), 'h/index.html', '/t/', 8)).toEqual([]);
+  });
+  it('rejects too many cards or a missing link', () => {
+    expect(homeToolCardProblems(home(9, true), 'h/index.html', '/t/', 8)).toHaveLength(1);
+    expect(homeToolCardProblems(home(3, false), 'h/index.html', '/t/', 8)).toHaveLength(1);
+  });
+});
+
+describe('toolFormsAreInert and required home links', () => {
+  it('requires disabled submit buttons on every tool page', () => {
+    const dir = site({
+      'a/index.html': '<form id="tool-form"><button type="submit" disabled>go</button></form>',
+      'b/index.html': '<form id="tool-form"><button type="submit">go</button></form>',
+    });
+    expect(toolFormsAreInert(dir, ['a/index.html'])).toEqual([]);
+    expect(toolFormsAreInert(dir, ['b/index.html'])).toHaveLength(1);
+    expect(toolFormsAreInert(dir, ['c/index.html'])).toHaveLength(1);
+  });
+  it('requires given hrefs inside the home tool band', () => {
+    const dir = site({ 'h/index.html': '<section id="toolbox"><ul><li class="card"><a href="/x/">x</a></li></ul><p class="section-more"><a href="/t/">all</a></p></section>' });
+    expect(homeToolCardProblems(dir, 'h/index.html', '/t/', 8, ['/x/'])).toEqual([]);
+    expect(homeToolCardProblems(dir, 'h/index.html', '/t/', 8, ['/y/'])).toHaveLength(1);
   });
 });

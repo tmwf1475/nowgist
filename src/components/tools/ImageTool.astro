@@ -1,0 +1,176 @@
+---
+import { jsonForScript, t, type Locale } from '../../lib/i18n';
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const s = t(locale).imageTool;
+const { heading, intro, privacy, noscript, fileLabel, formatLabel, qualityLabel, qualityPngNote, maxWLabel, maxHLabel, cropLabel, cropNone, submit } = s;
+const i18n = {
+  errNoFile: s.errNoFile, errTooLarge: s.errTooLarge, errNotImage: s.errNotImage, errSvg: s.errSvg, errDecode: s.errDecode,
+  errDim: s.errDim, errPixels: s.errPixels, errOutput: s.errOutput, errUnsupported: s.errUnsupported, errGeneric: s.errGeneric,
+  resultHeading: s.resultHeading, original: s.original, converted: s.converted, dimensions: s.dimensions, fileSize: s.fileSize,
+  savedLine: s.savedLine, largerLine: s.largerLine, sameLine: s.sameLine, previewAlt: s.previewAlt, download: s.download, px: s.px,
+};
+const notes = [s.note1, s.note2, s.note3, s.note4, s.note5, s.note6];
+---
+<h1>{heading}</h1>
+<p>{intro} <strong>{privacy}</strong></p>
+<noscript><p class="notice">{noscript}</p></noscript>
+<form id="tool-form" autocomplete="off" novalidate>
+  <p><label>{fileLabel}<br /><input type="file" name="file" accept="image/*" aria-describedby="tool-error" /></label></p>
+  <p><label>{formatLabel}<br />
+    <select name="format" aria-describedby="tool-error">
+      <option value="jpeg">JPEG</option>
+      <option value="png">PNG</option>
+      <option value="webp">WebP</option>
+    </select></label></p>
+  <p><label>{qualityLabel}<br /><input type="range" name="quality" min="0.1" max="1" step="0.05" value="0.8" aria-describedby="quality-note tool-error" /> <output id="quality-out">0.8</output></label>
+    <span id="quality-note" class="notice" hidden>{qualityPngNote}</span></p>
+  <p><label>{maxWLabel}<br /><input type="number" name="maxW" inputmode="numeric" min="1" max="16384" step="1" aria-describedby="tool-error" /></label></p>
+  <p><label>{maxHLabel}<br /><input type="number" name="maxH" inputmode="numeric" min="1" max="16384" step="1" aria-describedby="tool-error" /></label></p>
+  <p><label>{cropLabel}<br />
+    <select name="crop">
+      <option value="">{cropNone}</option>
+      <option value="1:1">1:1</option>
+      <option value="4:3">4:3</option>
+      <option value="3:4">3:4</option>
+      <option value="16:9">16:9</option>
+      <option value="9:16">9:16</option>
+    </select></label></p>
+  <p><button type="submit" disabled>{submit}</button></p>
+</form>
+<p id="tool-error" class="notice" role="alert" tabindex="-1" hidden></p>
+<div id="tool-out" aria-live="polite" aria-busy="false"></div>
+<div class="notice">{notes.map((n) => <p>{n}</p>)}</div>
+<script type="application/json" data-i18n set:html={jsonForScript(i18n)} />
+<style is:global>
+  #tool-form input[type="number"] { width: 10rem; }
+  #tool-out img { max-width: 100%; height: auto; }
+</style>
+<script>
+  import { ASPECTS, formatBytes, fileProblem, inputTooBig, outputTooBig, parseMaxDim, readDimensions, safeBaseName } from '../../lib/image-tool';
+  import { cropRect, estimateSavings, extFor, fitWithin, mimeFor, type ImageFormat } from '../../lib/image-plan';
+  import { el, pageLocale, showResult } from '../../lib/tool-dom';
+
+  const form = document.getElementById('tool-form') as HTMLFormElement | null;
+  const out = document.getElementById('tool-out');
+  const err = document.getElementById('tool-error');
+  const raw = document.querySelector('script[data-i18n]')?.textContent;
+  if (form && out && err && raw) {
+    const m = JSON.parse(raw) as Record<string, string>;
+    const nf = new Intl.NumberFormat(pageLocale() === 'en' ? 'en-US' : 'zh-TW', { maximumFractionDigits: 1 });
+    const submit = form.querySelector('button[type="submit"]') as HTMLButtonElement;
+    const fileIn = form.querySelector('input[name="file"]') as HTMLInputElement;
+    const fmtSel = form.querySelector('select[name="format"]') as HTMLSelectElement;
+    const qIn = form.querySelector('input[name="quality"]') as HTMLInputElement;
+    const qOut = form.querySelector('#quality-out') as HTMLOutputElement;
+    const qNote = form.querySelector('#quality-note') as HTMLElement;
+    const wIn = form.querySelector('input[name="maxW"]') as HTMLInputElement;
+    const hIn = form.querySelector('input[name="maxH"]') as HTMLInputElement;
+    const cropSel = form.querySelector('select[name="crop"]') as HTMLSelectElement;
+    const controls = [fileIn, fmtSel, wIn, hIn];
+    let url: string | null = null;
+    let busy = false;
+
+    const revoke = () => { if (url) { URL.revokeObjectURL(url); url = null; } };
+    const clearErr = () => { err.hidden = true; err.textContent = ''; for (const c of controls) c.removeAttribute('aria-invalid'); };
+    const fail = (msg: string, ...bad: HTMLElement[]) => {
+      revoke(); out.replaceChildren();
+      err.textContent = msg; err.hidden = false; err.focus();
+      for (const c of bad) c.setAttribute('aria-invalid', 'true');
+    };
+    const syncQuality = () => {
+      const png = fmtSel.value === 'png';
+      qIn.disabled = png; qNote.hidden = !png;
+      qOut.textContent = Number(qIn.value).toFixed(2).replace(/0$/, '');
+    };
+    fmtSel.addEventListener('change', syncQuality);
+    qIn.addEventListener('input', syncQuality);
+    syncQuality();
+
+    const sizeText = (n: number) => (n < 1024 ? formatBytes(n) : `${formatBytes(n)} (${nf.format(n)} B)`);
+    const toBlob = (c: HTMLCanvasElement, mime: string, q: number) =>
+      new Promise<Blob | null>((resolve) => c.toBlob(resolve, mime, q));
+
+    const headerDims = async (file: File) => {
+      try {
+        let d = readDimensions(new Uint8Array(await file.slice(0, 65536).arrayBuffer()));
+        if (!d && file.size > 65536) d = readDimensions(new Uint8Array(await file.slice(0, 1048576).arrayBuffer()));
+        return d;
+      } catch { return null; }
+    };
+
+    const run = async () => {
+      clearErr();
+      const file = fileIn.files?.[0];
+      if (!file) return fail(m.errNoFile!, fileIn);
+      const problem = fileProblem(file.name, file.size, file.type);
+      if (problem === 'svg') return fail(m.errSvg!, fileIn);
+      if (problem === 'not-image') return fail(m.errNotImage!, fileIn);
+      if (problem === 'too-large') return fail(m.errTooLarge!, fileIn);
+      const mw = parseMaxDim(wIn.value);
+      const mh = parseMaxDim(hIn.value);
+      if (!mw.ok || !mh.ok) return fail(m.errDim!, ...(mw.ok ? [] : [wIn]), ...(mh.ok ? [] : [hIn]));
+      const format = fmtSel.value as ImageFormat;
+      const mime = mimeFor(format);
+      const quality = Number(qIn.value);
+      busy = true; out.setAttribute('aria-busy', 'true');
+      let bitmap: ImageBitmap | null = null;
+      let canvas: HTMLCanvasElement | null = null;
+      try {
+        const dims = await headerDims(file);
+        if (dims && inputTooBig(dims.w, dims.h)) return fail(m.errPixels!, fileIn);
+        try { bitmap = await createImageBitmap(file); } catch { return fail(m.errDecode!, fileIn); }
+        if (inputTooBig(bitmap.width, bitmap.height)) return fail(m.errPixels!, fileIn);
+        const aspect = ASPECTS[cropSel.value];
+        const src = aspect ? cropRect(bitmap.width, bitmap.height, aspect) : { x: 0, y: 0, w: bitmap.width, h: bitmap.height };
+        if (!src) return fail(m.errDecode!, fileIn);
+        const size = fitWithin(src.w, src.h, mw.ok && mw.value ? mw.value : src.w, mh.ok && mh.value ? mh.value : src.h);
+        if (!size) return fail(m.errDecode!, fileIn);
+        if (outputTooBig(size.w, size.h)) return fail(m.errOutput!, wIn, hIn);
+        canvas = document.createElement('canvas');
+        canvas.width = size.w; canvas.height = size.h;
+        const ctx = canvas.getContext('2d');
+        if (!ctx) return fail(m.errGeneric!);
+        if (format === 'jpeg') { ctx.fillStyle = '#ffffff'; ctx.fillRect(0, 0, size.w, size.h); }
+        ctx.imageSmoothingQuality = 'high';
+        ctx.drawImage(bitmap, src.x, src.y, src.w, src.h, 0, 0, size.w, size.h);
+        const blob = await toBlob(canvas, mime, quality);
+        if (!blob || blob.type !== mime) return fail(m.errUnsupported!, fmtSel);
+        revoke();
+        url = URL.createObjectURL(blob);
+        const name = `${safeBaseName(file.name)}.${extFor(format)}`;
+        const sv = estimateSavings(file.size, blob.size);
+        const line = sv.savedBytes > 0 ? m.savedLine! : sv.savedBytes < 0 ? m.largerLine! : m.sameLine!;
+        const px = ` ${m.px}`;
+        const dl = el('dl');
+        dl.append(
+          el('dt', `${m.original} - ${m.dimensions}`), el('dd', `${bitmap.width} × ${bitmap.height}${px}`),
+          el('dt', `${m.original} - ${m.fileSize}`), el('dd', sizeText(file.size)),
+          el('dt', `${m.converted} - ${m.dimensions}`), el('dd', `${size.w} × ${size.h}${px}`),
+          el('dt', `${m.converted} - ${m.fileSize}`), el('dd', sizeText(blob.size)),
+        );
+        const summary = el('p', line.replace('{bytes}', formatBytes(sv.savedBytes)).replace('{percent}', nf.format(Math.abs(sv.percent))));
+        const img = document.createElement('img');
+        img.src = url; img.alt = m.previewAlt!; img.width = size.w; img.height = size.h;
+        const a = document.createElement('a');
+        a.href = url; a.download = name; a.textContent = m.download!.replace('{name}', name);
+        const h2 = el('h2', m.resultHeading!);
+        h2.tabIndex = -1;
+        showResult(out, [h2, dl, summary, el('p').appendChild(a).parentElement!, img]);
+        h2.focus();
+      } catch {
+        fail(m.errGeneric!);
+      } finally {
+        bitmap?.close();
+        if (canvas) { canvas.width = 0; canvas.height = 0; }
+        busy = false; out.setAttribute('aria-busy', 'false');
+      }
+    };
+
+    form.addEventListener('submit', (ev) => { ev.preventDefault(); if (!busy) void run(); });
+    form.addEventListener('keydown', (ev) => { if (ev.key === 'Enter' && ev.isComposing) ev.preventDefault(); });
+    window.addEventListener('pagehide', (ev) => { if (!ev.persisted) revoke(); });
+    window.addEventListener('pageshow', (ev) => { if (ev.persisted) { revoke(); out.replaceChildren(); } });
+    submit.disabled = false;
+  }
+</script>

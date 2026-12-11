@@ -1,20 +1,34 @@
 ---
 import Icon from './Icon.astro';
-import type { NavLink } from '../../lib/nav';
-interface Props { tools: NavLink[] }
-const { tools } = Astro.props;
+import { t, type Locale } from '../../lib/i18n';
+import { BIRTH_COMPARE_LINK } from '../../lib/nav';
+import { FEATURED_LIMIT, featuredTools, iconFor, toolHref } from '../../lib/tools';
+interface Props { locale?: Locale }
+const { locale = 'zh' } = Astro.props;
+const s = t(locale).tools;
+// zh reserves one slot for the zh-only birth subsidy comparison (not in the registry); the cap stays FEATURED_LIMIT.
+const extra = locale === 'zh'
+  ? [{ label: BIRTH_COMPARE_LINK.label, desc: BIRTH_COMPARE_LINK.desc ?? '', href: BIRTH_COMPARE_LINK.href, icon: 'compare' as const }]
+  : [];
+const cards = [
+  ...featuredTools(locale).slice(0, FEATURED_LIMIT - extra.length).map((x) => ({
+    label: s.items[x.id]!.name, desc: s.items[x.id]!.desc, href: toolHref(x.id, locale), icon: iconFor(x.id),
+  })),
+  ...extra,
+];
+const indexHref = locale === 'en' ? '/en/tools/' : '/zh-tw/tools/';
 ---
 <section class="band" id="toolbox" aria-labelledby="toolbox-title">
-  <h2 id="toolbox-title">工具與試算</h2>
-  <p class="lead">所有計算都在你的瀏覽器中完成，輸入的內容不會上傳或儲存。</p>
+  <h2 id="toolbox-title">{s.heading}</h2>
+  <p class="lead">{s.homeLead}</p>
   <ul class="card-grid">
-    {tools.map((t) => (
+    {cards.map((c) => (
       <li class="card">
-        <span class="icon-wrap"><Icon name={t.href.includes('compare') ? 'compare' : 'calculator'} /></span>
-        <a class="card-link" href={t.href}><span class="label">{t.label}</span><span class="go" aria-hidden="true">→</span></a>
-        {t.desc && <p>{t.desc}</p>}
+        <span class="icon-wrap"><Icon name={c.icon} /></span>
+        <a class="card-link" href={c.href}><span class="label">{c.label}</span><span class="go" aria-hidden="true">→</span></a>
+        <p>{c.desc}</p>
       </li>
     ))}
   </ul>
-  <p class="section-more"><a href="/zh-tw/tools/">看所有工具</a></p>
+  <p class="section-more"><a href={indexHref}>{s.seeAll}</a></p>
 </section>

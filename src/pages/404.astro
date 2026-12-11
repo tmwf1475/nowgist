@@ -1,0 +1,26 @@
+---
+import Base from '../layouts/Base.astro';
+import '../components/home/home.css';
+// Fixed bilingual markup with lang attributes: this page is served for any unknown URL, so it
+// cannot belong to one locale (and the i18n parity design covers per-locale pages only).
+const links = [
+  { href: '/zh-tw/', lang: 'zh-Hant-TW', label: '回到首頁' },
+  { href: '/en/', lang: 'en', label: 'Home' },
+  { href: '/zh-tw/tools/', lang: 'zh-Hant-TW', label: '工具與試算' },
+  { href: '/en/tools/', lang: 'en', label: 'Tools' },
+];
+---
+<Base title="找不到這個頁面 | Page not found | NowGist" lang="zh-Hant-TW" noindex>
+  <section class="band" aria-labelledby="nf-title">
+    <h1 id="nf-title"><span lang="zh-Hant-TW">找不到這個頁面</span> / <span lang="en">Page not found</span></h1>
+    <p lang="zh-Hant-TW">這個網址不存在，可能已搬移或輸入有誤。你可以從下列入口繼續。</p>
+    <p lang="en">This address does not exist. It may have moved, or the link may be mistyped. Try one of these.</p>
+    <ul class="card-grid">
+      {links.map((l) => (
+        <li class="card">
+          <a class="card-link" href={l.href}><span class="label"><span lang={l.lang}>{l.label}</span></span><span class="go" aria-hidden="true">→</span></a>
+        </li>
+      ))}
+    </ul>
+  </section>
+</Base>

@@ -1,0 +1,115 @@
+---
+import { jsonForScript, t, type Locale } from '../../lib/i18n';
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const s = t(locale).loan;
+const i18n = {
+  errPrincipal: s.errPrincipal, errRate: s.errRate, errYears: s.errYears, errTermMonths: s.errTermMonths,
+  errTooLong: s.errTooLong, errPrincipalMax: s.errPrincipalMax, unitOne: s.unitOne, unitMany: s.unitMany, errGeneric: s.errGeneric,
+  resultMonthly: s.resultMonthly, resultTotal: s.resultTotal, resultInterest: s.resultInterest,
+  scheduleSummary: s.scheduleSummary, scheduleCaption: s.scheduleCaption,
+  colMonth: s.colMonth, colInterest: s.colInterest, colPrincipal: s.colPrincipal, colBalance: s.colBalance,
+};
+---
+<h1>{s.heading}</h1>
+<p>{s.intro}{locale === 'en' && <> <span lang="zh-Hant-TW">{s.termZh}</span>.</>} <strong>{s.privacy}</strong></p>
+<noscript><p class="notice">{s.noscript}</p></noscript>
+<form id="tool-form" autocomplete="off" novalidate>
+  <p><label>{s.principal} <input name="principal" type="number" min="0" step="any" inputmode="decimal" aria-describedby="tool-error" /></label></p>
+  <p><label>{s.rate} <input name="rate" type="number" min="0" step="any" inputmode="decimal" aria-describedby="tool-error" /></label></p>
+  <p><label>{s.years} <input name="years" type="number" min="0" step="any" inputmode="decimal" aria-describedby="tool-error" /></label></p>
+  <p><button type="submit" disabled>{s.submit}</button></p>
+</form>
+<p id="tool-error" class="notice" role="alert" hidden></p>
+<div id="tool-out" aria-live="polite"></div>
+<div class="notice">
+  <p>{s.note1}{locale === 'en' && <> <span lang="zh-Hant-TW">{s.termZh}</span>.</>} {s.note1b}</p>
+  <p>{s.note2}</p>
+</div>
+<script type="application/json" data-i18n set:html={jsonForScript(i18n)} />
+<style is:global>
+  #tool-out .loan-table { border-collapse: collapse; width: 100%; max-width: 40rem; }
+  #tool-out .loan-table th, #tool-out .loan-table td { border: 1px solid var(--border); padding: 0.3rem 0.5rem; text-align: right; }
+  #tool-out .loan-table caption { text-align: left; padding: 0.3rem 0; color: var(--ink-soft); }
+  #tool-out details summary { min-height: 44px; display: flex; align-items: center; cursor: pointer; }
+  #tool-out .loan-wrap { overflow-x: auto; }
+</style>
+<script>
+  import { amortize } from '../../lib/loan';
+  import { fmt } from '../../lib/i18n';
+  import { el, fmtMoney, pageLocale, showResult, textField } from '../../lib/tool-dom';
+
+  const form = document.getElementById('tool-form') as HTMLFormElement | null;
+  const out = document.getElementById('tool-out');
+  const err = document.getElementById('tool-error');
+  const raw = document.querySelector('script[data-i18n]')?.textContent;
+  if (form && out && err && raw) {
+    const m = JSON.parse(raw) as Record<string, string>;
+    const locale = pageLocale();
+    const submit = form.querySelector('button[type="submit"]') as HTMLButtonElement | null;
+    const inputs = ['principal', 'rate', 'years'].map((n) => form.querySelector(`input[name="${n}"]`) as HTMLInputElement);
+    const [principalIn, rateIn, yearsIn] = inputs as [HTMLInputElement, HTMLInputElement, HTMLInputElement];
+    const clearErr = () => { err.hidden = true; inputs.forEach((i) => i.removeAttribute('aria-invalid')); };
+    const fail = (msg: string, bad: HTMLInputElement | null) => {
+      err.textContent = msg; err.hidden = false; out.replaceChildren();
+      if (bad) bad.setAttribute('aria-invalid', 'true');
+    };
+    const num = (name: string): number => {
+      const v = textField(form, name).trim();
+      return v === '' ? NaN : Number(v);
+    };
+    const libErr: Record<string, [string, HTMLInputElement | null]> = {
+      'principal must be positive': [m.errPrincipal!, principalIn],
+      'rate must not be negative': [m.errRate!, rateIn],
+      'years must be positive': [m.errYears!, yearsIn],
+      'term must be a whole number of months': [m.errTermMonths!, yearsIn],
+      'term too long': [m.errTooLong!, yearsIn],
+    };
+    form.addEventListener('input', () => { out.replaceChildren(); clearErr(); });
+    form.addEventListener('submit', (ev) => {
+      ev.preventDefault();
+      clearErr();
+      const input = { principal: num('principal'), annualRatePct: num('rate'), years: num('years') };
+      if (Number.isNaN(input.principal)) return fail(m.errPrincipal!, principalIn);
+      if (input.principal > 1e12) return fail(m.errPrincipalMax!, principalIn);
+      if (Number.isNaN(input.annualRatePct)) return fail(m.errRate!, rateIn);
+      if (Number.isNaN(input.years)) return fail(m.errYears!, yearsIn);
+      const r = amortize(input);
+      if ('error' in r) {
+        const [msg, bad] = libErr[r.error] ?? [m.errGeneric!, null];
+        return fail(msg, bad);
+      }
+      const money = (n: number) => fmtMoney(n, locale, 0);
+      const head = el('tr');
+      const shownN = Math.min(12, r.schedule.length);
+      const unit = shownN === 1 ? m.unitOne! : m.unitMany!;
+      for (const k of ['colMonth', 'colInterest', 'colPrincipal', 'colBalance']) {
+        const th = el('th', m[k]!);
+        th.setAttribute('scope', 'col');
+        head.append(th);
+      }
+      const body = r.schedule.slice(0, 12).map((row) => {
+        const tr = el('tr');
+        const th = el('th', String(row.n));
+        th.setAttribute('scope', 'row');
+        tr.append(th, el('td', money(row.interest)), el('td', money(row.principal)), el('td', money(row.balance)));
+        return tr;
+      });
+      const table = el('table', undefined, 'loan-table');
+      table.append(el('caption', fmt(m.scheduleCaption!, { n: shownN, unit })), el('thead'), el('tbody'));
+      table.querySelector('thead')!.append(head);
+      table.querySelector('tbody')!.append(...body);
+      const wrap = el('div', undefined, 'loan-wrap');
+      wrap.append(table);
+      const details = el('details');
+      details.append(el('summary', fmt(m.scheduleSummary!, { n: shownN, unit })), wrap);
+      showResult(out, [
+        el('h2', fmt(m.resultMonthly!, { monthly: money(r.monthly) })),
+        el('p', fmt(m.resultTotal!, { total: money(r.totalPaid) })),
+        el('p', fmt(m.resultInterest!, { interest: money(r.totalInterest) })),
+        details,
+      ]);
+    });
+    if (submit) submit.disabled = false;
+  }
+</script>
