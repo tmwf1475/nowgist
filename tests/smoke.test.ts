@@ -2,7 +2,7 @@ import { mkdirSync, mkdtempSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { dirname, join } from 'node:path';
 import { describe, expect, it } from 'vitest';
-import { englishPageProblems, checkFormIsInert, planFormsAreInert, findBrokenLinks, missingExtraPages, missingNoindex, missingPages, splitByEmpty, unexpectedNoindex } from '../src/lib/smoke';
+import { sitemapLocs, sitemapProblems, englishPageProblems, checkFormIsInert, planFormsAreInert, findBrokenLinks, missingExtraPages, missingNoindex, missingPages, splitByEmpty, unexpectedNoindex } from '../src/lib/smoke';
 
 function site(files: Record<string, string>) {
   const dir = mkdtempSync(join(tmpdir(), 'nowgist-dist-'));
@@ -204,5 +204,43 @@ describe('englishPageProblems', () => {
 
   it('reports a missing en/ directory', () => {
     expect(englishPageProblems(site({ 'index.html': '' }))).toEqual(['en/ directory missing']);
+  });
+});
+
+describe('sitemap and robots checks', () => {
+  const xml = (locs: string[]) => `<?xml version="1.0"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${locs.map((l) => `<url><loc>${l}</loc></url>`).join('')}</urlset>`;
+  const ok = (extra: Record<string, string> = {}) => site({
+    'index.html': '<html></html>',
+    'zh-tw/subsidies/a/index.html': '<html></html>',
+    '404.html': '<meta name="robots" content="noindex">',
+    'robots.txt': 'User-agent: *\nSitemap: https://e.test/sitemap.xml\n',
+    'sitemap.xml': xml(['https://e.test/', 'https://e.test/zh-tw/subsidies/a/']),
+    ...extra,
+  });
+
+  it('passes for a consistent dist', () => {
+    expect(sitemapProblems(ok(), ['a'], 'https://e.test')).toEqual([]);
+  });
+  it('lists sitemap locs', () => {
+    expect(sitemapLocs(xml(['https://e.test/a&amp;b/']))).toEqual(['https://e.test/a&b/']);
+  });
+  it('flags missing files, home, subsidy, missing pages and noindex pages', () => {
+    const dir = ok({
+      'sitemap.xml': xml(['https://e.test/gone/', 'https://e.test/n/']),
+      'n/index.html': '<meta name="robots" content="noindex">',
+    });
+    const p = sitemapProblems(dir, ['a'], 'https://e.test').join('\n');
+    expect(p).toContain('home URL');
+    expect(p).toContain('/zh-tw/subsidies/a/');
+    expect(p).toContain('/gone/');
+    expect(p).toContain('/n/');
+  });
+  it('flags absent sitemap, robots, 404 and a 404 without noindex or robots without Sitemap', () => {
+    const dir = site({ 'index.html': '', '404.html': '<p>x</p>', 'robots.txt': 'User-agent: *\n' });
+    const p = sitemapProblems(dir, [], 'https://e.test').join('\n');
+    expect(p).toContain('sitemap.xml missing');
+    expect(p).toContain('404.html must carry');
+    expect(p).toContain('robots.txt must contain');
+    expect(sitemapProblems(site({}), [], 'https://e.test').join('\n')).toContain('404.html missing');
   });
 });

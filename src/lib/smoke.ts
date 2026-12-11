@@ -154,3 +154,36 @@ export function englishPageProblems(distDir: string): string[] {
   }
   return problems;
 }
+
+export function sitemapLocs(xml: string): string[] {
+  return [...xml.matchAll(/<loc>([^<]*)<\/loc>/g)].map((m) => m[1].replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&'));
+}
+
+/** dist must hold 404.html (noindex), robots.txt (Sitemap line) and a sitemap.xml that lists the home page and every subsidy and only built, indexable pages. */
+export function sitemapProblems(distDir: string, subsidyIds: string[], site: string): string[] {
+  const problems: string[] = [];
+  const base = new URL(site);
+  const has = (f: string) => existsSync(join(distDir, f));
+  if (!has('404.html')) problems.push('404.html missing');
+  else problems.push(...missingNoindex(distDir, ['404.html']));
+  if (!has('robots.txt')) problems.push('robots.txt missing');
+  else if (!/^Sitemap: \S+\/sitemap\.xml$/m.test(readFileSync(join(distDir, 'robots.txt'), 'utf8'))) {
+    problems.push('robots.txt must contain a "Sitemap: <host>/sitemap.xml" line');
+  }
+  if (!has('sitemap.xml')) return [...problems, 'sitemap.xml missing'];
+  const locs = sitemapLocs(readFileSync(join(distDir, 'sitemap.xml'), 'utf8'));
+  const set = new Set(locs);
+  if (!set.has(new URL('/', base).href)) problems.push(`sitemap.xml must contain the home URL ${new URL('/', base).href}`);
+  for (const id of subsidyIds) {
+    const u = new URL(`/zh-tw/subsidies/${id}/`, base).href;
+    if (!set.has(u)) problems.push(`sitemap.xml must list ${u}`);
+  }
+  for (const loc of locs) {
+    const u = new URL(loc);
+    if (u.origin !== base.origin) { problems.push(`sitemap.xml: ${loc} is not on ${base.origin}`); continue; }
+    const file = join(distDir, u.pathname, 'index.html');
+    if (!existsSync(file)) problems.push(`sitemap.xml: ${loc} is not a built page`);
+    else if (/<meta[^>]+name="robots"[^>]+content="[^"]*noindex/.test(readFileSync(file, 'utf8'))) problems.push(`sitemap.xml: ${loc} is noindex`);
+  }
+  return problems;
+}
