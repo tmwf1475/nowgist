@@ -6,6 +6,15 @@ import '../components/home/home.css';
   <section class="band" aria-labelledby="intro-title">
     <h1 id="intro-title">NowGist</h1>
     <p class="lead">Short, sourced summaries of what matters right now. We start with one section and add more as each one earns your trust.</p>
+    <h2 class="sr-only">Choose your language</h2>
+    <ul class="card-grid lang-entry">
+      <li class="card">
+        <a class="card-link" lang="en" hreflang="en" href="/en/"><span class="label">English</span><span class="go" aria-hidden="true">→</span></a>
+      </li>
+      <li class="card">
+        <a class="card-link" lang="zh-Hant-TW" hreflang="zh-Hant-TW" href="/zh-tw/"><span class="label">繁體中文</span><span class="go" aria-hidden="true">→</span></a>
+      </li>
+    </ul>
   </section>
   <section class="band" aria-labelledby="sections-title">
     <h2 id="sections-title">Sections</h2>
@@ -15,8 +24,8 @@ import '../components/home/home.css';
         <p>Taiwan subsidies &amp; welfare, in Traditional Chinese — amounts, eligibility and deadlines from official sources, plus an eligibility checker that runs entirely in your browser.</p>
       </li>
       <li class="card">
-        <a class="card-link" href="/zh-tw/tools/"><span class="label" lang="zh-Hant-TW">工具與試算</span><span class="go" aria-hidden="true">→</span></a>
-        <p>Tools, in Traditional Chinese.</p>
+        <a class="card-link" href="/en/tools/"><span class="label">Tools and calculators</span><span class="go" aria-hidden="true">→</span></a>
+        <p>Labor rights calculators in English: annual leave, severance pay and overtime pay. Everything runs in your browser.</p>
       </li>
     </ul>
   </section>
@@ -25,3 +34,8 @@ import '../components/home/home.css';
     <p>Every figure links back to the official source and shows the date we last checked it. Drafts are prepared with AI assistance and reviewed by a person before publication. See <a href="/about/">About</a>.</p>
   </section>
 </Base>
+
+<style is:global>
+  .lang-entry .card-link { font-size: 1.5rem; }
+  .lang-entry .card { padding: 1.4rem 1.4rem; }
+</style>

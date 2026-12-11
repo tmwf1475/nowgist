@@ -1,4 +1,5 @@
 import { CATEGORY_LABELS } from './labels';
+import { t, type Locale } from './i18n';
 import { COUNTIES, type County } from './schema';
 
 export const COUNTY_SLUGS: Record<County, string> = {
@@ -34,7 +35,31 @@ export const PLAN_LINKS: Record<string, NavLink> = {
   'laid-off': { label: '被資遣了', href: '/zh-tw/plan/laid-off/', desc: '輸入離職日，列出失業給付等申請期限' },
 };
 
-export function buildNav(planIds: readonly string[]): NavItem[] {
+export function buildNav(planIds: readonly string[], locale: Locale = 'zh'): NavItem[] {
+  if (locale === 'en') {
+    const s = t('en');
+    return [{
+      label: s.nav.tools, href: '/en/tools/',
+      groups: [{
+        title: s.nav.laborGroup,
+        links: [
+          { label: s.tools.annualLeaveLabel, href: '/en/tools/annual-leave/', desc: s.tools.annualLeaveDesc },
+          { label: s.tools.severanceLabel, href: '/en/tools/severance/', desc: s.tools.severanceDesc },
+          { label: s.tools.overtimeLabel, href: '/en/tools/overtime/', desc: s.tools.overtimeDesc },
+        ],
+      }],
+    }, {
+      label: s.nav.about, href: '/about/',
+      groups: [{
+        title: s.nav.about,
+        links: [
+          { label: s.nav.aboutSources, href: '/about/' },
+          { label: s.nav.reportError, href: 'https://github.com/tmwf1475/nowgist/issues', external: true },
+          { label: s.nav.privacy, href: '/privacy/' },
+        ],
+      }],
+    }];
+  }
   const planLinks = planIds.flatMap((id) => (PLAN_LINKS[id] ? [PLAN_LINKS[id]] : []));
   return NAV_BASE.map((item) => ({
     ...item,

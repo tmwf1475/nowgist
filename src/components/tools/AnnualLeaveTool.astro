@@ -1,0 +1,75 @@
+---
+import { jsonForScript, t, type Locale } from '../../lib/i18n';
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const s = t(locale).annualLeave;
+const i18n = {
+  errInvalidDates: s.errInvalidDates,
+  errAsOfBeforeStart: s.errAsOfBeforeStart,
+  resultDays: s.resultDays,
+  resultNone: s.resultNone,
+  resultTenure: s.resultTenure,
+  tenureSpan: s.tenureSpan,
+  resultPay: s.resultPay,
+  ...t(locale).units,
+};
+---
+<h1>{s.heading}</h1>
+<p>{s.intro}<strong>{s.privacy}</strong></p>
+<noscript><p class="notice">{s.noscript}</p></noscript>
+<form id="tool-form" autocomplete="off">
+  <p><label>{s.start} <input name="start" type="date" /></label></p>
+  <p><label>{s.asOf} <input name="asOf" type="date" /></label></p>
+  <p><label>{s.unused} <input name="unused" type="number" min="0" step="0.5" inputmode="decimal" /></label></p>
+  <p><label>{s.wage} <input name="wage" type="number" min="0" step="1" inputmode="numeric" /></label></p>
+  <p><button type="submit" disabled>{s.submit}</button></p>
+</form>
+<p id="tool-error" class="notice" role="alert" hidden></p>
+<div id="tool-out" aria-live="polite"></div>
+<div class="notice">
+  <p>{s.note1}</p>
+  <p>{s.note2}{locale === 'en' ? ' ' : ''}
+    <a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0030001" target="_blank" rel="noopener noreferrer" hreflang={locale === 'en' ? 'zh-Hant-TW' : undefined}>{s.lawLink}</a></p>
+</div>
+<script type="application/json" data-i18n set:html={jsonForScript(i18n)} />
+<script>
+  import { annualLeave, unusedLeavePay } from '../../lib/labor';
+  import { isoDate } from '../../lib/schema';
+  import { fmt, plural } from '../../lib/i18n';
+  import { el, fmtMoney, numberField, pageLocale, showResult, textField, todayTaipei } from '../../lib/tool-dom';
+
+  const form = document.getElementById('tool-form') as HTMLFormElement | null;
+  const out = document.getElementById('tool-out');
+  const err = document.getElementById('tool-error');
+  const raw = document.querySelector('script[data-i18n]')?.textContent;
+  if (form && out && err && raw) {
+    const m = JSON.parse(raw) as Record<string, string>;
+    const locale = pageLocale();
+    const submit = form.querySelector('button[type="submit"]') as HTMLButtonElement | null;
+    const fail = (msg: string) => { err.textContent = msg; err.hidden = false; out.replaceChildren(); };
+    form.addEventListener('input', () => { out.replaceChildren(); err.hidden = true; });
+    form.addEventListener('submit', (ev) => {
+      ev.preventDefault();
+      err.hidden = true;
+      const start = textField(form, 'start');
+      const asOf = textField(form, 'asOf') || todayTaipei();
+      if (!isoDate.safeParse(start).success || !isoDate.safeParse(asOf).success) return fail(m.errInvalidDates!);
+      if (asOf < start) return fail(m.errAsOfBeforeStart!);
+      const r = annualLeave(start, asOf);
+      const nodes: HTMLElement[] = [];
+      const years = Math.floor(r.months / 12);
+      const months = r.months % 12;
+      const dayUnit = (n: number) => plural(n, m.day!, m.days!);
+      const span = fmt(m.tenureSpan!, { years, yearUnit: plural(years, m.year!, m.years!), months, monthUnit: plural(months, m.month!, m.months!) });
+      nodes.push(el('h2', r.days > 0 ? fmt(m.resultDays!, { days: r.days, dayUnit: dayUnit(r.days) }) : m.resultNone!));
+      nodes.push(el('p', fmt(m.resultTenure!, { span })));
+      const unused = numberField(form, 'unused');
+      const wage = numberField(form, 'wage');
+      if (unused !== null && wage !== null) {
+        nodes.push(el('p', fmt(m.resultPay!, { unused, dayUnit: dayUnit(unused), wage: fmtMoney(wage, locale), pay: fmtMoney(unusedLeavePay(unused, wage), locale) })));
+      }
+      showResult(out, nodes);
+    });
+    if (submit) submit.disabled = false;
+  }
+</script>
