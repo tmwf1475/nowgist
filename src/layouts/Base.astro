@@ -51,7 +51,7 @@ const s = t(loc);
     <header class="site-header">
       <div class="header-top">
         <a class="brand" href="/">NowGist</a>
-        <SearchBox />
+        {loc !== 'en' && <SearchBox />}
         <LangSwitch locale={loc} />
       </div>
       <Nav locale={loc} />
