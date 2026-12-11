@@ -1,0 +1,106 @@
+---
+import { jsonForScript, t, type Locale } from '../../lib/i18n';
+import { PING_SOURCE, pingToSqm } from '../../lib/area';
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const s = t(locale).area;
+const i18n = {
+  errNothing: s.errNothing, errNumber: s.errNumber, errRange: s.errRange,
+  resultSqmToPing: s.resultSqmToPing, resultPingToSqm: s.resultPingToSqm, resultNote: s.resultNote,
+};
+const numLocale = locale === 'en' ? 'en-US' : 'zh-TW';
+const nf = new Intl.NumberFormat(numLocale, { maximumFractionDigits: 4 });
+const refPings = [10, 20, 30, 50, 100];
+const rows = refPings.map((p) => ({ ping: p, sqm: nf.format(pingToSqm(p) ?? 0) }));
+// Which source page each quote comes from (docs/research/ping.md): quotes 0-1 Sanchong, quote 2 e-land calculator.
+const quoteSource = [0, 0, 1];
+---
+<h1>{s.heading}</h1>
+<p>{s.intro}{locale === 'en' && <> (<span lang="zh-Hant-TW">{s.termZh}</span> = ping.)</>} <strong>{s.privacy}</strong></p>
+<noscript><p class="notice">{s.noscript}</p></noscript>
+<form id="tool-form" autocomplete="off" novalidate>
+  <p><label>{s.ping}{locale === 'en' && <> (<span lang="zh-Hant-TW">{s.termZh}</span>)</>} <input name="ping" type="number" min="0" step="any" inputmode="decimal" aria-describedby="tool-error" /></label></p>
+  <p><label>{s.sqm} <input name="sqm" type="number" min="0" step="any" inputmode="decimal" aria-describedby="tool-error" /></label></p>
+  <p><button type="submit" disabled>{s.submit}</button></p>
+</form>
+<p id="tool-error" class="notice" role="alert" hidden></p>
+<div id="tool-out" aria-live="polite"></div>
+<section>
+  <h2>{s.tableHeading}</h2>
+  <table class="area-table">
+    <caption>{s.tableCaption}</caption>
+    <thead><tr><th scope="col">{s.colPing}{locale === 'en' && <> (<span lang="zh-Hant-TW">{s.termZh}</span>)</>}</th><th scope="col">{s.colSqm}</th></tr></thead>
+    <tbody>{rows.map((r) => <tr><td>{r.ping}</td><td>{r.sqm}</td></tr>)}</tbody>
+  </table>
+</section>
+<section class="notice">
+  <h2>{s.sourceHeading}</h2>
+  <p>{s.sourceIntro}</p>
+  <p>{s.sourceOfficial}</p>
+  <h3>{s.quotesHeading}</h3>
+  <ul>
+    {PING_SOURCE.quotes.map((q, i) => (
+      <li>
+        <blockquote lang="zh-Hant-TW"><p>{q}</p></blockquote>
+        <a href={PING_SOURCE.urls[quoteSource[i]!]} rel="noopener noreferrer" target="_blank">{s.sourceNames[quoteSource[i]!]}</a>{s.quotesLinkNote}
+      </li>
+    ))}
+  </ul>
+  <p>{s.sourceAlso} <a href={PING_SOURCE.urls[2]} rel="noopener noreferrer" target="_blank">{s.sourceNames[2]}</a>{s.quotesLinkNote}</p>
+</section>
+<script type="application/json" data-i18n set:html={jsonForScript(i18n)} />
+<style is:global>
+  .area-table { border-collapse: collapse; max-width: 24rem; width: 100%; }
+  .area-table th, .area-table td { border: 1px solid var(--border); padding: 0.3rem 0.5rem; text-align: right; }
+  .area-table caption { text-align: left; padding: 0.3rem 0; color: var(--ink-soft); }
+</style>
+<script>
+  import { pingToSqm, sqmToPing } from '../../lib/area';
+  import { fmt } from '../../lib/i18n';
+  import { el, pageLocale, showResult } from '../../lib/tool-dom';
+
+  const form = document.getElementById('tool-form') as HTMLFormElement | null;
+  const out = document.getElementById('tool-out');
+  const err = document.getElementById('tool-error');
+  const raw = document.querySelector('script[data-i18n]')?.textContent;
+  if (form && out && err && raw) {
+    const m = JSON.parse(raw) as Record<string, string>;
+    const locale = pageLocale();
+    const nf = new Intl.NumberFormat(locale === 'en' ? 'en-US' : 'zh-TW', { maximumFractionDigits: 4 });
+    const submit = form.querySelector('button[type="submit"]') as HTMLButtonElement | null;
+    const pingIn = form.querySelector('input[name="ping"]') as HTMLInputElement;
+    const sqmIn = form.querySelector('input[name="sqm"]') as HTMLInputElement;
+    let last: HTMLInputElement = pingIn;
+    const clearErr = () => { err.hidden = true; pingIn.removeAttribute('aria-invalid'); sqmIn.removeAttribute('aria-invalid'); };
+    const fail = (msg: string, bad: HTMLInputElement | null) => {
+      err.textContent = msg; err.hidden = false; out.replaceChildren();
+      if (bad) bad.setAttribute('aria-invalid', 'true');
+    };
+    form.addEventListener('input', (ev) => {
+      if (ev.target === pingIn || ev.target === sqmIn) last = ev.target as HTMLInputElement;
+      out.replaceChildren(); clearErr();
+    });
+    form.addEventListener('keydown', (ev) => { if (ev.key === 'Enter' && ev.isComposing) ev.preventDefault(); });
+    form.addEventListener('submit', (ev) => {
+      ev.preventDefault();
+      clearErr();
+      const blank = (i: HTMLInputElement) => i.value.trim() === '' && !i.validity.badInput;
+      if (blank(pingIn) && blank(sqmIn)) return fail(m.errNothing!, pingIn);
+      const src = blank(pingIn) ? sqmIn : blank(sqmIn) ? pingIn : last;
+      const dst = src === pingIn ? sqmIn : pingIn;
+      const n = src.validity.badInput ? NaN : Number(src.value);
+      if (!Number.isFinite(n) || n < 0) return fail(m.errNumber!, src);
+      if (n > 1e12) return fail(m.errRange!, src);
+      const result = src === pingIn ? pingToSqm(n) : sqmToPing(n);
+      if (result === null) return fail(m.errNumber!, src);
+      const shown = Math.round(result * 1e4) / 1e4;
+      dst.value = String(shown);
+      const vars = src === pingIn ? { ping: nf.format(n), sqm: nf.format(result) } : { sqm: nf.format(n), ping: nf.format(result) };
+      showResult(out, [
+        el('h2', fmt(src === pingIn ? m.resultPingToSqm! : m.resultSqmToPing!, vars)),
+        el('p', m.resultNote!),
+      ]);
+    });
+    if (submit) submit.disabled = false;
+  }
+</script>

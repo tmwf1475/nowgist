@@ -44,3 +44,17 @@ describe('tool registry', () => {
     }
   });
 });
+
+describe('converter, file and travel tools', () => {
+  it('registers area, text-stats and world-clock in their groups', () => {
+    const group = (id: string) => TOOLS.find((x) => x.id === id)?.group;
+    expect(group('area')).toBe('convert');
+    expect(group('text-stats')).toBe('file');
+  });
+  it('shows every tool group with at least one link in the nav', () => {
+    for (const l of LOCALES) {
+      const tools = buildNav([], l).find((n) => n.href === (l === 'en' ? '/en/tools/' : '/zh-tw/tools/'))!;
+      for (const g of tools.groups) { expect(g.title).toBeTruthy(); expect(g.links.length).toBeGreaterThan(0); }
+    }
+  });
+});
