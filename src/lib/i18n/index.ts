@@ -31,8 +31,10 @@ export function htmlLang(locale: Locale): string {
   return locale === 'en' ? 'en' : 'zh-Hant-TW';
 }
 
-export function formatMoney(n: number, locale: Locale): string {
-  return locale === 'en' ? `NT$ ${n.toLocaleString('en-US')}` : `${n.toLocaleString('zh-TW')} 元`;
+/** Money with thousands separators; `maxFractionDigits` caps decimals (trailing zeros are never shown). */
+export function formatMoney(n: number, locale: Locale, maxFractionDigits?: number): string {
+  const o: Intl.NumberFormatOptions | undefined = maxFractionDigits === undefined ? undefined : { maximumFractionDigits: maxFractionDigits };
+  return locale === 'en' ? `NT$ ${n.toLocaleString('en-US', o)}` : `${n.toLocaleString('zh-TW', o)} 元`;
 }
 
 const SHARED = new Set(['/', '/about/', '/privacy/']);

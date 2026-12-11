@@ -11,6 +11,7 @@ export const TOOLS: ToolDef[] = [
   { id: 'annual-leave', group: 'labor', locales: ['zh', 'en'] },
   { id: 'severance', group: 'labor', locales: ['zh', 'en'] },
   { id: 'overtime', group: 'labor', locales: ['zh', 'en'] },
+  { id: 'unemployment-benefit', group: 'labor', locales: ['zh', 'en'] },
 ];
 
 export function toolHref(id: string, locale: Locale): string {

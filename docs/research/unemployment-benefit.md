@@ -431,7 +431,7 @@ All items are derived from the quotes above. "In force" = 111-01-12 text from La
 9. **Extended benefit currently announced?** 延長辦法 allows extension only by 公告; no fetched page says whether an extension is in effect now. Assume none unless an announcement is found.
 10. **Extra 非自願離職 ground.** 勞保局 FAQ 1 lists termination under 職業災害勞工保護法第24條（現為勞工職業災害保險及保護法第85條） as 非自願離職; this ground is not in 就業保險法第11條第3項 text. Its legal basis was not fetched.
 11. **Insured age range.** In-force 第5條 says 「年滿十五歲以上，六十五歲以下」; amended 第5條 drops the 65 upper limit (not yet in force). Effect on people over 65 who claim before/after the effective date is not stated.
-12. **Official pages lag the amendment.** 勞動部 page (更新日期 2022-01-18) and 勞保局 pages still state 14日 / 第15日 / 基本工資; they match the in-force text but will be outdated once the amendment takes effect.
+12. **Official pages lag the amendment.** The 勞動部 page (更新日期 2022-01-18) states 14日 and the 60% rate; 第15日 and 基本工資 appear on the 勞保局 page 0005071 (quoted above), not on the 勞動部 page; 勞保局 pages 0015717 and 0005072 state 14日. These pages match the in-force text but will be outdated once the amendment takes effect. (Corrected 2026-12-11: an earlier wording attributed 第15日 / 基本工資 to the 勞動部 page as well.)
 
 ## Verification
 
