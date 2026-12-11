@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { TOOLS, toolHref, toolsFor } from '../src/lib/tools';
 import { buildNav } from '../src/lib/nav';
 import { LOCALES, altPath, t } from '../src/lib/i18n';
+import { ZONES } from '../src/lib/worldclock';
 
 describe('tool registry', () => {
   it('has unique ids and every tool is available in zh', () => {
@@ -50,6 +51,10 @@ describe('converter, file and travel tools', () => {
     const group = (id: string) => TOOLS.find((x) => x.id === id)?.group;
     expect(group('area')).toBe('convert');
     expect(group('text-stats')).toBe('file');
+    expect(group('world-clock')).toBe('travel');
+  });
+  it('names every world-clock zone in every locale', () => {
+    for (const l of LOCALES) for (const z of ZONES) expect(t(l).worldClock.cities[z]).toBeTruthy();
   });
   it('shows every tool group with at least one link in the nav', () => {
     for (const l of LOCALES) {

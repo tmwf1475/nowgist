@@ -1,0 +1,138 @@
+---
+import { jsonForScript, t, type Locale } from '../../lib/i18n';
+import { ZONES } from '../../lib/worldclock';
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const s = t(locale).worldClock;
+const i18n = {
+  errDate: s.errDate, errRange: s.errRange, errNoSuchTime: s.errNoSuchTime, errGeneric: s.errGeneric,
+  resultNow: s.resultNow, resultFixed: s.resultFixed, hours: s.hours, cities: s.cities,
+};
+const city = (z: string) => s.cities[z] ?? z;
+---
+<h1>{s.heading}</h1>
+<p>{s.intro} <strong>{s.privacy}</strong></p>
+<noscript><p class="notice">{s.noscript}</p></noscript>
+<form id="tool-form" autocomplete="off" novalidate>
+  <p><label>{s.baseLabel}
+    <select name="base">
+      {ZONES.map((z) => <option value={z} selected={z === 'Asia/Taipei'}>{city(z)}</option>)}
+    </select></label></p>
+  <p><label>{s.dateLabel} <input name="when" type="datetime-local" min="1900-01-01T00:00" max="2100-12-31T23:59" aria-describedby="tool-error" /></label></p>
+  <p><button type="submit" disabled>{s.submit}</button> <button type="button" id="tool-now" disabled>{s.useNow}</button></p>
+</form>
+<p id="tool-error" class="notice" role="alert" hidden></p>
+<p id="tool-out" aria-live="polite"></p>
+<div class="clock-wrap">
+  <table class="clock-table">
+    <caption>{s.tableCaption}</caption>
+    <thead><tr><th scope="col">{s.colCity}</th><th scope="col">{s.colTime}</th><th scope="col">{s.colDiff}</th></tr></thead>
+    <tbody id="clock-body">
+      {ZONES.map((z) => <tr data-zone={z}><th scope="row">{city(z)}</th><td data-col="time"></td><td data-col="diff"></td></tr>)}
+    </tbody>
+  </table>
+</div>
+<div class="notice"><p>{s.note1}</p><p>{s.note2}</p></div>
+<script type="application/json" data-i18n set:html={jsonForScript(i18n)} />
+<style is:global>
+  .clock-wrap { overflow-x: auto; }
+  .clock-table { border-collapse: collapse; width: 100%; max-width: 40rem; }
+  .clock-table th, .clock-table td { border: 1px solid var(--border); padding: 0.3rem 0.5rem; text-align: left; }
+  .clock-table caption { text-align: left; padding: 0.3rem 0; color: var(--ink-soft); }
+</style>
+<script>
+  import { diffHours, formatIn, timeIn } from '../../lib/worldclock';
+  import { fmt } from '../../lib/i18n';
+
+  const form = document.getElementById('tool-form') as HTMLFormElement | null;
+  const out = document.getElementById('tool-out');
+  const err = document.getElementById('tool-error');
+  const body = document.getElementById('clock-body');
+  const raw = document.querySelector('script[data-i18n]')?.textContent;
+  if (form && out && err && body && raw) {
+    const m = JSON.parse(raw) as Record<string, string> & { cities: Record<string, string> };
+    const submit = form.querySelector('button[type="submit"]') as HTMLButtonElement | null;
+    const nowBtn = form.querySelector('#tool-now') as HTMLButtonElement | null;
+    const baseSel = form.querySelector('select[name="base"]') as HTMLSelectElement;
+    const whenIn = form.querySelector('input[name="when"]') as HTMLInputElement;
+    const rows = [...body.querySelectorAll('tr[data-zone]')] as HTMLTableRowElement[];
+    let fixed: Date | null = null;
+
+    const clearErr = () => { err.hidden = true; whenIn.removeAttribute('aria-invalid'); };
+    const fail = (msg: string) => { err.textContent = msg; err.hidden = false; whenIn.setAttribute('aria-invalid', 'true'); };
+    const fmtDiff = (n: number) => fmt(m.hours!, { n: (n > 0 ? '+' : '') + String(n) });
+
+    /** The instant (earliest) at which the wall clock in `zone` reads the given parts, or null if it never does. */
+    const instantFor = (zone: string, y: number, mo: number, d: number, h: number, mi: number): Date | null => {
+      const wall = new Date(0);
+      wall.setUTCFullYear(y, mo - 1, d);
+      wall.setUTCHours(h, mi, 0, 0);
+      const target = wall.getTime();
+      const offsetAt = (ms: number) => {
+        const w = timeIn(zone, new Date(ms));
+        const u = new Date(0);
+        u.setUTCFullYear(w.year, w.month - 1, w.day);
+        u.setUTCHours(w.hour, w.minute, 0, 0);
+        return u.getTime() - Math.floor(ms / 60_000) * 60_000;
+      };
+      const cands = [-1, 1].map((k) => target - offsetAt(target + k * 86_400_000));
+      const good = cands.filter((c) => {
+        const w = timeIn(zone, new Date(c));
+        return w.year === y && w.month === mo && w.day === d && w.hour === h && w.minute === mi;
+      });
+      return good.length ? new Date(Math.min(...good)) : null;
+    };
+
+    const paint = (date: Date, base: string) => {
+      for (const row of rows) {
+        const z = row.dataset.zone!;
+        const time = row.querySelector('[data-col="time"]');
+        const diff = row.querySelector('[data-col="diff"]');
+        if (!time || !diff) continue;
+        try {
+          time.textContent = formatIn(z, date);
+          diff.textContent = fmtDiff(diffHours(base, z, date));
+        } catch {
+          time.textContent = '-'; diff.textContent = '-';
+        }
+      }
+    };
+    const tick = () => paint(fixed ?? new Date(), baseSel.value);
+
+    const apply = () => {
+      clearErr();
+      const base = baseSel.value;
+      const v = whenIn.value;
+      if (v === '' && whenIn.validity.badInput) { fixed = null; out.textContent = ''; fail(m.errDate!); return tick(); }
+      if (v === '') {
+        fixed = null;
+        out.textContent = fmt(m.resultNow!, { base: m.cities[base] ?? base });
+        return tick();
+      }
+      const p = /^(\d{4,})-(\d{2})-(\d{2})T(\d{2}):(\d{2})/.exec(v);
+      if (!p) { fail(m.errDate!); return; }
+      const [y, mo, d, h, mi] = [1, 2, 3, 4, 5].map((i) => Number(p[i]));
+      if (y! < 1900 || y! > 2100) { fail(m.errRange!); return; }
+      try {
+        const inst = instantFor(base, y!, mo!, d!, h!, mi!);
+        if (!inst) { fail(m.errNoSuchTime!); return; }
+        fixed = inst;
+        out.textContent = fmt(m.resultFixed!, { base: m.cities[base] ?? base, time: formatIn(base, inst) });
+        tick();
+      } catch {
+        fail(m.errGeneric!);
+      }
+    };
+
+    form.addEventListener('submit', (ev) => { ev.preventDefault(); apply(); });
+    form.addEventListener('keydown', (ev) => { if (ev.key === 'Enter' && ev.isComposing) ev.preventDefault(); });
+    baseSel.addEventListener('change', apply);
+    whenIn.addEventListener('input', clearErr);
+    nowBtn?.addEventListener('click', () => { whenIn.value = ''; apply(); });
+    apply();
+    const timer = window.setInterval(() => { if (!fixed) tick(); }, 1000);
+    window.addEventListener('pagehide', () => window.clearInterval(timer));
+    if (submit) submit.disabled = false;
+    if (nowBtn) nowBtn.disabled = false;
+  }
+</script>

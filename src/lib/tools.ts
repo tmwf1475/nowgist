@@ -19,6 +19,7 @@ export const TOOLS: ToolDef[] = [
   { id: 'roc-year', group: 'life', locales: ['zh', 'en'] },
   { id: 'area', group: 'convert', locales: ['zh', 'en'] },
   { id: 'text-stats', group: 'file', locales: ['zh', 'en'] },
+  { id: 'world-clock', group: 'travel', locales: ['zh', 'en'] },
 ];
 
 export function toolHref(id: string, locale: Locale): string {
