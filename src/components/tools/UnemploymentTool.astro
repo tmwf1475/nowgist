@@ -110,7 +110,7 @@ const hasLaidOffPlan = !isEn && loadPlans().some((p) => p.id === 'laid-off');
         disabled: textField(form, 'disabled') === '1',
         dependants,
       });
-      if (!r.ok) return fail(Number.isFinite(salary) && salary > 0 ? m.errDependants! : m.errSalary!);
+      if (!r.ok) return fail(r.note.startsWith('dependants') ? m.errDependants! : m.errSalary!);
       const counted = Math.round(r.dependantsRate * 10);
       const list = el('ul');
       list.append(

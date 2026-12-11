@@ -22,6 +22,10 @@ describe('RULES match the verified research file', () => {
     expect(squash(research).includes(squash(zh.unemployment.salaryQuote))).toBe(true);
     expect(en.unemployment.salaryQuote).toBe(zh.unemployment.salaryQuote);
   });
+  // 第19-1條 is quoted once (from the current LawAll page) in a section headed "same in both versions".
+  // That claim rests on the research file's ## Verification section (every quote in such a section was
+  // also found in the 111-01-12 歷史法規 text, 23 of 23); the file does not reproduce the old text of
+  // 第19-1條 separately, so there is nothing further to assert here.
   it('Article 16 quote is identical in the in-force (111-01-12) and amended (115-12-02) texts', () => {
     // The research file quotes 第16條第1項 once from LawAll (amended) and once from LawOldVer (in force).
     const n = squash(research).split(squash(RULES.rate.quote)).length - 1;
@@ -59,6 +63,27 @@ describe('unemploymentBenefit (就業保險法 §16, §19-1)', () => {
     const r = run({ dependants: 2 });
     if (!r.ok) throw new Error('expected ok');
     expect(r.rules).toEqual([RULES.rate, RULES.dependants, RULES.dependantsDef]);
+  });
+  it('accepts at most two decimal places and at least 1', () => {
+    expect(run({ avgInsuredSalary: 30000.55 })).toMatchObject({ ok: true, monthlyBase: 18000.33 });
+    expect(run({ avgInsuredSalary: 1 })).toMatchObject({ ok: true, monthlyBase: 0.6 });
+    for (const avgInsuredSalary of [30000.555, 0.5, 0.99, 0.01]) {
+      expect(run({ avgInsuredSalary })).toMatchObject({ ok: false, reason: 'invalid' });
+    }
+  });
+  it('rejects salaries too large to calculate exactly (no Infinity, no precision loss)', () => {
+    for (const avgInsuredSalary of [1e307, Number.MAX_VALUE, 1e15]) {
+      expect(run({ avgInsuredSalary })).toMatchObject({ ok: false, reason: 'invalid' });
+    }
+    // Guard: salary in cents x 8 tenths x 9 months must be a safe integer.
+    const maxCents = Math.floor(Number.MAX_SAFE_INTEGER / 72);
+    const below = unemploymentBenefit({ ...base, avgInsuredSalary: maxCents / 100, dependants: 2, age45AtExit: true });
+    expect(below.ok).toBe(true);
+    if (below.ok) {
+      for (const v of [below.monthlyBase, below.monthlySupplement, below.monthly, below.total]) expect(Number.isFinite(v)).toBe(true);
+      expect(below.total).toBe((maxCents * 72) / 1000);
+    }
+    expect(run({ avgInsuredSalary: (maxCents + 1) / 100 })).toMatchObject({ ok: false, reason: 'invalid' });
   });
   it('invalid inputs', () => {
     for (const avgInsuredSalary of [0, -1, Number.NaN, Number.POSITIVE_INFINITY]) {

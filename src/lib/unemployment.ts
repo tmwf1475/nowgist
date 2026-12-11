@@ -60,25 +60,41 @@ export type UnemploymentResult =
     }
   | { ok: false; reason: 'invalid'; note: string };
 
+/**
+ * Largest multiplier applied to the salary in cents: (6 + 2) tenths x 9 months. Every intermediate
+ * value must stay a safe integer so the result is exact; larger inputs are rejected as invalid.
+ * This is an arithmetic guard only, not a legal bound (the 投保薪資分級表 is not used: see Unclear).
+ */
+const MAX_FACTOR = (BASE_TENTHS + MAX_SUPPLEMENT_TENTHS) * MONTHS_EXTENDED;
+
 export function unemploymentBenefit(i: UnemploymentInput): UnemploymentResult {
   const s = i.avgInsuredSalary;
-  if (!Number.isFinite(s) || s <= 0) {
-    return { ok: false, reason: 'invalid', note: 'avgInsuredSalary must be a finite number greater than 0' };
+  if (!Number.isFinite(s) || s < 1) {
+    return { ok: false, reason: 'invalid', note: 'avgInsuredSalary must be a finite number of at least 1' };
+  }
+  const cents = Math.round(s * 100);
+  if (!Number.isSafeInteger(cents * MAX_FACTOR)) {
+    return { ok: false, reason: 'invalid', note: 'avgInsuredSalary is too large to calculate exactly' };
+  }
+  if (cents / 100 !== s) {
+    return { ok: false, reason: 'invalid', note: 'avgInsuredSalary must have at most two decimal places' };
   }
   if (!Number.isInteger(i.dependants) || i.dependants < 0) {
     return { ok: false, reason: 'invalid', note: 'dependants must be a non-negative integer' };
   }
   const supTenths = Math.min(i.dependants * PER_DEPENDANT_TENTHS, MAX_SUPPLEMENT_TENTHS);
   const months = i.age45AtExit || i.disabled ? MONTHS_EXTENDED : MONTHS_DEFAULT;
-  // Multiply first, divide by 10 last, so whole-number inputs give exact decimals (no float noise).
+  // Integer cents x integer tenths (x months) stay exact; one final division by 1000 (10 for tenths,
+  // 100 for cents) gives the decimal result without float noise.
+  const val = (tenths: number, m = 1) => (cents * tenths * m) / 1000;
   return {
     ok: true,
-    monthlyBase: (s * BASE_TENTHS) / 10,
+    monthlyBase: val(BASE_TENTHS),
     dependantsRate: supTenths / 10,
-    monthlySupplement: (s * supTenths) / 10,
-    monthly: (s * (BASE_TENTHS + supTenths)) / 10,
+    monthlySupplement: val(supTenths),
+    monthly: val(BASE_TENTHS + supTenths),
     months,
-    total: (s * (BASE_TENTHS + supTenths) * months) / 10,
+    total: val(BASE_TENTHS + supTenths, months),
     rules: [RULES.rate, RULES.dependants, RULES.dependantsDef],
   };
 }
