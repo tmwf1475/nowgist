@@ -4,8 +4,9 @@
 export const zh = {
   site: {
     brand: 'NowGist',
-    footer: 'NowGist is an independent site, not a government website. 本站為民間整理，非政府網站；資料以各主管機關公告與審核為準。',
-    skipLink: '跳到主要內容',
+    // The footer is bilingual on every page: two halves, each rendered with its own lang attribute.
+    footerEn: 'NowGist is an independent site, not a government website.',
+    footerZh: '本站為民間整理，非政府網站；資料以各主管機關公告與審核為準。',
     siteTitleSuffix: 'NowGist',
   },
   nav: {
@@ -18,12 +19,14 @@ export const zh = {
     mainLabel: '主選單',
     expand: '展開{label}選單',
     newTab: '（開新分頁）',
+    aboutSources: '資料來源與方法',
+    reportError: '回報錯誤',
+    privacy: '隱私權政策',
   },
   lang: {
     zh: '中文',
     en: 'English',
     label: '語言',
-    noCounterpart: '此頁沒有對應的語言版本。',
   },
   tools: {
     title: '工具與試算',
@@ -132,7 +135,7 @@ export const zh = {
     howHeading: '我們怎麼整理資料',
     how1: '內容以 AI 協助從官方公開資料起草。',
     how2: '每份草稿都由人工對照原文後才發布。',
-    how3: '關鍵數字引用原文，並附「最後核對日期」；超過 90 天未重新核對的內容會標示為可能已過時。',
+    how3: '關鍵數字（含金額、日期、資格條件）引用原文，並附「最後核對日期」；超過 90 天未重新核對的內容會標示為可能已過時。',
     howMore: '關於本站',
   },
 };

@@ -24,7 +24,7 @@ const i18n = {
 <div class="notice">
   <p>{s.note1}</p>
   <p>{s.note2}{locale === 'en' ? ' ' : ''}
-    <a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0030001" target="_blank" rel="noopener noreferrer">{s.lawLink}</a></p>
+    <a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0030001" target="_blank" rel="noopener noreferrer" hreflang={locale === 'en' ? 'zh-Hant-TW' : undefined}>{s.lawLink}</a></p>
 </div>
 <script type="application/json" data-i18n set:html={jsonForScript(i18n)} />
 <script>

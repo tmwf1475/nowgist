@@ -44,7 +44,6 @@ const s = t(loc);
     <link rel="canonical" href={canonical} />
     {alternates && <link rel="alternate" hreflang="zh-Hant-TW" href={abs(zhAlt)} />}
     {alternates && <link rel="alternate" hreflang="en" href={abs(enAlt)} />}
-    {alternates && <link rel="alternate" hreflang="x-default" href={abs('/')} />}
     {noindex && <meta name="robots" content="noindex" />}
   </head>
   <body>
@@ -60,7 +59,7 @@ const s = t(loc);
       <slot />
     </main>
     <footer class="site-footer">
-      <p>{s.site.footer}</p>
+      <p><span lang="en">{s.site.footerEn}</span> <span lang="zh-Hant-TW">{s.site.footerZh}</span></p>
     </footer>
   </body>
 </html>

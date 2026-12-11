@@ -147,13 +147,14 @@ describe('planFormsAreInert', () => {
 describe('englishPageProblems', () => {
   const alt = (zh: string, en: string) =>
     `<link rel="alternate" hreflang="zh-Hant-TW" href="https://x.test${zh}"><link rel="alternate" hreflang="en" href="https://x.test${en}">`;
-  const page = (head: string, body: string, lang = 'en') => `<html lang="${lang}"><head>${head}</head><body><main>${body}</main><footer>NowGist 本站為民間整理</footer></body></html>`;
+  const page = (head: string, body: string, lang = 'en') => `<html lang="${lang}"><head>${head}</head><body><main>${body}</main><footer><span lang="en">NowGist is independent.</span> <span lang="zh-Hant-TW">本站為民間整理</span></footer></body></html>`;
 
   it('passes for a paired page with English-only body (CJK in footer allowed)', () => {
     const dir = site({
       'en/tools/x/index.html': page(alt('/zh-tw/tools/x/', '/en/tools/x/'), '<p>Hello</p>'),
       'zh-tw/tools/x/index.html': page(alt('/zh-tw/tools/x/', '/en/tools/x/'), '<p>你好</p>', 'zh-Hant-TW'),
-      'en/index.html': page('', '<p>Home</p><a lang="zh-Hant-TW" href="/zh-tw/">中文</a>'),
+      'en/index.html': page(alt('/zh-tw/', '/en/'), '<p>Home</p><a lang="zh-Hant-TW" href="/zh-tw/">中文</a>'),
+      'zh-tw/index.html': page(alt('/zh-tw/', '/en/'), '<p>Home</p>', 'zh-Hant-TW'),
     });
     expect(englishPageProblems(dir)).toEqual([]);
   });
@@ -171,6 +172,34 @@ describe('englishPageProblems', () => {
     expect(out).toContain('en/b/index.html: visible text contains CJK');
     expect(out).toContain('en/c/index.html: hreflang "zh-Hant-TW" missing');
     expect(out).toContain('en/d/index.html: zh counterpart https://x.test/zh-tw/d/ does not point back');
+  });
+
+  it('flags CJK in the footer when it carries no lang attribute', () => {
+    const dir = site({ 'en/a/index.html': '<html lang="en"><body><main><p>a</p></main><footer>NowGist 本站為民間整理</footer></body></html>' });
+    expect(englishPageProblems(dir).join('\n')).toContain('en/a/index.html: visible text contains CJK');
+  });
+
+  it('requires alternates on every English page that has a zh counterpart, with correct self and zh entries', () => {
+    const zhPage = page('', '<p>x</p>', 'zh-Hant-TW');
+    const missing = site({ 'en/tools/severance/index.html': page('', '<p>x</p>'), 'zh-tw/tools/severance/index.html': zhPage });
+    expect(englishPageProblems(missing).join('\n')).toContain('en/tools/severance/index.html: hreflang alternates missing');
+    const wrongSelf = site({
+      'en/tools/overtime/index.html': page(alt('/zh-tw/tools/overtime/', '/en/tools/severance/'), '<p>x</p>'),
+      'zh-tw/tools/overtime/index.html': zhPage,
+    });
+    expect(englishPageProblems(wrongSelf).join('\n')).toContain('own hreflang "en" entry');
+    const wrongZh = site({
+      'en/tools/overtime/index.html': page(alt('/zh-tw/tools/', '/en/tools/overtime/'), '<p>x</p>'),
+      'zh-tw/tools/index.html': zhPage,
+    });
+    expect(englishPageProblems(wrongZh).join('\n')).toContain('hreflang zh entry');
+    const noZhPage = site({ 'en/tools/overtime/index.html': page(alt('/zh-tw/tools/overtime/', '/en/tools/overtime/'), '<p>x</p>') });
+    expect(englishPageProblems(noZhPage).join('\n')).toContain('hreflang zh page does not exist');
+    const ok = site({
+      'en/tools/overtime/index.html': page(alt('/zh-tw/tools/overtime/', '/en/tools/overtime/'), '<p>x</p>'),
+      'zh-tw/tools/overtime/index.html': page(alt('/zh-tw/tools/overtime/', '/en/tools/overtime/'), '<p>x</p>', 'zh-Hant-TW'),
+    });
+    expect(englishPageProblems(ok)).toEqual([]);
   });
 
   it('reports a missing en/ directory', () => {

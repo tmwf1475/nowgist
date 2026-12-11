@@ -35,7 +35,7 @@ const gap = locale === 'en' ? ' ' : '';
 <div class="notice">
   <p>{s.note1}</p>
   <p>{s.note2}{gap}
-    <a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0030001" target="_blank" rel="noopener noreferrer">{s.lawLinkLabor}</a>{s.lawSep}<a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0030020" target="_blank" rel="noopener noreferrer">{s.lawLinkPension}</a>{gap}{s.newTab}</p>
+    <a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0030001" target="_blank" rel="noopener noreferrer" hreflang={locale === 'en' ? 'zh-Hant-TW' : undefined}>{s.lawLinkLabor}</a>{s.lawSep}<a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0030020" target="_blank" rel="noopener noreferrer" hreflang={locale === 'en' ? 'zh-Hant-TW' : undefined}>{s.lawLinkPension}</a>{gap}{s.newTab}</p>
 </div>
 <script type="application/json" data-i18n set:html={jsonForScript(i18n)} />
 <script>

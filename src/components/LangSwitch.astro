@@ -4,7 +4,8 @@ interface Props { locale: Locale }
 const { locale } = Astro.props;
 const target = switchTarget(Astro.url.pathname, locale, EN_PAGES_READY);
 const s = t(locale);
+// No aria-label: the visible endonym, lang and hreflang name the target language in its own language.
 ---
 {target && (target.locale === 'en'
-  ? <a class="lang-switch" lang="en" hreflang="en" href={target.href} aria-label={`${s.lang.label}: ${s.lang.en}`}>{s.lang.en}</a>
-  : <a class="lang-switch" lang="zh-Hant-TW" hreflang="zh-Hant-TW" href={target.href} aria-label={`${s.lang.label}: ${s.lang.zh}`}>{s.lang.zh}</a>)}
+  ? <a class="lang-switch" lang="en" hreflang="en" href={target.href}>{s.lang.en}</a>
+  : <a class="lang-switch" lang="zh-Hant-TW" hreflang="zh-Hant-TW" href={target.href}>{s.lang.zh}</a>)}

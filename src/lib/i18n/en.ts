@@ -4,8 +4,8 @@ import { zh } from './zh';
 export const en: Strings = {
   site: {
     brand: 'NowGist',
-    footer: zh.site.footer,
-    skipLink: 'Skip to main content',
+    footerEn: zh.site.footerEn,
+    footerZh: zh.site.footerZh,
     siteTitleSuffix: 'NowGist',
   },
   nav: {
@@ -18,16 +18,18 @@ export const en: Strings = {
     mainLabel: 'Main menu',
     expand: 'Open {label} menu',
     newTab: ' (opens in a new tab)',
+    aboutSources: 'Sources and method',
+    reportError: 'Report an error',
+    privacy: 'Privacy policy',
   },
   lang: {
     zh: '中文',
     en: 'English',
     label: 'Language',
-    noCounterpart: 'This page is not available in the other language.',
   },
   tools: {
     title: 'Tools & calculators',
-    description: 'Labor rights calculators, situation planners and subsidy comparisons. What you enter is processed only in your browser and is not uploaded.',
+    description: 'Labor rights calculators: annual leave, severance pay and overtime pay. What you enter is processed only in your browser and is not uploaded.',
     heading: 'Tools & calculators',
     intro: 'All calculations run in your browser; what you enter is not uploaded or stored. Results are for reference only; the announcements of the competent authority prevail.',
     planGroup: 'Situation planners',
@@ -71,7 +73,7 @@ export const en: Strings = {
     resultPay: 'Unused {unused} {dayUnit}; estimated unused-leave pay based on monthly salary of {wage}: {pay}',
     note1: 'Annual leave days follow Article 38, paragraph 1 of the Labor Standards Act: 3 days for six months or more but under one year; 7 days for one year or more but under two years; 10 days for two years or more but under three years; 14 days per year for three years or more but under five years; 15 days per year for five years or more but under ten years; for ten years or more, one more day for each additional year, up to 30 days. Pay for unused leave follows Article 24-1 of the Enforcement Rules of the Labor Standards Act: the number of unused days multiplied by one day\'s wage, where one day\'s wage for monthly-paid workers is the monthly salary divided by 30.',
     note2: 'Length of service is counted in full months from the start date. Results may differ in special cases such as unpaid leave or a change of employer, or where the employer and employee have agreed on a different way of counting the leave year. This tool is for reference only; the competent authority and your employment contract prevail.',
-    lawLink: 'Labor Standards Act, full text (opens in a new tab)',
+    lawLink: 'Labor Standards Act, full text (in Chinese; opens in a new tab)',
   },
   severance: {
     title: 'Severance pay calculator',
@@ -100,7 +102,7 @@ export const en: Strings = {
     lawLinkLabor: 'Labor Standards Act',
     lawLinkPension: 'Labor Pension Act',
     lawSep: ' and ',
-    newTab: '(opens in a new tab)',
+    newTab: '(in Chinese; opens in a new tab)',
   },
   overtime: {
     title: 'Weekday overtime pay calculator',
@@ -118,7 +120,7 @@ export const en: Strings = {
     resultExcess: 'Overtime beyond the 4 hours a day covered here ({excess} {hourUnit} more) is not counted; please check whether this complies with the limit in Article 32.',
     note1: 'Under Article 24, paragraph 1 of the Labor Standards Act: for extended working time of up to two hours, the regular hourly wage is increased by at least one third; for a further extension of up to two hours, it is increased by at least two thirds. This tool calculates at the minimum standard; the actual amount may be higher. Under Article 32, extended hours together with normal hours may not exceed twelve hours a day, so this tool calculates only up to 4 hours of overtime.',
     note2: 'Work on rest days, regular days off and national holidays is calculated differently and is not handled by this tool; please consult the statute directly or contact your local labor bureau. Results are for reference only.',
-    lawLink: 'Labor Standards Act, full text (opens in a new tab)',
+    lawLink: 'Labor Standards Act, full text (in Chinese; opens in a new tab)',
   },
   home: {
     title: 'NowGist: the gist of what you need to know, now',

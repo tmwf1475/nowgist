@@ -48,6 +48,16 @@ export function buildNav(planIds: readonly string[], locale: Locale = 'zh'): Nav
           { label: s.tools.overtimeLabel, href: '/en/tools/overtime/', desc: s.tools.overtimeDesc },
         ],
       }],
+    }, {
+      label: s.nav.about, href: '/about/',
+      groups: [{
+        title: s.nav.about,
+        links: [
+          { label: s.nav.aboutSources, href: '/about/' },
+          { label: s.nav.reportError, href: 'https://github.com/tmwf1475/nowgist/issues', external: true },
+          { label: s.nav.privacy, href: '/privacy/' },
+        ],
+      }],
     }];
   }
   const planLinks = planIds.flatMap((id) => (PLAN_LINKS[id] ? [PLAN_LINKS[id]] : []));

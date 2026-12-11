@@ -64,12 +64,19 @@ describe('TOOL_LINKS', () => {
 });
 
 describe('buildNav en', () => {
-  it('returns only the tools group with /en/tools/ links', () => {
+  it('returns the tools group with /en/tools/ links, then About', () => {
     const nav = buildNav([], 'en');
-    expect(nav.map((n) => n.label)).toEqual(['Tools & calculators']);
+    expect(nav.map((n) => n.label)).toEqual(['Tools & calculators', 'About']);
     const links = nav[0]!.groups.flatMap((g) => g.links);
     expect(links).toHaveLength(3);
     for (const l of links) expect(l.href).toMatch(/^\/en\/tools\//);
+  });
+  it('About links to /about/, /privacy/ and the external issue tracker', () => {
+    const about = buildNav([], 'en')[1]!;
+    const links = about.groups.flatMap((g) => g.links);
+    expect(links.map((l) => l.href)).toEqual(['/about/', 'https://github.com/tmwf1475/nowgist/issues', '/privacy/']);
+    expect(links.filter((l) => l.external).map((l) => l.href)).toEqual(['https://github.com/tmwf1475/nowgist/issues']);
+    for (const l of links) expect(l.label).not.toMatch(/\p{Script=Han}/u);
   });
   it('zh default is unchanged', () => {
     expect(buildNav(['birth'], 'zh')).toEqual(buildNav(['birth']));

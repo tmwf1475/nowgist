@@ -1,6 +1,7 @@
 import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs';
 import { join, relative } from 'node:path';
 import * as cheerio from 'cheerio';
+import { altPath } from './i18n';
 
 function listHtml(dir: string): string[] {
   const out: string[] = [];
@@ -126,21 +127,28 @@ export function englishPageProblems(distDir: string): string[] {
     const rel = relative(distDir, file);
     const $ = cheerio.load(readFileSync(file, 'utf8'));
     if ($('html').attr('lang') !== 'en') problems.push(`${rel}: <html lang> must be "en"`);
-    // Chinese explicitly marked lang="zh*" (the language switcher, official quotations) is intentional.
-    $('script, style, noscript, footer, [lang^="zh"]').remove();
+    // Chinese explicitly marked lang="zh*" (the language switcher, the footer's Chinese half, official quotations) is intentional.
+    $('script, style, noscript, [lang^="zh"]').remove();
     const text = $('body').text();
     const han = /\p{Script=Han}/u.exec(text);
     if (han) problems.push(`${rel}: visible text contains CJK character "${han[0]}" outside the footer`);
     const alt = alternates(file);
-    if (Object.keys(alt).length === 0) continue;
+    const self = '/' + rel.replace(/index\.html$/, '');
+    const path = (href: string) => new URL(href, 'https://x.invalid').pathname;
+    const expectedZh = altPath(self, 'zh');
+    if (Object.keys(alt).length === 0) {
+      if (expectedZh) problems.push(`${rel}: hreflang alternates missing (counterpart ${expectedZh} exists)`);
+      continue;
+    }
     for (const k of HREFLANG_PAIR) if (!alt[k]) problems.push(`${rel}: hreflang "${k}" missing`);
+    if (alt['en'] && path(alt['en']) !== self) problems.push(`${rel}: own hreflang "en" entry ${alt['en']} must equal the page's own URL`);
+    if (alt['zh-Hant-TW'] && expectedZh && path(alt['zh-Hant-TW']) !== expectedZh) problems.push(`${rel}: hreflang zh entry ${alt['zh-Hant-TW']} must be ${expectedZh}`);
     const zhHref = alt['zh-Hant-TW'];
     if (zhHref && alt['en']) {
       if (!existsSync(toFile(zhHref))) problems.push(`${rel}: hreflang zh page does not exist: ${zhHref}`);
       else {
         const back = alternates(toFile(zhHref));
-        const self = '/' + rel.replace(/index\.html$/, '');
-        if (new URL(back['en'] ?? 'https://x.invalid/', 'https://x.invalid').pathname !== self) problems.push(`${rel}: zh counterpart ${zhHref} does not point back to it`);
+        if (path(back['en'] ?? 'https://x.invalid/') !== self) problems.push(`${rel}: zh counterpart ${zhHref} does not point back to it`);
       }
     }
   }
