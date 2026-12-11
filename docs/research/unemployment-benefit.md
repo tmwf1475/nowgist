@@ -435,7 +435,7 @@ All items are derived from the quotes above. "In force" = 111-01-12 text from La
 
 ## Verification
 
-Method: script `/tmp/claude-1000/s/683543053449/scratchpad/scripts/verify_quotes.py` (outside the repo). For each `### ` section it reads the `- Source:` URL, maps it to the page downloaded on 2026-12-11 (converted to text with the same HTML-to-text script; the two JavaScript files are compared raw), joins the lines of each blockquote (stripping the leading `> `), removes all whitespace from both the quote and the page text, and asserts the quote is a substring. Result recorded below.
+Method: a local verification script (not committed). For each `### ` section it reads the `- Source:` URL, maps it to the page downloaded on 2026-12-11 (converted to text with the same HTML-to-text script; the two JavaScript files are compared raw), joins the lines of each blockquote (stripping the leading `> `), removes all whitespace from both the quote and the page text, and asserts the quote is a substring. Result recorded below.
 
 Result of the run on 2026-12-11: `TOTAL 77 PASS 77 FAIL 0` (77 blockquotes across 48 sections, sources: law.moj.gov.tw N0050021 current text, N0050021 歷史法規, N0050021 沿革, N0050022; mol.gov.tw 失業給付 page; bli.gov.tw pages 0015717, 0005071, 0005072, 0020041, 0100405, 0100631, 0102786, 0102795, 0102796; bli.gov.tw `lb07.js` and `cal.js`).
 

@@ -34,7 +34,9 @@ No fonts, scripts, analytics, images, or `fetch` to other origins. The headless 
 
 Never use `innerHTML`, `outerHTML` or `insertAdjacentHTML`. Build nodes with `document.createElement` / the `el()` helper and set `textContent`. SVG is built with `createElementNS` and `setAttribute`. Strings from the registry or i18n are inserted as text only.
 
-### Accessibility checklist
+### Accessibility checklist for new tools
+
+Older tools do not all meet every item; see the known exceptions after the list. New tools must meet all of them.
 
 - The form is `<form id="tool-form" novalidate>`; validation errors are written by the script, localized, in one `role="alert"` element with `tabindex="-1"` that receives focus.
 - Each invalid field gets `aria-invalid="true"` and is tied to the error with `aria-describedby`; both are cleared on the next run.
@@ -46,6 +48,14 @@ Never use `innerHTML`, `outerHTML` or `insertAdjacentHTML`. Build nodes with `do
 - Exactly one `h1` per page. Colour pairs are contrast-tested (`tests/contrast.test.ts`).
 - Revoke object URLs when replaced and on `pagehide`; clear the result on `pageshow` from the back/forward cache.
 - Stale output is cleared when its inputs change (for example the QR code is cleared when the text is edited).
+
+### Known exceptions (older tools)
+
+Checked by reading the components; fix these when touching the tool.
+
+- `novalidate` is missing on the form in `annual-leave`, `severance` and `overtime` (`AnnualLeaveTool.astro`, `SeveranceTool.astro`, `OvertimeTool.astro`), so the browser's own validation bubbles can appear instead of the localized errors.
+- Error focus and `aria-invalid` are missing in `annual-leave`, `severance` and `overtime` (no `aria-invalid`, the error element is not focused) and in `text-stats` (its error element is not focusable and no field is marked `aria-invalid`).
+- `loan` marks the offending input with `aria-invalid` but never moves focus: after an error or a result, focus stays on the input.
 
 ## Dependency policy
 
