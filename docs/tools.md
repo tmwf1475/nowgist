@@ -51,11 +51,26 @@ Older tools do not all meet every item; see the known exceptions after the list.
 
 ### Known exceptions (older tools)
 
-Checked by reading the components; fix these when touching the tool.
+Derived by grepping every component in `src/components/tools/`. "missing" means the grep found nothing; "n/a" means the tool has no free-text field whose Enter key could submit during IME composition (`text-stats` has a textarea where Enter is a newline). No tool disables its submit button while busy. Fix the missing items when touching a tool.
 
-- `novalidate` is missing on the form in `annual-leave`, `severance` and `overtime` (`AnnualLeaveTool.astro`, `SeveranceTool.astro`, `OvertimeTool.astro`), so the browser's own validation bubbles can appear instead of the localized errors.
-- Error focus and `aria-invalid` are missing in `annual-leave`, `severance` and `overtime` (no `aria-invalid`, the error element is not focused) and in `text-stats` (its error element is not focusable and no field is marked `aria-invalid`).
-- `loan` marks the offending input with `aria-invalid` but never moves focus: after an error or a result, focus stays on the input.
+| Tool | `novalidate` | `aria-invalid` | `aria-describedby` | error element `tabindex="-1"` | focus moved to error | IME guard |
+| --- | --- | --- | --- | --- | --- | --- |
+| `annual-leave` | **missing** | **missing** | **missing** | **missing** | **missing** | n/a |
+| `severance` | **missing** | **missing** | **missing** | **missing** | **missing** | n/a |
+| `overtime` | **missing** | **missing** | **missing** | **missing** | **missing** | n/a |
+| `unemployment-benefit` | yes | yes | yes | yes | yes | n/a |
+| `maternity-benefits` | yes | yes | yes | **missing** (both error elements) | **missing** | yes |
+| `calculator` | yes | yes | yes | **missing** | **missing** | yes |
+| `loan` | yes | yes | yes | **missing** | **missing** | n/a |
+| `date-calc` | yes | yes | yes | **missing** | **missing** | n/a |
+| `roc-year` | yes | yes | yes | **missing** | **missing** | n/a |
+| `area` | yes | yes | yes | **missing** | **missing** | yes |
+| `text-stats` | yes | **missing** | yes | **missing** | **missing** | n/a |
+| `image-convert` | yes | yes | yes | yes | yes | yes |
+| `qr-code` | yes | yes | yes | yes | yes | yes |
+| `world-clock` | yes | yes | yes | **missing** | **missing** | yes |
+
+Notes: in `calculator` the only `.focus()` call restores the input field and is not an error focus. `loan` and `text-stats` show errors in `#tool-error` without moving focus. `maternity-benefits` has two error elements (`#maternity-error`, `#parental-error`).
 
 ## Dependency policy
 
