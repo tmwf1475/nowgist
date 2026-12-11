@@ -153,8 +153,8 @@ export const AGE_SENTENCE_SUPPRESSED = new Set([
 
 type SentenceInput = Pick<Subsidy, 'eligibility'> & Partial<Pick<Subsidy, 'id' | 'evidence'>>;
 
-/** Age quotes that define age by birth date, year end, or alternatives cannot be restated as a plain range. */
-const AGE_QUOTE_UNSAFE = /或|出生|12\s*月\s*31\s*日|十二月三十一日/;
+/** Age quotes that define age by birth date, year end, or alternatives (或, 之一) cannot be restated as a plain range. */
+const AGE_QUOTE_UNSAFE = /或|之一|出生|12\s*月\s*31\s*日|十二月三十一日/;
 
 export const AGE_QUOTE_PREFIX = '年齡條件（官方原文）：';
 

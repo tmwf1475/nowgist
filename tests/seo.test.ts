@@ -191,7 +191,7 @@ describe('eligibilitySentences', () => {
   });
 
   it('suppresses the age sentence when an age quote uses 或, 出生 or a year-end date', () => {
-    for (const quote of ['年滿六十五歲或原住民年滿五十五歲', '凡於93年1月1日至102年12月31日出生', '計算至當年 12 月 31 日', '至當年十二月三十一日止']) {
+    for (const quote of ['年滿六十五歲或原住民年滿五十五歲', '凡於93年1月1日至102年12月31日出生', '計算至當年 12 月 31 日', '至當年十二月三十一日止', '中華民國國民在國內設有戶籍，且符合下列規定之一：（一）已成年']) {
       const s = sub({ minAge: 65, manualChecks: ['看公告'] }, [{ field: 'minAge', quote }]);
       expect(ageSentenceSuppressed(s), quote).toBe(true);
       expect(eligibilitySentences(s), quote).toEqual([`年齡條件（官方原文）：「${quote}」`, '須自行確認：看公告']);
@@ -235,7 +235,7 @@ describe('eligibilitySentences', () => {
       expect(s, id).toBeDefined();
       expect(eligibilitySentences(s!).some((x) => AGE_SENTENCE.test(x)), id).toBe(false);
     }
-    for (const id of ['culture-coin-2026', 'kaohsiung-chongyang-respect-elder-gift', 'public-pneumococcal-vaccine-adult']) {
+    for (const id of ['culture-coin-2026', 'kaohsiung-chongyang-respect-elder-gift', 'public-pneumococcal-vaccine-adult', 'self-purchase-housing-loan-interest-subsidy']) {
       expect(ageSentenceSuppressed(byId.get(id)!), id).toBe(true);
     }
   });
