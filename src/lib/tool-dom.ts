@@ -1,4 +1,4 @@
-import { formatMoney, type Locale } from './i18n';
+import { formatMoney, type Locale } from './i18n/format';
 
 export function el(tag: string, text?: string, cls?: string): HTMLElement {
   const n = document.createElement(tag);

@@ -42,7 +42,7 @@ const city = (z: string) => s.cities[z] ?? z;
 </style>
 <script>
   import { diffHours, formatIn, timeIn } from '../../lib/worldclock';
-  import { fmt } from '../../lib/i18n';
+  import { fmt } from '../../lib/i18n/format';
 
   const form = document.getElementById('tool-form') as HTMLFormElement | null;
   const out = document.getElementById('tool-out');

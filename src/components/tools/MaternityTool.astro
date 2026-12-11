@@ -158,7 +158,7 @@ const hasBirthPlan = !isEn && loadPlans().some((p) => p.id === 'birth');
 <script type="application/json" data-i18n set:html={jsonForScript(i18n)} />
 <script>
   import { INFO, RULES, SOURCE_URLS as U, maternityBenefit, parentalLeaveAllowance, type Rule } from '../../lib/maternity';
-  import { fmt, plural } from '../../lib/i18n';
+  import { fmt, plural } from '../../lib/i18n/format';
   import { el, fmtMoney, pageLocale, showResult, textField } from '../../lib/tool-dom';
 
   type Calc = 'maternity' | 'parental';
