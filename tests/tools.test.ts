@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { TOOLS, toolHref, toolsFor } from '../src/lib/tools';
+import { FEATURED_LIMIT, FEATURED_TOOL_IDS, TOOLS, featuredTools, iconFor, toolHref, toolsFor } from '../src/lib/tools';
 import { buildNav } from '../src/lib/nav';
 import { LOCALES, altPath, t } from '../src/lib/i18n';
 import { ZONES } from '../src/lib/worldclock';
@@ -62,5 +62,24 @@ describe('converter, file and travel tools', () => {
       const tools = buildNav([], l).find((n) => n.href === (l === 'en' ? '/en/tools/' : '/zh-tw/tools/'))!;
       for (const g of tools.groups) { expect(g.title).toBeTruthy(); expect(g.links.length).toBeGreaterThan(0); }
     }
+  });
+});
+
+describe('homepage featured tools', () => {
+  it('lists only registered, unique ids within the limit', () => {
+    const ids = new Set(TOOLS.map((x) => x.id));
+    for (const id of FEATURED_TOOL_IDS) expect(ids.has(id)).toBe(true);
+    expect(new Set(FEATURED_TOOL_IDS).size).toBe(FEATURED_TOOL_IDS.length);
+    expect(FEATURED_TOOL_IDS.length).toBeLessThanOrEqual(FEATURED_LIMIT);
+  });
+  it('keeps priority order and respects the locale', () => {
+    for (const l of LOCALES) {
+      const got = featuredTools(l).map((x) => x.id);
+      expect(got.length).toBeGreaterThan(0);
+      expect(got).toEqual(FEATURED_TOOL_IDS.filter((id) => toolsFor(l).some((x) => x.id === id)));
+    }
+  });
+  it('has an icon for every tool', () => {
+    for (const tool of TOOLS) expect(iconFor(tool.id)).toBeTruthy();
   });
 });

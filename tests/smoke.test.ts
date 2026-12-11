@@ -2,7 +2,7 @@ import { mkdirSync, mkdtempSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { dirname, join } from 'node:path';
 import { describe, expect, it } from 'vitest';
-import { sitemapLocs, sitemapProblems, englishPageProblems, checkFormIsInert, planFormsAreInert, findBrokenLinks, missingExtraPages, missingNoindex, missingPages, splitByEmpty, unexpectedNoindex } from '../src/lib/smoke';
+import { sitemapLocs, sitemapProblems, englishPageProblems, checkFormIsInert, planFormsAreInert, findBrokenLinks, homeToolCardProblems, toolsIndexProblems, missingExtraPages, missingNoindex, missingPages, splitByEmpty, unexpectedNoindex } from '../src/lib/smoke';
 
 function site(files: Record<string, string>) {
   const dir = mkdtempSync(join(tmpdir(), 'nowgist-dist-'));
@@ -242,5 +242,30 @@ describe('sitemap and robots checks', () => {
     expect(p).toContain('404.html must carry');
     expect(p).toContain('robots.txt must contain');
     expect(sitemapProblems(site({}), [], 'https://e.test').join('\n')).toContain('404.html missing');
+  });
+});
+
+describe('toolsIndexProblems', () => {
+  const page = (body: string) => site({ 'x/index.html': `<main>${body}</main>` });
+  it('passes when every tool is linked and no group is empty', () => {
+    const dir = page('<section><h2>G</h2><ul><li><a href="/a/">a</a></li><li><a href="/b/">b</a></li></ul></section>');
+    expect(toolsIndexProblems(dir, 'x/index.html', ['/a/', '/b/'])).toEqual([]);
+  });
+  it('reports a missing link and an empty group heading', () => {
+    const dir = page('<section><h2>G</h2><ul><li><a href="/a/">a</a></li></ul></section><section><h2>Empty</h2></section>');
+    const p = toolsIndexProblems(dir, 'x/index.html', ['/a/', '/b/']);
+    expect(p.some((x) => x.includes('no link to /b/'))).toBe(true);
+    expect(p.some((x) => x.includes('empty group heading "Empty"'))).toBe(true);
+  });
+});
+
+describe('homeToolCardProblems', () => {
+  const home = (n: number, more: boolean) => site({ 'h/index.html': `<section id="toolbox"><ul>${'<li class="card">c</li>'.repeat(n)}</ul>${more ? '<p class="section-more"><a href="/t/">all</a></p>' : ''}</section>` });
+  it('accepts up to the limit with the all-tools link', () => {
+    expect(homeToolCardProblems(home(8, true), 'h/index.html', '/t/', 8)).toEqual([]);
+  });
+  it('rejects too many cards or a missing link', () => {
+    expect(homeToolCardProblems(home(9, true), 'h/index.html', '/t/', 8)).toHaveLength(1);
+    expect(homeToolCardProblems(home(3, false), 'h/index.html', '/t/', 8)).toHaveLength(1);
   });
 });

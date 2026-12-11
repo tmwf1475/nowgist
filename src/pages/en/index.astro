@@ -3,10 +3,9 @@ import Base from '../../layouts/Base.astro';
 import Icon, { type IconName } from '../../components/home/Icon.astro';
 import '../../components/home/home.css';
 import { t } from '../../lib/i18n';
-import { toolHref, toolsFor } from '../../lib/tools';
+import ToolCards from '../../components/home/ToolCards.astro';
 const s = t('en');
 const h = s.home;
-const calcs = toolsFor('en').map((x) => ({ label: s.tools.items[x.id]!.name, desc: s.tools.items[x.id]!.desc, href: toolHref(x.id, 'en') }));
 const how: { icon: IconName; text: string }[] = [
   { icon: 'sparkle', text: h.how1 },
   { icon: 'check', text: h.how2 },
@@ -21,23 +20,7 @@ const how: { icon: IconName; text: string }[] = [
     <p class="subtitle">{h.lead2}</p>
   </section>
 
-  <section class="band" id="calculators" aria-labelledby="calc-title">
-    <h2 id="calc-title">{h.calcHeading}</h2>
-    <ul class="card-grid">
-      {calcs.map((c) => (
-        <li class="card">
-          <span class="icon-wrap"><Icon name="calculator" /></span>
-          <a class="card-link" href={c.href}><span class="label">{c.label}</span><span class="go" aria-hidden="true">→</span></a>
-          <p>{c.desc}</p>
-        </li>
-      ))}
-      <li class="card">
-        <span class="icon-wrap"><Icon name="compare" /></span>
-        <a class="card-link" href="/en/tools/"><span class="label">{s.tools.title}</span><span class="go" aria-hidden="true">→</span></a>
-        <p>{h.toolsAll}</p>
-      </li>
-    </ul>
-  </section>
+  <ToolCards locale="en" />
 
   <section class="band" id="zh-content" aria-labelledby="zh-title">
     <h2 id="zh-title">{h.zhBandHeading}</h2>

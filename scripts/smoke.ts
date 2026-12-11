@@ -1,11 +1,12 @@
+import { existsSync, readFileSync } from 'node:fs';
 import { CATEGORY_LABELS } from '../src/lib/labels';
 import { loadSubsidies } from '../src/lib/load';
 import { COUNTY_SLUGS } from '../src/lib/nav';
-import { TOOLS } from '../src/lib/tools';
+import { FEATURED_LIMIT, TOOLS, toolHref, toolsFor } from '../src/lib/tools';
 import { COUNTIES } from '../src/lib/schema';
 import { byCategory, byCounty } from '../src/lib/browse';
 import { loadPlans } from '../src/lib/plans';
-import { sitemapProblems, englishPageProblems, checkFormIsInert, planFormsAreInert, findBrokenLinks, missingExtraPages, missingNoindex, missingPages, splitByEmpty, unexpectedNoindex } from '../src/lib/smoke';
+import { sitemapProblems, englishPageProblems, sitemapLocs, checkFormIsInert, planFormsAreInert, findBrokenLinks, homeToolCardProblems, toolsIndexProblems, missingExtraPages, missingNoindex, missingPages, splitByEmpty, unexpectedNoindex } from '../src/lib/smoke';
 
 import astroConfig from '../astro.config.mjs';
 const astroSite = astroConfig.site as string;
@@ -52,8 +53,20 @@ for (const p of planInert) console.error(`✗ ${p}`);
 for (const p of noindexBad) console.error(`✗ ${p}`);
 const siteProblems = sitemapProblems(distDir, ids, process.env.SITE_URL ?? astroSite);
 for (const p of siteProblems) console.error(`✗ ${p}`);
+const siteXml = existsSync(`${distDir}/sitemap.xml`) ? sitemapLocs(readFileSync(`${distDir}/sitemap.xml`, 'utf8')) : [];
+const siteBase = process.env.SITE_URL ?? astroSite;
+const sitemapToolBad = (['zh', 'en'] as const).flatMap((l) => toolsFor(l).map((x) => new URL(toolHref(x.id, l), siteBase).href))
+  .filter((u) => !siteXml.includes(u)).map((u) => `sitemap.xml must list tool page ${u}`);
+const toolPageBad = [
+  ...sitemapToolBad,
+  ...toolsIndexProblems(distDir, 'zh-tw/tools/index.html', [...toolsFor('zh').map((x) => toolHref(x.id, 'zh')), '/zh-tw/tools/birth-compare/']),
+  ...toolsIndexProblems(distDir, 'en/tools/index.html', toolsFor('en').map((x) => toolHref(x.id, 'en'))),
+  ...homeToolCardProblems(distDir, 'zh-tw/index.html', '/zh-tw/tools/', FEATURED_LIMIT),
+  ...homeToolCardProblems(distDir, 'en/index.html', '/en/tools/', FEATURED_LIMIT),
+];
+for (const p of toolPageBad) console.error(`✗ ${p}`);
 const enBad = englishPageProblems(distDir);
 for (const p of enBad) console.error(`✗ ${p}`);
 
-if (missing.length > 0 || missingExtra.length > 0 || broken.length > 0 || inert.length > 0 || planInert.length > 0 || noindexBad.length > 0 || siteProblems.length > 0 || enBad.length > 0) process.exit(1);
+if (missing.length > 0 || missingExtra.length > 0 || broken.length > 0 || inert.length > 0 || planInert.length > 0 || noindexBad.length > 0 || siteProblems.length > 0 || toolPageBad.length > 0 || enBad.length > 0) process.exit(1);
 console.log(`✓ ${distDir}: ${ids.length} subsidy pages, all required pages present, no broken internal links`);

@@ -187,3 +187,32 @@ export function sitemapProblems(distDir: string, subsidyIds: string[], site: str
   }
   return problems;
 }
+
+/** The tools index lists a link to every given tool page and renders no empty group heading. */
+export function toolsIndexProblems(distDir: string, indexRel: string, toolHrefs: string[]): string[] {
+  const file = join(distDir, indexRel);
+  if (!existsSync(file)) return [`${indexRel}: missing`];
+  const $ = cheerio.load(readFileSync(file, 'utf8'));
+  const problems: string[] = [];
+  const hrefs = new Set($('main a[href]').map((_i, a) => $(a).attr('href')).get());
+  for (const h of toolHrefs) if (!hrefs.has(h)) problems.push(`${indexRel}: no link to ${h}`);
+  $('main h2').each((_i, h) => {
+    const section = $(h).closest('section');
+    if (section.find('li a[href]').length === 0) problems.push(`${indexRel}: empty group heading "${$(h).text().trim()}"`);
+  });
+  return problems;
+}
+
+/** The home page tool band has between 1 and `max` tool cards and a link to the tools index. */
+export function homeToolCardProblems(distDir: string, homeRel: string, indexHref: string, max: number): string[] {
+  const file = join(distDir, homeRel);
+  if (!existsSync(file)) return [`${homeRel}: missing`];
+  const $ = cheerio.load(readFileSync(file, 'utf8'));
+  const problems: string[] = [];
+  const band = $('section#toolbox');
+  const cards = band.find('li.card').length;
+  if (band.length !== 1) return [`${homeRel}: expected one section#toolbox, found ${band.length}`];
+  if (cards < 1 || cards > max) problems.push(`${homeRel}: ${cards} tool cards (expected 1 to ${max})`);
+  if (band.find(`.section-more a[href="${indexHref}"]`).length === 0) problems.push(`${homeRel}: missing "all tools" link to ${indexHref}`);
+  return problems;
+}

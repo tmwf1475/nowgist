@@ -33,8 +33,10 @@ export const en: Strings = {
   },
   tools: {
     title: 'Tools & calculators',
-    description: 'Labor rights calculators (annual leave, severance pay, overtime pay, unemployment benefit, maternity and parental-leave benefits) plus everyday tools: a calculator, loan payment estimate, date calculator and ROC year converter. What you enter is processed only in your browser and is not uploaded.',
+    description: 'Labor rights calculators (annual leave, severance pay, overtime pay, unemployment benefit, maternity and parental-leave benefits) plus everyday tools: a calculator, loan payment estimate, date calculator, ROC year and ping converters, text statistics, image format converter, QR code generator and world clock. What you enter is processed only in your browser and is not uploaded.',
     heading: 'Tools & calculators',
+    homeLead: 'Everything runs in your browser; what you enter is not uploaded or stored.',
+    seeAll: 'See all tools',
     intro: 'All calculations run in your browser; what you enter is not uploaded or stored. Results are for reference only; the announcements of the competent authority prevail.',
     planGroup: 'Situation planners',
     zhOnlyNote: 'Planners and subsidy search are available in Traditional Chinese only.',
