@@ -362,7 +362,7 @@
     {
       "id": "parental-leave-allowance-step",
       "title": "育兒（育嬰）留職停薪津貼",
-      "summary": "就業保險被保險人須先向投保單位辦妥留職停薪手續，再向勞保局申請津貼，請求權時效為 2 年。就業保險法已於 115 年 11 月 13 日三讀修正，給付月數與適用條件的施行日期請以勞動部公告為準。",
+      "summary": "就業保險被保險人須先向投保單位辦妥留職停薪手續，再向勞保局申請津貼，請求權時效為 2 年。就業保險法修正條文已於 115 年 12 月 2 日修正公布，但尚未生效：全國法規資料庫標示最後生效日期「未定」，施行日期由行政院定之。勞動部 115.11.18 Q&A 說明修正案於 115 年 11 月 13 日三讀通過、預計 116 年 1 月 1 日上路；給付月數與適用條件的實際施行日以行政院指定為準。",
       "phase": "first-year",
       "subsidyId": "parental-leave-allowance",
       "appliesTo": {
@@ -373,7 +373,11 @@
       "timing": {
         "kind": "none"
       },
-      "lastVerified": "2026-12-10"
+      "lastVerified": "2026-12-11",
+      "evidence": {
+        "quote": "本法規部分或全部條文尚未生效，最後生效日期：未定",
+        "sourceUrl": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0050021"
+      }
     },
     {
       "id": "childcare-allowance",

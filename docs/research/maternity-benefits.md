@@ -685,6 +685,7 @@ No fetched 勞保局 page (0004836, 0004844, 0004845, 0004846, 0020019, 0100393,
 12. **勞保 vs 農保 double claim.** 勞工保險條例第32條第3項 says the 擇一 rule does not apply to 農民健康保險 (「但農民健康保險者，不在此限」), while 農民健康保險條例第25條第2項 says the farmer insured person must choose one when also eligible for another social-insurance 生育給付. The fetched pages do not reconcile these; the calculator should not combine them.
 13. **No official numeric worked example for 勞保生育給付** was found; test cases for (A) can only be derived from the formula (salary × 2), which is a derivation, not an official example.
 14. **birth.json `parental-leave-allowance-step` summary** says 「就業保險法已於 115 年 11 月 13 日三讀修正」; the 115-11-13 date appears in the fetched law only inside amended 第19-3條第2項; the 修正公布 date is 115-12-02. The 三讀 date itself is not on any fetched page.
+    - Resolved 2026-12-11: the 勞動部 PDF 「就業保險法修法 Q&A」 (dated 115.11.18; https://www.mol.gov.tw/media/pvoj102c/%E5%B0%B1%E6%A5%AD%E4%BF%9D%E9%9A%AA%E6%B3%95%E9%83%A8%E5%88%86%E6%A2%9D%E6%96%87%E4%BF%AE%E6%AD%A3%E6%96%B0%E5%88%B6q-a.pdf?mediaDL=true) states 「在 115 年 11 月 13 日經立法院三讀通過」 and 「預計於 116 年 1 月 1 日上路」. The law page (fetched the same day) still shows 「最後生效日期：未定」, so the summary now gives the 修正公布 date, the 未生效 status and the Q&A's 預計 date as 勞動部's expectation only.
 15. **Age-3 cutoff and pro-rating together.** 0015727 says the payment ends the day before the child turns 3; how the last part-period is pro-rated in that case is not shown by a worked example (assume the 30-day rule of 施行細則第19-2條第2項, but unconfirmed).
 
 ## Verification
