@@ -15,6 +15,8 @@ export const TOOLS: ToolDef[] = [
   { id: 'maternity-benefits', group: 'labor', locales: ['zh', 'en'] },
   { id: 'calculator', group: 'life', locales: ['zh', 'en'] },
   { id: 'loan', group: 'life', locales: ['zh', 'en'] },
+  { id: 'date-calc', group: 'life', locales: ['zh', 'en'] },
+  { id: 'roc-year', group: 'life', locales: ['zh', 'en'] },
 ];
 
 export function toolHref(id: string, locale: Locale): string {

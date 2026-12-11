@@ -1,0 +1,98 @@
+---
+import { jsonForScript, t, type Locale } from '../../lib/i18n';
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const s = t(locale).dateCalc;
+const i18n = {
+  errDate: s.errDate, errDays: s.errDays, errRange: s.errRange,
+  resultDays: s.resultDays, resultWeeks: s.resultWeeks, resultReversed: s.resultReversed,
+  resultFrom: s.resultFrom, resultTo: s.resultTo, resultDate: s.resultDate,
+  ...t(locale).units,
+};
+---
+<h1>{s.heading}</h1>
+<p>{s.intro}<strong>{s.privacy}</strong></p>
+<noscript><p class="notice">{s.noscript}</p></noscript>
+<form id="tool-form" autocomplete="off">
+  <fieldset>
+    <legend>{s.modeLegend}</legend>
+    <p><label><input type="radio" name="mode" value="between" checked /> {s.modeBetween}</label></p>
+    <p><label><input type="radio" name="mode" value="add" /> {s.modeAdd}</label></p>
+  </fieldset>
+  <div data-mode="between">
+    <p><label>{s.from} <input name="from" type="date" /></label></p>
+    <p><label>{s.to} <input name="to" type="date" /></label></p>
+  </div>
+  <div data-mode="add">
+    <p><label>{s.base} <input name="base" type="date" /></label></p>
+    <p><label>{s.daysLabel} <input name="count" type="number" step="1" inputmode="numeric" /></label></p>
+  </div>
+  <p><button type="submit" disabled>{s.submit}</button></p>
+</form>
+<p id="tool-error" class="notice" role="alert" hidden></p>
+<div id="tool-out" aria-live="polite"></div>
+<div class="notice"><p>{s.note}</p></div>
+<script type="application/json" data-i18n set:html={jsonForScript(i18n)} />
+<script>
+  import { addDaysSafe, daysBetweenSafe, weekdayEn, weekdayZh } from '../../lib/datecalc';
+  import { fmt, plural } from '../../lib/i18n';
+  import { el, pageLocale, showResult, textField } from '../../lib/tool-dom';
+
+  const form = document.getElementById('tool-form') as HTMLFormElement | null;
+  const out = document.getElementById('tool-out');
+  const err = document.getElementById('tool-error');
+  const raw = document.querySelector('script[data-i18n]')?.textContent;
+  if (form && out && err && raw) {
+    const m = JSON.parse(raw) as Record<string, string>;
+    const locale = pageLocale();
+    const weekday = (d: string) => (locale === 'en' ? weekdayEn(d) : weekdayZh(d)) ?? '';
+    const submit = form.querySelector('button[type="submit"]') as HTMLButtonElement | null;
+    const q = (n: string) => form.querySelector(`input[name="${n}"]`) as HTMLInputElement;
+    const all = ['from', 'to', 'base', 'count'].map(q);
+    const mode = () => (form.querySelector('input[name="mode"]:checked') as HTMLInputElement | null)?.value === 'add' ? 'add' : 'between';
+    const sync = () => {
+      const cur = mode();
+      form.querySelectorAll<HTMLElement>('[data-mode]').forEach((d) => { d.hidden = d.dataset.mode !== cur; });
+    };
+    const clearErr = () => { err.hidden = true; all.forEach((i) => i.removeAttribute('aria-invalid')); };
+    const fail = (msg: string, bad: HTMLInputElement[]) => {
+      err.textContent = msg; err.hidden = false; out.replaceChildren();
+      bad.forEach((i) => i.setAttribute('aria-invalid', 'true'));
+    };
+    const dayUnit = (n: number) => plural(n, m.day!, m.days!);
+    form.addEventListener('input', () => { out.replaceChildren(); clearErr(); sync(); });
+    form.addEventListener('submit', (ev) => {
+      ev.preventDefault();
+      clearErr();
+      if (mode() === 'between') {
+        const from = textField(form, 'from');
+        const to = textField(form, 'to');
+        const r = daysBetweenSafe(from, to);
+        if (!r.ok) return fail(m.errDate!, [q('from'), q('to')].filter((i) => !i.value || daysBetweenSafe(i.value, i.value).ok === false));
+        const n = Math.abs(r.value);
+        const nodes = [
+          el('h2', fmt(m.resultDays!, { days: n, dayUnit: dayUnit(n) })),
+          el('p', fmt(m.resultWeeks!, { weeks: Math.floor(n / 7), weekUnit: plural(Math.floor(n / 7), m.week!, m.weeks!), rest: n % 7, dayUnit: dayUnit(n % 7) })),
+          el('p', fmt(m.resultFrom!, { date: from, weekday: weekday(from) })),
+          el('p', fmt(m.resultTo!, { date: to, weekday: weekday(to) })),
+        ];
+        if (r.value < 0) nodes.push(el('p', m.resultReversed!, 'notice'));
+        showResult(out, nodes);
+      } else {
+        const base = textField(form, 'base');
+        const countText = textField(form, 'count').trim();
+        const count = countText === '' ? NaN : Number(countText);
+        if (!Number.isInteger(count)) return fail(m.errDays!, [q('count')]);
+        const r = addDaysSafe(base, count);
+        if (!r.ok) {
+          if (r.error === 'invalid date') return fail(m.errDate!, [q('base')]);
+          if (r.error === 'out of range') return fail(m.errRange!, [q('base'), q('count')]);
+          return fail(m.errDays!, [q('count')]);
+        }
+        showResult(out, [el('h2', fmt(m.resultDate!, { date: r.value, weekday: weekday(r.value) }))]);
+      }
+    });
+    sync();
+    if (submit) submit.disabled = false;
+  }
+</script>
