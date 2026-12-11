@@ -1,6 +1,6 @@
 ---
 import { jsonForScript, t, type Locale } from '../../lib/i18n';
-import { PING_SOURCE, pingToSqm } from '../../lib/area';
+import { PING_SOURCE, REGISTRATION_SOURCE, pingToSqm } from '../../lib/area';
 interface Props { locale: Locale }
 const { locale } = Astro.props;
 const s = t(locale).area;
@@ -12,8 +12,6 @@ const numLocale = locale === 'en' ? 'en-US' : 'zh-TW';
 const nf = new Intl.NumberFormat(numLocale, { maximumFractionDigits: 4 });
 const refPings = [10, 20, 30, 50, 100];
 const rows = refPings.map((p) => ({ ping: p, sqm: nf.format(pingToSqm(p) ?? 0) }));
-// Which source page each quote comes from (docs/research/ping.md): quotes 0-1 Sanchong, quote 2 e-land calculator.
-const quoteSource = [0, 0, 1];
 ---
 <h1>{s.heading}</h1>
 <p>{s.intro}{locale === 'en' && <> (<span lang="zh-Hant-TW">{s.termZh}</span> = ping.)</>} <strong>{s.privacy}</strong></p>
@@ -39,13 +37,16 @@ const quoteSource = [0, 0, 1];
   <p>{s.sourceOfficial}</p>
   <h3>{s.quotesHeading}</h3>
   <ul>
-    {PING_SOURCE.quotes.map((q, i) => (
+    {PING_SOURCE.entries.map((e) => (
       <li>
-        <blockquote lang="zh-Hant-TW"><p>{q}</p></blockquote>
-        <a href={PING_SOURCE.urls[quoteSource[i]!]} rel="noopener noreferrer" target="_blank">{s.sourceNames[quoteSource[i]!]}</a>{s.quotesLinkNote}
+        <blockquote lang="zh-Hant-TW"><p>{e.quote}</p></blockquote>
+        <a href={PING_SOURCE.urls[e.source]} rel="noopener noreferrer" target="_blank">{s.sourceNames[e.source]}</a>{s.quotesLinkNote}
       </li>
     ))}
   </ul>
+  <h3>{s.registrationHeading}</h3>
+  <blockquote lang="zh-Hant-TW"><p>{REGISTRATION_SOURCE.quote}</p></blockquote>
+  <p><a href={REGISTRATION_SOURCE.url} rel="noopener noreferrer" target="_blank">{s.registrationLink}</a>{s.quotesLinkNote}</p>
   <p>{s.sourceAlso} <a href={PING_SOURCE.urls[2]} rel="noopener noreferrer" target="_blank">{s.sourceNames[2]}</a>{s.quotesLinkNote}</p>
 </section>
 <script type="application/json" data-i18n set:html={jsonForScript(i18n)} />

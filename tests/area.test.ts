@@ -1,6 +1,6 @@
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
-import { PING_SOURCE, pingToSqm, sqmToPing } from '../src/lib/area';
+import { PING_SOURCE, REGISTRATION_SOURCE, pingToSqm, sqmToPing } from '../src/lib/area';
 
 const research = readFileSync(new URL('../docs/research/ping.md', import.meta.url), 'utf8');
 const squash = (s: string) => s.replace(/\s+/g, '');
@@ -16,6 +16,16 @@ describe('PING_SOURCE matches the verified research file', () => {
   });
   it('every recorded URL is a Source of the research file', () => {
     for (const u of PING_SOURCE.urls) expect(research.includes(`- Source: ${u}`), u).toBe(true);
+  });
+  it('each quote appears under its own Source block in the research file', () => {
+    const sections = research.split(/^### /m).slice(1);
+    const under = (url: string, quote: string) =>
+      sections.some((sec) => sec.includes(`- Source: ${url}`) && squash(sec).includes(squash(quote)));
+    expect(PING_SOURCE.entries.map((e) => e.quote)).toEqual([...PING_SOURCE.quotes]);
+    for (const e of PING_SOURCE.entries) expect(under(PING_SOURCE.urls[e.source], e.quote), e.quote).toBe(true);
+    expect(under(REGISTRATION_SOURCE.url, REGISTRATION_SOURCE.quote)).toBe(true);
+    // a quote must not be credited to a different page
+    expect(under(PING_SOURCE.urls[2], PING_SOURCE.entries[0].quote)).toBe(false);
   });
   it('the factor used is the one stated in the quotes (1平方公尺=0.3025坪)', () => {
     expect(PING_SOURCE.pingPerSqm).toBe(0.3025);

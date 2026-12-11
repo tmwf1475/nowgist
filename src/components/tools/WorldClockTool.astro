@@ -59,8 +59,8 @@ const city = (z: string) => s.cities[z] ?? z;
     let fixed: Date | null = null;
 
     const clearErr = () => { err.hidden = true; whenIn.removeAttribute('aria-invalid'); };
-    const fail = (msg: string) => { err.textContent = msg; err.hidden = false; whenIn.setAttribute('aria-invalid', 'true'); };
-    const fmtDiff = (n: number) => fmt(m.hours!, { n: (n > 0 ? '+' : '') + String(n) });
+    const fail = (msg: string) => { fixed = null; out.textContent = ''; tick(); err.textContent = msg; err.hidden = false; whenIn.setAttribute('aria-invalid', 'true'); };
+    const fmtDiff = (n: number) => fmt(m.hours!, { n: (n > 0 ? '+' : '') + String(Math.round(n * 100) / 100) });
 
     /** The instant (earliest) at which the wall clock in `zone` reads the given parts, or null if it never does. */
     const instantFor = (zone: string, y: number, mo: number, d: number, h: number, mi: number): Date | null => {
@@ -130,8 +130,14 @@ const city = (z: string) => s.cities[z] ?? z;
     whenIn.addEventListener('input', clearErr);
     nowBtn?.addEventListener('click', () => { whenIn.value = ''; apply(); });
     apply();
-    const timer = window.setInterval(() => { if (!fixed) tick(); }, 1000);
-    window.addEventListener('pagehide', () => window.clearInterval(timer));
+    let timer: number | undefined;
+    const stop = () => { if (timer !== undefined) { window.clearInterval(timer); timer = undefined; } };
+    const start = () => { stop(); if (!document.hidden) timer = window.setInterval(() => { if (!fixed) tick(); }, 1000); };
+    const resume = () => { start(); tick(); };
+    window.addEventListener('pagehide', stop);
+    window.addEventListener('pageshow', resume);
+    document.addEventListener('visibilitychange', () => { if (document.hidden) stop(); else resume(); });
+    start();
     if (submit) submit.disabled = false;
     if (nowBtn) nowBtn.disabled = false;
   }
