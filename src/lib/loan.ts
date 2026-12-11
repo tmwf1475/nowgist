@@ -15,8 +15,9 @@ export function amortize({ principal, annualRatePct, years }: LoanInput): LoanRe
   if (!Number.isInteger(n)) return { error: 'term must be a whole number of months' };
   if (n > MAX_MONTHS) return { error: 'term too long' };
 
+  // expm1/log1p keep precision at tiny rates, where 1 - (1+r)^-n cancels.
   const r = annualRatePct / 100 / 12;
-  const monthly = r === 0 ? principal / n : (principal * r) / (1 - Math.pow(1 + r, -n));
+  const monthly = r === 0 ? principal / n : (principal * r) / -Math.expm1(-n * Math.log1p(r));
   if (!Number.isFinite(monthly)) return { error: 'not finite' };
 
   const schedule: LoanRow[] = [];

@@ -26,6 +26,17 @@ describe('calc evaluate', () => {
     expect(val('8÷2')).toBe(4);
     expect(val('1，000+1')).toBe(1001);
   });
+  it('accepts fullwidth input via NFKC', () => {
+    expect(val('２＋３')).toBe(5);
+    expect(val('（１＋２）×３')).toBe(9);
+  });
+  it('commas only as thousands separators', () => {
+    expect(val('1,000+1')).toBe(1001);
+    expect(val('1,234,567')).toBe(1234567);
+    for (const s of ['1,2', '2, 3', '1,0000', '1234,567', ',5', '5,']) {
+      expect(evaluate(s).ok, s).toBe(false);
+    }
+  });
   it('errors', () => {
     for (const s of ['1/0', '(1+', 'abc', '', '   ', '1+', '2 3', '1)', '.', '0/0']) {
       expect(evaluate(s).ok, s).toBe(false);

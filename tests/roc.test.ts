@@ -22,5 +22,7 @@ describe('roc', () => {
   });
   it('ceToRoc returns null before 1912', () => {
     expect(ceToRoc(1911)).toBeNull();
+    expect(ceToRoc(1912.5)).toBeNull();
+    expect(ceToRoc(NaN)).toBeNull();
   });
 });

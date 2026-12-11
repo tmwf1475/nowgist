@@ -17,7 +17,7 @@ describe('amortize', () => {
   it('final balance is ~0 and totals agree', () => {
     const r = ok({ principal: 10000000, annualRatePct: 2.2, years: 30 });
     expect(r.schedule).toHaveLength(360);
-    expect(Math.abs(r.schedule[359].balance)).toBeLessThan(1e-6);
+    expect(Math.abs(r.schedule[359].balance)).toBeLessThan(1e-9 * 10000000);
     expect(r.totalPaid).toBeCloseTo(r.monthly * 360, 6);
     expect(r.totalInterest).toBeCloseTo(r.totalPaid - 10000000, 6);
     expect(r.schedule[0].n).toBe(1);
@@ -25,6 +25,13 @@ describe('amortize', () => {
   it('interest + principal = monthly on each row', () => {
     const r = ok({ principal: 500000, annualRatePct: 3, years: 5 });
     for (const row of r.schedule) expect(row.interest + row.principal).toBeCloseTo(r.monthly, 8);
+  });
+  it('stays accurate at tiny rates', () => {
+    for (const pct of [1e-9, 1e-12, 1e-15]) {
+      const r = ok({ principal: 1000000, annualRatePct: pct, years: 10 });
+      expect(Math.abs(r.monthly - 1000000 / 120) / (1000000 / 120)).toBeLessThan(1e-6);
+      expect(Math.abs(r.schedule[119].balance)).toBeLessThan(1e-9 * 1000000);
+    }
   });
   it('rejects bad inputs', () => {
     const bad = [

@@ -52,3 +52,31 @@ describe('estimateSavings', () => {
     expect(estimateSavings(100, 150)).toEqual({ savedBytes: -50, percent: -50 });
   });
 });
+
+describe('degenerate input guards', () => {
+  const bad = [0, -1, NaN, Infinity];
+  it('fitWithin returns null for bad numbers', () => {
+    for (const b of bad) {
+      expect(fitWithin(b, 100, 50, 50)).toBeNull();
+      expect(fitWithin(100, b, 50, 50)).toBeNull();
+      expect(fitWithin(100, 100, b, 50)).toBeNull();
+      expect(fitWithin(100, 100, 50, b)).toBeNull();
+    }
+  });
+  it('cropRect returns null for bad numbers', () => {
+    for (const b of bad) {
+      expect(cropRect(b, 100, 1)).toBeNull();
+      expect(cropRect(100, b, 1)).toBeNull();
+      expect(cropRect(100, 100, b)).toBeNull();
+    }
+  });
+  it('cropRect clamps extreme aspects to at least 1px', () => {
+    const r = cropRect(1000, 10, 0.01)!;
+    expect(r.w).toBeGreaterThanOrEqual(1);
+    expect(r.h).toBe(10);
+    const t = cropRect(10, 1000, 1000)!;
+    expect(t.h).toBeGreaterThanOrEqual(1);
+    expect(t.x + t.w).toBeLessThanOrEqual(10);
+    expect(r.x + r.w).toBeLessThanOrEqual(1000);
+  });
+});

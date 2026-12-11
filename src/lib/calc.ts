@@ -5,12 +5,16 @@ const MAX_DEPTH = 100;
 class CalcError extends Error {}
 
 export function evaluate(expr: string): CalcResult {
-  if (/[\d.]\s+[\d.]/.test(expr)) return { ok: false, error: 'unexpected input' };
-  const src = expr
+  // NFKC folds fullwidth digits/operators/parens/comma to ASCII.
+  const text = expr.normalize('NFKC');
+  if (/[\d.]\s+[\d.]/.test(text)) return { ok: false, error: 'unexpected input' };
+  // A comma is accepted only as a thousands separator (1,000 / 1,234,567).
+  const src = text
     .replace(/×/g, '*')
     .replace(/÷/g, '/')
-    .replace(/[，,]/g, '')
+    .replace(/(?<![\d.,])\d{1,3}(?:,\d{3})+(?!\d)/g, (m) => m.replace(/,/g, ''))
     .replace(/\s+/g, '');
+  if (src.includes(',')) return { ok: false, error: 'unexpected input' };
   if (src === '') return { ok: false, error: 'empty' };
   let pos = 0;
   let depth = 0;

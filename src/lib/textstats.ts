@@ -9,6 +9,10 @@ export type TextStats = {
 
 const WORD = /[A-Za-z0-9]+(?:['’-][A-Za-z0-9]+)*/g;
 
+/**
+ * Characters are Unicode code points, so ZWJ emoji sequences and combining
+ * marks count as several characters. A trailing newline counts a final empty line.
+ */
 export function textStats(s: string): TextStats {
   if (s === '') return { characters: 0, charactersNoSpace: 0, cjk: 0, words: 0, lines: 0, paragraphs: 0 };
   const chars = [...s];

@@ -8,6 +8,7 @@ const ZH = ['週日', '週一', '週二', '週三', '週四', '週五', '週六'
 const EN = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
 const MAX_DAYS = 3_000_000;
 
+/** Strict YYYY-MM-DD calendar check. Years 0000-0099 are rejected (Date.UTC maps them to 19xx). */
 export function isValidIsoDate(s: string): boolean {
   const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(s);
   if (!m) return false;

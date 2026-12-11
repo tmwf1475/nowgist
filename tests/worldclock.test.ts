@@ -40,9 +40,16 @@ describe('worldclock', () => {
   });
   it('formatIn gives YYYY-MM-DD HH:mm and never 24:00', () => {
     const d = new Date('2026-12-10T16:00:00Z');
-    expect(formatIn('Asia/Taipei', d, 'en')).toBe('2026-12-11 00:00');
-    expect(formatIn('Asia/Tokyo', d, 'zh-TW')).toBe('2026-12-11 01:00');
-    expect(formatIn('America/New_York', d, 'en')).toBe('2026-12-10 11:00');
+    expect(formatIn('Asia/Taipei', d)).toBe('2026-12-11 00:00');
+    expect(formatIn('Asia/Tokyo', d)).toBe('2026-12-11 01:00');
+    expect(formatIn('America/New_York', d)).toBe('2026-12-10 11:00');
+  });
+  it('throws clear errors for invalid date or zone', () => {
+    expect(() => timeIn('Asia/Taipei', new Date(NaN))).toThrow('invalid date');
+    expect(() => formatIn('Asia/Taipei', new Date(NaN))).toThrow('invalid date');
+    expect(() => diffHours('Asia/Taipei', 'Asia/Tokyo', new Date(NaN))).toThrow('invalid date');
+    expect(() => timeIn('Not/AZone', new Date(0))).toThrow('invalid zone');
+    expect(() => diffHours('Asia/Taipei', 'Not/AZone', new Date(0))).toThrow('invalid zone');
   });
   it('timeIn returns the zone wall-clock parts', () => {
     const t = timeIn('Asia/Tokyo', new Date('2026-12-10T16:30:00Z'));

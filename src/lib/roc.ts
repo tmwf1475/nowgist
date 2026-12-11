@@ -8,9 +8,9 @@ export function rocToCe(r: number): number {
   return r + OFFSET;
 }
 
-/** Returns null for years before ROC year 1 (1912); 民國前 is not supported. */
+/** Returns null for non-integer years and years before ROC year 1 (1912); 民國前 is not supported. */
 export function ceToRoc(y: number): number | null {
-  return y - OFFSET >= 1 ? y - OFFSET : null;
+  return Number.isInteger(y) && y - OFFSET >= 1 ? y - OFFSET : null;
 }
 
 export function formatRoc(iso: string): RocFormat {
