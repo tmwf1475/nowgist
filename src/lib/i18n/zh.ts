@@ -85,6 +85,7 @@ export const zh = {
     submit: '試算',
     errInvalidDates: '請填入有效的到職日與計算日期。',
     errAsOfBeforeStart: '計算日期不能早於到職日。',
+    errNumber: '未休天數與平均工資請填入 0 或以上的數字。',
     resultDays: '目前可休特休：{days} {dayUnit}',
     resultNone: '目前年資未滿六個月，尚未取得特休',
     resultTenure: '年資（整月計）：{span}',

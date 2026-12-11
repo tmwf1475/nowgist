@@ -86,7 +86,7 @@ const hasBirthPlan = !isEn && loadPlans().some((p) => p.id === 'birth');
     </select></label></p>
     <p id="full-year-help">{s.fullYearHelp}</p>
     <p><button type="submit" name="calc" value="maternity" disabled>{s.mSubmit}</button></p>
-    <p id="maternity-error" class="notice" role="alert" hidden></p>
+    <p id="maternity-error" class="notice" role="alert" tabindex="-1" hidden></p>
     <div id="maternity-out" aria-live="polite"></div>
   </fieldset>
   <fieldset data-calc="parental">
@@ -101,7 +101,7 @@ const hasBirthPlan = !isEn && loadPlans().some((p) => p.id === 'birth');
     <p><label>{s.months} <input name="months" type="number" min="1" max="6" step="1" value="6" inputmode="numeric" aria-describedby="months-help parental-error" /></label></p>
     <p id="months-help">{s.monthsHelp}</p>
     <p><button type="submit" name="calc" value="parental" disabled>{s.pSubmit}</button></p>
-    <p id="parental-error" class="notice" role="alert" hidden></p>
+    <p id="parental-error" class="notice" role="alert" tabindex="-1" hidden></p>
     <div id="parental-out" aria-live="polite"></div>
   </fieldset>
 </form>
@@ -159,7 +159,7 @@ const hasBirthPlan = !isEn && loadPlans().some((p) => p.id === 'birth');
 <script>
   import { INFO, RULES, SOURCE_URLS as U, maternityBenefit, parentalLeaveAllowance, type Rule } from '../../lib/maternity';
   import { fmt, plural } from '../../lib/i18n/format';
-  import { el, fmtMoney, pageLocale, showResult, textField } from '../../lib/tool-dom';
+  import { el, fmtMoney, pageLocale, showError, showResult, textField } from '../../lib/tool-dom';
 
   type Calc = 'maternity' | 'parental';
   const form = document.getElementById('tool-form') as HTMLFormElement | null;
@@ -221,10 +221,8 @@ const hasBirthPlan = !isEn && loadPlans().some((p) => p.id === 'birth');
     };
     const fail = (calc: Calc, field: string, msg: string) => {
       const { out, err } = section(calc);
-      err.textContent = msg;
-      err.hidden = false;
       out.replaceChildren();
-      control(field)?.setAttribute('aria-invalid', 'true');
+      showError(err, msg, [control(field)]);
     };
 
     const runMaternity = () => {

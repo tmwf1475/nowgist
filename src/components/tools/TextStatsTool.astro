@@ -12,10 +12,9 @@ const i18n = {
 <p>{s.intro} <strong>{s.privacy}</strong></p>
 <noscript><p class="notice">{s.noscript}</p></noscript>
 <form id="tool-form" autocomplete="off" novalidate>
-  <p><label>{s.textLabel}<br /><textarea name="text" rows="10" aria-describedby="tool-error" spellcheck="false"></textarea></label></p>
+  <p><label>{s.textLabel}<br /><textarea name="text" rows="10" spellcheck="false"></textarea></label></p>
   <p><button type="submit" disabled>{s.submit}</button> <button type="button" id="tool-clear" disabled>{s.clear}</button></p>
 </form>
-<p id="tool-error" class="notice" role="alert" hidden></p>
 <div id="tool-out"></div>
 <p id="tool-status" class="sr-only" aria-live="polite"></p>
 <div class="notice"><p>{s.note1}</p><p>{s.note2}</p></div>

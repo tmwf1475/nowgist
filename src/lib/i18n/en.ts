@@ -84,6 +84,7 @@ export const en: Strings = {
     submit: 'Calculate',
     errInvalidDates: 'Please enter a valid start date and calculation date.',
     errAsOfBeforeStart: 'The calculation date cannot be earlier than the start date.',
+    errNumber: 'Enter unused days and average wage as numbers of 0 or more.',
     resultDays: 'Annual leave currently available: {days} {dayUnit}',
     resultNone: 'Length of service is under six months, so no annual leave has been earned yet',
     resultTenure: 'Length of service (full months): {span}',
