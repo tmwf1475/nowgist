@@ -6,7 +6,7 @@ import { FEATURED_LIMIT, TOOLS, toolHref, toolsFor } from '../src/lib/tools';
 import { COUNTIES } from '../src/lib/schema';
 import { byCategory, byCounty } from '../src/lib/browse';
 import { loadPlans } from '../src/lib/plans';
-import { sitemapProblems, englishPageProblems, sitemapLocs, checkFormIsInert, planFormsAreInert, findBrokenLinks, homeToolCardProblems, toolFormsAreInert, toolsIndexProblems, missingExtraPages, missingNoindex, missingPages, splitByEmpty, unexpectedNoindex } from '../src/lib/smoke';
+import { sitemapProblems, englishPageProblems, sitemapLocs, checkFormIsInert, planFormsAreInert, findBrokenLinks, homeToolCardProblems, toolFormsAreInert, toolsIndexProblems, missingExtraPages, missingNoindex, missingPages, splitByEmpty, subsidyPageProblems, unexpectedNoindex } from '../src/lib/smoke';
 
 import astroConfig from '../astro.config.mjs';
 const astroSite = astroConfig.site as string;
@@ -71,6 +71,8 @@ const toolPageBad = [
 for (const p of toolPageBad) console.error(`✗ ${p}`);
 const enBad = englishPageProblems(distDir);
 for (const p of enBad) console.error(`✗ ${p}`);
+const subsidyBad = subsidyPageProblems(distDir, ids);
+for (const p of subsidyBad) console.error(`✗ ${p}`);
 
-if (missing.length > 0 || missingExtra.length > 0 || broken.length > 0 || inert.length > 0 || planInert.length > 0 || noindexBad.length > 0 || siteProblems.length > 0 || toolPageBad.length > 0 || enBad.length > 0) process.exit(1);
+if (missing.length > 0 || missingExtra.length > 0 || broken.length > 0 || inert.length > 0 || planInert.length > 0 || noindexBad.length > 0 || siteProblems.length > 0 || toolPageBad.length > 0 || enBad.length > 0 || subsidyBad.length > 0) process.exit(1);
 console.log(`✓ ${distDir}: ${ids.length} subsidy pages, all required pages present, no broken internal links`);
