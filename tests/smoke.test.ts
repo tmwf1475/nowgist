@@ -2,7 +2,7 @@ import { mkdirSync, mkdtempSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { dirname, join } from 'node:path';
 import { describe, expect, it } from 'vitest';
-import { checkFormIsInert, planFormsAreInert, findBrokenLinks, missingExtraPages, missingNoindex, missingPages, splitByEmpty, unexpectedNoindex } from '../src/lib/smoke';
+import { englishPageProblems, checkFormIsInert, planFormsAreInert, findBrokenLinks, missingExtraPages, missingNoindex, missingPages, splitByEmpty, unexpectedNoindex } from '../src/lib/smoke';
 
 function site(files: Record<string, string>) {
   const dir = mkdtempSync(join(tmpdir(), 'nowgist-dist-'));
@@ -141,5 +141,39 @@ describe('planFormsAreInert', () => {
   });
   it('checks nothing when there are no plans', () => {
     expect(planFormsAreInert(site({}), [])).toEqual([]);
+  });
+});
+
+describe('englishPageProblems', () => {
+  const alt = (zh: string, en: string) =>
+    `<link rel="alternate" hreflang="zh-Hant-TW" href="https://x.test${zh}"><link rel="alternate" hreflang="en" href="https://x.test${en}">`;
+  const page = (head: string, body: string, lang = 'en') => `<html lang="${lang}"><head>${head}</head><body><main>${body}</main><footer>NowGist 本站為民間整理</footer></body></html>`;
+
+  it('passes for a paired page with English-only body (CJK in footer allowed)', () => {
+    const dir = site({
+      'en/tools/x/index.html': page(alt('/zh-tw/tools/x/', '/en/tools/x/'), '<p>Hello</p>'),
+      'zh-tw/tools/x/index.html': page(alt('/zh-tw/tools/x/', '/en/tools/x/'), '<p>你好</p>', 'zh-Hant-TW'),
+      'en/index.html': page('', '<p>Home</p><a lang="zh-Hant-TW" href="/zh-tw/">中文</a>'),
+    });
+    expect(englishPageProblems(dir)).toEqual([]);
+  });
+
+  it('flags wrong lang, CJK in body, a missing pair member and a one-way pair', () => {
+    const dir = site({
+      'en/a/index.html': page('', '<p>Hi</p>', 'zh-Hant-TW'),
+      'en/b/index.html': page('', '<p>你好 world</p>'),
+      'en/c/index.html': page('<link rel="alternate" hreflang="en" href="https://x.test/en/c/">', '<p>c</p>'),
+      'en/d/index.html': page(alt('/zh-tw/d/', '/en/d/'), '<p>d</p>'),
+      'zh-tw/d/index.html': page('', '<p>d</p>', 'zh-Hant-TW'),
+    });
+    const out = englishPageProblems(dir).join('\n');
+    expect(out).toContain('en/a/index.html: <html lang> must be "en"');
+    expect(out).toContain('en/b/index.html: visible text contains CJK');
+    expect(out).toContain('en/c/index.html: hreflang "zh-Hant-TW" missing');
+    expect(out).toContain('en/d/index.html: zh counterpart https://x.test/zh-tw/d/ does not point back');
+  });
+
+  it('reports a missing en/ directory', () => {
+    expect(englishPageProblems(site({ 'index.html': '' }))).toEqual(['en/ directory missing']);
   });
 });

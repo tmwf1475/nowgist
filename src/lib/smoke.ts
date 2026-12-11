@@ -1,5 +1,6 @@
 import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs';
 import { join, relative } from 'node:path';
+import * as cheerio from 'cheerio';
 
 function listHtml(dir: string): string[] {
   const out: string[] = [];
@@ -102,6 +103,45 @@ export function planFormsAreInert(distDir: string, planIds: string[]): string[] 
     const buttons = [...html.matchAll(/<button\b[^>]*>/g)].map((m) => m[0]).filter((b) => /\btype=["']?submit/.test(b));
     if (buttons.length === 0 || buttons.some((b) => !/\sdisabled(?=[\s=>/])/.test(b))) {
       problems.push(`plan page ${rel}: submit button must be disabled in static HTML`);
+    }
+  }
+  return problems;
+}
+
+const HREFLANG_PAIR = ['zh-Hant-TW', 'en'] as const;
+
+/** Every built /en/ page: html lang="en", hreflang alternates pair up with the zh page pointing back, and no CJK in visible text outside the footer and lang="zh*" elements. */
+export function englishPageProblems(distDir: string): string[] {
+  const problems: string[] = [];
+  const enDir = join(distDir, 'en');
+  if (!existsSync(enDir)) return ['en/ directory missing'];
+  const alternates = (file: string) => {
+    const $ = cheerio.load(readFileSync(file, 'utf8'));
+    const map: Record<string, string> = {};
+    $('link[rel="alternate"][hreflang]').each((_i, el) => { map[$(el).attr('hreflang')!] = $(el).attr('href')!; });
+    return map;
+  };
+  const toFile = (href: string) => join(distDir, new URL(href, 'https://x.invalid').pathname, 'index.html');
+  for (const file of listHtml(enDir)) {
+    const rel = relative(distDir, file);
+    const $ = cheerio.load(readFileSync(file, 'utf8'));
+    if ($('html').attr('lang') !== 'en') problems.push(`${rel}: <html lang> must be "en"`);
+    // Chinese explicitly marked lang="zh*" (the language switcher, official quotations) is intentional.
+    $('script, style, noscript, footer, [lang^="zh"]').remove();
+    const text = $('body').text();
+    const han = /\p{Script=Han}/u.exec(text);
+    if (han) problems.push(`${rel}: visible text contains CJK character "${han[0]}" outside the footer`);
+    const alt = alternates(file);
+    if (Object.keys(alt).length === 0) continue;
+    for (const k of HREFLANG_PAIR) if (!alt[k]) problems.push(`${rel}: hreflang "${k}" missing`);
+    const zhHref = alt['zh-Hant-TW'];
+    if (zhHref && alt['en']) {
+      if (!existsSync(toFile(zhHref))) problems.push(`${rel}: hreflang zh page does not exist: ${zhHref}`);
+      else {
+        const back = alternates(toFile(zhHref));
+        const self = '/' + rel.replace(/index\.html$/, '');
+        if (new URL(back['en'] ?? 'https://x.invalid/', 'https://x.invalid').pathname !== self) problems.push(`${rel}: zh counterpart ${zhHref} does not point back to it`);
+      }
     }
   }
   return problems;

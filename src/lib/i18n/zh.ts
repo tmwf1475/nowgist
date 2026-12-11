@@ -1,5 +1,5 @@
 // Traditional Chinese strings, moved verbatim from the current pages.
-// `home` is the existing English-only home copy (no zh home page exists yet); same text in both locales.
+// `home` is the copy of the English home page (/en/). The zh values are faithful Chinese renderings kept for key parity; /zh-tw/ has its own page.
 // {name} marks a dynamic part filled in with fmt().
 export const zh = {
   site: {
@@ -121,11 +121,19 @@ export const zh = {
     lawLink: '勞動基準法原文（開新分頁）',
   },
   home: {
-    title: 'NowGist — the gist of what you need to know, now',
+    title: 'NowGist：現在就該知道的重點',
     heading: 'NowGist',
-    lead: 'Short, sourced summaries of what matters right now. We start with one section and add more as each one earns your trust.',
-    howHeading: 'How we work',
-    how: 'Every figure links back to the official source and shows the date we last checked it. Drafts are prepared with AI assistance and reviewed by a person before publication.',
+    lead: '簡短、附出處的即時重點摘要。',
+    lead2: '我們先從一個主題開始，每個主題贏得你的信任後，再增加新的。',
+    calcHeading: '勞工權益試算',
+    toolsAll: '所有工具與試算',
+    zhBandHeading: '繁體中文內容',
+    zhBandText: '補助、情境規劃與資格檢查工具僅提供繁體中文。',
+    howHeading: '我們怎麼整理資料',
+    how1: '內容以 AI 協助從官方公開資料起草。',
+    how2: '每份草稿都由人工對照原文後才發布。',
+    how3: '關鍵數字引用原文，並附「最後核對日期」；超過 90 天未重新核對的內容會標示為可能已過時。',
+    howMore: '關於本站',
   },
 };
 

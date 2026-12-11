@@ -51,8 +51,8 @@ export function altPath(pathname: string, to: Locale): string | null {
   return to === 'en' ? mapPrefix(pathname, '/zh-tw/', '/en/') : mapPrefix(pathname, '/en/', '/zh-tw/');
 }
 
-/** Flipped to true in Task 5 once the /en/ pages exist; gates the language switcher and en hreflang. */
-export const EN_PAGES_READY = false;
+/** Gates the language switcher and en hreflang; true now that the /en/ pages exist. */
+export const EN_PAGES_READY = true;
 
 /** Language-switcher target (the other language), or null when no switcher should render. */
 export function switchTarget(pathname: string, current: Locale, ready: boolean): { locale: Locale; href: string } | null {

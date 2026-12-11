@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { altPath, jsonForScript, plural, switchTarget, fmt, formatMoney, htmlLang, t } from '../src/lib/i18n';
+import { EN_PAGES_READY, altPath, jsonForScript, plural, switchTarget, fmt, formatMoney, htmlLang, t } from '../src/lib/i18n';
 import { en } from '../src/lib/i18n/en';
 import { zh } from '../src/lib/i18n/zh';
 
@@ -72,6 +72,8 @@ describe('altPath', () => {
 });
 
 describe('switchTarget', () => {
+  it('is enabled in production', () => expect(EN_PAGES_READY).toBe(true));
+  it('uses the production flag for tool pages', () => expect(switchTarget('/zh-tw/tools/annual-leave/', 'zh', EN_PAGES_READY)).toEqual({ locale: 'en', href: '/en/tools/annual-leave/' }));
   it('null when not ready', () => expect(switchTarget('/zh-tw/tools/', 'zh', false)).toBeNull());
   it('null on shared pages', () => expect(switchTarget('/about/', 'en', true)).toBeNull());
   it('counterpart when available', () => {
