@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { altPath, switchTarget, fmt, formatMoney, htmlLang, t } from '../src/lib/i18n';
+import { altPath, jsonForScript, plural, switchTarget, fmt, formatMoney, htmlLang, t } from '../src/lib/i18n';
 import { en } from '../src/lib/i18n/en';
 import { zh } from '../src/lib/i18n/zh';
 
@@ -27,6 +27,26 @@ describe('strings', () => {
 describe('fmt', () => {
   it('replaces placeholders', () => expect(fmt('{a} and {b}', { a: 1, b: 'x' })).toBe('1 and x'));
   it('throws on missing variable', () => expect(() => fmt('{a}', {})).toThrow());
+});
+
+describe('plural', () => {
+  it('singular only for exactly 1', () => {
+    expect(plural(1, 'year', 'years')).toBe('year');
+    expect(plural(0, 'year', 'years')).toBe('years');
+    expect(plural(2, 'year', 'years')).toBe('years');
+    expect(plural(1.5, 'day', 'days')).toBe('days');
+    expect(plural(1, '日', '日')).toBe('日');
+  });
+});
+
+describe('jsonForScript', () => {
+  it('escapes script-breaking characters and round-trips', () => {
+    const obj = { a: '</script><b>&amp;', b: 'x\u2028y\u2029z', c: ['中文', 1, null] };
+    const out = jsonForScript(obj);
+    expect(out).not.toMatch(/[<>&\u2028\u2029]/);
+    expect(out).toContain('\\u003c/script\\u003e');
+    expect(JSON.parse(out)).toEqual(obj);
+  });
 });
 
 describe('formatMoney', () => {

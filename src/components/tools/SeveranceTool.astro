@@ -1,0 +1,81 @@
+---
+import { jsonForScript, t, type Locale } from '../../lib/i18n';
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const s = t(locale).severance;
+const i18n = {
+  errInvalidDates: s.errInvalidDates,
+  errEndBeforeStart: s.errEndBeforeStart,
+  errWage: s.errWage,
+  resultAmount: s.resultAmount,
+  resultMonths: s.resultMonths,
+  systemOldShort: s.systemOldShort,
+  systemNewShort: s.systemNewShort,
+  capped: s.capped,
+  ...t(locale).units,
+};
+const gap = locale === 'en' ? ' ' : '';
+---
+<h1>{s.heading}</h1>
+<p>{s.intro}<strong>{s.privacy}</strong></p>
+<noscript><p class="notice">{s.noscript}</p></noscript>
+<form id="tool-form" autocomplete="off">
+  <fieldset>
+    <legend>{s.systemLegend}</legend>
+    <label><input type="radio" name="system" value="new" checked /> {s.systemNew}</label>
+    <label><input type="radio" name="system" value="old" /> {s.systemOld}</label>
+  </fieldset>
+  <p><label>{s.start} <input name="start" type="date" /></label></p>
+  <p><label>{s.end} <input name="end" type="date" /></label></p>
+  <p><label>{s.wage} <input name="wage" type="number" min="0" step="1" inputmode="numeric" /></label></p>
+  <p><button type="submit" disabled>{s.submit}</button></p>
+</form>
+<p id="tool-error" class="notice" role="alert" hidden></p>
+<div id="tool-out" aria-live="polite"></div>
+<div class="notice">
+  <p>{s.note1}</p>
+  <p>{s.note2}{gap}
+    <a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0030001" target="_blank" rel="noopener noreferrer">{s.lawLinkLabor}</a>{s.lawSep}<a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0030020" target="_blank" rel="noopener noreferrer">{s.lawLinkPension}</a>{gap}{s.newTab}</p>
+</div>
+<script type="application/json" data-i18n set:html={jsonForScript(i18n)} />
+<script>
+  import { severance } from '../../lib/labor';
+  import { isoDate } from '../../lib/schema';
+  import { fmt, plural } from '../../lib/i18n';
+  import { el, fmtMoney, numberField, pageLocale, showResult, textField } from '../../lib/tool-dom';
+
+  const form = document.getElementById('tool-form') as HTMLFormElement | null;
+  const out = document.getElementById('tool-out');
+  const err = document.getElementById('tool-error');
+  const raw = document.querySelector('script[data-i18n]')?.textContent;
+  if (form && out && err && raw) {
+    const m = JSON.parse(raw) as Record<string, string>;
+    const locale = pageLocale();
+    const submit = form.querySelector('button[type="submit"]') as HTMLButtonElement | null;
+    const fail = (msg: string) => { err.textContent = msg; err.hidden = false; out.replaceChildren(); };
+    form.addEventListener('input', () => { out.replaceChildren(); err.hidden = true; });
+    form.addEventListener('submit', (ev) => {
+      ev.preventDefault();
+      err.hidden = true;
+      const start = textField(form, 'start');
+      const end = textField(form, 'end');
+      const wage = numberField(form, 'wage');
+      if (!isoDate.safeParse(start).success || !isoDate.safeParse(end).success) return fail(m.errInvalidDates!);
+      if (end <= start) return fail(m.errEndBeforeStart!);
+      if (wage === null || wage <= 0) return fail(m.errWage!);
+      const system = textField(form, 'system') === 'old' ? 'old' : 'new';
+      const r = severance(system, start, end, wage);
+      const nodes: HTMLElement[] = [
+        el('h2', fmt(m.resultAmount!, { amount: fmtMoney(r.amount, locale) })),
+        el('p', fmt(m.resultMonths!, {
+          months: r.months,
+          monthUnit: plural(r.months, m.month!, m.months!),
+          system: system === 'old' ? m.systemOldShort! : m.systemNewShort!,
+        })),
+      ];
+      if (r.capped) nodes.push(el('p', m.capped!, 'notice'));
+      showResult(out, nodes);
+    });
+    if (submit) submit.disabled = false;
+  }
+</script>

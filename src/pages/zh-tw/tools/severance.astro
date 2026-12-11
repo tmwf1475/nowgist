@@ -1,60 +1,9 @@
 ---
 import Base from '../../../layouts/Base.astro';
+import SeveranceTool from '../../../components/tools/SeveranceTool.astro';
+import { t } from '../../../lib/i18n';
+const s = t('zh').severance;
 ---
-<Base title="資遣費試算 | NowGist" description="依勞動基準法與勞工退休金條例，估算舊制與新制的資遣費。輸入的內容只在你的瀏覽器處理。" lang="zh-Hant-TW">
-  <h1>資遣費試算</h1>
-  <p>依年資與一個月平均工資估算資遣費。<strong>你輸入的內容只在這個瀏覽器中運算，不會上傳或儲存。</strong></p>
-  <noscript><p class="notice">此工具需要啟用 JavaScript 才能使用。</p></noscript>
-  <form id="tool-form" autocomplete="off">
-    <fieldset>
-      <legend>適用的退休金制度</legend>
-      <label><input type="radio" name="system" value="new" checked /> 新制（勞工退休金條例）</label>
-      <label><input type="radio" name="system" value="old" /> 舊制（選擇繼續適用勞基法退休金規定）</label>
-    </fieldset>
-    <p><label>到職日（同一雇主） <input name="start" type="date" /></label></p>
-    <p><label>契約終止日 <input name="end" type="date" /></label></p>
-    <p><label>一個月平均工資（元） <input name="wage" type="number" min="0" step="1" inputmode="numeric" /></label></p>
-    <p><button type="submit" disabled>試算</button></p>
-  </form>
-  <p id="tool-error" class="notice" role="alert" hidden></p>
-  <div id="tool-out" aria-live="polite"></div>
-  <div class="notice">
-    <p>舊制：《勞動基準法》第 17 條，每滿一年發給一個月平均工資，剩餘月數或未滿一年者按比例計給，未滿一個月以一個月計。新制：《勞工退休金條例》第 12 條，每滿一年發給二分之一個月平均工資，未滿一年者按比例計給，最高六個月。</p>
-    <p>新制條文只寫「按比例計給」，本工具與舊制採同一換算（整月數加上不足一個月以一個月計）；平均工資依《勞動基準法》第 2 條，是事由發生當日前六個月工資總額除以該期間總日數，請自行換算成月額後輸入。只適用於依法應發給資遣費的情形（條文列有勞基法第 11、13 條但書、14、20 條等終止事由）。2005 年 7 月前後都在同一雇主任職、或曾轉換制度的人需分段計算，本工具不處理，請洽勞工局。結果僅供參考。
-      <a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0030001" target="_blank" rel="noopener noreferrer">勞動基準法</a>、
-      <a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0030020" target="_blank" rel="noopener noreferrer">勞工退休金條例</a>（開新分頁）</p>
-  </div>
+<Base title={`${s.title} | NowGist`} description={s.description} lang="zh-Hant-TW">
+  <SeveranceTool locale="zh" />
 </Base>
-<script>
-  import { severance } from '../../../lib/labor';
-  import { isoDate } from '../../../lib/schema';
-  import { el, fmtMoney, numberField, showResult, textField } from '../../../lib/tool-dom';
-
-  const form = document.getElementById('tool-form') as HTMLFormElement | null;
-  const out = document.getElementById('tool-out');
-  const err = document.getElementById('tool-error');
-  if (form && out && err) {
-    const submit = form.querySelector('button[type="submit"]') as HTMLButtonElement | null;
-    form.addEventListener('input', () => { out.replaceChildren(); err.hidden = true; });
-    form.addEventListener('submit', (ev) => {
-      ev.preventDefault();
-      err.hidden = true;
-      const start = textField(form, 'start');
-      const end = textField(form, 'end');
-      const wage = numberField(form, 'wage');
-      const fail = (m: string) => { err.textContent = m; err.hidden = false; out.replaceChildren(); };
-      if (!isoDate.safeParse(start).success || !isoDate.safeParse(end).success) return fail('請填入有效的到職日與契約終止日。');
-      if (end <= start) return fail('契約終止日必須晚於到職日。');
-      if (wage === null || wage <= 0) return fail('請填入一個月平均工資。');
-      const system = textField(form, 'system') === 'old' ? 'old' : 'new';
-      const r = severance(system, start, end, wage);
-      const nodes: HTMLElement[] = [
-        el('h2', `估算資遣費：${fmtMoney(r.amount)}`),
-        el('p', `年資換算：${r.months} 個月（${system === 'old' ? '舊制' : '新制'}）`),
-      ];
-      if (r.capped) nodes.push(el('p', '已達新制上限：最高六個月平均工資。', 'notice'));
-      showResult(out, nodes);
-    });
-    if (submit) submit.disabled = false;
-  }
-</script>

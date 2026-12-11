@@ -16,6 +16,16 @@ export function fmt(template: string, vars: Record<string, string | number>): st
   });
 }
 
+/** English plural: one when n is exactly 1, otherwise other. Chinese strings pass the same word for both. */
+export function plural(n: number, one: string, other: string): string {
+  return n === 1 ? one : other;
+}
+
+/** JSON for an inline <script type="application/json">: escapes characters that could end or confuse the script element. */
+export function jsonForScript(obj: unknown): string {
+  return JSON.stringify(obj).replace(/[<>&\u2028\u2029]/g, (c) => `\\u${c.charCodeAt(0).toString(16).padStart(4, '0')}`);
+}
+
 export function htmlLang(locale: Locale): string {
   return locale === 'en' ? 'en' : 'zh-Hant-TW';
 }
