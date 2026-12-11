@@ -1,0 +1,129 @@
+/* Homepage visual system. Colours come only from tokens.css; every text/background
+   pair used here is one of the contrast-tested `pair:` comments there. */
+
+/* ---------- section bands ---------- */
+/* Full-bleed band backgrounds without horizontal overflow: border-image outset is
+   ink overflow (never scrollable), unlike 100vw margins. */
+.band {
+  padding: 2.5rem 0;
+  background-color: var(--paper);
+  border-image: linear-gradient(var(--paper) 0 0) fill 0 / 0 / 0 100vmax;
+}
+.band:nth-of-type(odd) {
+  background-color: var(--paper-alt);
+  border-image: linear-gradient(var(--paper-alt) 0 0) fill 0 / 0 / 0 100vmax;
+}
+.band > h2 { margin: 0 0 0.3rem; font-size: 1.55rem; line-height: 1.35; color: var(--ink); }
+.band > .lead { margin: 0 0 1.2rem; color: var(--ink-soft); }
+.band > h2 + :not(.lead) { margin-top: 1.2rem; }
+.section-more { margin: 1.2rem 0 0; }
+.section-more a { font-weight: 600; }
+
+/* ---------- shared card grid ---------- */
+.card-grid { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.9rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 16rem), 1fr)); }
+.card-grid.compact { grid-template-columns: repeat(auto-fill, minmax(min(100%, 9.5rem), 1fr)); gap: 0.6rem; }
+/* Cards with an icon: icon on the left, title and text on the right. */
+.card:has(> .icon-wrap) { display: grid; grid-template-columns: auto 1fr; column-gap: 0.9rem; row-gap: 0.2rem; align-content: start; }
+.card > .icon-wrap { grid-row: span 2; }
+.card {
+  position: relative;
+  display: flex; flex-direction: column; gap: 0.35rem;
+  height: 100%; box-sizing: border-box;
+  padding: 1.1rem 1.2rem;
+  background: var(--paper); color: var(--ink);
+  border: 1px solid var(--border); border-radius: 12px;
+  box-shadow: 0 1px 2px rgba(10, 37, 54, 0.08);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+.card:hover, .card:focus-within { transform: translateY(-3px); box-shadow: 0 10px 24px rgba(10, 37, 54, 0.16); }
+.card p { margin: 0; color: var(--ink-soft); font-size: 0.95rem; line-height: 1.6; }
+.card .meta { color: var(--ink-soft); font-size: 0.9rem; }
+
+/* The title link is clearly a link by colour, weight and arrow; no underline.
+   Its ::after stretches over the whole card so the card is one click target. */
+main a.card-link { text-decoration: none; color: var(--brand); font-weight: 700; font-size: 1.08rem; line-height: 1.45; }
+main a.card-link::after { content: ''; position: absolute; inset: 0; border-radius: inherit; }
+main a.card-link:hover .label, main a.card-link:focus-visible .label { text-decoration: underline; text-underline-offset: 3px; }
+main a.card-link:focus-visible { outline: none; }
+.card:has(a.card-link:focus-visible) { outline: 3px solid var(--brand); outline-offset: 2px; }
+.card-link .go { display: inline-block; white-space: nowrap; margin-left: 0.25rem; transition: transform 0.15s ease; }
+.card:hover .go { transform: translateX(3px); }
+.card .icon-wrap {
+  display: inline-grid; place-items: center; width: 2.6rem; height: 2.6rem; border-radius: 10px;
+  background: var(--brand); color: var(--on-brand);
+}
+
+/* chip-style cards (scenarios, counties) */
+.chip { flex-direction: row; align-items: center; justify-content: space-between; padding: 0.75rem 1rem; }
+.chip .card-link { font-size: 1rem; }
+.chip .icon { color: var(--brand); flex: none; }
+
+/* ---------- hero ---------- */
+.home-hero {
+  position: relative;
+  isolation: isolate;
+  margin-top: -1.5rem; /* sit flush under the header */
+  padding: 3rem 0 3.2rem;
+  color: var(--on-brand);
+  background-color: var(--brand);
+  border-image: linear-gradient(135deg, var(--brand) 0%, var(--brand-deep) 100%) fill 0 / 0 / 0 100vmax;
+}
+.home-hero :focus-visible { outline-color: var(--accent); }
+/* The suggestion dropdown has a paper background even inside the hero. */
+.home-hero .suggest :focus-visible, .home-hero .suggest a:focus-visible { outline-color: var(--brand); }
+.hero-deco { position: absolute; inset: 0; overflow: hidden; pointer-events: none; z-index: -1; }
+/* Rings stay inside the content width horizontally (no overflow); only the band's
+   top/bottom edges cut them. Darker-than-brand tints keep text contrast >= brand. */
+.hero-deco::before, .hero-deco::after { content: ''; position: absolute; border-radius: 50%; box-sizing: border-box; }
+.hero-deco::before { width: min(24rem, 75%); aspect-ratio: 1; right: 0; top: -9rem; border: 2.6rem solid rgba(10, 37, 54, 0.35); }
+.hero-deco::after { display: none; width: 9rem; aspect-ratio: 1; right: 17rem; top: 1.2rem; border: 2px solid rgba(242, 183, 5, 0.4); }
+.hero-kicker { display: inline-flex; align-items: center; gap: 0.4rem; margin: 0 0 0.6rem; padding: 0.15rem 0.75rem; border-radius: 999px; background: var(--brand-deep); color: var(--on-brand); font-size: 0.9rem; }
+.hero-kicker .icon { color: var(--accent); }
+.home-hero h1 { margin: 0; font-size: clamp(2.1rem, 6vw, 3.1rem); line-height: 1.2; letter-spacing: 0.02em; }
+.home-hero .subtitle { margin: 0.6rem 0 1.5rem; font-size: 1.15rem; max-width: 36rem; }
+.home-hero .search { max-width: 40rem; }
+.home-hero .search input { font-size: 1.1rem; padding: 0.85rem 1rem; border-radius: 8px; box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25); }
+.home-hero .search button { font-size: 1.1rem; font-weight: 700; padding: 0.85rem 1.3rem; border-radius: 8px; }
+.home-hero .suggest { right: 5rem; }
+.entry-grid { list-style: none; margin: 2rem 0 0; padding: 0; display: grid; gap: 1rem; grid-template-columns: 1fr; }
+@media (min-width: 60rem) { .hero-deco::after { display: block; } }
+@media (min-width: 48rem) { .entry-grid { grid-template-columns: repeat(auto-fit, minmax(0, 1fr)); } }
+.entry { padding: 1.3rem 1.3rem 1.2rem; border: 0; border-top: 5px solid var(--accent); box-shadow: 0 8px 22px rgba(0, 0, 0, 0.25); }
+.entry:hover, .entry:focus-within { box-shadow: 0 14px 30px rgba(0, 0, 0, 0.32); }
+.entry .card-link { font-size: 1.35rem; }
+.entry .icon-wrap { width: 3rem; height: 3rem; }
+@media (min-width: 48rem) {
+  .entry:has(> .icon-wrap) { display: flex; }
+  .entry .icon-wrap { margin-bottom: 0.3rem; }
+}
+.home-hero .card:has(a.card-link:focus-visible) { outline-color: var(--accent); }
+
+/* ---------- stats ---------- */
+.stats-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.8rem; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+@media (min-width: 48rem) { .stats-list { grid-template-columns: repeat(auto-fit, minmax(0, 1fr)); } }
+.stat { padding: 1rem 1.1rem; border-radius: 12px; background: var(--paper); border: 1px solid var(--border); border-left: 6px solid var(--brand); }
+.stat strong { display: block; font-size: clamp(2rem, 6vw, 2.6rem); line-height: 1.1; color: var(--brand); font-variant-numeric: tabular-nums; }
+.stat span { color: var(--ink-soft); }
+
+/* ---------- deadlines ---------- */
+.days { align-self: flex-start; display: inline-block; padding: 0.1rem 0.65rem; border-radius: 999px; font-weight: 700; font-size: 0.9rem; background: var(--warn-bg); color: var(--on-warn); }
+.days.urgent { background: var(--danger); color: var(--on-danger); }
+.deadline { border-left: 5px solid var(--accent); }
+.deadline.is-urgent { border-left-color: var(--danger); }
+
+/* ---------- how we work ---------- */
+.how-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 16rem), 1fr)); }
+.how-list li { display: flex; gap: 0.8rem; align-items: flex-start; }
+.how-list .icon-wrap { flex: none; display: inline-grid; place-items: center; width: 2.6rem; height: 2.6rem; border-radius: 50%; background: var(--brand); color: var(--on-brand); }
+.how-list h3 { margin: 0 0 0.2rem; font-size: 1.08rem; color: var(--ink); }
+.how-list p { margin: 0; color: var(--ink-soft); }
+
+.home-notice { margin: 2rem 0 0; }
+
+@media (prefers-reduced-motion: reduce) {
+  .card, .card-link .go { transition: none; }
+  .card:hover, .card:focus-within, .card:hover .go { transform: none; }
+}
+
+/* Empty-state notes that keep the nav anchors (#closing, #recent) valid. */
+.empty-note { margin: 1rem 0 0; color: var(--ink-soft); }

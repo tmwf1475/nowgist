@@ -1,4 +1,5 @@
 ---
+import '../styles/tokens.css';
 import Nav from '../components/Nav.astro';
 import SearchBox from '../components/SearchBox.astro';
 interface Props {
@@ -6,12 +7,14 @@ interface Props {
   description?: string;
   lang?: string;
   noindex?: boolean;
+  wide?: boolean;
 }
 const {
   title,
   description = 'NowGist — the gist of what you need to know, now.',
   lang = 'en',
   noindex = false,
+  wide = false,
 } = Astro.props;
 const canonical = new URL(Astro.url.pathname, Astro.site);
 ---
@@ -35,7 +38,7 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
       </div>
       <Nav />
     </header>
-    <main>
+    <main class={wide ? 'wide' : undefined}>
       <slot />
     </main>
     <footer class="site-footer">
@@ -45,33 +48,39 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
 </html>
 
 <style is:global>
-  body { font-family: system-ui, -apple-system, "Noto Sans TC", sans-serif; line-height: 1.7; margin: 0; color: #1d2733; }
+  html { font-size: 17px; }
+  body { font-family: system-ui, -apple-system, "Noto Sans TC", sans-serif; line-height: 1.75; margin: 0; color: var(--ink); background: var(--paper); }
   main { max-width: 46rem; margin: 0 auto; padding: 1.5rem 1rem 3rem; }
+  main.wide { max-width: 60rem; }
+  /* Accent ring on dark brand/nav backgrounds; brand ring (>= 3:1 on paper and paper-alt) on light ones. */
+  :focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+  main :focus-visible, .panel :focus-visible, .site-footer :focus-visible { outline-color: var(--brand); }
+  .suggest :focus-visible, .suggest a:focus-visible { outline-color: var(--brand); }
   .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
-  .site-header { background: #1b4965; color: #fff; position: relative; }
-  .site-header a { color: #fff; text-decoration: none; }
+  .site-header { background: var(--brand); color: var(--on-brand); position: relative; border-bottom: 3px solid var(--accent); }
+  .site-header a { color: var(--on-brand); text-decoration: none; }
   .header-top { display: flex; flex-wrap: wrap; gap: 1rem; align-items: center; padding: 0.7rem 1rem; max-width: 70rem; margin: 0 auto; }
   .brand { font-weight: 700; font-size: 1.3rem; }
   .search { position: relative; flex: 1 1 18rem; display: flex; gap: 0.4rem; }
   .search input { flex: 1; padding: 0.5rem 0.7rem; border: 0; border-radius: 4px; font: inherit; }
-  .search button { padding: 0.5rem 0.9rem; border: 0; border-radius: 4px; background: #e0a800; color: #1d2733; font: inherit; cursor: pointer; }
-  .suggest { position: absolute; top: 100%; left: 0; right: 4rem; margin: 0.2rem 0 0; padding: 0; list-style: none; background: #fff; color: #1d2733; border: 1px solid #c7d0da; border-radius: 4px; z-index: 30; }
+  .search button { padding: 0.5rem 0.9rem; border: 0; border-radius: 4px; background: var(--accent); color: var(--on-accent); font: inherit; cursor: pointer; }
+  .suggest { position: absolute; top: 100%; left: 0; right: 4rem; margin: 0.2rem 0 0; padding: 0; list-style: none; background: var(--paper); color: var(--ink); border: 1px solid var(--border); border-radius: 4px; z-index: 30; }
   .suggest[hidden] { display: none; }
-  .suggest a { display: block; padding: 0.45rem 0.7rem; color: #1d2733; }
-  .suggest a:hover, .suggest li[aria-selected='true'] a { background: #e8f0f6; }
-  .main-nav { background: #163a52; position: relative; }
+  .suggest a { display: block; padding: 0.45rem 0.7rem; color: var(--ink); }
+  .suggest a:hover, .suggest li[aria-selected='true'] a { background: var(--paper-alt); }
+  .main-nav { background: var(--brand-deep); position: relative; }
   .menu { display: flex; list-style: none; margin: 0 auto; padding: 0; max-width: 70rem; }
   .menu-item { position: static; display: flex; align-items: center; }
   .menu-item > .top { padding: 0.7rem 0.9rem; display: inline-block; }
-  .menu-toggle { background: none; border: 0; color: #fff; cursor: pointer; padding: 0.4rem 0.5rem 0.4rem 0; }
-  .panel { position: absolute; top: 100%; left: 0; right: 0; z-index: 20; display: flex; gap: 2rem; justify-content: flex-start; box-sizing: border-box; padding: 1rem max(1.4rem, calc((100% - 70rem) / 2)); background: #fff; color: #1d2733; border: 1px solid #c7d0da; box-shadow: 0 6px 18px rgba(0,0,0,.15); visibility: hidden; opacity: 0; transition: opacity .1s, visibility 0s .15s; }
+  .menu-toggle { background: none; border: 0; color: var(--on-brand); cursor: pointer; padding: 0.4rem 0.5rem 0.4rem 0; }
+  .panel { position: absolute; top: 100%; left: 0; right: 0; z-index: 20; display: flex; gap: 2rem; justify-content: flex-start; box-sizing: border-box; padding: 1rem max(1.4rem, calc((100% - 70rem) / 2)); background: var(--paper); color: var(--ink); border: 1px solid var(--border); box-shadow: 0 6px 18px rgba(0,0,0,.15); visibility: hidden; opacity: 0; transition: opacity .1s, visibility 0s .15s; }
   .menu-item:hover > .panel, .menu-item:focus-within > .panel, .menu-item.open > .panel { visibility: visible; opacity: 1; }
   .menu-item.closed > .panel { visibility: hidden; opacity: 0; transition: none; }
-  .panel a { color: #1b4965; }
-  .panel .group-title { margin: 0 0 .4rem; font-size: .85rem; color: #55606e; }
+  .panel a { color: var(--link); }
+  .panel .group-title { margin: 0 0 .4rem; font-size: .85rem; color: var(--ink-soft); }
   .panel ul { list-style: none; margin: 0; padding: 0; }
   .panel li { margin-bottom: .45rem; }
-  .panel small { display: block; color: #55606e; }
+  .panel small { display: block; color: var(--ink-soft); }
   .menu-btn { display: none; }
   @media (max-width: 767px) {
     .js .menu-btn { display: block; margin: 0 1rem .6rem; padding: .4rem .8rem; }
@@ -85,9 +94,11 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
     .menu-item.open > .panel { display: flex; }
     .menu-item.closed > .panel { display: none; }
   }
-  .site-footer { max-width: 46rem; margin: 0 auto; padding: 1rem; font-size: 0.85rem; color: #55606e; border-top: 1px solid #dde3ea; }
-  .notice { background: #fff6e0; border-left: 4px solid #e0a800; padding: 0.6rem 0.9rem; }
-  .badge { display: inline-block; background: #b00020; color: #fff; border-radius: 4px; padding: 0 0.5rem; font-size: 0.85rem; }
-  blockquote { margin: 0.4rem 0; padding-left: 0.8rem; border-left: 3px solid #c7d0da; color: #44505e; }
-  a { color: #1b4965; }
+  .site-footer { max-width: 46rem; margin: 0 auto; padding: 1rem; font-size: 0.85rem; color: var(--ink-soft); border-top: 1px solid var(--border); }
+  main.wide + .site-footer { max-width: 60rem; }
+  .notice { background: var(--warn-bg); color: var(--on-warn); border-left: 4px solid var(--accent); padding: 0.6rem 0.9rem; }
+  .badge { display: inline-block; background: var(--danger); color: var(--on-danger); border-radius: 4px; padding: 0 0.5rem; font-size: 0.85rem; }
+  blockquote { margin: 0.4rem 0; padding-left: 0.8rem; border-left: 3px solid var(--border); color: var(--ink-soft); }
+  a { color: var(--link); }
+  main a { text-decoration: underline; text-underline-offset: 3px; }
 </style>
