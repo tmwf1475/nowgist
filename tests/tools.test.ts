@@ -52,6 +52,7 @@ describe('converter, file and travel tools', () => {
     expect(group('area')).toBe('convert');
     expect(group('text-stats')).toBe('file');
     expect(group('world-clock')).toBe('travel');
+    expect(group('image-convert')).toBe('file');
   });
   it('names every world-clock zone in every locale', () => {
     for (const l of LOCALES) for (const z of ZONES) expect(t(l).worldClock.cities[z]).toBeTruthy();
