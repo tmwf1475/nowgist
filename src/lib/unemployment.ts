@@ -58,7 +58,7 @@ export type UnemploymentResult =
       total: number;
       rules: Rule[];
     }
-  | { ok: false; reason: 'invalid'; note: string };
+  | { ok: false; reason: 'invalid'; field: 'avgInsuredSalary' | 'dependants'; note: string };
 
 /**
  * Largest multiplier applied to the salary in cents: (6 + 2) tenths x 9 months. Every intermediate
@@ -70,17 +70,17 @@ const MAX_FACTOR = (BASE_TENTHS + MAX_SUPPLEMENT_TENTHS) * MONTHS_EXTENDED;
 export function unemploymentBenefit(i: UnemploymentInput): UnemploymentResult {
   const s = i.avgInsuredSalary;
   if (!Number.isFinite(s) || s < 1) {
-    return { ok: false, reason: 'invalid', note: 'avgInsuredSalary must be a finite number of at least 1' };
+    return { ok: false, reason: 'invalid', field: 'avgInsuredSalary', note: 'avgInsuredSalary must be a finite number of at least 1' };
   }
   const cents = Math.round(s * 100);
   if (!Number.isSafeInteger(cents * MAX_FACTOR)) {
-    return { ok: false, reason: 'invalid', note: 'avgInsuredSalary is too large to calculate exactly' };
+    return { ok: false, reason: 'invalid', field: 'avgInsuredSalary', note: 'avgInsuredSalary is too large to calculate exactly' };
   }
   if (cents / 100 !== s) {
-    return { ok: false, reason: 'invalid', note: 'avgInsuredSalary must have at most two decimal places' };
+    return { ok: false, reason: 'invalid', field: 'avgInsuredSalary', note: 'avgInsuredSalary must have at most two decimal places' };
   }
   if (!Number.isInteger(i.dependants) || i.dependants < 0) {
-    return { ok: false, reason: 'invalid', note: 'dependants must be a non-negative integer' };
+    return { ok: false, reason: 'invalid', field: 'dependants', note: 'dependants must be a non-negative integer' };
   }
   const supTenths = Math.min(i.dependants * PER_DEPENDANT_TENTHS, MAX_SUPPLEMENT_TENTHS);
   const months = i.age45AtExit || i.disabled ? MONTHS_EXTENDED : MONTHS_DEFAULT;

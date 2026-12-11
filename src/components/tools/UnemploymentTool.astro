@@ -38,19 +38,19 @@ const hasLaidOffPlan = !isEn && loadPlans().some((p) => p.id === 'laid-off');
 <h1>{s.heading}</h1>
 <p>{s.intro}<strong>{s.privacy}</strong></p>
 <noscript><p class="notice">{s.noscript}</p></noscript>
-<form id="tool-form" autocomplete="off">
-  <p><label>{s.salary} <input name="salary" type="number" min="0" step="any" inputmode="decimal" /></label></p>
+<form id="tool-form" autocomplete="off" novalidate>
+  <p><label>{s.salary} <input name="salary" type="number" aria-describedby="tool-error" min="0" step="any" inputmode="decimal" /></label></p>
   <p>{s.salaryHelp}</p>
   <blockquote lang="zh-Hant-TW">{s.salaryQuote}</blockquote>
   <p><a href={BLI_CALC} target="_blank" rel="noopener noreferrer" hreflang={zhLink}>{s.salarySource}</a>{s.newTab}</p>
   <p><label><input name="age45" type="checkbox" value="1" /> {s.age45}</label></p>
   <p>{s.age45Help}</p>
   <p><label><input name="disabled" type="checkbox" value="1" /> {s.disabled}</label></p>
-  <p><label>{s.dependants} <input name="dependants" type="number" min="0" step="1" value="0" inputmode="numeric" /></label></p>
+  <p><label>{s.dependants} <input name="dependants" type="number" aria-describedby="tool-error" min="0" step="1" value="0" inputmode="numeric" /></label></p>
   <p>{s.dependantsHelp}</p>
   <p><button type="submit" disabled>{s.submit}</button></p>
 </form>
-<p id="tool-error" class="notice" role="alert" hidden></p>
+<p id="tool-error" class="notice" role="alert" tabindex="-1" hidden></p>
 <div id="tool-out" aria-live="polite"></div>
 <p class="notice">{s.disclaimer}</p>
 {hasLaidOffPlan && <p><a href="/zh-tw/plan/laid-off/">{s.planLink}</a></p>}
@@ -95,11 +95,18 @@ const hasLaidOffPlan = !isEn && loadPlans().some((p) => p.id === 'laid-off');
       [RULES.dependantsDef.article, [m.ruleDefLabel!, m.ruleDefPara!]],
     ]);
     const submit = form.querySelector('button[type="submit"]') as HTMLButtonElement | null;
-    const fail = (msg: string) => { err.textContent = msg; err.hidden = false; out.replaceChildren(); };
-    form.addEventListener('input', () => { out.replaceChildren(); err.hidden = true; });
+    const clearInvalid = () => form.querySelectorAll('[aria-invalid]').forEach((n) => n.removeAttribute('aria-invalid'));
+    const fail = (msg: string, field: string) => {
+      out.replaceChildren();
+      clearInvalid();
+      form.querySelector(`[name="${field}"]`)?.setAttribute('aria-invalid', 'true');
+      err.textContent = msg; err.hidden = false; err.focus();
+    };
+    form.addEventListener('input', () => { out.replaceChildren(); err.hidden = true; clearInvalid(); });
     form.addEventListener('submit', (ev) => {
       ev.preventDefault();
       err.hidden = true;
+      clearInvalid();
       const salaryRaw = textField(form, 'salary').trim();
       const salary = salaryRaw === '' ? Number.NaN : Number(salaryRaw);
       const depRaw = textField(form, 'dependants').trim();
@@ -110,7 +117,7 @@ const hasLaidOffPlan = !isEn && loadPlans().some((p) => p.id === 'laid-off');
         disabled: textField(form, 'disabled') === '1',
         dependants,
       });
-      if (!r.ok) return fail(r.note.startsWith('dependants') ? m.errDependants! : m.errSalary!);
+      if (!r.ok) return fail(r.field === 'dependants' ? m.errDependants! : m.errSalary!, r.field);
       const counted = Math.round(r.dependantsRate * 10);
       const list = el('ul');
       list.append(

@@ -68,7 +68,7 @@ describe('unemploymentBenefit (就業保險法 §16, §19-1)', () => {
     expect(run({ avgInsuredSalary: 30000.55 })).toMatchObject({ ok: true, monthlyBase: 18000.33 });
     expect(run({ avgInsuredSalary: 1 })).toMatchObject({ ok: true, monthlyBase: 0.6 });
     for (const avgInsuredSalary of [30000.555, 0.5, 0.99, 0.01]) {
-      expect(run({ avgInsuredSalary })).toMatchObject({ ok: false, reason: 'invalid' });
+      expect(run({ avgInsuredSalary })).toMatchObject({ ok: false, reason: 'invalid', field: 'avgInsuredSalary' });
     }
   });
   it('rejects salaries too large to calculate exactly (no Infinity, no precision loss)', () => {
@@ -90,7 +90,7 @@ describe('unemploymentBenefit (就業保險法 §16, §19-1)', () => {
       expect(run({ avgInsuredSalary })).toMatchObject({ ok: false, reason: 'invalid' });
     }
     for (const dependants of [-1, 1.5, Number.NaN, Number.POSITIVE_INFINITY]) {
-      expect(run({ dependants })).toMatchObject({ ok: false, reason: 'invalid' });
+      expect(run({ dependants })).toMatchObject({ ok: false, reason: 'invalid', field: 'dependants' });
     }
   });
 });

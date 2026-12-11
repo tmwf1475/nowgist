@@ -7,7 +7,7 @@ const s = t(locale).qrTool;
 const i18n = {
   max: QR_MAX_CHARS, remaining: s.remaining, overBy: s.overBy, resultHeading: s.resultHeading, svgLabel: s.svgLabel,
   moduleInfo: s.moduleInfo, downloadSvg: s.downloadSvg, downloadPng: s.downloadPng,
-  errEmpty: s.errEmpty, errTooLong: s.errTooLong, errCapacity: s.errCapacity, errGeneric: s.errGeneric,
+  errEmpty: s.errEmpty, errTooLong: s.errTooLong, errCapacity: s.errCapacity, errCapacityL: s.errCapacityL, errGeneric: s.errGeneric,
 };
 const notes = [s.note1, s.note2, s.note3, s.note4];
 ---
@@ -76,7 +76,9 @@ const notes = [s.note1, s.note2, s.note3, s.note4];
     // Editing the text makes the displayed code stale: clear it rather than regenerate from unconfirmed text.
     area.addEventListener('input', () => {
       updateCount();
-      if (out.firstChild) { token++; revoke(); out.replaceChildren(); out.setAttribute('aria-busy', 'false'); }
+      // Always invalidate, so an in-flight run cannot publish a code for the old text.
+      token++; out.setAttribute('aria-busy', 'false');
+      if (out.firstChild) { revoke(); out.replaceChildren(); }
     });
     updateCount();
 
@@ -93,7 +95,7 @@ const notes = [s.note1, s.note2, s.note3, s.note4];
       if (text === '') return fail(m.errEmpty!, area);
       if (chars() > QR_MAX_CHARS) return fail(m.errTooLong!.replace('{max}', String(QR_MAX_CHARS)), area);
       const matrix = qrMatrix(text, levelSel.value as QrLevel);
-      if (!matrix) return fail(m.errCapacity!, area, levelSel);
+      if (!matrix) return levelSel.value === 'L' ? fail(m.errCapacityL!, area) : fail(m.errCapacity!, area, levelSel);
       out.setAttribute('aria-busy', 'true');
       try {
         const n = matrix.length;
