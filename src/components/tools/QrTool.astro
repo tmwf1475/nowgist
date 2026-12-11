@@ -73,7 +73,11 @@ const notes = [s.note1, s.note2, s.note3, s.note4];
       const n = chars();
       count.textContent = n > QR_MAX_CHARS ? fill(m.overBy!, n - QR_MAX_CHARS) : fill(m.remaining!, QR_MAX_CHARS - n);
     };
-    area.addEventListener('input', updateCount);
+    // Editing the text makes the displayed code stale: clear it rather than regenerate from unconfirmed text.
+    area.addEventListener('input', () => {
+      updateCount();
+      if (out.firstChild) { token++; revoke(); out.replaceChildren(); out.setAttribute('aria-busy', 'false'); }
+    });
     updateCount();
 
     const link = (href: string, name: string, label: string) => {

@@ -18,7 +18,7 @@ export function fileProblem(name: string, size: number, type: string): FileProbl
 }
 
 const RESERVED = /^(con|prn|aux|nul|com[1-9]|lpt[1-9])$/i;
-const BAD_CHARS = /[\u0000-\u001f\u007f-\u009f‎‏‪-‮⁦-⁩<>:"|?*]/g;
+const BAD_CHARS = /[\u0000-\u001f\u007f-\u009f\u200b-\u200d\ufeff‎‏‪-‮⁦-⁩<>:"|?*]/g;
 
 /** Original name without path or extension, safe as a download filename. */
 export function safeBaseName(name: string, maxLen = 80): string {

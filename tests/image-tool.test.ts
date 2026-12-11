@@ -34,6 +34,10 @@ describe('safeBaseName', () => {
     expect(safeBaseName('')).toBe('image');
     expect(safeBaseName('...hidden.png')).toBe('hidden');
   });
+  it('strips zero-width characters', () => {
+    expect(safeBaseName('a\u200bb\u200c\u200dc\ufeff.png')).toBe('abc');
+    expect(safeBaseName('\u200b\ufeff.png')).toBe('image');
+  });
   it('limits length by characters', () => {
     expect(Array.from(safeBaseName('長'.repeat(200) + '.png')).length).toBe(80);
   });
