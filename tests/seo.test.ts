@@ -2,8 +2,9 @@ import { describe, expect, it } from 'vitest';
 import { loadSubsidies } from '../src/lib/load';
 import { subsidySchema } from '../src/lib/schema';
 import {
-  DESCRIPTION_MAX_CHARS, NO_ELIGIBILITY_TEXT, SEARCH_NAMES, TITLE_MAX_WIDTH,
-  displayWidth, eligibilitySentences, subsidyDescription, subsidyTitle, subsidyTitles,
+  AGE_SENTENCE_SUPPRESSED, DESCRIPTION_MAX_CHARS, NO_ELIGIBILITY_TEXT, SEARCH_NAMES, TITLE_MAX_WIDTH,
+  ageSentenceSuppressed, displayWidth, eligibilitySentences, incomeSentenceAllowed, lawChangeNotices,
+  sourceLinkLabel, subsidyDescription, subsidyTitle, subsidyTitles,
 } from '../src/lib/seo';
 import { makeSubsidy } from './helpers';
 
@@ -108,6 +109,29 @@ describe('subsidyTitle', () => {
     expect(titles.get('c')).toBe('別的補助｜誰能領、領多少、怎麼申請 | NowGist');
   });
 
+  it('when the agency does not disambiguate, falls back to the full name, then the id', () => {
+    const names = { a: '同名', b: '同名', c: '同名', d: '同名' };
+    const titles = subsidyTitles([
+      { id: 'a', name: '甲補助', agency: '同機關' },
+      { id: 'b', name: '乙補助', agency: '同機關' },
+    ], names);
+    expect(titles.get('a')).toBe('甲補助｜誰能領、領多少、怎麼申請 | NowGist');
+    expect(titles.get('b')).toBe('乙補助｜誰能領、領多少、怎麼申請 | NowGist');
+    const byId2 = subsidyTitles([
+      { id: 'c', name: '丙補助', agency: '同機關' },
+      { id: 'd', name: '丙補助', agency: '同機關' },
+    ], names);
+    expect(byId2.get('c')).toBe('同名（c）｜誰能領、領多少、怎麼申請 | NowGist');
+    expect(byId2.get('d')).toBe('同名（d）｜誰能領、領多少、怎麼申請 | NowGist');
+  });
+
+  it('throws only if titles still collide after every fallback', () => {
+    expect(() => subsidyTitles([
+      { id: 'e', name: '同', agency: '同' },
+      { id: 'e', name: '同', agency: '同' },
+    ])).toThrow(/duplicate subsidy titles/);
+  });
+
   it('real data: titles are unique and follow the width rule', () => {
     const titles = subsidyTitles(real);
     expect(new Set(titles.values()).size).toBe(real.length);
@@ -135,29 +159,78 @@ describe('subsidyDescription', () => {
     expect(subsidyDescription({ summary })).toBe(`${'甲'.repeat(80)}…`);
   });
 
+  it('treats ； as a clause mark: never ends on a dangling ；', () => {
+    const summary = `${'甲'.repeat(60)}；${'乙'.repeat(40)}，${'丙'.repeat(20)}。`;
+    expect(subsidyDescription({ summary })).toBe(`${'甲'.repeat(60)}；${'乙'.repeat(40)}…`);
+    const taoyuan = subsidyDescription(byId.get('taoyuan-birth-subsidy')!);
+    expect(taoyuan.endsWith('；')).toBe(false);
+    expect(taoyuan.endsWith('…') || taoyuan.endsWith('。')).toBe(true);
+  });
+
   it('real data: every description is a prefix of the summary within the limit', () => {
     for (const s of real) {
       const d = subsidyDescription(s);
       expect([...d].length, s.id).toBeLessThanOrEqual(DESCRIPTION_MAX_CHARS);
       expect(s.summary.startsWith(d.replace(/…$/, '')), s.id).toBe(true);
       expect(d.length, s.id).toBeGreaterThan(20);
+      expect(d, s.id).not.toMatch(/[；，、：]$/);
     }
   });
 });
 
-describe('eligibilitySentences', () => {
-  const sub = (eligibility: Record<string, unknown>) => subsidySchema.parse(makeSubsidy({ eligibility, status: 'needs-review' }));
+const AGE_SENTENCE = /^(年滿|未滿) \d+ 歲/;
 
-  it('age only', () => {
-    expect(eligibilitySentences(sub({ minAge: 65 }))).toEqual(['年齡需滿 65 歲']);
-    expect(eligibilitySentences(sub({ maxAge: 64 }))).toEqual(['年齡需在 64 歲以下']);
-    expect(eligibilitySentences(sub({ minAge: 18, maxAge: 45 }))).toEqual(['年齡需滿 18 歲、且在 45 歲以下']);
+describe('eligibilitySentences', () => {
+  const sub = (eligibility: Record<string, unknown>, evidence: { field: string; quote: string }[] = [], id = 'sample-x') =>
+    subsidySchema.parse(makeSubsidy({ id, eligibility, evidence, status: 'needs-review' }));
+
+  it('age only: 年滿 X 歲 / 未滿 maxAge+1 歲 (same meaning as the checker: age <= maxAge)', () => {
+    expect(eligibilitySentences(sub({ minAge: 65 }))).toEqual(['年滿 65 歲']);
+    expect(eligibilitySentences(sub({ maxAge: 64 }))).toEqual(['未滿 65 歲']);
+    expect(eligibilitySentences(sub({ minAge: 16, maxAge: 64 }))).toEqual(['年滿 16 歲、未滿 65 歲']);
   });
 
-  it('counties, statuses and income bands use the site labels', () => {
+  it('suppresses the age sentence when an age quote uses 或, 出生 or a year-end date', () => {
+    for (const quote of ['年滿六十五歲或原住民年滿五十五歲', '凡於93年1月1日至102年12月31日出生', '計算至當年 12 月 31 日', '至當年十二月三十一日止']) {
+      const s = sub({ minAge: 65, manualChecks: ['看公告'] }, [{ field: 'minAge', quote }]);
+      expect(ageSentenceSuppressed(s), quote).toBe(true);
+      expect(eligibilitySentences(s), quote).toEqual(['須自行確認：看公告']);
+    }
+    const plain = sub({ minAge: 65 }, [{ field: 'minAge', quote: '年滿六十五歲' }]);
+    expect(eligibilitySentences(plain)).toEqual(['年滿 65 歲']);
+    // other fields' quotes do not matter
+    expect(eligibilitySentences(sub({ minAge: 65 }, [{ field: 'amount', quote: '出生後一年內' }]))).toEqual(['年滿 65 歲']);
+  });
+
+  it('explicit AGE_SENTENCE_SUPPRESSED ids exist and render no age sentence', () => {
+    expect(AGE_SENTENCE_SUPPRESSED.size).toBeGreaterThan(0);
+    for (const id of AGE_SENTENCE_SUPPRESSED) {
+      const s = byId.get(id);
+      expect(s, id).toBeDefined();
+      expect(eligibilitySentences(s!).some((x) => AGE_SENTENCE.test(x)), id).toBe(false);
+    }
+    for (const id of ['culture-coin-2026', 'kaohsiung-chongyang-respect-elder-gift', 'public-pneumococcal-vaccine-adult']) {
+      expect(ageSentenceSuppressed(byId.get(id)!), id).toBe(true);
+    }
+  });
+
+  it('counties use the stored list; statuses are never shown', () => {
     expect(eligibilitySentences(sub({ counties: ['臺北市', '新北市'] }))).toEqual(['適用縣市：臺北市、新北市']);
-    expect(eligibilitySentences(sub({ statuses: ['student', 'jobseeker'] }))).toEqual(['適用身分：學生、待業中']);
-    expect(eligibilitySentences(sub({ incomeBands: ['low', 'midlow'] }))).toEqual(['適用所得級距：低收入戶、中低收入戶']);
+    expect(eligibilitySentences(sub({ statuses: ['student', 'jobseeker'] }))).toEqual([]);
+    for (const s of real) expect(eligibilitySentences(s).join(''), s.id).not.toContain('適用身分');
+  });
+
+  it('income bands only when an incomeBands quote names every band', () => {
+    const both = sub({ incomeBands: ['low', 'midlow'] }, [{ field: 'incomeBands', quote: '本市列冊低收入戶或中低收入戶' }]);
+    expect(eligibilitySentences(both)).toEqual(['適用所得級距：低收入戶、中低收入戶']);
+    const lowOnlyQuote = sub({ incomeBands: ['low', 'midlow'] }, [{ field: 'incomeBands', quote: '低收入戶參加全民健康保險之保險費' }]);
+    expect(incomeSentenceAllowed(lowOnlyQuote)).toBe(false);
+    const midlowOnly = sub({ incomeBands: ['low'] }, [{ field: 'incomeBands', quote: '中低收入戶之家庭成員' }]);
+    expect(incomeSentenceAllowed(midlowOnly)).toBe(false);
+    const notAHousehold = sub({ incomeBands: ['midlow'] }, [{ field: 'incomeBands', quote: '符合中低收入老人生活津貼發給辦法第二條規定' }]);
+    expect(eligibilitySentences(notAHousehold)).toEqual([]);
+    expect(eligibilitySentences(sub({ incomeBands: ['low'] }))).toEqual([]);
+    expect(incomeSentenceAllowed(byId.get('tainan-midlow-elder-hospital-caregiver-subsidy')!)).toBe(false);
   });
 
   it('children and renting only when required', () => {
@@ -165,25 +238,43 @@ describe('eligibilitySentences', () => {
     expect(eligibilitySentences(sub({ requiresChildren: false, requiresRenting: false }))).toEqual([]);
   });
 
-  it('manual checks verbatim, after the structured fields', () => {
-    expect(eligibilitySentences(sub({ minAge: 20, counties: ['臺北市'], manualChecks: ['需無自有住宅', '每年公告受理期間'] }))).toEqual([
-      '年齡需滿 20 歲', '適用縣市：臺北市', '須自行確認：需無自有住宅', '須自行確認：每年公告受理期間',
+  it('manual checks verbatim, after the structured fields; law-change notices are kept apart', () => {
+    const s = sub({ minAge: 20, counties: ['臺北市'], manualChecks: ['需無自有住宅', '【預告・尚未施行】修法說明', '每年公告受理期間'] });
+    expect(eligibilitySentences(s)).toEqual([
+      '年滿 20 歲', '適用縣市：臺北市', '須自行確認：需無自有住宅', '須自行確認：每年公告受理期間',
     ]);
+    expect(lawChangeNotices(s)).toEqual(['【預告・尚未施行】修法說明']);
+    expect(lawChangeNotices(byId.get('unemployment-benefit')!).length).toBeGreaterThan(0);
   });
 
   it('nothing known: empty list (the page then shows the fallback text), never 全國適用', () => {
     expect(eligibilitySentences(sub({}))).toEqual([]);
     expect(NO_ELIGIBILITY_TEXT).toBe('資格條件請見官方公告（待確認）');
     for (const s of real) {
-      const generated = eligibilitySentences({ eligibility: { ...s.eligibility, manualChecks: [] } }).join('');
+      const generated = eligibilitySentences({ ...s, eligibility: { ...s.eligibility, manualChecks: [] } }).join('');
       expect(generated, s.id).not.toMatch(/全國|不限縣市|未限定/);
     }
   });
 
-  it('real data: one sentence per manual check, quoted verbatim', () => {
+  it('real data: every non-notice manual check appears verbatim, notices never do', () => {
     for (const s of real) {
       const out = eligibilitySentences(s);
-      for (const m of s.eligibility.manualChecks) expect(out, s.id).toContain(`須自行確認：${m}`);
+      for (const m of s.eligibility.manualChecks) {
+        if (m.startsWith('【')) expect(out.join(''), s.id).not.toContain(m);
+        else expect(out, s.id).toContain(`須自行確認：${m}`);
+      }
     }
+  });
+});
+
+describe('sourceLinkLabel', () => {
+  it('labels law-database links 法規原文 and others 相關連結', () => {
+    expect(sourceLinkLabel('https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0050068')).toBe('法規原文');
+    expect(sourceLinkLabel('https://outlaw.kcg.gov.tw/LawContent.aspx?id=GL000578')).toBe('法規原文');
+    expect(sourceLinkLabel('https://law01.tainan.gov.tw/x')).toBe('法規原文');
+    expect(sourceLinkLabel('https://laws.gov.taipei/x')).toBe('法規原文');
+    expect(sourceLinkLabel('https://web.law.ntpc.gov.tw/x')).toBe('法規原文');
+    expect(sourceLinkLabel('https://www.bli.gov.tw/0004856.html')).toBe('相關連結');
+    expect(sourceLinkLabel('https://thd.taichung.gov.tw/media/1.pdf')).toBe('相關連結');
   });
 });

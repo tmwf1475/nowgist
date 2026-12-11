@@ -2,7 +2,7 @@
 import Base from '../../../layouts/Base.astro';
 import { CATEGORY_LABELS } from '../../../lib/labels';
 import { loadSubsidies } from '../../../lib/load';
-import { NO_ELIGIBILITY_TEXT, eligibilitySentences, subsidyDescription, subsidyTitles } from '../../../lib/seo';
+import { NO_ELIGIBILITY_TEXT, eligibilitySentences, lawChangeNotices, sourceLinkLabel, subsidyDescription, subsidyTitles } from '../../../lib/seo';
 
 export function getStaticPaths() {
   const all = loadSubsidies();
@@ -12,6 +12,7 @@ export function getStaticPaths() {
 
 const { s, title } = Astro.props;
 const who = eligibilitySentences(s);
+const notices = lawChangeNotices(s);
 const reportUrl = `https://github.com/tmwf1475/nowgist/issues/new?title=${encodeURIComponent('資料更正：' + s.name)}`;
 const FIELD_LABELS: Record<string, string> = {
   amount: '金額', deadline: '截止日', minAge: '最低年齡', maxAge: '最高年齡', counties: '適用縣市',
@@ -34,12 +35,18 @@ const FIELD_LABELS: Record<string, string> = {
   ) : (
     <p>{NO_ELIGIBILITY_TEXT}</p>
   )}
+  {notices.length > 0 && (
+    <aside class="notice law-change">
+      <h3>法規變動預告</h3>
+      {notices.map((n) => <p>{n}</p>)}
+    </aside>
+  )}
   <h2>領多少</h2>
   <p>{s.amount}</p>
   <h2>怎麼申請</h2>
   <p>{s.howToApply}</p>
   <p>{s.deadline ? `截止日：${s.deadline}` : '無固定截止日（請依官方公告）'}</p>
-  <p>官方公告：<a href={s.sourceUrl} rel="nofollow noopener">{s.agency}</a></p>
+  <p>{sourceLinkLabel(s.sourceUrl)}：<a href={s.sourceUrl} rel="nofollow noopener">{s.agency}</a></p>
 
   <h2>原文依據</h2>
   {s.evidence.map((e) => (

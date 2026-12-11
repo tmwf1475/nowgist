@@ -1,5 +1,5 @@
-import { INCOME_LABELS, STATUS_LABELS } from './labels';
-import type { Subsidy } from './schema';
+import { INCOME_LABELS } from './labels';
+import type { IncomeBand, Subsidy } from './schema';
 
 type TitleInput = Pick<Subsidy, 'id' | 'name' | 'agency'> & { expired?: boolean };
 
@@ -12,8 +12,6 @@ type TitleInput = Pick<Subsidy, 'id' | 'name' | 'agency'> & { expired?: boolean 
 export const SEARCH_NAMES: Record<string, string> = {
   // housing
   'central-rent-subsidy-300b': '中央擴大租金補貼',
-  'disability-rent-and-home-loan-subsidy': '身心障礙者房屋租金補貼',
-  'self-purchase-housing-loan-interest-subsidy': '自購住宅貸款利息補貼',
   // family and birth
   'childcare-allowance-under-2': '育兒津貼',
   'childcare-subsidy-under-2': '托育補助',
@@ -32,7 +30,7 @@ export const SEARCH_NAMES: Record<string, string> = {
   'micro-startup-phoenix-loan': '鳳凰貸款',
   'charge-up-in-service-training': '充電起飛計畫',
   // labor / national pension and old age
-  'labor-insurance-old-age-benefit': '勞保老年年金',
+  'labor-insurance-old-age-benefit': '勞保老年給付',
   'labor-insurance-disability-benefit': '勞保失能給付',
   'labor-insurance-death-benefit': '勞保死亡給付',
   'labor-pension-retirement-benefit': '勞工退休金（勞退新制）',
@@ -48,18 +46,17 @@ export const SEARCH_NAMES: Record<string, string> = {
   // low income, health insurance and others
   'low-income-living-assistance': '低收入戶生活扶助',
   'low-income-nhi-premium-subsidy': '低收入戶與中低收入戶健保費補助',
-  'nhi-premium-government-subsidy': '健保保費政府補助',
   'emergency-relief': '急難紓困',
   'special-circumstances-family-assistance': '特殊境遇家庭扶助',
   // education
   'student-loan-tuition': '就學貸款',
-  'college-disadvantaged-student-grant': '弱勢學生助學金',
+  'college-disadvantaged-student-grant': '大專校院弱勢學生助學金',
   'tuition-waiver-low-income-students': '低收入戶及中低收入戶學雜費減免',
   // other
   'culture-coin-2026': '文化幣',
   'public-flu-vaccine-2026': '公費流感疫苗',
   'free-cancer-screening': '免費癌症篩檢',
-  'hpv-school-vaccine': '公費 HPV 疫苗',
+  'hpv-school-vaccine': '國中生公費 HPV 疫苗',
   'home-appliance-replacement-subsidy': '家電汰舊換新節能補助',
 };
 
@@ -84,34 +81,42 @@ function pickTitle(label: string): string {
   return options.find((t) => displayWidth(t) <= TITLE_MAX_WIDTH) ?? options[options.length - 1];
 }
 
-function baseLabel(s: TitleInput): string {
-  return `${SEARCH_NAMES[s.id] ?? s.name}${s.expired ? '（已截止）' : ''}`;
+type Names = Record<string, string>;
+const expiredMark = (s: TitleInput) => (s.expired ? '（已截止）' : '');
+
+/**
+ * Title labels from least to most specific: search name (or name); plus agency; the full official
+ * name; the search name plus the id. Used only to break collisions.
+ */
+function labelAt(s: TitleInput, level: number, names: Names): string {
+  const shown = names[s.id] ?? s.name;
+  if (level === 0) return `${shown}${expiredMark(s)}`;
+  if (level === 1) return `${shown}（${s.agency}）${expiredMark(s)}`;
+  if (level === 2) return `${s.name}${expiredMark(s)}`;
+  return `${shown}（${s.id}）${expiredMark(s)}`;
 }
 
 /** Search-friendly page title for one subsidy (without cross-page disambiguation). */
-export function subsidyTitle(s: TitleInput): string {
-  return pickTitle(baseLabel(s));
+export function subsidyTitle(s: TitleInput, names: Names = SEARCH_NAMES): string {
+  return pickTitle(labelAt(s, 0, names));
 }
 
 /**
- * Titles for every subsidy, unique across the set: when two subsidies would share a title, each of
- * them gets its agency added to the label.
+ * Titles for every subsidy, unique across the set. Colliding subsidies step to a more specific
+ * label (agency, then full official name, then id); throws only if titles still collide.
  */
-export function subsidyTitles(list: TitleInput[]): Map<string, string> {
-  const base = new Map(list.map((s) => [s.id, subsidyTitle(s)]));
-  const counts = new Map<string, number>();
-  for (const t of base.values()) counts.set(t, (counts.get(t) ?? 0) + 1);
-  const out = new Map<string, string>();
-  for (const s of list) {
-    const t = base.get(s.id)!;
-    out.set(s.id, counts.get(t)! > 1 ? pickTitle(`${SEARCH_NAMES[s.id] ?? s.name}（${s.agency}）${s.expired ? '（已截止）' : ''}`) : t);
+export function subsidyTitles(list: TitleInput[], names: Names = SEARCH_NAMES): Map<string, string> {
+  const level = list.map(() => 0);
+  for (;;) {
+    const titles = list.map((s, i) => pickTitle(labelAt(s, level[i], names)));
+    const count = new Map<string, number>();
+    for (const t of titles) count.set(t, (count.get(t) ?? 0) + 1);
+    const colliding = titles.flatMap((t, i) => (count.get(t)! > 1 ? [i] : []));
+    if (colliding.length === 0) return new Map(list.map((s, i) => [s.id, titles[i]]));
+    const bumpable = colliding.filter((i) => level[i] < 3);
+    if (bumpable.length === 0) throw new Error(`duplicate subsidy titles: ${colliding.map((i) => list[i].id).join(', ')}`);
+    for (const i of bumpable) level[i] += 1;
   }
-  const seen = new Set<string>();
-  for (const [id, t] of out) {
-    if (seen.has(t)) throw new Error(`duplicate subsidy title for ${id}: ${t}`);
-    seen.add(t);
-  }
-  return out;
 }
 
 export const DESCRIPTION_MAX_CHARS = 110;
@@ -126,9 +131,9 @@ export function subsidyDescription(s: Pick<Subsidy, 'summary'>): string {
     for (let i = head.length - 1; i >= 0; i -= 1) if (marks.includes(head[i])) return i;
     return -1;
   };
-  const sentence = lastIndex('。！？；');
+  const sentence = lastIndex('。！？');
   if (sentence >= 0) return head.slice(0, sentence + 1).join('');
-  const clause = lastIndex('，、：）');
+  const clause = lastIndex('，、：；）');
   if (clause >= 0) return `${head.slice(0, head[clause] === '）' ? clause + 1 : clause).join('')}…`;
   return `${head.slice(0, DESCRIPTION_MAX_CHARS - 1).join('')}…`;
 }
@@ -136,21 +141,70 @@ export function subsidyDescription(s: Pick<Subsidy, 'summary'>): string {
 export const NO_ELIGIBILITY_TEXT = '資格條件請見官方公告（待確認）';
 
 /**
- * The structured eligibility as plain sentences, using only fields that are present. Wording
- * follows the checker in eligibility.ts (minAge: age >= minAge; maxAge: age <= maxAge). An absent
- * field produces no sentence: absence means "not recorded", not "no restriction".
+ * Subsidies whose age rule is defined by birth date, alternative paths or sub-groups in the source,
+ * so minAge/maxAge are only an approximation for the checker. The manualChecks carry the exact rule;
+ * the page renders no age sentence for them.
  */
-export function eligibilitySentences(s: Pick<Subsidy, 'eligibility'>): string[] {
+export const AGE_SENTENCE_SUPPRESSED = new Set([
+  'culture-coin-2026', // 13-22歲 defined by birth dates (93/1/1-102/12/31); minAge 12 is a checker approximation
+  'kaohsiung-chongyang-respect-elder-gift', // 年滿六十五歲或原住民年滿五十五歲, counted to year end
+  'public-pneumococcal-vaccine-adult', // minAge 19 is only the high-risk band; 65+ and 55-64 原住民 are other groups
+]);
+
+type SentenceInput = Pick<Subsidy, 'eligibility'> & Partial<Pick<Subsidy, 'id' | 'evidence'>>;
+
+/** Age quotes that define age by birth date, year end, or alternatives cannot be restated as a plain range. */
+const AGE_QUOTE_UNSAFE = /或|出生|12\s*月\s*31\s*日|十二月三十一日/;
+
+export function ageSentenceSuppressed(s: SentenceInput): boolean {
+  if (s.id && AGE_SENTENCE_SUPPRESSED.has(s.id)) return true;
+  return (s.evidence ?? []).some((e) => (e.field === 'minAge' || e.field === 'maxAge') && AGE_QUOTE_UNSAFE.test(e.quote));
+}
+
+/** Does the quote state this income band in so many words (低收入戶 not as part of 中低收入戶)? */
+function quoteStatesBand(quote: string, band: IncomeBand): boolean {
+  if (band === 'low') return /(^|[^中])低收入戶/.test(quote);
+  return quote.includes(INCOME_LABELS[band]);
+}
+
+/** Income bands are shown only when an incomeBands evidence quote names every listed band. */
+export function incomeSentenceAllowed(s: SentenceInput): boolean {
+  const bands = s.eligibility.incomeBands ?? [];
+  const quotes = (s.evidence ?? []).filter((e) => e.field === 'incomeBands').map((e) => e.quote);
+  return bands.length > 0 && bands.every((b) => quotes.some((q) => quoteStatesBand(q, b)));
+}
+
+/** manualChecks that start with 【 are law-change notices, not eligibility conditions. */
+export const isLawChangeNotice = (check: string) => check.startsWith('【');
+
+export function lawChangeNotices(s: Pick<Subsidy, 'eligibility'>): string[] {
+  return (s.eligibility.manualChecks ?? []).filter(isLawChangeNotice);
+}
+
+/**
+ * The structured eligibility as plain sentences, using only fields that are present and safe to
+ * restate. minAge means age >= minAge and maxAge means age <= maxAge (eligibility.ts), written as
+ * 年滿 X 歲 / 未滿 maxAge+1 歲. An absent field produces no sentence: absence means "not recorded",
+ * not "no restriction". The checker's coarse statuses are not shown (not an eligibility fact).
+ */
+export function eligibilitySentences(s: SentenceInput): string[] {
   const e = s.eligibility;
   const out: string[] = [];
-  if (e.minAge !== undefined && e.maxAge !== undefined) out.push(`年齡需滿 ${e.minAge} 歲、且在 ${e.maxAge} 歲以下`);
-  else if (e.minAge !== undefined) out.push(`年齡需滿 ${e.minAge} 歲`);
-  else if (e.maxAge !== undefined) out.push(`年齡需在 ${e.maxAge} 歲以下`);
+  if (!ageSentenceSuppressed(s)) {
+    if (e.minAge !== undefined && e.maxAge !== undefined) out.push(`年滿 ${e.minAge} 歲、未滿 ${e.maxAge + 1} 歲`);
+    else if (e.minAge !== undefined) out.push(`年滿 ${e.minAge} 歲`);
+    else if (e.maxAge !== undefined) out.push(`未滿 ${e.maxAge + 1} 歲`);
+  }
   if (e.counties && e.counties.length > 0) out.push(`適用縣市：${e.counties.join('、')}`);
-  if (e.statuses && e.statuses.length > 0) out.push(`適用身分：${e.statuses.map((x) => STATUS_LABELS[x]).join('、')}`);
-  if (e.incomeBands && e.incomeBands.length > 0) out.push(`適用所得級距：${e.incomeBands.map((x) => INCOME_LABELS[x]).join('、')}`);
+  if (incomeSentenceAllowed(s)) out.push(`適用所得級距：${e.incomeBands!.map((x) => INCOME_LABELS[x]).join('、')}`);
   if (e.requiresChildren === true) out.push('需有子女');
   if (e.requiresRenting === true) out.push('需為租屋者');
-  for (const m of e.manualChecks ?? []) out.push(`須自行確認：${m}`);
+  for (const m of e.manualChecks ?? []) if (!isLawChangeNotice(m)) out.push(`須自行確認：${m}`);
   return out;
+}
+
+/** Label for the official link in 怎麼申請: law-database hosts are 法規原文, anything else 相關連結. */
+export function sourceLinkLabel(url: string): string {
+  const host = new URL(url).host;
+  return /(^|\.)(out)?laws?\d*\./.test(host) ? '法規原文' : '相關連結';
 }
