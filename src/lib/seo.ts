@@ -156,6 +156,8 @@ type SentenceInput = Pick<Subsidy, 'eligibility'> & Partial<Pick<Subsidy, 'id' |
 /** Age quotes that define age by birth date, year end, or alternatives cannot be restated as a plain range. */
 const AGE_QUOTE_UNSAFE = /或|出生|12\s*月\s*31\s*日|十二月三十一日/;
 
+export const AGE_QUOTE_PREFIX = '年齡條件（官方原文）：';
+
 export function ageSentenceSuppressed(s: SentenceInput): boolean {
   if (s.id && AGE_SENTENCE_SUPPRESSED.has(s.id)) return true;
   return (s.evidence ?? []).some((e) => (e.field === 'minAge' || e.field === 'maxAge') && AGE_QUOTE_UNSAFE.test(e.quote));
@@ -194,6 +196,10 @@ export function eligibilitySentences(s: SentenceInput): string[] {
     if (e.minAge !== undefined && e.maxAge !== undefined) out.push(`年滿 ${e.minAge} 歲、未滿 ${e.maxAge + 1} 歲`);
     else if (e.minAge !== undefined) out.push(`年滿 ${e.minAge} 歲`);
     else if (e.maxAge !== undefined) out.push(`未滿 ${e.maxAge + 1} 歲`);
+  } else {
+    // The plain range would mislead, so show the source's own age wording instead.
+    const quotes = (s.evidence ?? []).filter((x) => x.field === 'minAge' || x.field === 'maxAge').map((x) => x.quote);
+    for (const q of [...new Set(quotes)]) out.push(`${AGE_QUOTE_PREFIX}「${q}」`);
   }
   if (e.counties && e.counties.length > 0) out.push(`適用縣市：${e.counties.join('、')}`);
   if (incomeSentenceAllowed(s)) out.push(`適用所得級距：${e.incomeBands!.map((x) => INCOME_LABELS[x]).join('、')}`);

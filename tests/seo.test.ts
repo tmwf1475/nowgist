@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { loadSubsidies } from '../src/lib/load';
 import { subsidySchema } from '../src/lib/schema';
 import {
-  AGE_SENTENCE_SUPPRESSED, DESCRIPTION_MAX_CHARS, NO_ELIGIBILITY_TEXT, SEARCH_NAMES, TITLE_MAX_WIDTH,
+  AGE_QUOTE_PREFIX, AGE_SENTENCE_SUPPRESSED, DESCRIPTION_MAX_CHARS, NO_ELIGIBILITY_TEXT, SEARCH_NAMES, TITLE_MAX_WIDTH,
   ageSentenceSuppressed, displayWidth, eligibilitySentences, incomeSentenceAllowed, lawChangeNotices,
   sourceLinkLabel, subsidyDescription, subsidyTitle, subsidyTitles,
 } from '../src/lib/seo';
@@ -194,12 +194,38 @@ describe('eligibilitySentences', () => {
     for (const quote of ['年滿六十五歲或原住民年滿五十五歲', '凡於93年1月1日至102年12月31日出生', '計算至當年 12 月 31 日', '至當年十二月三十一日止']) {
       const s = sub({ minAge: 65, manualChecks: ['看公告'] }, [{ field: 'minAge', quote }]);
       expect(ageSentenceSuppressed(s), quote).toBe(true);
-      expect(eligibilitySentences(s), quote).toEqual(['須自行確認：看公告']);
+      expect(eligibilitySentences(s), quote).toEqual([`年齡條件（官方原文）：「${quote}」`, '須自行確認：看公告']);
     }
     const plain = sub({ minAge: 65 }, [{ field: 'minAge', quote: '年滿六十五歲' }]);
     expect(eligibilitySentences(plain)).toEqual(['年滿 65 歲']);
     // other fields' quotes do not matter
     expect(eligibilitySentences(sub({ minAge: 65 }, [{ field: 'amount', quote: '出生後一年內' }]))).toEqual(['年滿 65 歲']);
+  });
+
+  it('suppressed age: shows the verbatim age quotes, de-duplicated, or nothing without a quote', () => {
+    const same = '13-22歲:凡於93年1月1日至102年12月31日出生';
+    expect(eligibilitySentences(sub({ minAge: 12, maxAge: 22 }, [{ field: 'minAge', quote: same }, { field: 'maxAge', quote: same }])))
+      .toEqual([`年齡條件（官方原文）：「${same}」`]);
+    expect(eligibilitySentences(sub({ minAge: 55, maxAge: 64 }, [{ field: 'minAge', quote: '年滿55歲或領有證明' }, { field: 'maxAge', quote: '至年滿65歲前一個月為止' }])))
+      .toEqual(['年齡條件（官方原文）：「年滿55歲或領有證明」', '年齡條件（官方原文）：「至年滿65歲前一個月為止」']);
+    // suppressed by the explicit set (no unsafe words in the quote)
+    const bySet = sub({ minAge: 19 }, [{ field: 'minAge', quote: '65歲(含)以上長者、19-64歲高風險對象' }], 'public-pneumococcal-vaccine-adult');
+    expect(eligibilitySentences(bySet)).toEqual(['年齡條件（官方原文）：「65歲(含)以上長者、19-64歲高風險對象」']);
+    // suppressed by the set but no age quote: nothing is added
+    expect(eligibilitySentences(sub({ minAge: 19 }, [], 'public-pneumococcal-vaccine-adult'))).toEqual([]);
+  });
+
+  it('real data: every subsidy with a suppressed age sentence still shows age info (the verbatim quote)', () => {
+    const suppressed = real.filter((s) => (s.eligibility.minAge !== undefined || s.eligibility.maxAge !== undefined) && ageSentenceSuppressed(s));
+    expect(suppressed.map((s) => s.id)).toEqual(expect.arrayContaining([...AGE_SENTENCE_SUPPRESSED]));
+    for (const s of suppressed) {
+      const quoteLines = eligibilitySentences(s).filter((x) => x.startsWith(AGE_QUOTE_PREFIX));
+      expect(quoteLines.length, s.id).toBeGreaterThan(0);
+      for (const line of quoteLines) {
+        const quote = line.slice(AGE_QUOTE_PREFIX.length + 1, -1);
+        expect(s.evidence.some((e) => (e.field === 'minAge' || e.field === 'maxAge') && e.quote === quote), s.id).toBe(true);
+      }
+    }
   });
 
   it('explicit AGE_SENTENCE_SUPPRESSED ids exist and render no age sentence', () => {
