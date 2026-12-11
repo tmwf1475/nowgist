@@ -40,3 +40,13 @@ export function altPath(pathname: string, to: Locale): string | null {
   if (SHARED.has(pathname)) return pathname;
   return to === 'en' ? mapPrefix(pathname, '/zh-tw/', '/en/') : mapPrefix(pathname, '/en/', '/zh-tw/');
 }
+
+/** Flipped to true in Task 5 once the /en/ pages exist; gates the language switcher and en hreflang. */
+export const EN_PAGES_READY = false;
+
+/** Language-switcher target (the other language), or null when no switcher should render. */
+export function switchTarget(pathname: string, current: Locale, ready: boolean): { locale: Locale; href: string } | null {
+  if (!ready || SHARED.has(pathname)) return null;
+  const other: Locale = current === 'zh' ? 'en' : 'zh';
+  return { locale: other, href: altPath(pathname, other) ?? (other === 'en' ? '/en/' : '/zh-tw/') };
+}

@@ -62,3 +62,17 @@ describe('TOOL_LINKS', () => {
     for (const l of TOOL_LINKS) expect(l.href.startsWith('/zh-tw/tools/')).toBe(true);
   });
 });
+
+describe('buildNav en', () => {
+  it('returns only the tools group with /en/tools/ links', () => {
+    const nav = buildNav([], 'en');
+    expect(nav.map((n) => n.label)).toEqual(['Tools & calculators']);
+    const links = nav[0]!.groups.flatMap((g) => g.links);
+    expect(links).toHaveLength(3);
+    for (const l of links) expect(l.href).toMatch(/^\/en\/tools\//);
+  });
+  it('zh default is unchanged', () => {
+    expect(buildNav(['birth'], 'zh')).toEqual(buildNav(['birth']));
+    expect(buildNav(['birth']).map((n) => n.label)).toEqual(['補助查詢', '工具與試算', '關於本站']);
+  });
+});

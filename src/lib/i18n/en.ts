@@ -14,6 +14,10 @@ export const en: Strings = {
     about: 'About',
     laborGroup: 'Labor rights calculators',
     compareGroup: 'Comparisons',
+    menuButton: 'Menu',
+    mainLabel: 'Main menu',
+    expand: 'Open {label} menu',
+    newTab: ' (opens in a new tab)',
   },
   lang: {
     zh: '中文',

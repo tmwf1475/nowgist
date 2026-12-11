@@ -14,6 +14,10 @@ export const zh = {
     about: '關於本站',
     laborGroup: '勞工權益試算',
     compareGroup: '比較',
+    menuButton: '選單',
+    mainLabel: '主選單',
+    expand: '展開{label}選單',
+    newTab: '（開新分頁）',
   },
   lang: {
     zh: '中文',

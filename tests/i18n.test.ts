@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { altPath, fmt, formatMoney, htmlLang, t } from '../src/lib/i18n';
+import { altPath, switchTarget, fmt, formatMoney, htmlLang, t } from '../src/lib/i18n';
 import { en } from '../src/lib/i18n/en';
 import { zh } from '../src/lib/i18n/zh';
 
@@ -49,4 +49,17 @@ describe('altPath', () => {
   });
   it('htmlLang', () => { expect(htmlLang('zh')).toBe('zh-Hant-TW'); expect(htmlLang('en')).toBe('en'); });
   it('t returns strings', () => expect(t('en').nav.tools).toBeTruthy());
+});
+
+describe('switchTarget', () => {
+  it('null when not ready', () => expect(switchTarget('/zh-tw/tools/', 'zh', false)).toBeNull());
+  it('null on shared pages', () => expect(switchTarget('/about/', 'en', true)).toBeNull());
+  it('counterpart when available', () => {
+    expect(switchTarget('/zh-tw/tools/severance/', 'zh', true)).toEqual({ locale: 'en', href: '/en/tools/severance/' });
+    expect(switchTarget('/en/', 'en', true)).toEqual({ locale: 'zh', href: '/zh-tw/' });
+  });
+  it('other-language home when no counterpart', () => {
+    expect(switchTarget('/zh-tw/subsidies/x/', 'zh', true)).toEqual({ locale: 'en', href: '/en/' });
+    expect(switchTarget('/en/other/', 'en', true)).toEqual({ locale: 'zh', href: '/zh-tw/' });
+  });
 });
