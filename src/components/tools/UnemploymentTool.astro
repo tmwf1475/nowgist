@@ -99,7 +99,7 @@ const hasLaidOffPlan = !isEn && loadPlans().some((p) => p.id === 'laid-off');
     const fail = (msg: string, field: string) => {
       out.replaceChildren();
       clearInvalid();
-      form.querySelector(`[name="${field}"]`)?.setAttribute('aria-invalid', 'true');
+      form.querySelector(`[name="${field === 'dependants' ? 'dependants' : 'salary'}"]`)?.setAttribute('aria-invalid', 'true');
       err.textContent = msg; err.hidden = false; err.focus();
     };
     form.addEventListener('input', () => { out.replaceChildren(); err.hidden = true; clearInvalid(); });
