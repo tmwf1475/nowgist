@@ -2,7 +2,7 @@ import { mkdirSync, mkdtempSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { dirname, join } from 'node:path';
 import { describe, expect, it } from 'vitest';
-import { sitemapLocs, sitemapProblems, englishPageProblems, checkFormIsInert, planFormsAreInert, findBrokenLinks, homeToolCardProblems, toolsIndexProblems, missingExtraPages, missingNoindex, missingPages, splitByEmpty, unexpectedNoindex } from '../src/lib/smoke';
+import { sitemapLocs, sitemapProblems, englishPageProblems, checkFormIsInert, planFormsAreInert, findBrokenLinks, homeToolCardProblems, toolFormsAreInert, toolsIndexProblems, missingExtraPages, missingNoindex, missingPages, splitByEmpty, unexpectedNoindex } from '../src/lib/smoke';
 
 function site(files: Record<string, string>) {
   const dir = mkdtempSync(join(tmpdir(), 'nowgist-dist-'));
@@ -267,5 +267,22 @@ describe('homeToolCardProblems', () => {
   it('rejects too many cards or a missing link', () => {
     expect(homeToolCardProblems(home(9, true), 'h/index.html', '/t/', 8)).toHaveLength(1);
     expect(homeToolCardProblems(home(3, false), 'h/index.html', '/t/', 8)).toHaveLength(1);
+  });
+});
+
+describe('toolFormsAreInert and required home links', () => {
+  it('requires disabled submit buttons on every tool page', () => {
+    const dir = site({
+      'a/index.html': '<form id="tool-form"><button type="submit" disabled>go</button></form>',
+      'b/index.html': '<form id="tool-form"><button type="submit">go</button></form>',
+    });
+    expect(toolFormsAreInert(dir, ['a/index.html'])).toEqual([]);
+    expect(toolFormsAreInert(dir, ['b/index.html'])).toHaveLength(1);
+    expect(toolFormsAreInert(dir, ['c/index.html'])).toHaveLength(1);
+  });
+  it('requires given hrefs inside the home tool band', () => {
+    const dir = site({ 'h/index.html': '<section id="toolbox"><ul><li class="card"><a href="/x/">x</a></li></ul><p class="section-more"><a href="/t/">all</a></p></section>' });
+    expect(homeToolCardProblems(dir, 'h/index.html', '/t/', 8, ['/x/'])).toEqual([]);
+    expect(homeToolCardProblems(dir, 'h/index.html', '/t/', 8, ['/y/'])).toHaveLength(1);
   });
 });

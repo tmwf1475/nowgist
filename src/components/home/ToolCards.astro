@@ -1,13 +1,21 @@
 ---
 import Icon from './Icon.astro';
 import { t, type Locale } from '../../lib/i18n';
-import { featuredTools, iconFor, toolHref } from '../../lib/tools';
+import { BIRTH_COMPARE_LINK } from '../../lib/nav';
+import { FEATURED_LIMIT, featuredTools, iconFor, toolHref } from '../../lib/tools';
 interface Props { locale?: Locale }
 const { locale = 'zh' } = Astro.props;
 const s = t(locale).tools;
-const cards = featuredTools(locale).map((x) => ({
-  label: s.items[x.id]!.name, desc: s.items[x.id]!.desc, href: toolHref(x.id, locale), icon: iconFor(x.id),
-}));
+// zh reserves one slot for the zh-only birth subsidy comparison (not in the registry); the cap stays FEATURED_LIMIT.
+const extra = locale === 'zh'
+  ? [{ label: BIRTH_COMPARE_LINK.label, desc: BIRTH_COMPARE_LINK.desc ?? '', href: BIRTH_COMPARE_LINK.href, icon: 'compare' as const }]
+  : [];
+const cards = [
+  ...featuredTools(locale).slice(0, FEATURED_LIMIT - extra.length).map((x) => ({
+    label: s.items[x.id]!.name, desc: s.items[x.id]!.desc, href: toolHref(x.id, locale), icon: iconFor(x.id),
+  })),
+  ...extra,
+];
 const indexHref = locale === 'en' ? '/en/tools/' : '/zh-tw/tools/';
 ---
 <section class="band" id="toolbox" aria-labelledby="toolbox-title">

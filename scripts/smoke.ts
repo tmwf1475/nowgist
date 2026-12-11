@@ -6,7 +6,7 @@ import { FEATURED_LIMIT, TOOLS, toolHref, toolsFor } from '../src/lib/tools';
 import { COUNTIES } from '../src/lib/schema';
 import { byCategory, byCounty } from '../src/lib/browse';
 import { loadPlans } from '../src/lib/plans';
-import { sitemapProblems, englishPageProblems, sitemapLocs, checkFormIsInert, planFormsAreInert, findBrokenLinks, homeToolCardProblems, toolsIndexProblems, missingExtraPages, missingNoindex, missingPages, splitByEmpty, unexpectedNoindex } from '../src/lib/smoke';
+import { sitemapProblems, englishPageProblems, sitemapLocs, checkFormIsInert, planFormsAreInert, findBrokenLinks, homeToolCardProblems, toolFormsAreInert, toolsIndexProblems, missingExtraPages, missingNoindex, missingPages, splitByEmpty, unexpectedNoindex } from '../src/lib/smoke';
 
 import astroConfig from '../astro.config.mjs';
 const astroSite = astroConfig.site as string;
@@ -58,10 +58,14 @@ const siteBase = process.env.SITE_URL ?? astroSite;
 const sitemapToolBad = (['zh', 'en'] as const).flatMap((l) => toolsFor(l).map((x) => new URL(toolHref(x.id, l), siteBase).href))
   .filter((u) => !siteXml.includes(u)).map((u) => `sitemap.xml must list tool page ${u}`);
 const toolPageBad = [
+  ...toolFormsAreInert(distDir, [
+    ...toolsFor('zh').map((x) => `zh-tw/tools/${x.id}/index.html`),
+    ...toolsFor('en').map((x) => `en/tools/${x.id}/index.html`),
+  ]),
   ...sitemapToolBad,
   ...toolsIndexProblems(distDir, 'zh-tw/tools/index.html', [...toolsFor('zh').map((x) => toolHref(x.id, 'zh')), '/zh-tw/tools/birth-compare/']),
   ...toolsIndexProblems(distDir, 'en/tools/index.html', toolsFor('en').map((x) => toolHref(x.id, 'en'))),
-  ...homeToolCardProblems(distDir, 'zh-tw/index.html', '/zh-tw/tools/', FEATURED_LIMIT),
+  ...homeToolCardProblems(distDir, 'zh-tw/index.html', '/zh-tw/tools/', FEATURED_LIMIT, ['/zh-tw/tools/birth-compare/']),
   ...homeToolCardProblems(distDir, 'en/index.html', '/en/tools/', FEATURED_LIMIT),
 ];
 for (const p of toolPageBad) console.error(`✗ ${p}`);

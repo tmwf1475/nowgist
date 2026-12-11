@@ -83,3 +83,10 @@ describe('homepage featured tools', () => {
     for (const tool of TOOLS) expect(iconFor(tool.id)).toBeTruthy();
   });
 });
+
+describe('zh home tool band', () => {
+  it('keeps the birth-compare link available for the reserved slot', async () => {
+    const { BIRTH_COMPARE_LINK } = await import('../src/lib/nav');
+    expect(BIRTH_COMPARE_LINK.href).toBe('/zh-tw/tools/birth-compare/');
+  });
+});

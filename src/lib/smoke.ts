@@ -188,6 +188,21 @@ export function sitemapProblems(distDir: string, subsidyIds: string[], site: str
   return problems;
 }
 
+/** Every tool page (paths relative to dist) has only disabled submit buttons in its static HTML, ignoring the header search form. */
+export function toolFormsAreInert(distDir: string, files: string[]): string[] {
+  const problems: string[] = [];
+  for (const rel of files) {
+    const file = join(distDir, rel);
+    if (!existsSync(file)) { problems.push(`tool page missing: ${rel}`); continue; }
+    const html = readFileSync(file, 'utf8').replace(/<form\b[^>]*\bdata-search\b[^>]*>[\s\S]*?<\/form>/g, '');
+    const buttons = [...html.matchAll(/<button\b[^>]*>/g)].map((m) => m[0]).filter((b) => /\btype=["']?submit/.test(b));
+    if (buttons.length === 0 || buttons.some((b) => !/\sdisabled(?=[\s=>/])/.test(b))) {
+      problems.push(`tool page ${rel}: submit button must be disabled in static HTML`);
+    }
+  }
+  return problems;
+}
+
 /** The tools index lists a link to every given tool page and renders no empty group heading. */
 export function toolsIndexProblems(distDir: string, indexRel: string, toolHrefs: string[]): string[] {
   const file = join(distDir, indexRel);
@@ -204,7 +219,7 @@ export function toolsIndexProblems(distDir: string, indexRel: string, toolHrefs:
 }
 
 /** The home page tool band has between 1 and `max` tool cards and a link to the tools index. */
-export function homeToolCardProblems(distDir: string, homeRel: string, indexHref: string, max: number): string[] {
+export function homeToolCardProblems(distDir: string, homeRel: string, indexHref: string, max: number, requiredHrefs: string[] = []): string[] {
   const file = join(distDir, homeRel);
   if (!existsSync(file)) return [`${homeRel}: missing`];
   const $ = cheerio.load(readFileSync(file, 'utf8'));
@@ -213,6 +228,7 @@ export function homeToolCardProblems(distDir: string, homeRel: string, indexHref
   const cards = band.find('li.card').length;
   if (band.length !== 1) return [`${homeRel}: expected one section#toolbox, found ${band.length}`];
   if (cards < 1 || cards > max) problems.push(`${homeRel}: ${cards} tool cards (expected 1 to ${max})`);
+  for (const h of requiredHrefs) if (band.find(`a[href="${h}"]`).length === 0) problems.push(`${homeRel}: tool band must link to ${h}`);
   if (band.find(`.section-more a[href="${indexHref}"]`).length === 0) problems.push(`${homeRel}: missing "all tools" link to ${indexHref}`);
   return problems;
 }
