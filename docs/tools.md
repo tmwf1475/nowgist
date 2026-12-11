@@ -36,7 +36,7 @@ Never use `innerHTML`, `outerHTML` or `insertAdjacentHTML`. Build nodes with `do
 
 ### Accessibility checklist for new tools
 
-All tools meet every item.
+New tools must meet all of them; older tools meet every item except those listed under Known exceptions.
 
 - The form is `<form id="tool-form" novalidate>`; validation errors are written by the script, localized, in one `role="alert"` element with `tabindex="-1"` that receives focus.
 - Each invalid field gets `aria-invalid="true"` and is tied to the error with `aria-describedby`; both are cleared on the next run.
@@ -53,12 +53,16 @@ Shared helpers `showError` and `clearInvalid` in `src/lib/tool-dom.ts` write the
 
 ### Known exceptions
 
-None. `text-stats` has no error state (every text, including an empty one, is valid), so it has no error element; the IME guard is n/a for tools whose only inputs are number, date or select controls (no free-text field whose Enter key submits). Re-check with these greps from the repository root:
+- Back/forward cache: only `image-convert`, `qr-code` and `world-clock` clear their result on `pageshow`; the other 11 tools (annual-leave, area, calculator, date-calc, loan, maternity-benefits, overtime, roc-year, severance, text-stats, unemployment) do not.
+- Focus on the result heading after an explicit submit happens only in `loan`, `image-convert` and `qr-code`; the other tools leave focus on the submit button.
+- `text-stats` has no Ctrl/Cmd+Enter handler. Its results update live as you type and its submit button only re-announces the counts to screen readers, so the shortcut is arguably n/a; Enter in its textarea stays a newline.
+
+`text-stats` has no error state (every text, including an empty one, is valid), so it has no error element; the IME guard is n/a for tools without a free-text field whose Enter key submits. Re-check with these greps from the repository root:
 
 - `grep -L novalidate src/components/tools/*Tool.astro` lists components whose form lacks `novalidate` (expect none).
 - `grep -L 'role="alert"[^>]*tabindex="-1"' src/components/tools/*Tool.astro` lists components whose error element lacks `tabindex="-1"` (expect only `TextStatsTool.astro`, which has no error element).
 - `grep -L 'showError\|aria-invalid' ...` and `grep -L 'aria-describedby' ...` likewise (expect only `TextStatsTool.astro`).
-- `grep -L 'isComposing' ...` lists the components without an IME guard; the guard is present in `calculator`, `area`, `world-clock`, `maternity-benefits`, `image-convert` and `qr-code`, and the rest have only plain number, date or select controls where it is not needed.
+- `grep -L 'isComposing' ...` lists the components without an IME guard; the guard is present in `calculator`, `area`, `world-clock`, `maternity-benefits`, `image-convert` and `qr-code`, and the others have no field whose Enter key submits while text is being composed: annual-leave, loan, overtime, roc-year and unemployment use number, date, select or checkbox controls, date-calc and severance add radio buttons, and `text-stats` has a textarea in which Enter is always a newline (results are live).
 
 Notes: `maternity-benefits` has two error elements (`#maternity-error`, `#parental-error`), both with `tabindex="-1"`. `calculator` and `world-clock` focus the error only after an explicit submit, never while typing, using the keypad, or on automatic runs. `loan` moves focus to the result heading after a successful submit.
 
