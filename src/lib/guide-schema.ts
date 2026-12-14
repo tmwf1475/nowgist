@@ -1,4 +1,5 @@
 import { z } from 'zod';
+import { TOPIC_IDS } from './guide-taxonomy';
 import { isoDate } from './schema';
 
 const slug = z.string().regex(/^[a-z0-9]+(-[a-z0-9]+)*$/, 'must be a lowercase slug');
@@ -19,6 +20,7 @@ export const guideSchema = z
     title: text,
     description: z.string().min(20).max(160),
     region: text,
+    topic: z.enum(TOPIC_IDS).optional(),
     checked: isoDate,
     summary: z.array(text).min(2),
     sections: z.array(z.object({ heading: text, blocks: z.array(block).min(1) })).min(1),

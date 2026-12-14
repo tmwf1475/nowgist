@@ -1,0 +1,18 @@
+---
+import '../components/home/home.css';
+import { guideHref } from '../lib/guides';
+import { TOPICS, destinationOf, topicOf } from '../lib/guide-taxonomy';
+import type { Guide } from '../lib/guide-schema';
+interface Props { guides: readonly Guide[] }
+const { guides } = Astro.props;
+---
+<ul class="card-grid">
+  {guides.map((g) => (
+    <li class="card" data-guide data-destination={destinationOf(g.region).id} data-topic={topicOf(g)}
+      data-text={`${g.title} ${g.description} ${g.region} ${destinationOf(g.region).label} ${TOPICS[topicOf(g)]}`}>
+      <span class="meta">{destinationOf(g.region).label}・{TOPICS[topicOf(g)]}</span>
+      <a class="card-link" href={guideHref(g.slug)}><span class="label">{g.title}</span><span class="go" aria-hidden="true">→</span></a>
+      <p>{g.description}</p>
+    </li>
+  ))}
+</ul>

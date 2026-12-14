@@ -1,27 +1,91 @@
 ---
 import Base from '../../../layouts/Base.astro';
-import { loadGuides, guideHref } from '../../../lib/guides';
+import GuideCards from '../../../components/GuideCards.astro';
+import { loadGuides } from '../../../lib/guides';
+import { FEATURED_SLUGS, TOPICS, destinationHref, destinationOf, topicHref, usedDestinations, usedTopics } from '../../../lib/guide-taxonomy';
 
 const guides = loadGuides();
-const regions = [...new Set(guides.map((g) => g.region))].sort((a, b) => a.localeCompare(b, 'zh-Hant'));
+const destinations = usedDestinations(guides);
+const topics = usedTopics(guides);
+const featured = FEATURED_SLUGS.flatMap((s) => guides.filter((g) => g.slug === s)).slice(0, 6);
+const count = (id: string) => guides.filter((g) => destinationOf(g.region).id === id).length;
 ---
 <Base
-  title="旅遊攻略：出國入境、簽證與退稅規定 | NowGist"
-  description="出國前要知道的入境、簽證、退稅與行李規定，每篇附官方來源與查核日期。"
+  title="出國旅遊攻略：簽證入境、海關行李、退稅與交通規定 | NowGist"
+  description="日本、韓國、泰國、歐美等地出發前要知道的簽證、海關、退稅、交通與安全規定，每篇附來源與查核日期。"
   lang="zh-Hant-TW"
   noindex={guides.length === 0}
+  wide
 >
-  <h1>旅遊攻略</h1>
-  <p>出國前要知道的入境、簽證、退稅與行李規定。每篇都列出來源與查核日期。</p>
+  <h1>出國旅遊攻略</h1>
+  <p>出發前五分鐘查清楚：能不能入境、什麼不能帶、錢怎麼退。{guides.length > 0 && `共 ${guides.length} 篇，`}每篇都附來源與查核日期。</p>
   {guides.length === 0 && <p class="notice">文章整理中。</p>}
-  {regions.map((region) => (
+
+  {featured.length > 0 && (
     <section>
-      <h2>{region}</h2>
-      <ul>
-        {guides.filter((g) => g.region === region).map((g) => (
-          <li><a href={guideHref(g.slug)}>{g.title}</a><br /><small>{g.description}（查核日期 {g.checked}）</small></li>
-        ))}
-      </ul>
+      <h2>出發前必看</h2>
+      <GuideCards guides={featured} />
     </section>
-  ))}
+  )}
+
+  {destinations.length > 0 && (
+    <section>
+      <h2>你要去哪裡？</h2>
+      <p class="pills">{destinations.map((d) => <a href={destinationHref(d.id)}>{d.label}<small>{count(d.id)} 篇</small></a>)}</p>
+      <h2>想查什麼？</h2>
+      <p class="pills">{topics.map((t) => <a href={topicHref(t)}>{TOPICS[t]}</a>)}</p>
+    </section>
+  )}
+
+  {guides.length > 0 && (
+    <section id="all">
+      <h2>全部攻略</h2>
+      <div class="filters" hidden>
+        <label>關鍵字<input id="f-text" type="search" autocomplete="off" placeholder="例如：退稅、行動電源" /></label>
+        <label>目的地<select id="f-destination"><option value="">全部</option>{destinations.map((d) => <option value={d.id}>{d.label}</option>)}</select></label>
+        <label>主題<select id="f-topic"><option value="">全部</option>{topics.map((t) => <option value={t}>{TOPICS[t]}</option>)}</select></label>
+      </div>
+      <p id="f-count" aria-live="polite"></p>
+      <div id="f-list"><GuideCards guides={guides} /></div>
+    </section>
+  )}
 </Base>
+
+<style>
+  .pills { display: flex; flex-wrap: wrap; gap: 0.6rem; }
+  .pills a { display: inline-flex; align-items: center; gap: 0.5rem; min-height: 44px; padding: 0 1rem; border: 1px solid var(--border); border-radius: 999px; text-decoration: none; font-weight: 600; }
+  .pills small { color: var(--ink-soft); font-weight: 400; }
+  .filters { display: grid; gap: 0.8rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr)); }
+  .filters[hidden] { display: none; }
+  .filters input, .filters select { display: block; width: 100%; box-sizing: border-box; min-height: 44px; font: inherit; padding: 0.4rem 0.6rem; border: 1px solid var(--border); border-radius: 6px; background: var(--paper); color: var(--ink); }
+  #f-list :global([hidden]) { display: none; }
+</style>
+
+<script>
+  import { normalize, queryTerms } from '../../../lib/search';
+
+  const filters = document.querySelector<HTMLDivElement>('.filters');
+  if (filters) {
+    const text = document.getElementById('f-text') as HTMLInputElement;
+    const destination = document.getElementById('f-destination') as HTMLSelectElement;
+    const topic = document.getElementById('f-topic') as HTMLSelectElement;
+    const count = document.getElementById('f-count')!;
+    const cards = [...document.querySelectorAll<HTMLElement>('#f-list [data-guide]')];
+    const apply = () => {
+      const terms = queryTerms(text.value);
+      let shown = 0;
+      for (const c of cards) {
+        const hay = normalize(c.dataset.text ?? '');
+        const ok = (!destination.value || c.dataset.destination === destination.value)
+          && (!topic.value || c.dataset.topic === topic.value)
+          && terms.every((t) => hay.includes(t));
+        c.hidden = !ok;
+        if (ok) shown += 1;
+      }
+      count.textContent = shown > 0 ? `顯示 ${shown} 篇` : '沒有符合的文章，試試其他關鍵字。';
+    };
+    filters.hidden = false;
+    for (const el of [text, destination, topic]) el.addEventListener('input', apply);
+    apply();
+  }
+</script>

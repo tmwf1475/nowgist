@@ -3,6 +3,7 @@
   "title": "日本 7-Eleven ATM 用海外卡提款：一次最多 10 萬日圓",
   "description": "Seven Bank ATM 可用多種海外卡；IC 卡每次上限 10 萬日圓，磁條卡 3 萬日圓；手續費依卡別而定。",
   "region": "日本",
+  "topic": "money",
   "checked": "2026-12-14",
   "summary": [
     "每次提款上限 10 萬日圓。",

@@ -1,6 +1,7 @@
 ---
 import Base from '../../../layouts/Base.astro';
 import { loadGuides, guideHref } from '../../../lib/guides';
+import { TOPICS, destinationHref, destinationOf, guideMetaDescription, moreLike, topicHref, topicOf } from '../../../lib/guide-taxonomy';
 import type { Guide } from '../../../lib/guide-schema';
 
 export function getStaticPaths() {
@@ -11,17 +12,47 @@ interface Props { guide: Guide; all: Guide[] }
 const { guide: g, all } = Astro.props;
 const number = new Map(g.sources.map((s, i) => [s.id, i + 1]));
 const related = g.related.flatMap((r) => all.filter((x) => x.slug === r));
+const more = moreLike(g, all);
+const dest = destinationOf(g.region);
+const topic = topicOf(g);
+const description = guideMetaDescription(g);
+const url = (p: string) => new URL(p, Astro.site).href;
+const crumbs = [
+  { name: '旅遊攻略', path: '/zh-tw/guides/' },
+  { name: dest.label, path: destinationHref(dest.id) },
+  { name: g.title, path: guideHref(g.slug) },
+];
+const jsonLd = JSON.stringify([
+  {
+    '@context': 'https://schema.org', '@type': 'Article', headline: g.title, description, dateModified: g.checked,
+    inLanguage: 'zh-Hant-TW', mainEntityOfPage: url(guideHref(g.slug)),
+    author: { '@type': 'Organization', name: 'NowGist', url: url('/about/') },
+    publisher: { '@type': 'Organization', name: 'NowGist' },
+    citation: g.sources.map((s) => s.url),
+  },
+  {
+    '@context': 'https://schema.org', '@type': 'BreadcrumbList',
+    itemListElement: crumbs.map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c.name, item: url(c.path) })),
+  },
+]).replace(/</g, '\\u003c');
 ---
-<Base title={`${g.title} | NowGist`} description={g.description} lang="zh-Hant-TW">
-  <p><a href="/zh-tw/guides/">旅遊攻略</a> › {g.region}</p>
+<Base title={`${g.title} | NowGist`} description={description} lang="zh-Hant-TW" ogType="article">
+  <script type="application/ld+json" is:inline set:html={jsonLd}></script>
+  <p><a href="/zh-tw/guides/">旅遊攻略</a> › <a href={destinationHref(dest.id)}>{dest.label}</a> › <a href={topicHref(topic)}>{TOPICS[topic]}</a></p>
   <h1>{g.title}</h1>
   <p class="meta">查核日期：{g.checked}。本文由 AI 協助整理自文末來源，不是親身遊記；出發前請以官方最新公告為準。</p>
 
   <h2>重點整理</h2>
   <ul>{g.summary.map((s) => <li>{s}</li>)}</ul>
 
-  {g.sections.map((sec) => (
-    <section>
+  {g.sections.length > 1 && (
+    <nav aria-label="本文段落">
+      <p class="meta">本文段落：{g.sections.map((sec, i) => <a class="toc" href={`#s${i + 1}`}>{sec.heading}</a>)}</p>
+    </nav>
+  )}
+
+  {g.sections.map((sec, i) => (
+    <section id={`s${i + 1}`}>
       <h2>{sec.heading}</h2>
       {sec.blocks.map((b) => {
         const cites = (b.sources ?? []).map((id) => (
@@ -76,11 +107,19 @@ const related = g.related.flatMap((r) => all.filter((x) => x.slug === r));
       <ul>{related.map((r) => <li><a href={guideHref(r.slug)}>{r.title}</a></li>)}</ul>
     </>
   )}
+  {more.length > 0 && (
+    <>
+      <h2>你可能也想看</h2>
+      <ul>{more.map((r) => <li><a href={guideHref(r.slug)}>{r.title}</a></li>)}</ul>
+      <p><a href={destinationHref(dest.id)}>看全部{dest.label}攻略</a></p>
+    </>
+  )}
   <p class="notice">本站為民間整理，非政府網站；實際規定以主管機關與業者最新公告為準。發現錯誤請到 <a href="https://github.com/tmwf1475/nowgist/issues" rel="noopener">回報頁面</a>告訴我們。</p>
 </Base>
 
 <style>
   .meta { color: var(--ink-soft); font-size: 0.9rem; }
+  .toc { display: inline-block; margin-right: 0.9rem; }
   .cite { font-size: 0.8rem; margin-left: 0.15rem; vertical-align: super; }
   .table-wrap { overflow-x: auto; }
   table { border-collapse: collapse; width: 100%; }
