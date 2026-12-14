@@ -8,6 +8,8 @@ import PlannerCards from '../../components/home/PlannerCards.astro';
 import ToolCards from '../../components/home/ToolCards.astro';
 import ScenarioCards from '../../components/home/ScenarioCards.astro';
 import CountyCards from '../../components/home/CountyCards.astro';
+import TravelCards from '../../components/home/TravelCards.astro';
+import { loadGuides } from '../../lib/guides';
 import RecentCards from '../../components/home/RecentCards.astro';
 import HowWeWork from '../../components/home/HowWeWork.astro';
 import { byCounty, closingSoon, recentlyVerified } from '../../lib/browse';
@@ -27,7 +29,10 @@ const plans = Object.keys(PLAN_LINKS).filter((id) => planIds.includes(id)).map((
 const closing = closingSoon(all, now, CLOSING_WINDOW_DAYS);
 const recent = recentlyVerified(all, 6);
 
+const guides = loadGuides();
+
 const input: HomeInput = {
+  guideCount: guides.length,
   subsidyCount: all.length,
   closingCount: closing.length,
   recentCount: recent.length,
@@ -58,8 +63,7 @@ const stats = homeStats({ ...input, countiesWithData: COUNTIES.filter((c) => byC
       case 'toolbox': return <ToolCards />;
       case 'scenarios': return <ScenarioCards scenarios={SCENARIOS} />;
       case 'counties': return <CountyCards />;
-      // Future travel guides: add `case 'travel': return <TravelCards ... />;` once
-      // 'travel' is registered in src/lib/home-sections.ts.
+      case 'travel': return <TravelCards guides={guides.slice(0, 6)} />;
       case 'recent': return <RecentCards items={recent} />;
       case 'how': return <HowWeWork />;
       default: {

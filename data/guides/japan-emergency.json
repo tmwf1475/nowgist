@@ -1,0 +1,77 @@
+{
+  "slug": "japan-emergency",
+  "title": "在日本遇到地震、颱風或生病：先記這支 24 小時熱線",
+  "description": "JNTO Japan Visitor Hotline 050-3816-2787，24 小時全年無休，支援中文；出發前先存起來。",
+  "region": "日本",
+  "checked": "2026-12-14",
+  "summary": [
+    "JNTO Japan Visitor Hotline：050-3816-2787。",
+    "24 小時、全年無休，支援中文、英語、韓語、日語。",
+    "疾病、災害等緊急狀況都可以打。"
+  ],
+  "sections": [
+    {
+      "heading": "要存的號碼",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "服務",
+            "電話",
+            "時間"
+          ],
+          "rows": [
+            [
+              "緊急支援（生病、災害等）",
+              "050-3816-2787",
+              "24 小時"
+            ],
+            [
+              "旅遊資訊（TIC）",
+              "050-3416-0010",
+              "9:00–17:00"
+            ]
+          ],
+          "sources": [
+            "jnto"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "出發前",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "把熱線和旅館地址存在手機，也寫一份在紙上。",
+            "確認旅遊保險的海外急難聯絡方式。"
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "有生命危險時，直接請身邊的人或旅館幫忙叫救護車。"
+        }
+      ]
+    }
+  ],
+  "faq": [],
+  "sources": [
+    {
+      "id": "jnto",
+      "name": "日本政府觀光局（JNTO）：日本安全之旅",
+      "url": "https://www.japan.travel/en/plan/emergencies/",
+      "official": true,
+      "quotes": [
+        "050-3816-2787",
+        "24小時全年無休",
+        "050-3416-0010",
+        "英語、中文、韓語和日語"
+      ]
+    }
+  ],
+  "related": [
+    "japan-medicine",
+    "visit-japan-web"
+  ]
+}

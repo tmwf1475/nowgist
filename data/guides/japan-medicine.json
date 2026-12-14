@@ -1,0 +1,106 @@
+{
+  "slug": "japan-medicine",
+  "title": "帶藥去日本：處方藥 1 個月、其他藥 2 個月的量",
+  "description": "自用藥品帶進日本：處方藥以 1 個月份為限、其他藥品 2 個月份、外用藥每項 24 個；超過要事先申請輸入確認證。",
+  "region": "日本",
+  "checked": "2026-12-14",
+  "summary": [
+    "處方藥、劇藥等：1 個月份以內。",
+    "其他藥品與指定藥妝類：2 個月份以內。",
+    "外用藥（處方藥除外）每個品項 24 個以內。",
+    "超過限量要在出發前申請「輸入確認證」。麻醉藥品另有規定。"
+  ],
+  "sections": [
+    {
+      "heading": "不用事先申請的量",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "種類",
+            "限量"
+          ],
+          "rows": [
+            [
+              "處方藥、毒藥、劇藥",
+              "1 個月份"
+            ],
+            [
+              "其他藥品、指定藥妝",
+              "2 個月份"
+            ],
+            [
+              "外用藥（非處方）",
+              "每項 24 個"
+            ],
+            [
+              "拋棄式隱形眼鏡",
+              "2 個月份"
+            ]
+          ],
+          "sources": [
+            "mhlw",
+            "ja"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "超過限量時",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "出發前向日本主管機關申請「輸入確認證」（Import Confirmation），入境時出示給海關。",
+          "sources": [
+            "mhlw"
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "麻醉藥品與興奮劑原料受其他法律管制，不能只靠上面的限量判斷，帶之前一定要查官方說明或詢問醫師。",
+          "sources": [
+            "mhlw"
+          ]
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "症狀類似的市售藥算哪一種？",
+      "a": "依藥品分類而定；不確定時，保留原包裝和處方箋，並先查官方頁面。",
+      "sources": [
+        "mhlw"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "mhlw",
+      "name": "日本厚生勞動省：攜帶個人用藥品入境（英文）",
+      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iyakuhin/kojinyunyu/topics/tp010401-1_00001.html",
+      "official": true,
+      "quotes": [
+        "Up to 1 month supply",
+        "you have to apply for Import Confirmation, and receive it before you leave home",
+        "Narcotics",
+        "Disposable contact lens: Up to 2 month supply"
+      ]
+    },
+    {
+      "id": "ja",
+      "name": "日本厚生勞動省：醫藥品個人輸入",
+      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iyakuhin/kojinyunyu/topics/tp010401-1.html",
+      "official": true,
+      "quotes": [
+        "外用剤(毒薬、劇薬及び処方箋薬を除く。):標準サイズで1品目24個以内",
+        "毒薬、劇薬又は処方箋薬:用法用量からみて1ヶ月分以内",
+        "上記以外の医薬品・医薬部外品:用法用量からみて2ヶ月分以内"
+      ]
+    }
+  ],
+  "related": [
+    "japan-customs-limits",
+    "japan-driving-license"
+  ]
+}

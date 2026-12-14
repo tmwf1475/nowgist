@@ -1,0 +1,68 @@
+{
+  "slug": "europe-vat-refund",
+  "title": "歐洲退稅（VAT）：3 個月內帶出境、離境前海關驗證",
+  "description": "非歐盟居民在歐盟購物可申請退增值稅：購買後 3 個月內帶商品出境，離境前讓海關驗證退稅文件。",
+  "region": "歐洲",
+  "checked": "2026-12-14",
+  "summary": [
+    "限住在歐盟以外的旅客，商品為自己或家人使用。",
+    "購買後 3 個月內出境，出境時向海關出示商品和退稅文件。",
+    "離開歐盟前一定要完成海關驗證。",
+    "有些國家設最低消費金額，做法各國不同。"
+  ],
+  "sections": [
+    {
+      "heading": "流程",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "結帳時向店家索取退稅文件。",
+            "離開歐盟時，帶著商品和文件給海關查驗（實體或電子驗證）。",
+            "依店家或退稅公司的方式領回稅款。"
+          ],
+          "ordered": true,
+          "sources": [
+            "eu"
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "退稅流程沒有歐盟統一做法，請在購買時問清楚。",
+          "sources": [
+            "eu"
+          ]
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "每個國家門檻一樣嗎？",
+      "a": "不一樣，有些國家要求最低購買金額或其他條件。",
+      "sources": [
+        "eu"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "eu",
+      "name": "歐盟 Your Europe：VAT 說明",
+      "url": "https://europa.eu/youreurope/citizens/consumers/shopping/vat/index_en.htm",
+      "official": true,
+      "quotes": [
+        "If you are resident outside the EU you are entitled to a VAT refund",
+        "within 3 months of their purchase together with the VAT refund documents",
+        "is not harmonised at EU level",
+        "All claims must be validated by the customs authority",
+        "some countries set a minimum value of purchases",
+        "personal use, and not intended for resale"
+      ]
+    }
+  ],
+  "related": [
+    "europe-ees-etias",
+    "japan-tax-free-refund"
+  ]
+}

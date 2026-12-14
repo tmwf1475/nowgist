@@ -1,0 +1,80 @@
+{
+  "slug": "malaysia-mdac",
+  "title": "馬來西亞入境卡 MDAC：抵達前 3 天內免費填",
+  "description": "外國旅客入境馬來西亞前 3 天內要填 MDAC，官方免費；台灣護照免簽可停留 30 天。",
+  "region": "東南亞",
+  "checked": "2026-12-14",
+  "summary": [
+    "抵達馬來西亞前 3 天內填寫並送出。",
+    "官方不收費，要付錢的是第三方網站。",
+    "護照效期建議至少 6 個月。",
+    "台灣護照免簽 30 天。"
+  ],
+  "sections": [
+    {
+      "heading": "怎麼填",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "所有入境馬來西亞的外國人，要在入境前 3 天內填寫 Malaysia Digital Arrival Card。",
+          "sources": [
+            "kln"
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "這項服務不應收取任何費用。",
+          "sources": [
+            "kln"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "其他",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "出發前確認護照效期至少還有 6 個月。",
+          "sources": [
+            "kln"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "依外交部清單，台灣護照免簽可停留 30 天。",
+          "sources": [
+            "boca"
+          ]
+        }
+      ]
+    }
+  ],
+  "faq": [],
+  "sources": [
+    {
+      "id": "kln",
+      "name": "馬來西亞外交部（駐伯斯總領事館）：外國人入境須知",
+      "url": "https://www.kln.gov.my/web/aus_perth/requirement_foreigner",
+      "official": true,
+      "quotes": [
+        "All foreigners traveling to Malaysia must complete and submit the Malaysia Digital Arrival Card (MDAC) within 3 days before entering Malaysia",
+        "there should be NO PAYMENT for this service",
+        "at least 6 months validity"
+      ]
+    },
+    {
+      "id": "boca",
+      "name": "外交部領事事務局：國人可以免簽證、落地簽證及電子簽證前往之國家與地區",
+      "url": "https://www.boca.gov.tw/dl-4250-bc7da479a4d2418ab92b51a6dae38019.html",
+      "official": true,
+      "quotes": [
+        "馬來西亞 Malaysia 30 天"
+      ]
+    }
+  ],
+  "related": [
+    "singapore-arrival-card",
+    "thailand-arrival-card"
+  ]
+}

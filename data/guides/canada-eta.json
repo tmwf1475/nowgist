@@ -1,0 +1,105 @@
+{
+  "slug": "canada-eta",
+  "title": "加拿大 eTA：台灣旅客搭機入境要先申請",
+  "description": "持含身分證字號的台灣護照搭機前往加拿大需要 eTA，官方費用 7 加幣；免簽最長可停留 180 天。",
+  "region": "加拿大",
+  "checked": "2026-12-14",
+  "summary": [
+    "台灣護照（外交部核發、含身分證字號）屬於加拿大需要 eTA 的對象。",
+    "官方網站費用是 7 加幣，付款後不退。",
+    "依外交部清單，停留天數最長 180 天。"
+  ],
+  "sections": [
+    {
+      "heading": "誰要申請",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "持台灣外交部核發、載有身分證統一編號的普通護照，搭飛機前往加拿大需要 eTA。",
+          "sources": [
+            "list",
+            "about"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "費用與停留",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "項目",
+            "內容"
+          ],
+          "rows": [
+            [
+              "官方費用",
+              "7 加幣（不退款）"
+            ],
+            [
+              "停留天數",
+              "180 天（外交部清單）"
+            ]
+          ],
+          "sources": [
+            "fee",
+            "boca"
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "只用加拿大政府官方網站申請。能待多久仍以入境時的核定為準。",
+          "sources": [
+            "fee"
+          ]
+        }
+      ]
+    }
+  ],
+  "faq": [],
+  "sources": [
+    {
+      "id": "list",
+      "name": "加拿大政府：入境所需文件",
+      "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/entry-requirements-country.html",
+      "official": true,
+      "quotes": [
+        "Taiwan (must have an ordinary passport issued by the Ministry of Foreign Affairs in Taiwan that includes the personal identification number)"
+      ]
+    },
+    {
+      "id": "about",
+      "name": "加拿大政府：eTA 申請資格",
+      "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/eta/eligibility.html",
+      "official": true,
+      "quotes": [
+        "You need an electronic travel authorization (eTA) and a valid passport to board your flight to Canada"
+      ]
+    },
+    {
+      "id": "fee",
+      "name": "加拿大政府：如何申請 eTA",
+      "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/eta/apply.html",
+      "official": true,
+      "quotes": [
+        "It only costs CAN$7",
+        "pay the $7 CAD fee (non-refundable)"
+      ]
+    },
+    {
+      "id": "boca",
+      "name": "外交部領事事務局：國人可以免簽證、落地簽證及電子簽證前往之國家與地區",
+      "url": "https://www.boca.gov.tw/dl-4250-bc7da479a4d2418ab92b51a6dae38019.html",
+      "official": true,
+      "quotes": [
+        "加拿大 Canada",
+        "180 天"
+      ]
+    }
+  ],
+  "related": [
+    "usa-esta",
+    "taiwan-passport-visa-free"
+  ]
+}

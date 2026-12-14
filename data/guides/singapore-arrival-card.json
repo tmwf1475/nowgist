@@ -1,0 +1,76 @@
+{
+  "slug": "singapore-arrival-card",
+  "title": "新加坡 SG Arrival Card：抵達前 3 天內免費填",
+  "description": "入境新加坡前要線上填 SG Arrival Card 與健康聲明，抵達當天起算 3 天內送出，官方免費。",
+  "region": "東南亞",
+  "checked": "2026-12-14",
+  "summary": [
+    "抵達前 3 天內（含抵達當天）填寫送出。",
+    "官方服務免費，不必找代辦。",
+    "入境卡不是簽證。",
+    "台灣護照免簽可停留 30 天。"
+  ],
+  "sections": [
+    {
+      "heading": "怎麼填",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "用移民與關卡局（ICA）網站的 e-Service 或 MyICA 手機 App 送出。例如 6 月 30 日抵達，可在抵達日往前算的 3 天內填。",
+          "sources": [
+            "ica"
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "收費代辦網站與 ICA 無關；填寫不實屬違法。",
+          "sources": [
+            "ica"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "簽證",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "外交部清單：台灣護照赴新加坡免簽可停留 30 天。",
+          "sources": [
+            "boca"
+          ]
+        }
+      ]
+    }
+  ],
+  "faq": [],
+  "sources": [
+    {
+      "id": "ica",
+      "name": "新加坡移民與關卡局：SG Arrival Card",
+      "url": "https://www.ica.gov.sg/enter-transit-depart/entering-singapore/sg-arrival-card",
+      "official": true,
+      "quotes": [
+        "You must submit the SGAC within 3 days (including the day of arrival) before you arrive in Singapore",
+        "Submitting the SGAC is free",
+        "The SGAC is not a visa",
+        "MyICA Mobile",
+        "It is an offence to submit a false declaration",
+        "if you are arriving in Singapore on 30 June"
+      ]
+    },
+    {
+      "id": "boca",
+      "name": "外交部領事事務局：國人可以免簽證、落地簽證及電子簽證前往之國家與地區",
+      "url": "https://www.boca.gov.tw/dl-4250-bc7da479a4d2418ab92b51a6dae38019.html",
+      "official": true,
+      "quotes": [
+        "新加坡 Singapore 30"
+      ]
+    }
+  ],
+  "related": [
+    "vietnam-evisa",
+    "thailand-arrival-card"
+  ]
+}

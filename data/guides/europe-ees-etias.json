@@ -1,0 +1,111 @@
+{
+  "slug": "europe-ees-etias",
+  "title": "歐洲入境新制：EES 已上路，ETIAS 還沒開放申請",
+  "description": "EES 自 2026 年 4 月 10 日全面運作，入境會登錄臉部影像和指紋；ETIAS 尚未啟用，現在不用也無法申請。",
+  "region": "歐洲",
+  "checked": "2026-12-14",
+  "summary": [
+    "EES（出入境系統）自 2026 年 4 月 10 日起在使用該系統的歐洲國家外部邊境全面運作。",
+    "免簽旅客入境時會被記錄臉部影像和 4 枚指紋；未滿 12 歲不掃指紋。",
+    "ETIAS 目前尚未啟用，不收任何申請；啟用日期歐盟會提前幾個月公告。"
+  ],
+  "sections": [
+    {
+      "heading": "EES：現在就適用",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "2026 年 4 月 10 日起，EES 全面運作。免簽旅客的生物資料（臉部影像與 4 枚指紋）會登錄在系統中，目前 12 歲以下兒童不掃指紋。",
+          "sources": [
+            "ees"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "ETIAS：還沒開始",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "ETIAS 是免簽旅客入境 30 個歐洲國家前要取得的旅行許可，台灣在需要 ETIAS 的名單上。",
+          "sources": [
+            "etias",
+            "who"
+          ]
+        },
+        {
+          "type": "table",
+          "head": [
+            "項目",
+            "公告內容"
+          ],
+          "rows": [
+            [
+              "目前狀態",
+              "尚未啟用，不收申請"
+            ],
+            [
+              "費用（啟用後）",
+              "20 歐元"
+            ],
+            [
+              "停留",
+              "最多 90 天"
+            ]
+          ],
+          "sources": [
+            "etias"
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "現在任何「代辦 ETIAS」的網站都不是真的可以申請。",
+          "sources": [
+            "etias"
+          ]
+        }
+      ]
+    }
+  ],
+  "faq": [],
+  "sources": [
+    {
+      "id": "ees",
+      "name": "歐盟：EES 常見問答",
+      "url": "https://travel-europe.europa.eu/ees/faqs-about-ees_en",
+      "official": true,
+      "quotes": [
+        "From 10 April 2026, the EES is fully operational at all external border crossing points",
+        "the system will store 4 of your fingerprints and your facial image",
+        "the fingerprints of children below 12 years old are not scanned"
+      ]
+    },
+    {
+      "id": "etias",
+      "name": "歐盟：ETIAS 官方網站",
+      "url": "https://travel-europe.europa.eu/etias_en",
+      "official": true,
+      "quotes": [
+        "ETIAS is the new travel authorisation for visa-exempt travellers to enter 30 European countries",
+        "ETIAS is currently not in operation and no applications for travel authorisations are collected at this point",
+        "The European Union will inform about the specific date for the start of ETIAS several months prior to its launch",
+        "Pay EUR 20 application fee",
+        "Stay for up to 90 days"
+      ]
+    },
+    {
+      "id": "who",
+      "name": "歐盟：誰需要申請 ETIAS",
+      "url": "https://travel-europe.europa.eu/etias/who-should-apply_en",
+      "official": true,
+      "quotes": [
+        "Taiwan"
+      ]
+    }
+  ],
+  "related": [
+    "uk-eta",
+    "taiwan-passport",
+    "power-bank-on-planes"
+  ]
+}

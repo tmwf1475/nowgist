@@ -1,0 +1,87 @@
+{
+  "slug": "visit-japan-web",
+  "title": "Visit Japan Web 是什麼：入境、海關申報與退稅一次登錄",
+  "description": "日本官方的 Visit Japan Web 可先登錄入境與海關資料，出示二維碼通關；外國旅客也能用它辦退稅確認。",
+  "region": "日本",
+  "checked": "2026-12-14",
+  "summary": [
+    "Visit Japan Web 是日本數位廳提供的網路服務，用來辦理入境審查與海關申報。",
+    "事先登錄資料，辦手續時出示手機上的二維碼。",
+    "外國旅客在日本免稅購物、出境時的退稅確認也能用它。"
+  ],
+  "sections": [
+    {
+      "heading": "能做什麼",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "入境審查與海關申報的資料登錄",
+            "免稅購物所需資訊的登錄",
+            "出境時的線上海關確認（退稅手續）"
+          ],
+          "sources": [
+            "vjw"
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "用電腦也能登錄資料，但通關時出示二維碼需要自己的智慧型手機或平板。",
+          "sources": [
+            "vjw"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "出境退稅要用的機場",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "可用 Visit Japan Web 辦線上退稅確認的機場：成田、羽田、關西、中部、福岡、新千歲、那霸，須在安檢前的區域連手續專用 Wi-Fi。",
+          "sources": [
+            "customs"
+          ]
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "退稅一定要用 Visit Japan Web 嗎？",
+      "a": "不一定，也可以在機場的免稅手續機刷護照辦理。",
+      "sources": [
+        "customs"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "vjw",
+      "name": "日本數位廳：Visit Japan Web",
+      "url": "https://services.digital.go.jp/visit-japan-web/",
+      "official": true,
+      "quotes": [
+        "入国手続（入国審査、税関申告）に利用できるウェブサービスです",
+        "事前に登録し、入国・帰国手続時に二次元コードを提示する",
+        "出国時にオンラインでの税関確認（リファンド手続）にも利用できます",
+        "PCからでもできますが",
+        "スマートフォンやタブレット"
+      ]
+    },
+    {
+      "id": "customs",
+      "name": "日本海關：外國旅客免稅制度",
+      "url": "https://www.customs.go.jp/kaigairyoko/taxrefund/jpn.htm",
+      "official": true,
+      "quotes": [
+        "成田、羽田、関西、中部、福岡、新千歳、那覇",
+        "免税手続用の端末"
+      ]
+    }
+  ],
+  "related": [
+    "japan-tax-free-refund",
+    "japan-departure-tax"
+  ]
+}

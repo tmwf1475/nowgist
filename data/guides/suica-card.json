@@ -1,0 +1,77 @@
+{
+  "slug": "suica-card",
+  "title": "Suica 卡：押金 500 日圓、10 年沒用會失效",
+  "description": "JR 東日本規則：Suica 實體卡押金 500 日圓，退卡時退還；最後使用起 10 年未用，權利失效。",
+  "region": "日本",
+  "checked": "2026-12-14",
+  "summary": [
+    "實體卡押金 500 日圓，退回卡片時原則上退還。",
+    "押金不能拿來扣款使用。",
+    "10 年都沒有使用或加值，卡片權利失效。",
+    "退費時，儲值餘額要扣 220 日圓手續費。"
+  ],
+  "sections": [
+    {
+      "heading": "押金",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "向 Suica 發卡業者借用實體卡時收 500 日圓現金作為押金；歸還卡片時，除規則另有規定外退還。",
+          "sources": [
+            "rule"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "失效",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "以最後一次使用、加值、購票等的隔天起算，10 年間都沒有這些行為，卡內權利就失效。",
+          "sources": [
+            "rule"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "退卡",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "退還儲值餘額時收 220 日圓手續費（餘額不足 220 日圓時以餘額為限）。",
+          "sources": [
+            "rule"
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "這是 JR 東日本的 Suica 規則；ICOCA 等其他公司的卡、手機版 Suica、外國旅客專用卡各有自己的規定。",
+          "sources": [
+            "rule"
+          ]
+        }
+      ]
+    }
+  ],
+  "faq": [],
+  "sources": [
+    {
+      "id": "rule",
+      "name": "JR 東日本：IC 卡乘車券使用規則",
+      "url": "https://www.jreast.co.jp/kippu/yakkan/pdf/ic_card.pdf",
+      "official": true,
+      "quotes": [
+        "Suica カード１枚につき 500 円を現金で収受します",
+        "デポジットは SF の使用等に充当することはできません",
+        "10 年間これらの取扱いが行われない場合には",
+        "数料として 220 円"
+      ]
+    }
+  ],
+  "related": [
+    "jr-pass",
+    "japan-accommodation-tax"
+  ]
+}

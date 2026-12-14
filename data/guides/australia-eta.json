@@ -1,0 +1,88 @@
+{
+  "slug": "australia-eta",
+  "title": "澳洲 ETA：台灣旅客用手機 App 申請",
+  "description": "持含身分證字號的台灣護照可用 AustraliaETA App 申請赴澳簽證，效期 1 年、單次最長停留 3 個月。",
+  "region": "紐澳",
+  "checked": "2026-12-14",
+  "summary": [
+    "含國民身分證統一編號的台灣護照可申請。",
+    "用手機 App「AustraliaETA」自行申請。",
+    "效期 1 年，單次停留不超過 3 個月。",
+    "適用觀光、探親訪友或商務訪問。"
+  ],
+  "sections": [
+    {
+      "heading": "重點",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "項目",
+            "內容"
+          ],
+          "rows": [
+            [
+              "申請方式",
+              "AustraliaETA 手機 App"
+            ],
+            [
+              "效期",
+              "1 年"
+            ],
+            [
+              "單次停留",
+              "不超過 3 個月"
+            ]
+          ],
+          "sources": [
+            "boca",
+            "office"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "App 可在 App Store 或 Google Play 免費下載；下載免費不代表簽證免費，收費以 App 內顯示為準。",
+          "sources": [
+            "office"
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "其他目的（例如工作、唸書）要另外查適合的簽證。",
+          "sources": [
+            "office"
+          ]
+        }
+      ]
+    }
+  ],
+  "faq": [],
+  "sources": [
+    {
+      "id": "boca",
+      "name": "外交部領事事務局：國人可以免簽證、落地簽證及電子簽證前往之國家與地區",
+      "url": "https://www.boca.gov.tw/dl-4250-bc7da479a4d2418ab92b51a6dae38019.html",
+      "official": true,
+      "quotes": [
+        "我國護照（載有國民身分證統一編號）持有人",
+        "「AustraliaETA」",
+        "效期 1 年，單次在澳停留期限不得逾 3"
+      ]
+    },
+    {
+      "id": "office",
+      "name": "澳洲辦事處（台北）：簽證與移民",
+      "url": "https://australia.org.tw/tpei/Visas_and_Migration.html",
+      "official": true,
+      "quotes": [
+        "for tourism, visiting friends or family, or on business visits can apply for an Electronic Travel Authority (ETA) through the Australian ETA App",
+        "Download the Australian ETA app for free",
+        "If you wish to travel to Australia for other purposes"
+      ]
+    }
+  ],
+  "related": [
+    "new-zealand-nzeta",
+    "usa-esta"
+  ]
+}

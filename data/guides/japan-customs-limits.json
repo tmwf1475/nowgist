@@ -1,0 +1,143 @@
+{
+  "slug": "japan-customs-limits",
+  "title": "入境日本能帶什麼：免稅限量、現金申報與肉製品禁令",
+  "description": "日本入境免稅限量為酒 3 瓶、紙菸 200 支、其他物品 20 萬日圓；肉製品幾乎都不能帶，違法最高可判刑。",
+  "region": "日本",
+  "checked": "2026-12-14",
+  "summary": [
+    "酒 3 瓶（每瓶 760ml）、紙菸 200 支、其他物品海外市價合計 20 萬日圓以內免稅。",
+    "未滿 20 歲沒有菸酒免稅額。",
+    "現金、支票等合計超過 100 萬日圓要申報。",
+    "肉品和動物來源製品幾乎都不能帶進日本。"
+  ],
+  "sections": [
+    {
+      "heading": "免稅限量（每人）",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "品項",
+            "限量"
+          ],
+          "rows": [
+            [
+              "酒類",
+              "3 瓶（每瓶 760ml）"
+            ],
+            [
+              "紙菸（只帶紙菸時）",
+              "200 支"
+            ],
+            [
+              "香水",
+              "2 盎司"
+            ],
+            [
+              "其他物品",
+              "海外市價合計 20 萬日圓"
+            ]
+          ],
+          "sources": [
+            "menzei"
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "單一物品超過 20 萬日圓的，整件都要課稅。",
+          "sources": [
+            "menzei"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "現金",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "現金、支票、有價證券等合計超過相當於 100 萬日圓時，要向海關提出申報書。這是申報義務，台灣出境端另有自己的限額。",
+          "sources": [
+            "cash"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "肉製品不要帶",
+      "blocks": [
+        {
+          "type": "warn",
+          "text": "肉製品和動物來源製品大多不能帶進日本，手提行李、郵寄、宅配都一樣。違法攜入最高可處 3 年以下拘禁刑或 300 萬日圓以下罰金。",
+          "sources": [
+            "aqs"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "申報書上有關於肉製品、動植物的問題，請照實填寫。",
+          "sources": [
+            "aqs"
+          ]
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "藥可以帶多少？",
+      "a": "處方藥一般以 1 個月份為限，詳見「帶藥去日本」那篇。",
+      "sources": [
+        "med"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "menzei",
+      "name": "日本海關：海外旅行者的免稅範圍",
+      "url": "https://www.customs.go.jp/kaigairyoko/menzei.htm",
+      "official": true,
+      "quotes": [
+        "20歳未満の場合は「酒類」と「たばこ」は免税になりません",
+        "1本760mlのもの",
+        "「紙巻たばこ」のみの場合",
+        "海外市価の合計額",
+        "1個で20万円を超える品物"
+      ]
+    },
+    {
+      "id": "cash",
+      "name": "日本海關：攜帶超過 100 萬日圓現金等的申報說明",
+      "url": "https://www.customs.go.jp/kaigairyoko/leaflet_210422.pdf",
+      "official": true,
+      "quotes": [
+        "１００万円相当額を超える現金"
+      ]
+    },
+    {
+      "id": "aqs",
+      "name": "日本動物檢疫所：肉製品伴手禮",
+      "url": "https://www.maff.go.jp/aqs/tetuzuki/product/aq2.html",
+      "official": true,
+      "quotes": [
+        "肉製品や動物由来製品のほとんどは、日本へ持ち込むことができません",
+        "300万円以下（法人の場合5000万円以下）の罰金又は3年以下の拘禁刑",
+        "税関に提出する申告書には、肉製品、動植物所持についての質問項目があります"
+      ]
+    },
+    {
+      "id": "med",
+      "name": "日本厚生勞動省：攜帶個人用藥品入境",
+      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iyakuhin/kojinyunyu/topics/tp010401-1_00001.html",
+      "official": true,
+      "quotes": [
+        "Prescription drug : Up to 1 month supply"
+      ]
+    }
+  ],
+  "related": [
+    "japan-medicine",
+    "japan-tax-free-refund"
+  ]
+}

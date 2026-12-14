@@ -1,0 +1,125 @@
+{
+  "slug": "uk-eta",
+  "title": "英國 ETA：台灣旅客要申請嗎、多少錢、多久下來",
+  "description": "持含身分證字號的台灣護照赴英短期停留需要 ETA：費用 20 英鎊、效期 2 年、最長可停留 6 個月。",
+  "region": "英國",
+  "checked": "2026-12-14",
+  "summary": [
+    "含身分證字號的台灣護照在英國 ETA 適用名單上。",
+    "費用 20 英鎊，嬰兒和小孩也要各自申請。",
+    "效期 2 年或到護照到期，每次最長停留 6 個月。"
+  ],
+  "sections": [
+    {
+      "heading": "誰要申請",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "英國 ETA 名單列有台灣，限護照內載有身分證統一編號者。",
+          "sources": [
+            "list"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "同行的每一個人都要有自己的 ETA，嬰兒和兒童也一樣。",
+          "sources": [
+            "gov"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "費用、效期與審查時間",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "項目",
+            "內容"
+          ],
+          "rows": [
+            [
+              "費用",
+              "20 英鎊（申請後不退款）"
+            ],
+            [
+              "效期",
+              "2 年或護照到期日，以先到者為準"
+            ],
+            [
+              "單次停留",
+              "最長 6 個月"
+            ],
+            [
+              "審查",
+              "多半一天內回覆，最長可能 3 個工作天"
+            ]
+          ],
+          "sources": [
+            "gov",
+            "apply"
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "有 ETA 不代表一定能入境。小心冒充政府網站、收更高費用的代辦。",
+          "sources": [
+            "gov"
+          ]
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "怎麼申請？",
+      "a": "用英國官方的 UK ETA 手機 App 或 GOV.UK 網站，需要護照、電子郵件、付款方式和申請人臉部照片。",
+      "sources": [
+        "apply"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "list",
+      "name": "GOV.UK：Immigration Rules, ETA National List",
+      "url": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list",
+      "official": true,
+      "quotes": [
+        "Those who hold a passport issued by Taiwan that includes in it the number of the identification card issued by the competent authority in Taiwan"
+      ]
+    },
+    {
+      "id": "gov",
+      "name": "GOV.UK：ETA 說明",
+      "url": "https://www.gov.uk/guidance/apply-for-an-electronic-travel-authorisation-eta",
+      "official": true,
+      "quotes": [
+        "An ETA costs £20",
+        "for up to 6 months",
+        "Each person travelling needs an ETA, including babies and children",
+        "An ETA does not guarantee entry",
+        "Avoid websites that imitate government services"
+      ]
+    },
+    {
+      "id": "apply",
+      "name": "GOV.UK：申請 ETA",
+      "url": "https://www.gov.uk/eta/apply",
+      "official": true,
+      "quotes": [
+        "You cannot get a refund after you apply",
+        "An ETA lasts for 2 years or until your passport expires, whichever is sooner",
+        "You’ll usually get a decision by email within a day, but it can take up to 3 working days",
+        "Download the UK ETA app",
+        "you’ll need to upload or take photos of the face of the person applying"
+      ]
+    }
+  ],
+  "related": [
+    "europe-ees-etias",
+    "usa-esta",
+    "taiwan-passport"
+  ]
+}

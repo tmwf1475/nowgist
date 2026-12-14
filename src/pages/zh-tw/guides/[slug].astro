@@ -1,0 +1,91 @@
+---
+import Base from '../../../layouts/Base.astro';
+import { loadGuides, guideHref } from '../../../lib/guides';
+import type { Guide } from '../../../lib/guide-schema';
+
+export function getStaticPaths() {
+  const all = loadGuides();
+  return all.map((guide) => ({ params: { slug: guide.slug }, props: { guide, all } }));
+}
+interface Props { guide: Guide; all: Guide[] }
+const { guide: g, all } = Astro.props;
+const number = new Map(g.sources.map((s, i) => [s.id, i + 1]));
+const related = g.related.flatMap((r) => all.filter((x) => x.slug === r));
+---
+<Base title={`${g.title} | NowGist`} description={g.description} lang="zh-Hant-TW">
+  <p><a href="/zh-tw/guides/">旅遊攻略</a> › {g.region}</p>
+  <h1>{g.title}</h1>
+  <p class="meta">查核日期：{g.checked}。本文由 AI 協助整理自文末來源，不是親身遊記；出發前請以官方最新公告為準。</p>
+
+  <h2>重點整理</h2>
+  <ul>{g.summary.map((s) => <li>{s}</li>)}</ul>
+
+  {g.sections.map((sec) => (
+    <section>
+      <h2>{sec.heading}</h2>
+      {sec.blocks.map((b) => {
+        const cites = (b.sources ?? []).map((id) => (
+          <a class="cite" href={`#source-${id}`} aria-label={`來源 ${number.get(id)}`}>[{number.get(id)}]</a>
+        ));
+        if (b.type === 'p') return <p>{b.text}{cites}</p>;
+        if (b.type === 'warn') return <p class="notice">{b.text}{cites}</p>;
+        if (b.type === 'list') {
+          const List = b.ordered ? 'ol' : 'ul';
+          return <><List>{b.items.map((i) => <li>{i}</li>)}</List>{cites.length > 0 && <p class="meta">來源 {cites}</p>}</>;
+        }
+        return (
+          <>
+            <div class="table-wrap">
+              <table>
+                <thead><tr>{b.head.map((h) => <th scope="col">{h}</th>)}</tr></thead>
+                <tbody>{b.rows.map((r) => <tr>{r.map((c, i) => (i === 0 ? <th scope="row">{c}</th> : <td>{c}</td>))}</tr>)}</tbody>
+              </table>
+            </div>
+            {cites.length > 0 && <p class="meta">來源 {cites}</p>}
+          </>
+        );
+      })}
+    </section>
+  ))}
+
+  {g.faq.length > 0 && (
+    <section>
+      <h2>常見問題</h2>
+      {g.faq.map((f) => (
+        <>
+          <h3>{f.q}</h3>
+          <p>{f.a}{(f.sources ?? []).map((id) => <a class="cite" href={`#source-${id}`} aria-label={`來源 ${number.get(id)}`}>[{number.get(id)}]</a>)}</p>
+        </>
+      ))}
+    </section>
+  )}
+
+  <h2>來源</h2>
+  <ol class="sources">
+    {g.sources.map((s) => (
+      <li id={`source-${s.id}`}>
+        <a href={s.url} rel="nofollow noopener">{s.name}</a>{!s.official && '（非官方來源）'}
+        <details><summary>原文引句</summary>{s.quotes.map((q) => <blockquote>{q}</blockquote>)}</details>
+      </li>
+    ))}
+  </ol>
+
+  {related.length > 0 && (
+    <>
+      <h2>延伸閱讀</h2>
+      <ul>{related.map((r) => <li><a href={guideHref(r.slug)}>{r.title}</a></li>)}</ul>
+    </>
+  )}
+  <p class="notice">本站為民間整理，非政府網站；實際規定以主管機關與業者最新公告為準。發現錯誤請到 <a href="https://github.com/tmwf1475/nowgist/issues" rel="noopener">回報頁面</a>告訴我們。</p>
+</Base>
+
+<style>
+  .meta { color: var(--ink-soft); font-size: 0.9rem; }
+  .cite { font-size: 0.8rem; margin-left: 0.15rem; vertical-align: super; }
+  .table-wrap { overflow-x: auto; }
+  table { border-collapse: collapse; width: 100%; }
+  th, td { border: 1px solid var(--border); padding: 0.4rem 0.6rem; text-align: left; vertical-align: top; }
+  .sources li { overflow-wrap: anywhere; }
+  summary { min-height: 44px; display: flex; align-items: center; cursor: pointer; }
+  blockquote { margin: 0.4rem 0; padding-left: 0.8rem; border-left: 3px solid var(--border); }
+</style>
