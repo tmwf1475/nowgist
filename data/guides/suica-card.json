@@ -3,6 +3,7 @@
   "title": "Suica 卡：押金 500 日圓、10 年沒用會失效",
   "description": "JR 東日本規則：Suica 實體卡押金 500 日圓，退卡時退還；最後使用起 10 年未用，權利失效。",
   "region": "日本",
+  "topic": "transport",
   "checked": "2026-12-14",
   "summary": [
     "實體卡押金 500 日圓，退回卡片時原則上退還。",

@@ -1,0 +1,72 @@
+{
+  "slug": "machu-picchu-tickets",
+  "title": "馬丘比丘門票：只走官方 tuboleto 平台",
+  "description": "馬丘比丘門票線上由秘魯文化部平台 tuboleto.cultura.pe 販售；台灣護照赴秘魯免簽最多 90 天。",
+  "region": "非洲中南美",
+  "topic": "local",
+  "checked": "2026-12-14",
+  "summary": [
+    "線上購票走 tuboleto.cultura.pe。",
+    "有路線與每日人數限制，早訂。",
+    "台灣護照赴秘魯最多 90 天免簽。",
+    "小心仿冒售票網站。"
+  ],
+  "sections": [
+    {
+      "heading": "怎麼買",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "庫斯科文化局網站：線上購票請到 tuboleto.cultura.pe 的馬丘比丘頁面；另有現場購票方式。",
+          "sources": [
+            "ddc"
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "路線、時段與名額每年調整，以購票頁面為準。",
+          "sources": [
+            "ddc"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "簽證",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "外交部清單：秘魯最多 90 天。",
+          "sources": [
+            "boca"
+          ]
+        }
+      ]
+    }
+  ],
+  "faq": [],
+  "sources": [
+    {
+      "id": "ddc",
+      "name": "秘魯庫斯科文化局：馬丘比丘線上購票",
+      "url": "https://www.machupicchu.gob.pe/online-tickets/?lang=en",
+      "official": true,
+      "quotes": [
+        "https://tuboleto.cultura.pe/llaqta_machupicchu"
+      ]
+    },
+    {
+      "id": "boca",
+      "name": "外交部領事事務局：國人可以免簽證、落地簽證及電子簽證前往之國家與地區",
+      "url": "https://www.boca.gov.tw/dl-4250-bc7da479a4d2418ab92b51a6dae38019.html",
+      "official": true,
+      "quotes": [
+        "秘魯 Peru 最多 90 天"
+      ]
+    }
+  ],
+  "related": [
+    "travel-vaccines",
+    "travel-insurance-types"
+  ]
+}

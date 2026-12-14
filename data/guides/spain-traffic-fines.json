@@ -1,0 +1,65 @@
+{
+  "slug": "spain-traffic-fines",
+  "title": "西班牙交通罰款：20 天內繳可打 5 折",
+  "description": "DGT 開的罰單在收到通知後 20 個自然日內繳可減 50%，但申訴會失去折扣；市政府開的停車單另依當地規定。",
+  "region": "歐洲",
+  "topic": "transport",
+  "checked": "2026-12-14",
+  "summary": [
+    "限 DGT 開的罰單。",
+    "通知次日起 20 個自然日內繳，減 50%。",
+    "申訴就失去折扣。",
+    "市區停車單通常由市政府處理，看單上說明。"
+  ],
+  "sections": [
+    {
+      "heading": "折扣",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "DGT：收到通知次日起 20 個自然日內可付 50%，適用多數違規。",
+          "sources": [
+            "dgt"
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "提出申訴即失去 50% 折扣，敗訴須繳全額。",
+          "sources": [
+            "dgt"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "租車族",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "保留租車合約與罰單。",
+            "詢問租車公司是否另收處理費。"
+          ]
+        }
+      ]
+    }
+  ],
+  "faq": [],
+  "sources": [
+    {
+      "id": "dgt",
+      "name": "西班牙交通總局 DGT：繳納罰款",
+      "url": "https://sede.dgt.gob.es/es/multas/pago-de-multas/",
+      "official": true,
+      "quotes": [
+        "En el caso de la multa sea de la DGT, en el plazo de 20 días naturales",
+        "con una reducción del 50%",
+        "pierdes el derecho al descuento del 50%"
+      ]
+    }
+  ],
+  "related": [
+    "japan-driving-license",
+    "europe-ees-etias"
+  ]
+}

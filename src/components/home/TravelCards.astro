@@ -1,18 +1,21 @@
 ---
-import { guideHref } from '../../lib/guides';
+import GuideCards from '../GuideCards.astro';
+import { FEATURED_SLUGS, destinationHref, usedDestinations } from '../../lib/guide-taxonomy';
 import type { Guide } from '../../lib/guide-schema';
 interface Props { guides: Guide[] }
 const { guides } = Astro.props;
+const picked = FEATURED_SLUGS.flatMap((s) => guides.filter((g) => g.slug === s));
+const cards = (picked.length > 0 ? picked : guides).slice(0, 6);
 ---
 <section class="band" id="travel" aria-labelledby="travel-title">
-  <h2 id="travel-title">旅遊攻略</h2>
-  <ul class="card-grid">
-    {guides.map((g) => (
-      <li class="card">
-        <a class="card-link" href={guideHref(g.slug)}><span class="label">{g.title}</span><span class="go" aria-hidden="true">→</span></a>
-        <span class="meta">查核日期 {g.checked}</span>
-      </li>
+  <h2 id="travel-title">出國旅遊攻略</h2>
+  <p class="lead">能不能入境、什麼不能帶、錢怎麼退，出發前先查清楚。</p>
+  <ul class="card-grid compact">
+    {usedDestinations(guides).map((d) => (
+      <li class="card chip"><a class="card-link" href={destinationHref(d.id)}><span class="label">{d.label}</span></a></li>
     ))}
   </ul>
-  <p class="section-more"><a href="/zh-tw/guides/">看全部旅遊攻略</a></p>
+  <h3>出發前必看</h3>
+  <GuideCards guides={cards} />
+  <p class="section-more"><a href="/zh-tw/guides/">看全部 {guides.length} 篇旅遊攻略</a></p>
 </section>

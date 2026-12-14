@@ -1,0 +1,79 @@
+{
+  "slug": "israel-eta",
+  "title": "以色列入境：先申請 ETA-IL（25 新謝克爾）",
+  "description": "台灣護照赴以色列停留 90 天內，須事先申請 ETA-IL；費用 25 新謝克爾、最長 2 年。出發前務必查旅遊警示。",
+  "region": "印度中東",
+  "topic": "entry",
+  "checked": "2026-12-14",
+  "summary": [
+    "出發前線上申請 ETA-IL。",
+    "費用 25 新謝克爾，不退。",
+    "效期最長 2 年或護照到期，每次停留 90 天內。",
+    "有 ETA 不保證入境。"
+  ],
+  "sections": [
+    {
+      "heading": "ETA-IL",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "以色列人口及移民署：申請費 25 新謝克爾且不退；效期最長 2 年或至護照到期；每次停留最多 90 天。",
+          "sources": [
+            "il"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "外交部清單：台灣護照 90 天免簽，須事先填報旅行授權電子許可。",
+          "sources": [
+            "boca"
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "ETA 只讓你抵達邊境，入境與否由官員決定。",
+          "sources": [
+            "il"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "安全",
+      "blocks": [
+        {
+          "type": "warn",
+          "text": "以色列及周邊情勢變動大，訂票前查外交部旅遊警示與航班狀況。"
+        }
+      ]
+    }
+  ],
+  "faq": [],
+  "sources": [
+    {
+      "id": "il",
+      "name": "以色列人口及移民署 ETA-IL",
+      "url": "https://israel-entry.piba.gov.il/learn-about",
+      "official": true,
+      "quotes": [
+        "25 NIS",
+        "stay valid for up to 2 years",
+        "90 days or less",
+        "does not constitute a guarantee of entry"
+      ]
+    },
+    {
+      "id": "boca",
+      "name": "外交部領事事務局：國人可以免簽證、落地簽證及電子簽證前往之國家與地區",
+      "url": "https://www.boca.gov.tw/dl-4250-bc7da479a4d2418ab92b51a6dae38019.html",
+      "official": true,
+      "quotes": [
+        "90 天（自 2025 年 1 月起"
+      ]
+    }
+  ],
+  "related": [
+    "travel-warning-levels",
+    "jordan-pass"
+  ]
+}

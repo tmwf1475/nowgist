@@ -8,6 +8,7 @@ import { COUNTIES } from '../src/lib/schema';
 import { byCategory, byCounty } from '../src/lib/browse';
 import { loadPlans } from '../src/lib/plans';
 import { loadGuides } from '../src/lib/guides';
+import { hubPaths } from '../src/lib/guide-taxonomy';
 import { sitemapProblems, englishPageProblems, sitemapLocs, checkFormIsInert, planFormsAreInert, findBrokenLinks, homeToolCardProblems, toolFormsAreInert, toolsIndexProblems, missingExtraPages, missingNoindex, missingPages, splitByEmpty, subsidyPageProblems, unexpectedNoindex } from '../src/lib/smoke';
 
 import astroConfig from '../astro.config.mjs';
@@ -28,6 +29,7 @@ const extra = [
   'zh-tw/subsidies/index.html',
   ...plans.map((p) => `zh-tw/plan/${p.id}/index.html`),
   'zh-tw/guides/index.html',
+  ...hubPaths(loadGuides()).map((h) => `${h.slice(1)}index.html`),
   ...loadGuides().map((g) => `zh-tw/guides/${g.slug}/index.html`),
   'zh-tw/tools/index.html',
   'zh-tw/tools/birth-compare/index.html',

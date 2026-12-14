@@ -1,0 +1,66 @@
+{
+  "slug": "japan-hospital-foreigners",
+  "title": "在日本看醫生：費用全部自費，帶護照與保險資料",
+  "description": "厚勞省指南：訪日外國人在日本的醫療費全部自付；就醫帶護照，問清楚概算金額與可用的付款方式。",
+  "region": "日本",
+  "topic": "safety",
+  "checked": "2026-12-14",
+  "summary": [
+    "醫療費全額自費。",
+    "帶護照，院方會影印。",
+    "先問概算費用與付款方式。",
+    "保留收據與診斷書回台理賠。"
+  ],
+  "sections": [
+    {
+      "heading": "就醫時",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "日本厚生勞動省的醫療機構指南指出：訪日外國病患在日本的醫療費用全部自行負擔，院方被建議在受理時盡早告知概算金額。",
+          "sources": [
+            "mhlw"
+          ]
+        },
+        {
+          "type": "list",
+          "items": [
+            "出示護照。",
+            "問可否刷卡、現金或保險直接結算。",
+            "請院方開收據與診斷書。"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "保險",
+      "blocks": [
+        {
+          "type": "warn",
+          "text": "即使有海外旅行保險，仍可能有自付部分，先打給保險公司。",
+          "sources": [
+            "mhlw"
+          ]
+        }
+      ]
+    }
+  ],
+  "faq": [],
+  "sources": [
+    {
+      "id": "mhlw",
+      "name": "日本厚生勞動省：訪日外國病患受入入門指南",
+      "url": "https://www.mhlw.go.jp/content/10800000/001694667.pdf",
+      "official": true,
+      "quotes": [
+        "日本での医療費はすべて自己負担となります",
+        "パスポートのコピーを取っておく",
+        "保険を利用する場合であっても"
+      ]
+    }
+  ],
+  "related": [
+    "overseas-medical-reimbursement",
+    "japan-emergency"
+  ]
+}

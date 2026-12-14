@@ -1,0 +1,81 @@
+{
+  "slug": "japan-tax-refund-kiosk",
+  "title": "日本退稅 Kiosk 亮紅燈怎麼辦：帶商品去海關檢查區",
+  "description": "2026 年 11 月起日本改為退稅制，離境時在 Kiosk 刷護照；紅燈要帶免稅品到海關檢查區，且要在託運行李前完成。",
+  "region": "日本",
+  "topic": "money",
+  "checked": "2026-12-14",
+  "summary": [
+    "2026 年 11 月 1 日起的購物，離境確認後才退消費稅。",
+    "購買日起 90 天內在機場或港口刷護照。",
+    "綠燈就完成；紅燈帶商品到指定檢查區。",
+    "行李託運前先辦完，免稅品別先託運。"
+  ],
+  "sections": [
+    {
+      "heading": "流程",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "到出境大廳的免稅手續終端刷護照。",
+            "綠燈：海關確認完成。",
+            "紅燈：帶著免稅商品到指定的海關檢查區。"
+          ],
+          "ordered": true,
+          "sources": [
+            "customs"
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "託運行李之後就無法檢查商品，也無法退稅。",
+          "sources": [
+            "narita"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "常見錯誤",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "成田機場提醒：要在向航空公司託運行李之前，透過 Visit Japan Web 或退稅終端完成海關確認。",
+          "sources": [
+            "narita"
+          ]
+        }
+      ]
+    }
+  ],
+  "faq": [],
+  "sources": [
+    {
+      "id": "customs",
+      "name": "日本海關：外國旅客免稅（退稅）制度",
+      "url": "https://www.customs.go.jp/kaigairyoko/taxrefund.htm",
+      "official": true,
+      "quotes": [
+        "Within 90 days from the date of purchase",
+        "If no inspection is required (Green Result)",
+        "If inspection is required (Red Result), you must bring your tax‑free goods to the designated customs inspection area",
+        "for purchases made on or after November 1, 2"
+      ]
+    },
+    {
+      "id": "narita",
+      "name": "成田機場：外國旅客消費稅退稅手續",
+      "url": "https://www.narita-airport.jp/en/service/exchange/taxrefund/",
+      "official": true,
+      "quotes": [
+        "before checking in your baggage with your airline",
+        "After checking in your baggage, you will not be able to receive a consumption tax refund"
+      ]
+    }
+  ],
+  "related": [
+    "japan-tax-free-refund",
+    "visit-japan-web"
+  ]
+}

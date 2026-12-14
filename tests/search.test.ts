@@ -4,7 +4,7 @@ import { buildSearchIndex, expandQuery, normalize, search, type SearchEntry } fr
 import { loadSubsidies } from '../src/lib/load';
 
 const e = (o: Partial<SearchEntry>): SearchEntry => ({
-  id: 'x', name: 'x', agency: '', summary: '', category: 'other', counties: [], keywords: [], ...o,
+  type: 'subsidy', url: '/x/', id: 'x', name: 'x', agency: '', summary: '', category: 'other', counties: [], keywords: [], ...o,
 });
 
 describe('normalize', () => {

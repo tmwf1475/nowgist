@@ -1,0 +1,91 @@
+{
+  "slug": "baggage-lost-damaged",
+  "title": "行李遺失或損壞：賠償上限與該做的事",
+  "description": "國際航班適用蒙特婁公約時，行李賠償上限 1,519 SDR；我國民用航空法另訂託運行李每公斤 1,000 元上限。",
+  "region": "通用",
+  "topic": "rights",
+  "checked": "2026-12-14",
+  "summary": [
+    "到行李轉盤沒有就立刻找航空公司櫃台登記。",
+    "蒙特婁公約締約國：每位乘客行李上限 1,519 SDR。",
+    "民用航空法：託運每公斤最高 1,000 元、隨身每人 20,000 元。",
+    "貴重物品隨身帶，或事前申報價值。"
+  ],
+  "sections": [
+    {
+      "heading": "兩套上限",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "依據",
+            "上限"
+          ],
+          "rows": [
+            [
+              "蒙特婁公約（2024/12/28 起）",
+              "每位乘客 1,519 SDR（約 2,000 美元）"
+            ],
+            [
+              "民用航空法第 93-1 條 託運",
+              "每公斤 1,000 元（事前聲明價值者除外）"
+            ],
+            [
+              "民用航空法第 93-1 條 隨身",
+              "按實際損害，每人最高 20,000 元"
+            ]
+          ],
+          "sources": [
+            "icao",
+            "caal"
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "哪一套適用要看航線與締約情形，向航空公司或民航局確認。"
+        }
+      ]
+    },
+    {
+      "heading": "要做的事",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "保留登機證、行李條、收據。",
+            "拍照存證，寫下遺失物清單與價值。",
+            "通知旅遊不便險或信用卡保險公司。"
+          ]
+        }
+      ]
+    }
+  ],
+  "faq": [],
+  "sources": [
+    {
+      "id": "icao",
+      "name": "ICAO：國際航空賠償責任限額調升",
+      "url": "https://www.icao.int/news/international-air-travel-liability-limits-set-increase-enhancing-customer-compensation-0",
+      "official": true,
+      "quotes": [
+        "from 1,288 SDRs to 1,519 SDRs",
+        "28 December 2024"
+      ]
+    },
+    {
+      "id": "caal",
+      "name": "全國法規資料庫：民用航空法第 93-1 條",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0090001&flno=93-1",
+      "official": true,
+      "quotes": [
+        "每公斤最高不得超過新臺幣一千元",
+        "每一乘客最高不得超過新臺幣二萬元",
+        "於託運前已向運送人聲明"
+      ]
+    }
+  ],
+  "related": [
+    "flight-delay-taiwan",
+    "overseas-theft-report"
+  ]
+}

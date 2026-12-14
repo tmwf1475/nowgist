@@ -1,0 +1,59 @@
+{
+  "slug": "overseas-theft-report",
+  "title": "海外遭竊：先向當地警察報案拿證明",
+  "description": "外交部：護照遺失先向當地警方報案並取得證明，再找駐外館處補發；卡片掛失並聯絡保險公司。",
+  "region": "通用",
+  "topic": "safety",
+  "checked": "2026-12-14",
+  "summary": [
+    "親自到當地警局報案，館處不能代報。",
+    "拿到報案證明再去駐外館處。",
+    "信用卡掛失、通知保險公司。",
+    "出發前影印護照分開放。"
+  ],
+  "sections": [
+    {
+      "heading": "順序",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "向當地警察機關報案、掛失。",
+            "持報案證明聯繫駐外館處補發護照。",
+            "向發卡銀行掛失信用卡。",
+            "聯絡保險公司確認理賠方式。"
+          ],
+          "ordered": true,
+          "sources": [
+            "boca"
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "多數國家要求本人到警局，駐外館處無法代為報案，但可協助溝通或推薦翻譯。",
+          "sources": [
+            "boca"
+          ]
+        }
+      ]
+    }
+  ],
+  "faq": [],
+  "sources": [
+    {
+      "id": "boca",
+      "name": "外交部領事事務局：在海外遭遇急難的應對方式",
+      "url": "https://www.boca.gov.tw/np-278-1.html",
+      "official": true,
+      "quotes": [
+        "不慎遺失護照，請即向當地警察機關報案、掛失，並於取得報案證明後",
+        "信用卡及財物遺失請儘速向發卡銀行掛失及聯絡所投保之保險公司確認理賠方式",
+        "駐外館處無法代為報案"
+      ]
+    }
+  ],
+  "related": [
+    "lost-passport-abroad",
+    "consular-emergency-help"
+  ]
+}

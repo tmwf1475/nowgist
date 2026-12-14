@@ -3,7 +3,7 @@ import { join } from 'node:path';
 import { guideSchema, type Guide } from './guide-schema';
 import type { Failure } from './validate';
 
-export const guideHref = (slug: string) => `/zh-tw/guides/${slug}/`;
+export { guideHref } from './guides-href';
 
 const files = (dir: string) => (existsSync(dir) ? readdirSync(dir).filter((f) => f.endsWith('.json')).sort() : []);
 

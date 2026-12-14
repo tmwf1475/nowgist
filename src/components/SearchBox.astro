@@ -3,8 +3,8 @@ interface Props { id?: string; label?: string }
 const { id = 'site-search', label = '全站搜尋' } = Astro.props;
 ---
 <form class="search" role="search" aria-label={label} action="/zh-tw/search/" method="get" data-search>
-  <label class="sr-only" for={id}>搜尋補助</label>
-  <input id={id} name="q" type="search" autocomplete="off" placeholder="搜尋補助，例如：生育、租金、長者" role="combobox" aria-expanded="false" aria-controls={`${id}-list`} aria-autocomplete="list" />
+  <label class="sr-only" for={id}>搜尋旅遊攻略與補助</label>
+  <input id={id} name="q" type="search" autocomplete="off" placeholder="搜尋，例如：日本退稅、簽證、生育" role="combobox" aria-expanded="false" aria-controls={`${id}-list`} aria-autocomplete="list" />
   <button type="submit">搜尋</button>
   <ul id={`${id}-list`} class="suggest" role="listbox" hidden></ul>
 </form>
@@ -52,8 +52,9 @@ const { id = 'site-search', label = '全站搜尋' } = Astro.props;
           li.setAttribute('role', 'option');
           li.setAttribute('aria-selected', 'false');
           const a = document.createElement('a');
-          a.href = `/zh-tw/subsidies/${h.id}/`;
-          a.textContent = h.counties.length > 0 ? `${h.name}（${h.counties.join('、')}）` : h.name;
+          a.href = h.url;
+          const label = h.counties.length > 0 ? `${h.name}（${h.counties.join('、')}）` : h.name;
+          a.textContent = `${h.type === 'guide' ? '攻略' : '補助'}｜${label}`;
           li.appendChild(a);
           return li;
         }),

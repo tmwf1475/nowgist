@@ -43,8 +43,8 @@ const sections = homeSections(input);
 const stats = homeStats({ ...input, countiesWithData: COUNTIES.filter((c) => byCounty(all, c).length > 0).length });
 ---
 <Base
-  title="台灣補助與福利查詢 | NowGist"
-  description="整理台灣政府補助與福利的金額、資格與截止日，並提供資格檢查工具。"
+  title="台灣補助查詢與出國旅遊攻略 | NowGist"
+  description="台灣政府補助與福利的金額、資格、截止日與資格檢查，加上出國簽證、入境、海關、退稅旅遊攻略。"
   lang="zh-Hant-TW"
   wide
 >
@@ -63,7 +63,7 @@ const stats = homeStats({ ...input, countiesWithData: COUNTIES.filter((c) => byC
       case 'toolbox': return <ToolCards />;
       case 'scenarios': return <ScenarioCards scenarios={SCENARIOS} />;
       case 'counties': return <CountyCards />;
-      case 'travel': return <TravelCards guides={guides.slice(0, 6)} />;
+      case 'travel': return <TravelCards guides={guides} />;
       case 'recent': return <RecentCards items={recent} />;
       case 'how': return <HowWeWork />;
       default: {

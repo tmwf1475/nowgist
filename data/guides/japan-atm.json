@@ -1,0 +1,84 @@
+{
+  "slug": "japan-atm",
+  "title": "日本 7-Eleven ATM 用海外卡提款：一次最多 10 萬日圓",
+  "description": "Seven Bank ATM 可用多種海外卡；IC 卡每次上限 10 萬日圓，磁條卡 3 萬日圓；手續費依卡別而定。",
+  "region": "日本",
+  "topic": "money",
+  "checked": "2026-12-14",
+  "summary": [
+    "每次提款上限 10 萬日圓。",
+    "磁條交易上限 3 萬日圓。",
+    "手續費依卡片品牌不同，發卡銀行可能另收。",
+    "出發前確認卡片有開通海外提款。"
+  ],
+  "sections": [
+    {
+      "heading": "上限與手續費",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "項目",
+            "內容"
+          ],
+          "rows": [
+            [
+              "IC 卡單次上限",
+              "100,000 日圓"
+            ],
+            [
+              "磁條卡單次上限",
+              "30,000 日圓"
+            ],
+            [
+              "ATM 手續費",
+              "依卡片品牌而異"
+            ]
+          ],
+          "sources": [
+            "sb"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "有些印有標誌的卡仍可能無法使用；銀聯卡的服務時間略有限制。",
+          "sources": [
+            "sb"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "出發前",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "向發卡銀行確認海外提款功能與密碼。",
+            "問清楚發卡銀行另收多少手續費。",
+            "多帶一張備用卡。"
+          ]
+        }
+      ]
+    }
+  ],
+  "faq": [],
+  "sources": [
+    {
+      "id": "sb",
+      "name": "Seven Bank：可於 ATM 使用的海外卡",
+      "url": "https://www.sevenbank.co.jp/intlcard/card2.html",
+      "official": true,
+      "quotes": [
+        "For cards issued overseas, the limit for each withdrawal is 100,000 yen",
+        "The limit for magnetic stripe card transactions is 30,000 yen",
+        "Fees for cards issued overseas vary by the card brand",
+        "Some cards with these marks may not be accepted"
+      ]
+    }
+  ],
+  "related": [
+    "japan-payment",
+    "japan-cash-declaration"
+  ]
+}

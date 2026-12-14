@@ -1,0 +1,89 @@
+{
+  "slug": "egypt-visa",
+  "title": "埃及電子簽：單次觀光 30 美元",
+  "description": "埃及 e-Visa 名單含台灣；單次觀光 30 美元、多次 65 美元，護照自抵達日起至少 6 個月。",
+  "region": "非洲中南美",
+  "topic": "entry",
+  "checked": "2026-12-14",
+  "summary": [
+    "官方名單列有 China/Taiwan。",
+    "單次 30 美元、多次 65 美元。",
+    "護照效期自抵達日起至少 6 個月。",
+    "列印 e-Visa 帶在身上。"
+  ],
+  "sections": [
+    {
+      "heading": "申請",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "護照自抵達日起至少 6 個月有效。",
+            "入境帶列印的 e-Visa。",
+            "準備旅遊行程表。"
+          ],
+          "sources": [
+            "eg"
+          ]
+        },
+        {
+          "type": "table",
+          "head": [
+            "簽證",
+            "費用"
+          ],
+          "rows": [
+            [
+              "單次觀光",
+              "30 美元"
+            ],
+            [
+              "多次觀光",
+              "65 美元"
+            ]
+          ],
+          "sources": [
+            "eg"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "外交部清單亦列埃及可停留 30 天。",
+          "sources": [
+            "boca"
+          ]
+        }
+      ]
+    }
+  ],
+  "faq": [],
+  "sources": [
+    {
+      "id": "eg",
+      "name": "埃及 e-Visa 官方網站：常見問題",
+      "url": "https://www.visa2egypt.gov.eg/eVisa/FAQ",
+      "official": true,
+      "quotes": [
+        "China/Taiwan",
+        "Single entry visa (Tourism) 30$",
+        "Multiple entries visa (Tourism) 65$",
+        "Passport valid for at least 6 months from arrival date",
+        "e-Visa printout",
+        "Travel itinerary"
+      ]
+    },
+    {
+      "id": "boca",
+      "name": "外交部領事事務局：國人可以免簽證、落地簽證及電子簽證前往之國家與地區",
+      "url": "https://www.boca.gov.tw/dl-4250-bc7da479a4d2418ab92b51a6dae38019.html",
+      "official": true,
+      "quotes": [
+        "埃及 Egypt 30 天"
+      ]
+    }
+  ],
+  "related": [
+    "travel-vaccines",
+    "travel-warning-levels"
+  ]
+}

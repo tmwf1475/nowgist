@@ -15,14 +15,14 @@ export function sitemapXml(urls: string[], site: string): string {
 }
 
 /** Indexable built paths. Empty category/county pages are noindex and left out, same rule as their pages. */
-export function sitemapPaths(all: SubsidyView[], planIds: readonly string[], guideSlugs: readonly string[] = []): string[] {
+export function sitemapPaths(all: SubsidyView[], planIds: readonly string[], guideSlugs: readonly string[] = [], guideHubs: readonly string[] = []): string[] {
   return [
     '/', '/about/', '/privacy/', '/zh-tw/', '/en/', '/zh-tw/subsidies/',
     '/zh-tw/tools/', '/en/tools/',
     '/zh-tw/tools/birth-compare/', // always built (shows a placeholder when there is no data)
     ...all.map((s) => `/zh-tw/subsidies/${s.id}/`),
     ...planIds.map((id) => `/zh-tw/plan/${id}/`),
-    ...(guideSlugs.length ? ['/zh-tw/guides/', ...guideSlugs.map(guideHref)] : []),
+    ...(guideSlugs.length ? ['/zh-tw/guides/', ...guideHubs, ...guideSlugs.map(guideHref)] : []),
     ...Object.keys(CATEGORY_LABELS).filter((k) => byCategory(all, k).length > 0).map((k) => `/zh-tw/category/${k}/`),
     ...COUNTIES.filter((c) => byCounty(all, c).length > 0).map((c) => `/zh-tw/county/${COUNTY_SLUGS[c]}/`),
     ...(['zh', 'en'] as const).flatMap((l) => toolsFor(l).map((x) => toolHref(x.id, l))),

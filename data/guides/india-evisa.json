@@ -1,0 +1,80 @@
+{
+  "slug": "india-evisa",
+  "title": "印度電子簽證：至少 4 天前申請，護照 6 個月",
+  "description": "台灣護照可線上申請印度電子簽；需在抵達前至少 4 天付費，護照效期至少 6 個月、有回程票。",
+  "region": "印度中東",
+  "topic": "entry",
+  "checked": "2026-12-14",
+  "summary": [
+    "至少在抵達前 4 天申請並付費。",
+    "護照效期至少 6 個月、至少 2 頁空白。",
+    "準備回程或續程機票與足夠旅費。",
+    "只用官方網站，官方說明不需仲介代辦。"
+  ],
+  "sections": [
+    {
+      "heading": "申請條件",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "護照申請時效期至少 6 個月，至少兩頁空白。",
+            "持回程或續程機票、足夠旅費。",
+            "抵達前至少 4 天線上申請付費。"
+          ],
+          "sources": [
+            "in"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "外交部清單：持效期 6 個月以上護照前往觀光、洽商，可於啟程前至少 4 天上網申請。",
+          "sources": [
+            "boca"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "費用",
+      "blocks": [
+        {
+          "type": "warn",
+          "text": "簽證費依國家與季節不同，且付款後通常不退；以官方網站查詢為準。",
+          "sources": [
+            "in"
+          ]
+        }
+      ]
+    }
+  ],
+  "faq": [],
+  "sources": [
+    {
+      "id": "in",
+      "name": "印度政府 e-Visa 官方網站",
+      "url": "https://indianvisaonline.gov.in/evisa/",
+      "official": true,
+      "quotes": [
+        "at least six months validity at the time of making application",
+        "return ticket or onward journey ticket",
+        "minimum 4 days in advance",
+        "at least two blank pages",
+        "no facilitation is required by any intermediary"
+      ]
+    },
+    {
+      "id": "boca",
+      "name": "外交部領事事務局：國人可以免簽證、落地簽證及電子簽證前往之國家與地區",
+      "url": "https://www.boca.gov.tw/dl-4250-bc7da479a4d2418ab92b51a6dae38019.html",
+      "official": true,
+      "quotes": [
+        "可於預定啟程前至少 4 天上網申請電子簽證"
+      ]
+    }
+  ],
+  "related": [
+    "nepal-visa",
+    "travel-vaccines"
+  ]
+}

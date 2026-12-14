@@ -1,0 +1,51 @@
+{
+  "slug": "japan-taxi",
+  "title": "日本計程車深夜加成：22 點到 5 點原則加 2 成",
+  "description": "日本計程車深夜早朝加成原則適用晚上 10 點到清晨 5 點，加成率 2 成，以各地核定費率為準。",
+  "region": "日本",
+  "topic": "transport",
+  "checked": "2026-12-14",
+  "summary": [
+    "原則時段：晚上 10 點到清晨 5 點。",
+    "加成率：2 成。",
+    "實際費率依各地區、各業者核定。",
+    "趕末班車後搭車要把加成算進預算。"
+  ],
+  "sections": [
+    {
+      "heading": "加成規定",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "日本國土交通省的運費制度通達：深夜早朝加成原則適用午後 10 時以後到午前 5 時之間的運送，加成率 2 成。",
+          "sources": [
+            "mlit"
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "這是原則性規定，實際金額以車內公告與各地核定費率為準。",
+          "sources": [
+            "mlit"
+          ]
+        }
+      ]
+    }
+  ],
+  "faq": [],
+  "sources": [
+    {
+      "id": "mlit",
+      "name": "日本國土交通省：一般乘用旅客自動車運送事業運費制度",
+      "url": "https://www.mlit.go.jp/notice/noticedata/sgml/111/82000118/82000118.html",
+      "official": true,
+      "quotes": [
+        "深夜早朝割増は、原則午後一〇時以降午前五時までの間における運送に適用し、割増率は二割とする"
+      ]
+    }
+  ],
+  "related": [
+    "japan-payment",
+    "japan-emergency"
+  ]
+}

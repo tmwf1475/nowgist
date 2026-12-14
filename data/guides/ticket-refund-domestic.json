@@ -1,0 +1,83 @@
+{
+  "slug": "ticket-refund-domestic",
+  "title": "台灣國內線機票退票費：最高不得逾票面價 30%",
+  "description": "2026 年 3 月起連假疏運航班的逾期作廢票可依距起飛日收退票費（上限 30%）；天災、奔喪、生病可免收。",
+  "region": "通用",
+  "topic": "rights",
+  "checked": "2026-12-14",
+  "summary": [
+    "新制 2026 年 3 月 9 日生效。",
+    "連假疏運航班限制票：依退票時間收費，上限票面價 30%。",
+    "不可抗力或奔喪、生病，起飛前通知可免收。",
+    "航班延誤超過 5 小時未接受安排，退票免手續費。"
+  ],
+  "sections": [
+    {
+      "heading": "重點",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "國內線定型化契約修正：三日以上連假疏運航班、有逾期作廢限制的機票，退票費可依距起飛日長短收取，最高 30%。",
+          "sources": [
+            "cpc"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "旅客因天災或奔喪、個人疾病等不可歸責事由無法搭機，起飛前通知並附證明，原售票單位得免收。",
+          "sources": [
+            "cpc"
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "國際線依各航空公司票規，不適用本契約。",
+          "sources": [
+            "cpc"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "延誤",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "遲延五小時以上且未接受航空公司安排，可辦退票，運送人不得收手續費。",
+          "sources": [
+            "dispute"
+          ]
+        }
+      ]
+    }
+  ],
+  "faq": [],
+  "sources": [
+    {
+      "id": "cpc",
+      "name": "行政院消費者保護會：國內線運送定型化契約修正",
+      "url": "https://cpc.ey.gov.tw/Page/6C059838CA9744A8/841a957d-5556-4aa7-9039-1dae89586217",
+      "official": true,
+      "quotes": [
+        "自115年3月9日生效",
+        "最高不得逾票面價30%",
+        "原售票單位得免收退票費用",
+        "三日（含）以上法定連續假期"
+      ]
+    },
+    {
+      "id": "dispute",
+      "name": "全國法規資料庫：民用航空乘客與運送人運送糾紛調處辦法",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0090047",
+      "official": true,
+      "quotes": [
+        "前項遲延時間逾五小時以上",
+        "運送人不得收取退票手續費"
+      ]
+    }
+  ],
+  "related": [
+    "flight-delay-taiwan",
+    "tour-cancellation-refund"
+  ]
+}

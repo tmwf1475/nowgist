@@ -11,6 +11,7 @@ interface Props {
   locale?: Locale;
   noindex?: boolean;
   wide?: boolean;
+  ogType?: 'website' | 'article';
 }
 const {
   title,
@@ -19,6 +20,7 @@ const {
   locale,
   noindex = false,
   wide = false,
+  ogType = 'website',
 } = Astro.props;
 const path = Astro.url.pathname;
 const loc: Locale = locale ?? (path.startsWith('/en/') ? 'en' : 'zh'); // shared pages keep today's zh chrome
@@ -41,6 +43,12 @@ const s = t(loc);
     <title>{title}</title>
     <meta name="description" content={description} />
     <meta name="google-site-verification" content="bl2QAyQIW_xatMWXBKPp0ETT2EddptcI8LpKhBYZrhk" />
+    <meta property="og:site_name" content="NowGist" />
+    <meta property="og:type" content={ogType} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta name="twitter:card" content="summary" />
     <link rel="icon" href="/favicon.svg" />
     {!noindex && <link rel="canonical" href={canonical} />}
     {alternates && <link rel="alternate" hreflang="zh-Hant-TW" href={abs(zhAlt)} />}

@@ -52,7 +52,7 @@ function toolGroups(locale: Locale): NavGroup[] {
   });
 }
 
-export function buildNav(planIds: readonly string[], locale: Locale = 'zh', hasGuides = false): NavItem[] {
+export function buildNav(planIds: readonly string[], locale: Locale = 'zh', hasGuides = false, guideGroups: NavGroup[] = []): NavItem[] {
   if (locale === 'en') {
     const s = t('en');
     return [{
@@ -71,7 +71,7 @@ export function buildNav(planIds: readonly string[], locale: Locale = 'zh', hasG
     }];
   }
   const planLinks = planIds.flatMap((id) => (PLAN_LINKS[id] ? [PLAN_LINKS[id]] : []));
-  const items = hasGuides ? [...NAV_BASE.slice(0, -1), GUIDES_NAV, ...NAV_BASE.slice(-1)] : NAV_BASE;
+  const items = hasGuides ? [...NAV_BASE.slice(0, -1), { ...GUIDES_NAV, groups: [...GUIDES_NAV.groups, ...guideGroups] }, ...NAV_BASE.slice(-1)] : NAV_BASE;
   return items.map((item) => ({
     ...item,
     groups: item.groups.flatMap((g) => (g.title === '情境規劃' ? (planLinks.length ? [{ ...g, links: planLinks }] : []) : [g])),
