@@ -1,0 +1,61 @@
+{
+  "slug": "eu-booking-cancel",
+  "title": "歐洲訂房不適用 14 天猶豫期：看訂房條款",
+  "description": "歐盟 14 天無條件解約權不適用特定日期的住宿、租車、機票與活動票；能否退款看訂房條款。",
+  "region": "歐洲",
+  "checked": "2026-12-14",
+  "summary": [
+    "飯店、租車、機票、演唱會票不適用 14 天猶豫期。",
+    "能否取消看訂房時的條款。",
+    "選可免費取消的房型。",
+    "截圖取消政策。"
+  ],
+  "sections": [
+    {
+      "heading": "規定",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "歐盟 Your Europe 列出：指定日期的住宿、租車、餐飲服務與機票、車票、活動票，不在 14 天解約權範圍內。",
+          "sources": [
+            "eu"
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "套裝行程另有規定，請看套裝旅遊條款。"
+        }
+      ]
+    },
+    {
+      "heading": "訂房前",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "確認免費取消的最後時間與時區。",
+            "分清是「可退款」或「不可退款」價。",
+            "保留確認信。"
+          ]
+        }
+      ]
+    }
+  ],
+  "faq": [],
+  "sources": [
+    {
+      "id": "eu",
+      "name": "歐盟 Your Europe：退貨與撤回權",
+      "url": "https://europa.eu/youreurope/citizens/consumers/shopping/returns/index_en.htm",
+      "official": true,
+      "quotes": [
+        "hotel bookings, car rental reservations and catering services for specific dates",
+        "plane and train tickets"
+      ]
+    }
+  ],
+  "related": [
+    "hotel-booking-cancel",
+    "eu-flight-rights"
+  ]
+}

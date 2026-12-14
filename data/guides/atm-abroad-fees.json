@@ -1,0 +1,83 @@
+{
+  "slug": "atm-abroad-fees",
+  "title": "海外用金融卡領現：郵政 Visa 金融卡手續費範例",
+  "description": "郵政 VISA 金融卡國外提款每筆 100 元加 1.5%，每筆上限 2 萬元；各銀行收費不同，出發前問清楚。",
+  "region": "通用",
+  "checked": "2026-12-14",
+  "summary": [
+    "郵政 VISA 金融卡：每筆 100 元＋1.5%。",
+    "單筆上限新臺幣 2 萬元等值，每日 10 萬元。",
+    "要用 VISA 密碼（6 位數），與晶片密碼不同。",
+    "其他銀行收費另查。"
+  ],
+  "sections": [
+    {
+      "heading": "郵政卡費用",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "項目",
+            "內容"
+          ],
+          "rows": [
+            [
+              "國外 ATM 提款手續費",
+              "每筆 100 元"
+            ],
+            [
+              "國外交易手續費",
+              "提款金額 ×1.5%（含 VISA 1% 與郵局 0.5%）"
+            ],
+            [
+              "限額",
+              "每筆 2 萬、每日 10 萬、每月 20 萬元"
+            ]
+          ],
+          "sources": [
+            "post"
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "這只是一家發卡機構的收費；另外 ATM 所在銀行也可能收費。",
+          "sources": [
+            "post"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "出發前",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "設好 VISA 密碼。",
+            "少次多量可減少固定手續費。",
+            "確認卡片效期。"
+          ]
+        }
+      ]
+    }
+  ],
+  "faq": [],
+  "sources": [
+    {
+      "id": "post",
+      "name": "中華郵政：郵政 VISA 金融卡",
+      "url": "https://www.post.gov.tw/post/internet/Visa/index.jsp?ID=1002",
+      "official": true,
+      "quotes": [
+        "國外ATM提款每筆手續費新臺幣100元",
+        "另加計提款金額×1.5%之國外交易",
+        "每筆不超過新臺幣2萬元",
+        "VISA密碼(6位數)"
+      ]
+    }
+  ],
+  "related": [
+    "japan-atm",
+    "dcc-home-currency"
+  ]
+}

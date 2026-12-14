@@ -1,0 +1,81 @@
+{
+  "slug": "car-rental-abroad",
+  "title": "歐洲租車保險與事故：第三人責任之外要看條款",
+  "description": "歐盟租車租金應含第三人責任險，車損、失竊等是選配；事故要拍照、記資料、通知保險公司。",
+  "region": "歐洲",
+  "checked": "2026-12-14",
+  "summary": [
+    "第三人責任險在歐盟有效，應含在租金內。",
+    "車損、失竊、駕駛傷害是加購。",
+    "事故填表、拍照、找證人或警察報告。",
+    "別隨便承認責任。"
+  ],
+  "sections": [
+    {
+      "heading": "保險",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "歐盟 Your Europe：租賃車輛須有第三人責任險並含在租金內；其他風險可加購，保障範圍看租約條款。",
+          "sources": [
+            "rental"
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "跨國開車要事先告知租車公司。",
+          "sources": [
+            "rental"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "事故處理",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "不要離開現場，需要時叫警察與救護。",
+            "記下對方資料、保險公司、車牌，使用歐洲事故聲明表。",
+            "拍照、收集證人或警方報告。",
+            "即使不理賠也要通知保險公司。",
+            "不同意內容就不要簽。"
+          ],
+          "sources": [
+            "accident"
+          ]
+        }
+      ]
+    }
+  ],
+  "faq": [],
+  "sources": [
+    {
+      "id": "rental",
+      "name": "歐盟 Your Europe：租車與駕駛",
+      "url": "https://europa.eu/youreurope/citizens/travel/driving-abroad/car-rental-abroad/index_en.htm",
+      "official": true,
+      "quotes": [
+        "needs to be covered by the third party liability insurance, which is valid in all EU countries",
+        "This insurance should be included in the rental price",
+        "Make sure you know what damage your insurance contract covers"
+      ]
+    },
+    {
+      "id": "accident",
+      "name": "歐盟 Your Europe：國外車禍保險",
+      "url": "https://europa.eu/youreurope/citizens/vehicles/insurance/accident/index_en.htm",
+      "official": true,
+      "quotes": [
+        "European Accident Statement",
+        "do not admit liability",
+        "You must report the accident to your insurance company even if you don"
+      ]
+    }
+  ],
+  "related": [
+    "japan-driving-license",
+    "iceland-driving"
+  ]
+}
