@@ -159,7 +159,7 @@ const hasBirthPlan = !isEn && loadPlans().some((p) => p.id === 'birth');
 <script>
   import { INFO, RULES, SOURCE_URLS as U, maternityBenefit, parentalLeaveAllowance, type Rule } from '../../lib/maternity';
   import { fmt, plural } from '../../lib/i18n/format';
-  import { el, fmtMoney, pageLocale, showError, showResult, textField } from '../../lib/tool-dom';
+  import { el, fmtMoney, pageLocale, showError, showResult, textField, wireResults } from '../../lib/tool-dom';
 
   type Calc = 'maternity' | 'parental';
   const form = document.getElementById('tool-form') as HTMLFormElement | null;
@@ -316,6 +316,7 @@ const hasBirthPlan = !isEn && loadPlans().some((p) => p.id === 'birth');
       ev.preventDefault();
       run(which(ev.submitter));
     });
+    wireResults(form, [mOut, pOut]);
     for (const b of form.querySelectorAll<HTMLButtonElement>('button[type="submit"]')) b.disabled = false;
   }
 </script>

@@ -45,3 +45,23 @@ export function showError(err: HTMLElement, msg: string, bad: (Element | null)[]
   for (const b of bad) b?.setAttribute('aria-invalid', 'true');
   if (focus) err.focus();
 }
+
+/**
+ * Call after the tool's own submit listener. Clears old results when the page comes back from the
+ * back/forward cache and, after an explicit submit, moves focus to the result heading (never away
+ * from an error message).
+ */
+export function wireResults(form: HTMLFormElement, outs: HTMLElement[], focusHeading = true): void {
+  window.addEventListener('pageshow', (ev) => {
+    if (!ev.persisted) return;
+    outs.forEach((o) => o.replaceChildren());
+    form.parentElement?.querySelectorAll<HTMLElement>('[role="alert"]').forEach((e) => { e.hidden = true; });
+    clearInvalid(form);
+  });
+  if (!focusHeading) return;
+  form.addEventListener('submit', () => {
+    if (document.activeElement?.getAttribute('role') === 'alert') return;
+    const heading = outs.map((o) => o.querySelector('h2')).find((h) => h !== null);
+    if (heading) { heading.tabIndex = -1; heading.focus(); }
+  });
+}

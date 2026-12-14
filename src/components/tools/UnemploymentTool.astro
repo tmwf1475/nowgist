@@ -77,7 +77,7 @@ const hasLaidOffPlan = !isEn && loadPlans().some((p) => p.id === 'laid-off');
 <script>
   import { RULES, unemploymentBenefit } from '../../lib/unemployment';
   import { fmt, plural } from '../../lib/i18n/format';
-  import { el, fmtMoney, pageLocale, showResult, textField } from '../../lib/tool-dom';
+  import { el, fmtMoney, pageLocale, showResult, textField, wireResults } from '../../lib/tool-dom';
 
   const LAW = 'https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0050021';
   const form = document.getElementById('tool-form') as HTMLFormElement | null;
@@ -153,6 +153,7 @@ const hasLaidOffPlan = !isEn && loadPlans().some((p) => p.id === 'laid-off');
       nodes.push(rules);
       showResult(out, nodes);
     });
+    wireResults(form, [out]);
     if (submit) submit.disabled = false;
   }
 </script>
