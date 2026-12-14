@@ -1,0 +1,128 @@
+{
+  "slug": "jr-pass",
+  "title": "Japan Rail Pass 價格：網路購買與海外代理不一樣",
+  "description": "全國版 JR Pass 普通車廂 7 天：官網線上 50,000 日圓、海外代理 53,000 日圓（2026/10/1 起的價格）。",
+  "region": "日本",
+  "checked": "2026-12-14",
+  "summary": [
+    "普通車廂 7 天：官網線上 50,000 日圓，海外指定代理 53,000 日圓。",
+    "兒童（6 至 11 歲）約為半價。",
+    "官網維持舊價是限期措施，結束時間另行公告。",
+    "搭 NOZOMI、MIZUHO 要另外購買專用票。"
+  ],
+  "sections": [
+    {
+      "heading": "大人價格",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "天數",
+            "車廂",
+            "官網線上",
+            "海外代理"
+          ],
+          "rows": [
+            [
+              "7 天",
+              "普通",
+              "50,000 日圓",
+              "53,000 日圓"
+            ],
+            [
+              "14 天",
+              "普通",
+              "80,000 日圓",
+              "84,000 日圓"
+            ],
+            [
+              "21 天",
+              "普通",
+              "100,000 日圓",
+              "105,000 日圓"
+            ],
+            [
+              "7 天",
+              "綠色車廂",
+              "70,000 日圓",
+              "74,000 日圓"
+            ],
+            [
+              "14 天",
+              "綠色車廂",
+              "110,000 日圓",
+              "116,000 日圓"
+            ],
+            [
+              "21 天",
+              "綠色車廂",
+              "140,000 日圓",
+              "147,000 日圓"
+            ]
+          ],
+          "sources": [
+            "price",
+            "change"
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "價格可能變動；在海外代理購買時，換算成當地貨幣的金額依當時匯率。",
+          "sources": [
+            "price"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "划不划算",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "把你行程中的新幹線單程票價加總，和上表比較；只在一個地區移動的話，也可以看各 JR 公司的區域周遊券。"
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "12 歲算大人嗎？",
+      "a": "使用時滿 12 歲的小學生算大人；但官網付款日或代理開立兌換券當天是 11 歲的，仍按兒童價。",
+      "sources": [
+        "price"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "price",
+      "name": "Japan Rail Pass 官方網站：種類與價格",
+      "url": "https://japanrailpass.net/en/purchase/price/",
+      "official": true,
+      "quotes": [
+        "7-day 70,000 YEN 35,000 YEN 50,000 YEN 25,000 YEN",
+        "14-day 110,000 YEN 55,000 YEN 80,000 YEN 40,000 YEN",
+        "21-day 140,000 YEN 70,000 YEN 100,000 YEN 50,000 YEN",
+        "7-day 74,000 YEN 37,000 YEN 53,000 YEN 27,000 YEN",
+        "14-day 116,000 YEN 58,000 YEN 84,000 YEN 42,000 YEN",
+        "21-day 147,000 YEN 74,000 YEN 105,000 YEN 53,000 YEN",
+        "When using “NOZOMI” or “MIZUHO”",
+        "those aged 6 to 11"
+      ]
+    },
+    {
+      "id": "change",
+      "name": "JR 集團公告：Japan Rail Pass 價格調整",
+      "url": "https://japanrailpass.net/assets/pdf/JRP_Price_Changes_En.pdf",
+      "official": true,
+      "quotes": [
+        "For purchases made on or after October 1, 2026",
+        "price-freeze period for our online purchasing service"
+      ]
+    }
+  ],
+  "related": [
+    "japan-accommodation-tax",
+    "suica-card"
+  ]
+}

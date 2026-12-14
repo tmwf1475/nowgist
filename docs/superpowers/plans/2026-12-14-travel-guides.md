@@ -42,4 +42,4 @@ Batched by how good the sources are. A batch is written only when every number c
 
 Overlaps to merge when written: 4/39, 11/37, 9/48, 10/1.
 
-Written so far (33 articles): all of batch 1, plus from the list 4, 9/48, 16, 17, 19, 21, 22 (passport only), 24, 27, 30, 31, 32, 33, 35, 36, 39 (Japan only), 40, 45, 46, 47. Not yet written: 5 (official site blocked), 6, 14, 15, 20, 23, 29, 34 (official site blocked), 38 (official site blocked), and batch 4.
+Written so far (38 articles): all of batch 1, plus from the list 4, 6 (Tokyo, Osaka, Kyoto), 7 (Suica only), 9/48, 13, 15, 16, 17, 19, 21, 22 (passport only), 23 (return to Taiwan only), 24, 27, 30, 31, 32, 33, 35, 36, 39 (Japan only), 40, 45, 46, 47. Not written: 5, 34, 38 (official sites refused or blocked), 20, 29 (no confirmed source), and 8, 10, 11, 12, 14, 25, 37, 50 (price comparisons or need first-hand experience).
