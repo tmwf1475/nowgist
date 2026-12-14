@@ -19,6 +19,9 @@ describe('homeSections', () => {
     expect(homeSections(base)).not.toContain('recent');
     expect(homeSections({ ...base, recentCount: 1 })).toContain('recent');
   });
+  it('puts travel guides right after the hero when there are any', () => {
+    expect(homeSections({ ...base, guideCount: 3 }).slice(0, 3)).toEqual(['hero', 'travel', 'stats']);
+  });
   it('preserves fixed order', () => {
     expect(homeSections({ ...base, closingCount: 3, recentCount: 2, planIds: ['birth'] })).toEqual([
       'hero', 'stats', 'closing', 'planners', 'toolbox', 'scenarios', 'counties', 'recent', 'how',

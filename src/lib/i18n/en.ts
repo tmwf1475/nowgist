@@ -4,8 +4,6 @@ import { zh } from './zh';
 export const en: Strings = {
   site: {
     brand: 'NowGist',
-    footerEn: zh.site.footerEn,
-    footerZh: zh.site.footerZh,
     siteTitleSuffix: 'NowGist',
   },
   nav: {

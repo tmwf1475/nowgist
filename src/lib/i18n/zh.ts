@@ -4,9 +4,6 @@
 export const zh = {
   site: {
     brand: 'NowGist',
-    // The footer is bilingual on every page: two halves, each rendered with its own lang attribute.
-    footerEn: 'NowGist is an independent site, not a government website.',
-    footerZh: '本站為民間整理，非政府網站；資料以各主管機關公告與審核為準。',
     siteTitleSuffix: 'NowGist',
   },
   nav: {

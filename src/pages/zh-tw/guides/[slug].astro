@@ -40,7 +40,7 @@ const jsonLd = JSON.stringify([
   <script type="application/ld+json" is:inline set:html={jsonLd}></script>
   <p><a href="/zh-tw/guides/">旅遊攻略</a> › <a href={destinationHref(dest.id)}>{dest.label}</a> › <a href={topicHref(topic)}>{TOPICS[topic]}</a></p>
   <h1>{g.title}</h1>
-  <p class="meta">查核日期：{g.checked}。本文由 AI 協助整理自文末來源，不是親身遊記；出發前請以官方最新公告為準。</p>
+  <p class="meta">查核日期：{g.checked}。本文由 AI 協助整理自文末來源，不是親身遊記。</p>
 
   <h2>重點整理</h2>
   <ul>{g.summary.map((s) => <li>{s}</li>)}</ul>
@@ -114,7 +114,7 @@ const jsonLd = JSON.stringify([
       <p><a href={destinationHref(dest.id)}>看全部{dest.label}攻略</a></p>
     </>
   )}
-  <p class="notice">本站為民間整理，非政府網站；實際規定以主管機關與業者最新公告為準。發現錯誤請到 <a href="https://github.com/tmwf1475/nowgist/issues" rel="noopener">回報頁面</a>告訴我們。</p>
+  <p class="meta">發現錯誤請到 <a href="https://github.com/tmwf1475/nowgist/issues" rel="noopener">回報頁面</a>告訴我們。</p>
 </Base>
 
 <style>
