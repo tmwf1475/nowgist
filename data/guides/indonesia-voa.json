@@ -1,0 +1,84 @@
+{
+  "slug": "indonesia-voa",
+  "title": "印尼落地簽（VoA／e-VoA）：30 天，50 萬印尼盾",
+  "description": "印尼落地簽可停留 30 天、可延一次 30 天，費用 500,000 印尼盾；e-VoA 可線上付款。",
+  "region": "東南亞",
+  "checked": "2026-12-14",
+  "summary": [
+    "停留 30 天，可延長一次 30 天。",
+    "費用 500,000 印尼盾。",
+    "線上 e-VoA 用金融卡或信用卡付款。",
+    "護照效期至少 6 個月。"
+  ],
+  "sections": [
+    {
+      "heading": "重點",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "項目",
+            "內容"
+          ],
+          "rows": [
+            [
+              "停留期",
+              "30 天，可延一次 30 天"
+            ],
+            [
+              "費用",
+              "500,000 印尼盾"
+            ],
+            [
+              "付款",
+              "e-VoA 線上刷卡；臨櫃在指定銀行櫃台"
+            ],
+            [
+              "護照",
+              "申請時效期 6 個月以上"
+            ]
+          ],
+          "sources": [
+            "img"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "外交部清單列出：台灣護照到印尼可辦落地簽證停留 30 天，也可申請電子落地簽（eVOA）。",
+          "sources": [
+            "boca"
+          ]
+        }
+      ]
+    }
+  ],
+  "faq": [],
+  "sources": [
+    {
+      "id": "img",
+      "name": "印尼移民總局：B1 落地簽",
+      "url": "https://www.imigrasi.go.id/wna/daftar-visa-indonesia/B1?lang=en-US",
+      "official": true,
+      "quotes": [
+        "up to 30 days, starting from the arrival date",
+        "extend this stay permit one time for another 30 days",
+        "Visa B1 cost IDR 500,000",
+        "digital payment with a debit/credit card",
+        "still valid for at least 6 months"
+      ]
+    },
+    {
+      "id": "boca",
+      "name": "外交部領事事務局：國人可以免簽證、落地簽證及電子簽證前往之國家與地區",
+      "url": "https://www.boca.gov.tw/dl-4250-bc7da479a4d2418ab92b51a6dae38019.html",
+      "official": true,
+      "quotes": [
+        "印尼 Indonesia"
+      ]
+    }
+  ],
+  "related": [
+    "bali-rules",
+    "southeast-asia-visas"
+  ]
+}

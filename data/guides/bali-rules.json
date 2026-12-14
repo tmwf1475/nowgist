@@ -1,0 +1,80 @@
+{
+  "slug": "bali-rules",
+  "title": "峇里島旅客守則：寺廟穿著、交通與觀光稅",
+  "description": "峇里省政府要求外國旅客進寺廟穿著得體、遵守交通規則，並繳 15 萬印尼盾觀光稅。",
+  "region": "東南亞",
+  "checked": "2026-12-14",
+  "summary": [
+    "進寺廟或參加儀式要穿著得體。",
+    "不要踩踏或破壞地上的供品。",
+    "換錢找有執照的兌換店。",
+    "外國旅客觀光稅每人 150,000 印尼盾。"
+  ],
+  "sections": [
+    {
+      "heading": "要做的事",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "寺廟與宗教場合穿著端莊。",
+            "對當地人和其他旅客保持禮貌。",
+            "使用合法服務，包含有執照的換匯處。",
+            "遵守交通規則，安全合法駕駛。"
+          ],
+          "sources": [
+            "bali"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "不要做的事",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "踩踏、破壞或干擾供品與祭祀物品。",
+            "在神聖場所拍不適當的照片。",
+            "亂丟垃圾。",
+            "毒品嚴禁。"
+          ],
+          "sources": [
+            "bali"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "觀光稅",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "外國旅客須繳每人 150,000 印尼盾，可經官方 Love Bali 網站支付。",
+          "sources": [
+            "bali"
+          ]
+        }
+      ]
+    }
+  ],
+  "faq": [],
+  "sources": [
+    {
+      "id": "bali",
+      "name": "峇里省政府 Love Bali：旅遊指引",
+      "url": "https://lovebali.baliprov.go.id/article/detail/1771899505547/travel-guidelines-in-bali:-respecting-culture,-maintaining-order,-and-supporting-sustainability-tourism",
+      "official": true,
+      "quotes": [
+        "Dress modestly and appropriately, especially when visiting temples",
+        "licensed money changers",
+        "Do not step on, damage, or interfere with religious offerings or ceremonial items",
+        "Foreign Tourist Levy of IDR 150,000 per person"
+      ]
+    }
+  ],
+  "related": [
+    "bali-tourist-levy",
+    "indonesia-voa"
+  ]
+}
