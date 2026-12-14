@@ -1,0 +1,69 @@
+{
+  "slug": "korea-quarantine",
+  "title": "入境韓國：肉品、新鮮蔬果別帶",
+  "description": "韓國要求旅客申報肉品與植物類物品；所有新鮮蔬果禁止攜入，違禁品會被沒收。",
+  "region": "韓國",
+  "checked": "2026-12-14",
+  "summary": [
+    "香腸、火腿、肉乾、肉罐頭都屬要申報的肉製品。",
+    "所有新鮮水果與蔬菜禁止攜入。",
+    "植物、種子、切花、土壤要申報檢疫。",
+    "台灣出發前就不要把這些放進行李。"
+  ],
+  "sections": [
+    {
+      "heading": "要申報的肉品",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "牛、豬、羊、雞等肉類。",
+            "火腿、香腸、牛肉乾、醃肉、肉罐頭等加工品。",
+            "鹿茸、骨頭、角等動物骨製品。",
+            "蛋製品。"
+          ],
+          "sources": [
+            "vk"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "蔬果與植物",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "攜帶植物、水果、蔬菜、種子、切花、土壤等須向海關申報並接受檢查。",
+          "sources": [
+            "vk"
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "所有新鮮水果與蔬菜屬禁止攜入品。",
+          "sources": [
+            "vk"
+          ]
+        }
+      ]
+    }
+  ],
+  "faq": [],
+  "sources": [
+    {
+      "id": "vk",
+      "name": "韓國觀光公社 VISITKOREA：動植物檢疫",
+      "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=140629",
+      "official": true,
+      "quotes": [
+        "Processed meat products such as ham, sausage, beef jerky, marinated beef, canned meats",
+        "Meat and poultry items such as beef, pork, lamb, chicken",
+        "All fresh fruits and vegetables"
+      ]
+    }
+  ],
+  "related": [
+    "korea-customs",
+    "japan-meat-ban"
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "slug": "uk-food-rules",
+  "title": "入境英國：多數非歐盟國家的肉和乳製品不能帶",
+  "description": "英國政府：從大多數非歐盟國家入境，禁止攜帶肉類與乳製品作個人用途。",
+  "region": "歐洲",
+  "checked": "2026-12-14",
+  "summary": [
+    "從台灣入境英國，不要帶肉品和乳製品。",
+    "肉鬆、肉乾、含肉調理包都避開。",
+    "另有槍械、爆裂物等管制品。",
+    "出發前看 GOV.UK 最新公告。"
+  ],
+  "sections": [
+    {
+      "heading": "規定",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "GOV.UK 禁止與限制物品頁：禁止從大多數非歐盟國家帶肉類與乳製品作個人用途；部分食品與植物另有限制。",
+          "sources": [
+            "gov"
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "規定會因動物疫情調整，出發前再查一次。",
+          "sources": [
+            "gov"
+          ]
+        }
+      ]
+    }
+  ],
+  "faq": [],
+  "sources": [
+    {
+      "id": "gov",
+      "name": "GOV.UK：Banned and restricted goods",
+      "url": "https://www.gov.uk/bringing-goods-into-uk-personal-use/banned-and-restricted-goods",
+      "official": true,
+      "quotes": [
+        "personal imports of meat and dairy products from most non-EU countries",
+        "Some food and plant products are also res"
+      ]
+    }
+  ],
+  "related": [
+    "uk-eta",
+    "eu-arrival-rules"
+  ]
+}
