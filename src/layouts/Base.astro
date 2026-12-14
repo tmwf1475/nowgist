@@ -68,7 +68,9 @@ const s = t(loc);
       <slot />
     </main>
     <footer class="site-footer">
-      <p><span lang="en">{s.site.footerEn}</span> <span lang="zh-Hant-TW">{s.site.footerZh}</span></p>
+      <p lang={loc === 'en' ? 'en' : 'zh-Hant-TW'}>
+        NowGist · <a href="/about/">{s.nav.aboutSources}</a> · <a href="/privacy/">{s.nav.privacy}</a>
+      </p>
     </footer>
   </body>
 </html>

@@ -10,11 +10,12 @@ export interface HomeInput { subsidyCount: number; closingCount: number; recentC
 const knownPlans = (ids: string[]) => ids.filter((id) => Object.hasOwn(PLAN_LINKS, id));
 
 export function homeSections(i: HomeInput): HomeSectionId[] {
-  const out: HomeSectionId[] = ['hero', 'stats'];
+  const out: HomeSectionId[] = ['hero'];
+  if ((i.guideCount ?? 0) > 0) out.push('travel');
+  out.push('stats');
   if (i.closingCount > 0) out.push('closing');
   if (knownPlans(i.planIds).length > 0) out.push('planners');
   out.push('toolbox', 'scenarios', 'counties');
-  if ((i.guideCount ?? 0) > 0) out.push('travel');
   if (i.recentCount > 0) out.push('recent');
   out.push('how');
   return out;

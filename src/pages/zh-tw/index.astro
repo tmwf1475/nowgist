@@ -43,14 +43,14 @@ const sections = homeSections(input);
 const stats = homeStats({ ...input, countiesWithData: COUNTIES.filter((c) => byCounty(all, c).length > 0).length });
 ---
 <Base
-  title="台灣補助查詢與出國旅遊攻略 | NowGist"
+  title="出國旅遊攻略與台灣補助查詢 | NowGist"
   description="台灣政府補助與福利的金額、資格、截止日與資格檢查，加上出國簽證、入境、海關、退稅旅遊攻略。"
   lang="zh-Hant-TW"
   wide
 >
   {sections.map((id) => {
     switch (id) {
-      case 'hero': return <Hero plan={plans[0] ?? null} />;
+      case 'hero': return <Hero plan={plans[0] ?? null} hasGuides={guides.length > 0} />;
       case 'stats': return (
         <Stats stats={stats}>
           {all.length === 0 && <p class="empty-note">資料整理中，敬請期待。</p>}
@@ -72,6 +72,4 @@ const stats = homeStats({ ...input, countiesWithData: COUNTIES.filter((c) => byC
       }
     }
   })}
-
-  <p class="notice home-notice">每筆資料都來自官方原文並附核對日期；本站為民間整理，非政府網站，實際資格與金額以主管機關審核為準。</p>
 </Base>
