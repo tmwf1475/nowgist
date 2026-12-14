@@ -46,3 +46,4 @@ Written so far (40 articles): all of batch 1, plus from the list 4, 6 (Tokyo, Os
 
 ## Second list (user, 2026-12-14) — PR #54
 Priority: Korea and Thailand. Written (17): Korea tax refund, transport card, customs, driving; Thailand e-cigarette, cannabis, customs, driving; Vietnam e-cigarette; Angkor tickets; Schengen 90/180; EU flight rights; Taiwan flight delay rules; US device search; overseas medical reimbursement; consular emergency; travel vaccines. Skipped as already covered by the first list; the rest need price comparisons, first-hand experience, or a source that could be fetched.
+Continuation batches (same day): 34 more, 91 guides in total. Stopped there: what is left needs price comparisons or first-hand experience, or the official site refuses automated fetches (Australia, Singapore, several airlines, Philippines customs) or did not load.
