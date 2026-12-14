@@ -9,7 +9,7 @@
   "deadline": "2026-12-31",
   "howToApply": "下載文化幣 APP，完成會員註冊及身分驗證後即可領取，儲存於錢包中以掃描 QR Code 方式消費抵用。",
   "eligibility": {
-    "minAge": 12,
+    "minAge": 13,
     "maxAge": 22,
     "manualChecks": [
       "須為 93 年 1 月 1 日至 102 年 12 月 31 日出生（年齡條件以出生日期為準，請確認生日是否落在此區間）",
@@ -18,7 +18,7 @@
       "不可找零、轉售或兌換現金"
     ]
   },
-  "lastVerified": "2026-12-09",
+  "lastVerified": "2026-12-14",
   "status": "active",
   "evidence": [
     {

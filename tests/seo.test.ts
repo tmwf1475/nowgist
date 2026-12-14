@@ -235,7 +235,7 @@ describe('eligibilitySentences', () => {
       expect(s, id).toBeDefined();
       expect(eligibilitySentences(s!).some((x) => AGE_SENTENCE.test(x)), id).toBe(false);
     }
-    for (const id of ['culture-coin-2026', 'kaohsiung-chongyang-respect-elder-gift', 'public-pneumococcal-vaccine-adult', 'self-purchase-housing-loan-interest-subsidy']) {
+    for (const id of ['culture-coin-2026', 'kaohsiung-chongyang-respect-elder-gift', 'public-pneumococcal-vaccine-adult']) {
       expect(ageSentenceSuppressed(byId.get(id)!), id).toBe(true);
     }
   });

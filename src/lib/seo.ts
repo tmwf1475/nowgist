@@ -146,8 +146,8 @@ export const NO_ELIGIBILITY_TEXT = '資格條件請見官方公告（待確認�
  * the page renders no age sentence for them.
  */
 export const AGE_SENTENCE_SUPPRESSED = new Set([
-  'culture-coin-2026', // 13-22歲 defined by birth dates (93/1/1-102/12/31); minAge 12 is a checker approximation
-  'kaohsiung-chongyang-respect-elder-gift', // 年滿六十五歲或原住民年滿五十五歲, counted to year end
+  'culture-coin-2026', // 13-22歲 defined by birth dates (93/1/1-102/12/31)
+  'kaohsiung-chongyang-respect-elder-gift', // 年滿六十五歲或原住民年滿五十五歲, counted to year end; minAge 55 is the lowest path
   'public-pneumococcal-vaccine-adult', // minAge 19 is only the high-risk band; 65+ and 55-64 原住民 are other groups
 ]);
 

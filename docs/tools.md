@@ -53,9 +53,10 @@ Shared helpers `showError` and `clearInvalid` in `src/lib/tool-dom.ts` write the
 
 ### Known exceptions
 
-- Back/forward cache: only `image-convert`, `qr-code` and `world-clock` clear their result on `pageshow`; the other 11 tools (annual-leave, area, calculator, date-calc, loan, maternity-benefits, overtime, roc-year, severance, text-stats, unemployment) do not.
-- Focus on the result heading after an explicit submit happens only in `loan`, `image-convert` and `qr-code`; the other tools leave focus on the submit button.
-- `text-stats` has no Ctrl/Cmd+Enter handler. Its results update live as you type and its submit button only re-announces the counts to screen readers, so the shortcut is arguably n/a; Enter in its textarea stays a newline.
+- Focus stays where it is on submit in `calculator` (keypad input), `world-clock` (live updates) and `text-stats` (live results).
+- `text-stats` does not clear on a back/forward restore (its results always match the textarea) and has no Ctrl/Cmd+Enter handler; Enter in its textarea stays a newline.
+
+Shared behaviour for new tools: call `wireResults(form, [out])` from `src/lib/tool-dom.ts` after the submit listener.
 
 `text-stats` has no error state (every text, including an empty one, is valid), so it has no error element; the IME guard is n/a for tools without a free-text field whose Enter key submits. Re-check with these greps from the repository root:
 

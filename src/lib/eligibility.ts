@@ -54,6 +54,8 @@ export function evaluate(e: Eligibility, p: Profile): Result {
   if (fails.length > 0) return { verdict: 'no', reasons: fails };
   // Anything unanswered means we cannot say yet; list it together with the manual checks.
   if (unknown.length > 0) return { verdict: 'verify', reasons: [...unknown, ...e.manualChecks] };
+  // The source has alternative paths or sub-groups the fields cannot express.
+  if (e.confirmRequired) return { verdict: 'verify', reasons: [...e.manualChecks] };
   // Every machine-checkable condition passed. Manual checks are listed for the user to
   // confirm, but they do not downgrade the answer: "likely" is never a promise.
   if (passed > 0) return { verdict: 'likely', reasons: [...e.manualChecks] };

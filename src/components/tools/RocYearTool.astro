@@ -28,7 +28,7 @@ const i18n = {
 <script>
   import { ceToRoc, formatRoc, rocToCe } from '../../lib/roc';
   import { fmt } from '../../lib/i18n/format';
-  import { el, pageLocale, showError, showResult, textField } from '../../lib/tool-dom';
+  import { el, pageLocale, showError, showResult, textField, wireResults } from '../../lib/tool-dom';
 
   const form = document.getElementById('tool-form') as HTMLFormElement | null;
   const out = document.getElementById('tool-out');
@@ -69,6 +69,7 @@ const i18n = {
       }
       showResult(out, nodes);
     });
+    wireResults(form, [out]);
     if (submit) submit.disabled = false;
   }
 </script>

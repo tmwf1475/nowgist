@@ -12,25 +12,19 @@
     "counties": [
       "臺南市"
     ],
-    "incomeBands": [
-      "midlow"
-    ],
     "manualChecks": [
-      "須符合中低收入老人生活津貼發給辦法第二條規定",
+      "須為中低收入老人，且符合中低收入老人生活津貼發給辦法第二條規定",
       "已請領中低收入老人特別照顧津貼者不補助",
       "聘僱的看護須具照顧服務員資格，且不得為申請人三親等以內親屬"
-    ]
+    ],
+    "confirmRequired": true
   },
-  "lastVerified": "2026-12-10",
+  "lastVerified": "2026-12-14",
   "status": "active",
   "evidence": [
     {
       "field": "counties",
       "quote": "協助因重傷病住院治療之本市中低收入老人獲得妥適之照護"
-    },
-    {
-      "field": "incomeBands",
-      "quote": "符合中低收入老人生活津貼發給辦法第二條規定"
     },
     {
       "field": "amount",

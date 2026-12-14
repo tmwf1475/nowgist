@@ -8,3 +8,4 @@ dist/
 .claude/settings.local.json
 .superpowers/
 dist-fixtures/
+dist-fx/
