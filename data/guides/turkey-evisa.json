@@ -1,0 +1,72 @@
+{
+  "slug": "turkey-evisa",
+  "title": "土耳其電子簽：停留 30 天，護照效期要夠",
+  "description": "台灣護照先上網辦土耳其電子簽；護照效期要比簽證停留期多 60 天以上。",
+  "region": "印度中東",
+  "checked": "2026-12-14",
+  "summary": [
+    "出發前在 evisa.gov.tr 申請。",
+    "外交部清單：半年內多次入境、總停留最多 30 天。",
+    "護照效期至少比簽證停留期多 60 天。",
+    "只用官方網站。"
+  ],
+  "sections": [
+    {
+      "heading": "簽證",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "外交部清單：持 6 個月以上效期普通護照，先上網申辦半年內多次入境、總停留最多 30 天的電子簽證。",
+          "sources": [
+            "boca"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "護照效期",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "土耳其外交部：護照到期日至少要比簽證或電子簽的停留期多 60 天；例如停留 30 天，入境時至少剩 90 天。",
+          "sources": [
+            "mfa"
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "外交部台灣清單另要求 6 個月以上效期，以較嚴格者準備。",
+          "sources": [
+            "boca"
+          ]
+        }
+      ]
+    }
+  ],
+  "faq": [],
+  "sources": [
+    {
+      "id": "boca",
+      "name": "外交部領事事務局：國人可以免簽證、落地簽證及電子簽證前往之國家與地區",
+      "url": "https://www.boca.gov.tw/dl-4250-bc7da479a4d2418ab92b51a6dae38019.html",
+      "official": true,
+      "quotes": [
+        "半年內多次入 境，總停留時間最多 30 天的電子簽證"
+      ]
+    },
+    {
+      "id": "mfa",
+      "name": "土耳其外交部：入境護照效期規定",
+      "url": "https://www.mfa.gov.tr/passport-validity-requirements-while-entering-turkey-in-accordance-with-law-on-foreigners-and-international-protection.en.mfa",
+      "official": true,
+      "quotes": [
+        "at least 60 days beyond",
+        "30 days + 60 days"
+      ]
+    }
+  ],
+  "related": [
+    "uae-dress-customs",
+    "jordan-pass"
+  ]
+}

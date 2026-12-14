@@ -1,0 +1,78 @@
+{
+  "slug": "jordan-pass",
+  "title": "約旦 Jordan Pass：免簽證費要住滿天數且先買",
+  "description": "Jordan Pass 含多處景點並可免 40 約旦第納爾簽證費，但須入境前購買並住滿指定天數；只免單次入境。",
+  "region": "印度中東",
+  "checked": "2026-12-14",
+  "summary": [
+    "要在抵達約旦前購買。",
+    "住滿最低天數才免簽證費（官方常見問答寫 2 晚）。",
+    "只免單次入境簽的費用。",
+    "Pass 不是簽證。"
+  ],
+  "sections": [
+    {
+      "heading": "重點",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "免除的簽證費為 40 約旦第納爾。",
+            "入境前買，列印或出示。",
+            "多數景點只能進一次。"
+          ],
+          "sources": [
+            "jp"
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "官網價格頁與常見問答對最低住宿晚數寫法不一（2 晚或 3 晚），建議排 3 晚以上並在購買前確認。",
+          "sources": [
+            "jp"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "簽證",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "外交部清單：約旦可辦落地簽證 30 天。",
+          "sources": [
+            "boca"
+          ]
+        }
+      ]
+    }
+  ],
+  "faq": [],
+  "sources": [
+    {
+      "id": "jp",
+      "name": "Jordan Pass 官方網站：常見問題",
+      "url": "https://www.jordanpass.jo/contents/FAQs.aspx",
+      "official": true,
+      "quotes": [
+        "it only waives the visa fees if you stay minimum of 2 whole nights",
+        "40 JDs",
+        "buy it before arrival to Jordan",
+        "single entry to each attraction"
+      ]
+    },
+    {
+      "id": "boca",
+      "name": "外交部領事事務局：國人可以免簽證、落地簽證及電子簽證前往之國家與地區",
+      "url": "https://www.boca.gov.tw/dl-4250-bc7da479a4d2418ab92b51a6dae38019.html",
+      "official": true,
+      "quotes": [
+        "約旦 Jordan 30 天"
+      ]
+    }
+  ],
+  "related": [
+    "turkey-evisa",
+    "israel-eta"
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "slug": "russia-evisa",
+  "title": "俄羅斯電子簽證：效期 120 天、停留 30 天",
+  "description": "俄羅斯統一電子簽證清單含台灣；簽發後 120 天內有效、停留最多 30 天，至少提前 4 天申請。",
+  "region": "東北亞",
+  "checked": "2026-12-14",
+  "summary": [
+    "清單列「China (including Taiwan)」。",
+    "效期簽發日起 120 天，停留最多 30 天。",
+    "至少提前 4 個日曆天申請。",
+    "先看外交部旅遊警示再決定是否前往。"
+  ],
+  "sections": [
+    {
+      "heading": "規定",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "俄羅斯駐外領事資料：單次電子簽證效期自簽發日起 120 天，停留自入境日起不超過 30 天；申請須在預定入境日至少 4 個日曆天前提出，附照片與護照資料頁。",
+          "sources": [
+            "ru"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "外交部清單亦記載俄羅斯電子簽效期 120 天、停留 30 天。",
+          "sources": [
+            "boca"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "出發前",
+      "blocks": [
+        {
+          "type": "warn",
+          "text": "前往前查外交部領事事務局的旅遊警示，並確認保險是否承保。"
+        }
+      ]
+    }
+  ],
+  "faq": [],
+  "sources": [
+    {
+      "id": "ru",
+      "name": "俄羅斯駐華沙大使館領事處：統一電子簽證",
+      "url": "https://warsaw.kdmid.ru/en/russian-visa/On%20the%20issuance%20of%20unified%20electronic%20visas/",
+      "official": true,
+      "quotes": [
+        "China (including Taiwan)",
+        "120 days from the day of its issuance",
+        "not exceeding 30 days",
+        "no later than 4 calendar days before"
+      ]
+    },
+    {
+      "id": "boca",
+      "name": "外交部領事事務局：國人可以免簽證、落地簽證及電子簽證前往之國家與地區",
+      "url": "https://www.boca.gov.tw/dl-4250-bc7da479a4d2418ab92b51a6dae38019.html",
+      "official": true,
+      "quotes": [
+        "俄羅斯 Russia 自 2025 年 8 月 23 日起"
+      ]
+    }
+  ],
+  "related": [
+    "travel-warning-levels",
+    "mongolia-visa"
+  ]
+}

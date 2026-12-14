@@ -1,0 +1,80 @@
+{
+  "slug": "uae-dress-customs",
+  "title": "去杜拜／阿聯：穿著、違禁品與現金申報",
+  "description": "杜拜公共場所建議遮住肩膀與腹部；清真寺需寬鬆長衣；現金超過 6 萬迪拉姆要申報。",
+  "region": "印度中東",
+  "checked": "2026-12-14",
+  "summary": [
+    "公共場所遮住肩膀與腹部。",
+    "清真寺穿寬鬆長衣，女性戴頭巾。",
+    "毒品與賭博器具等禁止入境。",
+    "超過 60,000 迪拉姆現金要申報。"
+  ],
+  "sections": [
+    {
+      "heading": "穿著",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "泳裝限海灘與泳池，商業區、商場不宜。",
+            "公共場所肩膀與腹部要遮住。",
+            "清真寺需寬鬆、蓋到腳踝的衣服，女性需頭巾。"
+          ],
+          "sources": [
+            "dxb"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "海關",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "攜帶超過 60,000 迪拉姆現金或等值工具、貴金屬、寶石出入境須申報。",
+          "sources": [
+            "uae"
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "毒品、賭博用具、盜版品等禁止；個人用藥須符合當地規定，出發前查清楚並帶處方。",
+          "sources": [
+            "uae"
+          ]
+        }
+      ]
+    }
+  ],
+  "faq": [],
+  "sources": [
+    {
+      "id": "dxb",
+      "name": "Visit Dubai 官方旅遊網站：穿著指南",
+      "url": "https://www.visitdubai.com/en/articles/what-to-wear-in-dubai-clothing-guide",
+      "official": true,
+      "quotes": [
+        "Swimwear is fine at beaches and pools, but not appropriate in business districts or malls",
+        "Shoulders and midriff should be covered in public areas",
+        "Mosques require loose, modest clothing covering the ankles, with women needing a headscarf"
+      ]
+    },
+    {
+      "id": "uae",
+      "name": "阿聯政府官方平台 u.ae：海關通關",
+      "url": "https://u.ae/en/information-and-services/visiting-and-exploring-the-uae/Tourist-services-and-information/Customs-clearance",
+      "official": true,
+      "quotes": [
+        "more than AED 60,000 in cash",
+        "controlled/recreational drugs and narcotic substances",
+        "gambling tools and machines",
+        "medication for personal use, that is in compliance with the applicable regulations"
+      ]
+    }
+  ],
+  "related": [
+    "turkey-evisa",
+    "china-mobile-pay"
+  ]
+}

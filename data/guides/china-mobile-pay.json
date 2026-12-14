@@ -1,0 +1,71 @@
+{
+  "slug": "china-mobile-pay",
+  "title": "中國行動支付：支付寶、微信可綁國際信用卡",
+  "description": "外國旅客可在支付寶與微信支付綁定 Visa、Mastercard 等國際卡；單筆上限提高到 5,000 美元。",
+  "region": "港澳中國",
+  "checked": "2026-12-14",
+  "summary": [
+    "支付寶、微信支付可綁國際信用卡。",
+    "單筆上限 5,000 美元。",
+    "現金與實體卡也能用，先準備備案。",
+    "出發前先綁卡、試過再去。"
+  ],
+  "sections": [
+    {
+      "heading": "怎麼用",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "中國政府網外國旅客支付指南：使用者可在支付寶、微信支付綁定國際信用卡（如 Visa、Mastercard）。",
+          "sources": [
+            "gov"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "境外旅客行動支付單筆上限由 1,000 美元提高到 5,000 美元。",
+          "sources": [
+            "gov"
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "指南發布於 2024 年 4 月，限額與驗證方式可能調整。",
+          "sources": [
+            "gov"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "實用建議",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "出發前在台灣下載 App，完成它要求的驗證步驟。",
+            "先綁兩張不同的卡。",
+            "帶少量人民幣現金備用。"
+          ]
+        }
+      ]
+    }
+  ],
+  "faq": [],
+  "sources": [
+    {
+      "id": "gov",
+      "name": "中國政府網：境外人士支付服務指南",
+      "url": "https://english.www.gov.cn/news/202404/11/content_WS6617c858c6d0868f4e8e5f4d.html",
+      "official": true,
+      "quotes": [
+        "foreign users can link their international credit cards, including Visa and Mastercard",
+        "raised from 1,000 U.S. dollars to 5,000 dollars"
+      ]
+    }
+  ],
+  "related": [
+    "china-travel-permit",
+    "japan-payment"
+  ]
+}
