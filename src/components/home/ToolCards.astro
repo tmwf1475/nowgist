@@ -1,0 +1,20 @@
+---
+import Icon from './Icon.astro';
+import type { NavLink } from '../../lib/nav';
+interface Props { tools: NavLink[] }
+const { tools } = Astro.props;
+---
+<section class="band" id="toolbox" aria-labelledby="toolbox-title">
+  <h2 id="toolbox-title">工具與試算</h2>
+  <p class="lead">所有計算都在你的瀏覽器中完成，輸入的內容不會上傳或儲存。</p>
+  <ul class="card-grid">
+    {tools.map((t) => (
+      <li class="card">
+        <span class="icon-wrap"><Icon name={t.href.includes('compare') ? 'compare' : 'calculator'} /></span>
+        <a class="card-link" href={t.href}><span class="label">{t.label}</span><span class="go" aria-hidden="true">→</span></a>
+        {t.desc && <p>{t.desc}</p>}
+      </li>
+    ))}
+  </ul>
+  <p class="section-more"><a href="/zh-tw/tools/">看所有工具</a></p>
+</section>

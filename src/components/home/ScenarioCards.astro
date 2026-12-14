@@ -1,0 +1,18 @@
+---
+import Icon from './Icon.astro';
+import type { Scenario } from '../../lib/scenarios';
+interface Props { scenarios: Record<string, Scenario> }
+const { scenarios } = Astro.props;
+---
+<section class="band" id="scenarios" aria-labelledby="scenarios-title">
+  <h2 id="scenarios-title">你的情況是？</h2>
+  <p class="lead">選一個最接近的情況，直接帶入資格檢查。</p>
+  <ul class="card-grid compact">
+    {Object.entries(scenarios).map(([key, s]) => (
+      <li class="card chip">
+        <a class="card-link" href={`/zh-tw/check/?scenario=${key}`}><span class="label">{s.label}</span></a>
+        <Icon name="arrow" size={20} />
+      </li>
+    ))}
+  </ul>
+</section>

@@ -106,3 +106,6 @@ const NAV_BASE: NavItem[] = [
 
 // Full nav as shipped when every known plan exists (used by tests).
 export const NAV: NavItem[] = buildNav(Object.keys(PLAN_LINKS));
+
+// Flat list of every link in the 工具與試算 menu (homepage tool cards).
+export const TOOL_LINKS: NavLink[] = (NAV_BASE.find((n) => n.href === '/zh-tw/tools/')?.groups ?? []).flatMap((g) => g.links);

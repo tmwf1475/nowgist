@@ -1,0 +1,19 @@
+---
+import Icon from './Icon.astro';
+import type { NavLink } from '../../lib/nav';
+interface Props { plans: NavLink[] }
+const { plans } = Astro.props;
+---
+<section class="band" id="planners" aria-labelledby="planners-title">
+  <h2 id="planners-title">情境規劃</h2>
+  <p class="lead">輸入關鍵日期，產出待辦時間軸與申請期限。</p>
+  <ul class="card-grid">
+    {plans.map((p) => (
+      <li class="card">
+        <span class="icon-wrap"><Icon name="calendar" /></span>
+        <a class="card-link" href={p.href}><span class="label">{p.label}</span><span class="go" aria-hidden="true">→</span></a>
+        {p.desc && <p>{p.desc}</p>}
+      </li>
+    ))}
+  </ul>
+</section>

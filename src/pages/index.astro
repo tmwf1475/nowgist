@@ -1,13 +1,27 @@
 ---
 import Base from '../layouts/Base.astro';
+import '../components/home/home.css';
 ---
-<Base title="NowGist — the gist of what you need to know, now">
-  <h1>NowGist</h1>
-  <p>Short, sourced summaries of what matters right now. We start with one section and add more as each one earns your trust.</p>
-  <h2>Sections</h2>
-  <ul>
-    <li><a href="/zh-tw/">台灣補助與福利 (Taiwan subsidies &amp; welfare, in Traditional Chinese)</a> — amounts, eligibility and deadlines from official sources, plus an eligibility checker that runs entirely in your browser.</li>
-  </ul>
-  <h2>How we work</h2>
-  <p>Every figure links back to the official source and shows the date we last checked it. Drafts are prepared with AI assistance and reviewed by a person before publication. See <a href="/about/">About</a>.</p>
+<Base title="NowGist — the gist of what you need to know, now" wide>
+  <section class="band" aria-labelledby="intro-title">
+    <h1 id="intro-title">NowGist</h1>
+    <p class="lead">Short, sourced summaries of what matters right now. We start with one section and add more as each one earns your trust.</p>
+  </section>
+  <section class="band" aria-labelledby="sections-title">
+    <h2 id="sections-title">Sections</h2>
+    <ul class="card-grid">
+      <li class="card">
+        <a class="card-link" href="/zh-tw/"><span class="label" lang="zh-Hant-TW">台灣補助與福利</span><span class="go" aria-hidden="true">→</span></a>
+        <p>Taiwan subsidies &amp; welfare, in Traditional Chinese — amounts, eligibility and deadlines from official sources, plus an eligibility checker that runs entirely in your browser.</p>
+      </li>
+      <li class="card">
+        <a class="card-link" href="/zh-tw/tools/"><span class="label" lang="zh-Hant-TW">工具與試算</span><span class="go" aria-hidden="true">→</span></a>
+        <p>Tools, in Traditional Chinese.</p>
+      </li>
+    </ul>
+  </section>
+  <section class="band" aria-labelledby="how-title">
+    <h2 id="how-title">How we work</h2>
+    <p>Every figure links back to the official source and shows the date we last checked it. Drafts are prepared with AI assistance and reviewed by a person before publication. See <a href="/about/">About</a>.</p>
+  </section>
 </Base>
