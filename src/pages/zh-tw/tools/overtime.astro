@@ -1,50 +1,9 @@
 ---
 import Base from '../../../layouts/Base.astro';
+import OvertimeTool from '../../../components/tools/OvertimeTool.astro';
+import { t } from '../../../lib/i18n';
+const s = t('zh').overtime;
 ---
-<Base title="平日加班費試算 | NowGist" description="依勞動基準法第 24 條，估算平日延長工時的加班費。輸入的內容只在你的瀏覽器處理。" lang="zh-Hant-TW">
-  <h1>平日加班費試算</h1>
-  <p>估算平日（非休息日、非假日）延長工時的加班費。<strong>你輸入的內容只在這個瀏覽器中運算，不會上傳或儲存。</strong></p>
-  <noscript><p class="notice">此工具需要啟用 JavaScript 才能使用。</p></noscript>
-  <form id="tool-form" autocomplete="off">
-    <p><label>平日每小時工資額（元） <input name="hourly" type="number" min="0" step="0.01" inputmode="decimal" /></label></p>
-    <p><label>當天延長工作時數 <input name="hours" type="number" min="0" step="0.25" inputmode="decimal" /></label></p>
-    <p><button type="submit" disabled>試算</button></p>
-  </form>
-  <p id="tool-error" class="notice" role="alert" hidden></p>
-  <div id="tool-out" aria-live="polite"></div>
-  <div class="notice">
-    <p>依《勞動基準法》第 24 條第 1 項：延長工作時間在二小時以內者，按平日每小時工資額加給三分之一以上；再延長二小時以內者，加給三分之二以上。本工具以最低標準計算，實際可能更高。依第 32 條，延長工時連同正常工時一日不得超過十二小時，因此本工具只計算延長 4 小時內的部分。</p>
-    <p>休息日、例假日、國定假日出勤的計算方式不同，本工具不處理，請直接查閱法條或洽勞工局。結果僅供參考。
-      <a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0030001" target="_blank" rel="noopener noreferrer">勞動基準法原文（開新分頁）</a></p>
-  </div>
+<Base title={`${s.title} | NowGist`} description={s.description} lang="zh-Hant-TW">
+  <OvertimeTool locale="zh" />
 </Base>
-<script>
-  import { weekdayOvertime } from '../../../lib/labor';
-  import { el, fmtMoney, numberField, showResult } from '../../../lib/tool-dom';
-
-  const form = document.getElementById('tool-form') as HTMLFormElement | null;
-  const out = document.getElementById('tool-out');
-  const err = document.getElementById('tool-error');
-  if (form && out && err) {
-    const submit = form.querySelector('button[type="submit"]') as HTMLButtonElement | null;
-    form.addEventListener('input', () => { out.replaceChildren(); err.hidden = true; });
-    form.addEventListener('submit', (ev) => {
-      ev.preventDefault();
-      err.hidden = true;
-      const hourly = numberField(form, 'hourly');
-      const hours = numberField(form, 'hours');
-      if (hourly === null || hourly <= 0 || hours === null || hours <= 0) {
-        err.textContent = '請填入大於 0 的時薪與延長工時。';
-        err.hidden = false; out.replaceChildren(); return;
-      }
-      const r = weekdayOvertime(hourly, hours);
-      const nodes: HTMLElement[] = [
-        el('h2', `加班費（最低標準）：${fmtMoney(r.pay)}`),
-        el('p', `已計算延長工時：${r.counted} 小時`),
-      ];
-      if (r.excess > 0) nodes.push(el('p', `另有 ${r.excess} 小時超過一日延長 4 小時的範圍，未計入；請確認是否符合第 32 條的限制。`, 'notice'));
-      showResult(out, nodes);
-    });
-    if (submit) submit.disabled = false;
-  }
-</script>

@@ -1,3 +1,5 @@
+import { formatMoney, type Locale } from './i18n';
+
 export function el(tag: string, text?: string, cls?: string): HTMLElement {
   const n = document.createElement(tag);
   if (text !== undefined) n.textContent = text;
@@ -5,7 +7,11 @@ export function el(tag: string, text?: string, cls?: string): HTMLElement {
   return n;
 }
 
-export const fmtMoney = (n: number): string => `${n.toLocaleString('zh-TW')} 元`;
+export const fmtMoney = (n: number, locale: Locale = 'zh'): string => formatMoney(n, locale);
+
+export function pageLocale(): Locale {
+  return document.documentElement.lang.startsWith('zh') ? 'zh' : 'en';
+}
 
 export function numberField(form: HTMLFormElement, name: string): number | null {
   const v = new FormData(form).get(name);

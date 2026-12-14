@@ -2,24 +2,38 @@
 import '../styles/tokens.css';
 import Nav from '../components/Nav.astro';
 import SearchBox from '../components/SearchBox.astro';
+import LangSwitch from '../components/LangSwitch.astro';
+import { EN_PAGES_READY, altPath, htmlLang, t, type Locale } from '../lib/i18n';
 interface Props {
   title: string;
   description?: string;
   lang?: string;
+  locale?: Locale;
   noindex?: boolean;
   wide?: boolean;
 }
 const {
   title,
   description = 'NowGist — the gist of what you need to know, now.',
-  lang = 'en',
+  lang,
+  locale,
   noindex = false,
   wide = false,
 } = Astro.props;
-const canonical = new URL(Astro.url.pathname, Astro.site);
+const path = Astro.url.pathname;
+const loc: Locale = locale ?? (path.startsWith('/en/') ? 'en' : 'zh'); // shared pages keep today's zh chrome
+const localized = !!locale || path.startsWith('/zh-tw/') || path.startsWith('/en/');
+const htmlLangAttr = lang ?? (localized ? htmlLang(loc) : 'en');
+const canonical = new URL(path, Astro.site);
+const abs = (p: string) => new URL(p, Astro.site).href;
+const zhAlt = loc === 'zh' && localized ? path : altPath(path, 'zh');
+const enAlt = !EN_PAGES_READY ? null : loc === 'en' && localized ? path : altPath(path, 'en');
+// Shared pages (same URL in both languages) and pages without a counterpart emit no alternates.
+const alternates = zhAlt && enAlt && zhAlt !== enAlt;
+const s = t(loc);
 ---
 <!doctype html>
-<html lang={lang}>
+<html lang={htmlLangAttr}>
   <head>
     <meta charset="utf-8" />
     <script is:inline>document.documentElement.classList.add('js');</script>
@@ -28,21 +42,24 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
     <meta name="description" content={description} />
     <link rel="icon" href="/favicon.svg" />
     <link rel="canonical" href={canonical} />
+    {alternates && <link rel="alternate" hreflang="zh-Hant-TW" href={abs(zhAlt)} />}
+    {alternates && <link rel="alternate" hreflang="en" href={abs(enAlt)} />}
     {noindex && <meta name="robots" content="noindex" />}
   </head>
   <body>
     <header class="site-header">
       <div class="header-top">
         <a class="brand" href="/">NowGist</a>
-        <SearchBox />
+        {loc !== 'en' && <SearchBox />}
+        <LangSwitch locale={loc} />
       </div>
-      <Nav />
+      <Nav locale={loc} />
     </header>
     <main class={wide ? 'wide' : undefined}>
       <slot />
     </main>
     <footer class="site-footer">
-      <p>NowGist is an independent site, not a government website. 本站為民間整理，非政府網站；資料以各主管機關公告與審核為準。</p>
+      <p><span lang="en">{s.site.footerEn}</span> <span lang="zh-Hant-TW">{s.site.footerZh}</span></p>
     </footer>
   </body>
 </html>
@@ -61,6 +78,7 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
   .site-header a { color: var(--on-brand); text-decoration: none; }
   .header-top { display: flex; flex-wrap: wrap; gap: 1rem; align-items: center; padding: 0.7rem 1rem; max-width: 70rem; margin: 0 auto; }
   .brand { font-weight: 700; font-size: 1.3rem; }
+  .lang-switch { display: inline-flex; align-items: center; min-height: 44px; min-width: 44px; justify-content: center; padding: 0 0.6rem; border: 1px solid var(--on-brand); border-radius: 4px; }
   .search { position: relative; flex: 1 1 18rem; display: flex; gap: 0.4rem; }
   .search input { flex: 1; padding: 0.5rem 0.7rem; border: 0; border-radius: 4px; font: inherit; }
   .search button { padding: 0.5rem 0.9rem; border: 0; border-radius: 4px; background: var(--accent); color: var(--on-accent); font: inherit; cursor: pointer; }

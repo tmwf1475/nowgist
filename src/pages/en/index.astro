@@ -1,0 +1,69 @@
+---
+import Base from '../../layouts/Base.astro';
+import Icon, { type IconName } from '../../components/home/Icon.astro';
+import '../../components/home/home.css';
+import { t } from '../../lib/i18n';
+const s = t('en');
+const h = s.home;
+const calcs = [
+  { label: s.tools.annualLeaveLabel, desc: s.tools.annualLeaveDesc, href: '/en/tools/annual-leave/' },
+  { label: s.tools.severanceLabel, desc: s.tools.severanceDesc, href: '/en/tools/severance/' },
+  { label: s.tools.overtimeLabel, desc: s.tools.overtimeDesc, href: '/en/tools/overtime/' },
+];
+const how: { icon: IconName; text: string }[] = [
+  { icon: 'sparkle', text: h.how1 },
+  { icon: 'check', text: h.how2 },
+  { icon: 'source', text: h.how3 },
+];
+---
+<Base title={h.title} description={`${h.lead} ${h.lead2}`} lang="en" wide>
+  <section class="home-hero" id="hero" aria-labelledby="hero-title">
+    <div class="hero-deco" aria-hidden="true"></div>
+    <h1 id="hero-title">{h.heading}</h1>
+    <p class="subtitle">{h.lead}</p>
+    <p class="subtitle">{h.lead2}</p>
+  </section>
+
+  <section class="band" id="calculators" aria-labelledby="calc-title">
+    <h2 id="calc-title">{h.calcHeading}</h2>
+    <ul class="card-grid">
+      {calcs.map((c) => (
+        <li class="card">
+          <span class="icon-wrap"><Icon name="calculator" /></span>
+          <a class="card-link" href={c.href}><span class="label">{c.label}</span><span class="go" aria-hidden="true">→</span></a>
+          <p>{c.desc}</p>
+        </li>
+      ))}
+      <li class="card">
+        <span class="icon-wrap"><Icon name="compare" /></span>
+        <a class="card-link" href="/en/tools/"><span class="label">{s.tools.title}</span><span class="go" aria-hidden="true">→</span></a>
+        <p>{h.toolsAll}</p>
+      </li>
+    </ul>
+  </section>
+
+  <section class="band" id="zh-content" aria-labelledby="zh-title">
+    <h2 id="zh-title">{h.zhBandHeading}</h2>
+    <p class="lead">{h.zhBandText}</p>
+    <p class="section-more"><a class="button-link" href="/zh-tw/">{s.tools.zhOnlyLink}</a></p>
+  </section>
+
+  <section class="band" id="how" aria-labelledby="how-title">
+    <h2 id="how-title">{h.howHeading}</h2>
+    <ul class="how-list">
+      {how.map((p) => (
+        <li>
+          <span class="icon-wrap"><Icon name={p.icon} /></span>
+          <p>{p.text}</p>
+        </li>
+      ))}
+    </ul>
+    <p class="section-more"><a href="/about/">{h.howMore}</a></p>
+  </section>
+</Base>
+
+<style is:global>
+  /* Button-style link: on-accent text on accent, a contrast-tested pair. */
+  main a.button-link { display: inline-block; padding: 0.7rem 1.3rem; border-radius: 8px; background: var(--accent); color: var(--on-accent); font-weight: 700; text-decoration: none; }
+  main a.button-link:hover { text-decoration: underline; text-underline-offset: 3px; }
+</style>

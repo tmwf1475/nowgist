@@ -1,16 +1,20 @@
 ---
 import { buildNav } from '../lib/nav';
 import { loadPlans } from '../lib/plans';
+import { fmt, t, type Locale } from '../lib/i18n';
 
-const NAV = buildNav(loadPlans().map((p) => p.id));
+interface Props { locale?: Locale }
+const { locale = 'zh' } = Astro.props;
+const s = t(locale);
+const NAV = buildNav(loadPlans().map((p) => p.id), locale);
 ---
-<button id="menu-btn" class="menu-btn" aria-expanded="false" aria-controls="main-nav">選單</button>
-<nav id="main-nav" class="main-nav" aria-label="主選單">
+<button id="menu-btn" class="menu-btn" aria-expanded="false" aria-controls="main-nav">{s.nav.menuButton}</button>
+<nav id="main-nav" class="main-nav" aria-label={s.nav.mainLabel}>
   <ul class="menu">
     {NAV.map((item, i) => (
       <li class="menu-item" data-menu>
         <a class="top" href={item.href}>{item.label}</a>
-        <button class="menu-toggle" aria-expanded="false" aria-controls={`panel-${i}`} aria-label={`展開${item.label}選單`}>▾</button>
+        <button class="menu-toggle" aria-expanded="false" aria-controls={`panel-${i}`} aria-label={fmt(s.nav.expand, { label: item.label })}>▾</button>
         <div class="panel" id={`panel-${i}`}>
           {item.groups.map((g) => (
             <div class="group">
@@ -22,7 +26,7 @@ const NAV = buildNav(loadPlans().map((p) => p.id));
                       href={l.href}
                       {...(l.external ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
                     >
-                      {l.label}{l.external && <span aria-hidden="true"> ↗</span>}{l.external && <span class="sr-only">（開新分頁）</span>}
+                      {l.label}{l.external && <span aria-hidden="true"> ↗</span>}{l.external && <span class="sr-only">{s.nav.newTab}</span>}
                     </a>
                     {l.desc && <small>{l.desc}</small>}
                   </li>

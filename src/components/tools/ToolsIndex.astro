@@ -1,0 +1,32 @@
+---
+import { NAV, PLAN_LINKS, buildNav } from '../../lib/nav';
+import { t, type Locale } from '../../lib/i18n';
+import { loadPlans } from '../../lib/plans';
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const s = t(locale).tools;
+const isEn = locale === 'en';
+const groups = isEn
+  ? buildNav([], 'en').find((n) => n.href === '/en/tools/')?.groups ?? []
+  : NAV.find((n) => n.href === '/zh-tw/tools/')?.groups ?? [];
+const plans = isEn ? [] : loadPlans().flatMap((p) => (PLAN_LINKS[p.id] ? [PLAN_LINKS[p.id]] : []));
+---
+<h1>{s.heading}</h1>
+<p>{s.intro}</p>
+{isEn && <p class="notice">{s.zhOnlyNote} <a href="/zh-tw/">{s.zhOnlyLink}</a></p>}
+{plans.length > 0 && (
+  <section>
+    <h2>{s.planGroup}</h2>
+    <ul class="cards">
+      {plans.map((l) => <li><a href={l.href}>{l.label}</a><small>{l.desc}</small></li>)}
+    </ul>
+  </section>
+)}
+{groups.map((g) => (
+  <section>
+    <h2>{g.title}</h2>
+    <ul class="cards">
+      {g.links.map((l) => <li><a href={l.href}>{l.label}</a><small>{l.desc}</small></li>)}
+    </ul>
+  </section>
+))}
