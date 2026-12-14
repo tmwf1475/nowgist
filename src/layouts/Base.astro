@@ -12,6 +12,8 @@ interface Props {
   noindex?: boolean;
   wide?: boolean;
   ogType?: 'website' | 'article';
+  /** This page has no page in the other language (e.g. not translated yet). */
+  noAlternate?: boolean;
 }
 const {
   title,
@@ -21,6 +23,7 @@ const {
   noindex = false,
   wide = false,
   ogType = 'website',
+  noAlternate = false,
 } = Astro.props;
 const path = Astro.url.pathname;
 const loc: Locale = locale ?? (path.startsWith('/en/') ? 'en' : 'zh'); // shared pages keep today's zh chrome
@@ -31,7 +34,7 @@ const abs = (p: string) => new URL(p, Astro.site).href;
 const zhAlt = loc === 'zh' && localized ? path : altPath(path, 'zh');
 const enAlt = !EN_PAGES_READY ? null : loc === 'en' && localized ? path : altPath(path, 'en');
 // Shared pages (same URL in both languages) and pages without a counterpart emit no alternates.
-const alternates = zhAlt && enAlt && zhAlt !== enAlt;
+const alternates = !noAlternate && zhAlt && enAlt && zhAlt !== enAlt;
 const s = t(loc);
 ---
 <!doctype html>
@@ -59,8 +62,8 @@ const s = t(loc);
     <header class="site-header">
       <div class="header-top">
         <a class="brand" href="/">NowGist</a>
-        {loc !== 'en' && <SearchBox />}
-        <LangSwitch locale={loc} />
+        <SearchBox locale={loc} />
+        <LangSwitch locale={loc} noAlternate={noAlternate} />
       </div>
       <Nav locale={loc} />
     </header>
@@ -91,7 +94,7 @@ const s = t(loc);
   .brand { font-weight: 700; font-size: 1.3rem; }
   .lang-switch { display: inline-flex; align-items: center; min-height: 44px; min-width: 44px; justify-content: center; padding: 0 0.6rem; border: 1px solid var(--on-brand); border-radius: 4px; }
   .search { position: relative; flex: 1 1 18rem; display: flex; gap: 0.4rem; }
-  .search input { flex: 1; padding: 0.5rem 0.7rem; border: 0; border-radius: 4px; font: inherit; }
+  .search input { flex: 1; min-width: 0; padding: 0.5rem 0.7rem; border: 0; border-radius: 4px; font: inherit; }
   .search button { padding: 0.5rem 0.9rem; border: 0; border-radius: 4px; background: var(--accent); color: var(--on-accent); font: inherit; cursor: pointer; }
   .suggest { position: absolute; top: 100%; left: 0; right: 4rem; margin: 0.2rem 0 0; padding: 0; list-style: none; background: var(--paper); color: var(--ink); border: 1px solid var(--border); border-radius: 4px; z-index: 30; }
   .suggest[hidden] { display: none; }

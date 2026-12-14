@@ -1,0 +1,166 @@
+---
+import Base from '../../layouts/Base.astro';
+import { countyName, labels } from '../../lib/labels';
+import { subsidiesFor } from '../../lib/localized';
+import { COUNTIES } from '../../lib/schema';
+import type { Locale } from '../../lib/i18n';
+
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const items = subsidiesFor(locale)
+  .filter((s) => !s.expired)
+  .map((s) => ({
+    id: s.id, name: s.name, agency: s.agency, amount: s.amount,
+    deadline: s.deadline, eligibility: s.eligibility,
+  }));
+const payload = JSON.stringify(items).replace(/</g, '\\u003c');
+const L = {
+  zh: {
+    title: '補助資格檢查 | NowGist', description: '回答幾個問題，看看你可能符合哪些補助。答案只在你的瀏覽器中處理，不會上傳。', heading: '補助資格檢查',
+    intro: '回答下列問題，不確定的可以留白。', privacy: '你的答案只在這個瀏覽器中運算，不會上傳或儲存。',
+    noscript: '此工具需要啟用 JavaScript 才能使用；你的答案不會被送出。',
+    age: '年齡', county: '戶籍縣市', status: '身分', children: '子女人數', renting: '是否租屋', yes: '是', no: '否', income: '所得級距',
+    unsure: '（不確定／不填）', submit: '查看結果', disclaimer: '結果僅供參考，實際資格與金額以主管機關審核為準。', empty: '目前尚無可檢查的補助資料。',
+  },
+  en: {
+    title: 'Subsidy eligibility check | NowGist', description: 'Answer a few questions to see which Taiwan subsidies may apply. Your answers stay in your browser and are not uploaded.', heading: 'Eligibility check',
+    intro: 'Answer the questions below; leave blank anything you are unsure of. ', privacy: 'Your answers are processed only in this browser and are never uploaded or saved.',
+    noscript: 'This tool needs JavaScript; your answers are never sent anywhere.',
+    age: 'Age', county: 'Household registration (county or city)', status: 'Status', children: 'Number of children', renting: 'Are you renting?', yes: 'Yes', no: 'No', income: 'Income group',
+    unsure: '(Not sure / skip)', submit: 'See results', disclaimer: 'Results are a guide only; the competent authority decides eligibility and amounts.', empty: 'There are no subsidies to check yet.',
+  },
+}[locale];
+---
+<Base title={L.title} description={L.description} locale={locale}>
+  <h1>{L.heading}</h1>
+  <p>{L.intro}<strong>{L.privacy}</strong></p>
+
+  <noscript><p class="notice">{L.noscript}</p></noscript>
+
+  <p id="scenario-note" class="notice" hidden></p>
+
+  <form id="check-form" autocomplete="off">
+    <p><label>{L.age} <input name="age" type="number" min="0" max="120" inputmode="numeric" /></label></p>
+    <p><label>{L.county}
+      <select name="county">
+        <option value="">{L.unsure}</option>
+        {COUNTIES.map((c) => <option value={c}>{countyName(c, locale)}</option>)}
+      </select></label></p>
+    <p><label>{L.status}
+      <select name="status">
+        <option value="">{L.unsure}</option>
+        {Object.entries(labels(locale).status).map(([v, l]) => <option value={v}>{l}</option>)}
+      </select></label></p>
+    <p><label>{L.children} <input name="childCount" type="number" min="0" max="30" inputmode="numeric" /></label></p>
+    <p><label>{L.renting}
+      <select name="isRenting">
+        <option value="">{L.unsure}</option>
+        <option value="yes">{L.yes}</option>
+        <option value="no">{L.no}</option>
+      </select></label></p>
+    <p><label>{L.income}
+      <select name="incomeBand">
+        <option value="">{L.unsure}</option>
+        {Object.entries(labels(locale).income).map(([v, l]) => <option value={v}>{l}</option>)}
+      </select></label></p>
+    <p><button type="submit" disabled>{L.submit}</button></p>
+  </form>
+
+  <div id="results" aria-live="polite"></div>
+  <p class="notice">{L.disclaimer}</p>
+
+  {items.length === 0 && <p>{L.empty}</p>}
+
+  <script is:inline type="application/json" id="subsidy-data" set:html={payload}></script>
+</Base>
+
+<script>
+  import { evaluate, type Verdict } from '../../lib/eligibility';
+  import type { Eligibility } from '../../lib/schema';
+  import { buildProfile } from '../../lib/profile';
+  import { isExpired } from '../../lib/dates';
+  import { scenarioFields } from '../../lib/scenarios';
+
+  interface Item {
+    id: string; name: string; agency: string; amount: string;
+    deadline: string | null; eligibility: Eligibility;
+  }
+  type Row = { item: Item; reasons: string[] };
+
+  const locale = document.documentElement.lang === 'en' ? 'en' : 'zh';
+  const en = locale === 'en';
+  const base = en ? '/en' : '/zh-tw';
+  const todayStr = new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Taipei' }).format(new Date());
+  const items: Item[] = (JSON.parse(document.getElementById('subsidy-data')?.textContent ?? '[]') as Item[])
+    .filter((i) => !isExpired(i.deadline, todayStr));
+  const form = document.getElementById('check-form') as HTMLFormElement;
+  const out = document.getElementById('results') as HTMLElement;
+
+  const scenario = scenarioFields(new URLSearchParams(location.search).get('scenario'), locale);
+  for (const [name, value] of Object.entries(scenario.fields)) {
+    const field = form.elements.namedItem(name);
+    if (field instanceof HTMLInputElement || field instanceof HTMLSelectElement) field.value = value;
+  }
+  if (scenario.note) {
+    const note = document.getElementById('scenario-note')!;
+    note.textContent = scenario.note;
+    note.hidden = false;
+  }
+
+  const TITLES: Record<Verdict, string> = en
+    ? { likely: 'May be eligible', verify: 'Needs checking', no: 'Not eligible' }
+    : { likely: '可能符合', verify: '需要再確認', no: '不符合' };
+  const count = (verdict: Verdict, n: number) => (en ? `${TITLES[verdict]} (${n})` : `${TITLES[verdict]}（${n}）`);
+
+  function el(tag: string, text?: string): HTMLElement {
+    const node = document.createElement(tag);
+    if (text !== undefined) node.textContent = text;
+    return node;
+  }
+
+  function renderGroup(verdict: Verdict, rows: Row[]): HTMLElement {
+    const section = verdict === 'no' ? el('details') : el('section');
+    const heading = verdict === 'no' ? el('summary', count(verdict, rows.length)) : el('h2', count(verdict, rows.length));
+    section.appendChild(heading);
+    if (rows.length === 0) section.appendChild(el('p', en ? 'None' : '無'));
+    const list = el('ul');
+    for (const { item, reasons } of rows) {
+      const li = el('li');
+      const a = el('a', item.name) as HTMLAnchorElement;
+      a.href = `${base}/subsidies/${item.id}/`;
+      li.appendChild(a);
+      li.appendChild(el('span', en ? ` · ${item.agency} · ${item.amount} · Deadline: ${item.deadline ?? 'none fixed'}` : `｜${item.agency}｜${item.amount}｜截止：${item.deadline ?? '無固定截止日'}`));
+      if (reasons.length > 0) {
+        if (verdict === 'likely') li.appendChild(el('p', en ? 'Matches what you entered, but please still check:' : '符合您填寫的條件，但仍請確認：'));
+        const ul = el('ul');
+        for (const r of reasons) ul.appendChild(el('li', r));
+        li.appendChild(ul);
+      }
+      list.appendChild(li);
+    }
+    section.appendChild(list);
+    return section;
+  }
+
+  const submitButton = form.querySelector('button[type="submit"]') as HTMLButtonElement | null;
+
+  form.addEventListener('submit', (ev) => {
+    ev.preventDefault();
+    const fields: Record<string, string> = {};
+    new FormData(form).forEach((v, k) => { if (typeof v === 'string') fields[k] = v; });
+    const profile = buildProfile(fields);
+
+    const groups: Record<Verdict, Row[]> = { likely: [], verify: [], no: [] };
+    for (const item of items) {
+      const r = evaluate(item.eligibility, profile, locale);
+      groups[r.verdict].push({ item, reasons: r.reasons });
+    }
+    out.replaceChildren(
+      renderGroup('likely', groups.likely),
+      renderGroup('verify', groups.verify),
+      renderGroup('no', groups.no),
+    );
+  });
+
+  if (submitButton) submitButton.disabled = false;
+</script>

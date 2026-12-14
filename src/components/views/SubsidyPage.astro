@@ -1,0 +1,79 @@
+---
+import Base from '../../layouts/Base.astro';
+import { labels } from '../../lib/labels';
+import type { SubsidyView } from '../../lib/load';
+import { ageQuotes, eligibilitySentences, lawChangeNotices, noEligibilityText, sourceLinkLabel, subsidyDescription } from '../../lib/seo';
+import { sitePrefix } from '../../lib/guides-href';
+import type { Locale } from '../../lib/i18n';
+
+interface Props { locale: Locale; s: SubsidyView; title: string; noAlternate?: boolean }
+const { locale, s, title, noAlternate } = Astro.props;
+const en = locale === 'en';
+const who = eligibilitySentences(s, locale);
+// Chinese pages already carry the quoted age wording inside `who`.
+const quotedAges = en ? ageQuotes(s) : [];
+const notices = lawChangeNotices(s);
+const L = {
+  zh: {
+    back: '← 所有補助', closed: '已截止', agency: '｜主管機關：', stale: `資料最後核對於 ${s.lastVerified}，距今已超過 90 天，內容可能已過時，請以官方公告為準。`,
+    who: '誰能領', age: '年齡條件（官方原文）：', notice: '法規變動預告', amount: '領多少', how: '怎麼申請',
+    deadline: s.deadline ? `截止日：${s.deadline}` : '無固定截止日（請依官方公告）', colon: '：',
+    evidence: '原文依據', official: '官方來源：', checked: '最後核對日期：', report: '回報資料錯誤', issue: '資料更正：',
+    fields: { amount: '金額', deadline: '截止日', minAge: '最低年齡', maxAge: '最高年齡', counties: '適用縣市', statuses: '身分', requiresChildren: '子女條件', requiresRenting: '租屋條件', incomeBands: '所得級距' } as Record<string, string>,
+  },
+  en: {
+    back: '← All subsidies', closed: 'Closed', agency: ' · Agency: ', stale: `Last checked on ${s.lastVerified}, more than 90 days ago. It may be out of date; follow the official announcement.`,
+    who: 'Who can get it', age: 'Age condition (official wording): ', notice: 'Notice of a law change', amount: 'How much', how: 'How to apply',
+    deadline: s.deadline ? `Deadline: ${s.deadline}` : 'No fixed deadline (follow the official announcement)', colon: ': ',
+    evidence: 'Official wording (in Chinese)', official: 'Official source: ', checked: 'Last checked: ', report: 'Report an error', issue: '資料更正：',
+    fields: { amount: 'Amount', deadline: 'Deadline', minAge: 'Minimum age', maxAge: 'Maximum age', counties: 'Areas', statuses: 'Status', requiresChildren: 'Children', requiresRenting: 'Renting', incomeBands: 'Income group' } as Record<string, string>,
+  },
+}[locale];
+const reportUrl = `https://github.com/tmwf1475/nowgist/issues/new?title=${encodeURIComponent(L.issue + s.name)}`;
+---
+<Base title={title} description={subsidyDescription(s, locale)} locale={locale} noAlternate={noAlternate}>
+  <p><a href={`${sitePrefix(locale)}/`}>{L.back}</a></p>
+  <h1>{s.name} {s.expired && <span class="badge">{L.closed}</span>}</h1>
+  <p>{labels(locale).category[s.category]}{L.agency}{s.agency}</p>
+
+  {s.stale && <p class="notice">{L.stale}</p>}
+
+  <p>{s.summary}</p>
+  <h2>{L.who}</h2>
+  {who.length + quotedAges.length > 0 ? (
+    <ul>
+      {quotedAges.map((q) => <li>{L.age}<q lang="zh-Hant-TW">{q}</q></li>)}
+      {who.map((line) => <li>{line}</li>)}
+    </ul>
+  ) : (
+    <p>{noEligibilityText(locale)}</p>
+  )}
+  {notices.length > 0 && (
+    <aside class="notice law-change">
+      <h3>{L.notice}</h3>
+      {notices.map((n) => <p>{n}</p>)}
+    </aside>
+  )}
+  <h2>{L.amount}</h2>
+  <p>{s.amount}</p>
+  <h2>{L.how}</h2>
+  <p>{s.howToApply}</p>
+  <p>{L.deadline}</p>
+  <p>{sourceLinkLabel(s.sourceUrl, locale)}{L.colon}<a href={s.sourceUrl} rel="nofollow noopener">{s.agency}</a></p>
+
+  <h2>{L.evidence}</h2>
+  {s.evidence.map((e) => (
+    <blockquote><strong>{L.fields[e.field] ?? e.field}{L.colon}</strong><span lang="zh-Hant-TW">{e.quote}</span></blockquote>
+  ))}
+
+  <p>
+    {L.official}<a class="source-url" href={s.sourceUrl} rel="nofollow noopener">{s.sourceUrl}</a><br />
+    {L.checked}{s.lastVerified}
+  </p>
+  <p><a href={reportUrl}>{L.report}</a></p>
+</Base>
+
+<style>
+  /* long official URLs must wrap instead of widening the page on phones */
+  .source-url { overflow-wrap: anywhere; }
+</style>

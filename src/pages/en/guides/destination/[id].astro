@@ -1,0 +1,9 @@
+---
+import View from '../../../../components/views/DestinationHub.astro';
+import { destinationRoutes } from '../../../../lib/routes';
+
+export function getStaticPaths() {
+  return destinationRoutes('en');
+}
+---
+<View {...Astro.props} locale="en" />

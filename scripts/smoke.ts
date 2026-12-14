@@ -8,6 +8,7 @@ import { COUNTIES } from '../src/lib/schema';
 import { byCategory, byCounty } from '../src/lib/browse';
 import { loadPlans } from '../src/lib/plans';
 import { loadGuides } from '../src/lib/guides';
+import { guidesFor, plansFor, subsidiesFor } from '../src/lib/localized';
 import { hubPaths } from '../src/lib/guide-taxonomy';
 import { sitemapProblems, englishPageProblems, sitemapLocs, checkFormIsInert, planFormsAreInert, findBrokenLinks, homeToolCardProblems, toolFormsAreInert, toolsIndexProblems, missingExtraPages, missingNoindex, missingPages, splitByEmpty, subsidyPageProblems, unexpectedNoindex } from '../src/lib/smoke';
 
@@ -40,7 +41,25 @@ const extra = [
   ...Object.keys(CATEGORY_LABELS).map((k) => `zh-tw/category/${k}/index.html`),
   ...COUNTIES.map((c) => `zh-tw/county/${COUNTY_SLUGS[c]}/index.html`),
 ];
+// English builds exactly what has an up-to-date translation.
+const enSubsidies = subsidiesFor('en');
+const enPlans = plansFor('en').map((p) => p.id);
+const enGuides = guidesFor('en');
+extra.push(
+  'en/search/index.html', 'en/search-index.json', 'en/check/index.html', 'en/subsidies/index.html', 'en/guides/index.html',
+  'en/tools/birth-compare/index.html',
+  ...enSubsidies.map((s) => `en/subsidies/${s.id}/index.html`),
+  ...enPlans.map((id) => `en/plan/${id}/index.html`),
+  ...hubPaths(enGuides, 'en').map((h) => `${h.slice(1)}index.html`),
+  ...enGuides.map((g) => `en/guides/${g.slug}/index.html`),
+  ...Object.keys(CATEGORY_LABELS).map((k) => `en/category/${k}/index.html`),
+  ...COUNTIES.map((c) => `en/county/${COUNTY_SLUGS[c]}/index.html`),
+);
 const missingExtra = missingExtraPages(distDir, extra);
+const enEmpty = splitByEmpty([
+  ...Object.keys(CATEGORY_LABELS).map((k) => ({ file: `en/category/${k}/index.html`, count: byCategory(enSubsidies, k).length })),
+  ...COUNTIES.map((c) => ({ file: `en/county/${COUNTY_SLUGS[c]}/index.html`, count: byCounty(enSubsidies, c).length })),
+]);
 const { empty, filled } = splitByEmpty([
   ...Object.keys(CATEGORY_LABELS).map((k) => ({ file: `zh-tw/category/${k}/index.html`, count: byCategory(all, k).length })),
   ...COUNTIES.map((c) => ({ file: `zh-tw/county/${COUNTY_SLUGS[c]}/index.html`, count: byCounty(all, c).length })),
@@ -55,15 +74,19 @@ const canonicalBad = readdirSync(distDir, { recursive: true, encoding: 'utf8' })
     return n === 1 ? [] : [`${f}: expected 1 canonical link, found ${n}`];
   });
 const noindexBad = [
-  ...missingNoindex(distDir, ['zh-tw/search/index.html', ...empty]),
-  ...unexpectedNoindex(distDir, filled),
+  ...missingNoindex(distDir, ['zh-tw/search/index.html', 'en/search/index.html', ...empty, ...enEmpty.empty]),
+  ...unexpectedNoindex(distDir, [...filled, ...enEmpty.filled]),
 ];
 
 for (const p of missing) console.error(`✗ missing page: ${p}`);
 for (const p of missingExtra) console.error(`✗ missing page: ${p}`);
 for (const b of broken) console.error(`✗ broken link: ${b}`);
 for (const p of inert) console.error(`✗ ${p}`);
-const planInert = planFormsAreInert(distDir, plans.map((p) => p.id));
+const planInert = [
+  ...planFormsAreInert(distDir, plans.map((p) => p.id)),
+  ...planFormsAreInert(distDir, enPlans, 'en'),
+  ...checkFormIsInert(distDir, 'en'),
+];
 for (const p of planInert) console.error(`✗ ${p}`);
 for (const p of noindexBad) console.error(`✗ ${p}`);
 for (const p of canonicalBad) console.error(`✗ ${p}`);
@@ -80,9 +103,9 @@ const toolPageBad = [
   ]),
   ...sitemapToolBad,
   ...toolsIndexProblems(distDir, 'zh-tw/tools/index.html', [...toolsFor('zh').map((x) => toolHref(x.id, 'zh')), '/zh-tw/tools/birth-compare/']),
-  ...toolsIndexProblems(distDir, 'en/tools/index.html', toolsFor('en').map((x) => toolHref(x.id, 'en'))),
+  ...toolsIndexProblems(distDir, 'en/tools/index.html', [...toolsFor('en').map((x) => toolHref(x.id, 'en')), '/en/tools/birth-compare/']),
   ...homeToolCardProblems(distDir, 'zh-tw/index.html', '/zh-tw/tools/', FEATURED_LIMIT, ['/zh-tw/tools/birth-compare/']),
-  ...homeToolCardProblems(distDir, 'en/index.html', '/en/tools/', FEATURED_LIMIT),
+  ...homeToolCardProblems(distDir, 'en/index.html', '/en/tools/', FEATURED_LIMIT, ['/en/tools/birth-compare/']),
 ];
 for (const p of toolPageBad) console.error(`✗ ${p}`);
 const enBad = englishPageProblems(distDir);

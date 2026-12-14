@@ -1,0 +1,105 @@
+---
+import Base from '../../layouts/Base.astro';
+import GuideCards from '../GuideCards.astro';
+import { guidesFor } from '../../lib/localized';
+import { destinationHref, destinationLabel, destinationOf, featuredGuides, topicHref, topicLabel, usedDestinations, usedTopics } from '../../lib/guide-taxonomy';
+import type { Locale } from '../../lib/i18n';
+
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const guides = guidesFor(locale);
+const destinations = usedDestinations(guides);
+const topics = usedTopics(guides);
+const featured = featuredGuides(guides).slice(0, 6);
+const count = (id: string) => guides.filter((g) => destinationOf(g.region).id === id).length;
+const L = {
+  zh: {
+    title: '出國旅遊攻略：簽證入境、海關行李、退稅與交通規定 | NowGist',
+    description: '日本、韓國、泰國、歐美等地出發前要知道的簽證、海關、退稅、交通與安全規定，每篇附來源與查核日期。',
+    heading: '出國旅遊攻略', intro: `出發前五分鐘查清楚：能不能入境、什麼不能帶、錢怎麼退。${guides.length > 0 ? `共 ${guides.length} 篇，` : ''}每篇都附來源與查核日期。`,
+    preparing: '文章整理中。', must: '出發前必看', where: '你要去哪裡？', what: '想查什麼？', articles: (n: number) => `${n} 篇`, all: '全部攻略',
+    keyword: '關鍵字', example: '例如：退稅、行動電源', destination: '目的地', topic: '主題', any: '全部',
+  },
+  en: {
+    title: 'Travel guides: visas, customs, baggage, tax refunds and transport | NowGist',
+    description: 'Visa, customs, tax refund, transport and safety rules to know before going to Japan, Korea, Thailand, Europe, the US and more, with sources and check dates.',
+    heading: 'Travel guides', intro: `Five minutes before you leave: can you enter, what can't you bring, how do you get money back. ${guides.length > 0 ? `${guides.length} guides, ` : ''}each with sources and a check date. Written for travellers holding a Taiwan passport unless a guide says otherwise.`,
+    preparing: 'Guides are being prepared.', must: 'Read before you go', where: 'Where are you going?', what: 'What do you need?', articles: (n: number) => `${n} guides`, all: 'All guides',
+    keyword: 'Keyword', example: 'e.g. tax refund, power bank', destination: 'Destination', topic: 'Topic', any: 'All',
+  },
+}[locale];
+---
+<Base title={L.title} description={L.description} locale={locale} noindex={guides.length === 0} wide>
+  <h1>{L.heading}</h1>
+  <p>{L.intro}</p>
+  {guides.length === 0 && <p class="notice">{L.preparing}</p>}
+
+  {featured.length > 0 && (
+    <section>
+      <h2>{L.must}</h2>
+      <GuideCards locale={locale} guides={featured} />
+    </section>
+  )}
+
+  {destinations.length > 0 && (
+    <section>
+      <h2>{L.where}</h2>
+      <p class="pills">{destinations.map((d) => <a href={destinationHref(d.id, locale)}>{destinationLabel(d, locale)}<small>{L.articles(count(d.id))}</small></a>)}</p>
+      <h2>{L.what}</h2>
+      <p class="pills">{topics.map((t) => <a href={topicHref(t, locale)}>{topicLabel(t, locale)}</a>)}</p>
+    </section>
+  )}
+
+  {guides.length > 0 && (
+    <section id="all">
+      <h2>{L.all}</h2>
+      <div class="filters" hidden>
+        <label>{L.keyword}<input id="f-text" type="search" autocomplete="off" placeholder={L.example} /></label>
+        <label>{L.destination}<select id="f-destination"><option value="">{L.any}</option>{destinations.map((d) => <option value={d.id}>{destinationLabel(d, locale)}</option>)}</select></label>
+        <label>{L.topic}<select id="f-topic"><option value="">{L.any}</option>{topics.map((t) => <option value={t}>{topicLabel(t, locale)}</option>)}</select></label>
+      </div>
+      <p id="f-count" aria-live="polite"></p>
+      <div id="f-list"><GuideCards locale={locale} guides={guides} /></div>
+    </section>
+  )}
+</Base>
+
+<style>
+  .pills { display: flex; flex-wrap: wrap; gap: 0.6rem; }
+  .pills a { display: inline-flex; align-items: center; gap: 0.5rem; min-height: 44px; padding: 0 1rem; border: 1px solid var(--border); border-radius: 999px; text-decoration: none; font-weight: 600; }
+  .pills small { color: var(--ink-soft); font-weight: 400; }
+  .filters { display: grid; gap: 0.8rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr)); }
+  .filters[hidden] { display: none; }
+  .filters input, .filters select { display: block; width: 100%; box-sizing: border-box; min-height: 44px; font: inherit; padding: 0.4rem 0.6rem; border: 1px solid var(--border); border-radius: 6px; background: var(--paper); color: var(--ink); }
+  #f-list :global([hidden]) { display: none; }
+</style>
+
+<script>
+  import { normalize, queryTerms } from '../../lib/search';
+
+  const filters = document.querySelector<HTMLDivElement>('.filters');
+  if (filters) {
+    const text = document.getElementById('f-text') as HTMLInputElement;
+    const destination = document.getElementById('f-destination') as HTMLSelectElement;
+    const topic = document.getElementById('f-topic') as HTMLSelectElement;
+    const count = document.getElementById('f-count')!;
+    const cards = [...document.querySelectorAll<HTMLElement>('#f-list [data-guide]')];
+    const apply = () => {
+      const terms = queryTerms(text.value);
+      let shown = 0;
+      for (const c of cards) {
+        const hay = normalize(c.dataset.text ?? '');
+        const ok = (!destination.value || c.dataset.destination === destination.value)
+          && (!topic.value || c.dataset.topic === topic.value)
+          && terms.every((t) => hay.includes(t));
+        c.hidden = !ok;
+        if (ok) shown += 1;
+      }
+      const en = document.documentElement.lang === 'en';
+      count.textContent = shown > 0 ? (en ? `Showing ${shown}` : `顯示 ${shown} 篇`) : en ? 'No matching guides. Try other words.' : '沒有符合的文章，試試其他關鍵字。';
+    };
+    filters.hidden = false;
+    for (const el of [text, destination, topic]) el.addEventListener('input', apply);
+    apply();
+  }
+</script>

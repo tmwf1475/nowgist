@@ -1,14 +1,15 @@
 import type { APIRoute } from 'astro';
-import { loadSubsidies } from '../lib/load';
-import { loadPlans } from '../lib/plans';
-import { loadGuides } from '../lib/guides';
+import { guidesFor, plansFor, subsidiesFor } from '../lib/localized';
 import { hubPaths } from '../lib/guide-taxonomy';
-import { sitemapPaths, sitemapXml } from '../lib/sitemap';
+import { contentPaths, sitemapPaths, sitemapXml } from '../lib/sitemap';
+import type { Locale } from '../lib/i18n/format';
 
-export const GET: APIRoute = ({ site }) => {
-  const guides = loadGuides();
-  const paths = sitemapPaths(loadSubsidies(), loadPlans().map((p) => p.id), guides.map((g) => g.slug), hubPaths(guides));
-  return new Response(sitemapXml(paths, site!.href), {
+const args = (locale: Locale) => {
+  const guides = guidesFor(locale);
+  return [subsidiesFor(locale), plansFor(locale).map((p) => p.id), guides.map((g) => g.slug), hubPaths(guides, locale)] as const;
+};
+
+export const GET: APIRoute = ({ site }) =>
+  new Response(sitemapXml([...sitemapPaths(...args('zh')), ...contentPaths('en', ...args('en'))], site!.href), {
     headers: { 'Content-Type': 'application/xml; charset=utf-8' },
   });
-};

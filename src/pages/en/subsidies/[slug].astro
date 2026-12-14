@@ -1,0 +1,9 @@
+---
+import View from '../../../components/views/SubsidyPage.astro';
+import { subsidyRoutes } from '../../../lib/routes';
+
+export function getStaticPaths() {
+  return subsidyRoutes('en');
+}
+---
+<View {...Astro.props} locale="en" />

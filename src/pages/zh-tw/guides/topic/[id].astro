@@ -1,25 +1,9 @@
 ---
-import GuideHub from '../../../../components/GuideHub.astro';
-import { loadGuides } from '../../../../lib/guides';
-import { TOPICS, destinationHref, destinationOf, topicOf, usedDestinations, usedTopics } from '../../../../lib/guide-taxonomy';
-import type { Guide } from '../../../../lib/guide-schema';
+import View from '../../../../components/views/TopicHub.astro';
+import { topicRoutes } from '../../../../lib/routes';
 
 export function getStaticPaths() {
-  const all = loadGuides();
-  return usedTopics(all).map((t) => ({
-    params: { id: t },
-    props: { name: TOPICS[t], guides: all.filter((g) => topicOf(g) === t) },
-  }));
+  return topicRoutes('zh');
 }
-interface Props { name: string; guides: Guide[] }
-const { name, guides } = Astro.props;
-const groups = usedDestinations(guides).map((d) => ({ heading: d.label, href: destinationHref(d.id), guides: guides.filter((g) => destinationOf(g.region).id === d.id) }));
-const places = groups.slice(0, 5).map((g) => g.heading).join('、');
 ---
-<GuideHub
-  name={name}
-  title={`${name}旅遊攻略：出國前必看（${guides.length} 篇） | NowGist`}
-  description={`各國${name}重點整理：${places}等，共 ${guides.length} 篇，每篇附來源與查核日期。`}
-  intro={`共 ${guides.length} 篇，依目的地排列。每篇都附來源與查核日期。`}
-  groups={groups}
-/>
+<View {...Astro.props} locale="zh" />

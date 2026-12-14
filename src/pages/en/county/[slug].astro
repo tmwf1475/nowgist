@@ -1,0 +1,9 @@
+---
+import View from '../../../components/views/CountyPage.astro';
+import { countyRoutes } from '../../../lib/routes';
+
+export function getStaticPaths() {
+  return countyRoutes('en');
+}
+---
+<View {...Astro.props} locale="en" />

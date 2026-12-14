@@ -37,8 +37,6 @@ export const zh = {
     seeAll: '看所有工具',
     intro: '所有計算都在你的瀏覽器中完成，輸入的內容不會上傳或儲存。結果僅供參考，以主管機關公告為準。',
     planGroup: '情境規劃',
-    zhOnlyNote: '情境規劃與補助查詢僅提供繁體中文。',
-    zhOnlyLink: '前往繁體中文版',
     items: {
       'annual-leave': { name: '特休天數與未休工資', desc: '依到職日算特休天數' },
       severance: { name: '資遣費', desc: '新制、舊制資遣費估算' },
@@ -607,8 +605,6 @@ export const zh = {
     heading: 'NowGist',
     lead: '簡短、附出處的即時重點摘要。',
     lead2: '我們先從一個主題開始，每個主題贏得你的信任後，再增加新的。',
-    zhBandHeading: '繁體中文內容',
-    zhBandText: '補助、情境規劃與資格檢查工具僅提供繁體中文。',
     howHeading: '我們怎麼整理資料',
     how1: '內容以 AI 協助從官方公開資料起草。',
     how2: '每份草稿都由人工對照原文後才發布。',

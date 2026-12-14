@@ -1,5 +1,6 @@
 import { byCategory, byCounty } from './browse';
-import { guideHref } from './guides';
+import { guideHref, sitePrefix } from './guides-href';
+import type { Locale } from './i18n/format';
 import { CATEGORY_LABELS } from './labels';
 import type { SubsidyView } from './load';
 import { COUNTY_SLUGS } from './nav';
@@ -14,17 +15,26 @@ export function sitemapXml(urls: string[], site: string): string {
   return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${body}</urlset>\n`;
 }
 
-/** Indexable built paths. Empty category/county pages are noindex and left out, same rule as their pages. */
+/** Indexable built data pages of one language. Empty category/county pages are noindex and left out, same rule as their pages. */
+export function contentPaths(locale: Locale, all: SubsidyView[], planIds: readonly string[], guideSlugs: readonly string[] = [], guideHubs: readonly string[] = []): string[] {
+  const base = sitePrefix(locale);
+  return [
+    `${base}/`, `${base}/subsidies/`, `${base}/tools/`,
+    `${base}/tools/birth-compare/`, // always built (shows a placeholder when there is no data)
+    ...all.map((s) => `${base}/subsidies/${s.id}/`),
+    ...planIds.map((id) => `${base}/plan/${id}/`),
+    ...(guideSlugs.length ? [`${base}/guides/`, ...guideHubs, ...guideSlugs.map((slug) => guideHref(slug, locale))] : []),
+    ...Object.keys(CATEGORY_LABELS).filter((k) => byCategory(all, k).length > 0).map((k) => `${base}/category/${k}/`),
+    ...COUNTIES.filter((c) => byCounty(all, c).length > 0).map((c) => `${base}/county/${COUNTY_SLUGS[c]}/`),
+    ...toolsFor(locale).map((x) => toolHref(x.id, locale)),
+  ];
+}
+
+/** The Chinese site's paths plus the pages every build has in both languages. */
 export function sitemapPaths(all: SubsidyView[], planIds: readonly string[], guideSlugs: readonly string[] = [], guideHubs: readonly string[] = []): string[] {
   return [
-    '/', '/about/', '/privacy/', '/zh-tw/', '/en/', '/zh-tw/subsidies/',
-    '/zh-tw/tools/', '/en/tools/',
-    '/zh-tw/tools/birth-compare/', // always built (shows a placeholder when there is no data)
-    ...all.map((s) => `/zh-tw/subsidies/${s.id}/`),
-    ...planIds.map((id) => `/zh-tw/plan/${id}/`),
-    ...(guideSlugs.length ? ['/zh-tw/guides/', ...guideHubs, ...guideSlugs.map(guideHref)] : []),
-    ...Object.keys(CATEGORY_LABELS).filter((k) => byCategory(all, k).length > 0).map((k) => `/zh-tw/category/${k}/`),
-    ...COUNTIES.filter((c) => byCounty(all, c).length > 0).map((c) => `/zh-tw/county/${COUNTY_SLUGS[c]}/`),
-    ...(['zh', 'en'] as const).flatMap((l) => toolsFor(l).map((x) => toolHref(x.id, l))),
+    '/', '/about/', '/privacy/', '/en/', '/en/tools/',
+    ...toolsFor('en').map((x) => toolHref(x.id, 'en')),
+    ...contentPaths('zh', all, planIds, guideSlugs, guideHubs),
   ];
 }

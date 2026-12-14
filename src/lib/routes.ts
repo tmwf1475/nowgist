@@ -1,0 +1,80 @@
+// getStaticPaths for the data pages, shared by the zh-tw and en route files.
+import { destinationLabel, destinationOf, topicLabel, topicOf, usedDestinations, usedTopics } from './guide-taxonomy';
+import type { Locale } from './i18n/format';
+import { labels } from './labels';
+import { guidesFor, hasEnglish, plansFor, subsidiesFor } from './localized';
+import { loadGuides } from './guides';
+import { loadSubsidies } from './load';
+import { loadPlans } from './plans';
+import { COUNTY_SLUGS } from './nav';
+import { COUNTIES } from './schema';
+import { buildSearchIndex } from './search';
+import { subsidyTitles, subsidyTitlesEn } from './seo';
+
+/** ids of the items that have no counterpart page in the other language. */
+function untranslated<T>(kind: 'guides' | 'subsidies' | 'plans', items: T[], id: (item: T) => string): Set<string> {
+  return new Set(items.filter((item) => !hasEnglish(kind, id(item), item)).map(id));
+}
+
+export function guideRoutes(locale: Locale) {
+  const all = guidesFor(locale);
+  const missing = untranslated('guides', loadGuides(), (g) => g.slug);
+  return all.map((guide) => ({ params: { slug: guide.slug }, props: { guide, all, noAlternate: missing.has(guide.slug) } }));
+}
+
+export function destinationRoutes(locale: Locale) {
+  const all = guidesFor(locale);
+  const other = usedDestinations(guidesFor(locale === 'en' ? 'zh' : 'en')).map((d) => d.id);
+  return usedDestinations(all).map((d) => ({
+    params: { id: d.id },
+    props: { name: destinationLabel(d, locale), guides: all.filter((g) => destinationOf(g.region).id === d.id), noAlternate: !other.includes(d.id) },
+  }));
+}
+
+export function topicRoutes(locale: Locale) {
+  const all = guidesFor(locale);
+  const other = usedTopics(guidesFor(locale === 'en' ? 'zh' : 'en'));
+  return usedTopics(all).map((t) => ({
+    params: { id: t },
+    props: { name: topicLabel(t, locale), guides: all.filter((g) => topicOf(g) === t), noAlternate: !other.includes(t) },
+  }));
+}
+
+export function subsidyRoutes(locale: Locale) {
+  const all = subsidiesFor(locale);
+  const titles = locale === 'en' ? subsidyTitlesEn(all) : subsidyTitles(all);
+  const missing = untranslated('subsidies', loadSubsidies(), (s) => s.id);
+  return all.map((s) => ({ params: { slug: s.id }, props: { s, title: titles.get(s.id)!, noAlternate: missing.has(s.id) } }));
+}
+
+export function categoryRoutes(locale: Locale) {
+  return Object.keys(labels(locale).category).map((key) => ({ params: { key }, props: { category: key } }));
+}
+
+export function countyRoutes(_locale: Locale) {
+  return COUNTIES.map((county) => ({ params: { slug: COUNTY_SLUGS[county] }, props: { county } }));
+}
+
+export function planRoutes(locale: Locale) {
+  const subsidies = new Map(subsidiesFor(locale).map((s) => [s.id, s]));
+  const missing = untranslated('plans', loadPlans(), (p) => p.id);
+  return plansFor(locale).map((plan) => ({
+    params: { id: plan.id },
+    props: {
+      plan,
+      noAlternate: missing.has(plan.id),
+      subsidies: Object.fromEntries(
+        plan.steps.flatMap((s) => {
+          const sub = s.subsidyId ? subsidies.get(s.subsidyId) : undefined;
+          return sub ? [[sub.id, { name: sub.name, agency: sub.agency, amount: sub.amount }]] : [];
+        }),
+      ),
+    },
+  }));
+}
+
+export function searchIndexResponse(locale: Locale): Response {
+  return new Response(JSON.stringify(buildSearchIndex(subsidiesFor(locale), guidesFor(locale), locale)), {
+    headers: { 'Content-Type': 'application/json; charset=utf-8' },
+  });
+}

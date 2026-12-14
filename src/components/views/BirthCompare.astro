@@ -1,0 +1,53 @@
+---
+import Base from '../../layouts/Base.astro';
+import { compareRows } from '../../lib/compare';
+import { plansFor, subsidiesFor } from '../../lib/localized';
+import { countyName } from '../../lib/labels';
+import { planLinks } from '../../lib/nav';
+import { sitePrefix } from '../../lib/guides-href';
+import type { Locale } from '../../lib/i18n';
+
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const rows = compareRows(subsidiesFor(locale));
+const hasBirthPlan = plansFor(locale).some((p) => p.id === 'birth');
+const base = sitePrefix(locale);
+const L = {
+  zh: {
+    title: '六都生育補助比較 | NowGist', description: '並列六都生育補助的金額與申請方式，附官方來源與核對日期。', heading: '六都生育補助比較',
+    intro: '以下為各市官方規定的原文摘要。實際金額可能依出生胎次、設籍年限而不同，請點進各項補助看完整條件。',
+    preparing: '資料整理中。', head: ['縣市', '金額', '申請方式', '核對日期'], plan: '我要生小孩：產生專屬時間軸',
+  },
+  en: {
+    title: 'Birth subsidies in Taiwan\u2019s six cities compared | NowGist', description: 'Amounts and how to apply for birth subsidies in Taiwan\u2019s six special municipalities, with official sources and check dates.', heading: 'Birth subsidies in the six cities',
+    intro: 'A summary of each city\u2019s official rules. Amounts may depend on birth order and length of household registration; open each entry for the full conditions.',
+    preparing: 'Data is being prepared.', head: ['City', 'Amount', 'How to apply', 'Checked'], plan: 'Having a baby: build your own timeline',
+  },
+}[locale];
+---
+<Base title={L.title} description={L.description} locale={locale}>
+  <h1>{L.heading}</h1>
+  <p>{L.intro}</p>
+  {rows.length === 0 ? <p>{L.preparing}</p> : (
+    <div class="table-wrap">
+      <table>
+        <thead><tr>{L.head.map((h) => <th>{h}</th>)}</tr></thead>
+        <tbody>
+          {rows.map((r) => (
+            <tr>
+              <th scope="row"><a href={`${base}/subsidies/${r.id}/`}>{countyName(r.city, locale)}</a></th>
+              <td>{r.amount}</td>
+              <td>{r.howToApply}</td>
+              <td>{r.lastVerified}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  )}
+  {hasBirthPlan && <p><a href={planLinks(locale).birth!.href}>{L.plan}</a></p>}
+</Base>
+
+<style>
+  .table-wrap { overflow-x: auto; }
+</style>

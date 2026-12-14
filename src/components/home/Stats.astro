@@ -1,16 +1,18 @@
 ---
 import type { HomeStats } from '../../lib/home-sections';
-interface Props { stats: HomeStats }
-const { stats } = Astro.props;
-const items = [
-  { key: 'subsidies', n: stats.subsidies, label: '筆補助' },
-  { key: 'counties', n: stats.counties, label: '個縣市有在地補助' },
-  { key: 'plans', n: stats.plans, label: '個情境規劃' },
-  { key: 'tools', n: stats.tools, label: '個工具' },
-].filter((i) => !((i.key === 'plans' || i.key === 'counties') && i.n === 0));
+import type { Locale } from '../../lib/i18n';
+interface Props { locale: Locale; stats: HomeStats }
+const { locale, stats } = Astro.props;
+const L = {
+  zh: { subsidies: '筆補助', counties: '個縣市有在地補助', plans: '個情境規劃', tools: '個工具', heading: '本站收錄' },
+  en: { subsidies: 'subsidies', counties: 'areas with local subsidies', plans: 'planners', tools: 'tools', heading: 'What is here' },
+}[locale];
+const items = (['subsidies', 'counties', 'plans', 'tools'] as const)
+  .map((key) => ({ key, n: stats[key], label: L[key] }))
+  .filter((i) => !((i.key === 'plans' || i.key === 'counties') && i.n === 0));
 ---
 <section class="band" id="stats" aria-labelledby="stats-title">
-  <h2 id="stats-title" class="sr-only">本站收錄</h2>
+  <h2 id="stats-title" class="sr-only">{L.heading}</h2>
   <ul class="stats-list">
     {items.map((i) => <li class="stat"><strong>{i.n}</strong><span>{i.label}</span></li>)}
   </ul>

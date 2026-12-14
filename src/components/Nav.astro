@@ -1,19 +1,18 @@
 ---
 import { buildNav } from '../lib/nav';
-import { loadPlans } from '../lib/plans';
-import { loadGuides } from '../lib/guides';
-import { TOPICS, destinationHref, topicHref, usedDestinations, usedTopics } from '../lib/guide-taxonomy';
+import { guidesFor, plansFor } from '../lib/localized';
+import { destinationHref, destinationLabel, topicHref, topicLabel, usedDestinations, usedTopics } from '../lib/guide-taxonomy';
 import { fmt, t, type Locale } from '../lib/i18n';
 
 interface Props { locale?: Locale }
 const { locale = 'zh' } = Astro.props;
 const s = t(locale);
-const guides = loadGuides();
+const guides = guidesFor(locale);
 const guideGroups = guides.length === 0 ? [] : [
-  { title: '依目的地', links: usedDestinations(guides).map((d) => ({ label: d.label, href: destinationHref(d.id) })) },
-  { title: '依主題', links: usedTopics(guides).map((id) => ({ label: TOPICS[id], href: topicHref(id) })) },
+  { title: locale === 'en' ? 'By destination' : '依目的地', links: usedDestinations(guides).map((d) => ({ label: destinationLabel(d, locale), href: destinationHref(d.id, locale) })) },
+  { title: locale === 'en' ? 'By topic' : '依主題', links: usedTopics(guides).map((id) => ({ label: topicLabel(id, locale), href: topicHref(id, locale) })) },
 ];
-const NAV = buildNav(loadPlans().map((p) => p.id), locale, guides.length > 0, guideGroups);
+const NAV = buildNav(plansFor(locale).map((p) => p.id), locale, guides.length > 0, guideGroups);
 ---
 <button id="menu-btn" class="menu-btn" aria-expanded="false" aria-controls="main-nav">{s.nav.menuButton}</button>
 <nav id="main-nav" class="main-nav" aria-label={s.nav.mainLabel}>

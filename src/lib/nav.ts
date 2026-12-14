@@ -1,4 +1,5 @@
-import { CATEGORY_LABELS } from './labels';
+import { countyName, labels } from './labels';
+import { sitePrefix } from './guides-href';
 import { t, type Locale } from './i18n';
 import { TOOL_GROUP_ORDER, toolHref, toolsFor, type ToolGroup } from './tools';
 import { COUNTIES, type County } from './schema';
@@ -21,22 +22,50 @@ export interface NavLink { label: string; href: string; desc?: string; external?
 export interface NavGroup { title: string; links: NavLink[] }
 export interface NavItem { label: string; href: string; groups: NavGroup[] }
 
-const SCENARIO_LINKS: NavLink[] = [
-  { label: '育兒家庭', href: '/zh-tw/check/?scenario=family', desc: '生育、托育、育兒津貼' },
-  { label: '長者', href: '/zh-tw/check/?scenario=senior', desc: '年滿 65 歲可看的補助' },
-  { label: '租屋與購屋', href: '/zh-tw/check/?scenario=housing', desc: '租金補貼、貸款利息' },
-  { label: '失業與就業', href: '/zh-tw/check/?scenario=employment', desc: '失業給付、求職補助' },
-  { label: '身心障礙', href: '/zh-tw/check/?scenario=disability', desc: '生活補助、輔具、照顧' },
-];
+const TEXT = {
+  zh: {
+    subsidies: '補助查詢', check: '資格檢查', checkLink: '一般資格檢查', checkDesc: '回答幾個問題，看你可能符合哪些補助',
+    plans: '情境規劃', byCategory: '依分類', byCounty: '依縣市', otherCounties: '其他縣市', picks: '精選',
+    closing: '即將截止', closingDesc: '30 天內截止', recent: '最近新增', recentDesc: '最近核對的補助',
+    tools: '工具與試算', compare: '比較', guides: '旅遊攻略', allGuides: '全部文章', allGuidesDesc: '入境、簽證、退稅與行李規定',
+    about: '關於本站', sources: '資料來源與方法', report: '回報錯誤', privacy: '隱私權政策',
+    birthCompare: '六都生育補助比較', birthCompareDesc: '金額與申請方式並列',
+    birth: '我要生小孩', birthDesc: '輸入預產期或出生日，產出時間軸與截止日',
+    laidOff: '被資遣了', laidOffDesc: '輸入離職日，列出失業給付等申請期限',
+    scenarios: [['育兒家庭', '生育、托育、育兒津貼'], ['長者', '年滿 65 歲可看的補助'], ['租屋與購屋', '租金補貼、貸款利息'], ['失業與就業', '失業給付、求職補助'], ['身心障礙', '生活補助、輔具、照顧']],
+  },
+  en: {
+    subsidies: 'Subsidies', check: 'Eligibility check', checkLink: 'General eligibility check', checkDesc: 'Answer a few questions to see which subsidies may apply',
+    plans: 'Planners', byCategory: 'By category', byCounty: 'By county or city', otherCounties: 'Other areas', picks: 'Highlights',
+    closing: 'Closing soon', closingDesc: 'Deadlines within 30 days', recent: 'Recently added', recentDesc: 'Most recently checked',
+    tools: 'Tools & calculators', compare: 'Compare', guides: 'Travel guides', allGuides: 'All articles', allGuidesDesc: 'Entry, visas, tax refunds and baggage rules',
+    about: 'About', sources: 'Sources and method', report: 'Report an error', privacy: 'Privacy policy',
+    birthCompare: 'Birth subsidies in six cities', birthCompareDesc: 'Amounts and how to apply, side by side',
+    birth: 'Having a baby', birthDesc: 'Enter the due date or birth date to get a timeline with deadlines',
+    laidOff: 'Laid off', laidOffDesc: 'Enter your last working day to list deadlines for unemployment benefit and more',
+    scenarios: [['Families with children', 'Birth, daycare and childcare allowances'], ['Seniors', 'Subsidies from age 65'], ['Renting or buying a home', 'Rent subsidy, loan interest'], ['Job loss and job search', 'Unemployment benefit, job search help'], ['Disability', 'Living allowance, assistive devices, care']],
+  },
+} as const;
 
-const CITY_LINKS: NavLink[] = MAIN_CITIES.map((c) => ({ label: c, href: `/zh-tw/county/${COUNTY_SLUGS[c]}/` }));
+const SCENARIO_KEYS = ['family', 'senior', 'housing', 'employment', 'disability'];
 
-export const BIRTH_COMPARE_LINK: NavLink = { label: '六都生育補助比較', href: '/zh-tw/tools/birth-compare/', desc: '金額與申請方式並列' };
+function birthCompareLink(locale: Locale): NavLink {
+  return { label: TEXT[locale].birthCompare, href: `${sitePrefix(locale)}/tools/birth-compare/`, desc: TEXT[locale].birthCompareDesc };
+}
 
-export const PLAN_LINKS: Record<string, NavLink> = {
-  birth: { label: '我要生小孩', href: '/zh-tw/plan/birth/', desc: '輸入預產期或出生日，產出時間軸與截止日' },
-  'laid-off': { label: '被資遣了', href: '/zh-tw/plan/laid-off/', desc: '輸入離職日，列出失業給付等申請期限' },
-};
+export const BIRTH_COMPARE_LINK: NavLink = birthCompareLink('zh');
+
+export function planLinks(locale: Locale = 'zh'): Record<string, NavLink> {
+  const x = TEXT[locale];
+  const base = `${sitePrefix(locale)}/plan`;
+  return {
+    birth: { label: x.birth, href: `${base}/birth/`, desc: x.birthDesc },
+    'laid-off': { label: x.laidOff, href: `${base}/laid-off/`, desc: x.laidOffDesc },
+  };
+}
+
+export const PLAN_LINKS: Record<string, NavLink> = planLinks('zh');
+export { birthCompareLink };
 
 function toolGroups(locale: Locale): NavGroup[] {
   const nav = t(locale).nav;
@@ -53,93 +82,65 @@ function toolGroups(locale: Locale): NavGroup[] {
 }
 
 export function buildNav(planIds: readonly string[], locale: Locale = 'zh', hasGuides = false, guideGroups: NavGroup[] = []): NavItem[] {
-  if (locale === 'en') {
-    const s = t('en');
-    return [{
-      label: s.nav.tools, href: '/en/tools/',
-      groups: toolGroups('en'),
-    }, {
-      label: s.nav.about, href: '/about/',
-      groups: [{
-        title: s.nav.about,
-        links: [
-          { label: s.nav.aboutSources, href: '/about/' },
-          { label: s.nav.reportError, href: 'https://github.com/tmwf1475/nowgist/issues', external: true },
-          { label: s.nav.privacy, href: '/privacy/' },
-        ],
-      }],
-    }];
-  }
-  const planLinks = planIds.flatMap((id) => (PLAN_LINKS[id] ? [PLAN_LINKS[id]] : []));
-  const items = hasGuides ? [...NAV_BASE.slice(0, -1), { ...GUIDES_NAV, groups: [...GUIDES_NAV.groups, ...guideGroups] }, ...NAV_BASE.slice(-1)] : NAV_BASE;
-  return items.map((item) => ({
-    ...item,
-    groups: item.groups.flatMap((g) => (g.title === '情境規劃' ? (planLinks.length ? [{ ...g, links: planLinks }] : []) : [g])),
-  }));
-}
-
-const GUIDES_NAV: NavItem = {
-  label: '旅遊攻略', href: '/zh-tw/guides/',
-  groups: [{ title: '旅遊攻略', links: [{ label: '全部文章', href: '/zh-tw/guides/', desc: '入境、簽證、退稅與行李規定' }] }],
-};
-
-const NAV_BASE: NavItem[] = [
-  {
-    label: '補助查詢', href: '/zh-tw/subsidies/',
+  const x = TEXT[locale];
+  const base = sitePrefix(locale);
+  const plans = planLinks(locale);
+  const planned = planIds.flatMap((id) => (plans[id] ? [plans[id]!] : []));
+  const subsidies: NavItem = {
+    label: x.subsidies, href: `${base}/subsidies/`,
     groups: [
       {
-        title: '資格檢查',
-        links: [{ label: '一般資格檢查', href: '/zh-tw/check/', desc: '回答幾個問題，看你可能符合哪些補助' }, ...SCENARIO_LINKS],
-      },
-      {
-        title: '情境規劃',
-        links: [],
-      },
-      {
-        title: '依分類',
-        links: Object.entries(CATEGORY_LABELS).map(([key, label]) => ({ label, href: `/zh-tw/category/${key}/` })),
-      },
-      {
-        title: '依縣市',
+        title: x.check,
         links: [
-          ...CITY_LINKS,
-          { label: '其他縣市', href: '/zh-tw/subsidies/#counties' },
+          { label: x.checkLink, href: `${base}/check/`, desc: x.checkDesc },
+          ...SCENARIO_KEYS.map((key, i) => ({ label: x.scenarios[i]![0], href: `${base}/check/?scenario=${key}`, desc: x.scenarios[i]![1] })),
+        ],
+      },
+      ...(planned.length ? [{ title: x.plans, links: planned }] : []),
+      {
+        title: x.byCategory,
+        links: Object.entries(labels(locale).category).map(([key, label]) => ({ label, href: `${base}/category/${key}/` })),
+      },
+      {
+        title: x.byCounty,
+        links: [
+          ...MAIN_CITIES.map((c) => ({ label: countyName(c, locale), href: `${base}/county/${COUNTY_SLUGS[c]}/` })),
+          { label: x.otherCounties, href: `${base}/subsidies/#counties` },
         ],
       },
       {
-        title: '精選',
+        title: x.picks,
         links: [
-          { label: '即將截止', href: '/zh-tw/#closing', desc: '30 天內截止' },
-          { label: '最近新增', href: '/zh-tw/#recent', desc: '最近核對的補助' },
+          { label: x.closing, href: `${base}/#closing`, desc: x.closingDesc },
+          { label: x.recent, href: `${base}/#recent`, desc: x.recentDesc },
         ],
       },
     ],
-  },
-  {
-    label: '工具與試算', href: '/zh-tw/tools/',
-    groups: [
-      ...toolGroups('zh'),
-      {
-        title: '比較',
-        links: [BIRTH_COMPARE_LINK],
-      },
-    ],
-  },
-  {
-    label: '關於本站', href: '/about/',
+  };
+  const tools: NavItem = {
+    label: x.tools, href: `${base}/tools/`,
+    groups: [...toolGroups(locale), { title: x.compare, links: [birthCompareLink(locale)] }],
+  };
+  const guides: NavItem = {
+    label: x.guides, href: `${base}/guides/`,
+    groups: [{ title: x.guides, links: [{ label: x.allGuides, href: `${base}/guides/`, desc: x.allGuidesDesc }] }, ...guideGroups],
+  };
+  const about: NavItem = {
+    label: x.about, href: '/about/',
     groups: [{
-      title: '關於本站',
+      title: x.about,
       links: [
-        { label: '資料來源與方法', href: '/about/' },
-        { label: '回報錯誤', href: 'https://github.com/tmwf1475/nowgist/issues', external: true },
-        { label: '隱私權政策', href: '/privacy/' },
+        { label: x.sources, href: '/about/' },
+        { label: x.report, href: 'https://github.com/tmwf1475/nowgist/issues', external: true },
+        { label: x.privacy, href: '/privacy/' },
       ],
     }],
-  },
-];
+  };
+  return [subsidies, tools, ...(hasGuides ? [guides] : []), about];
+}
 
 // Full nav as shipped when every known plan exists (used by tests).
 export const NAV: NavItem[] = buildNav(Object.keys(PLAN_LINKS));
 
 // Flat list of every link in the 工具與試算 menu (homepage tool cards).
-export const TOOL_LINKS: NavLink[] = (NAV_BASE.find((n) => n.href === '/zh-tw/tools/')?.groups ?? []).flatMap((g) => g.links);
+export const TOOL_LINKS: NavLink[] = (NAV.find((n) => n.href === '/zh-tw/tools/')?.groups ?? []).flatMap((g) => g.links);

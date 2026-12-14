@@ -2,18 +2,21 @@
 import Base from '../layouts/Base.astro';
 import GuideCards from './GuideCards.astro';
 import type { Guide } from '../lib/guide-schema';
+import { sitePrefix } from '../lib/guides-href';
+import type { Locale } from '../lib/i18n';
 interface Group { heading: string; guides: Guide[]; href: string }
-interface Props { name: string; title: string; description: string; intro: string; groups: Group[] }
-const { name, title, description, intro, groups } = Astro.props;
+interface Props { locale: Locale; name: string; title: string; description: string; intro: string; groups: Group[]; noAlternate?: boolean }
+const { locale, name, title, description, intro, groups, noAlternate } = Astro.props;
+const L = { zh: { crumb: '旅遊攻略', heading: `${name}旅遊攻略` }, en: { crumb: 'Travel guides', heading: `${name}: travel guides` } }[locale];
 ---
-<Base title={title} description={description} lang="zh-Hant-TW" wide>
-  <p><a href="/zh-tw/guides/">旅遊攻略</a> › {name}</p>
-  <h1>{name}旅遊攻略</h1>
+<Base title={title} description={description} locale={locale} noAlternate={noAlternate} wide>
+  <p><a href={`${sitePrefix(locale)}/guides/`}>{L.crumb}</a> › {name}</p>
+  <h1>{L.heading}</h1>
   <p>{intro}</p>
   {groups.map((g) => (
     <section>
       <h2><a href={g.href}>{g.heading}</a></h2>
-      <GuideCards guides={g.guides} />
+      <GuideCards locale={locale} guides={g.guides} />
     </section>
   ))}
 </Base>

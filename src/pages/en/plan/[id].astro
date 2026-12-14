@@ -1,0 +1,9 @@
+---
+import View from '../../../components/views/PlanPage.astro';
+import { planRoutes } from '../../../lib/routes';
+
+export function getStaticPaths() {
+  return planRoutes('en');
+}
+---
+<View {...Astro.props} locale="en" />

@@ -1,4 +1,5 @@
-import { INCOME_LABELS } from './labels';
+import { INCOME_LABELS, countyName, joinList, labels } from './labels';
+import type { Locale } from './i18n/format';
 import type { IncomeBand, Subsidy } from './schema';
 
 type TitleInput = Pick<Subsidy, 'id' | 'name' | 'agency'> & { expired?: boolean };
@@ -120,13 +121,19 @@ export function subsidyTitles(list: TitleInput[], names: Names = SEARCH_NAMES): 
 }
 
 export const DESCRIPTION_MAX_CHARS = 110;
+const DESCRIPTION_MAX_CHARS_EN = 200;
 
 /** Meta description: the summary, trimmed at a sentence or clause boundary when it is too long. Nothing is added. */
-export function subsidyDescription(s: Pick<Subsidy, 'summary'>): string {
+export function subsidyDescription(s: Pick<Subsidy, 'summary'>, locale: Locale = 'zh'): string {
   const text = s.summary.trim();
   const chars = [...text];
-  if (chars.length <= DESCRIPTION_MAX_CHARS) return text;
-  const head = chars.slice(0, DESCRIPTION_MAX_CHARS);
+  const max = locale === 'en' ? DESCRIPTION_MAX_CHARS_EN : DESCRIPTION_MAX_CHARS;
+  if (chars.length <= max) return text;
+  const head = chars.slice(0, max);
+  if (locale === 'en') {
+    const cut = head.join('');
+    return `${cut.slice(0, cut.lastIndexOf(' ')).replace(/[,;:]$/, '')}…`;
+  }
   const lastIndex = (marks: string) => {
     for (let i = head.length - 1; i >= 0; i -= 1) if (marks.includes(head[i])) return i;
     return -1;
@@ -135,10 +142,19 @@ export function subsidyDescription(s: Pick<Subsidy, 'summary'>): string {
   if (sentence >= 0) return head.slice(0, sentence + 1).join('');
   const clause = lastIndex('，、：；）');
   if (clause >= 0) return `${head.slice(0, head[clause] === '）' ? clause + 1 : clause).join('')}…`;
-  return `${head.slice(0, DESCRIPTION_MAX_CHARS - 1).join('')}…`;
+  return `${head.slice(0, max - 1).join('')}…`;
+}
+
+/** English page titles: the translated name, with the agency added where two names collide. */
+export function subsidyTitlesEn(list: TitleInput[]): Map<string, string> {
+  const count = new Map<string, number>();
+  for (const s of list) count.set(s.name, (count.get(s.name) ?? 0) + 1);
+  return new Map(list.map((s) => [s.id, `${s.name}${count.get(s.name)! > 1 ? ` (${s.agency})` : ''}${s.expired ? ' (closed)' : ''}${BRAND}`]));
 }
 
 export const NO_ELIGIBILITY_TEXT = '資格條件請見官方公告（待確認）';
+export const noEligibilityText = (locale: Locale = 'zh') =>
+  locale === 'en' ? 'See the official announcement for eligibility (to be confirmed).' : NO_ELIGIBILITY_TEXT;
 
 /**
  * Subsidies whose age rule is defined by birth date, alternative paths or sub-groups in the source,
@@ -176,8 +192,14 @@ export function incomeSentenceAllowed(s: SentenceInput): boolean {
   return bands.length > 0 && bands.every((b) => quotes.some((q) => quoteStatesBand(q, b)));
 }
 
-/** manualChecks that start with 【 are law-change notices, not eligibility conditions. */
-export const isLawChangeNotice = (check: string) => check.startsWith('【');
+/** manualChecks that start with 【 (English: "[Notice") are law-change notices, not eligibility conditions. */
+export const isLawChangeNotice = (check: string) => check.startsWith('【') || check.startsWith('[Notice');
+
+/** The official age wording, for subsidies whose age rule a plain range would misstate. */
+export function ageQuotes(s: SentenceInput): string[] {
+  if (!ageSentenceSuppressed(s)) return [];
+  return [...new Set((s.evidence ?? []).filter((x) => x.field === 'minAge' || x.field === 'maxAge').map((x) => x.quote))];
+}
 
 export function lawChangeNotices(s: Pick<Subsidy, 'eligibility'>): string[] {
   return (s.eligibility.manualChecks ?? []).filter(isLawChangeNotice);
@@ -189,28 +211,35 @@ export function lawChangeNotices(s: Pick<Subsidy, 'eligibility'>): string[] {
  * 年滿 X 歲 / 未滿 maxAge+1 歲. An absent field produces no sentence: absence means "not recorded",
  * not "no restriction". The checker's coarse statuses are not shown (not an eligibility fact).
  */
-export function eligibilitySentences(s: SentenceInput): string[] {
+export function eligibilitySentences(s: SentenceInput, locale: Locale = 'zh'): string[] {
   const e = s.eligibility;
+  const en = locale === 'en';
   const out: string[] = [];
   if (!ageSentenceSuppressed(s)) {
-    if (e.minAge !== undefined && e.maxAge !== undefined) out.push(`年滿 ${e.minAge} 歲、未滿 ${e.maxAge + 1} 歲`);
-    else if (e.minAge !== undefined) out.push(`年滿 ${e.minAge} 歲`);
-    else if (e.maxAge !== undefined) out.push(`未滿 ${e.maxAge + 1} 歲`);
-  } else {
+    if (e.minAge !== undefined && e.maxAge !== undefined) {
+      out.push(en ? `Aged ${e.minAge} or over and under ${e.maxAge + 1}` : `年滿 ${e.minAge} 歲、未滿 ${e.maxAge + 1} 歲`);
+    } else if (e.minAge !== undefined) out.push(en ? `Aged ${e.minAge} or over` : `年滿 ${e.minAge} 歲`);
+    else if (e.maxAge !== undefined) out.push(en ? `Under ${e.maxAge + 1}` : `未滿 ${e.maxAge + 1} 歲`);
+  } else if (!en) {
     // The plain range would mislead, so show the source's own age wording instead.
-    const quotes = (s.evidence ?? []).filter((x) => x.field === 'minAge' || x.field === 'maxAge').map((x) => x.quote);
-    for (const q of [...new Set(quotes)]) out.push(`${AGE_QUOTE_PREFIX}「${q}」`);
+    // English pages render ageQuotes() themselves: the quote stays Chinese and needs its own lang.
+    for (const q of ageQuotes(s)) out.push(`${AGE_QUOTE_PREFIX}「${q}」`);
   }
-  if (e.counties && e.counties.length > 0) out.push(`適用縣市：${e.counties.join('、')}`);
-  if (incomeSentenceAllowed(s)) out.push(`適用所得級距：${e.incomeBands!.map((x) => INCOME_LABELS[x]).join('、')}`);
-  if (e.requiresChildren === true) out.push('需有子女');
-  if (e.requiresRenting === true) out.push('需為租屋者');
-  for (const m of e.manualChecks ?? []) if (!isLawChangeNotice(m)) out.push(`須自行確認：${m}`);
+  if (e.counties && e.counties.length > 0) {
+    out.push(`${en ? 'Areas: ' : '適用縣市：'}${joinList(e.counties.map((c) => countyName(c, locale)), locale)}`);
+  }
+  if (incomeSentenceAllowed(s)) {
+    out.push(`${en ? 'Income groups: ' : '適用所得級距：'}${joinList(e.incomeBands!.map((x) => labels(locale).income[x]), locale)}`);
+  }
+  if (e.requiresChildren === true) out.push(en ? 'Must have children' : '需有子女');
+  if (e.requiresRenting === true) out.push(en ? 'Must be renting' : '需為租屋者');
+  for (const m of e.manualChecks ?? []) if (!isLawChangeNotice(m)) out.push(`${en ? 'Check yourself: ' : '須自行確認：'}${m}`);
   return out;
 }
 
 /** Label for the official link in 怎麼申請: law-database hosts are 法規原文, anything else 相關連結. */
-export function sourceLinkLabel(url: string): string {
-  const host = new URL(url).host;
-  return /(^|\.)(out)?laws?\d*\./.test(host) ? '法規原文' : '相關連結';
+export function sourceLinkLabel(url: string, locale: Locale = 'zh'): string {
+  const law = /(^|\.)(out)?laws?\d*\./.test(new URL(url).host);
+  if (locale === 'en') return law ? 'Legal text' : 'Related link';
+  return law ? '法規原文' : '相關連結';
 }
