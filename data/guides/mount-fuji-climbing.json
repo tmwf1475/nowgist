@@ -1,0 +1,88 @@
+{
+  "slug": "mount-fuji-climbing",
+  "title": "爬富士山（吉田口）：2026 年收 4,000 日圓、每天上限 4,000 人",
+  "description": "2026 年吉田路線規定：入山費 4,000 日圓、每日上限 4,000 人、14:00 到隔天 3:00 關閘，裝備不足不得通行。",
+  "region": "日本",
+  "checked": "2026-12-14",
+  "summary": [
+    "以下是 2026 年度規定；2027 年要重新確認。",
+    "入山費每人每次 4,000 日圓。",
+    "每日上限 4,000 人（住山屋者除外）。",
+    "14:00 至隔日 3:00 關閘（住山屋者除外）。"
+  ],
+  "sections": [
+    {
+      "heading": "2026 年吉田路線",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "項目",
+            "內容"
+          ],
+          "rows": [
+            [
+              "開山期",
+              "7 月 1 日至 9 月 10 日（天候可能延後）"
+            ],
+            [
+              "費用",
+              "4,000 日圓／人／次"
+            ],
+            [
+              "每日上限",
+              "4,000 人（不含住山屋）"
+            ],
+            [
+              "關閘",
+              "14:00 至隔日 3:00"
+            ]
+          ],
+          "sources": [
+            "fuji"
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "登山口五合目會檢查裝備：禦寒衣物、兩截式雨衣、登山用鞋。",
+          "sources": [
+            "fuji"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "出發前",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "以富士登山官方網站最新公告為準，其他路線（靜岡側）規定不同。",
+          "sources": [
+            "fuji"
+          ]
+        }
+      ]
+    }
+  ],
+  "faq": [],
+  "sources": [
+    {
+      "id": "fuji",
+      "name": "富士登山官方網站：吉田路線登山限制（2026）",
+      "url": "https://www.fujisan-climb.jp/en/info/28/",
+      "official": true,
+      "quotes": [
+        "July 1st to September 10th",
+        "4,000 yen per person per trip",
+        "14:00 to 3:00 the following day",
+        "Maximum number of climbers per day: 4,000",
+        "Winter clothes",
+        "Two-piece rain gear"
+      ]
+    }
+  ],
+  "related": [
+    "japan-emergency",
+    "japan-accommodation-tax"
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "slug": "vietnam-cash",
+  "title": "入境越南帶現金：超過 5,000 美元要申報",
+  "description": "攜帶超過 5,000 美元（或等值）或 1,500 萬越南盾現金進出越南，須向口岸海關申報。",
+  "region": "東南亞",
+  "checked": "2026-12-14",
+  "summary": [
+    "外幣超過 5,000 美元要申報。",
+    "越南盾超過 1,500 萬要申報。",
+    "旅行支票、銀行卡不算在門檻內。",
+    "少於門檻但想存入當地外幣帳戶也要申報。"
+  ],
+  "sections": [
+    {
+      "heading": "門檻",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "現金超過 1,500 萬越南盾或 5,000 美元（或等值）時，須填寫申報表交給口岸海關。",
+          "sources": [
+            "vlm"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "這個門檻不適用於旅行支票、銀行卡、存摺、有價證券等支付工具或憑證。",
+          "sources": [
+            "vlm"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "提醒",
+      "blocks": [
+        {
+          "type": "warn",
+          "text": "來源為越南法律媒體的整理，出發前建議再向越南海關確認最新規定。",
+          "sources": [
+            "vlm"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "台灣護照入境越南的簽證方式，以外交部最新清單為準。",
+          "sources": [
+            "boca"
+          ]
+        }
+      ]
+    }
+  ],
+  "faq": [],
+  "sources": [
+    {
+      "id": "vlm",
+      "name": "Vietnam Law and Legal Forum 雜誌：攜帶現金入境越南",
+      "url": "https://vietnamlawmagazine.vn/bringing-cash-to-vietnam-70130.html",
+      "official": false,
+      "quotes": [
+        "exceeds VND 15 million or USD 5,000",
+        "bank cards",
+        "traveler"
+      ]
+    },
+    {
+      "id": "boca",
+      "name": "外交部領事事務局：國人可以免簽證、落地簽證及電子簽證前往之國家與地區",
+      "url": "https://www.boca.gov.tw/dl-4250-bc7da479a4d2418ab92b51a6dae38019.html",
+      "official": true,
+      "quotes": [
+        "越南 Vietnam"
+      ]
+    }
+  ],
+  "related": [
+    "vietnam-evisa",
+    "taiwan-cash-limit"
+  ]
+}

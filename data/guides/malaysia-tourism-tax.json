@@ -1,0 +1,52 @@
+{
+  "slug": "malaysia-tourism-tax",
+  "title": "馬來西亞住宿旅遊稅：每房每晚 10 令吉",
+  "description": "馬來西亞向外國旅客收旅遊稅，每房每晚 10 令吉，由住宿業者代收。",
+  "region": "東南亞",
+  "checked": "2026-12-14",
+  "summary": [
+    "每房每晚 10 令吉。",
+    "按房間算，不是按人頭。",
+    "由住宿業者向旅客收取。",
+    "訂房總價未必已含，入住時留意。"
+  ],
+  "sections": [
+    {
+      "heading": "怎麼收",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "馬來西亞皇家海關旅遊稅指南：住宿旅客依每房每晚 10 令吉計收，旅客應向業者繳付。",
+          "sources": [
+            "my"
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "此指南日期為 2018 年，出發前請以住宿業者與海關最新公告為準。",
+          "sources": [
+            "my"
+          ]
+        }
+      ]
+    }
+  ],
+  "faq": [],
+  "sources": [
+    {
+      "id": "my",
+      "name": "馬來西亞皇家海關：Tourism Tax 一般指南",
+      "url": "https://www.myttx.customs.gov.my/wp-content/uploads/2022/05/APPENDIX-A-General-Guide.pdf",
+      "official": true,
+      "quotes": [
+        "RM 10.00 per room per night",
+        "It is the duty of the tourist to pay TTx to the operator",
+        "As at 17 May 2018"
+      ]
+    }
+  ],
+  "related": [
+    "malaysia-mdac",
+    "southeast-asia-visas"
+  ]
+}

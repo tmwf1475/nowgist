@@ -1,0 +1,54 @@
+{
+  "slug": "canada-food-declare",
+  "title": "入境加拿大：肉、奶、蔬果都要申報",
+  "description": "加拿大邊境服務署要求申報動物、植物及食品類物品，常被漏掉的包括熟肉、乳製品與蔬果。",
+  "region": "美加",
+  "checked": "2026-12-14",
+  "summary": [
+    "食品、植物、動物產品都要申報。",
+    "熟肉、生肉、乳製品、蔬果是常漏項目。",
+    "木製品、種子也在範圍內。",
+    "沒申報可能沒收並罰款。"
+  ],
+  "sections": [
+    {
+      "heading": "要申報的例子",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "活體動物與動物產品：生熟肉、皮革、蛋、乳製品、海鮮。",
+            "植物產品：蔬果、種子、堅果、植物、木製工藝品。",
+            "醃肉、熟肉、優格等常被忘記。"
+          ],
+          "sources": [
+            "cbsa"
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "台灣帶過去的肉鬆、肉乾、含肉泡麵要特別留意：不確定就不要帶。"
+        }
+      ]
+    }
+  ],
+  "faq": [],
+  "sources": [
+    {
+      "id": "cbsa",
+      "name": "加拿大邊境服務署 CBSA：申報食品、植物與動物產品",
+      "url": "https://www.cbsa-asfc.gc.ca/services/fpa-apa/regs-eng.html",
+      "official": true,
+      "quotes": [
+        "cooked or raw meats",
+        "cooked or cured meats",
+        "milk products, such as butter, yogurt, kefir",
+        "fruits and vegetables"
+      ]
+    }
+  ],
+  "related": [
+    "canada-eta",
+    "usa-arrival-rules"
+  ]
+}

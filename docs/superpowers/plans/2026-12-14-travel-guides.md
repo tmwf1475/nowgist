@@ -43,3 +43,7 @@ Batched by how good the sources are. A batch is written only when every number c
 Overlaps to merge when written: 4/39, 11/37, 9/48, 10/1.
 
 Written so far (40 articles): all of batch 1, plus from the list 4, 6 (Tokyo, Osaka, Kyoto), 7 (Suica only), 9/48, 13, 15, 16, 17, 19, 21, 22 (passport only), 23 (return to Taiwan only), 24, 27, 30, 31, 32, 33, 35, 36, 39 (Japan only), 40, 45, 46, 47. Added: 14, 38 (nine countries). Not written: 5, 34 (official sites refused or blocked), 20, 29 (no confirmed source), and 8, 10, 11, 12, 14, 25, 37, 50 (price comparisons or need first-hand experience).
+
+## Second list (user, 2026-12-14) — PR #54
+Priority: Korea and Thailand. Written (17): Korea tax refund, transport card, customs, driving; Thailand e-cigarette, cannabis, customs, driving; Vietnam e-cigarette; Angkor tickets; Schengen 90/180; EU flight rights; Taiwan flight delay rules; US device search; overseas medical reimbursement; consular emergency; travel vaccines. Skipped as already covered by the first list; the rest need price comparisons, first-hand experience, or a source that could be fetched.
+Continuation batches (same day): 34 more, 91 guides in total. Stopped there: what is left needs price comparisons or first-hand experience, or the official site refuses automated fetches (Australia, Singapore, several airlines, Philippines customs) or did not load.

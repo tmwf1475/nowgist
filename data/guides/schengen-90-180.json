@@ -1,0 +1,64 @@
+{
+  "slug": "schengen-90-180",
+  "title": "申根 90/180 天規則：怎麼算才不會超過",
+  "description": "短期停留申根區，任何 180 天內最多 90 天；可用歐盟官方短期停留計算器檢查。",
+  "region": "歐洲",
+  "checked": "2026-12-14",
+  "summary": [
+    "任何連續 180 天內，停留合計最多 90 天。",
+    "不是每次入境重新算。",
+    "歐盟有官方計算器可查是否超過。",
+    "持歐盟居留證或長期簽證者不適用。"
+  ],
+  "sections": [
+    {
+      "heading": "怎麼理解",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "看的是「往回推 180 天」的期間裡，你在申根區總共待了幾天，不能超過 90 天。",
+          "sources": [
+            "ec"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "歐盟官方計算器有兩種用法：檢查目前或過去的停留是否合規，以及估算某天入境最多能待多久。",
+          "sources": [
+            "ec"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "注意",
+      "blocks": [
+        {
+          "type": "warn",
+          "text": "如果你的簽證貼紙上核准停留少於 90 天，以貼紙為準，不要用這個計算器。",
+          "sources": [
+            "ec"
+          ]
+        }
+      ]
+    }
+  ],
+  "faq": [],
+  "sources": [
+    {
+      "id": "ec",
+      "name": "歐盟執委會：短期停留計算器",
+      "url": "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/short-stay-calculator_en",
+      "official": true,
+      "quotes": [
+        "maximum of 90 days within any 180-day period",
+        "If you hold an EU residence permit or long-stay visa, you are not subject to the 90/180-day rule",
+        "If it is shorter than 90 days, don’t use this calculator"
+      ]
+    }
+  ],
+  "related": [
+    "europe-ees-etias",
+    "europe-vat-refund"
+  ]
+}

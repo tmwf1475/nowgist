@@ -1,0 +1,64 @@
+{
+  "slug": "japan-drone",
+  "title": "帶空拍機去日本：100 公克以上要登錄",
+  "description": "日本規定 100 公克以上、在戶外飛行的無人機與模型飛機須登錄，未登錄飛行可處罰金或徒刑。",
+  "region": "日本",
+  "checked": "2026-12-14",
+  "summary": [
+    "100 公克以上、戶外飛行的無人機要登錄。",
+    "沒登錄就飛：最高 50 萬日圓罰金或 1 年以下徒刑。",
+    "機場周邊等空域另有限制。",
+    "出發前到官方網站完成登錄。"
+  ],
+  "sections": [
+    {
+      "heading": "登錄規定",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "日本國土交通省：所有 100 公克以上、在戶外飛行的無人機或模型飛機都在登錄對象內。",
+          "sources": [
+            "mlit"
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "未登錄飛行，依航空法最高可處 50 萬日圓罰金或 1 年以下有期徒刑。",
+          "sources": [
+            "mlit"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "出發前",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "在官方登錄網站確認流程與費用。",
+            "飛行地點的管制（機場周邊、高度、人口密集區）另外查。",
+            "行李中的電池依航空公司規定隨身攜帶。"
+          ]
+        }
+      ]
+    }
+  ],
+  "faq": [],
+  "sources": [
+    {
+      "id": "mlit",
+      "name": "日本國土交通省：無人航空器登錄網站",
+      "url": "https://www.mlit.go.jp/koku/drone/en/",
+      "official": true,
+      "quotes": [
+        "All drones or model aircraft weighing 100 g or more that fly outdoors",
+        "fine of up to 500,000 yen or imprisonment for up to one year"
+      ]
+    }
+  ],
+  "related": [
+    "power-bank-on-planes",
+    "visit-japan-web"
+  ]
+}

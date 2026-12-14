@@ -1,0 +1,89 @@
+{
+  "slug": "korea-tax-refund",
+  "title": "韓國退稅：滿 15,000 韓元就能辦，現場退與機場退的差別",
+  "description": "韓國外國旅客退稅門檻 15,000 韓元；可在店內直接扣稅（單筆未滿 100 萬韓元），或出境時在機場櫃檯、自助機辦理。",
+  "region": "韓國",
+  "checked": "2026-12-14",
+  "summary": [
+    "單張收據滿 15,000 韓元才能退稅。",
+    "店內即時退稅：單筆未滿 100 萬韓元、整趟累計 500 萬韓元以內。",
+    "購買的商品要在 3 個月內帶出韓國。",
+    "拆封或用過的物品不能退。"
+  ],
+  "sections": [
+    {
+      "heading": "三種常見方式",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "方式",
+            "怎麼做",
+            "限額"
+          ],
+          "rows": [
+            [
+              "店內即時退稅",
+              "結帳出示護照，直接扣掉稅額",
+              "單筆未滿 100 萬、累計 500 萬韓元以內"
+            ],
+            [
+              "市區退稅",
+              "拿退稅單到市區櫃檯或自助機辦理",
+              "單筆 600 萬韓元以下"
+            ],
+            [
+              "機場退稅",
+              "出境時在海關確認後，到櫃檯或自助機領取",
+              "滿 15,000 韓元即可"
+            ]
+          ],
+          "sources": [
+            "vk"
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "機場的退稅點可能更換位置，抵達後先確認；要託運的商品請在託運前辦海關確認，預留時間。",
+          "sources": [
+            "vk"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "資格與例外",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "適用停留韓國 6 個月以內的外國人。免稅店商品、熟食、按摩服務、已拆封或使用過的物品不在退稅範圍。",
+          "sources": [
+            "vk"
+          ]
+        }
+      ]
+    }
+  ],
+  "faq": [],
+  "sources": [
+    {
+      "id": "vk",
+      "name": "韓國觀光公社 VISITKOREA：退稅指南",
+      "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=248765",
+      "official": true,
+      "quotes": [
+        "Purchased goods must be worth KRW 15,000 or more",
+        "Purchased goods must be sent overseas within 3 months",
+        "single transaction amount is under KRW 1 million and the total transaction amount is KRW 5 million or less",
+        "single transaction is KRW 6 million or less",
+        "Foreigners staying in South Korea up to 6 months",
+        "Opened or used items",
+        "Duty-free items are not eligible for refund"
+      ]
+    }
+  ],
+  "related": [
+    "korea-transport-card",
+    "korea-customs"
+  ]
+}

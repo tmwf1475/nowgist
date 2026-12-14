@@ -1,0 +1,101 @@
+{
+  "slug": "eu-flight-rights",
+  "title": "歐洲航班取消、延誤、超賣：歐盟旅客權益",
+  "description": "歐盟航班權益規定適用的航班、延誤 3 小時以上與臨時取消時的賠償資格，以及超賣被拒登機時可要求什麼。",
+  "region": "歐洲",
+  "checked": "2026-12-14",
+  "summary": [
+    "從歐盟起飛的航班適用；從歐盟以外飛進歐盟，限歐盟航空公司。",
+    "抵達延誤 3 小時以上，原則上可請求賠償（特殊狀況除外）。",
+    "起飛前 14 天內才通知取消，有賠償權利（特殊狀況除外）。",
+    "超賣被拒登機：賠償、退款或改班機，以及協助。"
+  ],
+  "sections": [
+    {
+      "heading": "哪些航班適用",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "歐盟境內航班（任何航空公司）",
+            "從歐盟飛往境外（任何航空公司）",
+            "從境外飛進歐盟（限歐盟航空公司）"
+          ],
+          "sources": [
+            "eu"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "三種情況",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "情況",
+            "你的權利"
+          ],
+          "rows": [
+            [
+              "抵達延誤 3 小時以上",
+              "賠償（除非特殊狀況）"
+            ],
+            [
+              "起飛前不到 14 天通知取消",
+              "退款、改班或回程，加賠償"
+            ],
+            [
+              "超賣被拒登機",
+              "賠償、退款或改班、協助"
+            ]
+          ],
+          "sources": [
+            "eu"
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "航空公司能證明是無法避免的特殊狀況時，可以不賠。",
+          "sources": [
+            "eu"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "先做什麼",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "向航空公司索取書面的權益說明，保留登機證、訂位紀錄與收據。",
+          "sources": [
+            "eu"
+          ]
+        }
+      ]
+    }
+  ],
+  "faq": [],
+  "sources": [
+    {
+      "id": "eu",
+      "name": "歐盟 Your Europe：航空旅客權益",
+      "url": "https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_en.htm",
+      "official": true,
+      "quotes": [
+        "If your flight departs from the EU to a non-EU country operated by an EU or a non-EU airline",
+        "If your flight arrives in the EU from outside the EU and is operated by an EU airline",
+        "If you arrived at your final destination with a delay of 3 hours or more, you are entitled to compensation",
+        "less than 14 days prior to the scheduled departure date, you have a right to compensation",
+        "denied boarding by the airline due to overbooking",
+        "extraordinary circumstances",
+        "the airline must give you a written notice"
+      ]
+    }
+  ],
+  "related": [
+    "flight-delay-taiwan",
+    "schengen-90-180"
+  ]
+}
