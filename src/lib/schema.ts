@@ -35,6 +35,8 @@ export const eligibilitySchema = z.object({
   requiresChildren: z.boolean().optional(),
   requiresRenting: z.boolean().optional(),
   incomeBands: z.array(z.enum(INCOME_BANDS)).min(1, 'incomeBands must list at least one value or be omitted').optional(),
+  /** The machine fields are only necessary conditions: the checker never answers 'likely'. */
+  confirmRequired: z.boolean().optional(),
   manualChecks: z.array(z.string().min(1)).default([]),
 });
 export type Eligibility = z.infer<typeof eligibilitySchema>;

@@ -9,17 +9,18 @@
   "deadline": null,
   "howToApply": "未滿 100 歲由區公所轉帳或由里幹事送達；未於重陽節前領取者，可於當年 12 月 31 日以前向戶籍所在地區公所申請補發。",
   "eligibility": {
-    "minAge": 65,
+    "minAge": 55,
     "counties": [
       "高雄市"
     ],
     "manualChecks": [
-      "原住民年滿 55 歲即可",
+      "一般市民須於當年 12 月 31 日以前年滿 65 歲；原住民年滿 55 歲即可",
       "須於當年 6 月 30 日前已設籍高雄市，至重陽節 30 日前仍持續在籍",
       "年齡與原住民身分以戶籍資料為準"
-    ]
+    ],
+    "confirmRequired": true
   },
-  "lastVerified": "2026-12-10",
+  "lastVerified": "2026-12-14",
   "status": "active",
   "evidence": [
     {

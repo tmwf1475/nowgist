@@ -108,3 +108,16 @@ describe('evaluate: precedence and manual checks', () => {
     expect(out.reasons).toHaveLength(2);
   });
 });
+
+describe('confirmRequired', () => {
+  const profile = { age: 30, county: null, status: null, childCount: null, isRenting: null, incomeBand: null };
+
+  it('never answers likely when the fields are only necessary conditions', () => {
+    const r = evaluate({ minAge: 19, confirmRequired: true, manualChecks: ['看公告'] }, profile);
+    expect(r).toEqual({ verdict: 'verify', reasons: ['看公告'] });
+  });
+
+  it('still answers no when a necessary condition fails', () => {
+    expect(evaluate({ minAge: 55, confirmRequired: true, manualChecks: ['看公告'] }, profile).verdict).toBe('no');
+  });
+});
