@@ -1,0 +1,75 @@
+{
+  "slug": "taiwan-meat-ban",
+  "title": "回台灣不能帶肉品：最高罰 100 萬元",
+  "description": "出國返台嚴禁攜帶豬肉及相關動物產品入境，依法最高可處新臺幣 100 萬元罰鍰。",
+  "region": "台灣出入境",
+  "checked": "2026-12-14",
+  "summary": [
+    "嚴禁攜帶豬肉及相關動物產品入境。",
+    "違者依法最高可處新臺幣 100 萬元罰鍰。",
+    "不確定能不能帶的農畜水產品，走紅線檯申報或乾脆不要帶。"
+  ],
+  "sections": [
+    {
+      "heading": "重點",
+      "blocks": [
+        {
+          "type": "warn",
+          "text": "出境旅遊返台時，嚴禁攜帶豬肉及相關動物產品入境，違者依法最高可處新臺幣 100 萬元罰鍰。",
+          "sources": [
+            "aphia"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "防檢署也提醒：不要在網路上購買來源不明的境外豬肉製品，也不要從境外帶肉製品回來。",
+          "sources": [
+            "aphia"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "入境時怎麼做",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "回國前把行李裡沒吃完的肉類食品處理掉。",
+            "帶有水產品或動植物類產品時，走紅線檯申報。"
+          ],
+          "sources": [
+            "law"
+          ]
+        }
+      ]
+    }
+  ],
+  "faq": [],
+  "sources": [
+    {
+      "id": "aphia",
+      "name": "農業部動植物防疫檢疫署：端午返台提醒",
+      "url": "https://asf.aphia.gov.tw/theme_data.php?theme=NewInfoListWS&sub_theme=asf&id=21559",
+      "official": true,
+      "quotes": [
+        "嚴禁攜帶豬肉及相關動物產品入境，違者依法最高可處新臺幣100萬元罰鍰",
+        "切勿在網路上購買來源不明的境外豬肉製品",
+        "亦不可從境外攜帶肉製品入境"
+      ]
+    },
+    {
+      "id": "law",
+      "name": "全國法規資料庫：入境旅客攜帶行李物品報驗稅放辦法",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=G0350003",
+      "official": true,
+      "quotes": [
+        "攜帶水產品及動植物類產品"
+      ]
+    }
+  ],
+  "related": [
+    "taiwan-duty-free",
+    "taiwan-cash-limit"
+  ]
+}

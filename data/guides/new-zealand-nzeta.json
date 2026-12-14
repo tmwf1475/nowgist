@@ -1,0 +1,109 @@
+{
+  "slug": "new-zealand-nzeta",
+  "title": "紐西蘭 NZeTA：台灣旅客要付多少、多久下來",
+  "description": "台灣護照赴紐西蘭免簽前要申請 NZeTA：App 17 紐幣、網頁 23 紐幣，另加國際旅客保育及觀光稅 100 紐幣。",
+  "region": "紐澳",
+  "checked": "2026-12-14",
+  "summary": [
+    "台灣旅客須為台灣的永久居民並持台灣護照（以護照上的身分證字號確認）。",
+    "NZeTA：App 申請 NZD 17、網頁 NZD 23；另加 IVL NZD 100。",
+    "通常 72 小時內處理完，效期 2 年，每次最長 3 個月。"
+  ],
+  "sections": [
+    {
+      "heading": "費用",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "項目",
+            "金額"
+          ],
+          "rows": [
+            [
+              "NZeTA（手機 App）",
+              "NZD 17"
+            ],
+            [
+              "NZeTA（網頁）",
+              "NZD 23"
+            ],
+            [
+              "國際旅客保育及觀光稅（IVL）",
+              "NZD 100"
+            ]
+          ],
+          "sources": [
+            "app"
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "被拒絕入境核發簽證時，NZeTA 費用不退。",
+          "sources": [
+            "waiver"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "效期與停留",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "旅客的 NZeTA 效期 2 年，期間可多次入境，每次最長 3 個月；任何 12 個月內最多停留 6 個月。",
+          "sources": [
+            "nzeta"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "請在出發前至少 72 小時申請。",
+          "sources": [
+            "app"
+          ]
+        }
+      ]
+    }
+  ],
+  "faq": [],
+  "sources": [
+    {
+      "id": "app",
+      "name": "紐西蘭移民局：NZeTA 申請網站",
+      "url": "https://nzeta.immigration.govt.nz/",
+      "official": true,
+      "quotes": [
+        "NZD $23 for NZeTA, if applying on the web, or NZD $17 for NZeTA, if applying on the mobile app",
+        "NZD $100 for the International Visitor Conservation and Tourism",
+        "Most NZeTA requests are processed within 72 hours"
+      ]
+    },
+    {
+      "id": "nzeta",
+      "name": "紐西蘭移民局：NZeTA 說明",
+      "url": "https://www.immigration.govt.nz/visas/new-zealand-electronic-travel-authority-nzeta/",
+      "official": true,
+      "quotes": [
+        "An NZeTA is valid for 2 years for travellers",
+        "You can only be in New Zealand for up to 6 months within any 12-month period",
+        "visit for up to 3 months at a time"
+      ]
+    },
+    {
+      "id": "waiver",
+      "name": "紐西蘭移民局：免簽入境",
+      "url": "https://www.immigration.govt.nz/visas/visa-waiver-visitor-visa/",
+      "official": true,
+      "quotes": [
+        "if you are a permanent resident of Taiwan and travel on a Taiwan passport",
+        "personal identity number",
+        "There is no refund of the NZeTA fee"
+      ]
+    }
+  ],
+  "related": [
+    "usa-esta",
+    "canada-eta"
+  ]
+}

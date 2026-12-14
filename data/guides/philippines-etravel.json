@@ -1,0 +1,76 @@
+{
+  "slug": "philippines-etravel",
+  "title": "菲律賓 eTravel：入境與離境前 72 小時內免費登記",
+  "description": "前往菲律賓要在抵達前 72 小時內登記 eTravel，離境也要；官方完全免費。",
+  "region": "東南亞",
+  "checked": "2026-12-14",
+  "summary": [
+    "抵達或離開菲律賓前 72 小時（3 天）內登記。",
+    "登記完全免費，要付錢的網站是詐騙。",
+    "外交部清單：台灣護照免簽 14 天（至 2027 年 6 月 30 日）。"
+  ],
+  "sections": [
+    {
+      "heading": "怎麼登記",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "到官方網站 etravel.gov.ph 或 eGovPH App 登記，出示 QR code 供查驗。",
+          "sources": [
+            "ph"
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "官方不收任何費用，小心仿冒網站。",
+          "sources": [
+            "ph"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "簽證方面",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "外交部同一份清單列出兩種方式：免簽 14 天（至 2027 年 6 月 30 日），以及線上申請電子旅遊憑證（ETA），停留 30 天。想待超過 14 天，出發前請向馬尼拉經濟文化辦事處確認。",
+          "sources": [
+            "boca"
+          ]
+        }
+      ]
+    }
+  ],
+  "faq": [],
+  "sources": [
+    {
+      "id": "ph",
+      "name": "菲律賓 eTravel 官方網站常見問答",
+      "url": "https://etravel.gov.ph/frequently-asked-questions",
+      "official": true,
+      "quotes": [
+        "You may register within 72 hours (3 days) prior to your arrival into or departure from the Philippines",
+        "absolutely free of charge",
+        "Beware of fake, fraudulent, or scam websites",
+        "eGovPH",
+        "QR code"
+      ]
+    },
+    {
+      "id": "boca",
+      "name": "外交部領事事務局：國人可以免簽證、落地簽證及電子簽證前往之國家與地區",
+      "url": "https://www.boca.gov.tw/dl-4250-bc7da479a4d2418ab92b51a6dae38019.html",
+      "official": true,
+      "quotes": [
+        "菲律賓 Philippines 14 天（至 2027 年 6 月",
+        "電 子 旅 遊 憑 證",
+        "停留期限 30 天"
+      ]
+    }
+  ],
+  "related": [
+    "singapore-arrival-card",
+    "bali-tourist-levy"
+  ]
+}

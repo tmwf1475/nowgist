@@ -41,3 +41,5 @@ Batched by how good the sources are. A batch is written only when every number c
 **Batch 4 (no official source for prices; needs the owner's own experience or dated operator pages, no rankings or "best" claims):** 7, 8, 10, 11, 12, 13, 25, 37, 50.
 
 Overlaps to merge when written: 4/39, 11/37, 9/48, 10/1.
+
+Written so far: batch 1 (12 articles) and, from batch 2 and the batch 1 leftover, 9/48, 16, 17, 19, 21, 24, 30, 31, 33 (Hong Kong only), 35, 36, 46. Not yet written: 4, 5, 20, 22, 23, 27, 32 (official site blocked), 33 (Macau), 34, 45 (official site blocked).
