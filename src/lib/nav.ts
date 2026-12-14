@@ -1,5 +1,6 @@
 import { CATEGORY_LABELS } from './labels';
 import { t, type Locale } from './i18n';
+import { TOOL_GROUP_ORDER, toolHref, toolsFor, type ToolGroup } from './tools';
 import { COUNTIES, type County } from './schema';
 
 export const COUNTY_SLUGS: Record<County, string> = {
@@ -30,24 +31,33 @@ const SCENARIO_LINKS: NavLink[] = [
 
 const CITY_LINKS: NavLink[] = MAIN_CITIES.map((c) => ({ label: c, href: `/zh-tw/county/${COUNTY_SLUGS[c]}/` }));
 
+export const BIRTH_COMPARE_LINK: NavLink = { label: '六都生育補助比較', href: '/zh-tw/tools/birth-compare/', desc: '金額與申請方式並列' };
+
 export const PLAN_LINKS: Record<string, NavLink> = {
   birth: { label: '我要生小孩', href: '/zh-tw/plan/birth/', desc: '輸入預產期或出生日，產出時間軸與截止日' },
   'laid-off': { label: '被資遣了', href: '/zh-tw/plan/laid-off/', desc: '輸入離職日，列出失業給付等申請期限' },
 };
+
+function toolGroups(locale: Locale): NavGroup[] {
+  const nav = t(locale).nav;
+  const s = t(locale).tools;
+  const titles: Record<ToolGroup, string> = {
+    labor: nav.laborGroup, life: nav.lifeGroup, convert: nav.convertGroup, file: nav.fileGroup, travel: nav.travelGroup,
+  };
+  return TOOL_GROUP_ORDER.flatMap((g) => {
+    const links = toolsFor(locale).filter((x) => x.group === g).map((x) => ({
+      label: s.items[x.id]!.name, href: toolHref(x.id, locale), desc: s.items[x.id]!.desc,
+    }));
+    return links.length ? [{ title: titles[g], links }] : [];
+  });
+}
 
 export function buildNav(planIds: readonly string[], locale: Locale = 'zh'): NavItem[] {
   if (locale === 'en') {
     const s = t('en');
     return [{
       label: s.nav.tools, href: '/en/tools/',
-      groups: [{
-        title: s.nav.laborGroup,
-        links: [
-          { label: s.tools.annualLeaveLabel, href: '/en/tools/annual-leave/', desc: s.tools.annualLeaveDesc },
-          { label: s.tools.severanceLabel, href: '/en/tools/severance/', desc: s.tools.severanceDesc },
-          { label: s.tools.overtimeLabel, href: '/en/tools/overtime/', desc: s.tools.overtimeDesc },
-        ],
-      }],
+      groups: toolGroups('en'),
     }, {
       label: s.nav.about, href: '/about/',
       groups: [{
@@ -102,17 +112,10 @@ const NAV_BASE: NavItem[] = [
   {
     label: '工具與試算', href: '/zh-tw/tools/',
     groups: [
-      {
-        title: '勞工權益試算',
-        links: [
-          { label: '特休天數與未休工資', href: '/zh-tw/tools/annual-leave/', desc: '依到職日算特休天數' },
-          { label: '資遣費', href: '/zh-tw/tools/severance/', desc: '新制、舊制資遣費估算' },
-          { label: '平日加班費', href: '/zh-tw/tools/overtime/', desc: '依勞基法第 24 條計算' },
-        ],
-      },
+      ...toolGroups('zh'),
       {
         title: '比較',
-        links: [{ label: '六都生育補助比較', href: '/zh-tw/tools/birth-compare/', desc: '金額與申請方式並列' }],
+        links: [BIRTH_COMPARE_LINK],
       },
     ],
   },

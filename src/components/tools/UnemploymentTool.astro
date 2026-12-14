@@ -1,0 +1,158 @@
+---
+import { jsonForScript, t, type Locale } from '../../lib/i18n';
+import { loadPlans } from '../../lib/plans';
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const s = t(locale).unemployment;
+const i18n = {
+  errSalary: s.errSalary,
+  errDependants: s.errDependants,
+  resultMonthly: s.resultMonthly,
+  resultBase: s.resultBase,
+  resultSupplement: s.resultSupplement,
+  resultSupplementNone: s.resultSupplementNone,
+  resultCapped: s.resultCapped,
+  resultMonths: s.resultMonths,
+  resultTotal: s.resultTotal,
+  resultRounding: s.resultRounding,
+  personOne: s.personOne,
+  personMany: s.personMany,
+  rulesHeading: s.rulesHeading,
+  ruleRateLabel: s.ruleRateLabel,
+  ruleRatePara: s.ruleRatePara,
+  ruleDepLabel: s.ruleDepLabel,
+  ruleDepPara: s.ruleDepPara,
+  ruleDefLabel: s.ruleDefLabel,
+  ruleDefPara: s.ruleDefPara,
+  lawLinkNote: s.lawLinkNote,
+  ...t(locale).units,
+};
+const isEn = locale === 'en';
+const zhLink = isEn ? 'zh-Hant-TW' : undefined;
+const LAW = 'https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0050021';
+const LAW_OLD = 'https://law.moj.gov.tw/LawClass/LawOldVer.aspx?pcode=N0050021';
+const BLI_STANDARD = 'https://www.bli.gov.tw/0005071.html';
+const BLI_CALC = 'https://www.bli.gov.tw/0100405.html';
+const hasLaidOffPlan = !isEn && loadPlans().some((p) => p.id === 'laid-off');
+---
+<h1>{s.heading}</h1>
+<p>{s.intro}<strong>{s.privacy}</strong></p>
+<noscript><p class="notice">{s.noscript}</p></noscript>
+<form id="tool-form" autocomplete="off" novalidate>
+  <p><label>{s.salary} <input name="salary" type="number" aria-describedby="tool-error" min="0" step="any" inputmode="decimal" /></label></p>
+  <p>{s.salaryHelp}</p>
+  <blockquote lang="zh-Hant-TW">{s.salaryQuote}</blockquote>
+  <p><a href={BLI_CALC} target="_blank" rel="noopener noreferrer" hreflang={zhLink}>{s.salarySource}</a>{s.newTab}</p>
+  <p><label><input name="age45" type="checkbox" value="1" /> {s.age45}</label></p>
+  <p>{s.age45Help}</p>
+  <p><label><input name="disabled" type="checkbox" value="1" /> {s.disabled}</label></p>
+  <p><label>{s.dependants} <input name="dependants" type="number" aria-describedby="tool-error" min="0" step="1" value="0" inputmode="numeric" /></label></p>
+  <p>{s.dependantsHelp}</p>
+  <p><button type="submit" disabled>{s.submit}</button></p>
+</form>
+<p id="tool-error" class="notice" role="alert" tabindex="-1" hidden></p>
+<div id="tool-out" aria-live="polite"></div>
+<p class="notice">{s.disclaimer}</p>
+{hasLaidOffPlan && <p><a href="/zh-tw/plan/laid-off/">{s.planLink}</a></p>}
+<section class="notice">
+  <h2>{s.amendHeading}</h2>
+  <p>{s.amendText}</p>
+</section>
+<section>
+  <h2>{s.notCalcHeading}</h2>
+  <ul>
+    {s.notCalc.map((x) => <li>{x}</li>)}
+  </ul>
+</section>
+<section>
+  <h2>{s.officialHeading}</h2>
+  <ul>
+    <li><a href={LAW} target="_blank" rel="noopener noreferrer" hreflang={zhLink}>{s.linkLaw}</a>{s.newTab}</li>
+    <li><a href={LAW_OLD} target="_blank" rel="noopener noreferrer" hreflang={zhLink}>{s.linkLawOld}</a>{s.newTab}</li>
+    <li><a href={BLI_STANDARD} target="_blank" rel="noopener noreferrer" hreflang={zhLink}>{s.linkBliStandard}</a>{s.newTab}</li>
+    <li><a href={BLI_CALC} target="_blank" rel="noopener noreferrer" hreflang={zhLink}>{s.linkBliCalc}</a>{s.newTab}</li>
+  </ul>
+</section>
+<script type="application/json" data-i18n set:html={jsonForScript(i18n)} />
+<script>
+  import { RULES, unemploymentBenefit } from '../../lib/unemployment';
+  import { fmt, plural } from '../../lib/i18n';
+  import { el, fmtMoney, pageLocale, showResult, textField } from '../../lib/tool-dom';
+
+  const LAW = 'https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0050021';
+  const form = document.getElementById('tool-form') as HTMLFormElement | null;
+  const out = document.getElementById('tool-out');
+  const err = document.getElementById('tool-error');
+  const raw = document.querySelector('script[data-i18n]')?.textContent;
+  if (form && out && err && raw) {
+    const m = JSON.parse(raw) as Record<string, string>;
+    const locale = pageLocale();
+    const money = (n: number) => fmtMoney(n, locale, 2);
+    const person = (n: number) => plural(n, m.personOne!, m.personMany!);
+    const ruleText = new Map<string, [string, string]>([
+      [RULES.rate.article, [m.ruleRateLabel!, m.ruleRatePara!]],
+      [RULES.dependants.article, [m.ruleDepLabel!, m.ruleDepPara!]],
+      [RULES.dependantsDef.article, [m.ruleDefLabel!, m.ruleDefPara!]],
+    ]);
+    const submit = form.querySelector('button[type="submit"]') as HTMLButtonElement | null;
+    const clearInvalid = () => form.querySelectorAll('[aria-invalid]').forEach((n) => n.removeAttribute('aria-invalid'));
+    const fail = (msg: string, field: string) => {
+      out.replaceChildren();
+      clearInvalid();
+      form.querySelector(`[name="${field === 'dependants' ? 'dependants' : 'salary'}"]`)?.setAttribute('aria-invalid', 'true');
+      err.textContent = msg; err.hidden = false; err.focus();
+    };
+    form.addEventListener('input', () => { out.replaceChildren(); err.hidden = true; clearInvalid(); });
+    form.addEventListener('submit', (ev) => {
+      ev.preventDefault();
+      err.hidden = true;
+      clearInvalid();
+      const salaryRaw = textField(form, 'salary').trim();
+      const salary = salaryRaw === '' ? Number.NaN : Number(salaryRaw);
+      const depRaw = textField(form, 'dependants').trim();
+      const dependants = depRaw === '' ? 0 : Number(depRaw);
+      const r = unemploymentBenefit({
+        avgInsuredSalary: salary,
+        age45AtExit: textField(form, 'age45') === '1',
+        disabled: textField(form, 'disabled') === '1',
+        dependants,
+      });
+      if (!r.ok) return fail(r.field === 'dependants' ? m.errDependants! : m.errSalary!, r.field);
+      const counted = Math.round(r.dependantsRate * 10);
+      const list = el('ul');
+      list.append(
+        el('li', fmt(m.resultBase!, { pct: Math.round((r.monthlyBase / salary) * 100), amount: money(r.monthlyBase) })),
+        el('li', counted > 0
+          ? fmt(m.resultSupplement!, { pct: Math.round(r.dependantsRate * 100), counted, personUnit: person(counted), amount: money(r.monthlySupplement) })
+          : m.resultSupplementNone!),
+        el('li', fmt(m.resultMonths!, { months: r.months, monthUnit: plural(r.months, m.month!, m.months!) })),
+        el('li', fmt(m.resultTotal!, { amount: money(r.total) })),
+      );
+      const nodes: HTMLElement[] = [el('h2', fmt(m.resultMonthly!, { amount: money(r.monthly) })), list];
+      if (dependants > counted) nodes.push(el('p', fmt(m.resultCapped!, { n: dependants, counted, personUnit: person(dependants) }), 'notice'));
+      nodes.push(el('p', m.resultRounding!, 'notice'));
+      nodes.push(el('h3', m.rulesHeading!));
+      const rules = el('ul');
+      for (const rule of r.rules) {
+        const [label, para] = ruleText.get(rule.article) ?? [rule.article, ''];
+        const li = el('li');
+        const a = el('a', label) as HTMLAnchorElement;
+        a.href = LAW;
+        a.target = '_blank';
+        a.rel = 'noopener noreferrer';
+        if (locale === 'en') a.hreflang = 'zh-Hant-TW';
+        const head = el('p');
+        head.append(a, document.createTextNode(m.lawLinkNote!));
+        li.append(head);
+        if (para) li.append(el('p', para));
+        const q = el('blockquote', rule.quote);
+        q.lang = 'zh-Hant-TW';
+        li.append(q);
+        rules.append(li);
+      }
+      nodes.push(rules);
+      showResult(out, nodes);
+    });
+    if (submit) submit.disabled = false;
+  }
+</script>

@@ -7,7 +7,7 @@ export function el(tag: string, text?: string, cls?: string): HTMLElement {
   return n;
 }
 
-export const fmtMoney = (n: number, locale: Locale = 'zh'): string => formatMoney(n, locale);
+export const fmtMoney = (n: number, locale: Locale = 'zh', maxFractionDigits?: number): string => formatMoney(n, locale, maxFractionDigits);
 
 export function pageLocale(): Locale {
   return document.documentElement.lang.startsWith('zh') ? 'zh' : 'en';

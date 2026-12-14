@@ -41,7 +41,7 @@ const s = t(loc);
     <title>{title}</title>
     <meta name="description" content={description} />
     <link rel="icon" href="/favicon.svg" />
-    <link rel="canonical" href={canonical} />
+    {!noindex && <link rel="canonical" href={canonical} />}
     {alternates && <link rel="alternate" hreflang="zh-Hant-TW" href={abs(zhAlt)} />}
     {alternates && <link rel="alternate" hreflang="en" href={abs(enAlt)} />}
     {noindex && <meta name="robots" content="noindex" />}

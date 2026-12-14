@@ -1,0 +1,60 @@
+---
+import { jsonForScript, t, type Locale } from '../../lib/i18n';
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const s = t(locale).textStats;
+const i18n = {
+  resultHeading: s.resultHeading, characters: s.characters, charactersNoSpace: s.charactersNoSpace,
+  cjk: s.cjk, words: s.words, lines: s.lines, paragraphs: s.paragraphs,
+};
+---
+<h1>{s.heading}</h1>
+<p>{s.intro} <strong>{s.privacy}</strong></p>
+<noscript><p class="notice">{s.noscript}</p></noscript>
+<form id="tool-form" autocomplete="off" novalidate>
+  <p><label>{s.textLabel}<br /><textarea name="text" rows="10" aria-describedby="tool-error" spellcheck="false"></textarea></label></p>
+  <p><button type="submit" disabled>{s.submit}</button> <button type="button" id="tool-clear" disabled>{s.clear}</button></p>
+</form>
+<p id="tool-error" class="notice" role="alert" hidden></p>
+<div id="tool-out"></div>
+<p id="tool-status" class="sr-only" aria-live="polite"></p>
+<div class="notice"><p>{s.note1}</p><p>{s.note2}</p></div>
+<script type="application/json" data-i18n set:html={jsonForScript(i18n)} />
+<style is:global>
+  #tool-form textarea { width: 100%; max-width: 40rem; box-sizing: border-box; font: inherit; }
+</style>
+<script>
+  import { textStats } from '../../lib/textstats';
+  import { el, pageLocale, showResult } from '../../lib/tool-dom';
+
+  const form = document.getElementById('tool-form') as HTMLFormElement | null;
+  const out = document.getElementById('tool-out');
+  const status = document.getElementById('tool-status');
+  const raw = document.querySelector('script[data-i18n]')?.textContent;
+  if (form && out && status && raw) {
+    const m = JSON.parse(raw) as Record<string, string>;
+    const nf = new Intl.NumberFormat(pageLocale() === 'en' ? 'en-US' : 'zh-TW');
+    const submit = form.querySelector('button[type="submit"]') as HTMLButtonElement | null;
+    const clear = form.querySelector('#tool-clear') as HTMLButtonElement | null;
+    const area = form.querySelector('textarea[name="text"]') as HTMLTextAreaElement;
+    // Visual results update live; the screen-reader status is announced only on submit and clear.
+    const render = (announce = false) => {
+      const r = textStats(area.value);
+      const rows: [string, number][] = [
+        [m.characters!, r.characters], [m.charactersNoSpace!, r.charactersNoSpace], [m.cjk!, r.cjk],
+        [m.words!, r.words], [m.lines!, r.lines], [m.paragraphs!, r.paragraphs],
+      ];
+      const dl = el('dl');
+      for (const [label, value] of rows) { dl.append(el('dt', label), el('dd', nf.format(value))); }
+      showResult(out, [el('h2', m.resultHeading!), dl]);
+      status.textContent = announce ? rows.map(([l, v]) => `${l} ${nf.format(v)}`).join(', ') : '';
+    };
+    let timer: number | undefined;
+    area.addEventListener('input', () => { window.clearTimeout(timer); timer = window.setTimeout(() => render(), 150); });
+    form.addEventListener('submit', (ev) => { ev.preventDefault(); window.clearTimeout(timer); render(true); });
+    clear?.addEventListener('click', () => { window.clearTimeout(timer); area.value = ''; render(true); area.focus(); });
+    render();
+    if (submit) submit.disabled = false;
+    if (clear) clear.disabled = false;
+  }
+</script>

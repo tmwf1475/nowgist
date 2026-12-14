@@ -52,6 +52,11 @@ describe('jsonForScript', () => {
 describe('formatMoney', () => {
   it('zh', () => expect(formatMoney(45000, 'zh')).toBe('45,000 元'));
   it('en', () => expect(formatMoney(45000, 'en')).toBe('NT$ 45,000'));
+  it('caps decimals and trims trailing zeros when asked', () => {
+    expect(formatMoney(18000.3, 'zh', 2)).toBe('18,000.3 元');
+    expect(formatMoney(18000, 'en', 2)).toBe('NT$ 18,000');
+    expect(formatMoney(23333.125, 'en', 2)).toBe('NT$ 23,333.13');
+  });
 });
 
 describe('altPath', () => {

@@ -55,7 +55,7 @@ const stats = homeStats({ ...input, countiesWithData: COUNTIES.filter((c) => byC
       );
       case 'closing': return <DeadlineCards items={closing} today={now} windowDays={CLOSING_WINDOW_DAYS} />;
       case 'planners': return <PlannerCards plans={plans} />;
-      case 'toolbox': return <ToolCards tools={TOOL_LINKS} />;
+      case 'toolbox': return <ToolCards />;
       case 'scenarios': return <ScenarioCards scenarios={SCENARIOS} />;
       case 'counties': return <CountyCards />;
       // Future travel guides: add `case 'travel': return <TravelCards ... />;` once

@@ -1,0 +1,77 @@
+---
+import { jsonForScript, t, type Locale } from '../../lib/i18n';
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const s = t(locale).rocYear;
+const i18n = {
+  errNothing: s.errNothing, errYear: s.errYear, errDate: s.errDate, unsupported: s.unsupported,
+  resultRocToCe: s.resultRocToCe, resultCeToRoc: s.resultCeToRoc, resultDate: s.resultDate,
+};
+---
+<h1>{s.heading}</h1>
+<p>{s.intro}<strong>{s.privacy}</strong></p>
+<noscript><p class="notice">{s.noscript}</p></noscript>
+<form id="tool-form" autocomplete="off" novalidate>
+  <p><label>{s.direction}
+    <select name="direction">
+      <option value="roc">{s.dirRocToCe}</option>
+      <option value="ce">{s.dirCeToRoc}</option>
+    </select></label></p>
+  <p><label>{s.year} <input name="year" type="number" step="1" inputmode="numeric" aria-describedby="tool-error" /></label></p>
+  <p><label>{s.date} <input name="date" type="date" aria-describedby="tool-error" /></label></p>
+  <p><button type="submit" disabled>{s.submit}</button></p>
+</form>
+<p id="tool-error" class="notice" role="alert" hidden></p>
+<div id="tool-out" aria-live="polite"></div>
+<div class="notice"><p>{s.note}</p></div>
+<script type="application/json" data-i18n set:html={jsonForScript(i18n)} />
+<script>
+  import { ceToRoc, formatRoc, rocToCe } from '../../lib/roc';
+  import { fmt } from '../../lib/i18n';
+  import { el, pageLocale, showResult, textField } from '../../lib/tool-dom';
+
+  const form = document.getElementById('tool-form') as HTMLFormElement | null;
+  const out = document.getElementById('tool-out');
+  const err = document.getElementById('tool-error');
+  const raw = document.querySelector('script[data-i18n]')?.textContent;
+  if (form && out && err && raw) {
+    const m = JSON.parse(raw) as Record<string, string>;
+    const locale = pageLocale();
+    const submit = form.querySelector('button[type="submit"]') as HTMLButtonElement | null;
+    const yearIn = form.querySelector('input[name="year"]') as HTMLInputElement;
+    const dateIn = form.querySelector('input[name="date"]') as HTMLInputElement;
+    const clearErr = () => { err.hidden = true; yearIn.removeAttribute('aria-invalid'); dateIn.removeAttribute('aria-invalid'); };
+    const fail = (msg: string, bad: HTMLInputElement | null) => {
+      err.textContent = msg; err.hidden = false; out.replaceChildren();
+      if (bad) bad.setAttribute('aria-invalid', 'true');
+    };
+    form.addEventListener('input', () => { out.replaceChildren(); clearErr(); });
+    form.addEventListener('submit', (ev) => {
+      ev.preventDefault();
+      clearErr();
+      const yearText = textField(form, 'year').trim();
+      const date = textField(form, 'date');
+      if (yearText === '' && date === '') return fail(m.errNothing!, yearIn);
+      const nodes: HTMLElement[] = [];
+      if (yearText !== '') {
+        const y = Number(yearText);
+        if (!Number.isInteger(y) || Math.abs(y) >= 1e6) return fail(m.errYear!, yearIn);
+        if (textField(form, 'direction') === 'ce') {
+          const roc = ceToRoc(y);
+          if (roc === null) return fail(m.unsupported!, yearIn);
+          nodes.push(el('h2', fmt(m.resultCeToRoc!, { ce: y, roc })));
+        } else {
+          if (y < 1) return fail(m.unsupported!, yearIn);
+          nodes.push(el('h2', fmt(m.resultRocToCe!, { roc: y, ce: rocToCe(y) })));
+        }
+      }
+      if (date !== '') {
+        const f = formatRoc(date);
+        if (!f.ok) return fail(f.reason === 'before-roc' ? m.unsupported! : m.errDate!, dateIn);
+        nodes.push(el(nodes.length ? 'p' : 'h2', fmt(m.resultDate!, { date: locale === 'en' ? f.en : f.zh })));
+      }
+      showResult(out, nodes);
+    });
+    if (submit) submit.disabled = false;
+  }
+</script>

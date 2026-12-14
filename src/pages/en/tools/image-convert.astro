@@ -1,0 +1,9 @@
+---
+import Base from '../../../layouts/Base.astro';
+import ImageTool from '../../../components/tools/ImageTool.astro';
+import { t } from '../../../lib/i18n';
+const s = t('en').imageTool;
+---
+<Base title={`${s.title} | NowGist`} description={s.description} lang="en">
+  <ImageTool locale="en" />
+</Base>

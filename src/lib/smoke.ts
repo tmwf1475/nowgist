@@ -154,3 +154,81 @@ export function englishPageProblems(distDir: string): string[] {
   }
   return problems;
 }
+
+export function sitemapLocs(xml: string): string[] {
+  return [...xml.matchAll(/<loc>([^<]*)<\/loc>/g)].map((m) => m[1].replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&'));
+}
+
+/** dist must hold 404.html (noindex), robots.txt (Sitemap line) and a sitemap.xml that lists the home page and every subsidy and only built, indexable pages. */
+export function sitemapProblems(distDir: string, subsidyIds: string[], site: string): string[] {
+  const problems: string[] = [];
+  const base = new URL(site);
+  const has = (f: string) => existsSync(join(distDir, f));
+  if (!has('404.html')) problems.push('404.html missing');
+  else problems.push(...missingNoindex(distDir, ['404.html']));
+  if (!has('robots.txt')) problems.push('robots.txt missing');
+  else if (!/^Sitemap: \S+\/sitemap\.xml$/m.test(readFileSync(join(distDir, 'robots.txt'), 'utf8'))) {
+    problems.push('robots.txt must contain a "Sitemap: <host>/sitemap.xml" line');
+  }
+  if (!has('sitemap.xml')) return [...problems, 'sitemap.xml missing'];
+  const locs = sitemapLocs(readFileSync(join(distDir, 'sitemap.xml'), 'utf8'));
+  const set = new Set(locs);
+  if (!set.has(new URL('/', base).href)) problems.push(`sitemap.xml must contain the home URL ${new URL('/', base).href}`);
+  for (const id of subsidyIds) {
+    const u = new URL(`/zh-tw/subsidies/${id}/`, base).href;
+    if (!set.has(u)) problems.push(`sitemap.xml must list ${u}`);
+  }
+  for (const loc of locs) {
+    const u = new URL(loc);
+    if (u.origin !== base.origin) { problems.push(`sitemap.xml: ${loc} is not on ${base.origin}`); continue; }
+    const file = join(distDir, u.pathname, 'index.html');
+    if (!existsSync(file)) problems.push(`sitemap.xml: ${loc} is not a built page`);
+    else if (/<meta[^>]+name="robots"[^>]+content="[^"]*noindex/.test(readFileSync(file, 'utf8'))) problems.push(`sitemap.xml: ${loc} is noindex`);
+  }
+  return problems;
+}
+
+/** Every tool page (paths relative to dist) has only disabled submit buttons in its static HTML, ignoring the header search form. */
+export function toolFormsAreInert(distDir: string, files: string[]): string[] {
+  const problems: string[] = [];
+  for (const rel of files) {
+    const file = join(distDir, rel);
+    if (!existsSync(file)) { problems.push(`tool page missing: ${rel}`); continue; }
+    const html = readFileSync(file, 'utf8').replace(/<form\b[^>]*\bdata-search\b[^>]*>[\s\S]*?<\/form>/g, '');
+    const buttons = [...html.matchAll(/<button\b[^>]*>/g)].map((m) => m[0]).filter((b) => /\btype=["']?submit/.test(b));
+    if (buttons.length === 0 || buttons.some((b) => !/\sdisabled(?=[\s=>/])/.test(b))) {
+      problems.push(`tool page ${rel}: submit button must be disabled in static HTML`);
+    }
+  }
+  return problems;
+}
+
+/** The tools index lists a link to every given tool page and renders no empty group heading. */
+export function toolsIndexProblems(distDir: string, indexRel: string, toolHrefs: string[]): string[] {
+  const file = join(distDir, indexRel);
+  if (!existsSync(file)) return [`${indexRel}: missing`];
+  const $ = cheerio.load(readFileSync(file, 'utf8'));
+  const problems: string[] = [];
+  const hrefs = new Set($('main a[href]').map((_i, a) => $(a).attr('href')).get());
+  for (const h of toolHrefs) if (!hrefs.has(h)) problems.push(`${indexRel}: no link to ${h}`);
+  $('main h2').each((_i, h) => {
+    const section = $(h).closest('section');
+    if (section.find('li a[href]').length === 0) problems.push(`${indexRel}: empty group heading "${$(h).text().trim()}"`);
+  });
+  return problems;
+}
+
+/** The home page tool band has between 1 and `max` tool cards and a link to the tools index. */
+export function homeToolCardProblems(distDir: string, homeRel: string, indexHref: string, max: number, requiredHrefs: string[] = []): string[] {
+  const file = join(distDir, homeRel);
+  if (!existsSync(file)) return [`${homeRel}: missing`];
+  const $ = cheerio.load(readFileSync(file, 'utf8'));
+  const problems: string[] = [];
+  const band = $('section#toolbox');
+  const cards = band.find('li.card').length;
+  if (band.length !== 1) return [`${homeRel}: expected one section#toolbox, found ${band.length}`];
+  if (cards < 1 || cards > max) problems.push(`${homeRel}: ${cards} tool cards (expected 1 to ${max})`);
+  for (const h of requiredHrefs) if (band.find(`a[href="${h}"]`).length === 0) problems.push(`${homeRel}: tool band must link to ${h}`);
+  if (band.find(`.section-more a[href="${indexHref}"]`).length === 0) problems.push(`${homeRel}: missing "all tools" link to ${indexHref}`);
+  return problems;
+}

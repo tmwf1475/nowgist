@@ -1,0 +1,9 @@
+---
+import Base from '../../../layouts/Base.astro';
+import LoanTool from '../../../components/tools/LoanTool.astro';
+import { t } from '../../../lib/i18n';
+const s = t('en').loan;
+---
+<Base title={`${s.title} | NowGist`} description={s.description} lang="en">
+  <LoanTool locale="en" />
+</Base>

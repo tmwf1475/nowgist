@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { COUNTIES } from '../src/lib/schema';
 import { COUNTY_SLUGS, MAIN_CITIES, NAV, TOOL_LINKS, buildNav, countyFromSlug } from '../src/lib/nav';
+import { toolsFor } from '../src/lib/tools';
 
 describe('county slugs', () => {
   it('covers every county with a unique ASCII slug', () => {
@@ -68,7 +69,7 @@ describe('buildNav en', () => {
     const nav = buildNav([], 'en');
     expect(nav.map((n) => n.label)).toEqual(['Tools & calculators', 'About']);
     const links = nav[0]!.groups.flatMap((g) => g.links);
-    expect(links).toHaveLength(3);
+    expect(links).toHaveLength(toolsFor('en').length);
     for (const l of links) expect(l.href).toMatch(/^\/en\/tools\//);
   });
   it('About links to /about/, /privacy/ and the external issue tracker', () => {
