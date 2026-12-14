@@ -6,17 +6,11 @@
 
 ## Data not collected yet (no readable official source found)
 - County and city programmes outside the items already listed (most city law systems need a browser).
-- 公保 old-age and death benefits, 軍人保險 retirement benefit, heavy diesel vehicle replacement.
 - 青創貸款 (sme.gov.tw blocks automated fetches).
-- The old-vehicle subsidy date "2027-01-10" mentioned earlier is unverified and not written.
+- The heavy diesel vehicle replacement rule was abolished on 2025-11-13, so it is deliberately not listed.
 
 ## Known limits of the checker
 - "很可能符合" only reflects the machine-checkable fields; manual checks are listed for the reader. Use `eligibility.confirmRequired` when those fields are only necessary conditions.
-- `self-purchase-housing-loan-interest-subsidy` and `housing-repair-loan-interest-subsidy` answer "no" under 18, although the rule has a narrow exception for some care leavers.
-
-## Small technical debt
-- The annual-leave and severance pages load an 86 KB validation chunk.
-- No test asserts a canonical link on every page type.
 
 ## Not scheduled
 - A recurring drafting agent for subsidy data.

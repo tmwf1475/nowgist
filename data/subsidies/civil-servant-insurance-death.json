@@ -1,0 +1,31 @@
+{
+  "id": "civil-servant-insurance-death",
+  "name": "公教人員保險死亡給付（公保）",
+  "agency": "銓敘部（承保機關辦理）",
+  "category": "other",
+  "sourceUrl": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=S0070001",
+  "summary": "公教人員保險被保險人死亡時，依因公或病故意外及繳費年資給與一次死亡給付；符合遺屬年金條件者可改選遺屬年金給付。",
+  "amount": "因公死亡：繳費未滿 20 年給與 36 個月，滿 20 年以上 48 個月；病故或意外死亡：依繳費年資給與 30、36、42 或 48 個月",
+  "deadline": null,
+  "howToApply": "由遺屬向被保險人服務機關（構）學校洽辦請領。",
+  "eligibility": {
+    "manualChecks": [
+      "被保險人須為公教人員保險在保者（失蹤退保另有規定）",
+      "符合遺屬年金給付條件者，可在一次給付與遺屬年金之間選擇",
+      "曾領取養老給付者應扣除已領部分",
+      "請求權 10 年內不行使即消滅"
+    ]
+  },
+  "lastVerified": "2026-12-14",
+  "status": "active",
+  "evidence": [
+    {
+      "field": "amount",
+      "quote": "繳付保險費未滿二十年者，給與三十六個月；繳付保險費滿二十年以上者，給與四十八個月"
+    },
+    {
+      "field": "amount",
+      "quote": "繳付保險費未滿二十年者，給與三十個月"
+    }
+  ]
+}

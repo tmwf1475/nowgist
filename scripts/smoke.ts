@@ -1,4 +1,5 @@
-import { existsSync, readFileSync } from 'node:fs';
+import { join } from 'node:path';
+import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { CATEGORY_LABELS } from '../src/lib/labels';
 import { loadSubsidies } from '../src/lib/load';
 import { COUNTY_SLUGS } from '../src/lib/nav';
@@ -39,6 +40,15 @@ const { empty, filled } = splitByEmpty([
   ...Object.keys(CATEGORY_LABELS).map((k) => ({ file: `zh-tw/category/${k}/index.html`, count: byCategory(all, k).length })),
   ...COUNTIES.map((c) => ({ file: `zh-tw/county/${COUNTY_SLUGS[c]}/index.html`, count: byCounty(all, c).length })),
 ]);
+// Every indexable page carries exactly one canonical link.
+const canonicalBad = readdirSync(distDir, { recursive: true, encoding: 'utf8' })
+  .filter((f) => f.endsWith('.html'))
+  .flatMap((f) => {
+    const html = readFileSync(join(distDir, f), 'utf8');
+    if (/<meta name="robots" content="[^"]*noindex/.test(html) || f === '404.html') return [];
+    const n = html.match(/<link rel="canonical"/g)?.length ?? 0;
+    return n === 1 ? [] : [`${f}: expected 1 canonical link, found ${n}`];
+  });
 const noindexBad = [
   ...missingNoindex(distDir, ['zh-tw/search/index.html', ...empty]),
   ...unexpectedNoindex(distDir, filled),
@@ -51,6 +61,7 @@ for (const p of inert) console.error(`✗ ${p}`);
 const planInert = planFormsAreInert(distDir, plans.map((p) => p.id));
 for (const p of planInert) console.error(`✗ ${p}`);
 for (const p of noindexBad) console.error(`✗ ${p}`);
+for (const p of canonicalBad) console.error(`✗ ${p}`);
 const siteProblems = sitemapProblems(distDir, ids, process.env.SITE_URL ?? astroSite);
 for (const p of siteProblems) console.error(`✗ ${p}`);
 const siteXml = existsSync(`${distDir}/sitemap.xml`) ? sitemapLocs(readFileSync(`${distDir}/sitemap.xml`, 'utf8')) : [];
@@ -74,5 +85,5 @@ for (const p of enBad) console.error(`✗ ${p}`);
 const subsidyBad = subsidyPageProblems(distDir, ids);
 for (const p of subsidyBad) console.error(`✗ ${p}`);
 
-if (missing.length > 0 || missingExtra.length > 0 || broken.length > 0 || inert.length > 0 || planInert.length > 0 || noindexBad.length > 0 || siteProblems.length > 0 || toolPageBad.length > 0 || enBad.length > 0 || subsidyBad.length > 0) process.exit(1);
+if (missing.length > 0 || missingExtra.length > 0 || broken.length > 0 || inert.length > 0 || planInert.length > 0 || noindexBad.length > 0 || canonicalBad.length > 0 || siteProblems.length > 0 || toolPageBad.length > 0 || enBad.length > 0 || subsidyBad.length > 0) process.exit(1);
 console.log(`✓ ${distDir}: ${ids.length} subsidy pages, all required pages present, no broken internal links`);

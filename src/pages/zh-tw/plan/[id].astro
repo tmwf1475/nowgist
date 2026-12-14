@@ -106,7 +106,7 @@ const payload = JSON.stringify({ plan, subsidies }).replace(/</g, '\\u003c');
   import { buildIcs } from '../../../lib/ics';
   import { INCOME_LABELS, INSURANCE_LABELS, ROLE_LABELS } from '../../../lib/labels';
   import type { Plan } from '../../../lib/plan-schema';
-  import { isoDate } from '../../../lib/schema';
+  import { isRealDate } from '../../../lib/date';
   import { buildTimeline, type Answers, type StepStatus, type TimelineItem } from '../../../lib/planner';
 
   interface SubsidyLite { name: string; agency: string; amount: string }
@@ -219,7 +219,7 @@ const payload = JSON.stringify({ plan, subsidies }).replace(/</g, '\\u003c');
       errorBox.hidden = true;
       const todayStr = new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Taipei' }).format(new Date());
       const date = field('date');
-      if (!date || !isoDate.safeParse(date).success) {
+      if (!date || !isRealDate(date)) {
         errorBox.textContent = date ? '請填入有效的日期。' : `請先填${sep ? '離職日' : field('mode') === 'birth' ? '出生日' : '預產期'}。`;
         errorBox.hidden = false;
         out.replaceChildren();

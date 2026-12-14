@@ -40,7 +40,7 @@ const gap = locale === 'en' ? ' ' : '';
 <script type="application/json" data-i18n set:html={jsonForScript(i18n)} />
 <script>
   import { severance } from '../../lib/labor';
-  import { isoDate } from '../../lib/schema';
+  import { isRealDate } from '../../lib/date';
   import { fmt, plural } from '../../lib/i18n/format';
   import { clearInvalid, el, fmtMoney, numberField, pageLocale, showError, showResult, textField, wireResults } from '../../lib/tool-dom';
 
@@ -62,8 +62,8 @@ const gap = locale === 'en' ? ' ' : '';
       const start = textField(form, 'start');
       const end = textField(form, 'end');
       const wage = numberField(form, 'wage');
-      const startOk = isoDate.safeParse(start).success;
-      const endOk = isoDate.safeParse(end).success;
+      const startOk = isRealDate(start);
+      const endOk = isRealDate(end);
       if (!startOk || !endOk) return fail(m.errInvalidDates!, [startOk ? null : q('start'), endOk ? null : q('end')]);
       if (end <= start) return fail(m.errEndBeforeStart!, [q('end')]);
       if (wage === null || wage <= 0) return fail(m.errWage!, [q('wage')]);

@@ -1,4 +1,5 @@
 import { z } from 'zod';
+import { isRealDate } from './date';
 
 export const COUNTIES = [
   '臺北市', '新北市', '桃園市', '臺中市', '臺南市', '高雄市', '基隆市', '新竹市', '嘉義市',
@@ -22,10 +23,7 @@ export type EvidenceField = (typeof EVIDENCE_FIELDS)[number];
 export const isoDate = z
   .string()
   .regex(/^\d{4}-\d{2}-\d{2}$/, 'must be YYYY-MM-DD')
-  .refine((s) => {
-    const d = new Date(`${s}T00:00:00Z`);
-    return !Number.isNaN(+d) && d.toISOString().slice(0, 10) === s;
-  }, 'must be a real calendar date');
+  .refine(isRealDate, 'must be a real calendar date');
 
 export const eligibilitySchema = z.object({
   minAge: z.number().int().min(0).max(120).optional(),

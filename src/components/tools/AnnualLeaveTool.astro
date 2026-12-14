@@ -35,7 +35,7 @@ const i18n = {
 <script type="application/json" data-i18n set:html={jsonForScript(i18n)} />
 <script>
   import { annualLeave, unusedLeavePay } from '../../lib/labor';
-  import { isoDate } from '../../lib/schema';
+  import { isRealDate } from '../../lib/date';
   import { fmt, plural } from '../../lib/i18n/format';
   import { clearInvalid, el, fmtMoney, numberField, pageLocale, showError, showResult, textField, todayTaipei, wireResults } from '../../lib/tool-dom';
 
@@ -56,8 +56,8 @@ const i18n = {
       clearInvalid(form);
       const start = textField(form, 'start');
       const asOf = textField(form, 'asOf') || todayTaipei();
-      const startOk = isoDate.safeParse(start).success;
-      const asOfOk = isoDate.safeParse(asOf).success;
+      const startOk = isRealDate(start);
+      const asOfOk = isRealDate(asOf);
       if (!startOk || !asOfOk) return fail(m.errInvalidDates!, [startOk ? null : q('start'), asOfOk ? null : q('asOf')]);
       if (asOf < start) return fail(m.errAsOfBeforeStart!, [q('asOf')]);
       const unused = numberField(form, 'unused');
