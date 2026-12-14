@@ -1,0 +1,73 @@
+{
+  "slug": "thailand-alcohol",
+  "title": "泰國喝酒規定：販售時段 11:00 到 24:00、滿 20 歲",
+  "description": "泰國 2026 年 5 月起酒類販售時段為 11:00 至 24:00；法定年齡 20 歲，寺廟、公園、車站等公共場所多有限制。",
+  "region": "泰國",
+  "checked": "2026-12-14",
+  "summary": [
+    "酒類販售時段 11:00 到 24:00。",
+    "法定飲酒年齡 20 歲。",
+    "寺廟、政府機關、加油站、公園、大眾運輸場所限制飲酒與販售。",
+    "選舉、重要佛教節日等可能另有禁售。"
+  ],
+  "sections": [
+    {
+      "heading": "時段與例外",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "泰國觀光局公告：自 2026 年 5 月 29 日起，一般販售時段為 11:00 到 24:00（原本下午的禁售時段取消）。國際機場航廈、飯店、合法娛樂場所等另有規定。",
+          "sources": [
+            "tat"
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "時段外要不要賣得到，依場所許可而定；不要以為便利商店隨時能買。",
+          "sources": [
+            "tat"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "哪些地方不行",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "寺廟、政府機關、加油站、公園、大眾運輸場所等公共地點限制飲酒與販售；火車與車站也禁止（核准活動除外）。",
+          "sources": [
+            "tat"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "選舉期間、重要宗教節日或官方公告期間可能暫停販售。",
+          "sources": [
+            "tat"
+          ]
+        }
+      ]
+    }
+  ],
+  "faq": [],
+  "sources": [
+    {
+      "id": "tat",
+      "name": "泰國觀光局 TAT Newsroom：酒類販售與飲用規定更新",
+      "url": "https://www.tatnews.org/2026/05/alcohol-sales-and-consumption-rules-updated-in-thailand-what-tourists-need-to-know/",
+      "official": true,
+      "quotes": [
+        "temples, government offices, petrol stations, public parks, and public transport areas",
+        "elections, major religious days",
+        "11:00",
+        "24:00",
+        "20 years"
+      ]
+    }
+  ],
+  "related": [
+    "thailand-customs",
+    "thailand-e-cigarette"
+  ]
+}

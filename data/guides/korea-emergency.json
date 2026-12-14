@@ -1,0 +1,75 @@
+{
+  "slug": "korea-emergency",
+  "title": "韓國緊急電話：112 報警、119 消防急救、1330 旅遊熱線",
+  "description": "在韓國遇到緊急狀況：警察 112、消防與急救 119、傳染病 1339，語言不通可打 1330 旅遊熱線。",
+  "region": "韓國",
+  "checked": "2026-12-14",
+  "summary": [
+    "警察 112；消防、急救 119。",
+    "傳染病問題 1339。",
+    "1330 旅遊熱線有中文服務。",
+    "另備外交部急難救助專線。"
+  ],
+  "sections": [
+    {
+      "heading": "電話",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "情況",
+            "電話（境外撥打格式）"
+          ],
+          "rows": [
+            [
+              "警察",
+              "112（+82-112）"
+            ],
+            [
+              "消防、醫療急救",
+              "119（+82-119）"
+            ],
+            [
+              "傳染病",
+              "1339（+82-1339）"
+            ],
+            [
+              "旅遊諮詢與翻譯",
+              "1330（+82-2-1330）"
+            ]
+          ],
+          "sources": [
+            "vk"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "1330 提供中文、英文、日文等多國語言。",
+          "sources": [
+            "vk"
+          ]
+        }
+      ]
+    }
+  ],
+  "faq": [],
+  "sources": [
+    {
+      "id": "vk",
+      "name": "韓國觀光公社 VISITKOREA：緊急狀況",
+      "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=140042",
+      "official": true,
+      "quotes": [
+        "Police Department: +82-112",
+        "Fire Department: +82-119",
+        "Medical Emergencies: +82-119",
+        "Infectious Disease Emergencies: +82-1339",
+        "1330 Korea Travel Hotline Tel: +82-2-1330"
+      ]
+    }
+  ],
+  "related": [
+    "consular-emergency-help",
+    "korea-transport-card"
+  ]
+}

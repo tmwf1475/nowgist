@@ -1,0 +1,65 @@
+{
+  "slug": "venice-access-fee",
+  "title": "威尼斯一日遊入城費：2027 年指定日期才收",
+  "description": "威尼斯入城費 2026 年度已結束，官方公告 2027 年起在指定日期（3 至 8 月的部分日子）08:30 到 16:30 再次收取。",
+  "region": "歐洲",
+  "checked": "2026-12-14",
+  "summary": [
+    "2026 年度的收費期已結束。",
+    "2027 年起在指定日期再收，細節官方會在年底前公布。",
+    "適用時段 08:30 到 16:30。",
+    "出發前到官方網站查日期。"
+  ],
+  "sections": [
+    {
+      "heading": "2027 年公告",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "官方網站：入城費自 2027 年起再次收取，方式將於 12 月 31 日前公布；首批日期包含 3 月 26–29 日、4 月至 8 月的多個週末與假日。",
+          "sources": [
+            "venice"
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "金額與豁免條件以官方公布為準，本文不寫未確認的數字。",
+          "sources": [
+            "venice"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "做法",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "排定威尼斯日期後，到官方網站看當天是否收費、是否可豁免。",
+          "sources": [
+            "venice"
+          ]
+        }
+      ]
+    }
+  ],
+  "faq": [],
+  "sources": [
+    {
+      "id": "venice",
+      "name": "威尼斯市官方：Contributo di Accesso",
+      "url": "https://cda.veneziaunica.it/en/access-fee",
+      "official": true,
+      "quotes": [
+        "Il Contributo sarà nuovamente dovuto a partire dal 2027",
+        "che verranno rese note entro il 31.12",
+        "marzo 2027: 26, 27, 28, 29",
+        "08:30"
+      ]
+    }
+  ],
+  "related": [
+    "europe-ees-etias",
+    "schengen-90-180"
+  ]
+}
