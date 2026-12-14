@@ -1,0 +1,24 @@
+---
+import Base from '../../layouts/Base.astro';
+import SubsidyList from '../SubsidyList.astro';
+import { labels } from '../../lib/labels';
+import { subsidiesFor } from '../../lib/localized';
+import { byCategory } from '../../lib/browse';
+import { sitePrefix } from '../../lib/guides-href';
+import type { Locale } from '../../lib/i18n';
+import type { Category } from '../../lib/schema';
+
+interface Props { locale: Locale; category: Category }
+const { locale, category } = Astro.props;
+const label = labels(locale).category[category];
+const items = byCategory(subsidiesFor(locale), category);
+const L = {
+  zh: { description: `${label}相關的補助與福利。`, back: '← 全部補助', scope: `${label}類補助` },
+  en: { description: `Taiwan subsidies and welfare: ${label}.`, back: '← All subsidies', scope: `subsidies for ${label.toLowerCase()}` },
+}[locale];
+---
+<Base title={`${label} | NowGist`} description={L.description} locale={locale} noindex={items.length === 0}>
+  <p><a href={`${sitePrefix(locale)}/subsidies/`}>{L.back}</a></p>
+  <h1>{label}</h1>
+  <SubsidyList locale={locale} items={items} scope={L.scope} />
+</Base>

@@ -1,0 +1,113 @@
+---
+import Base from '../../layouts/Base.astro';
+import { guidesFor } from '../../lib/localized';
+import { destinationHref, destinationLabel, usedDestinations } from '../../lib/guide-taxonomy';
+import { sitePrefix } from '../../lib/guides-href';
+import type { Locale } from '../../lib/i18n';
+
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const destinations = usedDestinations(guidesFor(locale));
+const base = sitePrefix(locale);
+const L = {
+  zh: {
+    title: '搜尋旅遊攻略與補助 | NowGist', description: '搜尋出國旅遊攻略與台灣政府補助。', heading: '搜尋', popular: '大家常查：',
+    guides: '旅遊攻略', subsidies: '補助與福利', none: '找不到符合的結果。試試較短的關鍵字，例如只打「退稅」或國家名稱。',
+    check: '資格檢查', all: '全部補助列表', browse: '依目的地瀏覽攻略',
+    examples: ['日本 退稅', '韓國 入境', '行動電源', '簽證', '租車', '生育', '租金'],
+  },
+  en: {
+    title: 'Search travel guides and subsidies | NowGist', description: 'Search travel guides and Taiwan government subsidies.', heading: 'Search', popular: 'Popular: ',
+    guides: 'Travel guides', subsidies: 'Subsidies', none: 'No results. Try shorter words, such as "refund" or a country name.',
+    check: 'Eligibility check', all: 'All subsidies', browse: 'Browse guides by destination',
+    examples: ['Japan tax refund', 'Korea entry', 'power bank', 'visa', 'car rental', 'birth', 'rent'],
+  },
+}[locale];
+---
+<Base title={L.title} description={L.description} locale={locale} noindex>
+  <h1>{L.heading}</h1>
+  <noscript><p class="notice">{locale === 'en'
+    ? <>Search needs JavaScript. You can browse <a href={`${base}/guides/`}>all travel guides</a> or <a href={`${base}/subsidies/`}>all subsidies</a> instead.</>
+    : <>搜尋需要啟用 JavaScript。你也可以改看<a href={`${base}/guides/`}>全部旅遊攻略</a>或<a href={`${base}/subsidies/`}>全部補助列表</a>。</>}</p></noscript>
+  <p class="examples">{L.popular}{L.examples.map((q) => <a href={`#q=${encodeURIComponent(q)}`}>{q}</a>)}</p>
+  <p id="search-summary" aria-live="polite"></p>
+  <section id="guide-hits" hidden><h2>{L.guides}</h2><ul></ul></section>
+  <section id="subsidy-hits" hidden><h2>{L.subsidies}</h2><ul></ul></section>
+  <div id="search-empty" hidden>
+    <p>{L.none}</p>
+    <p><a href={`${base}/check/`}>{L.check}</a>{locale === 'en' ? ' · ' : '、'}<a href={`${base}/subsidies/`}>{L.all}</a></p>
+  </div>
+  {destinations.length > 0 && (
+    <>
+      <h2>{L.browse}</h2>
+      <p class="examples">{destinations.map((d) => <a href={destinationHref(d.id, locale)}>{destinationLabel(d, locale)}</a>)}</p>
+    </>
+  )}
+</Base>
+
+<style>
+  .examples { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; }
+  .examples a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 0.8rem; border: 1px solid var(--border); border-radius: 999px; text-decoration: none; }
+</style>
+
+<script>
+  import { search, type SearchEntry } from '../../lib/search';
+
+  const en = document.documentElement.lang === 'en';
+  const base = en ? '/en' : '/zh-tw';
+  const summary = document.getElementById('search-summary')!;
+  const groups = { guide: document.getElementById('guide-hits')!, subsidy: document.getElementById('subsidy-hits')! };
+  const empty = document.getElementById('search-empty')!;
+  const inputs = document.querySelectorAll<HTMLInputElement>('form[data-search] input');
+
+  // Prefer #q= (never sent to the server); fall back to ?q= for old links.
+  function readQuery(): string {
+    const fromHash = new URLSearchParams(location.hash.replace(/^#/, '')).get('q');
+    return (fromHash ?? new URLSearchParams(location.search).get('q') ?? '').trim();
+  }
+
+  function item(h: SearchEntry): HTMLLIElement {
+    const li = document.createElement('li');
+    const a = document.createElement('a');
+    a.href = h.url;
+    a.textContent = h.name;
+    const small = document.createElement('small');
+    small.textContent = h.type === 'guide' ? (h.label ?? '') : `${h.agency}${en ? ' · ' : '｜'}${h.summary}`;
+    li.append(a, document.createElement('br'), small);
+    return li;
+  }
+
+  function clear() {
+    for (const box of Object.values(groups)) { box.hidden = true; box.querySelector('ul')!.replaceChildren(); }
+    empty.hidden = true;
+  }
+
+  async function run() {
+    const q = readQuery();
+    inputs.forEach((i) => { i.value = q; });
+    clear();
+    if (q === '') { summary.textContent = en ? 'Type a keyword above, or pick a popular search.' : '請在上方輸入關鍵字，或點下面的常見搜尋。'; return; }
+    try {
+      const r = await fetch(`${base}/search-index.json`);
+      if (!r.ok) throw new Error(String(r.status));
+      const hits = search((await r.json()) as SearchEntry[], q);
+      if (readQuery() !== q) return; // a newer search started meanwhile
+      clear();
+      summary.textContent = en ? `${hits.length} results for "${q}"` : `「${q}」共 ${hits.length} 筆`;
+      empty.hidden = hits.length > 0;
+      for (const [type, box] of Object.entries(groups)) {
+        const mine = hits.filter((h) => h.type === type);
+        box.hidden = mine.length === 0;
+        box.querySelector('ul')!.replaceChildren(...mine.map(item));
+      }
+    } catch {
+      summary.textContent = '';
+      const a = document.createElement('a');
+      a.href = `${base}/guides/`;
+      a.textContent = en ? 'all travel guides' : '全部旅遊攻略';
+      summary.append(en ? 'Search is unavailable for now. Try ' : '搜尋暫時無法使用，請改看', a, en ? '.' : '。');
+    }
+  }
+  window.addEventListener('hashchange', () => { void run(); });
+  void run();
+</script>

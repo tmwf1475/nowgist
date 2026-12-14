@@ -37,8 +37,6 @@ export const en: Strings = {
     seeAll: 'See all tools',
     intro: 'All calculations run in your browser; what you enter is not uploaded or stored. Results are for reference only; the announcements of the competent authority prevail.',
     planGroup: 'Situation planners',
-    zhOnlyNote: 'Planners and subsidy search are available in Traditional Chinese only.',
-    zhOnlyLink: 'Go to the Traditional Chinese site',
     items: {
       'annual-leave': { name: 'Annual leave and unused-leave pay', desc: 'Annual leave days from your start date' },
       severance: { name: 'Severance pay', desc: 'Estimate under the new and old pension systems' },
@@ -607,8 +605,6 @@ export const en: Strings = {
     heading: 'NowGist',
     lead: 'Short, sourced summaries of what matters right now.',
     lead2: 'We start with one section and add more as each one earns your trust.',
-    zhBandHeading: 'Traditional Chinese content',
-    zhBandText: 'Subsidies, planners and the eligibility checker are available in Traditional Chinese only.',
     howHeading: 'How we work',
     how1: 'Drafts are prepared with AI assistance from official public sources.',
     how2: 'Each draft is checked against the original text by a person before it is published.',

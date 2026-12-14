@@ -15,10 +15,18 @@ export function t(locale: Locale): Strings {
 const SHARED = new Set(['/', '/about/', '/privacy/']);
 const TOOL_SLUGS = TOOLS.filter((x) => x.locales.includes('zh') && x.locales.includes('en')).map((x) => x.id);
 
+// Data pages share their ids across languages, so the path after the prefix is the same.
+// A page whose translation is missing passes noAlternate to Base instead.
+const CONTENT_PATHS = [
+  /^$/, /^tools\/$/, /^tools\/birth-compare\/$/, /^check\/$/, /^search\/$/,
+  /^guides\/$/, /^guides\/[^/]+\/$/, /^guides\/(destination|topic)\/[^/]+\/$/,
+  /^subsidies\/$/, /^(subsidies|category|county|plan)\/[^/]+\/$/,
+];
+
 function mapPrefix(pathname: string, from: string, to: string): string | null {
   if (!pathname.startsWith(from)) return null;
   const rest = pathname.slice(from.length);
-  if (rest === '' || rest === 'tools/') return `${to}${rest}`;
+  if (CONTENT_PATHS.some((p) => p.test(rest))) return `${to}${rest}`;
   const m = /^tools\/([^/]+)\/$/.exec(rest);
   return m && TOOL_SLUGS.includes(m[1]!) ? `${to}${rest}` : null;
 }

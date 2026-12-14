@@ -1,17 +1,20 @@
 ---
-import '../components/home/home.css';
-import { guideHref } from '../lib/guides';
-import { TOPICS, destinationOf, topicOf } from '../lib/guide-taxonomy';
+import './home/home.css';
+import { guideHref } from '../lib/guides-href';
+import { destinationLabel, destinationOf, topicLabel, topicOf } from '../lib/guide-taxonomy';
 import type { Guide } from '../lib/guide-schema';
-interface Props { guides: readonly Guide[] }
-const { guides } = Astro.props;
+import type { Locale } from '../lib/i18n';
+interface Props { guides: readonly Guide[]; locale?: Locale }
+const { guides, locale = 'zh' } = Astro.props;
+const place = (g: Guide) => destinationLabel(destinationOf(g.region), locale);
+const subject = (g: Guide) => topicLabel(topicOf(g), locale);
 ---
 <ul class="card-grid">
   {guides.map((g) => (
     <li class="card" data-guide data-destination={destinationOf(g.region).id} data-topic={topicOf(g)}
-      data-text={`${g.title} ${g.description} ${g.region} ${destinationOf(g.region).label} ${TOPICS[topicOf(g)]}`}>
-      <span class="meta">{destinationOf(g.region).label}・{TOPICS[topicOf(g)]}</span>
-      <a class="card-link" href={guideHref(g.slug)}><span class="label">{g.title}</span><span class="go" aria-hidden="true">→</span></a>
+      data-text={`${g.title} ${g.description} ${locale === 'en' ? '' : g.region} ${place(g)} ${subject(g)}`}>
+      <span class="meta">{place(g)}{locale === 'en' ? ' · ' : '・'}{subject(g)}</span>
+      <a class="card-link" href={guideHref(g.slug, locale)}><span class="label">{g.title}</span><span class="go" aria-hidden="true">→</span></a>
       <p>{g.description}</p>
     </li>
   ))}

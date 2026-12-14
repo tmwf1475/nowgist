@@ -1,66 +1,9 @@
 ---
-import Base from '../../../layouts/Base.astro';
-import { CATEGORY_LABELS } from '../../../lib/labels';
-import { loadSubsidies } from '../../../lib/load';
-import { NO_ELIGIBILITY_TEXT, eligibilitySentences, lawChangeNotices, sourceLinkLabel, subsidyDescription, subsidyTitles } from '../../../lib/seo';
+import View from '../../../components/views/SubsidyPage.astro';
+import { subsidyRoutes } from '../../../lib/routes';
 
 export function getStaticPaths() {
-  const all = loadSubsidies();
-  const titles = subsidyTitles(all);
-  return all.map((s) => ({ params: { slug: s.id }, props: { s, title: titles.get(s.id)! } }));
+  return subsidyRoutes('zh');
 }
-
-const { s, title } = Astro.props;
-const who = eligibilitySentences(s);
-const notices = lawChangeNotices(s);
-const reportUrl = `https://github.com/tmwf1475/nowgist/issues/new?title=${encodeURIComponent('資料更正：' + s.name)}`;
-const FIELD_LABELS: Record<string, string> = {
-  amount: '金額', deadline: '截止日', minAge: '最低年齡', maxAge: '最高年齡', counties: '適用縣市',
-  statuses: '身分', requiresChildren: '子女條件', requiresRenting: '租屋條件', incomeBands: '所得級距',
-};
 ---
-<Base title={title} description={subsidyDescription(s)} lang="zh-Hant-TW">
-  <p><a href="/zh-tw/">← 所有補助</a></p>
-  <h1>{s.name} {s.expired && <span class="badge">已截止</span>}</h1>
-  <p>{CATEGORY_LABELS[s.category]}｜主管機關：{s.agency}</p>
-
-  {s.stale && (
-    <p class="notice">資料最後核對於 {s.lastVerified}，距今已超過 90 天，內容可能已過時，請以官方公告為準。</p>
-  )}
-
-  <p>{s.summary}</p>
-  <h2>誰能領</h2>
-  {who.length > 0 ? (
-    <ul>{who.map((line) => <li>{line}</li>)}</ul>
-  ) : (
-    <p>{NO_ELIGIBILITY_TEXT}</p>
-  )}
-  {notices.length > 0 && (
-    <aside class="notice law-change">
-      <h3>法規變動預告</h3>
-      {notices.map((n) => <p>{n}</p>)}
-    </aside>
-  )}
-  <h2>領多少</h2>
-  <p>{s.amount}</p>
-  <h2>怎麼申請</h2>
-  <p>{s.howToApply}</p>
-  <p>{s.deadline ? `截止日：${s.deadline}` : '無固定截止日（請依官方公告）'}</p>
-  <p>{sourceLinkLabel(s.sourceUrl)}：<a href={s.sourceUrl} rel="nofollow noopener">{s.agency}</a></p>
-
-  <h2>原文依據</h2>
-  {s.evidence.map((e) => (
-    <blockquote><strong>{FIELD_LABELS[e.field] ?? e.field}：</strong>{e.quote}</blockquote>
-  ))}
-
-  <p>
-    官方來源：<a class="source-url" href={s.sourceUrl} rel="nofollow noopener">{s.sourceUrl}</a><br />
-    最後核對日期：{s.lastVerified}
-  </p>
-  <p><a href={reportUrl}>回報資料錯誤</a></p>
-</Base>
-
-<style>
-  /* long official URLs must wrap instead of widening the page on phones */
-  .source-url { overflow-wrap: anywhere; }
-</style>
+<View {...Astro.props} locale="zh" />

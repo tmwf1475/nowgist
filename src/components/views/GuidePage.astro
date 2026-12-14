@@ -1,0 +1,144 @@
+---
+import Base from '../../layouts/Base.astro';
+import { guideHref, sitePrefix } from '../../lib/guides-href';
+import { destinationHref, destinationLabel, destinationOf, guideMetaDescription, moreLike, topicHref, topicLabel, topicOf } from '../../lib/guide-taxonomy';
+import type { Guide } from '../../lib/guide-schema';
+import { htmlLang, type Locale } from '../../lib/i18n';
+import { quoteLang } from '../../lib/quote-lang';
+
+interface Props { locale: Locale; guide: Guide; all: Guide[]; noAlternate?: boolean }
+const { locale, guide: g, all, noAlternate } = Astro.props;
+const number = new Map(g.sources.map((s, i) => [s.id, i + 1]));
+const related = g.related.flatMap((r) => all.filter((x) => x.slug === r));
+const more = moreLike(g, all);
+const dest = destinationOf(g.region);
+const destName = destinationLabel(dest, locale);
+const topic = topicOf(g);
+const description = guideMetaDescription(g, locale);
+const url = (p: string) => new URL(p, Astro.site).href;
+const base = sitePrefix(locale);
+const L = {
+  zh: {
+    crumb: '旅遊攻略', meta: `查核日期：${g.checked}。本文由 AI 協助整理自文末來源，不是親身遊記。`,
+    summary: '重點整理', sectionsLabel: '本文段落', colon: '：', cite: '來源', faq: '常見問題', sources: '來源', unofficial: '（非官方來源）',
+    quotes: '原文引句', related: '延伸閱讀', more: '你可能也想看', allOf: `看全部${destName}攻略`,
+    wrong: ['發現錯誤請到 ', '回報頁面', '告訴我們。'],
+  },
+  en: {
+    crumb: 'Travel guides', meta: `Checked on ${g.checked}. Compiled with AI assistance from the sources listed below; not a first-hand travel account.`,
+    summary: 'Key points', sectionsLabel: 'In this guide', colon: ': ', cite: 'Source', faq: 'Questions', sources: 'Sources', unofficial: ' (unofficial source)',
+    quotes: 'Original wording', related: 'Related guides', more: 'You may also like', allOf: `All guides: ${destName}`,
+    wrong: ['Found a mistake? Tell us on the ', 'issue page', '.'],
+  },
+}[locale];
+const crumbs = [
+  { name: L.crumb, path: `${base}/guides/` },
+  { name: destName, path: destinationHref(dest.id, locale) },
+  { name: g.title, path: guideHref(g.slug, locale) },
+];
+const jsonLd = JSON.stringify([
+  {
+    '@context': 'https://schema.org', '@type': 'Article', headline: g.title, description, dateModified: g.checked,
+    inLanguage: htmlLang(locale), mainEntityOfPage: url(guideHref(g.slug, locale)),
+    author: { '@type': 'Organization', name: 'NowGist', url: url('/about/') },
+    publisher: { '@type': 'Organization', name: 'NowGist' },
+    citation: g.sources.map((s) => s.url),
+  },
+  {
+    '@context': 'https://schema.org', '@type': 'BreadcrumbList',
+    itemListElement: crumbs.map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c.name, item: url(c.path) })),
+  },
+]).replace(/</g, '\\u003c');
+---
+<Base title={`${g.title} | NowGist`} description={description} locale={locale} noAlternate={noAlternate} ogType="article">
+  <script type="application/ld+json" is:inline set:html={jsonLd}></script>
+  <p><a href={`${base}/guides/`}>{L.crumb}</a> › <a href={destinationHref(dest.id, locale)}>{destName}</a> › <a href={topicHref(topic, locale)}>{topicLabel(topic, locale)}</a></p>
+  <h1>{g.title}</h1>
+  <p class="meta">{L.meta}</p>
+
+  <h2>{L.summary}</h2>
+  <ul>{g.summary.map((s) => <li>{s}</li>)}</ul>
+
+  {g.sections.length > 1 && (
+    <nav aria-label={L.sectionsLabel}>
+      <p class="meta">{L.sectionsLabel}{L.colon}{g.sections.map((sec, i) => <a class="toc" href={`#s${i + 1}`}>{sec.heading}</a>)}</p>
+    </nav>
+  )}
+
+  {g.sections.map((sec, i) => (
+    <section id={`s${i + 1}`}>
+      <h2>{sec.heading}</h2>
+      {sec.blocks.map((b) => {
+        const cites = (b.sources ?? []).map((id) => (
+          <a class="cite" href={`#source-${id}`} aria-label={`${L.cite} ${number.get(id)}`}>[{number.get(id)}]</a>
+        ));
+        if (b.type === 'p') return <p>{b.text}{cites}</p>;
+        if (b.type === 'warn') return <p class="notice">{b.text}{cites}</p>;
+        if (b.type === 'list') {
+          const List = b.ordered ? 'ol' : 'ul';
+          return <><List>{b.items.map((i) => <li>{i}</li>)}</List>{cites.length > 0 && <p class="meta">{L.cite} {cites}</p>}</>;
+        }
+        return (
+          <>
+            <div class="table-wrap">
+              <table>
+                <thead><tr>{b.head.map((h) => <th scope="col">{h}</th>)}</tr></thead>
+                <tbody>{b.rows.map((r) => <tr>{r.map((c, i) => (i === 0 ? <th scope="row">{c}</th> : <td>{c}</td>))}</tr>)}</tbody>
+              </table>
+            </div>
+            {cites.length > 0 && <p class="meta">{L.cite} {cites}</p>}
+          </>
+        );
+      })}
+    </section>
+  ))}
+
+  {g.faq.length > 0 && (
+    <section>
+      <h2>{L.faq}</h2>
+      {g.faq.map((f) => (
+        <>
+          <h3>{f.q}</h3>
+          <p>{f.a}{(f.sources ?? []).map((id) => <a class="cite" href={`#source-${id}`} aria-label={`${L.cite} ${number.get(id)}`}>[{number.get(id)}]</a>)}</p>
+        </>
+      ))}
+    </section>
+  )}
+
+  <h2>{L.sources}</h2>
+  <ol class="sources">
+    {g.sources.map((s) => (
+      <li id={`source-${s.id}`}>
+        <a href={s.url} rel="nofollow noopener">{s.name}</a>{!s.official && L.unofficial}
+        <details><summary>{L.quotes}</summary>{s.quotes.map((q) => <blockquote lang={quoteLang(q)}>{q}</blockquote>)}</details>
+      </li>
+    ))}
+  </ol>
+
+  {related.length > 0 && (
+    <>
+      <h2>{L.related}</h2>
+      <ul>{related.map((r) => <li><a href={guideHref(r.slug, locale)}>{r.title}</a></li>)}</ul>
+    </>
+  )}
+  {more.length > 0 && (
+    <>
+      <h2>{L.more}</h2>
+      <ul>{more.map((r) => <li><a href={guideHref(r.slug, locale)}>{r.title}</a></li>)}</ul>
+      <p><a href={destinationHref(dest.id, locale)}>{L.allOf}</a></p>
+    </>
+  )}
+  <p class="meta">{L.wrong[0]}<a href="https://github.com/tmwf1475/nowgist/issues" rel="noopener">{L.wrong[1]}</a>{L.wrong[2]}</p>
+</Base>
+
+<style>
+  .meta { color: var(--ink-soft); font-size: 0.9rem; }
+  .toc { display: inline-block; margin-right: 0.9rem; }
+  .cite { font-size: 0.8rem; margin-left: 0.15rem; vertical-align: super; }
+  .table-wrap { overflow-x: auto; }
+  table { border-collapse: collapse; width: 100%; }
+  th, td { border: 1px solid var(--border); padding: 0.4rem 0.6rem; text-align: left; vertical-align: top; }
+  .sources li { overflow-wrap: anywhere; }
+  summary { min-height: 44px; display: flex; align-items: center; cursor: pointer; }
+  blockquote { margin: 0.4rem 0; padding-left: 0.8rem; border-left: 3px solid var(--border); }
+</style>

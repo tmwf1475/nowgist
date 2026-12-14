@@ -1,12 +1,17 @@
 ---
 import Icon from './Icon.astro';
 import type { NavLink } from '../../lib/nav';
-interface Props { plans: NavLink[] }
-const { plans } = Astro.props;
+import type { Locale } from '../../lib/i18n';
+interface Props { locale: Locale; plans: NavLink[] }
+const { locale, plans } = Astro.props;
+const L = {
+  zh: { heading: '情境規劃', lead: '輸入關鍵日期，產出待辦時間軸與申請期限。' },
+  en: { heading: 'Planners', lead: 'Enter a key date to get a to-do timeline with application deadlines.' },
+}[locale];
 ---
 <section class="band" id="planners" aria-labelledby="planners-title">
-  <h2 id="planners-title">情境規劃</h2>
-  <p class="lead">輸入關鍵日期，產出待辦時間軸與申請期限。</p>
+  <h2 id="planners-title">{L.heading}</h2>
+  <p class="lead">{L.lead}</p>
   <ul class="card-grid">
     {plans.map((p) => (
       <li class="card">

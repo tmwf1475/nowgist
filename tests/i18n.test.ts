@@ -64,8 +64,14 @@ describe('altPath', () => {
   it('tools', () => expect(altPath('/zh-tw/tools/severance/', 'en')).toBe('/en/tools/severance/'));
   it('shared pages', () => expect(altPath('/about/', 'en')).toBe('/about/'));
   it('no counterpart', () => {
-    expect(altPath('/zh-tw/subsidies/x/', 'en')).toBeNull();
-    expect(altPath('/zh-tw/tools/birth-compare/', 'en')).toBeNull();
+    expect(altPath('/zh-tw/nothing/', 'en')).toBeNull();
+    expect(altPath('/zh-tw/tools/unknown/', 'en')).toBeNull();
+  });
+  it('data pages share their path across languages', () => {
+    for (const rest of ['guides/', 'guides/x/', 'guides/destination/japan/', 'guides/topic/money/', 'subsidies/', 'subsidies/x/', 'category/family/', 'county/taipei/', 'plan/birth/', 'check/', 'search/', 'tools/birth-compare/']) {
+      expect(altPath(`/zh-tw/${rest}`, 'en')).toBe(`/en/${rest}`);
+      expect(altPath(`/en/${rest}`, 'zh')).toBe(`/zh-tw/${rest}`);
+    }
   });
   it('en-only paths have no zh counterpart', () => expect(altPath('/en/other/', 'zh')).toBeNull());
   it('tools index and reverse', () => {
@@ -86,7 +92,7 @@ describe('switchTarget', () => {
     expect(switchTarget('/en/', 'en', true)).toEqual({ locale: 'zh', href: '/zh-tw/' });
   });
   it('other-language home when no counterpart', () => {
-    expect(switchTarget('/zh-tw/subsidies/x/', 'zh', true)).toEqual({ locale: 'en', href: '/en/' });
+    expect(switchTarget('/zh-tw/nothing/', 'zh', true)).toEqual({ locale: 'en', href: '/en/' });
     expect(switchTarget('/en/other/', 'en', true)).toEqual({ locale: 'zh', href: '/zh-tw/' });
   });
 });

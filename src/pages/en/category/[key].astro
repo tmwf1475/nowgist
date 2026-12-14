@@ -1,0 +1,9 @@
+---
+import View from '../../../components/views/CategoryPage.astro';
+import { categoryRoutes } from '../../../lib/routes';
+
+export function getStaticPaths() {
+  return categoryRoutes('en');
+}
+---
+<View {...Astro.props} locale="en" />

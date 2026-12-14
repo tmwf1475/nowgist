@@ -1,0 +1,34 @@
+---
+import Base from '../../layouts/Base.astro';
+import SubsidyList from '../SubsidyList.astro';
+import { countyName, labels } from '../../lib/labels';
+import { subsidiesFor } from '../../lib/localized';
+import { COUNTY_SLUGS } from '../../lib/nav';
+import { COUNTIES } from '../../lib/schema';
+import { byCategory } from '../../lib/browse';
+import { sitePrefix } from '../../lib/guides-href';
+import type { Locale } from '../../lib/i18n';
+
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const all = subsidiesFor(locale);
+const base = sitePrefix(locale);
+const L = {
+  zh: { title: '全部補助 | NowGist', description: '依分類與縣市瀏覽所有補助。', heading: '補助查詢', counties: '依縣市', sep: ' ｜ ' },
+  en: { title: 'All subsidies | NowGist', description: 'Browse every Taiwan subsidy by category and by county or city.', heading: 'Subsidies', counties: 'By county or city', sep: ' · ' },
+}[locale];
+---
+<Base title={L.title} description={L.description} locale={locale}>
+  <h1>{L.heading}</h1>
+  {locale === 'en'
+    ? <p>{all.length} subsidies from the Taiwan government and local governments. Use the search box above or the <a href={`${base}/check/`}>eligibility check</a>.</p>
+    : <p>共 {all.length} 筆。也可以用上方搜尋框，或<a href={`${base}/check/`}>資格檢查</a>。</p>}
+  <h2 id="counties">{L.counties}</h2>
+  <p>{COUNTIES.map((c) => <a href={`${base}/county/${COUNTY_SLUGS[c]}/`}>{countyName(c, locale)}</a>).flatMap((a, i) => (i === 0 ? [a] : [L.sep, a]))}</p>
+  {Object.entries(labels(locale).category).map(([key, label]) => (
+    <section>
+      <h2><a href={`${base}/category/${key}/`}>{label}</a></h2>
+      <SubsidyList locale={locale} items={byCategory(all, key)} />
+    </section>
+  ))}
+</Base>

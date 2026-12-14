@@ -1,0 +1,9 @@
+---
+import View from '../../../components/views/GuidePage.astro';
+import { guideRoutes } from '../../../lib/routes';
+
+export function getStaticPaths() {
+  return guideRoutes('en');
+}
+---
+<View {...Astro.props} locale="en" />

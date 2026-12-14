@@ -1,0 +1,299 @@
+---
+import Base from '../../layouts/Base.astro';
+import { countyName, joinList, labels } from '../../lib/labels';
+import type { Plan } from '../../lib/plan-schema';
+import { COUNTIES } from '../../lib/schema';
+import type { Locale } from '../../lib/i18n';
+
+interface Props { locale: Locale; plan: Plan; subsidies: Record<string, { name: string; agency: string; amount: string }>; noAlternate?: boolean }
+const { locale, plan, subsidies, noAlternate } = Astro.props;
+const isSeparation = plan.anchors.includes('separationDate');
+const dates = plan.steps.map((s) => s.lastVerified).sort();
+const range = locale === 'en' ? ' to ' : ' 至 ';
+const verified = dates[0] === dates[dates.length - 1] ? dates[0] : `${dates[0]}${range}${dates[dates.length - 1]}`;
+const payload = JSON.stringify({ plan, subsidies }).replace(/</g, '\\u003c');
+const L = {
+  zh: {
+    description: `輸入${isSeparation ? '離職日' : '預產期或出生日'}，依官方公告列出每一項要處理的期限與可領補助。輸入的內容只在你的瀏覽器處理，不會上傳。`,
+    intro: `${isSeparation ? '輸入離職日' : '輸入預產期或出生日'}，依官方公告算出每一項要在哪天前處理。`, privacy: '你輸入的內容只在這個瀏覽器中運算，不會上傳或儲存。',
+    noscript: '此工具需要啟用 JavaScript 才能使用；你輸入的內容不會被送出。',
+    iam: '我是', basis: '日期基準', due: '還沒生，填預產期', born: '已出生，填出生日', sepDate: '離職日', dueDate: '預產期',
+    county: '設籍縣市', insurance: '投保身分', income: '所得級距', unsure: '（不確定／不填）', submit: '看時間軸',
+    note: `資料依官方公告整理，核對日期：${verified}。結果僅供參考，以主管機關公告為準；特殊情況與需個案審查的項目未納入。`, notCovered: '本時間軸未涵蓋：',
+  },
+  en: {
+    description: `Enter ${isSeparation ? 'your last working day' : 'the due date or birth date'} to list each deadline and subsidy from official announcements. What you enter stays in your browser.`,
+    intro: `Enter ${isSeparation ? 'your last working day' : 'the due date or birth date'} to see by when each item has to be done, based on official announcements. `, privacy: 'What you enter is processed only in this browser and is never uploaded or saved.',
+    noscript: 'This tool needs JavaScript; what you enter is never sent anywhere.',
+    iam: 'I am the', basis: 'Which date', due: 'Not born yet: due date', born: 'Already born: birth date', sepDate: 'Last working day', dueDate: 'Due date',
+    county: 'Household registration (county or city)', insurance: 'Insurance', income: 'Income group', unsure: '(Not sure / skip)', submit: 'Show timeline',
+    note: `Compiled from official announcements, checked ${verified}. A guide only; the authority's announcements prevail. Special cases and items needing individual review are not included.`, notCovered: 'Not covered by this timeline:',
+  },
+}[locale];
+---
+<Base title={`${plan.name} | NowGist`} description={L.description} locale={locale} noAlternate={noAlternate}>
+  <h1>{plan.name}</h1>
+  <p>{L.intro}<strong>{L.privacy}</strong></p>
+
+  <noscript><p class="notice">{L.noscript}</p></noscript>
+
+  <form id="plan-form" autocomplete="off">
+    {!isSeparation && (
+      <>
+    <fieldset>
+      <legend>{L.iam}</legend>
+      {Object.entries(labels(locale).role).map(([v, l], i) => (
+        <label><input type="radio" name="role" value={v} checked={i === 0} /> {l}</label>
+      ))}
+    </fieldset>
+    <fieldset>
+      <legend>{L.basis}</legend>
+      <label><input type="radio" name="mode" value="due" checked /> {L.due}</label>
+      <label><input type="radio" name="mode" value="birth" /> {L.born}</label>
+    </fieldset>
+      </>
+    )}
+    <p><label><span id="plan-date-label">{isSeparation ? L.sepDate : L.dueDate}</span> <input name="date" type="date" /></label></p>
+    <p><label>{L.county}
+      <select name="county">
+        <option value="">{L.unsure}</option>
+        {COUNTIES.map((c) => <option value={c}>{countyName(c, locale)}</option>)}
+      </select></label></p>
+    <p><label>{L.insurance}
+      <select name="insurance">
+        <option value="">{L.unsure}</option>
+        {Object.entries(labels(locale).insurance).map(([v, l]) => <option value={v}>{l}</option>)}
+      </select></label></p>
+    <p><label>{L.income}
+      <select name="incomeBand">
+        <option value="">{L.unsure}</option>
+        {Object.entries(labels(locale).income).map(([v, l]) => <option value={v}>{l}</option>)}
+      </select></label></p>
+    <p><button type="submit" disabled>{L.submit}</button></p>
+  </form>
+
+  <p id="plan-error" class="notice" role="alert" hidden></p>
+  <div id="plan-results" aria-live="polite"></div>
+
+  <div class="notice">
+    <p>{L.note}</p>
+    {plan.notCovered && plan.notCovered.length > 0 && (
+      <>
+        <p>{L.notCovered}</p>
+        <ul id="plan-not-covered">{plan.notCovered.map((t) => <li>{t}</li>)}</ul>
+      </>
+    )}
+  </div>
+
+  <script is:inline type="application/json" id="plan-data" set:html={payload}></script>
+</Base>
+
+<style is:global>
+  .plan-summary { font-weight: 600; }
+  .plan-phase { margin-top: 1.5rem; }
+  .plan-card { border: 1px solid #c8d0da; border-left-width: 6px; border-radius: 4px; padding: 0.6rem 0.9rem; margin: 0.6rem 0; }
+  .plan-card h3 { margin: 0 0 0.25rem; font-size: 1.05rem; }
+  .plan-card p { margin: 0.25rem 0; }
+  .plan-badge { display: inline-block; font-size: 0.8rem; padding: 0 0.4rem; border-radius: 3px; margin-right: 0.4rem; }
+  .plan-overdue { border-left-color: #55606e; } .plan-overdue .plan-badge { background: #e6e9ee; color: #3d4752; }
+  .plan-soon { border-left-color: #b35c00; } .plan-soon .plan-badge { background: #fff1de; color: #8a4500; }
+  .plan-upcoming, .plan-open { border-left-color: #1a7a43; } .plan-upcoming .plan-badge, .plan-open .plan-badge { background: #e2f4ea; color: #14602f; }
+  .plan-undated { border-left-color: #1d4f91; } .plan-undated .plan-badge { background: #e3edfa; color: #1d4f91; }
+  .plan-actions { display: flex; gap: 0.6rem; flex-wrap: wrap; margin: 0.8rem 0; }
+  @media print {
+    .site-header, .site-footer, #plan-form, .plan-actions { display: none !important; }
+    .plan-card { break-inside: avoid; }
+  }
+</style>
+
+<script>
+  import { buildIcs } from '../../lib/ics';
+  import { countyName, joinList, labels } from '../../lib/labels';
+  import type { Plan } from '../../lib/plan-schema';
+  import { isRealDate } from '../../lib/date';
+  import { buildTimeline, type Answers, type StepStatus, type TimelineItem } from '../../lib/planner';
+
+  interface SubsidyLite { name: string; agency: string; amount: string }
+  const raw = document.getElementById('plan-data')?.textContent;
+  let data: { plan: Plan; subsidies: Record<string, SubsidyLite> } | null = null;
+  try {
+    data = raw ? (JSON.parse(raw) as { plan: Plan; subsidies: Record<string, SubsidyLite> }) : null;
+  } catch {
+    data = null;
+  }
+  const form = document.getElementById('plan-form') as HTMLFormElement | null;
+  const out = document.getElementById('plan-results') as HTMLElement | null;
+  const errorBox = document.getElementById('plan-error') as HTMLElement | null;
+  const dateLabel = document.getElementById('plan-date-label') as HTMLElement | null;
+
+  const locale = document.documentElement.lang === 'en' ? 'en' : 'zh';
+  const en = locale === 'en';
+  const base = en ? '/en' : '/zh-tw';
+  const tr = (zh: string, english: string) => (en ? english : zh);
+  const L = labels(locale);
+
+  const STATUS_TEXT: Record<StepStatus, string> = en ? {
+    overdue: 'Overdue', soon: 'Due within 30 days', upcoming: 'Time left', open: 'Open now', undated: 'Ask the authority about the deadline',
+  } : {
+    overdue: '已過期',
+    soon: '30 天內到期',
+    upcoming: '還有時間',
+    open: '已開放',
+    undated: '期限請洽主管機關',
+  };
+
+  function el(tag: string, text?: string, cls?: string): HTMLElement {
+    const node = document.createElement(tag);
+    if (text !== undefined) node.textContent = text;
+    if (cls) node.className = cls;
+    return node;
+  }
+
+  function dateLine(i: TimelineItem): string {
+    if (!i.date) return STATUS_TEXT.undated;
+    const t = i.step.timing;
+    const opens = t.kind === 'dated' && t.bound === 'opens';
+    if (en) return `${opens ? 'From' : 'By'} ${i.date}${i.estimated ? ' (estimated from the due date)' : ''}`;
+    return `${i.date}${opens ? ' 起' : ' 前'}${i.estimated ? '（以預產期估算）' : ''}`;
+  }
+
+  function appliesText(i: TimelineItem): string {
+    const f = i.step.appliesTo;
+    if (!f) return '';
+    const parts: string[] = [];
+    if (f.roles) parts.push(joinList(f.roles.map((r) => L.role[r]), locale));
+    if (f.insurance) parts.push(joinList(f.insurance.map((x) => L.insurance[x]), locale));
+    if (f.counties) parts.push(joinList(f.counties.map((c) => countyName(c, locale)), locale));
+    if (f.incomeBands) parts.push(joinList(f.incomeBands.map((b) => L.income[b]), locale));
+    return parts.length ? `${tr('適用：', 'Applies to: ')}${parts.join(tr('｜', ' · '))}` : '';
+  }
+
+  function card(i: TimelineItem, subsidies: Record<string, SubsidyLite>): HTMLElement {
+    const c = el('article', undefined, `plan-card plan-${i.status}`);
+    c.appendChild(el('h3', i.step.title));
+    const p = el('p');
+    p.appendChild(el('span', STATUS_TEXT[i.status], 'plan-badge'));
+    p.appendChild(el('strong', dateLine(i)));
+    c.appendChild(p);
+    if (i.rule) c.appendChild(el('p', `${tr('算法：', 'Rule: ')}${i.rule}`));
+    c.appendChild(el('p', i.step.summary));
+    const applies = appliesText(i);
+    if (applies) c.appendChild(el('p', applies));
+    const sub = i.step.subsidyId ? subsidies[i.step.subsidyId] : undefined;
+    if (sub && i.step.subsidyId) {
+      const line = el('p', `${[sub.name, sub.agency, sub.amount].join(tr('｜', ' · '))} `);
+      const a = el('a', tr('補助詳細', 'Subsidy details')) as HTMLAnchorElement;
+      a.href = `${base}/subsidies/${i.step.subsidyId}/`;
+      line.appendChild(a);
+      c.appendChild(line);
+    }
+    if (i.step.evidence) {
+      const line = el('p');
+      const a = el('a', tr('官方出處（開新分頁）', 'Official source (new tab)')) as HTMLAnchorElement;
+      a.href = i.step.evidence.sourceUrl;
+      a.target = '_blank';
+      a.rel = 'noopener noreferrer';
+      line.appendChild(a);
+      c.appendChild(line);
+    }
+    return c;
+  }
+
+  if (!data && errorBox) {
+    errorBox.textContent = tr('資料載入失敗，請重新整理頁面。', 'The data did not load. Please reload the page.');
+    errorBox.hidden = false;
+  }
+
+  if (data && form && out && errorBox) {
+    const { plan, subsidies } = data;
+    const submit = form.querySelector('button[type="submit"]') as HTMLButtonElement | null;
+
+    const field = (name: string): string => {
+      const v = new FormData(form).get(name);
+      return typeof v === 'string' ? v : '';
+    };
+    const sep = plan.anchors.includes('separationDate');
+    const syncMode = () => {
+      if (sep) return;
+      if (dateLabel) dateLabel.textContent = field('mode') === 'birth' ? tr('出生日', 'Birth date') : tr('預產期', 'Due date');
+    };
+    const clearResults = () => {
+      out.replaceChildren();
+      errorBox.hidden = true;
+    };
+    form.addEventListener('change', (ev) => {
+      if ((ev.target as HTMLInputElement).name === 'mode') syncMode();
+      clearResults();
+    });
+    form.addEventListener('input', clearResults);
+
+    form.addEventListener('submit', (ev) => {
+      ev.preventDefault();
+      errorBox.hidden = true;
+      const todayStr = new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Taipei' }).format(new Date());
+      const date = field('date');
+      if (!date || !isRealDate(date)) {
+        const wanted = sep ? tr('離職日', 'your last working day') : field('mode') === 'birth' ? tr('出生日', 'the birth date') : tr('預產期', 'the due date');
+        errorBox.textContent = date ? tr('請填入有效的日期。', 'Please enter a valid date.') : tr(`請先填${wanted}。`, `Please enter ${wanted} first.`);
+        errorBox.hidden = false;
+        out.replaceChildren();
+        return;
+      }
+      const answers: Answers = { role: field('role') === 'father' ? 'father' : 'mother' };
+      if (sep) answers.separationDate = date;
+      else if (field('mode') === 'birth') answers.birthDate = date;
+      else answers.dueDate = date;
+      if (field('county')) answers.county = field('county') as Answers['county'];
+      if (field('insurance')) answers.insurance = field('insurance') as Answers['insurance'];
+      if (field('incomeBand')) answers.incomeBand = field('incomeBand') as Answers['incomeBand'];
+
+      const tl = buildTimeline(plan, answers, todayStr, locale);
+      const nodes: HTMLElement[] = [];
+      if (tl.total === 0) {
+        nodes.push(el('p', tr('依你填的條件，目前沒有需要處理的項目。', 'Nothing needs doing for what you entered.')));
+      } else {
+        const total = tr(`共 ${tl.total} 項要處理`, `${tl.total} item(s) to handle`);
+        const summary = tl.next
+          ? tr(`${total}；最近一項：${dateLine(tl.next)}　${tl.next.step.title}`, `${total}. Next: ${dateLine(tl.next)}, ${tl.next.step.title}`)
+          : tr(`${total}。`, `${total}.`);
+        nodes.push(el('p', summary, 'plan-summary'));
+        const note = plan.partnerNote?.[answers.role === 'mother' ? 'father' : 'mother'];
+        if (note) nodes.push(el('p', `${answers.role === 'mother' ? tr('配偶（爸爸）：', 'Partner (father): ') : tr('配偶（媽媽）：', 'Partner (mother): ')}${note}`, 'notice'));
+
+        const all = tl.phases.flatMap((p) => p.items);
+        const ics = buildIcs(all, { planName: plan.name, now: new Date().toISOString(), locale });
+        const actions = el('div', undefined, 'plan-actions');
+        if (ics) {
+          const exportBtn = el('button', tr('匯出到日曆（.ics）', 'Export to calendar (.ics)')) as HTMLButtonElement;
+          exportBtn.type = 'button';
+          exportBtn.addEventListener('click', () => {
+            const url = URL.createObjectURL(new Blob([ics], { type: 'text/calendar;charset=utf-8' }));
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = `${plan.id}.ics`;
+            document.body.appendChild(a);
+            a.click();
+            a.remove();
+            URL.revokeObjectURL(url);
+          });
+          actions.appendChild(exportBtn);
+        }
+        const printBtn = el('button', tr('列印', 'Print')) as HTMLButtonElement;
+        printBtn.type = 'button';
+        printBtn.addEventListener('click', () => window.print());
+        actions.appendChild(printBtn);
+        nodes.push(actions);
+
+        for (const phase of tl.phases) {
+          const section = el('section', undefined, 'plan-phase');
+          section.appendChild(el('h2', phase.label));
+          for (const item of phase.items) section.appendChild(card(item, subsidies));
+          nodes.push(section);
+        }
+      }
+      out.replaceChildren(...nodes);
+    });
+
+    if (submit) submit.disabled = false;
+  }
+</script>

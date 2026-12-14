@@ -1,3 +1,6 @@
+import { guideHref, sitePrefix } from './guides-href';
+import type { Locale } from './i18n/format';
+
 /** Destination and topic groupings for travel guides: hub pages, filters, search and related links. */
 export const TOPICS = {
   entry: '簽證與入境',
@@ -10,29 +13,41 @@ export const TOPICS = {
   connect: '上網與通訊',
 } as const;
 export type Topic = keyof typeof TOPICS;
+const TOPICS_EN: Record<Topic, string> = {
+  entry: 'Visas and entry',
+  customs: 'Customs and baggage',
+  money: 'Money and tax refunds',
+  transport: 'Transport and driving',
+  rights: 'Flight and hotel rights',
+  safety: 'Safety, insurance and health',
+  local: 'Local rules and sights',
+  connect: 'Internet and phones',
+};
+export const topicLabel = (t: Topic, locale: Locale = 'zh'): string => (locale === 'en' ? TOPICS_EN[t] : TOPICS[t]);
 export const TOPIC_IDS = Object.keys(TOPICS) as [Topic, ...Topic[]];
 
 export interface Destination {
   id: string;
   label: string;
+  en: string;
   /** Raw `region` values of the data files that belong here. */
   regions: readonly string[];
 }
 
 export const DESTINATIONS: readonly Destination[] = [
-  { id: 'japan', label: '日本', regions: ['日本'] },
-  { id: 'korea', label: '韓國', regions: ['韓國'] },
-  { id: 'thailand', label: '泰國', regions: ['泰國'] },
-  { id: 'southeast-asia', label: '東南亞', regions: ['東南亞'] },
-  { id: 'china-hk-macau', label: '中國・香港・澳門', regions: ['港澳中國', '港澳'] },
-  { id: 'north-asia', label: '蒙古・俄羅斯', regions: ['東北亞'] },
-  { id: 'india-middle-east', label: '南亞與中東', regions: ['印度中東'] },
-  { id: 'europe', label: '歐洲與英國', regions: ['歐洲', '英國'] },
-  { id: 'north-america', label: '美國與加拿大', regions: ['美國', '美加', '加拿大'] },
-  { id: 'oceania', label: '紐西蘭與澳洲', regions: ['紐澳', '大洋洲'] },
-  { id: 'africa-latin-america', label: '非洲與中南美', regions: ['非洲中南美'] },
-  { id: 'taiwan', label: '台灣出入境', regions: ['台灣出入境'] },
-  { id: 'general', label: '出國通用須知', regions: ['通用', '行李規定', '簽證總整理'] },
+  { id: 'japan', label: '日本', en: 'Japan', regions: ['日本'] },
+  { id: 'korea', label: '韓國', en: 'South Korea', regions: ['韓國'] },
+  { id: 'thailand', label: '泰國', en: 'Thailand', regions: ['泰國'] },
+  { id: 'southeast-asia', label: '東南亞', en: 'Southeast Asia', regions: ['東南亞'] },
+  { id: 'china-hk-macau', label: '中國・香港・澳門', en: 'China, Hong Kong and Macau', regions: ['港澳中國', '港澳'] },
+  { id: 'north-asia', label: '蒙古・俄羅斯', en: 'Mongolia and Russia', regions: ['東北亞'] },
+  { id: 'india-middle-east', label: '南亞與中東', en: 'South Asia and Middle East', regions: ['印度中東'] },
+  { id: 'europe', label: '歐洲與英國', en: 'Europe and the UK', regions: ['歐洲', '英國'] },
+  { id: 'north-america', label: '美國與加拿大', en: 'US and Canada', regions: ['美國', '美加', '加拿大'] },
+  { id: 'oceania', label: '紐西蘭與澳洲', en: 'New Zealand and Australia', regions: ['紐澳', '大洋洲'] },
+  { id: 'africa-latin-america', label: '非洲與中南美', en: 'Africa and Latin America', regions: ['非洲中南美'] },
+  { id: 'taiwan', label: '台灣出入境', en: 'Leaving and entering Taiwan', regions: ['台灣出入境'] },
+  { id: 'general', label: '出國通用須知', en: 'General travel', regions: ['通用', '行李規定', '簽證總整理'] },
 ];
 
 const FALLBACK = DESTINATIONS[DESTINATIONS.length - 1];
@@ -40,8 +55,9 @@ const FALLBACK = DESTINATIONS[DESTINATIONS.length - 1];
 export const destinationOf = (region: string): Destination => DESTINATIONS.find((d) => d.regions.includes(region)) ?? FALLBACK;
 export const topicOf = (g: { topic?: Topic }): Topic => g.topic ?? 'local';
 
-export const destinationHref = (id: string) => `/zh-tw/guides/destination/${id}/`;
-export const topicHref = (id: Topic) => `/zh-tw/guides/topic/${id}/`;
+export const destinationLabel = (d: Destination, locale: Locale = 'zh') => (locale === 'en' ? d.en : d.label);
+export const destinationHref = (id: string, locale: Locale = 'zh') => `${sitePrefix(locale)}/guides/destination/${id}/`;
+export const topicHref = (id: Topic, locale: Locale = 'zh') => `${sitePrefix(locale)}/guides/topic/${id}/`;
 
 interface Classified { region: string; topic?: Topic }
 
@@ -49,10 +65,16 @@ interface Classified { region: string; topic?: Topic }
 export const usedDestinations = (guides: readonly Classified[]) =>
   DESTINATIONS.filter((d) => guides.some((g) => destinationOf(g.region).id === d.id));
 export const usedTopics = (guides: readonly Classified[]) => TOPIC_IDS.filter((t) => guides.some((g) => topicOf(g) === t));
-export const hubPaths = (guides: readonly Classified[]) => [
-  ...usedDestinations(guides).map((d) => destinationHref(d.id)),
-  ...usedTopics(guides).map(topicHref),
+export const hubPaths = (guides: readonly Classified[], locale: Locale = 'zh') => [
+  ...usedDestinations(guides).map((d) => destinationHref(d.id, locale)),
+  ...usedTopics(guides).map((t) => topicHref(t, locale)),
 ];
+
+export const featuredGuides = <T extends { slug: string }>(guides: readonly T[]) =>
+  FEATURED_SLUGS.flatMap((s) => guides.filter((g) => g.slug === s));
+
+/** Every guide page path, for one language. */
+export const guidePaths = (guides: readonly { slug: string }[], locale: Locale = 'zh') => guides.map((g) => guideHref(g.slug, locale));
 
 /** Editor's picks for the home and index pages; slugs that do not exist are skipped. */
 export const FEATURED_SLUGS = [
@@ -75,14 +97,17 @@ export function moreLike<T extends Related>(g: T, all: readonly T[], limit = 6):
 }
 
 export const META_MAX_CHARS = 110;
+/** English needs about twice the characters to say the same thing. */
+const META = { zh: { enough: 60, max: META_MAX_CHARS }, en: { enough: 110, max: 200 } } as const;
 
 /** A short description is extended with the article's own summary points; nothing new is written. */
-export function guideMetaDescription(g: { description: string; summary: string[] }): string {
+export function guideMetaDescription(g: { description: string; summary: string[] }, locale: Locale = 'zh'): string {
+  const { enough, max } = META[locale];
   let out = g.description;
   for (const point of g.summary) {
-    if ([...out].length >= 60) break;
-    const next = `${out.replace(/[。]?$/, '。')}${point}`;
-    if ([...next].length > META_MAX_CHARS) continue;
+    if ([...out].length >= enough) break;
+    const next = locale === 'en' ? `${out.replace(/\.?$/, '.')} ${point}` : `${out.replace(/[。]?$/, '。')}${point}`;
+    if ([...next].length > max) continue;
     out = next;
   }
   return out;

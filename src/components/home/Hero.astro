@@ -2,25 +2,50 @@
 import SearchBox from '../SearchBox.astro';
 import Icon, { type IconName } from './Icon.astro';
 import type { NavLink } from '../../lib/nav';
+import { sitePrefix } from '../../lib/guides-href';
+import type { Locale } from '../../lib/i18n';
 
-interface Props { plan?: NavLink | null; hasGuides?: boolean }
-const { plan = null, hasGuides = false } = Astro.props;
+interface Props { locale: Locale; plan?: NavLink | null; hasGuides?: boolean }
+const { locale, plan = null, hasGuides = false } = Astro.props;
+const L = {
+  zh: {
+    travel: ['查旅遊攻略', '簽證入境、海關行李、退稅與交通規定，依目的地找'],
+    find: ['找補助', '回答幾個問題，看你可能符合哪些補助'],
+    plan: '規劃時間軸', colon: '：',
+    calc: ['試算', '勞工權益試算、六都生育補助比較，以及計算機、貸款、日期、換算、文字與圖片、QR Code、世界時鐘等工具'],
+    kicker: '官方原文與核對日期',
+    heading: hasGuides ? '出國攻略與台灣補助' : '台灣補助與福利',
+    subtitle: hasGuides ? '出發前該知道的規定，和你領得到的補助，都附官方來源與查核日期。' : '整理官方公開資訊，附上原文依據與核對日期。',
+    search: '搜尋旅遊攻略與補助', start: '從這裡開始',
+  },
+  en: {
+    travel: ['Travel guides', 'Visas and entry, customs and baggage, tax refunds and transport rules, by destination'],
+    find: ['Find subsidies', 'Answer a few questions to see which subsidies may apply'],
+    plan: 'Plan a timeline', colon: ': ',
+    calc: ['Calculate', 'Labor rights calculators, a birth subsidy comparison, and tools for loans, dates, units, text, images, QR codes and world time'],
+    kicker: 'Official wording and check dates',
+    heading: hasGuides ? 'Travel rules and Taiwan subsidies' : 'Taiwan subsidies and welfare',
+    subtitle: hasGuides ? 'What to know before you fly, and what you can claim, each with official sources and check dates.' : 'Official public information with the original wording and check dates.',
+    search: 'Search travel guides and subsidies', start: 'Start here',
+  },
+}[locale];
+const base = sitePrefix(locale);
 
 interface Entry { title: string; desc: string; href: string; icon: IconName }
 const entries: Entry[] = [
-  ...(hasGuides ? [{ title: '查旅遊攻略', desc: '簽證入境、海關行李、退稅與交通規定，依目的地找', href: '/zh-tw/guides/', icon: 'map' as const }] : []),
-  { title: '找補助', desc: '回答幾個問題，看你可能符合哪些補助', href: '/zh-tw/check/', icon: 'search' },
-  ...(plan ? [{ title: '規劃時間軸', desc: `${plan.label}：${plan.desc ?? ''}`, href: plan.href, icon: 'calendar' as const }] : []),
-  { title: '試算', desc: '勞工權益試算、六都生育補助比較，以及計算機、貸款、日期、換算、文字與圖片、QR Code、世界時鐘等工具', href: '/zh-tw/tools/', icon: 'calculator' },
+  ...(hasGuides ? [{ title: L.travel[0]!, desc: L.travel[1]!, href: `${base}/guides/`, icon: 'map' as const }] : []),
+  { title: L.find[0]!, desc: L.find[1]!, href: `${base}/check/`, icon: 'search' },
+  ...(plan ? [{ title: L.plan, desc: `${plan.label}${L.colon}${plan.desc ?? ''}`, href: plan.href, icon: 'calendar' as const }] : []),
+  { title: L.calc[0]!, desc: L.calc[1]!, href: `${base}/tools/`, icon: 'calculator' },
 ];
 ---
 <section class="home-hero" id="hero" aria-labelledby="hero-title">
   <div class="hero-deco" aria-hidden="true"></div>
-  <p class="hero-kicker"><Icon name="source" size={16} />官方原文與核對日期</p>
-  <h1 id="hero-title">{hasGuides ? '出國攻略與台灣補助' : '台灣補助與福利'}</h1>
-  <p class="subtitle">{hasGuides ? '出發前該知道的規定，和你領得到的補助，都附官方來源與查核日期。' : '整理官方公開資訊，附上原文依據與核對日期。'}</p>
-  <SearchBox id="hero-search" label="搜尋旅遊攻略與補助" />
-  <h2 class="sr-only">從這裡開始</h2>
+  <p class="hero-kicker"><Icon name="source" size={16} />{L.kicker}</p>
+  <h1 id="hero-title">{L.heading}</h1>
+  <p class="subtitle">{L.subtitle}</p>
+  <SearchBox id="hero-search" locale={locale} label={L.search} />
+  <h2 class="sr-only">{L.start}</h2>
   <ul class="entry-grid">
     {entries.map((e) => (
       <li class="card entry">

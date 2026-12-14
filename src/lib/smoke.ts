@@ -43,14 +43,14 @@ export function missingPages(distDir: string, subsidyIds: string[]): string[] {
   return wanted.filter((p) => !existsSync(join(distDir, p)));
 }
 
-export function checkFormIsInert(distDir: string): string[] {
-  const file = join(distDir, 'zh-tw/check/index.html');
-  if (!existsSync(file)) return ['check page missing: zh-tw/check/index.html'];
+export function checkFormIsInert(distDir: string, lang = 'zh-tw'): string[] {
+  const file = join(distDir, lang, 'check/index.html');
+  if (!existsSync(file)) return [`check page missing: ${lang}/check/index.html`];
   // The header search form (data-search) legitimately has an enabled submit button.
   const html = readFileSync(file, 'utf8').replace(/<form\b[^>]*\bdata-search\b[^>]*>[\s\S]*?<\/form>/g, '');
   const buttons = [...html.matchAll(/<button\b[^>]*>/g)].map((m) => m[0]).filter((b) => /\btype=["']?submit/.test(b));
   if (buttons.length === 0 || buttons.some((b) => !/\sdisabled(?=[\s=>/])/.test(b))) {
-    return ['check page submit button must be disabled in static HTML'];
+    return [`check page submit button must be disabled in static HTML${lang === 'zh-tw' ? '' : ` (${lang})`}`];
   }
   return [];
 }
@@ -91,10 +91,10 @@ export function unexpectedNoindex(distDir: string, files: string[]): string[] {
   return bad;
 }
 
-export function planFormsAreInert(distDir: string, planIds: string[]): string[] {
+export function planFormsAreInert(distDir: string, planIds: string[], lang = 'zh-tw'): string[] {
   const problems: string[] = [];
   for (const id of planIds) {
-    const rel = `zh-tw/plan/${id}/index.html`;
+    const rel = `${lang}/plan/${id}/index.html`;
     const file = join(distDir, rel);
     if (!existsSync(file)) {
       problems.push(`plan page missing: ${rel}`);
@@ -127,8 +127,8 @@ export function englishPageProblems(distDir: string): string[] {
     const rel = relative(distDir, file);
     const $ = cheerio.load(readFileSync(file, 'utf8'));
     if ($('html').attr('lang') !== 'en') problems.push(`${rel}: <html lang> must be "en"`);
-    // Chinese explicitly marked lang="zh*" (the language switcher, the footer's Chinese half, official quotations) is intentional.
-    $('script, style, noscript, [lang^="zh"]').remove();
+    // Text explicitly marked as another language (the language switcher and official quotations) is intentional.
+    $('script, style, noscript, [lang^="zh"], [lang="ja"]').remove();
     const text = $('body').text();
     const han = /\p{Script=Han}/u.exec(text);
     if (han) problems.push(`${rel}: visible text contains CJK character "${han[0]}" outside the footer`);

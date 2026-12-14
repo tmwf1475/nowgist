@@ -1,8 +1,10 @@
 ---
 import { EN_PAGES_READY, switchTarget, t, type Locale } from '../lib/i18n';
-interface Props { locale: Locale }
-const { locale } = Astro.props;
-const target = switchTarget(Astro.url.pathname, locale, EN_PAGES_READY);
+interface Props { locale: Locale; noAlternate?: boolean }
+const { locale, noAlternate = false } = Astro.props;
+const found = switchTarget(Astro.url.pathname, locale, EN_PAGES_READY);
+// Without a counterpart page, the switcher goes to the other language's home.
+const target = found && noAlternate ? { ...found, href: found.locale === 'en' ? '/en/' : '/zh-tw/' } : found;
 const s = t(locale);
 // No aria-label: the visible endonym, lang and hreflang name the target language in its own language.
 ---

@@ -1,0 +1,9 @@
+---
+import View from '../../../../components/views/TopicHub.astro';
+import { topicRoutes } from '../../../../lib/routes';
+
+export function getStaticPaths() {
+  return topicRoutes('en');
+}
+---
+<View {...Astro.props} locale="en" />

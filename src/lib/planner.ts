@@ -1,4 +1,5 @@
 import { addDays, addMonths, daysBetween } from './dates';
+import type { Locale } from './i18n/format';
 import type { Insurance, Plan, PlanStep, Role } from './plan-schema';
 import type { County, IncomeBand } from './schema';
 
@@ -29,11 +30,22 @@ export interface Timeline { phases: TimelinePhase[]; total: number; next: Timeli
 
 const ANCHOR_LABELS = { dueDate: '預產期', birthDate: '出生日', separationDate: '離職日' } as const;
 const UNIT_LABELS = { days: '天', weeks: '週', months: '個月' } as const;
+const ANCHOR_EN = { dueDate: 'the due date', birthDate: 'the birth date', separationDate: 'your last working day' } as const;
+const UNIT_EN = { days: 'day', weeks: 'week', months: 'month' } as const;
 const SOON_DAYS = 30;
 
-export function ruleText(t: DatedTiming): string {
-  const label = ANCHOR_LABELS[t.anchor];
+export function ruleText(t: DatedTiming, locale: Locale = 'zh'): string {
   const { amount, unit, direction } = t.offset;
+  if (locale === 'en') {
+    const anchor = ANCHOR_EN[t.anchor];
+    const span = `${amount} ${UNIT_EN[unit]}${amount === 1 ? '' : 's'}`;
+    if (direction === 'before') {
+      return t.bound === 'deadline' ? `Finish ${span} before ${anchor}` : `Can start ${span} before ${anchor}`;
+    }
+    if (t.bound === 'deadline') return `Within ${span} after ${anchor}`;
+    return amount === 0 ? `From ${anchor}` : `From ${span} after ${anchor}`;
+  }
+  const label = ANCHOR_LABELS[t.anchor];
   const span = `${amount}${UNIT_LABELS[unit]}`;
   if (direction === 'before') {
     return t.bound === 'deadline' ? `${label}前${span}須完成` : `${label}前${span}起可開始`;
@@ -83,7 +95,7 @@ function byDate(x: TimelineItem, y: TimelineItem): number {
   return x.date < y.date ? -1 : 1;
 }
 
-export function buildTimeline(plan: Plan, answers: Answers, today: string): Timeline {
+export function buildTimeline(plan: Plan, answers: Answers, today: string, locale: Locale = 'zh'): Timeline {
   const byPhase = new Map<string, TimelineItem[]>();
   for (const step of plan.steps) {
     if (!stepApplies(step, answers)) continue;
@@ -95,10 +107,10 @@ export function buildTimeline(plan: Plan, answers: Answers, today: string): Time
       const anchor = resolveAnchor(t.anchor, answers);
       if (anchor === 'skip') continue;
       if (anchor.date === null) {
-        item = { step, date: null, estimated: false, status: 'undated', rule: ruleText(t) };
+        item = { step, date: null, estimated: false, status: 'undated', rule: ruleText(t, locale) };
       } else {
         const date = shift(anchor.date, t.offset);
-        item = { step, date, estimated: anchor.estimated, status: statusOf(t, date, today), rule: ruleText(t) };
+        item = { step, date, estimated: anchor.estimated, status: statusOf(t, date, today), rule: ruleText(t, locale) };
       }
     }
     byPhase.set(step.phase, [...(byPhase.get(step.phase) ?? []), item]);

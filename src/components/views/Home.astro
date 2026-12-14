@@ -1,0 +1,85 @@
+---
+import Base from '../../layouts/Base.astro';
+import '../home/home.css';
+import Hero from '../home/Hero.astro';
+import Stats from '../home/Stats.astro';
+import DeadlineCards from '../home/DeadlineCards.astro';
+import PlannerCards from '../home/PlannerCards.astro';
+import ToolCards from '../home/ToolCards.astro';
+import ScenarioCards from '../home/ScenarioCards.astro';
+import CountyCards from '../home/CountyCards.astro';
+import TravelCards from '../home/TravelCards.astro';
+import RecentCards from '../home/RecentCards.astro';
+import HowWeWork from '../home/HowWeWork.astro';
+import { byCounty, closingSoon, recentlyVerified } from '../../lib/browse';
+import { today } from '../../lib/dates';
+import { homeSections, homeStats, type HomeInput } from '../../lib/home-sections';
+import { COUNTIES } from '../../lib/schema';
+import { guidesFor, plansFor, subsidiesFor } from '../../lib/localized';
+import { TOOL_LINKS, planLinks } from '../../lib/nav';
+import { scenariosFor } from '../../lib/scenarios';
+import type { Locale } from '../../lib/i18n';
+
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const L = {
+  zh: {
+    title: '出國旅遊攻略與台灣補助查詢 | NowGist',
+    description: '台灣政府補助與福利的金額、資格、截止日與資格檢查，加上出國簽證、入境、海關、退稅旅遊攻略。',
+    preparing: '資料整理中，敬請期待。', noClosing: (d: number) => `${d} 天內沒有即將截止的補助。`, noRecent: '目前還沒有新增的補助資料。',
+  },
+  en: {
+    title: 'Travel guides and Taiwan subsidy finder | NowGist',
+    description: 'Amounts, eligibility and deadlines of Taiwan government subsidies with an eligibility check, plus travel guides on visas, entry, customs and tax refunds.',
+    preparing: 'Data is being prepared.', noClosing: (d: number) => `No subsidies close within ${d} days.`, noRecent: 'No newly added subsidies yet.',
+  },
+}[locale];
+
+const CLOSING_WINDOW_DAYS = 30;
+const now = today();
+const all = subsidiesFor(locale);
+const planIds = plansFor(locale).map((p) => p.id);
+const links = planLinks(locale);
+const plans = Object.keys(links).filter((id) => planIds.includes(id)).map((id) => links[id]!);
+const closing = closingSoon(all, now, CLOSING_WINDOW_DAYS);
+const recent = recentlyVerified(all, 6);
+
+const guides = guidesFor(locale);
+
+const input: HomeInput = {
+  guideCount: guides.length,
+  subsidyCount: all.length,
+  closingCount: closing.length,
+  recentCount: recent.length,
+  planIds,
+  toolCount: TOOL_LINKS.length,
+};
+const sections = homeSections(input);
+const stats = homeStats({ ...input, countiesWithData: COUNTIES.filter((c) => byCounty(all, c).length > 0).length });
+---
+<Base title={L.title} description={L.description} locale={locale} wide>
+  {sections.map((id) => {
+    switch (id) {
+      case 'hero': return <Hero locale={locale} plan={plans[0] ?? null} hasGuides={guides.length > 0} />;
+      case 'stats': return (
+        <Stats locale={locale} stats={stats}>
+          {all.length === 0 && <p class="empty-note">{L.preparing}</p>}
+          {!sections.includes('closing') && <p class="empty-note" id="closing">{L.noClosing(CLOSING_WINDOW_DAYS)}</p>}
+          {!sections.includes('recent') && <p class="empty-note" id="recent">{L.noRecent}</p>}
+        </Stats>
+      );
+      case 'closing': return <DeadlineCards locale={locale} items={closing} today={now} windowDays={CLOSING_WINDOW_DAYS} />;
+      case 'planners': return <PlannerCards locale={locale} plans={plans} />;
+      case 'toolbox': return <ToolCards locale={locale} />;
+      case 'scenarios': return <ScenarioCards locale={locale} scenarios={scenariosFor(locale)} />;
+      case 'counties': return <CountyCards locale={locale} />;
+      case 'travel': return <TravelCards locale={locale} guides={guides} />;
+      case 'recent': return <RecentCards locale={locale} items={recent} />;
+      case 'how': return <HowWeWork locale={locale} />;
+      default: {
+        const unhandled: never = id;
+        throw new Error(`No homepage case for section id: ${unhandled}`);
+      }
+    }
+  })}
+</Base>

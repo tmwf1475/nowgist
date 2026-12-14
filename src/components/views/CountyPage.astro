@@ -1,0 +1,28 @@
+---
+import Base from '../../layouts/Base.astro';
+import SubsidyList from '../SubsidyList.astro';
+import { subsidiesFor } from '../../lib/localized';
+import { byCounty } from '../../lib/browse';
+import { sitePrefix } from '../../lib/guides-href';
+import type { Locale } from '../../lib/i18n';
+import { countyName } from '../../lib/labels';
+import type { County } from '../../lib/schema';
+
+interface Props { locale: Locale; county: County }
+const { locale, county } = Astro.props;
+const items = byCounty(subsidiesFor(locale), county);
+const name = countyName(county, locale);
+const base = sitePrefix(locale);
+const L = {
+  zh: { title: `${name}補助 | NowGist`, description: `${name}的地方補助與福利。`, back: '← 全部補助', scope: `${name}的地方補助` },
+  en: { title: `${name} subsidies | NowGist`, description: `Local subsidies and welfare in ${name}, Taiwan.`, back: '← All subsidies', scope: `local subsidies in ${name}` },
+}[locale];
+---
+<Base title={L.title} description={L.description} locale={locale} noindex={items.length === 0}>
+  <p><a href={`${base}/subsidies/`}>{L.back}</a></p>
+  <h1>{name}</h1>
+  {locale === 'en'
+    ? <p>Subsidies specific to {name}. For nationwide ones see <a href={`${base}/subsidies/`}>all subsidies</a>.</p>
+    : <p>這裡列出{name}專屬的補助；全國適用的補助請看<a href={`${base}/subsidies/`}>全部補助</a>。</p>}
+  <SubsidyList locale={locale} items={items} scope={L.scope} />
+</Base>

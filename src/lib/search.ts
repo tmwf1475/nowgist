@@ -1,8 +1,9 @@
 import type { Guide } from './guide-schema';
-import { TOPICS, destinationOf, topicOf } from './guide-taxonomy';
-import { guideHref } from './guides-href';
+import { destinationLabel, destinationOf, topicLabel, topicOf } from './guide-taxonomy';
+import { guideHref, sitePrefix } from './guides-href';
+import type { Locale } from './i18n/format';
 import type { SubsidyView } from './load';
-import { CATEGORY_LABELS } from './labels';
+import { countyName, labels } from './labels';
 import { SEARCH_NAMES } from './seo';
 import type { Category } from './schema';
 
@@ -89,30 +90,36 @@ export function search(entries: SearchEntry[], q: string, limit = Infinity): Sea
   return scored.slice(0, limit).map((x) => x.entry);
 }
 
-export function buildSearchIndex(items: SubsidyView[], guides: readonly Guide[] = []): SearchEntry[] {
-  const subsidies: SearchEntry[] = items.map((s) => ({
-    type: 'subsidy',
-    url: `/zh-tw/subsidies/${s.id}/`,
-    id: s.id,
-    name: s.name,
-    agency: s.agency,
-    summary: s.summary,
-    category: s.category,
-    counties: s.eligibility.counties ?? [],
-    // The common search name (if any) is an alias, so searching it finds the subsidy.
-    keywords: [CATEGORY_LABELS[s.category], ...(s.eligibility.counties ?? []), ...(SEARCH_NAMES[s.id] ? [SEARCH_NAMES[s.id]] : [])],
-  }));
-  const travel: SearchEntry[] = guides.map((g) => ({
-    type: 'guide',
-    url: guideHref(g.slug),
-    id: g.slug,
-    name: g.title,
-    agency: '',
-    summary: `${g.description} ${g.summary.join(' ')}`,
-    category: 'travel',
-    counties: [],
-    keywords: [g.region, destinationOf(g.region).label, '旅遊', '出國'],
-    label: `${destinationOf(g.region).label}・${TOPICS[topicOf(g)]}`,
-  }));
+export function buildSearchIndex(items: SubsidyView[], guides: readonly Guide[] = [], locale: Locale = 'zh'): SearchEntry[] {
+  const subsidies: SearchEntry[] = items.map((s) => {
+    const counties = (s.eligibility.counties ?? []).map((c) => countyName(c, locale));
+    return {
+      type: 'subsidy',
+      url: `${sitePrefix(locale)}/subsidies/${s.id}/`,
+      id: s.id,
+      name: s.name,
+      agency: s.agency,
+      summary: s.summary,
+      category: s.category,
+      counties,
+      // The common search name (Chinese only) is an alias, so searching it finds the subsidy.
+      keywords: [labels(locale).category[s.category], ...counties, ...(locale === 'zh' && SEARCH_NAMES[s.id] ? [SEARCH_NAMES[s.id]] : [])],
+    };
+  });
+  const travel: SearchEntry[] = guides.map((g) => {
+    const dest = destinationLabel(destinationOf(g.region), locale);
+    return {
+      type: 'guide',
+      url: guideHref(g.slug, locale),
+      id: g.slug,
+      name: g.title,
+      agency: '',
+      summary: `${g.description} ${g.summary.join(' ')}`,
+      category: 'travel',
+      counties: [],
+      keywords: locale === 'en' ? [dest, 'travel', 'abroad'] : [g.region, dest, '旅遊', '出國'],
+      label: `${dest}${locale === 'en' ? ' · ' : '・'}${topicLabel(topicOf(g), locale)}`,
+    };
+  });
   return [...subsidies, ...travel];
 }

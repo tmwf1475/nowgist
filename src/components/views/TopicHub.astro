@@ -1,0 +1,26 @@
+---
+import GuideHub from '../GuideHub.astro';
+import { destinationHref, destinationLabel, destinationOf, usedDestinations } from '../../lib/guide-taxonomy';
+import type { Guide } from '../../lib/guide-schema';
+import type { Locale } from '../../lib/i18n';
+import { joinList } from '../../lib/labels';
+
+interface Props { locale: Locale; name: string; guides: Guide[]; noAlternate?: boolean }
+const { locale, name, guides, noAlternate } = Astro.props;
+const groups = usedDestinations(guides).map((d) => ({ heading: destinationLabel(d, locale), href: destinationHref(d.id, locale), guides: guides.filter((g) => destinationOf(g.region).id === d.id) }));
+const places = joinList(groups.slice(0, 5).map((g) => g.heading), locale);
+const n = guides.length;
+const L = {
+  zh: {
+    title: `${name}旅遊攻略：出國前必看（${n} 篇） | NowGist`,
+    description: `各國${name}重點整理：${places}等，共 ${n} 篇，每篇附來源與查核日期。`,
+    intro: `共 ${n} 篇，依目的地排列。每篇都附來源與查核日期。`,
+  },
+  en: {
+    title: `${name}: what to know before you travel | NowGist`,
+    description: `${name} for ${places} and more: ${n} guides, each with sources and a check date.`,
+    intro: `${n} guides, grouped by destination. Each lists its sources and check date.`,
+  },
+}[locale];
+---
+<GuideHub locale={locale} name={name} title={L.title} description={L.description} intro={L.intro} groups={groups} noAlternate={noAlternate} />
