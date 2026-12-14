@@ -1,0 +1,57 @@
+{
+  "slug": "switzerland-cash",
+  "title": "瑞士帶現金：不必主動申報，但可能被詢問",
+  "description": "瑞士海關不要求主動申報現金；被查到或懷疑攜帶 1 萬瑞郎以上，要說明身分、來源與用途。",
+  "region": "歐洲",
+  "checked": "2026-12-14",
+  "summary": [
+    "金額沒有上限，不必主動申報。",
+    "1 萬瑞郎以上被問到要如實說明。",
+    "可能被登錄資料。",
+    "有洗錢嫌疑可暫扣。"
+  ],
+  "sections": [
+    {
+      "heading": "規定",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "瑞士聯邦海關：現金與外幣、不記名票券可不限金額進出與過境，無申報義務。",
+          "sources": [
+            "bazg"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "受查時若持有或疑似持有 1 萬瑞郎以上，須告知身分、資金來源、用途與實質受益人。",
+          "sources": [
+            "bazg"
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "從台灣出境仍有台灣的現金申報規定，別只看瑞士。"
+        }
+      ]
+    }
+  ],
+  "faq": [],
+  "sources": [
+    {
+      "id": "bazg",
+      "name": "瑞士聯邦海關與邊境安全局：現金、外幣與證券",
+      "url": "https://www.bazg.admin.ch/bazg/en/home/information-individuals/bans--restrictions-and-authorisations/cash--foreign-currencies--securities.html",
+      "official": true,
+      "quotes": [
+        "Unrestricted amounts of cash",
+        "You are not obliged to declare this",
+        "carrying CHF 10,000 or more",
+        "cash may be temporarily seized"
+      ]
+    }
+  ],
+  "related": [
+    "taiwan-cash-limit",
+    "europe-ees-etias"
+  ]
+}
