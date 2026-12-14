@@ -1,0 +1,94 @@
+{
+  "slug": "hong-kong-customs",
+  "title": "去香港菸酒怎麼帶：19 支香菸，電子煙別帶",
+  "description": "香港免稅菸只有 19 支；30 度以上烈酒 1 公升；另類吸煙產品（含電子煙、加熱煙）2026 年 4 月 30 日起公眾地方管有即違法。",
+  "region": "港澳中國",
+  "checked": "2026-12-14",
+  "summary": [
+    "18 歲以上免稅：香菸 19 支，或雪茄 1 支／25 公克，或其他煙草 25 公克。",
+    "30 度以上酒類 1 公升（香港身分證持有人另有停留時間條件）。",
+    "電子煙、加熱煙等另類吸煙產品禁止進口。",
+    "2026 年 4 月 30 日起公眾地方管有指定另類吸煙產品也違法。"
+  ],
+  "sections": [
+    {
+      "heading": "免稅額",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "品項",
+            "限量（18 歲以上）"
+          ],
+          "rows": [
+            [
+              "香菸",
+              "19 支"
+            ],
+            [
+              "雪茄",
+              "1 支或 25 公克"
+            ],
+            [
+              "其他煙草",
+              "25 公克"
+            ],
+            [
+              "30 度以上酒類",
+              "1 公升"
+            ]
+          ],
+          "sources": [
+            "cus"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "電子煙與加熱煙",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "衛生署控煙酒辦公室：2026 年 4 月 30 日起，任何人不得在公眾地方管有指定另類吸煙產品，或使用啟動中的另類吸煙產品。",
+          "sources": [
+            "taco"
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "少量非商業用途可罰定額 3,000 港元；超量會改以檢控處理。",
+          "sources": [
+            "taco"
+          ]
+        }
+      ]
+    }
+  ],
+  "faq": [],
+  "sources": [
+    {
+      "id": "cus",
+      "name": "香港海關：旅客免稅優惠",
+      "url": "https://www.customs.gov.hk/en/service-enforcement-information/passenger-clearance/duty-free-concessions/index.html",
+      "official": true,
+      "quotes": [
+        "19 cigarettes; or 1 cigar or 25 grams of cigars; or 25 grams of other manufactured tobacco",
+        "1 litre of alcoholic liquor with an alcoholic strength above 30% by volume"
+      ]
+    },
+    {
+      "id": "taco",
+      "name": "香港衛生署控煙酒辦公室：控煙法例",
+      "url": "https://www.taco.gov.hk/t/english/legislation/legislation_asp.html",
+      "official": true,
+      "quotes": [
+        "Starting 30 April 2026, no person may possess a specified alternative smoking product in a public place",
+        "$3,000 fixed penalty for cases involving small quantities"
+      ]
+    }
+  ],
+  "related": [
+    "hong-kong-pre-arrival",
+    "macau-entry"
+  ]
+}
