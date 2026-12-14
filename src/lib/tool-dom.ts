@@ -1,4 +1,4 @@
-import { formatMoney, type Locale } from './i18n';
+import { formatMoney, type Locale } from './i18n/format';
 
 export function el(tag: string, text?: string, cls?: string): HTMLElement {
   const n = document.createElement(tag);
@@ -31,4 +31,17 @@ export function todayTaipei(): string {
 
 export function showResult(out: HTMLElement, nodes: HTMLElement[]): void {
   out.replaceChildren(...nodes);
+}
+
+/** Removes aria-invalid from every control under `root`. */
+export function clearInvalid(root: ParentNode): void {
+  root.querySelectorAll('[aria-invalid]').forEach((n) => n.removeAttribute('aria-invalid'));
+}
+
+/** Writes the localized message into the alert element, marks the offending controls and (by default) moves focus to the message. */
+export function showError(err: HTMLElement, msg: string, bad: (Element | null)[] = [], focus = true): void {
+  err.textContent = msg;
+  err.hidden = false;
+  for (const b of bad) b?.setAttribute('aria-invalid', 'true');
+  if (focus) err.focus();
 }

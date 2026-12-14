@@ -1,4 +1,5 @@
 import { describe, expect, it } from 'vitest';
+import { SEARCH_NAMES } from '../src/lib/seo';
 import { buildSearchIndex, expandQuery, normalize, search, type SearchEntry } from '../src/lib/search';
 import { loadSubsidies } from '../src/lib/load';
 
@@ -51,5 +52,24 @@ describe('buildSearchIndex', () => {
     expect(rent.keywords).toContain('住宅與租屋');
     expect(rent.keywords).toContain('臺北市');
     expect(rent.counties).toEqual(['臺北市', '新北市']);
+  });
+});
+
+describe('buildSearchIndex (search-name aliases)', () => {
+  it('adds the common search name as a keyword so searching it finds the subsidy', () => {
+    const idx = buildSearchIndex(loadSubsidies('data/subsidies', '2026-12-10'));
+    for (const [id, alias] of Object.entries(SEARCH_NAMES)) {
+      expect(idx.find((x) => x.id === id)!.keywords, id).toContain(alias);
+    }
+    // 長照服務 is in neither the name nor the summary: only the alias can find it.
+    const ltc = idx.find((x) => x.id === 'long-term-care-services')!;
+    expect(`${ltc.name}${ltc.summary}${ltc.agency}`).not.toContain('長照服務');
+    expect(search(idx, '長照服務').map((x) => x.id)).toContain('long-term-care-services');
+    const withoutAlias = idx.map((x) => ({ ...x, keywords: x.keywords.filter((k) => k !== SEARCH_NAMES[x.id]) }));
+    expect(search(withoutAlias, '長照服務').map((x) => x.id)).not.toContain('long-term-care-services');
+  });
+  it('fixture entries without a search name keep only category and county keywords', () => {
+    const idx = buildSearchIndex(loadSubsidies('tests/fixtures/site', '2026-12-10'));
+    expect(idx.find((x) => x.id === 'sample-senior')!.keywords).toEqual(['長者照顧']);
   });
 });

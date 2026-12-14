@@ -30,7 +30,7 @@ const keys: [string, string, string][] = [
     <button type="submit" disabled aria-label={s.equals}>=</button>
   </div>
 </form>
-<p id="tool-error" class="notice" role="alert" hidden></p>
+<p id="tool-error" class="notice" role="alert" tabindex="-1" hidden></p>
 <div id="tool-out" aria-live="polite"></div>
 <section id="calc-history" hidden>
   <h2>{s.historyTitle}</h2>
@@ -47,8 +47,8 @@ const keys: [string, string, string][] = [
 </style>
 <script>
   import { evaluate } from '../../lib/calc';
-  import { fmt } from '../../lib/i18n';
-  import { el, pageLocale, showResult } from '../../lib/tool-dom';
+  import { fmt } from '../../lib/i18n/format';
+  import { el, pageLocale, showError, showResult } from '../../lib/tool-dom';
 
   const form = document.getElementById('tool-form') as HTMLFormElement | null;
   const out = document.getElementById('tool-out');
@@ -62,7 +62,8 @@ const keys: [string, string, string][] = [
     const list = histBox.querySelector('ol')!;
     const history: string[] = [];
     const clearErr = () => { err.hidden = true; field.removeAttribute('aria-invalid'); };
-    const fail = (msg: string) => { err.textContent = msg; err.hidden = false; field.setAttribute('aria-invalid', 'true'); out.replaceChildren(); };
+    // Only submit calls fail(), so focus moves to the message only for an explicit "=" / Enter, never while typing or using the keypad.
+    const fail = (msg: string) => { out.replaceChildren(); showError(err, msg, [field]); };
     const errMsg = (e: string) => (e === 'empty' ? m.errEmpty! : e === 'division by zero' ? m.errDivZero! : m.errGeneric!);
     form.addEventListener('input', clearErr);
     form.addEventListener('click', (ev) => {

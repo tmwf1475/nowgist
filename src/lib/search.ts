@@ -1,5 +1,6 @@
 import type { SubsidyView } from './load';
 import { CATEGORY_LABELS } from './labels';
+import { SEARCH_NAMES } from './seo';
 import type { Category } from './schema';
 
 export interface SearchEntry {
@@ -66,6 +67,7 @@ export function buildSearchIndex(items: SubsidyView[]): SearchEntry[] {
     summary: s.summary,
     category: s.category,
     counties: s.eligibility.counties ?? [],
-    keywords: [CATEGORY_LABELS[s.category], ...(s.eligibility.counties ?? [])],
+    // The common search name (if any) is an alias, so searching it finds the subsidy.
+    keywords: [CATEGORY_LABELS[s.category], ...(s.eligibility.counties ?? []), ...(SEARCH_NAMES[s.id] ? [SEARCH_NAMES[s.id]] : [])],
   }));
 }

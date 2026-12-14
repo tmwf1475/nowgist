@@ -76,7 +76,7 @@ const hasLaidOffPlan = !isEn && loadPlans().some((p) => p.id === 'laid-off');
 <script type="application/json" data-i18n set:html={jsonForScript(i18n)} />
 <script>
   import { RULES, unemploymentBenefit } from '../../lib/unemployment';
-  import { fmt, plural } from '../../lib/i18n';
+  import { fmt, plural } from '../../lib/i18n/format';
   import { el, fmtMoney, pageLocale, showResult, textField } from '../../lib/tool-dom';
 
   const LAW = 'https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0050021';

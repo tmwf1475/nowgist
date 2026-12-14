@@ -232,3 +232,27 @@ export function homeToolCardProblems(distDir: string, homeRel: string, indexHref
   if (band.find(`.section-more a[href="${indexHref}"]`).length === 0) problems.push(`${homeRel}: missing "all tools" link to ${indexHref}`);
   return problems;
 }
+
+export const SUBSIDY_SECTIONS = ['誰能領', '領多少', '怎麼申請'] as const;
+
+/** Every subsidy page has a unique title ending in "| NowGist", a non-empty meta description, a canonical link, and the 誰能領／領多少／怎麼申請 h2 headings in that order. */
+export function subsidyPageProblems(distDir: string, subsidyIds: string[]): string[] {
+  const problems: string[] = [];
+  const titles = new Map<string, string>();
+  for (const id of subsidyIds) {
+    const rel = `zh-tw/subsidies/${id}/index.html`;
+    const file = join(distDir, rel);
+    if (!existsSync(file)) continue; // reported by missingPages
+    const $ = cheerio.load(readFileSync(file, 'utf8'));
+    const title = $('head title').text().trim();
+    if (!title.endsWith('| NowGist')) problems.push(`${rel}: title "${title}" must end with "| NowGist"`);
+    const other = titles.get(title);
+    if (other) problems.push(`${rel}: title "${title}" duplicates ${other}`);
+    else titles.set(title, rel);
+    if (!($('meta[name="description"]').attr('content') ?? '').trim()) problems.push(`${rel}: empty meta description`);
+    if ($('link[rel="canonical"]').length !== 1) problems.push(`${rel}: expected one canonical link`);
+    const headings = $('main h2').map((_i, h) => $(h).text().trim()).get().filter((h) => (SUBSIDY_SECTIONS as readonly string[]).includes(h));
+    if (headings.join('/') !== SUBSIDY_SECTIONS.join('/')) problems.push(`${rel}: h2 sections must be ${SUBSIDY_SECTIONS.join('、')} in order (found ${headings.join('、') || 'none'})`);
+  }
+  return problems;
+}

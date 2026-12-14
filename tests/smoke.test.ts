@@ -2,7 +2,7 @@ import { mkdirSync, mkdtempSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { dirname, join } from 'node:path';
 import { describe, expect, it } from 'vitest';
-import { sitemapLocs, sitemapProblems, englishPageProblems, checkFormIsInert, planFormsAreInert, findBrokenLinks, homeToolCardProblems, toolFormsAreInert, toolsIndexProblems, missingExtraPages, missingNoindex, missingPages, splitByEmpty, unexpectedNoindex } from '../src/lib/smoke';
+import { sitemapLocs, sitemapProblems, englishPageProblems, checkFormIsInert, planFormsAreInert, findBrokenLinks, homeToolCardProblems, toolFormsAreInert, toolsIndexProblems, missingExtraPages, missingNoindex, missingPages, splitByEmpty, subsidyPageProblems, unexpectedNoindex } from '../src/lib/smoke';
 
 function site(files: Record<string, string>) {
   const dir = mkdtempSync(join(tmpdir(), 'nowgist-dist-'));
@@ -284,5 +284,34 @@ describe('toolFormsAreInert and required home links', () => {
     const dir = site({ 'h/index.html': '<section id="toolbox"><ul><li class="card"><a href="/x/">x</a></li></ul><p class="section-more"><a href="/t/">all</a></p></section>' });
     expect(homeToolCardProblems(dir, 'h/index.html', '/t/', 8, ['/x/'])).toEqual([]);
     expect(homeToolCardProblems(dir, 'h/index.html', '/t/', 8, ['/y/'])).toHaveLength(1);
+  });
+});
+
+describe('subsidyPageProblems', () => {
+  const page = (title: string, h2s: string[], extra = '<meta name="description" content="摘要"><link rel="canonical" href="https://x/">') =>
+    `<html><head><title>${title}</title>${extra}</head><body><main>${h2s.map((h) => `<h2>${h}</h2>`).join('')}</main></body></html>`;
+
+  it('passes unique titles with the three sections in order', () => {
+    const dir = site({
+      'zh-tw/subsidies/a/index.html': page('甲｜誰能領、領多少、怎麼申請 | NowGist', ['誰能領', '領多少', '怎麼申請', '原文依據']),
+      'zh-tw/subsidies/b/index.html': page('乙 | NowGist', ['誰能領', '領多少', '怎麼申請']),
+    });
+    expect(subsidyPageProblems(dir, ['a', 'b'])).toEqual([]);
+  });
+
+  it('reports duplicate titles, missing or misordered sections, and missing head tags', () => {
+    const dir = site({
+      'zh-tw/subsidies/a/index.html': page('甲 | NowGist', ['誰能領', '領多少', '怎麼申請']),
+      'zh-tw/subsidies/b/index.html': page('甲 | NowGist', ['領多少', '誰能領', '怎麼申請']),
+      'zh-tw/subsidies/c/index.html': page('丙', ['誰能領'], ''),
+    });
+    expect(subsidyPageProblems(dir, ['a', 'b', 'c', 'missing'])).toEqual([
+      'zh-tw/subsidies/b/index.html: title "甲 | NowGist" duplicates zh-tw/subsidies/a/index.html',
+      'zh-tw/subsidies/b/index.html: h2 sections must be 誰能領、領多少、怎麼申請 in order (found 領多少、誰能領、怎麼申請)',
+      'zh-tw/subsidies/c/index.html: title "丙" must end with "| NowGist"',
+      'zh-tw/subsidies/c/index.html: empty meta description',
+      'zh-tw/subsidies/c/index.html: expected one canonical link',
+      'zh-tw/subsidies/c/index.html: h2 sections must be 誰能領、領多少、怎麼申請 in order (found 誰能領)',
+    ]);
   });
 });
