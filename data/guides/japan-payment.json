@@ -1,0 +1,76 @@
+{
+  "slug": "japan-payment",
+  "title": "去日本要帶多少現金：刷卡、行動支付與 IC 卡",
+  "description": "日本無現金支付越來越普及，但偏遠地區部分店家和旅館仍只收現金；IC 卡押金多為 500 日圓。",
+  "region": "日本",
+  "checked": "2026-12-14",
+  "summary": [
+    "偏遠地區有些店家、旅館只收現金，要備一些日圓。",
+    "Visa、JCB、Mastercard 接受度最高。",
+    "海外行動支付（Apple Pay 等）有時不能用。",
+    "一般 IC 卡要押金，多為 500 日圓；售票機只收現金。"
+  ],
+  "sections": [
+    {
+      "heading": "刷卡與行動支付",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "海外發行的信用卡可在合作店家使用，市區大型飯店、百貨、購物中心和餐廳通常可刷。",
+          "sources": [
+            "jnto"
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "Apple Pay、Google Pay、支付寶等海外行動支付有時不能使用，請準備現金備用。",
+          "sources": [
+            "jnto"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "IC 交通卡",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "一般實體 IC 卡購買時要押金，大多為 500 日圓，退卡可返還。車站售票機購卡與加值只收現金。",
+          "sources": [
+            "jnto"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "也有為外國旅客設計、免押金的 IC 卡（如 Welcome Suica、PASMO PASSPORT），但有使用期限，存入的金額不能退。",
+          "sources": [
+            "jnto"
+          ]
+        }
+      ]
+    }
+  ],
+  "faq": [],
+  "sources": [
+    {
+      "id": "jnto",
+      "name": "日本政府觀光局（JNTO）：日本的無現金支付",
+      "url": "https://www.japan.travel/en/plan/cashless-payments-in-japan/",
+      "official": true,
+      "quotes": [
+        "特別是偏遠地區，店家甚至旅館仍只接受現金",
+        "Visa、JCB 和 Mastercard 卡在日本是接受度最高的信用卡",
+        "有時不能使用 Apple Pay、Google Pay 和支付寶",
+        "大多為 500 日圓，而且退卡時可返還",
+        "僅接受現金付款",
+        "無須押金的 IC 旅遊卡",
+        "存入卡片的金額也無法退款",
+        "PASMO PASSPORT"
+      ]
+    }
+  ],
+  "related": [
+    "suica-card",
+    "jr-pass"
+  ]
+}

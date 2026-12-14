@@ -78,6 +78,13 @@
             "faq",
             "exit"
           ]
+        },
+        {
+          "type": "p",
+          "text": "這類物品可以先用海關的線上系統（旅客申報E指通 MI50）預先登記，網址列在臺北關頁面。",
+          "sources": [
+            "mi50"
+          ]
         }
       ]
     }
@@ -105,6 +112,16 @@
         "申報者可全數攜出",
         "輸出許可證",
         "「各別計算」且「無年齡限制」"
+      ]
+    },
+    {
+      "id": "mi50",
+      "name": "財政部關務署臺北關：旅客申報E指通（MI50）",
+      "url": "https://web.customs.gov.tw/taipei/singlehtml/ae4fded073c24a2bb4d6f420276ab2c1?cntId=aa2a621146914d07b1d288427dcaca74",
+      "official": true,
+      "quotes": [
+        "入出境旅客線上預先申報登記洗錢防制物品",
+        "portal.sw.nat.gov.tw"
       ]
     },
     {
