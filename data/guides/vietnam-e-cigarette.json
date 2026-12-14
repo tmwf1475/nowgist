@@ -1,0 +1,65 @@
+{
+  "slug": "vietnam-e-cigarette",
+  "title": "越南全面禁電子菸：使用罰 300 到 500 萬越南盾",
+  "description": "越南自 2025 年起禁止電子菸與加熱菸；使用者依 90/2026 號法令罰 3,000,000 至 5,000,000 越南盾。",
+  "region": "東南亞",
+  "checked": "2026-12-14",
+  "summary": [
+    "越南禁止電子菸和加熱菸。",
+    "使用者罰 300 萬至 500 萬越南盾。",
+    "讓別人在自己管理的地方使用，罰 500 萬至 1,000 萬越南盾。",
+    "出發時就不要帶。"
+  ],
+  "sections": [
+    {
+      "heading": "罰款",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "行為",
+            "罰款（越南盾）"
+          ],
+          "rows": [
+            [
+              "使用電子菸、加熱菸",
+              "3,000,000–5,000,000"
+            ],
+            [
+              "容留他人在管理場所使用",
+              "5,000,000–10,000,000"
+            ]
+          ],
+          "sources": [
+            "gov"
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "加熱菸（例如 IQOS 類）也在禁止範圍，台灣或日本能用的裝置不要帶過去。",
+          "sources": [
+            "gov"
+          ]
+        }
+      ]
+    }
+  ],
+  "faq": [],
+  "sources": [
+    {
+      "id": "gov",
+      "name": "越南政府入口網：電子菸與加熱菸罰則",
+      "url": "https://xaydungchinhsach.chinhphu.vn/hanh-vi-su-dung-chua-chap-thuoc-la-dien-tu-thuoc-la-nung-nong-bi-phat-bao-nhieu-tien-119260406120632868.htm",
+      "official": true,
+      "quotes": [
+        "Nghị định số 90/2026/NĐ-CP",
+        "từ 3.000.000 đồng đến 5.000.000 đồng đối với hành vi sử dụng thuốc lá điện tử, thuốc lá nung nóng",
+        "Phạt tiền từ 5.000.000 đồng đến 10.000.000 đồng đối với hành vi chứa chấp"
+      ]
+    }
+  ],
+  "related": [
+    "vietnam-evisa",
+    "thailand-e-cigarette"
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "slug": "korea-customs",
+  "title": "入境韓國：免稅額度、線上申報與旅遊熱線",
+  "description": "每人免稅總額 800 美元；酒 2 瓶合計 2 公升且 400 美元以內、香菸 200 支；遇到問題可打 1330 旅遊熱線。",
+  "region": "韓國",
+  "checked": "2026-12-14",
+  "summary": [
+    "免稅總額每人 800 美元。",
+    "酒類：2 瓶、合計 2 公升、價值 400 美元以內。",
+    "香菸 200 支、香水 100 ml。",
+    "19 歲以下沒有菸酒免稅。"
+  ],
+  "sections": [
+    {
+      "heading": "免稅限量（每人）",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "品項",
+            "限量"
+          ],
+          "rows": [
+            [
+              "一般物品總額",
+              "800 美元"
+            ],
+            [
+              "酒",
+              "2 瓶，合計 2 公升且 400 美元以內"
+            ],
+            [
+              "香菸",
+              "200 支"
+            ],
+            [
+              "香水",
+              "100 ml"
+            ]
+          ],
+          "sources": [
+            "vk"
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "韓國海關部分英文舊頁面仍寫酒類 1 瓶、1 公升；這裡採韓國觀光公社較新的說明，若要帶超過 1 瓶，出發前請再確認海關公告。",
+          "sources": [
+            "vk",
+            "kcs"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "線上申報",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "可以在抵達前用韓國旅客海關申報 App 或網站填寫，入境時掃 QR code；一家人填一份即可。",
+          "sources": [
+            "vk"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "遇到問題",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "韓國旅遊熱線 1330（從國外撥打 +82-2-1330），提供中文、英文、日文等語言。",
+          "sources": [
+            "vk"
+          ]
+        }
+      ]
+    }
+  ],
+  "faq": [],
+  "sources": [
+    {
+      "id": "vk",
+      "name": "韓國觀光公社 VISITKOREA：入境說明",
+      "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=140627",
+      "official": true,
+      "quotes": [
+        "purchases valued up to USD 800 in total",
+        "Limited up to the value of USD 400, 2 bottles, 2 liters in total per person",
+        "Limited to 200 cigarettes",
+        "Travelers ages 19 and younger cannot receive tax exemption",
+        "Families need to submit only one form",
+        "1330 Korea Travel Hotline: +82-2-1330"
+      ]
+    },
+    {
+      "id": "kcs",
+      "name": "韓國關稅廳：旅客個人物品免稅額",
+      "url": "https://www.customs.go.kr/english/cm/cntnts/cntntsView.do?mi=8028&cntntsId=2716",
+      "official": true,
+      "quotes": [
+        "Not more than 1L, Not more than US$400"
+      ]
+    }
+  ],
+  "related": [
+    "korea-e-arrival",
+    "korea-tax-refund"
+  ]
+}

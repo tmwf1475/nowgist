@@ -1,0 +1,92 @@
+{
+  "slug": "korea-transport-card",
+  "title": "韓國交通卡 T-money：哪裡買、剩下的錢怎麼退",
+  "description": "T-money 等交通卡可在便利商店購買加值；T-money 餘額超過 5 萬韓元要到首爾站附近的服務中心退。",
+  "region": "韓國",
+  "checked": "2026-12-14",
+  "summary": [
+    "T-money、EZL 卡可在全國便利商店購買與加值。",
+    "可搭大眾運輸，也能在貼有標誌的商店付款。",
+    "T-money 餘額超過 50,000 韓元要到首爾站 10 號出口附近的 Tmoney Town 退。",
+    "沒有韓國銀行帳戶退款較麻煩，建議出境前用完。"
+  ],
+  "sections": [
+    {
+      "heading": "買卡與加值",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "T-money 與 EZL 卡在便利商店可以購買和加值，能用在大眾運輸和合作店家。",
+          "sources": [
+            "vk"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "另有給外國人的 Mpass：1 天 15,000、2 天 23,000、3 天 30,500、5 天 47,500、7 天 64,500 韓元，只收韓元現金，每天最多搭 20 次。",
+          "sources": [
+            "vk"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "退款",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "卡別",
+            "退款方式"
+          ],
+          "rows": [
+            [
+              "T-money",
+              "超過 50,000 韓元到首爾站 10 號出口附近 Tmoney Town；較小金額可在便利商店"
+            ],
+            [
+              "EZL",
+              "便利商店只能退 20,000 韓元以下"
+            ],
+            [
+              "WOWPASS",
+              "在 WOWPASS 自助機提領韓元"
+            ]
+          ],
+          "sources": [
+            "vk"
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "規定與價格可能變動，韓國觀光公社該頁最後更新於 2026 年 8 月。",
+          "sources": [
+            "vk"
+          ]
+        }
+      ]
+    }
+  ],
+  "faq": [],
+  "sources": [
+    {
+      "id": "vk",
+      "name": "韓國觀光公社 VISITKOREA：交通卡",
+      "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=140663",
+      "official": true,
+      "quotes": [
+        "You can purchase and load these cards at convenience stores nationwide",
+        "1-day pass (15,000 won), 2-day pass (23,000 won), 3-day pass (30,500 won), 5-day pass (47,500 won), and 7-day pass (64,500 won)",
+        "can only be purchased in Korean won cash",
+        "refunds of over 50,000 won must be processed at Tmoney Town near Seoul Station Exit 10",
+        "only refunds under 20,000 won are available at convenience stores",
+        "WOWPASS kiosk",
+        "This page was last updated in August 2026"
+      ]
+    }
+  ],
+  "related": [
+    "korea-tax-refund",
+    "korea-k-eta"
+  ]
+}
