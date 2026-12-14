@@ -1,0 +1,67 @@
+{
+  "slug": "korea-e-arrival",
+  "title": "韓國電子入境卡：抵達前 3 天內線上填",
+  "description": "赴韓旅客可在抵達 3 天內於官網填寫 e-Arrival Card；持有效 K-ETA 或居留證者免填。",
+  "region": "韓國",
+  "checked": "2026-12-14",
+  "summary": [
+    "抵達韓國日前 3 天內（以韓國時間計算）可線上填寫。",
+    "持有效 K-ETA、居留證或電子團體簽證者免填。",
+    "台灣旅客若使用 K-ETA 豁免、沒有申請 K-ETA，就要留意填入境卡。",
+    "官網：e-arrivalcard.go.kr。"
+  ],
+  "sections": [
+    {
+      "heading": "什麼時候填",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "以韓國時間計算，抵達前 3 天內可以送出。例如 1 月 31 日抵達，最早 1 月 29 日可填。",
+          "sources": [
+            "vk"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "誰免填",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "持有效居留證（含永久居留）、K-ETA 或電子團體簽證的旅客免填。",
+          "sources": [
+            "vk"
+          ]
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "送出後要列印嗎？",
+      "a": "韓國觀光公社說明：成功送出後，通關時不需要出示。",
+      "sources": [
+        "vk"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "vk",
+      "name": "韓國觀光公社 VISITKOREA：入境說明",
+      "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=140627",
+      "official": true,
+      "quotes": [
+        "E-Arrival card submission is accepted within three days of your arrival in Korea based on KST",
+        "if you are arriving on January 31, the earliest you can turn in your submission is on January 29",
+        "K-ETA, or e-Group visa",
+        "www.e-arrivalcard.go.kr",
+        "it is not required for presentation upon immigration clearance"
+      ]
+    }
+  ],
+  "related": [
+    "korea-k-eta",
+    "taiwan-passport-visa-free"
+  ]
+}

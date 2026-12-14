@@ -42,4 +42,4 @@ Batched by how good the sources are. A batch is written only when every number c
 
 Overlaps to merge when written: 4/39, 11/37, 9/48, 10/1.
 
-Written so far: batch 1 (12 articles) and, from batch 2 and the batch 1 leftover, 9/48, 16, 17, 19, 21, 24, 30, 31, 33 (Hong Kong only), 35, 36, 46. Not yet written: 4, 5, 20, 22, 23, 27, 32 (official site blocked), 33 (Macau), 34, 45 (official site blocked).
+Written so far (33 articles): all of batch 1, plus from the list 4, 9/48, 16, 17, 19, 21, 22 (passport only), 24, 27, 30, 31, 32, 33, 35, 36, 39 (Japan only), 40, 45, 46, 47. Not yet written: 5 (official site blocked), 6, 14, 15, 20, 23, 29, 34 (official site blocked), 38 (official site blocked), and batch 4.
