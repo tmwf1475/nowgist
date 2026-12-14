@@ -1,12 +1,13 @@
 ---
 import { buildNav } from '../lib/nav';
 import { loadPlans } from '../lib/plans';
+import { loadGuides } from '../lib/guides';
 import { fmt, t, type Locale } from '../lib/i18n';
 
 interface Props { locale?: Locale }
 const { locale = 'zh' } = Astro.props;
 const s = t(locale);
-const NAV = buildNav(loadPlans().map((p) => p.id), locale);
+const NAV = buildNav(loadPlans().map((p) => p.id), locale, loadGuides().length > 0);
 ---
 <button id="menu-btn" class="menu-btn" aria-expanded="false" aria-controls="main-nav">{s.nav.menuButton}</button>
 <nav id="main-nav" class="main-nav" aria-label={s.nav.mainLabel}>

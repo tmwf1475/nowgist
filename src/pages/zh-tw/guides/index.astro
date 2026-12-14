@@ -1,0 +1,27 @@
+---
+import Base from '../../../layouts/Base.astro';
+import { loadGuides, guideHref } from '../../../lib/guides';
+
+const guides = loadGuides();
+const regions = [...new Set(guides.map((g) => g.region))].sort((a, b) => a.localeCompare(b, 'zh-Hant'));
+---
+<Base
+  title="旅遊攻略：出國入境、簽證與退稅規定 | NowGist"
+  description="出國前要知道的入境、簽證、退稅與行李規定，每篇附官方來源與查核日期。"
+  lang="zh-Hant-TW"
+  noindex={guides.length === 0}
+>
+  <h1>旅遊攻略</h1>
+  <p>出國前要知道的入境、簽證、退稅與行李規定。每篇都列出來源與查核日期。</p>
+  {guides.length === 0 && <p class="notice">文章整理中。</p>}
+  {regions.map((region) => (
+    <section>
+      <h2>{region}</h2>
+      <ul>
+        {guides.filter((g) => g.region === region).map((g) => (
+          <li><a href={guideHref(g.slug)}>{g.title}</a><br /><small>{g.description}（查核日期 {g.checked}）</small></li>
+        ))}
+      </ul>
+    </section>
+  ))}
+</Base>

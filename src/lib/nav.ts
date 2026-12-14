@@ -52,7 +52,7 @@ function toolGroups(locale: Locale): NavGroup[] {
   });
 }
 
-export function buildNav(planIds: readonly string[], locale: Locale = 'zh'): NavItem[] {
+export function buildNav(planIds: readonly string[], locale: Locale = 'zh', hasGuides = false): NavItem[] {
   if (locale === 'en') {
     const s = t('en');
     return [{
@@ -71,11 +71,17 @@ export function buildNav(planIds: readonly string[], locale: Locale = 'zh'): Nav
     }];
   }
   const planLinks = planIds.flatMap((id) => (PLAN_LINKS[id] ? [PLAN_LINKS[id]] : []));
-  return NAV_BASE.map((item) => ({
+  const items = hasGuides ? [...NAV_BASE.slice(0, -1), GUIDES_NAV, ...NAV_BASE.slice(-1)] : NAV_BASE;
+  return items.map((item) => ({
     ...item,
     groups: item.groups.flatMap((g) => (g.title === '情境規劃' ? (planLinks.length ? [{ ...g, links: planLinks }] : []) : [g])),
   }));
 }
+
+const GUIDES_NAV: NavItem = {
+  label: '旅遊攻略', href: '/zh-tw/guides/',
+  groups: [{ title: '旅遊攻略', links: [{ label: '全部文章', href: '/zh-tw/guides/', desc: '入境、簽證、退稅與行李規定' }] }],
+};
 
 const NAV_BASE: NavItem[] = [
   {

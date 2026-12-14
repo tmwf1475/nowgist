@@ -1,0 +1,18 @@
+---
+import { guideHref } from '../../lib/guides';
+import type { Guide } from '../../lib/guide-schema';
+interface Props { guides: Guide[] }
+const { guides } = Astro.props;
+---
+<section class="band" id="travel" aria-labelledby="travel-title">
+  <h2 id="travel-title">旅遊攻略</h2>
+  <ul class="card-grid">
+    {guides.map((g) => (
+      <li class="card">
+        <a class="card-link" href={guideHref(g.slug)}><span class="label">{g.title}</span><span class="go" aria-hidden="true">→</span></a>
+        <span class="meta">查核日期 {g.checked}</span>
+      </li>
+    ))}
+  </ul>
+  <p class="section-more"><a href="/zh-tw/guides/">看全部旅遊攻略</a></p>
+</section>
