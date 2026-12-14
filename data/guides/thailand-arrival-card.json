@@ -1,0 +1,74 @@
+{
+  "slug": "thailand-arrival-card",
+  "title": "泰國入境：免簽 30 天與 TDAC 數位入境卡",
+  "description": "2026 年 9 月 15 日起台灣護照免簽每次最多 30 天；抵達前要先填泰國數位入境卡（TDAC）。",
+  "region": "泰國",
+  "checked": "2026-12-14",
+  "summary": [
+    "2026 年 9 月 15 日起，台灣護照免簽每次停留不超過 30 日。",
+    "所有旅客都要填泰國數位入境卡（TDAC），外國人在抵達日前 3 天內送出。",
+    "想停留超過 30 天，要事先線上申請相應的電子簽證。"
+  ],
+  "sections": [
+    {
+      "heading": "免簽怎麼算",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "泰國政府公告，2026 年 9 月 15 日起持台灣護照可免簽入境，每次停留不超過 30 日，除非宣布取消否則長期適用。",
+          "sources": [
+            "mofa"
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "泰國移民局會嚴格審查頻繁用免簽入境、停留偏久的旅客，已有國人因不符規定被拒絕入境。請備妥旅遊計畫等文件。",
+          "sources": [
+            "mofa"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "TDAC 數位入境卡",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "泰國移民局規定所有旅客都要填寫；外國人須在抵達泰國日期前 3 天內提交。請只用官方網站填寫。",
+          "sources": [
+            "tdac"
+          ]
+        }
+      ]
+    }
+  ],
+  "faq": [],
+  "sources": [
+    {
+      "id": "mofa",
+      "name": "中華民國外交部：泰王國國情與簽證資訊",
+      "url": "https://www.mofa.gov.tw/CountryInfo.aspx?CASN=5&n=5&sms=33&s=186&tabs=FB09C9C041E34414",
+      "official": true,
+      "quotes": [
+        "自2026年9月15日起，持台灣護照之旅客得以免簽證方式入境泰國，每次停留不超過30日",
+        "若規劃於泰國停留超過30日",
+        "泰國移民局亦提醒將嚴格審查頻繁利用免簽入境",
+        "近期已發生數起國人未符合泰國入境規定遭拒絕入境的案例"
+      ]
+    },
+    {
+      "id": "tdac",
+      "name": "泰國移民局：Thailand Digital Arrival Card",
+      "url": "https://tdac.immigration.go.th/arrival-card/",
+      "official": true,
+      "quotes": [
+        "All passengers must complete the Thailand Digital Arrival Card",
+        "submit their arrival card information 3 days in advance of their arrival date in Thailand"
+      ]
+    }
+  ],
+  "related": [
+    "taiwan-passport-visa-free",
+    "power-bank-on-planes"
+  ]
+}

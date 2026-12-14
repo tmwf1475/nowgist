@@ -22,8 +22,22 @@
 
 ## Tasks
 
-- [ ] **1. Schema and loader** — `src/lib/guide-schema.ts`, `src/lib/guides.ts` (`loadGuides(dir?)`, `GUIDES_DIR` env), tests in `tests/guides.test.ts`, include in `scripts/validate-data.ts`.
-- [ ] **2. Pages** — `src/pages/zh-tw/guides/index.astro`, `[slug].astro`; nav item and home block only when articles exist; sitemap; smoke checks every article page.
-- [ ] **3. Research** — fetch official pages, keep only what can be quoted. Candidates: 日本退稅新制, 日本出國稅, Visit Japan Web, 美國 ESTA, 英國 ETA, 歐盟 EES/ETIAS, 韓國, 泰國 TDAC, 澳洲, 紐西蘭, 加拿大, 護照申辦, 行動電源上飛機, 回台違禁品. Pick the ten with the best sources.
-- [ ] **4. Write** ten articles, verify every quote with a script against the fetched text, cross-link related ones.
-- [ ] **5. Verify** — full CI parity plus a 360px browser check; commit; open PR.
+- [x] **1. Schema and loader** — `src/lib/guide-schema.ts`, `src/lib/guides.ts` (`loadGuides(dir?)`, `GUIDES_DIR` env), tests in `tests/guides.test.ts`, include in `scripts/validate-data.ts`.
+- [x] **2. Pages** — `src/pages/zh-tw/guides/index.astro`, `[slug].astro`; nav item and home block only when articles exist; sitemap; smoke checks every article page.
+- [x] **3. Research** — fetch official pages, keep only what can be quoted. Candidates: 日本退稅新制, 日本出國稅, Visit Japan Web, 美國 ESTA, 英國 ETA, 歐盟 EES/ETIAS, 韓國, 泰國 TDAC, 澳洲, 紐西蘭, 加拿大, 護照申辦, 行動電源上飛機, 回台違禁品. Pick the ten with the best sources.
+- [x] **4. Write** ten articles, verify every quote with a script against the fetched text, cross-link related ones.
+- [x] **5. Verify** — full CI parity plus a 360px browser check; commit; open PR.
+
+## Topic backlog (user list, 2026-12-14)
+
+Batched by how good the sources are. A batch is written only when every number can be quoted. Numbers are the user's list numbers.
+
+**Batch 1 (this PR):** government rules with official pages — 1 退稅新制, 2 出國稅, 3 Visit Japan Web, 18 護照, 41 ETIAS (with EES), 42 ESTA, 43 英國 ETA, 44 加拿大 eTA, 49 行李/行動電源, 17 回台禁帶肉品, 26 韓國 K-ETA, 28 泰國 TDAC.
+
+**Batch 2 (official sources expected):** 4, 5, 9, 16, 19, 20, 21, 22, 23, 24, 27, 30, 31, 32, 33, 34, 35, 36, 45, 46, 48.
+
+**Batch 3 (needs several official sources or per-country work):** 6, 14, 15, 29 (first confirm the tax is actually in force), 38, 39, 40, 47.
+
+**Batch 4 (no official source for prices; needs the owner's own experience or dated operator pages, no rankings or "best" claims):** 7, 8, 10, 11, 12, 13, 25, 37, 50.
+
+Overlaps to merge when written: 4/39, 11/37, 9/48, 10/1.
