@@ -4,7 +4,7 @@
   {
    "type": "compare",
    "zh": {
-    "title": "四類就業促進協助",
+    "title": "失業中高齡者的就業促進協助",
     "items": [
      [
       "職業訓練",
@@ -16,12 +16,12 @@
      ],
      [
       "跨域就業補助",
-      "求職交通、異地就業交通、搬遷與租屋"
+      "求職交通、異地就業交通、搬遷與租屋；另有身分、距離等條件"
      ]
     ]
    },
    "en": {
-    "title": "Four kinds of help",
+    "title": "Employment help for unemployed people 45 and over",
     "items": [
      [
       "Job training",
@@ -33,7 +33,7 @@
      ],
      [
       "Cross-region job subsidies",
-      "Job-search travel, commuting to distant work, moving and rent"
+      "Job-search travel, commuting to distant work, moving and rent; status, distance and other conditions apply"
      ]
     ]
    }

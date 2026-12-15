@@ -31,14 +31,10 @@
    }
   },
   {
-   "type": "flow",
+   "type": "compare",
    "zh": {
-    "title": "請領與發給",
+    "title": "申請後何時發給",
     "items": [
-     [
-      "填申請書",
-      "檢附相關文件向勞保局請領"
-     ],
      [
       "一次退休金",
       "收到申請書之日起 30 日內發給"
@@ -50,12 +46,8 @@
     ]
    },
    "en": {
-    "title": "Claiming and payment",
+    "title": "When payment is made",
     "items": [
-     [
-      "Apply",
-      "Submit the form and documents to the Bureau of Labor Insurance"
-     ],
      [
       "Lump sum",
       "Paid within 30 days of receiving the application"

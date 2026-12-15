@@ -11,12 +11,12 @@
       "打狂犬病疫苗，打針時須滿 90 日齡"
      ],
      [
-      "輸入 20 日前或自台灣輸出前",
-      "線上申請輸入檢疫同意文件"
-     ],
-     [
       "疫區：輸入前 180 日至 1 年",
       "抗體檢測抽血；要免隔離還須符合官方問答其他條件"
+     ],
+     [
+      "輸入 20 日前或自台灣輸出前",
+      "線上申請輸入檢疫同意文件"
      ]
     ]
    },
@@ -28,12 +28,12 @@
       "Rabies vaccination; the animal must be at least 90 days old when vaccinated"
      ],
      [
-      "20 days before import, or before leaving Taiwan",
-      "Apply online for the import quarantine permit"
-     ],
-     [
       "Infected areas: 180 days to 1 year before import",
       "Blood draw for the antibody test; skipping quarantine also requires the other conditions in the official Q&A"
+     ],
+     [
+      "20 days before import, or before leaving Taiwan",
+      "Apply online for the import quarantine permit"
      ]
     ]
    }

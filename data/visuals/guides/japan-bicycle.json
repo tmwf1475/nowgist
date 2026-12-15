@@ -53,21 +53,25 @@
    ]
   },
   {
-   "type": "flow",
+   "type": "compare",
    "zh": {
     "title": "違規後怎麼處理",
     "items": [
      [
-      "輕微違規：指導警告",
-      "原則上如此"
+      "輕微違規",
+      "原則上給指導警告"
      ],
      [
-      "惡質危險行為：舉發",
-      "酒駕、危險逼車等重大違規走刑事程序"
+      "惡質危險行為",
+      "舉發；反則金持繳納單到銀行或郵局繳"
      ],
      [
-      "持繳納單到銀行或郵局繳",
-      "警察不會當場收款；有人當場要錢請打 110"
+      "酒駕、危險逼車等重大違規",
+      "不是繳反則金了事，走刑事程序"
+     ],
+     [
+      "有人當場要你交錢",
+      "警察不會當場收款，請打 110"
      ]
     ]
    },
@@ -75,16 +79,20 @@
     "title": "How enforcement works",
     "items": [
      [
-      "Minor violation: warning",
-      "As a rule"
+      "Minor violations",
+      "A warning, as a rule"
      ],
      [
-      "Dangerous conduct: ticket",
-      "Serious offences such as drunk riding or tailgating go to criminal procedure"
+      "Dangerous conduct",
+      "A ticket; pay the fine with the slip at a bank or post office"
      ],
      [
-      "Pay the slip at a bank or post office",
-      "Police never collect cash on the spot; if someone asks, call 110"
+      "Serious offences such as drunk riding or tailgating",
+      "Not settled by a fine: they go to criminal procedure"
+     ],
+     [
+      "If someone asks for cash on the spot",
+      "Police never collect on the spot; call 110"
      ]
     ]
    }

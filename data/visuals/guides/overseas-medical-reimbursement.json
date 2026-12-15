@@ -21,6 +21,10 @@
      [
       "被通知補件就補齊",
       "要在 2 個月內"
+     ],
+     [
+      "審查後核實給付",
+      "有上限，不一定拿回全額"
      ]
     ]
    },
@@ -42,6 +46,10 @@
      [
       "Supply any missing documents",
       "Within 2 months of being notified"
+     ],
+     [
+      "Reimbursed after review",
+      "Capped, so you may not get the full amount back"
      ]
     ]
    }

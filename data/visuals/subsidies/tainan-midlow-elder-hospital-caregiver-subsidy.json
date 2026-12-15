@@ -4,7 +4,7 @@
   {
    "type": "flow",
    "zh": {
-    "title": "看護費申請步驟",
+    "title": "看護費申請步驟（領特別照顧津貼者不補助）",
     "items": [
      [
       "住院聘僱合格看護",
@@ -25,7 +25,7 @@
     ]
    },
    "en": {
-    "title": "Claiming caregiver costs",
+    "title": "Claiming caregiver costs (not if you get the special care allowance)",
     "items": [
      [
       "Hire a qualified caregiver",

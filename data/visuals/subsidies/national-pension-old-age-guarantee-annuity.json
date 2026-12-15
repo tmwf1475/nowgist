@@ -4,7 +4,7 @@
   {
    "type": "timeline",
    "zh": {
-    "title": "出生與領取時間",
+    "title": "出生與領取時間（另有所得、財產等條件）",
     "items": [
      [
       "民國 32 年 10 月 1 日以前出生",
@@ -21,7 +21,7 @@
     ]
    },
    "en": {
-    "title": "Birth date and payment period",
+    "title": "Birth date and payment (income, property and other tests apply)",
     "items": [
      [
       "Born by October 1, 1943",

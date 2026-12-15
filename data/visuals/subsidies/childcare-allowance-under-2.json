@@ -4,7 +4,7 @@
   {
    "type": "compare",
    "zh": {
-    "title": "各胎次每月津貼",
+    "title": "未滿 2 歲各胎次每月津貼（不能併領托育補助）",
     "items": [
      [
       "第 1 名 5,000 元",
@@ -21,7 +21,7 @@
     ]
    },
    "en": {
-    "title": "Monthly allowance by birth order",
+    "title": "Monthly allowance under age 2 (not with the childcare subsidy)",
     "items": [
      [
       "1st child: NT$5,000",

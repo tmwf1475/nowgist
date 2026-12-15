@@ -4,7 +4,7 @@
   {
    "type": "compare",
    "zh": {
-    "title": "依障礙程度減免",
+    "title": "依障礙程度減免（家庭所得 220 萬元以下）",
     "items": [
      [
       "重度或極重度",
@@ -21,7 +21,7 @@
     ]
    },
    "en": {
-    "title": "Waiver by disability level",
+    "title": "Waiver by disability level (family income up to NT$2,200,000)",
     "items": [
      [
       "Severe or profound",

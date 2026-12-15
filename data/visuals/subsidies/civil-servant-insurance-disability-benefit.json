@@ -4,7 +4,7 @@
   {
    "type": "compare",
    "zh": {
-    "title": "因公或服兵役失能",
+    "title": "因公或服兵役失能的給付月數",
     "items": [
      [
       "全失能 36 個月",
@@ -21,7 +21,7 @@
     ]
    },
    "en": {
-    "title": "Disability from official duty or military service",
+    "title": "Months paid: disability from official duty or military service",
     "items": [
      [
       "Total disability: 36 months",
@@ -46,7 +46,7 @@
   {
    "type": "compare",
    "zh": {
-    "title": "因疾病或意外傷害失能",
+    "title": "因疾病或意外傷害失能的給付月數",
     "items": [
      [
       "全失能 30 個月",
@@ -63,7 +63,7 @@
     ]
    },
    "en": {
-    "title": "Disability from illness or accident",
+    "title": "Months paid: disability from illness or accident",
     "items": [
      [
       "Total disability: 30 months",

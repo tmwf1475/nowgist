@@ -4,7 +4,7 @@
   {
    "type": "compare",
    "zh": {
-    "title": "依胎數可領金額",
+    "title": "依胎數可領金額（國保或未參加相關社保的母親）",
     "items": [
      [
       "單胞胎 10 萬元",
@@ -21,7 +21,7 @@
     ]
    },
    "en": {
-    "title": "Amount by number of babies",
+    "title": "Amount by number of babies (National Pension or uninsured mothers)",
     "items": [
      [
       "Single baby: NT$100,000",

@@ -4,7 +4,7 @@
   {
    "type": "compare",
    "zh": {
-    "title": "年金與一次金",
+    "title": "年金與一次金（須辦理離職退保）",
     "items": [
      [
       "老年年金",
@@ -17,7 +17,7 @@
     ]
    },
    "en": {
-    "title": "Pension vs. lump sum",
+    "title": "Pension vs. lump sum (after leaving work and ending coverage)",
     "items": [
      [
       "Old-age pension",

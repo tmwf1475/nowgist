@@ -4,7 +4,7 @@
   {
    "type": "compare",
    "zh": {
-    "title": "三種退稅方式與限額",
+    "title": "三種退稅方式與限額（單張收據滿 15,000 韓元才可退）",
     "items": [
      [
       "店內即時退稅",
@@ -21,7 +21,7 @@
     ]
    },
    "en": {
-    "title": "Three refund methods and their limits",
+    "title": "Three refund methods (each receipt must be at least KRW 15,000)",
     "items": [
      [
       "Instant refund in store",
