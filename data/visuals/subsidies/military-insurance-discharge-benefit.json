@@ -1,5 +1,5 @@
 {
- "source": "57a79ce080c13604",
+ "source": "fa92b83c4b0880a9",
  "visuals": [
   {
    "type": "timeline",
@@ -24,10 +24,10 @@
      ],
      [
       "第 16 年起",
-      "每超過一年增給 3 個基數"
+      "每超過一年增給 3 個基數（滿 20 年後改為 1 個）"
      ],
      [
-      "滿 20 年者",
+      "滿 20 年後",
       "每超過一年增給 1 個基數，最高 45 個"
      ]
     ]
@@ -53,10 +53,10 @@
      ],
      [
       "From year 16",
-      "3 more base units for each extra year"
+      "3 more base units for each extra year (changes to 1 after 20 years)"
      ],
      [
-      "Beyond 20 years",
+      "After 20 years",
       "1 more base unit for each extra year, up to 45 in total"
      ]
     ]

@@ -1,5 +1,5 @@
 {
- "source": "d714617f728c7e11",
+ "source": "99c73739c34fabff",
  "visuals": [
   {
    "type": "compare",
@@ -39,30 +39,54 @@
    }
   },
   {
-   "type": "timeline",
+   "type": "compare",
    "zh": {
-    "title": "分階段開放",
+    "title": "我可以打嗎",
     "items": [
      [
-      "第一階段：115 年 1 月 15 日起",
-      "未曾接種肺鏈疫苗，或僅接種 23 價且已滿 1 年"
+      "從未接種過肺鏈疫苗",
+      "可接種 1 劑"
      ],
      [
-      "第二階段：預估 115 年年中後",
-      "僅接種 1 劑 13 價或 15 價且已滿 1 年"
+      "只打過 23 價",
+      "間隔至少 1 年可接種"
+     ],
+     [
+      "只打過 13 或 15 價",
+      "間隔至少 1 年；高風險等特定對象至少 8 週"
+     ],
+     [
+      "長者已打過 13（或 15）價加 23 價",
+      "無需再接種"
+     ],
+     [
+      "長者已打過 20 價或 21 價",
+      "無需再接種"
      ]
     ]
    },
    "en": {
-    "title": "Phased rollout",
+    "title": "Can I get it?",
     "items": [
      [
-      "Phase 1: from January 15, 2026",
-      "Never had a pneumococcal vaccine, or only the 23-valent one at least 1 year ago"
+      "Never had a pneumococcal vaccine",
+      "You can get 1 dose"
      ],
      [
-      "Phase 2: estimated after mid-2026",
-      "Only 1 dose of 13-valent or 15-valent, at least 1 year ago"
+      "Only had the 23-valent",
+      "At least 1 year later"
+     ],
+     [
+      "Only had the 13 or 15-valent",
+      "At least 1 year later; 8 weeks for high-risk and certain groups"
+     ],
+     [
+      "Older person who had 13 (or 15) plus 23-valent",
+      "No further dose needed"
+     ],
+     [
+      "Older person who had a 20 or 21-valent dose",
+      "No further dose needed"
      ]
     ]
    }
