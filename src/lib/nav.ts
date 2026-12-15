@@ -132,7 +132,7 @@ export function buildNav(planIds: readonly string[], locale: Locale = 'zh', hasG
       title: x.about,
       links: [
         { label: x.sources, href: `${root}/about/` },
-        { label: x.report, href: 'https://github.com/tmwf1475/nowgist/issues', external: true },
+        { label: x.report, href: 'mailto:contact@nowgist.com' },
         { label: x.privacy, href: `${root}/privacy/` },
       ],
     }],
