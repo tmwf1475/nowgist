@@ -1,4 +1,5 @@
 ---
+import Art from './Art.astro';
 import GuideCards from '../GuideCards.astro';
 import { destinationHref, destinationLabel, featuredGuides, usedDestinations } from '../../lib/guide-taxonomy';
 import type { Guide } from '../../lib/guide-schema';
@@ -17,6 +18,7 @@ const fresh = [...guides].sort((a, b) => b.checked.localeCompare(a.checked) || a
 const journeys = loadJourneys();
 ---
 <section class="band" id="travel" aria-labelledby="travel-title">
+  <Art kind="guides" class="band-art" />
   <h2 id="travel-title">{L.heading}</h2>
   <p class="lead">{L.lead}</p>
   <ul class="card-grid compact">

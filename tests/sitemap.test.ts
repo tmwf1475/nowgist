@@ -38,7 +38,7 @@ describe('sitemapPaths', () => {
 
   it('includes fixed pages, subsidies, tools and non-empty category/county pages only', () => {
     const p = sitemapPaths(subs, ['birth', 'laid-off']);
-    for (const x of ['/', '/about/', '/privacy/', '/zh-tw/', '/en/', '/zh-tw/subsidies/', '/zh-tw/subsidies/s1/', '/zh-tw/subsidies/s2/', '/zh-tw/plan/birth/', '/zh-tw/plan/laid-off/', '/zh-tw/tools/', '/en/tools/', '/zh-tw/tools/birth-compare/', '/zh-tw/category/family/', '/zh-tw/county/taipei/']) expect(p).toContain(x);
+    for (const x of ['/', '/about/', '/privacy/', '/en/', '/zh-tw/subsidies/', '/zh-tw/subsidies/s1/', '/zh-tw/subsidies/s2/', '/zh-tw/plan/birth/', '/zh-tw/plan/laid-off/', '/zh-tw/tools/', '/en/tools/', '/zh-tw/tools/birth-compare/', '/zh-tw/category/family/', '/zh-tw/county/taipei/']) expect(p).toContain(x);
     expect(p).not.toContain('/zh-tw/county/taoyuan/');
     expect(p.some((x) => x.startsWith('/zh-tw/category/') && x !== '/zh-tw/category/family/')).toBe(false);
     for (const x of TOOLS) {

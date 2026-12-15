@@ -153,8 +153,8 @@ describe('englishPageProblems', () => {
     const dir = site({
       'en/tools/x/index.html': page(alt('/zh-tw/tools/x/', '/en/tools/x/'), '<p>Hello</p>'),
       'zh-tw/tools/x/index.html': page(alt('/zh-tw/tools/x/', '/en/tools/x/'), '<p>你好</p>', 'zh-Hant-TW'),
-      'en/index.html': page(alt('/zh-tw/', '/en/'), '<p>Home</p><a lang="zh-Hant-TW" href="/zh-tw/">中文</a>'),
-      'zh-tw/index.html': page(alt('/zh-tw/', '/en/'), '<p>Home</p>', 'zh-Hant-TW'),
+      'en/index.html': page(alt('/', '/en/'), '<p>Home</p><a lang="zh-Hant-TW" href="/zh-tw/">中文</a>'),
+      'index.html': page(alt('/', '/en/'), '<p>Home</p>', 'zh-Hant-TW'),
     });
     expect(englishPageProblems(dir)).toEqual([]);
   });

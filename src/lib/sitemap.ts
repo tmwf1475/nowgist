@@ -20,7 +20,8 @@ export function sitemapXml(urls: string[], site: string): string {
 export function contentPaths(locale: Locale, all: SubsidyView[], planIds: readonly string[], guideSlugs: readonly string[] = [], guideHubs: readonly string[] = []): string[] {
   const base = sitePrefix(locale);
   return [
-    `${base}/`, `${base}/subsidies/`, `${base}/tools/`,
+    ...(locale === 'zh' ? [] : [`${base}/`]), // the Chinese home page is the root, listed once by sitemapPaths
+    `${base}/subsidies/`, `${base}/tools/`,
     `${base}/tools/birth-compare/`, // always built (shows a placeholder when there is no data)
     ...all.map((s) => `${base}/subsidies/${s.id}/`),
     ...planIds.map((id) => `${base}/plan/${id}/`),

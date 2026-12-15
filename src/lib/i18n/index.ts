@@ -12,9 +12,9 @@ export function t(locale: Locale): Strings {
   return locale === 'en' ? en : zh;
 }
 
-const SHARED = new Set(['/']);
+const SHARED = new Set<string>();
 // The Chinese About and Privacy pages keep their original addresses; the English ones sit under /en/.
-const FIXED: [zh: string, en: string][] = [['/about/', '/en/about/'], ['/privacy/', '/en/privacy/']];
+const FIXED: [zh: string, en: string][] = [['/', '/en/'], ['/about/', '/en/about/'], ['/privacy/', '/en/privacy/']];
 const TOOL_SLUGS = TOOLS.filter((x) => x.locales.includes('zh') && x.locales.includes('en')).map((x) => x.id);
 
 // Data pages share their ids across languages, so the path after the prefix is the same.
@@ -48,5 +48,5 @@ export const EN_PAGES_READY = true;
 export function switchTarget(pathname: string, current: Locale, ready: boolean): { locale: Locale; href: string } | null {
   if (!ready || SHARED.has(pathname)) return null;
   const other: Locale = current === 'zh' ? 'en' : 'zh';
-  return { locale: other, href: altPath(pathname, other) ?? (other === 'en' ? '/en/' : '/zh-tw/') };
+  return { locale: other, href: altPath(pathname, other) ?? (other === 'en' ? '/en/' : '/') };
 }

@@ -1,0 +1,10 @@
+---
+// Small decorative drawings for section bands: a globe, a coin over a wallet, a calculator.
+interface Props { kind: 'guides' | 'subsidies' | 'tools'; class?: string }
+const { kind } = Astro.props;
+---
+<svg class={`art ${kind} ${Astro.props.class ?? ''}`} viewBox="0 0 120 80" aria-hidden="true">
+  {kind === 'guides' && <><circle class="soft" cx="60" cy="40" r="32" /><path class="line" d="M28 40 H92 M60 8 C40 26 40 54 60 72 C80 54 80 26 60 8" /><circle class="orbit" cx="92" cy="18" r="6" /></>}
+  {kind === 'subsidies' && <><rect class="soft" x="26" y="34" width="68" height="40" rx="6" /><path class="line" d="M26 46 H94" /><g class="coin"><circle cx="60" cy="20" r="14" /><path d="M60 12 V28 M54 20 H66" /></g></>}
+  {kind === 'tools' && <><rect class="soft" x="34" y="8" width="52" height="66" rx="8" /><rect class="screen" x="42" y="16" width="36" height="14" rx="3" /><g class="keys"><circle cx="48" cy="44" r="4" /><circle cx="60" cy="44" r="4" /><circle cx="72" cy="44" r="4" /><circle cx="48" cy="60" r="4" /><circle cx="60" cy="60" r="4" /><circle cx="72" cy="60" r="4" /></g></>}
+</svg>

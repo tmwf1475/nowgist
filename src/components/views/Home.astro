@@ -19,8 +19,8 @@ import { TOOL_LINKS, planLinks } from '../../lib/nav';
 import { scenariosFor } from '../../lib/scenarios';
 import type { Locale } from '../../lib/i18n';
 
-interface Props { locale: Locale }
-const { locale } = Astro.props;
+interface Props { locale: Locale; canonicalPath?: string }
+const { locale, canonicalPath } = Astro.props;
 const L = {
   zh: {
     title: '出國旅遊攻略與台灣補助查詢 | NowGist',
@@ -56,7 +56,7 @@ const input: HomeInput = {
 const sections = homeSections(input);
 const stats = homeStats({ ...input, countiesWithData: COUNTIES.filter((c) => byCounty(all, c).length > 0).length });
 ---
-<Base title={L.title} description={L.description} locale={locale} wide>
+<Base title={L.title} description={L.description} locale={locale} canonicalPath={canonicalPath} wide>
   {sections.map((id) => {
     switch (id) {
       case 'hero': return <Hero locale={locale} plan={plans[0] ?? null} hasGuides={guides.length > 0} />;

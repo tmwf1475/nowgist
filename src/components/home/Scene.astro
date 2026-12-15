@@ -1,0 +1,9 @@
+---
+// Our own inline drawing (a plane over a dotted route and a sun); nothing is fetched.
+interface Props { class?: string }
+---
+<svg class={`scene ${Astro.props.class ?? ''}`} viewBox="0 0 640 200" aria-hidden="true">
+  <circle class="sun" cx="540" cy="52" r="30" />
+  <path class="trail" d="M20 150 C 160 40, 330 190, 470 80" />
+  <g class="plane"><path d="M0 -4 L22 -4 L13 -27 L22 -27 L43 -4 L62 -3 Q72 0 62 3 L43 4 L22 27 L13 27 L22 4 L0 4 L-7 14 L-12 14 L-8 0 L-12 -14 L-7 -14 Z" /></g>
+</svg>

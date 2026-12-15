@@ -120,3 +120,36 @@ main a.card-link:focus-visible { outline: none; }
 
 /* Empty-state notes that keep the nav anchors (#closing, #recent) valid. */
 .empty-note { margin: 1rem 0 0; color: var(--ink-soft); }
+
+/* ---------- drawings (plane scene, band art) ---------- */
+.hero-scene { display: block; width: min(100%, 17rem); height: auto; margin: 0 0 0.6rem; }
+.scene .sun { fill: var(--accent); }
+.scene .trail { fill: none; stroke: var(--on-brand); stroke-width: 2; stroke-dasharray: 6 9; opacity: 0.6; }
+.scene .plane { fill: var(--on-brand); transform: translate(470px, 80px) rotate(-32deg); }
+@media (min-width: 60rem) {
+  .hero-scene { position: absolute; right: 0; top: 1.2rem; width: 26rem; margin: 0; z-index: -1; opacity: 0.95; }
+}
+.art { width: 9rem; height: 6rem; }
+.art .soft { fill: var(--paper-alt); stroke: var(--brand); stroke-width: 3; }
+.art .line { fill: none; stroke: var(--brand); stroke-width: 3; }
+.art .orbit, .art .coin circle { fill: var(--accent); }
+.art .coin path { stroke: var(--on-accent); stroke-width: 3; fill: none; }
+.art .screen, .art .keys { fill: var(--brand); }
+.band-art { display: none; }
+@media (min-width: 48rem) {
+  .band { position: relative; }
+  .band-art { display: block; position: absolute; right: 0; top: 1.6rem; width: 8rem; height: 5.3rem; opacity: 0.9; }
+}
+/* Motion only for readers who have not asked for less of it. */
+@media (prefers-reduced-motion: no-preference) {
+  .scene .plane { animation: fly 7s ease-in-out infinite alternate; }
+  .scene .trail { animation: dash 2.5s linear infinite; }
+  .art .coin { animation: bob 2.4s ease-in-out infinite; }
+  .art .orbit { animation: bob 3s ease-in-out infinite; }
+  .art .keys circle { animation: blink 3s ease-in-out infinite; }
+  .art .keys circle:nth-child(even) { animation-delay: 1.5s; }
+}
+@keyframes fly { from { transform: translate(300px, 112px) rotate(-8deg); } to { transform: translate(470px, 80px) rotate(-32deg); } }
+@keyframes dash { to { stroke-dashoffset: -30; } }
+@keyframes bob { 50% { transform: translateY(-5px); } }
+@keyframes blink { 50% { opacity: 0.35; } }
