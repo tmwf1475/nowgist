@@ -111,8 +111,8 @@ export function buildNav(planIds: readonly string[], locale: Locale = 'zh', hasG
       {
         title: x.picks,
         links: [
-          { label: x.closing, href: `${base}/#closing`, desc: x.closingDesc },
-          { label: x.recent, href: `${base}/#recent`, desc: x.recentDesc },
+          { label: x.closing, href: `${locale === 'en' ? '/en' : ''}/#closing`, desc: x.closingDesc },
+          { label: x.recent, href: `${locale === 'en' ? '/en' : ''}/#recent`, desc: x.recentDesc },
         ],
       },
     ],

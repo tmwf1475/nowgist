@@ -16,6 +16,8 @@ interface Props {
   noAlternate?: boolean;
   /** The language-choice page: brand only in the header and a footer in both languages. */
   bare?: boolean;
+  /** Use this path for the canonical link instead of the page's own (a duplicate of another page). */
+  canonicalPath?: string;
 }
 const {
   title,
@@ -27,12 +29,13 @@ const {
   ogType = 'website',
   noAlternate = false,
   bare = false,
+  canonicalPath,
 } = Astro.props;
 const path = Astro.url.pathname;
 const loc: Locale = locale ?? (path.startsWith('/en/') ? 'en' : 'zh'); // shared pages keep today's zh chrome
 const localized = !!locale || path.startsWith('/zh-tw/') || path.startsWith('/en/');
 const htmlLangAttr = lang ?? (localized ? htmlLang(loc) : 'en');
-const canonical = new URL(path, Astro.site);
+const canonical = new URL(canonicalPath ?? path, Astro.site);
 const abs = (p: string) => new URL(p, Astro.site).href;
 const zhAlt = loc === 'zh' && localized ? path : altPath(path, 'zh');
 const enAlt = !EN_PAGES_READY ? null : loc === 'en' && localized ? path : altPath(path, 'en');
@@ -65,7 +68,7 @@ const root = loc === 'en' ? '/en' : '';
   <body>
     <header class="site-header">
       <div class="header-top">
-        <a class="brand" href={loc === 'en' ? '/en/' : '/zh-tw/'}>NowGist</a>
+        <a class="brand" href={loc === 'en' ? '/en/' : '/'}>NowGist</a>
         {!bare && <SearchBox locale={loc} />}
         {!bare && <LangSwitch locale={loc} noAlternate={noAlternate} />}
       </div>

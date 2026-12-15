@@ -1,5 +1,6 @@
 ---
 import SearchBox from '../SearchBox.astro';
+import Scene from './Scene.astro';
 import Icon, { type IconName } from './Icon.astro';
 import type { NavLink } from '../../lib/nav';
 import { sitePrefix } from '../../lib/guides-href';
@@ -41,6 +42,7 @@ const entries: Entry[] = [
 ---
 <section class="home-hero" id="hero" aria-labelledby="hero-title">
   <div class="hero-deco" aria-hidden="true"></div>
+  <Scene class="hero-scene" />
   <p class="hero-kicker"><Icon name="source" size={16} />{L.kicker}</p>
   <h1 id="hero-title">{L.heading}</h1>
   <p class="subtitle">{L.subtitle}</p>

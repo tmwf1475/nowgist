@@ -3,7 +3,7 @@ import { describe, expect, it } from 'vitest';
 import { TOOLS, TOOL_GROUP_ORDER, type ToolGroup } from '../src/lib/tools';
 import { t } from '../src/lib/i18n';
 
-// Hand-written tool lists (tools.description, the home Hero, the root index card) must mention every tool group.
+// Hand-written tool lists (tools.description, the home Hero) must mention every tool group.
 // Adding a group to the registry without updating this map and the wording fails these tests.
 const GROUP_KEYWORDS: Record<ToolGroup, { zh: RegExp; en: RegExp }> = {
   labor: { zh: /勞工/, en: /labor/i },
@@ -14,13 +14,6 @@ const GROUP_KEYWORDS: Record<ToolGroup, { zh: RegExp; en: RegExp }> = {
 };
 
 const groups = [...new Set(TOOLS.map((x) => x.group))];
-
-function rootCard(): string {
-  const src = readFileSync('src/pages/index.astro', 'utf8');
-  const m = /\{ art: 'tools'.*\}/.exec(src);
-  if (!m) throw new Error('root index card for the tools not found');
-  return m[0];
-}
 
 describe('hand-written tool lists stay in step with the registry', () => {
   it('every registered group has keywords, and the group order lists exactly the registered groups', () => {
@@ -39,12 +32,5 @@ describe('hand-written tool lists stay in step with the registry', () => {
   it('the home Hero (zh) mentions every group', () => {
     const hero = readFileSync('src/components/home/Hero.astro', 'utf8');
     for (const g of groups) expect(hero, `Hero lacks ${g}`).toMatch(GROUP_KEYWORDS[g].zh);
-  });
-  it('the root index card for the tools mentions every group (zh and en)', () => {
-    const card = rootCard();
-    for (const g of groups) {
-      expect(card, `root card lacks ${g}`).toMatch(GROUP_KEYWORDS[g].zh);
-      expect(card, `root card lacks ${g}`).toMatch(GROUP_KEYWORDS[g].en);
-    }
   });
 });

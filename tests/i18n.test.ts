@@ -60,9 +60,13 @@ describe('formatMoney', () => {
 });
 
 describe('altPath', () => {
-  it('home', () => { expect(altPath('/zh-tw/', 'en')).toBe('/en/'); expect(altPath('/en/', 'zh')).toBe('/zh-tw/'); });
+  it('home', () => { expect(altPath('/zh-tw/', 'en')).toBe('/en/'); });
   it('tools', () => expect(altPath('/zh-tw/tools/severance/', 'en')).toBe('/en/tools/severance/'));
-  it('shared root', () => expect(altPath('/', 'en')).toBe('/'));
+  it('root is the Chinese home', () => {
+    expect(altPath('/', 'en')).toBe('/en/');
+    expect(altPath('/en/', 'zh')).toBe('/');
+    expect(altPath('/zh-tw/', 'en')).toBe('/en/');
+  });
   it('about and privacy have one page per language', () => {
     expect(altPath('/about/', 'en')).toBe('/en/about/');
     expect(altPath('/en/privacy/', 'zh')).toBe('/privacy/');
@@ -90,13 +94,13 @@ describe('switchTarget', () => {
   it('is enabled in production', () => expect(EN_PAGES_READY).toBe(true));
   it('uses the production flag for tool pages', () => expect(switchTarget('/zh-tw/tools/annual-leave/', 'zh', EN_PAGES_READY)).toEqual({ locale: 'en', href: '/en/tools/annual-leave/' }));
   it('null when not ready', () => expect(switchTarget('/zh-tw/tools/', 'zh', false)).toBeNull());
-  it('null on the shared root', () => expect(switchTarget('/', 'en', true)).toBeNull());
+  it('the root switches to the English home', () => expect(switchTarget('/', 'zh', true)).toEqual({ locale: 'en', href: '/en/' }));
   it('counterpart when available', () => {
     expect(switchTarget('/zh-tw/tools/severance/', 'zh', true)).toEqual({ locale: 'en', href: '/en/tools/severance/' });
-    expect(switchTarget('/en/', 'en', true)).toEqual({ locale: 'zh', href: '/zh-tw/' });
+    expect(switchTarget('/en/', 'en', true)).toEqual({ locale: 'zh', href: '/' });
   });
   it('other-language home when no counterpart', () => {
     expect(switchTarget('/zh-tw/nothing/', 'zh', true)).toEqual({ locale: 'en', href: '/en/' });
-    expect(switchTarget('/en/other/', 'en', true)).toEqual({ locale: 'zh', href: '/zh-tw/' });
+    expect(switchTarget('/en/other/', 'en', true)).toEqual({ locale: 'zh', href: '/' });
   });
 });

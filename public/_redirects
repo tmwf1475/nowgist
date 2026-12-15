@@ -1,3 +1,5 @@
+# The Chinese home page is the site root.
+/zh-tw/ / 301
 # Pages merged into another because they described the same benefit.
 /zh-tw/subsidies/military-insurance-retirement/ /zh-tw/subsidies/military-insurance-discharge-benefit/ 301
 /en/subsidies/military-insurance-retirement/ /en/subsidies/military-insurance-discharge-benefit/ 301
