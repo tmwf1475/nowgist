@@ -17,8 +17,8 @@ const groups = [...new Set(TOOLS.map((x) => x.group))];
 
 function rootCard(): string {
   const src = readFileSync('src/pages/index.astro', 'utf8');
-  const m = /<li class="card">\s*<a class="card-link" href="\/en\/tools\/">[\s\S]*?<\/li>/.exec(src);
-  if (!m) throw new Error('root index card for /en/tools/ not found');
+  const m = /\{ art: 'tools'.*\}/.exec(src);
+  if (!m) throw new Error('root index card for the tools not found');
   return m[0];
 }
 
@@ -40,8 +40,11 @@ describe('hand-written tool lists stay in step with the registry', () => {
     const hero = readFileSync('src/components/home/Hero.astro', 'utf8');
     for (const g of groups) expect(hero, `Hero lacks ${g}`).toMatch(GROUP_KEYWORDS[g].zh);
   });
-  it('the root index card for the English tools mentions every group', () => {
+  it('the root index card for the tools mentions every group (zh and en)', () => {
     const card = rootCard();
-    for (const g of groups) expect(card, `root card lacks ${g}`).toMatch(GROUP_KEYWORDS[g].en);
+    for (const g of groups) {
+      expect(card, `root card lacks ${g}`).toMatch(GROUP_KEYWORDS[g].zh);
+      expect(card, `root card lacks ${g}`).toMatch(GROUP_KEYWORDS[g].en);
+    }
   });
 });

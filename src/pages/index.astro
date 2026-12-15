@@ -1,41 +1,85 @@
 ---
+// The language-choice page. Everything is written in both languages; the drawings are our own
+// inline SVG, so there is nothing to license and nothing fetched from elsewhere.
 import Base from '../layouts/Base.astro';
 import '../components/home/home.css';
+const sections = [
+  { art: 'guides', zh: ['旅遊攻略', '簽證入境、海關、退稅與當地規定'], en: ['Travel guides', 'Visas, customs, tax refunds and local rules'], path: 'guides/' },
+  { art: 'subsidies', zh: ['台灣補助與福利', '金額、資格、期限與資格檢查'], en: ['Taiwan subsidies', 'Amounts, eligibility, deadlines and a checker'], path: 'subsidies/' },
+  { art: 'tools', zh: ['工具與試算', '勞工權益試算、計算機、單位換算、文字與圖片工具、QR Code、世界時鐘'], en: ['Tools and calculators', 'Labor rights calculators, a calculator, unit converters, text and image tools, QR codes and a world clock'], path: 'tools/' },
+];
 ---
-<Base title="NowGist — the gist of what you need to know, now" wide>
-  <section class="band" aria-labelledby="intro-title">
+<Base title="NowGist｜旅遊攻略、台灣補助與實用工具 · Travel, subsidies and tools" description="出國旅遊攻略、台灣補助查詢與實用工具。Travel guides, Taiwan subsidies and handy tools." lang="zh-Hant-TW" wide bare>
+  <section class="landing-hero" aria-labelledby="intro-title">
+    <svg class="scene" viewBox="0 0 640 200" aria-hidden="true">
+      <circle class="sun" cx="540" cy="52" r="30" />
+      <path class="trail" d="M20 150 C 160 40, 330 190, 470 80" />
+      <g class="plane"><path d="M0 -4 L22 -4 L13 -27 L22 -27 L43 -4 L62 -3 Q72 0 62 3 L43 4 L22 27 L13 27 L22 4 L0 4 L-7 14 L-12 14 L-8 0 L-12 -14 L-7 -14 Z" /></g>
+    </svg>
     <h1 id="intro-title">NowGist</h1>
-    <p class="lead">Short, sourced summaries of what matters right now: travel rules, Taiwan subsidies and handy tools.</p>
-    <h2 class="sr-only">Choose your language</h2>
-    <ul class="card-grid lang-entry">
-      <li class="card">
-        <a class="card-link" lang="en" hreflang="en" href="/en/"><span class="label">English</span><span class="go" aria-hidden="true">→</span></a>
-      </li>
-      <li class="card">
-        <a class="card-link" lang="zh-Hant-TW" hreflang="zh-Hant-TW" href="/zh-tw/"><span class="label">繁體中文</span><span class="go" aria-hidden="true">→</span></a>
-      </li>
-    </ul>
+    <p class="tagline" lang="zh-Hant-TW">出發前要知道的事、你可以領的補助，一次看懂</p>
+    <p class="tagline" lang="en">What to know before you fly, and what you can claim</p>
+    <p class="enter">
+      <a href="/zh-tw/" hreflang="zh-Hant-TW" lang="zh-Hant-TW">進入中文版</a>
+      <a href="/en/" hreflang="en" lang="en">Enter in English</a>
+    </p>
   </section>
   <section class="band" aria-labelledby="sections-title">
-    <h2 id="sections-title">Sections</h2>
+    <h2 id="sections-title"><span lang="zh-Hant-TW">這裡有什麼</span> · <span lang="en">What is here</span></h2>
     <ul class="card-grid">
-      <li class="card">
-        <a class="card-link" href="/en/guides/"><span class="label">Travel guides</span><span class="go" aria-hidden="true">→</span></a>
-        <p>Visas and entry, customs, tax refunds and local rules, each with its sources and check date.</p>
-      </li>
-      <li class="card">
-        <a class="card-link" href="/en/subsidies/"><span class="label">Taiwan subsidies &amp; welfare</span><span class="go" aria-hidden="true">→</span></a>
-        <p>Amounts, eligibility and deadlines from official sources, plus an eligibility checker that runs entirely in your browser.</p>
-      </li>
-      <li class="card">
-        <a class="card-link" href="/en/tools/"><span class="label">Tools and calculators</span><span class="go" aria-hidden="true">→</span></a>
-        <p>Labor rights calculators and everyday tools in English: leave, severance, overtime and benefits, plus a calculator, loan, date and unit tools, text and image tools, QR codes and a world clock. Everything runs in your browser.</p>
-      </li>
+      {sections.map((s) => (
+        <li class="card landing-card">
+          <svg class={`art ${s.art}`} viewBox="0 0 120 80" aria-hidden="true">
+            {s.art === 'guides' && <><circle class="soft" cx="60" cy="40" r="32" /><path class="line" d="M28 40 H92 M60 8 C40 26 40 54 60 72 C80 54 80 26 60 8" /><circle class="orbit" cx="92" cy="18" r="6" /></>}
+            {s.art === 'subsidies' && <><rect class="soft" x="26" y="34" width="68" height="40" rx="6" /><path class="line" d="M26 46 H94" /><g class="coin"><circle cx="60" cy="20" r="14" /><path d="M60 12 V28 M54 20 H66" /></g></>}
+            {s.art === 'tools' && <><rect class="soft" x="34" y="8" width="52" height="66" rx="8" /><rect class="screen" x="42" y="16" width="36" height="14" rx="3" /><g class="keys"><circle cx="48" cy="44" r="4" /><circle cx="60" cy="44" r="4" /><circle cx="72" cy="44" r="4" /><circle cx="48" cy="60" r="4" /><circle cx="60" cy="60" r="4" /><circle cx="72" cy="60" r="4" /></g></>}
+          </svg>
+          <h3 lang="zh-Hant-TW">{s.zh[0]}</h3>
+          <p lang="zh-Hant-TW">{s.zh[1]}</p>
+          <h3 lang="en">{s.en[0]}</h3>
+          <p lang="en">{s.en[1]}</p>
+          <p class="go-links">
+            <a href={`/zh-tw/${s.path}`} lang="zh-Hant-TW" aria-label={`中文版${s.zh[0]}`}>中文 →</a>
+            <a href={`/en/${s.path}`} lang="en" aria-label={`${s.en[0]} in English`}>English →</a>
+          </p>
+        </li>
+      ))}
     </ul>
   </section>
 </Base>
 
 <style is:global>
-  .lang-entry .card-link { font-size: 1.5rem; }
-  .lang-entry .card { padding: 1.4rem 1.4rem; }
+  .landing-hero { text-align: center; padding: 1.5rem 1rem 2.2rem; border-radius: 18px; background: linear-gradient(160deg, var(--brand), var(--brand-deep)); color: var(--on-brand); overflow: hidden; }
+  .landing-hero h1 { font-size: 2.6rem; margin: 0.2rem 0 0.4rem; line-height: 1.2; }
+  .landing-hero .tagline { margin: 0.1rem 0; font-size: 1.1rem; }
+  .landing-hero :focus-visible { outline-color: var(--accent); }
+  .scene { display: block; width: 100%; max-width: 40rem; margin: 0 auto; height: auto; }
+  .scene .sun { fill: var(--accent); }
+  .scene .trail { fill: none; stroke: var(--on-brand); stroke-width: 2; stroke-dasharray: 6 9; opacity: 0.6; }
+  .scene .plane { fill: var(--on-brand); transform: translate(470px, 80px) rotate(-32deg); }
+  .enter { display: flex; flex-wrap: wrap; gap: 0.8rem; justify-content: center; margin: 1.4rem 0 0; }
+  .enter a { display: inline-block; min-width: 11rem; padding: 0.75rem 1.4rem; border-radius: 999px; background: var(--accent); color: var(--on-accent); font-weight: 700; font-size: 1.15rem; text-decoration: none; }
+  .enter a:hover { text-decoration: underline; }
+  .landing-card { align-items: center; text-align: center; }
+  .landing-card h3 { margin: 0.3rem 0 0; font-size: 1.1rem; color: var(--ink); }
+  .landing-card .go-links { display: flex; gap: 1.2rem; margin-top: auto; padding-top: 0.6rem; font-weight: 700; }
+  .art { width: 9rem; height: 6rem; }
+  .art .soft { fill: var(--paper-alt); stroke: var(--brand); stroke-width: 3; }
+  .art .line { fill: none; stroke: var(--brand); stroke-width: 3; }
+  .art .orbit, .art .coin circle { fill: var(--accent); }
+  .art .coin path { stroke: var(--on-accent); stroke-width: 3; fill: none; }
+  .art .screen, .art .keys { fill: var(--brand); }
+  /* Motion only for readers who have not asked for less of it. */
+  @media (prefers-reduced-motion: no-preference) {
+    .scene .plane { animation: fly 7s ease-in-out infinite alternate; }
+    .scene .trail { animation: dash 2.5s linear infinite; }
+    .art .coin { animation: bob 2.4s ease-in-out infinite; }
+    .art .orbit { animation: bob 3s ease-in-out infinite; }
+    .art .keys circle { animation: blink 3s ease-in-out infinite; }
+    .art .keys circle:nth-child(even) { animation-delay: 1.5s; }
+  }
+  @keyframes fly { from { transform: translate(300px, 112px) rotate(-8deg); } to { transform: translate(470px, 80px) rotate(-32deg); } }
+  @keyframes dash { to { stroke-dashoffset: -30; } }
+  @keyframes bob { 50% { transform: translateY(-5px); } }
+  @keyframes blink { 50% { opacity: 0.35; } }
 </style>
