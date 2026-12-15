@@ -1,0 +1,79 @@
+{
+ "source": "37861c83fada9ba1",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "不能帶進日本的例子",
+    "items": [
+     [
+      "肉品與內臟",
+      "生鮮、冷藏、冷凍或加熱調理過都算"
+     ],
+     [
+      "加工品",
+      "肉乾、火腿、香腸、培根、肉包等；真空包裝也不行"
+     ],
+     [
+      "其他動物來源",
+      "蛋（含蛋殼）、骨、脂肪、血液等"
+     ],
+     [
+      "機上沒吃完的含肉餐點",
+      "別帶下機"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Examples you cannot bring in",
+    "items": [
+     [
+      "Meat and offal",
+      "Raw, chilled, frozen or cooked"
+     ],
+     [
+      "Processed meat",
+      "Jerky, ham, sausage, bacon, meat buns etc.; vacuum-packed too"
+     ],
+     [
+      "Other animal products",
+      "Eggs (incl. shells), bone, fat, blood and so on"
+     ],
+     [
+      "Leftover in-flight meals with meat",
+      "Do not take them off the plane"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "compare",
+   "zh": {
+    "title": "違法攜帶的罰則",
+    "items": [
+     [
+      "個人",
+      "3 年以下拘禁刑或 300 萬日圓以下罰款"
+     ],
+     [
+      "法人",
+      "最高 5,000 萬日圓"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Penalties",
+    "items": [
+     [
+      "Individuals",
+      "Up to 3 years' imprisonment or a fine of up to ¥3,000,000"
+     ],
+     [
+      "Companies",
+      "Up to ¥50,000,000"
+     ]
+    ]
+   }
+  }
+ ]
+}

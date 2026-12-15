@@ -1,0 +1,56 @@
+{
+ "source": "c0e070492df276e1",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "各類救助金額",
+    "items": [
+     [
+      "死亡救助",
+      "每人 20 萬元"
+     ],
+     [
+      "失蹤救助",
+      "每人 20 萬元"
+     ],
+     [
+      "重傷救助",
+      "每人 10 萬元"
+     ],
+     [
+      "安遷救助",
+      "住屋毀損不堪居住，每人 2 萬元，戶內以五口為限"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Relief by type",
+    "items": [
+     [
+      "Death",
+      "NT$200,000 per person"
+     ],
+     [
+      "Missing person",
+      "NT$200,000 per person"
+     ],
+     [
+      "Serious injury",
+      "NT$100,000 per person"
+     ],
+     [
+      "Relocation",
+      "Home too damaged to live in: NT$20,000 per person, at most 5 people per household"
+     ]
+    ]
+   },
+   "values": [
+    200000,
+    200000,
+    100000,
+    20000
+   ]
+  }
+ ]
+}

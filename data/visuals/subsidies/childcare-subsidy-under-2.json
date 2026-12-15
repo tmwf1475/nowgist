@@ -1,0 +1,67 @@
+{
+ "source": "04271efe5d9d4e7b",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "兩類托育每月補助起額",
+    "items": [
+     [
+      "公共化托育 7,000 元起",
+      "每月"
+     ],
+     [
+      "準公共托育 1 萬 3,000 元起",
+      "每月"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Minimum monthly subsidy by type of care",
+    "items": [
+     [
+      "Public care: from NT$7,000",
+      "Per month"
+     ],
+     [
+      "Quasi-public care: from NT$13,000",
+      "Per month"
+     ]
+    ]
+   },
+   "values": [
+    7000,
+    13000
+   ]
+  },
+  {
+   "type": "timeline",
+   "zh": {
+    "title": "依年齡的補助",
+    "items": [
+     [
+      "未滿 2 歲",
+      "送托公共化或準公共托育可領，與育兒津貼擇一"
+     ],
+     [
+      "滿 2 歲續托",
+      "續留準公共居家托育人員或準公共托嬰中心者，延長至未滿 3 歲"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Coverage by age",
+    "items": [
+     [
+      "Under age 2",
+      "Paid for public or quasi-public care; cannot be combined with the childcare allowance"
+     ],
+     [
+      "Staying on after age 2",
+      "Extended to under age 3 only if the child stays with a quasi-public home carer or infant care center"
+     ]
+    ]
+   }
+  }
+ ]
+}

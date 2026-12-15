@@ -1,0 +1,34 @@
+{
+ "source": "0267392952e5505a",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "補助範圍",
+    "items": [
+     [
+      "本人",
+      "請領失業給付或職訓生活津貼期間，自付健保費全額補助"
+     ],
+     [
+      "隨同加保眷屬",
+      "同期間自付保費全額補助，須隨同辦理加保"
+     ]
+    ]
+   },
+   "en": {
+    "title": "What is covered",
+    "items": [
+     [
+      "The insured person",
+      "Own NHI premium share fully subsidised while receiving unemployment benefit or training living allowance"
+     ],
+     [
+      "Dependants enrolled with you",
+      "Their premium share fully covered in the same period; they must be enrolled with you"
+     ]
+    ]
+   }
+  }
+ ]
+}

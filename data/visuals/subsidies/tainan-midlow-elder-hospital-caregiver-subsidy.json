@@ -1,0 +1,50 @@
+{
+ "source": "8f790ae4dcb10eb6",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "看護費申請步驟",
+    "items": [
+     [
+      "住院聘僱合格看護",
+      "須具照顧服務員資格，且非三親等以內親屬"
+     ],
+     [
+      "備妥文件",
+      "診斷證明與收據正本、看護資格證明、津貼證明、存摺影本等"
+     ],
+     [
+      "三個月內向區公所申請",
+      "自就醫後或出院日起算"
+     ],
+     [
+      "核實補助",
+      "每 24 小時最高 850 元，每年度最高 9 萬元"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Claiming caregiver costs",
+    "items": [
+     [
+      "Hire a qualified caregiver",
+      "Must be a certified care attendant and not a relative within three degrees"
+     ],
+     [
+      "Gather documents",
+      "Original diagnosis and receipts, caregiver certificate, allowance proof, passbook copy and more"
+     ],
+     [
+      "Apply within three months",
+      "At the district office, counted from treatment or discharge"
+     ],
+     [
+      "Reimbursement of actual cost",
+      "Up to NT$850 per 24 hours and NT$90,000 a year"
+     ]
+    ]
+   }
+  }
+ ]
+}

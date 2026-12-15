@@ -1,0 +1,42 @@
+{
+ "source": "e091cab8332dc615",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "土耳其電子簽與護照效期條件",
+    "items": [
+     [
+      "電子簽內容",
+      "半年內多次入境、總停留最多 30 天"
+     ],
+     [
+      "土耳其外交部效期要求",
+      "護照到期日至少比簽證停留期多 60 天；停留 30 天則入境時至少剩 90 天"
+     ],
+     [
+      "台灣外交部清單要求",
+      "持 6 個月以上效期普通護照；兩者以較嚴格者準備"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Turkey e-visa and passport validity conditions",
+    "items": [
+     [
+      "What the e-visa allows",
+      "Multiple entries within half a year, total stay of up to 30 days"
+     ],
+     [
+      "Turkish foreign ministry rule",
+      "Passport must be valid at least 60 days beyond the permitted stay; for a 30-day stay, at least 90 days left on entry"
+     ],
+     [
+      "Taiwan foreign ministry list",
+      "An ordinary passport with 6 months or more of validity; prepare to the stricter of the two"
+     ]
+    ]
+   }
+  }
+ ]
+}

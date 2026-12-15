@@ -1,0 +1,95 @@
+{
+ "source": "baee9f32cf2d354b",
+ "visuals": [
+  {
+   "type": "timeline",
+   "zh": {
+    "title": "從購物到退稅",
+    "items": [
+     [
+      "2026/11/1 起購買走新制",
+      "10/31 前仍在店內直接免稅"
+     ],
+     [
+      "購物時付含稅價",
+      "同一店同一天稅前滿 5,000 日圓才適用"
+     ],
+     [
+      "90 天內出境時海關確認",
+      "自購買日起算，須在機場或港口完成"
+     ],
+     [
+      "確認後退款",
+      "由免稅店或受託業者退款"
+     ]
+    ]
+   },
+   "en": {
+    "title": "From purchase to refund",
+    "items": [
+     [
+      "New rules for purchases from 11/1/2026",
+      "Through 10/31, tax is still exempted in the shop"
+     ],
+     [
+      "Pay tax-included price",
+      "Needs at least ¥5,000 before tax at one shop on one day"
+     ],
+     [
+      "Customs check within 90 days",
+      "From purchase date, when leaving via an airport or port"
+     ],
+     [
+      "Refund after confirmation",
+      "Paid by the shop or its refund agent"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "flow",
+   "zh": {
+    "title": "出境當天步驟",
+    "items": [
+     [
+      "提早到機場",
+      "手續須在搭機手續前完成"
+     ],
+     [
+      "到 Kiosk 掃描護照",
+      "部分機場可用 Visit Japan Web"
+     ],
+     [
+      "看判定結果",
+      "綠色完成；紅色到海關檢查處出示商品"
+     ],
+     [
+      "辦理搭機手續",
+      "中途放棄不算完成確認；因手續搭不上飛機不賠償"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Steps on departure day",
+    "items": [
+     [
+      "Arrive early",
+      "The refund steps must be done before flight check-in"
+     ],
+     [
+      "Scan passport at the kiosk",
+      "Some airports also allow Visit Japan Web"
+     ],
+     [
+      "Read the result",
+      "Green: done. Red: show the goods at the customs inspection counter"
+     ],
+     [
+      "Check in for your flight",
+      "Giving up midway means no confirmation; no compensation if this makes you miss your flight"
+     ]
+    ]
+   }
+  }
+ ]
+}

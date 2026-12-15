@@ -1,0 +1,42 @@
+{
+ "source": "dafc2dc5d279ab66",
+ "visuals": [
+  {
+   "type": "timeline",
+   "zh": {
+    "title": "Suica 實體卡：領卡到退卡",
+    "items": [
+     [
+      "領卡時",
+      "付押金 500 日圓；押金不能扣款使用"
+     ],
+     [
+      "10 年未使用或加值",
+      "從最後一次使用的隔天起算，卡內權利失效"
+     ],
+     [
+      "退卡時",
+      "原則上退還押金；退儲值餘額扣 220 日圓手續費（以餘額為限）"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Physical Suica card: from issue to refund",
+    "items": [
+     [
+      "When you get the card",
+      "Pay a 500 yen deposit; it cannot be spent"
+     ],
+     [
+      "10 years without use or top-up",
+      "Counted from the day after last use; rights on the card lapse"
+     ],
+     [
+      "When you return it",
+      "The deposit is refunded in principle; a 220 yen fee (capped at the balance) applies to refunding stored value"
+     ]
+    ]
+   }
+  }
+ ]
+}

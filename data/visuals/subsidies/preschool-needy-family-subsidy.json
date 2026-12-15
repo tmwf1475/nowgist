@@ -1,0 +1,79 @@
+{
+ "source": "6f3558167fe3265b",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "依年齡與家庭的補助",
+    "items": [
+     [
+      "五歲至入國小前：公立幼兒園",
+      "全額學費及部分或全部雜費、代辦費"
+     ],
+     [
+      "五歲至入國小前：私立及互助中心",
+      "每學期最高補助額度見辦法附表"
+     ],
+     [
+      "經濟需要協助補助",
+      "低收、中低收或年所得 70 萬元以下：學費及部分或全部雜費、代辦費（另有財產、利息限制）"
+     ],
+     [
+      "二歲至未滿五歲中低收入戶",
+      "每學期 6,000 元；非營利、準公共、公立園另依核定計畫"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Support by age and household",
+    "items": [
+     [
+      "Age five to school entry: public kindergarten",
+      "Full tuition plus part or all of miscellaneous and agency fees"
+     ],
+     [
+      "Age five to school entry: private and cooperative centres",
+      "The per-semester cap is in the regulation's appendix"
+     ],
+     [
+      "Financial-need subsidy",
+      "Low or mid-low income, or household income of NT$700,000 or less: tuition and part or all fees (asset and interest limits apply)"
+     ],
+     [
+      "Mid-low-income, age two to under five",
+      "NT$6,000 per semester; non-profit, quasi-public and public kindergartens follow a separate approved plan"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "timeline",
+   "zh": {
+    "title": "補助申請截止日",
+    "items": [
+     [
+      "第一學期：10 月 15 日",
+      "經濟需要協助補助由教育部查調資料確認資格"
+     ],
+     [
+      "第二學期：4 月 15 日",
+      "多數由幼兒園直接減免"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Application cut-off dates",
+    "items": [
+     [
+      "1st semester: October 15",
+      "For the financial-need subsidy, the Ministry of Education checks records to confirm eligibility"
+     ],
+     [
+      "2nd semester: April 15",
+      "In most cases the kindergarten deducts it directly"
+     ]
+    ]
+   }
+  }
+ ]
+}

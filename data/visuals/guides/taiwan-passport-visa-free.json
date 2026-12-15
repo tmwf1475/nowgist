@@ -1,0 +1,83 @@
+{
+ "source": "0b652d0d89edc7b7",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "常去國家免簽可停留天數",
+    "items": [
+     [
+      "日本 90 天",
+      ""
+     ],
+     [
+      "韓國 90 天",
+      "K-ETA 目前豁免"
+     ],
+     [
+      "泰國 30 天",
+      "出發前要做數位入境卡"
+     ],
+     [
+      "新加坡、馬來西亞 30 天",
+      ""
+     ],
+     [
+      "美國 90 天",
+      "出發前要取得 ESTA"
+     ],
+     [
+      "加拿大 180 天",
+      "出發前要取得 eTA"
+     ],
+     [
+      "紐西蘭 90 天",
+      "出發前要取得 NZeTA"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Visa-free stay in popular destinations",
+    "items": [
+     [
+      "Japan: 90 days",
+      ""
+     ],
+     [
+      "South Korea: 90 days",
+      "K-ETA currently waived"
+     ],
+     [
+      "Thailand: 30 days",
+      "Digital arrival card needed before departure"
+     ],
+     [
+      "Singapore and Malaysia: 30 days",
+      ""
+     ],
+     [
+      "United States: 90 days",
+      "ESTA needed before departure"
+     ],
+     [
+      "Canada: 180 days",
+      "eTA needed before departure"
+     ],
+     [
+      "New Zealand: 90 days",
+      "NZeTA needed before departure"
+     ]
+    ]
+   },
+   "values": [
+    90,
+    90,
+    30,
+    30,
+    90,
+    180,
+    90
+   ]
+  }
+ ]
+}

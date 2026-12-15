@@ -1,0 +1,56 @@
+{
+ "source": "01208f0d489b564a",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "每學期獎助學金",
+    "items": [
+     [
+      "獎學金 3 萬 2,000 元",
+      "前一學期成績 70 分以上"
+     ],
+     [
+      "一般助學金 2 萬元",
+      "成績 60 分以上"
+     ],
+     [
+      "低收入戶 3 萬元",
+      "成績 60 分以上"
+     ],
+     [
+      "中低收入戶 2 萬元",
+      "每人以領取一項為限"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Award per semester",
+    "items": [
+     [
+      "Scholarship: NT$32,000",
+      "Previous-semester score of 70 or higher"
+     ],
+     [
+      "General grant: NT$20,000",
+      "Score of 60 or higher"
+     ],
+     [
+      "Low-income: NT$30,000",
+      "Score of 60 or higher"
+     ],
+     [
+      "Middle-low-income: NT$20,000",
+      "Only 1 award per person"
+     ]
+    ]
+   },
+   "values": [
+    32000,
+    20000,
+    30000,
+    20000
+   ]
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "source": "4525581b80373eb3",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "因公死亡的給付月數",
+    "items": [
+     [
+      "繳費未滿 20 年",
+      "36 個月"
+     ],
+     [
+      "繳費滿 20 年以上",
+      "48 個月"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Months paid for death in the line of duty",
+    "items": [
+     [
+      "Under 20 years of premiums",
+      "36 months"
+     ],
+     [
+      "20 years or more",
+      "48 months"
+     ]
+    ]
+   },
+   "values": [
+    36,
+    48
+   ]
+  },
+  {
+   "type": "compare",
+   "zh": {
+    "title": "病故或意外死亡的給付月數",
+    "items": [
+     [
+      "未滿 20 年",
+      "30 個月"
+     ],
+     [
+      "滿 20 年未滿 30 年",
+      "36 個月"
+     ],
+     [
+      "滿 30 年未滿 35 年",
+      "42 個月"
+     ],
+     [
+      "滿 35 年以上",
+      "48 個月"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Months paid for death by illness or accident",
+    "items": [
+     [
+      "Under 20 years",
+      "30 months"
+     ],
+     [
+      "20 to under 30 years",
+      "36 months"
+     ],
+     [
+      "30 to under 35 years",
+      "42 months"
+     ],
+     [
+      "35 years or more",
+      "48 months"
+     ]
+    ]
+   },
+   "values": [
+    30,
+    36,
+    42,
+    48
+   ]
+  }
+ ]
+}

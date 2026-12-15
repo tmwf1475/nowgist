@@ -1,0 +1,87 @@
+{
+ "source": "40d88e02234e53c5",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "ESTA 適用條件",
+    "items": [
+     [
+      "護照",
+      "免簽證計畫國家護照；台灣護照須填護照號碼和身分證字號"
+     ],
+     [
+      "簽證",
+      "目前沒有持有美國訪客簽證"
+     ],
+     [
+      "停留與目的",
+      "停留 90 天以內，目的為商務或觀光"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Who can use ESTA",
+    "items": [
+     [
+      "Passport",
+      "From a Visa Waiver Program country; Taiwan applicants enter passport number and national ID number"
+     ],
+     [
+      "Visa",
+      "No current US visitor visa"
+     ],
+     [
+      "Stay and purpose",
+      "90 days or less, for business or tourism"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "timeline",
+   "zh": {
+    "title": "ESTA 申請與效期",
+    "items": [
+     [
+      "規劃行程時",
+      "美國海關建議一開始規劃行程就申請，官網費用 40.62 美元"
+     ],
+     [
+      "核准後",
+      "通常效期 2 年，或到護照到期日，以先到者為準"
+     ],
+     [
+      "每次停留",
+      "最多 90 天"
+     ],
+     [
+      "換護照、改名或國籍變更後",
+      "要重新申請"
+     ]
+    ]
+   },
+   "en": {
+    "title": "ESTA application and validity",
+    "items": [
+     [
+      "When planning the trip",
+      "US customs advises applying as soon as you start planning; the official fee is US$40.62"
+     ],
+     [
+      "After approval",
+      "Usually valid 2 years, or until the passport expires, whichever comes first"
+     ],
+     [
+      "Each stay",
+      "Up to 90 days"
+     ],
+     [
+      "New passport, name or nationality",
+      "You must apply again"
+     ]
+    ]
+   }
+  }
+ ]
+}

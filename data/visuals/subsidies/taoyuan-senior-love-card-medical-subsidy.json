@@ -1,0 +1,42 @@
+{
+ "source": "2df3b262682eca95",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "使用醫療點數",
+    "items": [
+     [
+      "持有效敬老愛心卡",
+      "設籍桃園的長者及身心障礙者，本人使用"
+     ],
+     [
+      "至特約醫療機構出示",
+      "可折抵掛號費、門診基本部分負擔、自費項目"
+     ],
+     [
+      "扣點折抵",
+      "每月 100 點，1 點折 1 元，不得遞延，不足另付"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Using the medical points",
+    "items": [
+     [
+      "Hold a valid card",
+      "Seniors and people with disabilities registered in Taoyuan; for your own use"
+     ],
+     [
+      "Show it at a contracted provider",
+      "Covers registration fees, basic outpatient copays and self-paid items"
+     ],
+     [
+      "Points are deducted",
+      "100 points a month, 1 point = NT$1, no carry-over; pay any shortfall"
+     ]
+    ]
+   }
+  }
+ ]
+}

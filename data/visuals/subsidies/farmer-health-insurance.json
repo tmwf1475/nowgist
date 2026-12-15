@@ -1,0 +1,75 @@
+{
+ "source": "fec658403bba79aa",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "保費分擔比例",
+    "items": [
+     [
+      "政府補助 70%",
+      ""
+     ],
+     [
+      "被保險人負擔 30%",
+      ""
+     ]
+    ]
+   },
+   "en": {
+    "title": "Who pays the premium",
+    "items": [
+     [
+      "Government: 70%",
+      ""
+     ],
+     [
+      "Insured farmer: 30%",
+      ""
+     ]
+    ]
+   },
+   "values": [
+    70,
+    30
+   ]
+  },
+  {
+   "type": "flow",
+   "zh": {
+    "title": "投保到請領",
+    "items": [
+     [
+      "向基層農會申請投保",
+      "會員向所屬農會，非會員向戶籍地農會"
+     ],
+     [
+      "農會審查資格",
+      "農民身分與加保資格"
+     ],
+     [
+      "事故時向勞保局請領",
+      "請求權自得請領之日起 五年間不行使而消滅"
+     ]
+    ]
+   },
+   "en": {
+    "title": "From joining to claiming",
+    "items": [
+     [
+      "Apply at a local farmers' association",
+      "Members at their own association, non-members at the one where registered"
+     ],
+     [
+      "The association checks eligibility",
+      "Farmer status and eligibility to join"
+     ],
+     [
+      "Claim from the Bureau of Labor Insurance",
+      "The right lapses if not used within 5 years from when it could be claimed"
+     ]
+    ]
+   }
+  }
+ ]
+}

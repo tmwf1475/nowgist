@@ -1,0 +1,71 @@
+{
+ "source": "c6fb9d4790a3ae04",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "A 式與 B 式（擇優）",
+    "items": [
+     [
+      "A 式",
+      "月投保金額 × 年資 × 0.65% + 4,049 元；部分情形不得選"
+     ],
+     [
+      "B 式",
+      "月投保金額 × 年資 × 1.3%"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Formula A or B (the higher applies)",
+    "items": [
+     [
+      "Formula A",
+      "Insured amount × years × 0.65% + NT$4,049; not available in some cases"
+     ],
+     [
+      "Formula B",
+      "Insured amount × years × 1.3%"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "flow",
+   "zh": {
+    "title": "年滿 65 歲怎麼領",
+    "items": [
+     [
+      "收到通知",
+      "勞保局每月底寄給次月滿 65 歲且符合者"
+     ],
+     [
+      "回覆帳戶資料",
+      "貼存簿影本掛號寄回、送辦事處或線上登記"
+     ],
+     [
+      "按月領取",
+      "直到死亡當月"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Claiming at 65",
+    "items": [
+     [
+      "Notice arrives",
+      "At each month end the Bureau writes to eligible people turning 65 the next month"
+     ],
+     [
+      "Send account details",
+      "Return by registered mail with a bankbook copy, take it to an office, or register online"
+     ],
+     [
+      "Monthly payment",
+      "Paid until the month of death"
+     ]
+    ]
+   }
+  }
+ ]
+}

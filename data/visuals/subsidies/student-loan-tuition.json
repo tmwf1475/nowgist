@@ -1,0 +1,63 @@
+{
+ "source": "6b975798fa47a1e6",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "每學期申貸步驟",
+    "items": [
+     [
+      "學校公告規定",
+      "學期註冊前公告"
+     ],
+     [
+      "與保證人向銀行申請對保",
+      "註冊前檢附文件至承貸銀行辦理"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Loan steps each semester",
+    "items": [
+     [
+      "School announces the rules",
+      "Before semester registration"
+     ],
+     [
+      "Apply with a guarantor",
+      "Before registration, bring documents to a lending bank and complete the guarantee signing"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "timeline",
+   "zh": {
+    "title": "利息由誰負擔",
+    "items": [
+     [
+      "貸款日至償還期前 1 日",
+      "利息由主管機關全額負擔"
+     ],
+     [
+      "償還期起",
+      "除主管機關負擔部分外由學生負擔"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Who pays the interest",
+    "items": [
+     [
+      "From loan date to 1 day before repayment starts",
+      "The competent authority pays all interest"
+     ],
+     [
+      "From the repayment period",
+      "The student pays, except any share borne by the authority"
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "source": "369a27a2681e3929",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "14 天解約權適用嗎",
+    "items": [
+     [
+      "指定日期的住宿、租車、餐飲",
+      "不適用，能否退款看訂房條款"
+     ],
+     [
+      "機票、車票、活動票",
+      "不適用"
+     ],
+     [
+      "套裝行程",
+      "另有規定，看套裝旅遊條款"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Does the 14-day withdrawal right apply?",
+    "items": [
+     [
+      "Dated lodging, car hire, catering",
+      "It does not; refunds depend on the booking terms"
+     ],
+     [
+      "Flight, transport and event tickets",
+      "It does not"
+     ],
+     [
+      "Package trips",
+      "Separate rules; see the package travel terms"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "flow",
+   "zh": {
+    "title": "訂房時的檢查步驟",
+    "items": [
+     [
+      "選房價",
+      "優先選可免費取消的房型，分清可退款或不可退款"
+     ],
+     [
+      "確認期限",
+      "免費取消的最後時間與時區"
+     ],
+     [
+      "留存紀錄",
+      "截圖取消政策、保留確認信"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Checks when booking a room",
+    "items": [
+     [
+      "Choose the rate",
+      "Prefer free cancellation; know whether the price is refundable or non-refundable"
+     ],
+     [
+      "Check the deadline",
+      "The last time for free cancellation and its time zone"
+     ],
+     [
+      "Keep records",
+      "Screenshot the cancellation policy and keep the confirmation email"
+     ]
+    ]
+   }
+  }
+ ]
+}

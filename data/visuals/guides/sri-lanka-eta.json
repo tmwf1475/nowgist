@@ -1,0 +1,42 @@
+{
+ "source": "414e7c1a8a28cc38",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "斯里蘭卡 ETA 申請步驟",
+    "items": [
+     [
+      "備妥條件",
+      "護照自抵達日起至少 6 個月、回程票、足夠旅費"
+     ],
+     [
+      "出發前在官網申請",
+      "線上付款只收 Visa、Master、American Express 卡"
+     ],
+     [
+      "入境停留",
+      "初次最多 30 天，可延長"
+     ]
+    ]
+   },
+   "en": {
+    "title": "How to apply for a Sri Lanka ETA",
+    "items": [
+     [
+      "Meet the conditions",
+      "Passport valid 6 months or more from arrival, a confirmed return ticket, enough funds"
+     ],
+     [
+      "Apply on the official site before leaving",
+      "Online payment takes only Visa, Master and American Express cards"
+     ],
+     [
+      "Enter and stay",
+      "Initially up to 30 days, extendable"
+     ]
+    ]
+   }
+  }
+ ]
+}

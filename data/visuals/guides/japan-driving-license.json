@@ -1,0 +1,87 @@
+{
+ "source": "a7f759378cc5fa72",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "出發前到上路",
+    "items": [
+     [
+      "確認台灣駕照有效",
+      "須在有效期內"
+     ],
+     [
+      "申請日文譯本",
+      "帶駕照、身分證正本到公路監理單位，或線上申請；每份 100 元"
+     ],
+     [
+      "帶齊證件",
+      "台灣駕照、日文譯本、護照"
+     ],
+     [
+      "在日本開車",
+      "入境日本 1 年內可用"
+     ]
+    ]
+   },
+   "en": {
+    "title": "From application to the road",
+    "items": [
+     [
+      "Check your Taiwan license",
+      "It must be valid"
+     ],
+     [
+      "Get the Japanese translation",
+      "At a motor vehicle office with license and ID originals, or online; NT$100 each"
+     ],
+     [
+      "Carry your documents",
+      "Taiwan license, Japanese translation and passport"
+     ],
+     [
+      "Drive in Japan",
+      "Usable within 1 year of entering Japan"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "compare",
+   "zh": {
+    "title": "哪些文件可以用",
+    "items": [
+     [
+      "可用：駕照日文譯本",
+      "須搭配台灣駕照和護照"
+     ],
+     [
+      "不可用：自己翻譯的譯本",
+      ""
+     ],
+     [
+      "不可用：台灣的國際駕照",
+      "在日本不適用"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Which documents work",
+    "items": [
+     [
+      "Works: official Japanese translation",
+      "With your Taiwan license and passport"
+     ],
+     [
+      "Not valid: your own translation",
+      ""
+     ],
+     [
+      "Not valid: Taiwan's international permit",
+      "Cannot be used in Japan"
+     ]
+    ]
+   }
+  }
+ ]
+}

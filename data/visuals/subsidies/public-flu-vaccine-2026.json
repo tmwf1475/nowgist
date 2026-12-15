@@ -1,0 +1,79 @@
+{
+ "source": "76ad61e59deec70b",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "部分公費接種對象",
+    "items": [
+     [
+      "幼兒",
+      "6 個月以上至國小入學前"
+     ],
+     [
+      "學生",
+      "國小至高中職及五專 1-3 年級"
+     ],
+     [
+      "50 歲以上成人",
+      "以接種年減出生年計算"
+     ],
+     [
+      "高風險與照顧者",
+      "高風險慢性病人、孕婦、6 個月內嬰兒雙親或實際扶養者、幼兒園及托育人員等"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Some of the eligible groups",
+    "items": [
+     [
+      "Young children",
+      "From 6 months old until primary school entry"
+     ],
+     [
+      "Students",
+      "Primary through senior high, and years 1-3 of five-year junior college"
+     ],
+     [
+      "Adults 50 and over",
+      "Age is the vaccination year minus the birth year"
+     ],
+     [
+      "High-risk people and caregivers",
+      "High-risk chronic patients, pregnant women, parents or carers of infants within 6 months, kindergarten and childcare staff, and others"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "flow",
+   "zh": {
+    "title": "接種方式",
+    "items": [
+     [
+      "確認身分與證明",
+      "如孕婦需孕婦健康手冊或診斷證明書"
+     ],
+     [
+      "持健保卡前往",
+      "合約院所或衛生所；學生多由學校集中接種"
+     ]
+    ]
+   },
+   "en": {
+    "title": "How to get vaccinated",
+    "items": [
+     [
+      "Check your proof",
+      "For example, pregnant women need the maternal health handbook or a medical certificate"
+     ],
+     [
+      "Go with your NHI card",
+      "A contracted clinic or health centre; students are mostly vaccinated at school"
+     ]
+    ]
+   }
+  }
+ ]
+}

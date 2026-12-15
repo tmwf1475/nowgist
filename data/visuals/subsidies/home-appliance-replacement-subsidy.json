@@ -1,0 +1,79 @@
+{
+ "source": "f06e5fedbc5400d6",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "汰舊換新申請步驟",
+    "items": [
+     [
+      "購買能效 1 級冷氣或冰箱",
+      "每台補助 3,000 元"
+     ],
+     [
+      "回收舊機取得聯單",
+      "環境部廢四機回收聯單第三聯"
+     ],
+     [
+      "備齊文件",
+      "申請表（網路免）、身分證明、存摺、聯單、電費單與發票影本"
+     ],
+     [
+      "線上或掛號郵寄申請",
+      "郵寄以郵戳日期為準"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Replace and apply",
+    "items": [
+     [
+      "Buy a grade 1 efficiency AC or fridge",
+      "NT$3,000 subsidy per unit"
+     ],
+     [
+      "Recycle the old unit",
+      "Get copy 3 of the Ministry of Environment recycling slip"
+     ],
+     [
+      "Prepare documents",
+      "Form (not needed online), copies of ID, passbook, recycling slip, electricity bill and invoice"
+     ],
+     [
+      "Apply online or by registered mail",
+      "Mail is dated by postmark"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "timeline",
+   "zh": {
+    "title": "重要期限",
+    "items": [
+     [
+      "112 年 1 月 1 日至 115 年 12 月 31 日",
+      "發票日期須在此期間，回收日期亦須在補助購買期間內"
+     ],
+     [
+      "116 年 1 月 31 日",
+      "申請截止；經費用罄將提前結束"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Key dates",
+    "items": [
+     [
+      "January 1, 112 to December 31, 115",
+      "ROC years: the invoice must be dated in this window, and recycling must fall within the purchase period"
+     ],
+     [
+      "January 31, 116",
+      "ROC year: applications close; ends earlier if funds run out"
+     ]
+    ]
+   }
+  }
+ ]
+}

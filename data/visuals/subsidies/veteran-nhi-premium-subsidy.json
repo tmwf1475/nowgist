@@ -1,0 +1,38 @@
+{
+ "source": "863d5ba2434163fe",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "每人每月保費補助",
+    "items": [
+     [
+      "無職榮民 1,377 元",
+      "全額補助，不含補充保費"
+     ],
+     [
+      "無職業依附眷屬 964 元",
+      "補助 70%，另可補助健保部分負擔"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Monthly premium support per person",
+    "items": [
+     [
+      "Unemployed veteran: NT$1,377",
+      "Fully covered; supplementary premium excluded"
+     ],
+     [
+      "Non-working dependant: NT$964",
+      "70% covered; NHI copays may also be subsidised"
+     ]
+    ]
+   },
+   "values": [
+    1377,
+    964
+   ]
+  }
+ ]
+}

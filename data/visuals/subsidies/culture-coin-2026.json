@@ -1,0 +1,79 @@
+{
+ "source": "f3d9f9ab1f373d28",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "領取與使用步驟",
+    "items": [
+     [
+      "下載文化幣 APP",
+      ""
+     ],
+     [
+      "註冊並驗證身分",
+      "完成會員註冊及身分驗證"
+     ],
+     [
+      "領取 1,200 點",
+      "儲存於錢包；1 點等同 1 元"
+     ],
+     [
+      "掃 QR Code 消費",
+      "實體藝文場域；不可找零、轉售或換現金"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Claim and spend",
+    "items": [
+     [
+      "Download the Culture Coin app",
+      ""
+     ],
+     [
+      "Register and verify",
+      "Complete sign-up and identity verification"
+     ],
+     [
+      "Receive 1,200 points",
+      "Kept in the wallet; 1 point equals NT$1"
+     ],
+     [
+      "Pay by scanning a QR code",
+      "At physical arts and culture venues; no change, resale or cash exchange"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "timeline",
+   "zh": {
+    "title": "出生日期與使用期限",
+    "items": [
+     [
+      "93/1/1 至 102/12/31 出生",
+      "93 年 1 月 1 日至 102 年 12 月 31 日，13 至 22 歲；另須符合國籍或居留身分"
+     ],
+     [
+      "115 年 12 月 31 日前",
+      "115 年度額度須用完，逾期失效"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Birth dates and expiry",
+    "items": [
+     [
+      "Born 93/1/1 to 102/12/31",
+      "ROC years: January 1, 93 to December 31, 102; ages 13 to 22. Nationality or residency conditions also apply"
+     ],
+     [
+      "Before December 31, 115",
+      "ROC year: use up the ROC year 115 points; unused points expire"
+     ]
+    ]
+   }
+  }
+ ]
+}

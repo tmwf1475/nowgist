@@ -1,0 +1,63 @@
+{
+ "source": "acdbd31696a5876f",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "從非歐盟國家帶食物入境歐盟",
+    "items": [
+     [
+      "不得攜帶",
+      "任何肉類或乳製品"
+     ],
+     [
+      "可限量攜帶",
+      "蔬果、蛋、蛋製品、蜂蜜"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Food you bring into the EU from outside it",
+    "items": [
+     [
+      "Not allowed",
+      "Any meat or dairy products"
+     ],
+     [
+      "Allowed in limited amounts",
+      "Fruit and vegetables, eggs, egg products and honey"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "compare",
+   "zh": {
+    "title": "現金申報門檻",
+    "items": [
+     [
+      "10,000 歐元以上",
+      "含等值其他貨幣、債券、股票、旅行支票，出入歐盟都必須申報"
+     ],
+     [
+      "不足 10,000 歐元",
+      "有犯罪疑慮時主管機關仍可處置；各成員國可能另有規定"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Cash declaration threshold",
+    "items": [
+     [
+      "EUR 10,000 or more",
+      "Including equivalent currencies, bonds, shares and traveller's cheques; declare when entering or leaving the EU"
+     ],
+     [
+      "Under EUR 10,000",
+      "Authorities may still act if they suspect crime; member states may have further rules"
+     ]
+    ]
+   }
+  }
+ ]
+}

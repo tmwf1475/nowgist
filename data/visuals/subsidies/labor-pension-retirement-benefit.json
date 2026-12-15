@@ -1,0 +1,100 @@
+{
+ "source": "990bdc6c616c67b5",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "月退休金或一次退休金",
+    "items": [
+     [
+      "年資滿 15 年",
+      "可選月退休金或一次退休金；月退經核付後不得變更"
+     ],
+     [
+      "年資未滿 15 年",
+      "只能領一次退休金"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Monthly pension or lump sum",
+    "items": [
+     [
+      "15 years or more",
+      "Choose monthly pension or lump sum; a monthly pension cannot be changed once approved and paid"
+     ],
+     [
+      "Under 15 years",
+      "Lump sum only"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "flow",
+   "zh": {
+    "title": "請領與發給",
+    "items": [
+     [
+      "填申請書",
+      "檢附相關文件向勞保局請領"
+     ],
+     [
+      "一次退休金",
+      "收到申請書之日起 30 日內發給"
+     ],
+     [
+      "月退休金",
+      "收到申請書次月起按季發給"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Claiming and payment",
+    "items": [
+     [
+      "Apply",
+      "Submit the form and documents to the Bureau of Labor Insurance"
+     ],
+     [
+      "Lump sum",
+      "Paid within 30 days of receiving the application"
+     ],
+     [
+      "Monthly pension",
+      "Paid quarterly from the month after the application is received"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "timeline",
+   "zh": {
+    "title": "年齡與時效",
+    "items": [
+     [
+      "年滿 60 歲",
+      "可請領專戶本金與收益"
+     ],
+     [
+      "得請領之日起十年",
+      "不行使請領權利即消滅"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Age and time limit",
+    "items": [
+     [
+      "At age 60",
+      "Can claim the principal and returns in the individual account"
+     ],
+     [
+      "10 years from eligibility",
+      "The right lapses if not exercised within 10 years"
+     ]
+    ]
+   }
+  }
+ ]
+}

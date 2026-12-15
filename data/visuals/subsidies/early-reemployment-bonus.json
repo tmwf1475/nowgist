@@ -1,0 +1,91 @@
+{
+ "source": "4ead3ff41e3dc705",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "領取步驟",
+    "items": [
+     [
+      "符合失業給付請領條件",
+      ""
+     ],
+     [
+      "給付期限屆滿前受僱工作",
+      ""
+     ],
+     [
+      "加保就業保險滿 3 個月",
+      ""
+     ],
+     [
+      "向勞保局申請",
+      "附申請書、給付收據與本人存摺影本（帳戶相同者免附存摺）"
+     ],
+     [
+      "審核完備後核付",
+      "10 個工作日內"
+     ]
+    ]
+   },
+   "en": {
+    "title": "How to get the bonus",
+    "items": [
+     [
+      "Qualify for unemployment benefits",
+      ""
+     ],
+     [
+      "Get hired before the benefit period ends",
+      ""
+     ],
+     [
+      "Stay in employment insurance 3 months",
+      "At least 3 months of coverage"
+     ],
+     [
+      "Apply to the Bureau of Labor Insurance",
+      "Form, benefit receipt and your own passbook copy (no copy needed if the account is the same as for unemployment benefits)"
+     ],
+     [
+      "Payment after review",
+      "Within 10 working days once complete"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "compare",
+   "zh": {
+    "title": "現行與修正後比率（修正尚未施行）",
+    "items": [
+     [
+      "現行：50%",
+      "尚未請領之失業給付金額的 50%，一次發給"
+     ],
+     [
+      "修正後：60%",
+      "115 年 12 月 2 日公布，尚未施行；預計 116 年 1 月 1 日上路，但行政院尚未指定日期"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Current vs amended rate (not yet in force)",
+    "items": [
+     [
+      "Current: 50%",
+      "50% of the unclaimed unemployment benefits, paid at once"
+     ],
+     [
+      "Amended: 60%",
+      "Promulgated December 2, 115 (ROC), not yet in force; expected January 1, 116, but the Executive Yuan has not set the date"
+     ]
+    ]
+   },
+   "values": [
+    50,
+    60
+   ]
+  }
+ ]
+}

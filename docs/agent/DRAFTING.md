@@ -65,6 +65,7 @@ Replace `<date from the fetch report>` with the literal date first. If the push 
    - If `changed` is empty, skip this step.
    - English: for each file you created or changed, translate it too. `npx tsx scripts/en.ts todo` prints the untranslated strings, numbered. Write the English under a `@subsidies/<id>` line, one `<n> <text>` line per string, in a file outside the repository, then run `npx tsx scripts/en.ts pack <file>`. Keep every number and date, add nothing, and use no Chinese characters. Without an up-to-date translation the English page is simply not built.
    - English quotes: for each new or changed `evidence` quote, add `"<exact quote>": "<English>"` to `data/en-quotes.json`. Keep every number; `npm test` fails if a quote has no English reading.
+   - Diagram: for each new or changed subsidy, write or update `data/visuals/subsidies/<id>.json` (flow, timeline or compare, zh and en, only facts and numbers from that file; copy the shape of an existing one), then `npx tsx scripts/visuals.ts stamp subsidies/<id>` and `check subsidies/<id>`. `npm test` fails without it.
 
 7. If you changed anything under `data/subsidies/`, run `npm run validate && npm test && npm run build && npm run smoke -- dist`. Fix your own data until they all pass. Never weaken the schema or tests to make them pass.
 
@@ -76,14 +77,14 @@ git checkout main -- data/state/failures.json
 ```bash
 git checkout main -- data/state/snapshots.json
 ```
-   Then run `git status --porcelain -- data/subsidies data/en data/en-quotes.json data/state/snapshots.json`.
+   Then run `git status --porcelain -- data/subsidies data/en data/en-quotes.json data/visuals data/state/snapshots.json`.
    - Empty output: no PR. Go to step 10.
    - Any output: a PR is needed. Go to step 9.
 
 9. Open the PR (only when step 8 found changes):
 ```bash
 git switch -C draft/<date>
-git add data/subsidies data/en data/en-quotes.json data/state/snapshots.json
+git add data/subsidies data/en data/en-quotes.json data/visuals data/state/snapshots.json
 git commit -m "draft: subsidy updates <date>" -m "Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>"
 git show --stat HEAD
 ```

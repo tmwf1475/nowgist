@@ -1,0 +1,79 @@
+{
+ "source": "a2952f0b211f4773",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "哪些航班適用歐盟旅客權益",
+    "items": [
+     [
+      "歐盟境內航班",
+      "任何航空公司"
+     ],
+     [
+      "歐盟飛往境外",
+      "任何航空公司"
+     ],
+     [
+      "境外飛進歐盟",
+      "限歐盟航空公司"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Which flights EU passenger rights cover",
+    "items": [
+     [
+      "Within the EU",
+      "Any airline"
+     ],
+     [
+      "From the EU to outside",
+      "Any airline"
+     ],
+     [
+      "From outside into the EU",
+      "EU airlines only"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "compare",
+   "zh": {
+    "title": "三種狀況可以要求什麼",
+    "items": [
+     [
+      "抵達延誤 3 小時以上",
+      "原則上可請求賠償，特殊狀況除外"
+     ],
+     [
+      "起飛前不到 14 天通知取消",
+      "退款、改班或回程；賠償在特殊狀況除外"
+     ],
+     [
+      "超賣被拒登機",
+      "賠償、退款或改班機，以及協助"
+     ]
+    ]
+   },
+   "en": {
+    "title": "What you can claim in three situations",
+    "items": [
+     [
+      "Arrival delayed 3 hours or more",
+      "Compensation in principle, except in extraordinary circumstances"
+     ],
+     [
+      "Cancellation notified under 14 days ahead",
+      "Refund, rerouting or return; compensation too unless circumstances are extraordinary"
+     ],
+     [
+      "Denied boarding from overbooking",
+      "Compensation, refund or rerouting, and assistance"
+     ]
+    ]
+   }
+  }
+ ]
+}

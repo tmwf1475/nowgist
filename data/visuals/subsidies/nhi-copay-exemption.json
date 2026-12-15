@@ -1,0 +1,85 @@
+{
+ "source": "4b0f1dd13db2cddb",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "誰免部分負擔、誰獲補助",
+    "items": [
+     [
+      "重大傷病、分娩、山地離島就醫",
+      "免門診、急診與住院部分負擔"
+     ],
+     [
+      "低收入戶成員",
+      "部分負擔由中央補助；不經轉診到各級醫院門診，除特殊情況外不補助"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Exemption vs. subsidy",
+    "items": [
+     [
+      "Catastrophic illness, childbirth, remote areas",
+      "No co-payment for outpatient, emergency or inpatient care"
+     ],
+     [
+      "Low-income household members",
+      "The central government covers co-payments; hospital outpatient visits without referral are not covered except in special cases"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "compare",
+   "zh": {
+    "title": "一般部分負擔比例",
+    "items": [
+     [
+      "一般門診急診",
+      "自付 20%"
+     ],
+     [
+      "未轉診到地區醫院",
+      "自付 30%"
+     ],
+     [
+      "未轉診到區域醫院",
+      "自付 40%"
+     ],
+     [
+      "未轉診到醫學中心",
+      "自付 50%"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Standard co-payment rates",
+    "items": [
+     [
+      "Ordinary outpatient and emergency",
+      "You pay 20%"
+     ],
+     [
+      "District hospital without referral",
+      "You pay 30%"
+     ],
+     [
+      "Regional hospital without referral",
+      "You pay 40%"
+     ],
+     [
+      "Medical center without referral",
+      "You pay 50%"
+     ]
+    ]
+   },
+   "values": [
+    20,
+    30,
+    40,
+    50
+   ]
+  }
+ ]
+}

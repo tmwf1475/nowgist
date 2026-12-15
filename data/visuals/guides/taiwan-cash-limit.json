@@ -1,0 +1,79 @@
+{
+ "source": "a47e979de442a80d",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "出境攜帶上限與超過時",
+    "items": [
+     [
+      "新臺幣現金 10 萬元",
+      "超過要申報，超額仍不准帶出"
+     ],
+     [
+      "人民幣現金 2 萬元",
+      "超過要申報，超額仍不准帶出"
+     ],
+     [
+      "外幣等值 1 萬美元",
+      "含港幣、澳門幣；超過申報後可全數帶出"
+     ],
+     [
+      "黃金價值超過 2 萬美元",
+      "另需申請輸出許可證"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Limits when leaving Taiwan",
+    "items": [
+     [
+      "Cash in NT$: 100,000",
+      "Declare any excess; the excess still may not be taken out"
+     ],
+     [
+      "Cash in RMB: 20,000",
+      "Declare any excess; the excess still may not be taken out"
+     ],
+     [
+      "Foreign currency: US$10,000 equivalent",
+      "Includes HK and Macau currency; declare any excess and take it all"
+     ],
+     [
+      "Gold worth over US$20,000",
+      "An export permit is also required"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "compare",
+   "zh": {
+    "title": "入境時超額怎麼處理",
+    "items": [
+     [
+      "新臺幣超過 10 萬元",
+      "應申報，超額部分退運"
+     ],
+     [
+      "人民幣超過 2 萬元",
+      "超過部分自行封存於海關，出境時帶回"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Excess cash on arrival",
+    "items": [
+     [
+      "Over NT$100,000",
+      "Declare it; the excess is sent back out"
+     ],
+     [
+      "Over RMB 20,000",
+      "Seal the excess with customs and collect it when you leave"
+     ]
+    ]
+   }
+  }
+ ]
+}

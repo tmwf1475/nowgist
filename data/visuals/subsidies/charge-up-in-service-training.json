@@ -1,0 +1,42 @@
+{
+ "source": "7324031006adc5c1",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "參訓步驟",
+    "items": [
+     [
+      "確認身分",
+      "在職勞工或自營作業者"
+     ],
+     [
+      "選分署核定的在職訓練課程",
+      "不受理托育人員及照顧服務員訓練課程"
+     ],
+     [
+      "向訓練單位報名參訓",
+      "依收費標準補助全額訓練費用，每人三年內最高 7 萬元"
+     ]
+    ]
+   },
+   "en": {
+    "title": "How to join a course",
+    "items": [
+     [
+      "Check your status",
+      "Employed worker or self-employed"
+     ],
+     [
+      "Pick a branch-approved in-service course",
+      "Courses for childcare workers and care attendants are not covered"
+     ],
+     [
+      "Enroll with the training provider",
+      "Full training fee covered per the fee standard, up to NT$70,000 per person within 3 years"
+     ]
+    ]
+   }
+  }
+ ]
+}

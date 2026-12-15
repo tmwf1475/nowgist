@@ -1,0 +1,50 @@
+{
+ "source": "4b469170aee31eeb",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "就養申請步驟",
+    "items": [
+     [
+      "向榮民服務處申請",
+      "填申請書，附全家戶籍、所得、財產、勞健保等資料"
+     ],
+     [
+      "實地訪查",
+      "榮服處派員訪查"
+     ],
+     [
+      "核定後報到",
+      "通知送達日起 1 個月內向指定榮服處或榮家報到"
+     ],
+     [
+      "每年驗證",
+      "核定後定期辦理"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Applying for placement",
+    "items": [
+     [
+      "Apply to a veterans service office",
+      "Submit the form with household, income, property and insurance records"
+     ],
+     [
+      "Home visit",
+      "The office sends staff to verify"
+     ],
+     [
+      "Report after approval",
+      "Within 1 month of notice, to the designated office or veterans home"
+     ],
+     [
+      "Yearly verification",
+      "Required regularly after approval"
+     ]
+    ]
+   }
+  }
+ ]
+}

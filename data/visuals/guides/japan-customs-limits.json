@@ -1,0 +1,87 @@
+{
+ "source": "7d0d201d252bba58",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "每人免稅限量",
+    "items": [
+     [
+      "酒類：3 瓶",
+      "每瓶 760ml；未滿 20 歲沒有菸酒免稅額"
+     ],
+     [
+      "紙菸：200 支",
+      "只帶紙菸時；未滿 20 歲沒有免稅額"
+     ],
+     [
+      "香水：2 盎司",
+      ""
+     ],
+     [
+      "其他物品：20 萬日圓",
+      "海外市價合計；單一物品超過 20 萬日圓整件課稅"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Duty-free limits per person",
+    "items": [
+     [
+      "Alcohol: 3 bottles",
+      "760ml each; no alcohol or tobacco allowance under 20"
+     ],
+     [
+      "Cigarettes: 200",
+      "If carrying only cigarettes; no allowance under 20"
+     ],
+     [
+      "Perfume: 2 ounces",
+      ""
+     ],
+     [
+      "Other goods: ¥200,000",
+      "Total overseas market value; a single item over ¥200,000 is taxed in full"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "compare",
+   "zh": {
+    "title": "申報與禁帶",
+    "items": [
+     [
+      "現金等超過 100 萬日圓：申報",
+      "含支票、有價證券；台灣出境端另有限額"
+     ],
+     [
+      "肉製品：大多不能帶",
+      "手提、郵寄、宅配都一樣；最高 3 年以下拘禁刑或 300 萬日圓以下罰金"
+     ],
+     [
+      "處方藥：一般以 1 個月份為限",
+      ""
+     ]
+    ]
+   },
+   "en": {
+    "title": "Declare or leave behind",
+    "items": [
+     [
+      "Cash etc. over ¥1,000,000: declare",
+      "Includes checks and securities; Taiwan has its own exit limit"
+     ],
+     [
+      "Meat products: mostly banned",
+      "Carry-on, post or courier alike; up to 3 years' imprisonment or a fine of up to ¥3,000,000"
+     ],
+     [
+      "Prescription drugs: generally up to 1 month's supply",
+      ""
+     ]
+    ]
+   }
+  }
+ ]
+}

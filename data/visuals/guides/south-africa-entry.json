@@ -1,0 +1,50 @@
+{
+ "source": "edda5ea3b727fbf2",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "赴南非出發前準備",
+    "items": [
+     [
+      "檢查護照",
+      "效期 6 個月以上、內頁 2 頁以上空白，否則遣返"
+     ],
+     [
+      "不足頁數先加頁",
+      "向領事事務局或中、南、東部辦事處免費申請"
+     ],
+     [
+      "帶未滿 18 歲子女備妥證明",
+      "完整出生證明（台灣可用英文戶籍謄本）"
+     ],
+     [
+      "完成 SARS 線上旅客申報",
+      "2026 年 7 月 1 日起實施，出入境前要完成"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Preparing for South Africa",
+    "items": [
+     [
+      "Check your passport",
+      "At least 6 months' validity and 2 blank pages, or you will be sent back"
+     ],
+     [
+      "Add pages if needed",
+      "Free at the Bureau of Consular Affairs or its Central, Southern or Eastern office"
+     ],
+     [
+      "Travelling with children under 18",
+      "Bring a full birth certificate (an English household registration transcript works for Taiwan)"
+     ],
+     [
+      "File the SARS online traveller declaration",
+      "In force since July 1, 2026; complete it before entering or leaving"
+     ]
+    ]
+   }
+  }
+ ]
+}

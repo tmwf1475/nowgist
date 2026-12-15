@@ -1,0 +1,58 @@
+{
+ "source": "32a59e7d24be378b",
+ "visuals": [
+  {
+   "type": "timeline",
+   "zh": {
+    "title": "汰舊、購車與申請期限",
+    "items": [
+     [
+      "先報廢後購車",
+      "補助期間內報廢，並於 12 個月內購買新車"
+     ],
+     [
+      "先購車後報廢",
+      "購車後 6 個月內完成老舊車輛回收與報廢"
+     ],
+     [
+      "汰舊換新後二年內",
+      "須完成減量效益補助申請"
+     ],
+     [
+      "115 年 12 月 31 日",
+      "補助期間截止"
+     ],
+     [
+      "116 年 1 月 10 日前",
+      "須提出申請，逾期不受理"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Scrapping, purchase and application deadlines",
+    "items": [
+     [
+      "Scrap first, then buy",
+      "Scrap within the subsidy period and buy the new vehicle within 12 months"
+     ],
+     [
+      "Buy first, then scrap",
+      "Complete recycling and scrapping of the old vehicle within 6 months of purchase"
+     ],
+     [
+      "Within 2 years of replacement",
+      "The reduction benefit subsidy application must be completed"
+     ],
+     [
+      "December 31, 2026",
+      "The subsidy period ends"
+     ],
+     [
+      "Before January 10, 2027",
+      "Applications must be filed; late ones are not accepted"
+     ]
+    ]
+   }
+  }
+ ]
+}

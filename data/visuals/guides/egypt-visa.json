@@ -1,0 +1,75 @@
+{
+ "source": "617b5123d1840bb8",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "埃及電子簽費用",
+    "items": [
+     [
+      "單次觀光",
+      "30 美元"
+     ],
+     [
+      "多次觀光",
+      "65 美元"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Egypt e-Visa fees",
+    "items": [
+     [
+      "Single-entry tourist",
+      "US$30"
+     ],
+     [
+      "Multiple-entry tourist",
+      "US$65"
+     ]
+    ]
+   },
+   "values": [
+    30,
+    65
+   ]
+  },
+  {
+   "type": "flow",
+   "zh": {
+    "title": "用電子簽入境前後",
+    "items": [
+     [
+      "確認護照效期",
+      "自抵達日起至少 6 個月"
+     ],
+     [
+      "列印 e-Visa",
+      "並準備旅遊行程表"
+     ],
+     [
+      "入境時帶列印本",
+      ""
+     ]
+    ]
+   },
+   "en": {
+    "title": "Entering with an e-Visa",
+    "items": [
+     [
+      "Check passport validity",
+      "At least 6 months from the day of arrival"
+     ],
+     [
+      "Print the e-Visa",
+      "Also prepare your travel itinerary"
+     ],
+     [
+      "Carry the printout at entry",
+      ""
+     ]
+    ]
+   }
+  }
+ ]
+}

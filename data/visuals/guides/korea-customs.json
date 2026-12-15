@@ -1,0 +1,87 @@
+{
+ "source": "d4e4948e1b6d5e66",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "每人免稅限量",
+    "items": [
+     [
+      "一般物品總額",
+      "800 美元"
+     ],
+     [
+      "酒",
+      "2 瓶，合計 2 公升且 400 美元以內；超過 1 瓶建議出發前確認海關公告"
+     ],
+     [
+      "香菸",
+      "200 支"
+     ],
+     [
+      "香水",
+      "100 ml"
+     ],
+     [
+      "19 歲以下",
+      "沒有菸酒免稅"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Duty-free limits per person",
+    "items": [
+     [
+      "General goods total",
+      "US$800"
+     ],
+     [
+      "Alcohol",
+      "2 bottles, 2 litres in total and up to US$400; if carrying more than 1 bottle, check the customs notice before leaving"
+     ],
+     [
+      "Cigarettes",
+      "200"
+     ],
+     [
+      "Perfume",
+      "100 ml"
+     ],
+     [
+      "Age 19 and under",
+      "No duty-free allowance for tobacco or alcohol"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "flow",
+   "zh": {
+    "title": "線上海關申報",
+    "items": [
+     [
+      "抵達前填寫",
+      "用韓國旅客海關申報 App 或網站，一家人填一份即可"
+     ],
+     [
+      "入境時掃 QR code",
+      ""
+     ]
+    ]
+   },
+   "en": {
+    "title": "Online customs declaration",
+    "items": [
+     [
+      "Fill it in before arrival",
+      "Use the Korean traveller customs declaration app or website; one per family is enough"
+     ],
+     [
+      "Scan the QR code on entry",
+      ""
+     ]
+    ]
+   }
+  }
+ ]
+}

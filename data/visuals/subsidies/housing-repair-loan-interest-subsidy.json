@@ -1,0 +1,79 @@
+{
+ "source": "b8f2800333442d3a",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "兩種補貼",
+    "items": [
+     [
+      "修繕貸款利息補貼",
+      "優惠額度最高 80 萬元，年限最長 15 年，寬限期最長 3 年"
+     ],
+     [
+      "簡易修繕住宅費用補貼",
+      "以實際修繕金額核計，最高 3 萬元"
+     ]
+    ]
+   },
+   "en": {
+    "title": "The two kinds of help",
+    "items": [
+     [
+      "Repair loan interest subsidy",
+      "Preferential loan up to NT$800,000, up to 15 years, grace period up to 3 years"
+     ],
+     [
+      "Simple repair cost subsidy",
+      "Based on actual repair cost, up to NT$30,000"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "flow",
+   "zh": {
+    "title": "貸款利息補貼流程",
+    "items": [
+     [
+      "受理期間內申請",
+      "縣市政府公告期間；名額有限，依評點排序"
+     ],
+     [
+      "取得利息補貼證明",
+      ""
+     ],
+     [
+      "六個月內辦貸款撥款",
+      "向承貸金融機構辦理"
+     ],
+     [
+      "撥款後六個月內完成修繕",
+      ""
+     ]
+    ]
+   },
+   "en": {
+    "title": "Loan interest subsidy steps",
+    "items": [
+     [
+      "Apply during the window",
+      "Announced by the local government; places are limited and ranked by points"
+     ],
+     [
+      "Receive the subsidy certificate",
+      ""
+     ],
+     [
+      "Get the loan paid out within 6 months",
+      "Arrange it with the lending institution"
+     ],
+     [
+      "Finish repairs within 6 months of payout",
+      ""
+     ]
+    ]
+   }
+  }
+ ]
+}

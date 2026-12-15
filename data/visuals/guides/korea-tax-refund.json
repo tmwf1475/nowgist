@@ -1,0 +1,79 @@
+{
+ "source": "8cfbccc9b2da9cf6",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "三種退稅方式與限額",
+    "items": [
+     [
+      "店內即時退稅",
+      "結帳出示護照直接扣稅；單筆未滿 100 萬、累計 500 萬韓元以內"
+     ],
+     [
+      "市區退稅",
+      "拿退稅單到市區櫃檯或自助機；單筆 600 萬韓元以下"
+     ],
+     [
+      "機場退稅",
+      "出境時海關確認後到櫃檯或自助機領取；滿 15,000 韓元即可"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Three refund methods and their limits",
+    "items": [
+     [
+      "Instant refund in store",
+      "Show your passport at checkout; each purchase under KRW 1,000,000, total up to KRW 5,000,000"
+     ],
+     [
+      "Downtown refund",
+      "Take the refund slip to a city counter or kiosk; up to KRW 6,000,000 per purchase"
+     ],
+     [
+      "Airport refund",
+      "After customs confirmation on departure, collect at a counter or kiosk; from KRW 15,000"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "flow",
+   "zh": {
+    "title": "機場退稅步驟",
+    "items": [
+     [
+      "先確認退稅點",
+      "退稅點可能更換位置，抵達後先確認"
+     ],
+     [
+      "海關確認",
+      "要託運的商品請在託運前辦理，並預留時間"
+     ],
+     [
+      "領取退稅",
+      "到櫃檯或自助機領取"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Claiming a refund at the airport",
+    "items": [
+     [
+      "Find the refund points",
+      "Their location may change, so check after you arrive"
+     ],
+     [
+      "Get customs confirmation",
+      "For goods going in checked baggage, do this before checking them in, and allow time"
+     ],
+     [
+      "Collect the refund",
+      "At a counter or self-service kiosk"
+     ]
+    ]
+   }
+  }
+ ]
+}

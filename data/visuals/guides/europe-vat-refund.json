@@ -1,0 +1,50 @@
+{
+ "source": "bfd46761d85e2d38",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "非歐盟居民的退稅流程",
+    "items": [
+     [
+      "結帳時索取退稅文件",
+      "商品限自己或家人使用；有些國家設最低消費金額"
+     ],
+     [
+      "3 個月內帶商品出境",
+      "自購買後起算"
+     ],
+     [
+      "離開歐盟前海關驗證",
+      "出示商品和文件，實體或電子驗證"
+     ],
+     [
+      "領回稅款",
+      "依店家或退稅公司的方式"
+     ]
+    ]
+   },
+   "en": {
+    "title": "VAT refund steps for non-EU residents",
+    "items": [
+     [
+      "Ask for the refund form at checkout",
+      "Goods must be for you or your family; some countries set a minimum spend"
+     ],
+     [
+      "Take the goods out within 3 months",
+      "Counted from the purchase"
+     ],
+     [
+      "Get customs validation before leaving the EU",
+      "Show goods and documents; validation is physical or electronic"
+     ],
+     [
+      "Collect the refund",
+      "By the method the shop or refund company uses"
+     ]
+    ]
+   }
+  }
+ ]
+}

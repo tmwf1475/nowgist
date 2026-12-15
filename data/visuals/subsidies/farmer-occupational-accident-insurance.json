@@ -1,0 +1,87 @@
+{
+ "source": "f1eca9e0ab115f2e",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "4 種現金給付",
+    "items": [
+     [
+      "傷病給付",
+      ""
+     ],
+     [
+      "就醫津貼",
+      ""
+     ],
+     [
+      "身心障礙給付",
+      ""
+     ],
+     [
+      "喪葬津貼",
+      ""
+     ]
+    ]
+   },
+   "en": {
+    "title": "The 4 cash benefits",
+    "items": [
+     [
+      "Injury and sickness benefit",
+      ""
+     ],
+     [
+      "Medical care allowance",
+      ""
+     ],
+     [
+      "Disability benefit",
+      ""
+     ],
+     [
+      "Funeral allowance",
+      ""
+     ]
+    ]
+   }
+  },
+  {
+   "type": "flow",
+   "zh": {
+    "title": "加保步驟",
+    "items": [
+     [
+      "確認資格",
+      "實際從事農業的農保被保險人，或符合條件的退休人員、外籍／陸籍配偶、區域從農零工"
+     ],
+     [
+      "向戶籍地加保農會申請",
+      "112 年 12 月 1 日起申請參加農保者，視為一併申請"
+     ],
+     [
+      "每月繳自付保費",
+      "15 元起，政府部分補助"
+     ]
+    ]
+   },
+   "en": {
+    "title": "How to join",
+    "items": [
+     [
+      "Check eligibility",
+      "Working farmers insured under farmer health insurance, or qualifying retirees, foreign or mainland spouses, or regional casual farm workers"
+     ],
+     [
+      "Apply at your farmers' association",
+      "From December 1, 112 (ROC), applying for farmer health insurance counts as applying for this too"
+     ],
+     [
+      "Pay your monthly share",
+      "From NT$15, with a partial government subsidy"
+     ]
+    ]
+   }
+  }
+ ]
+}

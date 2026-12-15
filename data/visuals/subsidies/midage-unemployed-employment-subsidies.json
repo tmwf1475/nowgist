@@ -1,0 +1,71 @@
+{
+ "source": "3914886873566ec2",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "四類就業促進協助",
+    "items": [
+     [
+      "職業訓練",
+      "中央主管機關辦理的課程費用全額補助，另有訓練生活津貼"
+     ],
+     [
+      "創業貸款利息補貼",
+      "額度最高 200 萬元（小規模商業等 50 萬元），前二年全額，最長七年"
+     ],
+     [
+      "跨域就業補助",
+      "求職交通、異地就業交通、搬遷與租屋"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Four kinds of help",
+    "items": [
+     [
+      "Job training",
+      "Full fees for courses run by the central authority, plus a training living allowance"
+     ],
+     [
+      "Business loan interest subsidy",
+      "Loan up to NT$2,000,000 (NT$500,000 for small businesses etc.), full interest for 2 years, up to 7 years"
+     ],
+     [
+      "Cross-region job subsidies",
+      "Job-search travel, commuting to distant work, moving and rent"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "flow",
+   "zh": {
+    "title": "申請步驟",
+    "items": [
+     [
+      "求職登記",
+      "到公立就業服務機構登記並諮詢"
+     ],
+     [
+      "依項目向不同單位申請",
+      "訓練向訓練單位；創業貸款經核貸後向金融機構；跨域向就業當地服務機構"
+     ]
+    ]
+   },
+   "en": {
+    "title": "How to apply",
+    "items": [
+     [
+      "Register",
+      "Register as a job seeker and get advice at a public employment service office"
+     ],
+     [
+      "Apply where it belongs",
+      "Training: the training provider. Loan: a financial institution after central approval. Cross-region: the public employment office where you work"
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "source": "1cdcb3c9da4abeb5",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "申請流程（由幼兒園辦理）",
+    "items": [
+     [
+      "登載幼生資料",
+      "幼兒園在校務行政系統登載確認"
+     ],
+     [
+      "線上申請",
+      "確認後提出"
+     ],
+     [
+      "送件",
+      "附家長申請書、繳費收據正本、領款收據與清冊，依教育局期程"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Process handled by the preschool",
+    "items": [
+     [
+      "Enter child data",
+      "The preschool enters and confirms the child in the school administration system"
+     ],
+     [
+      "Apply online",
+      "Filed after confirmation"
+     ],
+     [
+      "Send documents",
+      "Parent form, original fee receipt, payment receipt and list, on the Education Department schedule"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "compare",
+   "zh": {
+    "title": "每學期補助金額",
+    "items": [
+     [
+      "實繳達 9,000 元",
+      "補助 9,000 元"
+     ],
+     [
+      "實繳未達 9,000 元",
+      "依實際繳費金額補助"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Amount per semester",
+    "items": [
+     [
+      "Fees of NT$9,000 or more",
+      "NT$9,000 is paid"
+     ],
+     [
+      "Fees under NT$9,000",
+      "The amount actually paid is covered"
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "source": "688e5999214f2a67",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "入境菸酒免稅限量",
+    "items": [
+     [
+      "酒 1.5 公升",
+      "不限瓶數，限年滿 18 歲"
+     ],
+     [
+      "捲菸 200 支",
+      "限年滿 20 歲；菸品三類擇一"
+     ],
+     [
+      "雪茄 25 支",
+      "限年滿 20 歲；菸品三類擇一"
+     ],
+     [
+      "菸絲 1 磅",
+      "限年滿 20 歲；菸品三類擇一"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Duty-free alcohol and tobacco limits",
+    "items": [
+     [
+      "Alcohol: 1.5 liters",
+      "Any number of bottles; age 18 and up"
+     ],
+     [
+      "Cigarettes: 200",
+      "Age 20 and up; choose one of the three tobacco types"
+     ],
+     [
+      "Cigars: 25",
+      "Age 20 and up; choose one of the three tobacco types"
+     ],
+     [
+      "Loose tobacco: 1 pound",
+      "Age 20 and up; choose one of the three tobacco types"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "flow",
+   "zh": {
+    "title": "其他物品怎麼通關",
+    "items": [
+     [
+      "算自用物品總值",
+      "完稅價格 3 萬 5 千元以下免稅（管制品、菸酒除外）"
+     ],
+     [
+      "確認是否適用",
+      "明顯帶貨營利，或經常出入境且有違規紀錄者不適用"
+     ],
+     [
+      "超過或不確定走紅線檯",
+      "紅線檯通關申報"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Clearing your other belongings",
+    "items": [
+     [
+      "Total your personal goods",
+      "Duty-free up to a dutiable value of NT$35,000, excluding controlled goods, alcohol and tobacco"
+     ],
+     [
+      "Check you qualify",
+      "Not for obvious commercial carrying, or frequent travellers with a violation record"
+     ],
+     [
+      "Over or unsure: use the red channel",
+      "Declare at the red channel"
+     ]
+    ]
+   }
+  }
+ ]
+}

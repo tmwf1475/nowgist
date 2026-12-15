@@ -1,0 +1,79 @@
+{
+ "source": "0d626c1eb6df697e",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "依障礙程度減免",
+    "items": [
+     [
+      "重度或極重度",
+      "學雜費全免"
+     ],
+     [
+      "中度",
+      "減免 70%"
+     ],
+     [
+      "輕度",
+      "減免 40%"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Waiver by disability level",
+    "items": [
+     [
+      "Severe or profound",
+      "Tuition and fees fully waived"
+     ],
+     [
+      "Moderate",
+      "70% waived"
+     ],
+     [
+      "Mild",
+      "40% waived"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "timeline",
+   "zh": {
+    "title": "辦理時間",
+    "items": [
+     [
+      "新生：到校註冊時",
+      "檢具證明文件向學校提出"
+     ],
+     [
+      "舊生：上學期末",
+      "向學校提出，下學期註冊繳費單直接減免"
+     ],
+     [
+      "約每年 2 月及 9 月",
+      "依學校規定期限辦理"
+     ]
+    ]
+   },
+   "en": {
+    "title": "When to apply",
+    "items": [
+     [
+      "New students: at registration",
+      "Submit supporting documents to the school"
+     ],
+     [
+      "Returning students: end of the prior term",
+      "Apply to the school; next term's bill is reduced directly"
+     ],
+     [
+      "Around February and September",
+      "Follow the school's deadlines"
+     ]
+    ]
+   }
+  }
+ ]
+}

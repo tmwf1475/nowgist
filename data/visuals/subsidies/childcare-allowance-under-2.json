@@ -1,0 +1,47 @@
+{
+ "source": "02a619f2fab4cc09",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "各胎次每月津貼",
+    "items": [
+     [
+      "第 1 名 5,000 元",
+      "每月"
+     ],
+     [
+      "第 2 名 6,000 元",
+      "每月"
+     ],
+     [
+      "第 3 名以上 7,000 元",
+      "每月，含第 3 名"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Monthly allowance by birth order",
+    "items": [
+     [
+      "1st child: NT$5,000",
+      "Per month"
+     ],
+     [
+      "2nd child: NT$6,000",
+      "Per month"
+     ],
+     [
+      "3rd child and up: NT$7,000",
+      "Per month, including the 3rd"
+     ]
+    ]
+   },
+   "values": [
+    5000,
+    6000,
+    7000
+   ]
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "source": "88890ab30ea452b7",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "歐盟租車：哪些保險含在租金內",
+    "items": [
+     [
+      "應含在租金",
+      "第三人責任險，在歐盟有效"
+     ],
+     [
+      "加購選配",
+      "車損、失竊、駕駛傷害等，保障範圍看租約條款"
+     ]
+    ]
+   },
+   "en": {
+    "title": "EU car rental: what insurance is in the price",
+    "items": [
+     [
+      "Should be included",
+      "Third-party liability insurance, valid in the EU"
+     ],
+     [
+      "Optional extras",
+      "Damage, theft, driver injury and others; check the rental terms for what is covered"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "flow",
+   "zh": {
+    "title": "發生事故時的處理",
+    "items": [
+     [
+      "留在現場",
+      "需要時叫警察與救護"
+     ],
+     [
+      "記下資料",
+      "對方資料、保險公司、車牌；使用歐洲事故聲明表，不同意就不要簽"
+     ],
+     [
+      "蒐證",
+      "拍照、收集證人或警方報告；別隨便承認責任"
+     ],
+     [
+      "通知保險公司",
+      "即使不理賠也要通知"
+     ]
+    ]
+   },
+   "en": {
+    "title": "What to do after an accident",
+    "items": [
+     [
+      "Stay at the scene",
+      "Call police and an ambulance if needed"
+     ],
+     [
+      "Take down details",
+      "Other party, insurer and plate number; use the European Accident Statement and do not sign if you disagree"
+     ],
+     [
+      "Gather evidence",
+      "Take photos and get witness or police reports; do not casually admit fault"
+     ],
+     [
+      "Tell your insurer",
+      "Do so even if you will not claim"
+     ]
+    ]
+   }
+  }
+ ]
+}

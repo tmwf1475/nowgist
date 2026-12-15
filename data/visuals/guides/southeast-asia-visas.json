@@ -1,0 +1,56 @@
+{
+ "source": "febbb7b397659b9d",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "東南亞各國可停留天數",
+    "items": [
+     [
+      "新加坡、馬來西亞、泰國",
+      "免簽 30 天"
+     ],
+     [
+      "汶萊、菲律賓",
+      "免簽 14 天；菲律賓至 2027/6/30"
+     ],
+     [
+      "印尼、柬埔寨、寮國、東帝汶",
+      "落地簽 30 天（印尼另有電子落地簽）"
+     ],
+     [
+      "越南",
+      "須先申請電子簽證，最長 90 天"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Permitted stay across Southeast Asia",
+    "items": [
+     [
+      "Singapore, Malaysia, Thailand",
+      "Visa-free, 30 days"
+     ],
+     [
+      "Brunei, Philippines",
+      "Visa-free, 14 days; Philippines until June 30, 2027 (2027/6/30)"
+     ],
+     [
+      "Indonesia, Cambodia, Laos, Timor-Leste",
+      "Visa on arrival, 30 days (Indonesia also has an e-VOA)"
+     ],
+     [
+      "Vietnam",
+      "Apply for an e-visa first; up to 90 days"
+     ]
+    ]
+   },
+   "values": [
+    30,
+    14,
+    30,
+    90
+   ]
+  }
+ ]
+}

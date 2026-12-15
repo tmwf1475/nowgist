@@ -1,0 +1,79 @@
+{
+ "source": "62d513440a00865c",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "申請步驟",
+    "items": [
+     [
+      "親自辦理求職登記",
+      "向公立就業服務機構"
+     ],
+     [
+      "諮詢並取得推介",
+      "開立介紹卡推介就業；須符合距離 30 公里以上或特定身分"
+     ],
+     [
+      "備文件申請",
+      "身分證影本、查詢勞保資料委託書、領取收據"
+     ],
+     [
+      "七日內回覆推介情形",
+      "推介就業次日起算，逾期當年度不再發給"
+     ]
+    ]
+   },
+   "en": {
+    "title": "How to apply",
+    "items": [
+     [
+      "Register as a job seeker in person",
+      "At a public employment service office"
+     ],
+     [
+      "Consult and get a referral",
+      "An introduction card is issued; the job must be 30 km or more away, or you must hold a qualifying status"
+     ],
+     [
+      "Apply with documents",
+      "ID copy, consent to check labor insurance records and a receipt"
+     ],
+     [
+      "Report back within 7 days",
+      "Counted from the day after referral; if late, no more payments that year"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "compare",
+   "zh": {
+    "title": "給付上限",
+    "items": [
+     [
+      "一般每次 500 元",
+      "每人每年度最多四次"
+     ],
+     [
+      "特殊情形核實發給",
+      "每次不超過 1,250 元"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Payment limits",
+    "items": [
+     [
+      "Usually NT$500 per time",
+      "At most 4 times per person per year"
+     ],
+     [
+      "Special cases: actual cost",
+      "No more than NT$1,250 per time"
+     ]
+    ]
+   }
+  }
+ ]
+}

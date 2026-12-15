@@ -1,0 +1,42 @@
+{
+ "source": "2c87fd563853d127",
+ "visuals": [
+  {
+   "type": "timeline",
+   "zh": {
+    "title": "俄羅斯電子簽證的時間限制",
+    "items": [
+     [
+      "入境前至少 4 個日曆天",
+      "提出申請，附照片與護照資料頁"
+     ],
+     [
+      "簽發日起 120 天",
+      "單次電子簽證的效期"
+     ],
+     [
+      "入境日起不超過 30 天",
+      "停留上限"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Russian e-visa time limits",
+    "items": [
+     [
+      "At least 4 calendar days before entry",
+      "Apply with a photo and the passport data page"
+     ],
+     [
+      "120 days from issue",
+      "Validity of the single-entry e-visa"
+     ],
+     [
+      "No more than 30 days from entry",
+      "Maximum stay"
+     ]
+    ]
+   }
+  }
+ ]
+}

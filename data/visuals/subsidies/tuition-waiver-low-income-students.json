@@ -1,0 +1,63 @@
+{
+ "source": "c211b9e23004ab80",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "兩種身分的減免",
+    "items": [
+     [
+      "低收入戶：免除全部學雜費",
+      "限修業年限內"
+     ],
+     [
+      "中低收入戶：減免 60%",
+      "限修業年限內"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Waiver by household status",
+    "items": [
+     [
+      "Low-income: all tuition and fees waived",
+      "Within the standard study period only"
+     ],
+     [
+      "Mid-low-income: 60% off tuition and fees",
+      "Within the standard study period only"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "flow",
+   "zh": {
+    "title": "申請步驟",
+    "items": [
+     [
+      "取得身分認定",
+      "戶籍地主管機關審核認定"
+     ],
+     [
+      "期限內向學校申請",
+      "申請表加證明文件；未附者由學校電子查驗"
+     ]
+    ]
+   },
+   "en": {
+    "title": "How to apply",
+    "items": [
+     [
+      "Get your status approved",
+      "By the authority where you are registered"
+     ],
+     [
+      "Apply to the school on time",
+      "Form plus proof; if none is attached the school verifies electronically"
+     ]
+    ]
+   }
+  }
+ ]
+}

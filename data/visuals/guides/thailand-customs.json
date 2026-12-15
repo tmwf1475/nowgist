@@ -1,0 +1,50 @@
+{
+ "source": "d088ee7a6533daae",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "入境泰國每人菸酒限量",
+    "items": [
+     [
+      "含酒精飲料",
+      "1 公升 1 瓶"
+     ],
+     [
+      "香菸",
+      "200 支"
+     ],
+     [
+      "菸草製品",
+      "250 公克"
+     ],
+     [
+      "超量且沒有許可證明",
+      "全數沒收，並處商品價值 4 倍罰款"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Per-person alcohol and tobacco limits entering Thailand",
+    "items": [
+     [
+      "Alcoholic drinks",
+      "1 bottle of 1 liter"
+     ],
+     [
+      "Cigarettes",
+      "200 cigarettes"
+     ],
+     [
+      "Tobacco products",
+      "250 grams"
+     ],
+     [
+      "Over the limit without a permit",
+      "All items are confiscated, plus a fine of 4 times their value"
+     ]
+    ]
+   }
+  }
+ ]
+}

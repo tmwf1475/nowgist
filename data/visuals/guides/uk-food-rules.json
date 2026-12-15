@@ -1,0 +1,42 @@
+{
+ "source": "ef7d5336df39d9af",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "從台灣入境英國的食物",
+    "items": [
+     [
+      "肉類與乳製品",
+      "禁止從大多數非歐盟國家帶入作個人用途"
+     ],
+     [
+      "肉鬆、肉乾、含肉調理包",
+      "都避開"
+     ],
+     [
+      "部分食品與植物",
+      "另有限制"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Food when entering the UK from Taiwan",
+    "items": [
+     [
+      "Meat and dairy",
+      "Banned for personal use from most non-EU countries"
+     ],
+     [
+      "Meat floss, jerky, ready meals with meat",
+      "Avoid all of them"
+     ],
+     [
+      "Some other foods and plants",
+      "Separate restrictions apply"
+     ]
+    ]
+   }
+  }
+ ]
+}

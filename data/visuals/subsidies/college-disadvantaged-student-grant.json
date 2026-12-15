@@ -1,0 +1,71 @@
+{
+ "source": "ec3db8441bc86acc",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "助學金資格門檻",
+    "items": [
+     [
+      "家庭年所得",
+      "70 萬元以下（學士班 90 萬元以下）"
+     ],
+     [
+      "年利息所得",
+      "2 萬元以下"
+     ],
+     [
+      "不動產公告現值",
+      "650 萬元以內"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Grant eligibility limits",
+    "items": [
+     [
+      "Annual household income",
+      "NT$700,000 or less (NT$900,000 or less for bachelor's programs)"
+     ],
+     [
+      "Annual interest income",
+      "NT$20,000 or less"
+     ],
+     [
+      "Announced value of real estate",
+      "Within NT$6,500,000"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "compare",
+   "zh": {
+    "title": "生活助學金兩種級距",
+    "items": [
+     [
+      "每月 6,000 元以上",
+      "可安排生活服務學習；由學校核發"
+     ],
+     [
+      "3,000 元以上未達 6,000 元",
+      "不得安排生活服務學習"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Two levels of living grant",
+    "items": [
+     [
+      "NT$6,000 or more a month",
+      "Service learning may be arranged; awarded by the school"
+     ],
+     [
+      "NT$3,000 to under NT$6,000",
+      "Service learning may not be arranged"
+     ]
+    ]
+   }
+  }
+ ]
+}

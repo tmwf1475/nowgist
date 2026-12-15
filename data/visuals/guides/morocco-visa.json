@@ -1,0 +1,79 @@
+{
+ "source": "50a6cb7650333511",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "赴摩洛哥的簽證函流程",
+    "items": [
+     [
+      "行前申請簽證確認函",
+      "A4 文件，不是貼在護照上的簽證"
+     ],
+     [
+      "拍照備份",
+      "出境時會收回"
+     ],
+     [
+      "入境看章戳",
+      "停留天數以機場章戳為準，常見 14–15 天"
+     ],
+     [
+      "出境交回",
+      "查驗收回，交不出可能無法出境"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Using the visa confirmation letter",
+    "items": [
+     [
+      "Apply for the letter before travel",
+      "An A4 document, not a visa stuck in the passport"
+     ],
+     [
+      "Photograph a backup",
+      "It is collected when you leave"
+     ],
+     [
+      "Check your entry stamp",
+      "The airport stamp sets your length of stay, commonly 14–15 days"
+     ],
+     [
+      "Hand it in on departure",
+      "It is checked and collected; without it you may be unable to leave"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "timeline",
+   "zh": {
+    "title": "2026 年受理狀況",
+    "items": [
+     [
+      "2026 年 7 月 20 日起",
+      "暫停受理我國人申請"
+     ],
+     [
+      "9 月 21 日起",
+      "重新開放觀光及商務申請"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Application status in 2026",
+    "items": [
+     [
+      "From July 20, 2026",
+      "Applications from Taiwanese nationals were suspended"
+     ],
+     [
+      "From September 21",
+      "Tourist and business applications reopened"
+     ]
+    ]
+   }
+  }
+ ]
+}

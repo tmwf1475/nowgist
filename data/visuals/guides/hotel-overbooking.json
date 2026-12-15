@@ -1,0 +1,83 @@
+{
+ "source": "20eeb36d534fced6",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "可請求的賠償（台灣旅宿）",
+    "items": [
+     [
+      "可歸責業者而無法履約",
+      "請求房價總金額 1 倍"
+     ],
+     [
+      "業者故意所致",
+      "請求房價總金額 3 倍"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Compensation you can claim (Taiwan lodging)",
+    "items": [
+     [
+      "Failure attributable to the business",
+      "Claim 1 times the total room price"
+     ],
+     [
+      "Caused intentionally by the business",
+      "Claim 3 times the total room price"
+     ]
+    ]
+   },
+   "values": [
+    1,
+    3
+   ]
+  },
+  {
+   "type": "flow",
+   "zh": {
+    "title": "現場怎麼做",
+    "items": [
+     [
+      "請櫃台書面說明",
+      "說明無法入住原因"
+     ],
+     [
+      "截圖留證",
+      "訂房紀錄、付款證明"
+     ],
+     [
+      "聯絡訂房平台",
+      "保留新住宿收據"
+     ],
+     [
+      "提出申訴",
+      "地方消費者服務中心或觀光主管機關"
+     ]
+    ]
+   },
+   "en": {
+    "title": "What to do on the spot",
+    "items": [
+     [
+      "Ask the desk for a written statement",
+      "Why you cannot check in"
+     ],
+     [
+      "Take screenshots",
+      "Booking record and proof of payment"
+     ],
+     [
+      "Contact the booking platform",
+      "Keep the receipt for your replacement stay"
+     ],
+     [
+      "File a complaint",
+      "Local consumer service center or tourism authority"
+     ]
+    ]
+   }
+  }
+ ]
+}

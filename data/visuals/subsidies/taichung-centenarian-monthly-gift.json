@@ -1,0 +1,42 @@
+{
+ "source": "6d7483f65eee402a",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "百歲禮金申請",
+    "items": [
+     [
+      "確認資格",
+      "滿 100 歲、設籍臺中且實際居住六個月以上，未受政府公費收容安置"
+     ],
+     [
+      "百歲生日當月申請",
+      "備身分證影本、戶籍資料、印章、郵局存簿影本至區公所"
+     ],
+     [
+      "按月領取 6,000 元",
+      "自申請當月起發給"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Claiming the centenarian gift",
+    "items": [
+     [
+      "Check eligibility",
+      "Aged 100, registered and living in Taichung for six months or more, not in government-funded care"
+     ],
+     [
+      "Apply in your 100th birthday month",
+      "Take ID copy, household record, seal and post office passbook copy to the district office"
+     ],
+     [
+      "Receive NT$6,000 a month",
+      "Paid from the month of application"
+     ]
+    ]
+   }
+  }
+ ]
+}

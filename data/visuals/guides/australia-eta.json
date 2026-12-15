@@ -1,0 +1,71 @@
+{
+ "source": "27b7b256b4c450b8",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "台灣旅客申請 ETA 的步驟",
+    "items": [
+     [
+      "確認護照",
+      "台灣護照須含國民身分證統一編號"
+     ],
+     [
+      "下載 AustraliaETA App",
+      "App Store 或 Google Play 免費下載，不代表簽證免費"
+     ],
+     [
+      "用 App 自行申請",
+      "收費以 App 內顯示為準"
+     ]
+    ]
+   },
+   "en": {
+    "title": "How Taiwanese travellers apply for the ETA",
+    "items": [
+     [
+      "Check your passport",
+      "The Taiwan passport must carry a national ID number"
+     ],
+     [
+      "Download the AustraliaETA app",
+      "Free on the App Store or Google Play, which does not mean the visa is free"
+     ],
+     [
+      "Apply yourself in the app",
+      "The fee is the one shown in the app"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "compare",
+   "zh": {
+    "title": "ETA 適用與不適用的目的",
+    "items": [
+     [
+      "可用 ETA",
+      "觀光、探親訪友或商務訪問；效期 1 年，單次停留不超過 3 個月"
+     ],
+     [
+      "要另查簽證",
+      "工作、唸書等其他目的"
+     ]
+    ]
+   },
+   "en": {
+    "title": "What the ETA does and does not cover",
+    "items": [
+     [
+      "ETA applies",
+      "Tourism, visiting family or friends, or business visits; valid 1 year, each stay no more than 3 months"
+     ],
+     [
+      "Check for another visa",
+      "Other purposes such as work or study"
+     ]
+    ]
+   }
+  }
+ ]
+}

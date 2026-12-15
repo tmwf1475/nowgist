@@ -1,0 +1,42 @@
+{
+ "source": "1c64916ef2eb4a6e",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "避免搭錯車廂",
+    "items": [
+     [
+      "看月台貼紙",
+      "上車前看乘車位置的指示貼紙"
+     ],
+     [
+      "確認車窗標示與廣播",
+      "留意車窗貼紙、站內廣播與海報"
+     ],
+     [
+      "不確定就換一節車廂",
+      "時段與車廂位置各公司不同"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Avoiding the wrong car",
+    "items": [
+     [
+      "Check the platform stickers",
+      "Look at the boarding-position stickers before getting on"
+     ],
+     [
+      "Check windows and announcements",
+      "Watch for window stickers, station announcements and posters"
+     ],
+     [
+      "If unsure, move to another car",
+      "Hours and car positions differ by company"
+     ]
+    ]
+   }
+  }
+ ]
+}

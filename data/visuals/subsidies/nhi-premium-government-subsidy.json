@@ -1,0 +1,42 @@
+{
+ "source": "6927c284b4a3a97d",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "各類別中央補助比例",
+    "items": [
+     [
+      "第二類（職業工會等）",
+      "補助 40%，自付 60%"
+     ],
+     [
+      "第三類（農漁水利會會員等）",
+      "補助 70%，自付 30%"
+     ],
+     [
+      "第五類（低收入戶）",
+      "全額補助"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Central subsidy share by category",
+    "items": [
+     [
+      "Category 2 (occupational unions etc.)",
+      "40% subsidised, you pay 60%"
+     ],
+     [
+      "Category 3 (farmers, fishers etc.)",
+      "70% subsidised, you pay 30%"
+     ],
+     [
+      "Category 5 (low-income households)",
+      "Fully subsidised"
+     ]
+    ]
+   }
+  }
+ ]
+}

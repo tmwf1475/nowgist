@@ -1,0 +1,95 @@
+{
+ "source": "6cb6d44921f4ddac",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "各類補償金金額",
+    "items": [
+     [
+      "遺屬補償金",
+      "180 萬元"
+     ],
+     [
+      "重傷補償金",
+      "80 萬元至 160 萬元"
+     ],
+     [
+      "性侵害補償金",
+      "10 萬元至 40 萬元"
+     ],
+     [
+      "境外補償金",
+      "20 萬元；國人在國外因他人故意犯罪死亡之遺屬"
+     ],
+     [
+      "暫時補償金",
+      "審議決定前遇急迫需要，不超過 40 萬元"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Compensation by type",
+    "items": [
+     [
+      "Survivors of a victim who died",
+      "NT$1,800,000"
+     ],
+     [
+      "Serious injury",
+      "NT$800,000 to NT$1,600,000"
+     ],
+     [
+      "Sexual assault",
+      "NT$100,000 to NT$400,000"
+     ],
+     [
+      "Overseas compensation",
+      "NT$200,000; for survivors of a national killed abroad by another's intentional crime"
+     ],
+     [
+      "Interim payment",
+      "For urgent need before the decision, no more than NT$400,000"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "timeline",
+   "zh": {
+    "title": "請求權期限",
+    "items": [
+     [
+      "知有犯罪被害時起 5 年",
+      "不行使即消滅"
+     ],
+     [
+      "自被害發生起逾 10 年",
+      "亦消滅"
+     ],
+     [
+      "被害時未成年",
+      "成年後 5 年內仍可申請"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Time limits to claim",
+    "items": [
+     [
+      "5 years from learning of the harm",
+      "The right lapses if not used"
+     ],
+     [
+      "More than 10 years after the harm",
+      "The right also lapses"
+     ],
+     [
+      "Victim was a minor",
+      "May still apply within 5 years of coming of age"
+     ]
+    ]
+   }
+  }
+ ]
+}

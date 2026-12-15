@@ -1,0 +1,79 @@
+{
+ "source": "523b37147a20fd55",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "不用事先申請的藥量",
+    "items": [
+     [
+      "處方藥、毒藥、劇藥：1 個月份",
+      "以內"
+     ],
+     [
+      "其他藥品、指定藥妝：2 個月份",
+      "以內"
+     ],
+     [
+      "外用藥（非處方）：每項 24 個",
+      "以內"
+     ],
+     [
+      "拋棄式隱形眼鏡：2 個月份",
+      ""
+     ]
+    ]
+   },
+   "en": {
+    "title": "Amounts allowed without advance approval",
+    "items": [
+     [
+      "Prescription and potent drugs: 1 month",
+      "Up to 1 month's supply, including poisonous and powerful drugs"
+     ],
+     [
+      "Other medicines and quasi-drugs: 2 months",
+      "Up to 2 months' supply"
+     ],
+     [
+      "Non-prescription topicals: 24 per item",
+      "Up to 24 of each item"
+     ],
+     [
+      "Disposable contact lenses: 2 months",
+      ""
+     ]
+    ]
+   }
+  },
+  {
+   "type": "flow",
+   "zh": {
+    "title": "超過限量時",
+    "items": [
+     [
+      "出發前申請輸入確認證",
+      "向日本主管機關申請 Import Confirmation"
+     ],
+     [
+      "入境時出示給海關",
+      "麻醉藥品與興奮劑原料另有法律管制，須另查"
+     ]
+    ]
+   },
+   "en": {
+    "title": "If you exceed the limit",
+    "items": [
+     [
+      "Apply before departure",
+      "Ask the Japanese authority for an Import Confirmation"
+     ],
+     [
+      "Show it to customs on arrival",
+      "Narcotics and stimulant raw materials fall under other laws; check separately"
+     ]
+    ]
+   }
+  }
+ ]
+}

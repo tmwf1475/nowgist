@@ -1,0 +1,87 @@
+{
+ "source": "db7f7f7fd1f66cea",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "參訓到領津貼",
+    "items": [
+     [
+      "求職登記、安排參訓",
+      "向公立就業服務機構登記，經安排參加全日制職業訓練"
+     ],
+     [
+      "開訓當日申報",
+      "由職業訓練單位線上申報，通知勞保局"
+     ],
+     [
+      "按月審核",
+      "參訓期滿 1 個月之翌日開始審核"
+     ],
+     [
+      "核付",
+      "審核完備者於 10 個工作日內核付"
+     ]
+    ]
+   },
+   "en": {
+    "title": "From training to payment",
+    "items": [
+     [
+      "Register and be placed in training",
+      "Register as a job seeker with a public employment service office and be placed by it in full-time vocational training"
+     ],
+     [
+      "Filed on the first day",
+      "The training provider files online on the day training starts and notifies the Bureau of Labor Insurance"
+     ],
+     [
+      "Monthly review",
+      "Review begins the day after each 1 month of training is completed"
+     ],
+     [
+      "Payment",
+      "Paid within 10 working days once the review is complete"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "compare",
+   "zh": {
+    "title": "給付比例與期限",
+    "items": [
+     [
+      "基本津貼",
+      "離職退保當月起前 6 個月平均月投保薪資的 60%"
+     ],
+     [
+      "眷屬加給",
+      "有受扶養眷屬者每 1 人加給 10%，最多至 20%"
+     ],
+     [
+      "發給期間",
+      "按月發給，最長 6 個月"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Payment rate and limits",
+    "items": [
+     [
+      "Basic allowance",
+      "60% of the average monthly insured salary over the 6 months counted from the month you left the job and insurance"
+     ],
+     [
+      "Dependant supplement",
+      "10% more for each 1 dependant, up to 20%"
+     ],
+     [
+      "Duration",
+      "Paid monthly for at most 6 months"
+     ]
+    ]
+   }
+  }
+ ]
+}

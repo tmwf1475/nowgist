@@ -1,0 +1,63 @@
+{
+ "source": "973c443b61004c14",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "持通行券：要訂位與免訂位",
+    "items": [
+     [
+      "需另外訂位",
+      "部分直達高速列車與夜車；如 Eurostar，通行券名額有限"
+     ],
+     [
+      "免訂位慢車",
+      "有些路線有區間慢車可替代，但耗時較久"
+     ]
+    ]
+   },
+   "en": {
+    "title": "With a rail pass: reserve or not",
+    "items": [
+     [
+      "Separate reservation needed",
+      "Some direct high-speed and night trains; for example Eurostar, with limited places for pass holders"
+     ],
+     [
+      "No-reservation slower trains",
+      "Some routes have slower local alternatives, which take longer"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "flow",
+   "zh": {
+    "title": "安排行程的步驟",
+    "items": [
+     [
+      "查哪幾段必須訂位",
+      ""
+     ],
+     [
+      "熱門路線盡早訂",
+      "訂位能保證座位，熱門車次名額有限"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Planning your rail trip",
+    "items": [
+     [
+      "Check which legs need reservations",
+      ""
+     ],
+     [
+      "Book popular routes early",
+      "A reservation guarantees a seat, and places on popular trains are limited"
+     ]
+    ]
+   }
+  }
+ ]
+}

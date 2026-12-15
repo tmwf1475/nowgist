@@ -1,0 +1,84 @@
+{
+ "source": "34c80e972ad0ddb0",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "各胎次津貼金額",
+    "items": [
+     [
+      "第 1 名 3 萬元",
+      "111 年 12 月 25 日以後出生"
+     ],
+     [
+      "第二名 4 萬元",
+      "111 年 12 月 25 日以後出生"
+     ],
+     [
+      "第三名以上 5 萬元",
+      "多胞胎每名另加 1 萬元"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Amount by birth order",
+    "items": [
+     [
+      "1st child: NT$30,000",
+      "Born on or after December 25, 2022"
+     ],
+     [
+      "Second child: NT$40,000",
+      "Born on or after December 25, 2022"
+     ],
+     [
+      "Third child onward: NT$50,000",
+      "Multiple births get NT$10,000 extra per baby"
+     ]
+    ]
+   },
+   "values": [
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "type": "timeline",
+   "zh": {
+    "title": "設籍與申請期限",
+    "items": [
+     [
+      "出生前",
+      "法定代理人連續設籍桃園達 1 年以上（113 年以後出生可併計北、新北、基隆）"
+     ],
+     [
+      "出生次日起六個月內",
+      "向各區戶政事務所申請"
+     ],
+     [
+      "另一方式：滿 1 年次日起二個月內",
+      "114 年 1 月 1 日以後出生，出生前後連續設籍合計滿 1 年"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Residency and deadlines",
+    "items": [
+     [
+      "Before birth",
+      "Legal guardian registered in Taoyuan for 1 continuous year or more (births from 2024 may count Taipei, New Taipei, Keelung)"
+     ],
+     [
+      "Within six months from the day after birth",
+      "Apply at a district household office"
+     ],
+     [
+      "Alternative: within two months after reaching 1 year",
+      "For births from January 1, 2025 whose residency before and after birth totals 1 continuous year"
+     ]
+    ]
+   }
+  }
+ ]
+}

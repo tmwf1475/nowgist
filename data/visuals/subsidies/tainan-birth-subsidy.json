@@ -1,0 +1,76 @@
+{
+ "source": "ed735dd69ef5b532",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "各胎次獎勵金",
+    "items": [
+     [
+      "第一、二名：每名 2 萬元",
+      ""
+     ],
+     [
+      "第三、四名：每名 3 萬元",
+      ""
+     ],
+     [
+      "第五名以後：每名 5 萬元",
+      ""
+     ]
+    ]
+   },
+   "en": {
+    "title": "Reward by birth order",
+    "items": [
+     [
+      "First and second child: NT$20,000 each",
+      ""
+     ],
+     [
+      "Third and fourth child: NT$30,000 each",
+      ""
+     ],
+     [
+      "Fifth child onward: NT$50,000 each",
+      ""
+     ]
+    ]
+   },
+   "values": [
+    2,
+    3,
+    5
+   ]
+  },
+  {
+   "type": "flow",
+   "zh": {
+    "title": "申請步驟",
+    "items": [
+     [
+      "辦理出生或初設戶籍登記",
+      "在臺南市戶政事務所；父或母設籍連續六個月以上"
+     ],
+     [
+      "180 日內申請",
+      "持身分證及印章；有正當理由經核准者不在此限"
+     ]
+    ]
+   },
+   "en": {
+    "title": "How to apply",
+    "items": [
+     [
+      "Register the birth",
+      "At a Tainan household office; one parent registered for six continuous months or more"
+     ],
+     [
+      "Apply within 180 days",
+      "Bring ID and seal; approved legitimate reasons are an exception"
+     ]
+    ]
+   }
+  }
+ ]
+}

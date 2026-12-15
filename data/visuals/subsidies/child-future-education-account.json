@@ -1,0 +1,79 @@
+{
+ "source": "4b8dbe1541c18a94",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "開戶步驟",
+    "items": [
+     [
+      "縣市政府通知",
+      "知悉兒童符合條件後 1 個月內通知法定代理人或最近親屬"
+     ],
+     [
+      "提出申請",
+      "填申請書並擇定每月自存款金額，向縣（市）政府提出"
+     ],
+     [
+      "核准後開戶",
+      "中央通知承辦金融機構開戶並撥入開戶金"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Opening the account",
+    "items": [
+     [
+      "Local government notifies",
+      "Within 1 month of learning a child qualifies, it notifies the legal guardian or next of kin"
+     ],
+     [
+      "File the application",
+      "Fill in the form, choose a monthly deposit amount and submit it to the city or county government"
+     ],
+     [
+      "Account opened after approval",
+      "The central authority has the bank open the account and pay in the opening grant"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "timeline",
+   "zh": {
+    "title": "從存款到動用",
+    "items": [
+     [
+      "每月存款至滿十八歲",
+      "依擇定金額存入，期間不得提領；政府按年撥入同額提撥款"
+     ],
+     [
+      "滿十八歲前一個月起",
+      "檢具就學、就業、職業訓練或創業用途證明請領"
+     ],
+     [
+      "用途不符",
+      "只能領回自存款及利息"
+     ]
+    ]
+   },
+   "en": {
+    "title": "From saving to using the money",
+    "items": [
+     [
+      "Monthly deposits until age 18",
+      "Deposit the chosen amount with no withdrawals; the government adds a matching contribution"
+     ],
+     [
+      "From 1 month before turning 18",
+      "Claim with proof the money is for study, employment, vocational training or starting a business"
+     ],
+     [
+      "If the use does not qualify",
+      "Only your own deposits and interest are returned"
+     ]
+    ]
+   }
+  }
+ ]
+}

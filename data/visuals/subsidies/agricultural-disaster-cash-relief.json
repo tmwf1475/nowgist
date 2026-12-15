@@ -1,0 +1,42 @@
+{
+ "source": "972200630f859778",
+ "visuals": [
+  {
+   "type": "timeline",
+   "zh": {
+    "title": "申請與勘查期限",
+    "items": [
+     [
+      "農業部公告救助地區與品項",
+      "並非每次災害都有現金救助"
+     ],
+     [
+      "公告翌日起十個工作日內",
+      "向受災地公所提出申請，逾期不受理（災損嚴重時可能公告展延）"
+     ],
+     [
+      "公告翌日起三十日內",
+      "公所完成勘查"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Application and inspection deadlines",
+    "items": [
+     [
+      "Ministry announces relief areas and items",
+      "Not every disaster comes with cash relief"
+     ],
+     [
+      "Within 10 working days from the day after",
+      "Apply to the township office where the damage is; late filings are refused (an extension may be announced if damage is severe)"
+     ],
+     [
+      "Within 30 days from the day after",
+      "The township office completes its inspection"
+     ]
+    ]
+   }
+  }
+ ]
+}

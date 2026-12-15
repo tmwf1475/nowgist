@@ -1,0 +1,87 @@
+{
+ "source": "2f73cbf94e3077b1",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "申請步驟",
+    "items": [
+     [
+      "備文件",
+      "身分證與三個月內有效的診斷證明書或輔具評估報告書"
+     ],
+     [
+      "向縣市政府申請",
+      "戶籍所在地主管機關"
+     ],
+     [
+      "等待核定",
+      "核定前不得先行購買，否則不予補助"
+     ],
+     [
+      "六個月內購買並請款",
+      "核定後六個月內購買，憑單據申請撥款"
+     ]
+    ]
+   },
+   "en": {
+    "title": "How to apply",
+    "items": [
+     [
+      "Gather documents",
+      "ID card plus a medical certificate or assistive device assessment valid within 3 months"
+     ],
+     [
+      "Apply to local government",
+      "Where your household is registered"
+     ],
+     [
+      "Wait for approval",
+      "Do not buy before approval or no subsidy is paid"
+     ],
+     [
+      "Buy within 6 months and claim",
+      "Buy within 6 months of approval and claim with receipts"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "compare",
+   "zh": {
+    "title": "依家庭身分的補助比率",
+    "items": [
+     [
+      "低收入戶",
+      "補助全額，以項目最高補助金額為限"
+     ],
+     [
+      "中低收入戶",
+      "補助 75%"
+     ],
+     [
+      "一般戶",
+      "補助 50%"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Subsidy rate by household status",
+    "items": [
+     [
+      "Low-income household",
+      "Full subsidy, within the item's maximum amount"
+     ],
+     [
+      "Middle-low-income household",
+      "75% subsidy"
+     ],
+     [
+      "Other households",
+      "50% subsidy"
+     ]
+    ]
+   }
+  }
+ ]
+}

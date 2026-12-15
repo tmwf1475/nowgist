@@ -1,0 +1,79 @@
+{
+ "source": "9018477cc44cbf65",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "生育津貼申請步驟",
+    "items": [
+     [
+      "出生登記或初設戶籍",
+      "新生兒須在高雄市辦理"
+     ],
+     [
+      "備妥文件",
+      "申請書、身分證明文件、印章與存摺封面影本"
+     ],
+     [
+      "一年內提出",
+      "出生日起一年內向主管機關或受委託戶政事務所申請，逾期不受理"
+     ]
+    ]
+   },
+   "en": {
+    "title": "How to apply for the birth allowance",
+    "items": [
+     [
+      "Register the birth or household",
+      "The newborn must be registered in Kaohsiung City"
+     ],
+     [
+      "Gather documents",
+      "Application form, applicant ID, seal and a copy of the bankbook cover"
+     ],
+     [
+      "Apply within 1 year",
+      "File with the authority or a commissioned household registration office within 1 year of birth; late applications are not accepted"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "timeline",
+   "zh": {
+    "title": "資格與期限",
+    "items": [
+     [
+      "出生當日",
+      "父或母已設籍並實際居住高雄市滿十個月"
+     ],
+     [
+      "申請時",
+      "父或母仍設籍高雄市"
+     ],
+     [
+      "出生日起一年內",
+      "提出申請，逾期不受理"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Conditions and deadlines",
+    "items": [
+     [
+      "On the day of birth",
+      "A parent has been registered and actually living in Kaohsiung for 10 months"
+     ],
+     [
+      "When applying",
+      "That parent is still registered in Kaohsiung"
+     ],
+     [
+      "Within 1 year of birth",
+      "Submit the application; late ones are not accepted"
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,112 @@
+{
+ "source": "ed37fcfaab99365e",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "在國外掉護照的處理步驟",
+    "items": [
+     [
+      "向當地警察報案",
+      "取得遺失報案證明；警方不出具時可自寫遺失護照說明書代替"
+     ],
+     [
+      "聯絡駐外館處",
+      "含駐香港、澳門的台北經濟文化辦事處；先確認需要的文件"
+     ],
+     [
+      "申請入國證明書或補發",
+      "停留很短、來不及補發可申請入國證明書回台，或直接在當地申請補發"
+     ]
+    ]
+   },
+   "en": {
+    "title": "What to do if you lose your passport abroad",
+    "items": [
+     [
+      "Report to the local police",
+      "Get a loss report; if the police will not issue one, write your own statement of loss instead"
+     ],
+     [
+      "Contact the Taiwan mission",
+      "Including the Taipei offices in Hong Kong and Macau; confirm which documents are needed"
+     ],
+     [
+      "Get an entry certificate or new passport",
+      "If your stay is too short for a new passport, apply for an entry certificate to return, or apply for a replacement locally"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "flow",
+   "zh": {
+    "title": "持入國證明書回台之後",
+    "items": [
+     [
+      "不必再向國內警察局報案",
+      ""
+     ],
+     [
+      "申請補發",
+      "向領事事務局或外交部各辦事處申請"
+     ],
+     [
+      "等候製發",
+      "繳費後次半日起算 11 個工作天"
+     ]
+    ]
+   },
+   "en": {
+    "title": "After returning on an entry certificate",
+    "items": [
+     [
+      "No need to report to police in Taiwan",
+      ""
+     ],
+     [
+      "Apply for a replacement",
+      "At the Bureau of Consular Affairs or a Ministry of Foreign Affairs office"
+     ],
+     [
+      "Wait for issuance",
+      "11 working days, counted from the half-day after payment"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "compare",
+   "zh": {
+    "title": "遺失補發護照的效期上限",
+    "items": [
+     [
+      "一般",
+      "以 5 年為限"
+     ],
+     [
+      "未滿 14 歲",
+      "以 3 年為限"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Maximum validity of a replacement passport",
+    "items": [
+     [
+      "Generally",
+      "Up to 5 years"
+     ],
+     [
+      "Under age 14",
+      "Up to 3 years"
+     ]
+    ]
+   },
+   "values": [
+    5,
+    3
+   ]
+  }
+ ]
+}

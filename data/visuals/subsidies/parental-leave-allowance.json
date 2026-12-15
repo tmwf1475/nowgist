@@ -1,0 +1,79 @@
+{
+ "source": "729c1efecbf190b2",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "現行申請順序",
+    "items": [
+     [
+      "辦妥育嬰留職停薪",
+      "依性別平等工作法向投保單位請假"
+     ],
+     [
+      "下載並提出申請書",
+      "請求權時效 2 年，自得請領之日起算"
+     ],
+     [
+      "按月領取",
+      "前 6 個月平均月投保薪資 60%，加發 20% 併發；每一子女最長 6 個月"
+     ]
+    ]
+   },
+   "en": {
+    "title": "How to claim under current rules",
+    "items": [
+     [
+      "Arrange parental leave",
+      "Apply to your insured employer under the Gender Equality in Employment Act"
+     ],
+     [
+      "Download and file the form",
+      "The claim lapses after 2 years, counted from the day it could be claimed"
+     ],
+     [
+      "Receive monthly payments",
+      "60% of average insured salary of the prior 6 months plus a 20% top-up; up to 6 months per child"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "compare",
+   "zh": {
+    "title": "現行與修正後（尚未施行）",
+    "items": [
+     [
+      "現行",
+      "子女未滿 3 歲；保險年資滿 1 年以上"
+     ],
+     [
+      "修正後：尚未施行",
+      "子女 8 歲以下（至滿 9 歲止）；年資滿 6 個月以上；祖父母等監護權人也可請領"
+     ],
+     [
+      "修正後加領：尚未施行",
+      "雙親均領滿 6 個月者可各再請領 3 個月；預計 116 年 1 月 1 日，行政院尚未指定"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Current rules vs amendment (not yet in force)",
+    "items": [
+     [
+      "Current",
+      "Child under 3; at least 1 year of insurance"
+     ],
+     [
+      "Amended: not yet in force",
+      "Child aged 8 or under (until turning 9); at least 6 months of insurance; guardians such as grandparents may claim"
+     ],
+     [
+      "Amended extra months: not yet in force",
+      "If both parents have claimed 6 months, each may claim 3 more; expected January 1, 2027, date not yet set by the Executive Yuan"
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "source": "79ca8260840a86ef",
+ "visuals": [
+  {
+   "type": "timeline",
+   "zh": {
+    "title": "領取期間",
+    "items": [
+     [
+      "年滿 55 歲",
+      "符合條件可申請"
+     ],
+     [
+      "申請且符合條件的當月",
+      "開始發給，每月 4,049 元"
+     ],
+     [
+      "年滿 65 歲前一個月",
+      "發給至此為止"
+     ]
+    ]
+   },
+   "en": {
+    "title": "When it is paid",
+    "items": [
+     [
+      "From age 55",
+      "Apply once the conditions are met"
+     ],
+     [
+      "Month of application",
+      "Payment of NT$4,049 a month starts in the month you apply and qualify"
+     ],
+     [
+      "Month before turning 65",
+      "Payments run up to this month"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "compare",
+   "zh": {
+    "title": "符合與不符合",
+    "items": [
+     [
+      "可領",
+      "原住民、設有戶籍、所得未達 50 萬元、土地房屋未達 500 萬元等"
+     ],
+     [
+      "不可領",
+      "現職軍公教事業人員（低月收入者除外）、領月退休金等、全額補助安置、服刑羈押"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Who qualifies and who does not",
+    "items": [
+     [
+      "Eligible",
+      "Indigenous, registered in Taiwan, income under NT$500,000, land and house value under NT$5,000,000, among other conditions"
+     ],
+     [
+      "Not eligible",
+      "Serving public-sector staff (low earners excepted), monthly pension holders and the like, fully funded residential care, or in custody"
+     ]
+    ]
+   }
+  }
+ ]
+}

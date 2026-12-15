@@ -1,0 +1,71 @@
+{
+ "source": "2905534d34fca733",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "要存的兩支電話",
+    "items": [
+     [
+      "緊急支援：050-3816-2787",
+      "生病、災害等；24 小時全年無休，支援中、英、韓、日語"
+     ],
+     [
+      "旅遊資訊（TIC）：050-3416-0010",
+      "9:00–17:00"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Two numbers to save",
+    "items": [
+     [
+      "Emergency support: 050-3816-2787",
+      "Illness, disasters etc.; 24 hours year-round in Chinese, English, Korean and Japanese"
+     ],
+     [
+      "Tourist information (TIC): 050-3416-0010",
+      "9:00–17:00"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "flow",
+   "zh": {
+    "title": "出發前準備",
+    "items": [
+     [
+      "存下熱線與旅館地址",
+      "手機存一份，紙上寫一份"
+     ],
+     [
+      "確認保險急難聯絡方式",
+      "旅遊保險的海外急難聯絡"
+     ],
+     [
+      "有生命危險時",
+      "直接請身邊的人或旅館幫忙叫救護車"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Before you leave",
+    "items": [
+     [
+      "Save the hotline and hotel address",
+      "On your phone and on paper"
+     ],
+     [
+      "Check insurance emergency contacts",
+      "Your travel insurer's overseas emergency line"
+     ],
+     [
+      "If a life is at risk",
+      "Ask people nearby or your hotel to call an ambulance"
+     ]
+    ]
+   }
+  }
+ ]
+}

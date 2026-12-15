@@ -1,0 +1,84 @@
+{
+ "source": "0ea89e8e6d650ed4",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "依胎數可領金額",
+    "items": [
+     [
+      "單胞胎 10 萬元",
+      "每胎 10 萬元"
+     ],
+     [
+      "雙胞胎 20 萬元",
+      ""
+     ],
+     [
+      "三胞胎 30 萬元",
+      "以此類推"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Amount by number of babies",
+    "items": [
+     [
+      "Single baby: NT$100,000",
+      "NT$100,000 per baby"
+     ],
+     [
+      "Twins: NT$200,000",
+      ""
+     ],
+     [
+      "Triplets: NT$300,000",
+      "And so on for more"
+     ]
+    ]
+   },
+   "values": [
+    100000,
+    200000,
+    300000
+   ]
+  },
+  {
+   "type": "flow",
+   "zh": {
+    "title": "從資格到申請",
+    "items": [
+     [
+      "確認生產日期",
+      "115 年 1 月 1 日以後生產或早產"
+     ],
+     [
+      "確認身分",
+      "國保被保險人，或未參加相關社會保險之我國籍新生兒的母親（含外籍母親）"
+     ],
+     [
+      "三種方式擇一申請",
+      "戶政事務所出生登記時併辦、勞保局 e 化服務系統，或郵寄／親至勞保局"
+     ]
+    ]
+   },
+   "en": {
+    "title": "From eligibility to application",
+    "items": [
+     [
+      "Check the birth date",
+      "Birth or premature birth on or after January 1, 115 (ROC calendar)"
+     ],
+     [
+      "Check your status",
+      "National Pension insured, or the mother (including a foreign mother) of an ROC-national newborn who is not in a related social insurance"
+     ],
+     [
+      "Apply in one of three ways",
+      "With birth registration at the household office, via the Bureau of Labor Insurance online system, or by mail or in person at the Bureau"
+     ]
+    ]
+   }
+  }
+ ]
+}

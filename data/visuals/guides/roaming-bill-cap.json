@@ -1,0 +1,42 @@
+{
+ "source": "0ecf2d4ebc7a4e56",
+ "visuals": [
+  {
+   "type": "timeline",
+   "zh": {
+    "title": "漫遊帳單：出國前到返國後",
+    "items": [
+     [
+      "出國前",
+      "要用數據漫遊先申請；問清費率、確認手機支援當地頻段"
+     ],
+     [
+      "旅途中",
+      "警示額度預設 5,000 元（可另行約定）；留意用量簡訊"
+     ],
+     [
+      "返國後",
+      "業者應自動關閉，未關而生爭議由業者吸收"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Roaming: before, during and after the trip",
+    "items": [
+     [
+      "Before leaving",
+      "Apply first to use data roaming; ask about rates and check your phone supports local bands"
+     ],
+     [
+      "During the trip",
+      "The alert limit defaults to NT$5,000 (another can be agreed); watch usage text messages"
+     ],
+     [
+      "After returning",
+      "The carrier should switch roaming off; if it does not and a dispute arises, the carrier bears it"
+     ]
+    ]
+   }
+  }
+ ]
+}

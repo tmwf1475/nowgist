@@ -1,0 +1,67 @@
+{
+ "source": "9b190bae6c451c8a",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "提繳 10% 的每月分擔例",
+    "items": [
+     [
+      "農民負擔 2,360 元",
+      "以 115 年最低工資 29,500 元為例"
+     ],
+     [
+      "政府負擔 3,540 元",
+      "農民與政府比例 4：6"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Monthly shares at a 10% rate (example)",
+    "items": [
+     [
+      "Farmer pays NT$2,360",
+      "Based on the ROC year 115 minimum wage of NT$29,500"
+     ],
+     [
+      "Government pays NT$3,540",
+      "Farmer to government ratio is 4:6"
+     ]
+    ]
+   },
+   "values": [
+    2360,
+    3540
+   ]
+  },
+  {
+   "type": "timeline",
+   "zh": {
+    "title": "從提繳到領取",
+    "items": [
+     [
+      "65 歲前自願提繳",
+      "比率 1%–10%，政府按比例配合提繳至個人專戶"
+     ],
+     [
+      "年滿 65 歲後",
+      "按月領取，不能一次領取"
+     ]
+    ]
+   },
+   "en": {
+    "title": "From saving to payout",
+    "items": [
+     [
+      "Voluntary saving before 65",
+      "A rate of 1% to 10%; the government contributes in proportion to your personal account"
+     ],
+     [
+      "After turning 65",
+      "Paid monthly; no lump sum"
+     ]
+    ]
+   }
+  }
+ ]
+}

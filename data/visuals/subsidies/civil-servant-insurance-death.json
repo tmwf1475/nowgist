@@ -1,0 +1,79 @@
+{
+ "source": "25c3812fb7d70191",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "依死亡原因的一次給付月數",
+    "items": [
+     [
+      "因公、繳費未滿 20 年",
+      "36 個月"
+     ],
+     [
+      "因公、滿 20 年以上",
+      "48 個月"
+     ],
+     [
+      "病故或意外死亡",
+      "依繳費年資給與 30、36、42 或 48 個月"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Lump-sum months by cause of death",
+    "items": [
+     [
+      "In line of duty, under 20 years",
+      "36 months"
+     ],
+     [
+      "In line of duty, 20 years or more",
+      "48 months"
+     ],
+     [
+      "Illness or accident",
+      "30, 36, 42 or 48 months depending on years of premiums"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "flow",
+   "zh": {
+    "title": "遺屬請領步驟",
+    "items": [
+     [
+      "確認資格",
+      "被保險人在保（失蹤退保另有規定）"
+     ],
+     [
+      "選擇給付方式",
+      "符合遺屬年金條件者，可選一次給付或遺屬年金"
+     ],
+     [
+      "向服務機關洽辦",
+      "向被保險人服務機關（構）學校辦理，請求權 10 年內不行使即消滅"
+     ]
+    ]
+   },
+   "en": {
+    "title": "How survivors claim",
+    "items": [
+     [
+      "Check eligibility",
+      "The insured was covered (separate rules apply to withdrawal due to disappearance)"
+     ],
+     [
+      "Choose the benefit form",
+      "Those qualifying for a survivor pension may choose it or the lump sum"
+     ],
+     [
+      "Apply through the employer",
+      "File with the insured person's agency or school; the right lapses if not used within 10 years"
+     ]
+    ]
+   }
+  }
+ ]
+}

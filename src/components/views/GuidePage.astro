@@ -5,6 +5,7 @@ import { destinationHref, destinationLabel, destinationOf, guideMetaDescription,
 import type { Guide } from '../../lib/guide-schema';
 import { htmlLang, type Locale } from '../../lib/i18n';
 import Quote from '../Quote.astro';
+import Visuals from '../Visuals.astro';
 
 interface Props { locale: Locale; guide: Guide; all: Guide[]; noAlternate?: boolean }
 const { locale, guide: g, all, noAlternate } = Astro.props;
@@ -58,6 +59,7 @@ const jsonLd = JSON.stringify([
 
   <h2>{L.summary}</h2>
   <ul>{g.summary.map((s) => <li>{s}</li>)}</ul>
+  <Visuals kind="guides" id={g.slug} locale={locale} />
 
   {g.sections.length > 1 && (
     <nav aria-label={L.sectionsLabel}>

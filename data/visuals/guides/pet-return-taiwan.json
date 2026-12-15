@@ -1,0 +1,71 @@
+{
+ "source": "a6f3f59c870d76f7",
+ "visuals": [
+  {
+   "type": "timeline",
+   "zh": {
+    "title": "犬貓回台的時間點",
+    "items": [
+     [
+      "輸入 1 年前至 30 天前",
+      "打狂犬病疫苗，打針時須滿 90 日齡"
+     ],
+     [
+      "輸入 20 日前或自台灣輸出前",
+      "線上申請輸入檢疫同意文件"
+     ],
+     [
+      "疫區：輸入前 180 日至 1 年",
+      "抗體檢測抽血；要免隔離還須符合官方問答其他條件"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Timing for bringing a dog or cat into Taiwan",
+    "items": [
+     [
+      "Between 1 year and 30 days before import",
+      "Rabies vaccination; the animal must be at least 90 days old when vaccinated"
+     ],
+     [
+      "20 days before import, or before leaving Taiwan",
+      "Apply online for the import quarantine permit"
+     ],
+     [
+      "Infected areas: 180 days to 1 year before import",
+      "Blood draw for the antibody test; skipping quarantine also requires the other conditions in the official Q&A"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "compare",
+   "zh": {
+    "title": "非疫區與疫區回台的差別",
+    "items": [
+     [
+      "非疫區",
+      "日本、新加坡、紐澳、英國等公告地區；要晶片、疫苗、事先申請"
+     ],
+     [
+      "疫區",
+      "另須狂犬病抗體檢測；不符免隔離條件可能隔離 7 日"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Rabies-free vs. other areas",
+    "items": [
+     [
+      "Rabies-free areas",
+      "Listed places such as Japan, Singapore, Australia, New Zealand and the UK: microchip, vaccine and advance application"
+     ],
+     [
+      "Other (infected) areas",
+      "A rabies antibody test is also needed; if the exemption conditions are not met, quarantine of 7 days is possible"
+     ]
+    ]
+   }
+  }
+ ]
+}

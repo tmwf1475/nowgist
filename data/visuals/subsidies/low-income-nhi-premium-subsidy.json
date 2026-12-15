@@ -1,0 +1,34 @@
+{
+ "source": "67c6f4ae39de297d",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "兩種身分的健保費補助",
+    "items": [
+     [
+      "低收入戶",
+      "保險費由中央補助"
+     ],
+     [
+      "中低收入戶",
+      "應自付保險費由中央補助二分之一"
+     ]
+    ]
+   },
+   "en": {
+    "title": "NHI premium help by status",
+    "items": [
+     [
+      "Low-income household",
+      "The central government subsidises the premium"
+     ],
+     [
+      "Lower-middle-income household",
+      "The central government pays half of the self-paid premium"
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "source": "a3c18fc011ebb1ba",
+ "visuals": [
+  {
+   "type": "timeline",
+   "zh": {
+    "title": "入境卡填寫時間（韓國時間）",
+    "items": [
+     [
+      "抵達前 3 天內",
+      "官網 e-arrivalcard.go.kr 線上送出"
+     ],
+     [
+      "例：1 月 31 日抵達",
+      "最早 1 月 29 日可填"
+     ],
+     [
+      "通關時",
+      "成功送出後不需要出示"
+     ]
+    ]
+   },
+   "en": {
+    "title": "When to file the arrival card (Korea time)",
+    "items": [
+     [
+      "Within 3 days before arrival",
+      "Submit online at e-arrivalcard.go.kr"
+     ],
+     [
+      "Example: arriving January 31",
+      "The earliest day to fill it in is January 29"
+     ],
+     [
+      "At immigration",
+      "Once submitted successfully, you do not need to show it"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "compare",
+   "zh": {
+    "title": "誰要填、誰免填",
+    "items": [
+     [
+      "要留意填寫",
+      "使用 K-ETA 豁免、沒有申請 K-ETA 的台灣旅客"
+     ],
+     [
+      "免填",
+      "持有效 K-ETA、居留證（含永久居留）或電子團體簽證者"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Who files and who is exempt",
+    "items": [
+     [
+      "Should file",
+      "Taiwanese travellers using the K-ETA exemption without applying for K-ETA"
+     ],
+     [
+      "Exempt",
+      "Holders of a valid K-ETA, residence card (including permanent residency) or electronic group visa"
+     ]
+    ]
+   }
+  }
+ ]
+}
