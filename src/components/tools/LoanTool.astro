@@ -12,7 +12,7 @@ const i18n = {
 };
 ---
 <h1>{s.heading}</h1>
-<p>{s.intro}{locale === 'en' && <> <span lang="zh-Hant-TW">{s.termZh}</span>.</>} <strong>{s.privacy}</strong></p>
+<p>{s.intro} <strong>{s.privacy}</strong></p>
 <noscript><p class="notice">{s.noscript}</p></noscript>
 <form id="tool-form" autocomplete="off" novalidate>
   <p><label>{s.principal} <input name="principal" type="number" min="0" step="any" inputmode="decimal" aria-describedby="tool-error" /></label></p>
@@ -23,7 +23,7 @@ const i18n = {
 <p id="tool-error" class="notice" role="alert" tabindex="-1" hidden></p>
 <div id="tool-out" aria-live="polite"></div>
 <div class="notice">
-  <p>{s.note1}{locale === 'en' && <> <span lang="zh-Hant-TW">{s.termZh}</span>.</>} {s.note1b}</p>
+  <p>{s.note1} {s.note1b}</p>
   <p>{s.note2}</p>
 </div>
 <script type="application/json" data-i18n set:html={jsonForScript(i18n)} />

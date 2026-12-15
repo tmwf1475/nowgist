@@ -125,14 +125,15 @@ export function buildNav(planIds: readonly string[], locale: Locale = 'zh', hasG
     label: x.guides, href: `${base}/guides/`,
     groups: [{ title: x.guides, links: [{ label: x.allGuides, href: `${base}/guides/`, desc: x.allGuidesDesc }] }, ...guideGroups],
   };
+  const root = locale === 'en' ? '/en' : '';
   const about: NavItem = {
-    label: x.about, href: '/about/',
+    label: x.about, href: `${root}/about/`,
     groups: [{
       title: x.about,
       links: [
-        { label: x.sources, href: '/about/' },
+        { label: x.sources, href: `${root}/about/` },
         { label: x.report, href: 'https://github.com/tmwf1475/nowgist/issues', external: true },
-        { label: x.privacy, href: '/privacy/' },
+        { label: x.privacy, href: `${root}/privacy/` },
       ],
     }],
   };

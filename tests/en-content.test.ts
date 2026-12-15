@@ -2,6 +2,12 @@ import { readFileSync, readdirSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { sourceStrings, toEnglish, type ContentKind } from '../src/lib/en-content';
 import { isLawChangeNotice } from '../src/lib/seo';
+import { quoteEn } from '../src/lib/quote-en';
+import { quoteLang } from '../src/lib/quote-lang';
+import { RULES as MATERNITY, INFO } from '../src/lib/maternity';
+import { RULES as UNEMPLOYMENT } from '../src/lib/unemployment';
+import { PING_SOURCE, REGISTRATION_SOURCE } from '../src/lib/area';
+import { zh as STRINGS } from '../src/lib/i18n/zh';
 
 const KINDS: ContentKind[] = ['guides', 'subsidies', 'plans'];
 const read = (kind: ContentKind, file: string) => JSON.parse(readFileSync(`data/${kind}/${file}`, 'utf8'));
@@ -31,7 +37,10 @@ function lost(zh: string, en: string): string[] {
   if (/\bmidnight\b/i.test(en)) have.add(24);
   const amount = (s: string) => Number(s.replace(/,/g, ''));
   const rest = zh
-    .replace(/(\d{3})\.(\d{1,2})\.(\d{1,2})/g, '民國$1 $2 $3')
+    .replace(/(\d)，(?=\d{3})/g, '$1,')
+    .replace(/万/g, '萬')
+    .replace(/(?<!\d)(\d{4})\.(\d{1,2})\.(\d{1,2})/g, '$1 $2 $3')
+    .replace(/(?<!\d)(\d{3})\.(\d{1,2})\.(\d{1,2})/g, '民國$1 $2 $3')
     .replace(/(\d+)\s*萬\s*(\d+(?:,\d{3})*)\s*(千)?/g, (_, wan, tail, k) => ` ${amount(wan) * 10_000 + amount(tail) * (k ? 1000 : 1)} `)
     .replace(/(\d+)\s*([–~～至到-])\s*(\d+)\s*萬/g, '$1萬$2$3萬');
   return [...rest.matchAll(/(民國\s*)?(\d+(?:,\d{3})*(?:\.\d+)?)\s*(萬|億|千|割|成|折|時|點|歲以下)?/g)].flatMap(([whole, roc, digits, unit]) => {
@@ -88,5 +97,32 @@ describe('English data', () => {
     const { id, source } = items('subsidies').find((x) => toEnglish('subsidies', x.id, x.source))!;
     expect(toEnglish('subsidies', id, source)).not.toBeNull();
     expect(toEnglish('subsidies', id, { ...source, summary: `${source.summary}改` })).toBeNull();
+  });
+});
+
+/** Every official quote a page can show: the data files plus the ones the calculators carry. */
+function allQuotes(): string[] {
+  const out: string[] = [];
+  const walk = (o: unknown, key = '') => {
+    if (typeof o === 'string') { if (/quotes?$/i.test(key) || /Quote[MP]?$/.test(key)) out.push(o); return; }
+    if (Array.isArray(o)) o.forEach((v) => walk(v, key));
+    else if (o && typeof o === 'object') for (const [k, v] of Object.entries(o)) walk(v, k);
+  };
+  for (const kind of KINDS) for (const { source } of items(kind)) walk(source);
+  walk([MATERNITY, INFO, UNEMPLOYMENT, PING_SOURCE, REGISTRATION_SOURCE, STRINGS]);
+  return [...new Set(out)].filter((q) => quoteLang(q) !== undefined);
+}
+
+describe('English quotes', () => {
+  it('has an English reading for every official quote', () => {
+    expect(allQuotes().filter((q) => !quoteEn(q))).toEqual([]);
+  });
+  it('keeps every number of the quote', () => {
+    const problems = allQuotes().flatMap((q) => {
+      const en = quoteEn(q);
+      const missing = en ? lost(q, en) : [];
+      return missing.length ? [`[${missing.join(' ')}] ${q} => ${en}`] : [];
+    });
+    expect(problems).toEqual([]);
   });
 });

@@ -1,11 +1,15 @@
 ---
+import Quote from '../Quote.astro';
+import { quoteMap } from '../../lib/quote-en';
 import { jsonForScript, t, type Locale } from '../../lib/i18n';
 import { loadPlans } from '../../lib/plans';
-import { INFO, SOURCE_URLS as U } from '../../lib/maternity';
+import { INFO, RULES, SOURCE_URLS as U } from '../../lib/maternity';
 interface Props { locale: Locale }
 const { locale } = Astro.props;
 const s = t(locale).maternity;
+const ALL_QUOTES = [...Object.values(RULES), ...Object.values(INFO)].map((r) => r.quote);
 const i18n = {
+  quotes: locale === 'en' ? quoteMap(ALL_QUOTES) : {},
   errSalary: s.errSalary,
   errEvent: s.errEvent,
   errDays: s.errDays,
@@ -64,7 +68,7 @@ const hasBirthPlan = !isEn && loadPlans().some((p) => p.id === 'birth');
     <p>{s.mIntro}</p>
     <p><label>{s.mSalary} <input name="m-salary" type="number" min="1" step="any" inputmode="decimal" aria-describedby="m-salary-help maternity-error" /></label></p>
     <p id="m-salary-help">{s.mSalaryHelp}</p>
-    <blockquote lang="zh-Hant-TW">{s.salaryQuoteM}</blockquote>
+    <blockquote><Quote q={s.salaryQuoteM} locale={locale} /></blockquote>
     <p><a href={U.bliMCalc} target="_blank" rel="noopener noreferrer" hreflang={zhLink}>{s.salarySourceM}</a>{s.newTab}</p>
     <p><label>{s.event} <select name="event" aria-describedby="event-help maternity-error">
       <option value="">{s.choose}</option>
@@ -72,7 +76,7 @@ const hasBirthPlan = !isEn && loadPlans().some((p) => p.id === 'birth');
       <option value="premature">{s.eventPremature}</option>
     </select></label></p>
     <p id="event-help">{s.prematureHelp}</p>
-    <blockquote lang="zh-Hant-TW">{s.prematureQuote}</blockquote>
+    <blockquote><Quote q={s.prematureQuote} locale={locale} /></blockquote>
     <p><label>{s.days} <select name="days" aria-describedby="days-help maternity-error">
       <option value="">{s.choose}</option>
       <option value="yes">{s.yes}</option>
@@ -93,10 +97,10 @@ const hasBirthPlan = !isEn && loadPlans().some((p) => p.id === 'birth');
     <legend>{s.pLegend}</legend>
     <p>{s.pIntro}</p>
     <p>{s.conditionsHelp}</p>
-    <blockquote lang="zh-Hant-TW">{INFO.parentalConditions.quote}</blockquote>
+    <blockquote><Quote q={INFO.parentalConditions.quote} locale={locale} /></blockquote>
     <p><label>{s.pSalary} <input name="p-salary" type="number" min="1" step="any" inputmode="decimal" aria-describedby="p-salary-help parental-error" /></label></p>
     <p id="p-salary-help">{s.pSalaryHelp}</p>
-    <blockquote lang="zh-Hant-TW">{s.salaryQuoteP}</blockquote>
+    <blockquote><Quote q={s.salaryQuoteP} locale={locale} /></blockquote>
     <p><a href={U.bliPCalc} target="_blank" rel="noopener noreferrer" hreflang={zhLink}>{s.salarySourceP}</a>{s.newTab}</p>
     <p><label>{s.months} <input name="months" type="number" min="1" max="6" step="1" value="6" inputmode="numeric" aria-describedby="months-help parental-error" /></label></p>
     <p id="months-help">{s.monthsHelp}</p>
@@ -110,18 +114,18 @@ const hasBirthPlan = !isEn && loadPlans().some((p) => p.id === 'birth');
 <section>
   <h2>{s.infoHeading}</h2>
   <p>{s.timeLimitM}</p>
-  <blockquote lang="zh-Hant-TW">{INFO.maternityTimeLimit.quote}</blockquote>
+  <blockquote><Quote q={INFO.maternityTimeLimit.quote} locale={locale} /></blockquote>
   <p>{s.oneScheme}</p>
-  <blockquote lang="zh-Hant-TW">{INFO.oneScheme.quote}</blockquote>
+  <blockquote><Quote q={INFO.oneScheme.quote} locale={locale} /></blockquote>
   <p>{s.timeLimitP}</p>
-  <blockquote lang="zh-Hant-TW">{INFO.parentalTimeLimit.quote}</blockquote>
+  <blockquote><Quote q={INFO.parentalTimeLimit.quote} locale={locale} /></blockquote>
   <p>{s.multiChild}</p>
-  <blockquote lang="zh-Hant-TW">{INFO.parentalMultiChild.quote}</blockquote>
+  <blockquote><Quote q={INFO.parentalMultiChild.quote} locale={locale} /></blockquote>
 </section>
 <section class="notice">
   <h2>{s.amendHeading}</h2>
   <p>{s.amendText}</p>
-  <blockquote lang="zh-Hant-TW">{s.amendQuote}</blockquote>
+  <blockquote><Quote q={s.amendQuote} locale={locale} /></blockquote>
   <p>{s.amendMore}</p>
 </section>
 <section>
@@ -136,8 +140,8 @@ const hasBirthPlan = !isEn && loadPlans().some((p) => p.id === 'birth');
   </ul>
   <h3>{s.otherHeading}</h3>
   <ul>
-    <li><a href={U.gov} target="_blank" rel="noopener noreferrer" hreflang={zhLink}>{s.otherGov}<span lang="zh-Hant-TW">{s.otherGovLaw}</span></a>{s.newTab}</li>
-    <li><a href={U.farmer} target="_blank" rel="noopener noreferrer" hreflang={zhLink}>{s.otherFarmer}<span lang="zh-Hant-TW">{s.otherFarmerLaw}</span></a>{s.newTab}</li>
+    <li><a href={U.gov} target="_blank" rel="noopener noreferrer" hreflang={zhLink}>{s.otherGov}{locale === 'zh' && <span lang="zh-Hant-TW">{s.otherGovLaw}</span>}</a>{s.newTab}</li>
+    <li><a href={U.farmer} target="_blank" rel="noopener noreferrer" hreflang={zhLink}>{s.otherFarmer}{locale === 'zh' && <span lang="zh-Hant-TW">{s.otherFarmerLaw}</span>}</a>{s.newTab}</li>
   </ul>
 </section>
 <section>
@@ -157,6 +161,7 @@ const hasBirthPlan = !isEn && loadPlans().some((p) => p.id === 'birth');
 </section>
 <script type="application/json" data-i18n set:html={jsonForScript(i18n)} />
 <script>
+  import { quoteBlock } from '../../lib/quote-dom';
   import { INFO, RULES, SOURCE_URLS as U, maternityBenefit, parentalLeaveAllowance, type Rule } from '../../lib/maternity';
   import { fmt, plural } from '../../lib/i18n/format';
   import { el, fmtMoney, pageLocale, showError, showResult, textField, wireResults } from '../../lib/tool-dom';
@@ -183,11 +188,7 @@ const hasBirthPlan = !isEn && loadPlans().some((p) => p.id === 'birth');
       [RULES.subsidyScope.article, [m.ruleSubScopeLabel!, m.ruleSubScopePara!, U.subsidy, m.adminLinkNote!]],
       [RULES.subsidyRate.article, [m.ruleSubRateLabel!, m.ruleSubRatePara!, U.subsidy, m.adminLinkNote!]],
     ]);
-    const quote = (text: string) => {
-      const q = el('blockquote', text);
-      q.lang = 'zh-Hant-TW';
-      return q;
-    };
+    const quote = (text: string) => quoteBlock(text, locale, m.quotes as unknown as Record<string, string>);
     const link = (label: string, href: string) => {
       const a = el('a', label) as HTMLAnchorElement;
       a.href = href;

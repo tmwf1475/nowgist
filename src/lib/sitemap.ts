@@ -33,7 +33,7 @@ export function contentPaths(locale: Locale, all: SubsidyView[], planIds: readon
 /** The Chinese site's paths plus the pages every build has in both languages. */
 export function sitemapPaths(all: SubsidyView[], planIds: readonly string[], guideSlugs: readonly string[] = [], guideHubs: readonly string[] = []): string[] {
   return [
-    '/', '/about/', '/privacy/', '/en/', '/en/tools/',
+    '/', '/about/', '/privacy/', '/en/', '/en/about/', '/en/privacy/', '/en/tools/',
     ...toolsFor('en').map((x) => toolHref(x.id, 'en')),
     ...contentPaths('zh', all, planIds, guideSlugs, guideHubs),
   ];

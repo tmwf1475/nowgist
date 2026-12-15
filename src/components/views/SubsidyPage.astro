@@ -1,4 +1,5 @@
 ---
+import Quote from '../Quote.astro';
 import Base from '../../layouts/Base.astro';
 import { labels } from '../../lib/labels';
 import type { SubsidyView } from '../../lib/load';
@@ -25,7 +26,7 @@ const L = {
     back: '← All subsidies', closed: 'Closed', agency: ' · Agency: ', stale: `Last checked on ${s.lastVerified}, more than 90 days ago. It may be out of date; follow the official announcement.`,
     who: 'Who can get it', age: 'Age condition (official wording): ', notice: 'Notice of a law change', amount: 'How much', how: 'How to apply',
     deadline: s.deadline ? `Deadline: ${s.deadline}` : 'No fixed deadline (follow the official announcement)', colon: ': ',
-    evidence: 'Official wording (in Chinese)', official: 'Official source: ', checked: 'Last checked: ', report: 'Report an error', issue: '資料更正：',
+    evidence: 'Official wording (translated)', official: 'Official source: ', checked: 'Last checked: ', report: 'Report an error', issue: '資料更正：',
     fields: { amount: 'Amount', deadline: 'Deadline', minAge: 'Minimum age', maxAge: 'Maximum age', counties: 'Areas', statuses: 'Status', requiresChildren: 'Children', requiresRenting: 'Renting', incomeBands: 'Income group' } as Record<string, string>,
   },
 }[locale];
@@ -42,7 +43,7 @@ const reportUrl = `https://github.com/tmwf1475/nowgist/issues/new?title=${encode
   <h2>{L.who}</h2>
   {who.length + quotedAges.length > 0 ? (
     <ul>
-      {quotedAges.map((q) => <li>{L.age}<q lang="zh-Hant-TW">{q}</q></li>)}
+      {quotedAges.map((q) => <li>{L.age}{locale === 'en' ? <Quote q={q} locale={locale} /> : <q lang="zh-Hant-TW">{q}</q>}</li>)}
       {who.map((line) => <li>{line}</li>)}
     </ul>
   ) : (
@@ -63,7 +64,7 @@ const reportUrl = `https://github.com/tmwf1475/nowgist/issues/new?title=${encode
 
   <h2>{L.evidence}</h2>
   {s.evidence.map((e) => (
-    <blockquote><strong>{L.fields[e.field] ?? e.field}{L.colon}</strong><span lang="zh-Hant-TW">{e.quote}</span></blockquote>
+    <blockquote><strong>{L.fields[e.field] ?? e.field}{L.colon}</strong><Quote q={e.quote} locale={locale} /></blockquote>
   ))}
 
   <p>

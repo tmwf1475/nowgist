@@ -1,0 +1,20 @@
+---
+// Cloudflare Pages serves the closest 404.html, so unknown /en/ addresses get this English one
+// (astro.config.mjs writes it to en/404.html).
+import Base from '../../layouts/Base.astro';
+import '../../components/home/home.css';
+const links = [{ href: '/en/', label: 'Home' }, { href: '/en/guides/', label: 'Travel guides' }, { href: '/en/subsidies/', label: 'Subsidies' }, { href: '/en/tools/', label: 'Tools' }];
+---
+<Base title="Page not found | NowGist" locale="en" noindex noAlternate>
+  <section class="band" aria-labelledby="nf-title">
+    <h1 id="nf-title">Page not found</h1>
+    <p>This address does not exist. It may have moved, or the link may be mistyped. Try one of these.</p>
+    <ul class="card-grid">
+      {links.map((l) => (
+        <li class="card">
+          <a class="card-link" href={l.href}><span class="label">{l.label}</span><span class="go" aria-hidden="true">→</span></a>
+        </li>
+      ))}
+    </ul>
+  </section>
+</Base>
