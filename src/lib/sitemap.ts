@@ -1,5 +1,6 @@
 import { byCategory, byCounty } from './browse';
 import { guideHref, sitePrefix } from './guides-href';
+import { loadJourneys } from './journeys';
 import type { Locale } from './i18n/format';
 import { CATEGORY_LABELS } from './labels';
 import type { SubsidyView } from './load';
@@ -23,6 +24,7 @@ export function contentPaths(locale: Locale, all: SubsidyView[], planIds: readon
     `${base}/tools/birth-compare/`, // always built (shows a placeholder when there is no data)
     ...all.map((s) => `${base}/subsidies/${s.id}/`),
     ...planIds.map((id) => `${base}/plan/${id}/`),
+    ...(guideSlugs.length ? loadJourneys().map((j) => `${base}/journeys/${j.id}/`) : []),
     ...(guideSlugs.length ? [`${base}/guides/`, ...guideHubs, ...guideSlugs.map((slug) => guideHref(slug, locale))] : []),
     ...Object.keys(CATEGORY_LABELS).filter((k) => byCategory(all, k).length > 0).map((k) => `${base}/category/${k}/`),
     ...COUNTIES.filter((c) => byCounty(all, c).length > 0).map((c) => `${base}/county/${COUNTY_SLUGS[c]}/`),

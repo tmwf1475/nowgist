@@ -45,6 +45,10 @@ const jsonLd = JSON.stringify([
     publisher: { '@type': 'Organization', name: 'NowGist' },
     citation: g.sources.map((s) => s.url),
   },
+  ...(g.faq.length > 0 ? [{
+    '@context': 'https://schema.org', '@type': 'FAQPage',
+    mainEntity: g.faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+  }] : []),
   {
     '@context': 'https://schema.org', '@type': 'BreadcrumbList',
     itemListElement: crumbs.map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c.name, item: url(c.path) })),

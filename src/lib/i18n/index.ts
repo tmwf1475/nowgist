@@ -22,7 +22,7 @@ const TOOL_SLUGS = TOOLS.filter((x) => x.locales.includes('zh') && x.locales.inc
 const CONTENT_PATHS = [
   /^$/, /^tools\/$/, /^tools\/birth-compare\/$/, /^check\/$/, /^search\/$/,
   /^guides\/$/, /^guides\/[^/]+\/$/, /^guides\/(destination|topic)\/[^/]+\/$/,
-  /^subsidies\/$/, /^(subsidies|category|county|plan)\/[^/]+\/$/,
+  /^subsidies\/$/, /^(subsidies|category|county|plan|journeys)\/[^/]+\/$/,
 ];
 
 function mapPrefix(pathname: string, from: string, to: string): string | null {

@@ -48,6 +48,16 @@ const sections = [
   </section>
 </Base>
 
+<script is:inline>
+  // Send readers straight to their language; #choose keeps the chooser. Without scripts the chooser stays.
+  try {
+    if (location.hash !== '#choose') {
+      var l = (navigator.languages && navigator.languages[0]) || navigator.language || '';
+      location.replace(/^zh/i.test(l) ? '/zh-tw/' : '/en/');
+    }
+  } catch (e) {}
+</script>
+
 <style is:global>
   .landing-hero { text-align: center; padding: 1.5rem 1rem 2.2rem; border-radius: 18px; background: linear-gradient(160deg, var(--brand), var(--brand-deep)); color: var(--on-brand); overflow: hidden; }
   .landing-hero h1 { font-size: 2.6rem; margin: 0.2rem 0 0.4rem; line-height: 1.2; }
