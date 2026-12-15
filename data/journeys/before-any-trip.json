@@ -1,0 +1,66 @@
+{
+ "id": "before-any-trip",
+ "zh": {
+  "title": "出國前通用檢查：任何國家都要先看的攻略",
+  "description": "護照效期、保險、疫苗、漫遊、電壓、行李規定和急難求助，出發前逐項對照。",
+  "intro": "這一頁只是目錄：依「出發前到回國」的順序，把本站已有的攻略排好，每篇的重點和官方來源請點進去看。"
+ },
+ "en": {
+  "title": "Before any trip: the guides every traveller should read first",
+  "description": "Passport validity, insurance, vaccines, roaming, voltage, baggage rules and emergency help, item by item.",
+  "intro": "This page is only an index: our guides in the order you need them. Open each one for its key points and official sources."
+ },
+ "stages": [
+  {
+   "zh": "證件",
+   "en": "Documents",
+   "slugs": [
+    "passport-six-months",
+    "passport-renewal",
+    "taiwan-passport-visa-free",
+    "child-passport"
+   ]
+  },
+  {
+   "zh": "保險與健康",
+   "en": "Insurance and health",
+   "slugs": [
+    "travel-insurance-types",
+    "credit-card-travel-insurance",
+    "travel-vaccines",
+    "overseas-medical-reimbursement"
+   ]
+  },
+  {
+   "zh": "錢與手機",
+   "en": "Money and phone",
+   "slugs": [
+    "dcc-home-currency",
+    "atm-abroad-fees",
+    "roaming-bill-cap",
+    "travel-voltage",
+    "taiwan-cash-limit"
+   ]
+  },
+  {
+   "zh": "行李",
+   "en": "Baggage",
+   "slugs": [
+    "power-bank-on-planes",
+    "cabin-liquid-rules",
+    "taiwan-medicine-limits",
+    "taiwan-duty-free"
+   ]
+  },
+  {
+   "zh": "出事怎麼辦",
+   "en": "If something goes wrong",
+   "slugs": [
+    "consular-emergency-help",
+    "overseas-theft-report",
+    "lost-passport-abroad",
+    "travel-warning-levels"
+   ]
+  }
+ ]
+}

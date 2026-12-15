@@ -6,12 +6,14 @@ import type { Guide } from '../../lib/guide-schema';
 import { htmlLang, type Locale } from '../../lib/i18n';
 import Quote from '../Quote.astro';
 import Visuals from '../Visuals.astro';
+import { journeysOf } from '../../lib/journeys';
 
 interface Props { locale: Locale; guide: Guide; all: Guide[]; noAlternate?: boolean }
 const { locale, guide: g, all, noAlternate } = Astro.props;
 const number = new Map(g.sources.map((s, i) => [s.id, i + 1]));
 const related = g.related.flatMap((r) => all.filter((x) => x.slug === r));
 const more = moreLike(g, all);
+const trips = journeysOf(g.slug);
 const dest = destinationOf(g.region);
 const destName = destinationLabel(dest, locale);
 const topic = topicOf(g);
@@ -23,12 +25,14 @@ const L = {
     crumb: '旅遊攻略', meta: `查核日期：${g.checked}。本文由 AI 協助整理自文末來源，不是親身遊記。`,
     summary: '重點整理', sectionsLabel: '本文段落', colon: '：', cite: '來源', faq: '常見問題', sources: '來源', unofficial: '（非官方來源）',
     quotes: '原文引句', related: '延伸閱讀', more: '你可能也想看', allOf: `看全部${destName}攻略`,
+    trip: '這篇是這份順序整理的一部分：',
     wrong: ['發現錯誤請到 ', '回報頁面', '告訴我們。'],
   },
   en: {
     crumb: 'Travel guides', meta: `Checked on ${g.checked}. Compiled with AI assistance from the sources listed below; not a first-hand travel account.`,
     summary: 'Key points', sectionsLabel: 'In this guide', colon: ': ', cite: 'Source', faq: 'Questions', sources: 'Sources', unofficial: ' (unofficial source)',
     quotes: 'Official wording (translated)', related: 'Related guides', more: 'You may also like', allOf: `All guides: ${destName}`,
+    trip: 'Part of this step-by-step list: ',
     wrong: ['Found a mistake? Tell us on the ', 'issue page', '.'],
   },
 }[locale];
@@ -60,6 +64,8 @@ const jsonLd = JSON.stringify([
   <p><a href={`${base}/guides/`}>{L.crumb}</a> › <a href={destinationHref(dest.id, locale)}>{destName}</a> › <a href={topicHref(topic, locale)}>{topicLabel(topic, locale)}</a></p>
   <h1>{g.title}</h1>
   <p class="meta">{L.meta}</p>
+
+  {trips.length > 0 && <p class="meta">{L.trip}{trips.map((j, i) => <>{i > 0 && (locale === 'en' ? ', ' : '、')}<a href={`${base}/journeys/${j.id}/`}>{j[locale].title}</a></>)}</p>}
 
   <h2>{L.summary}</h2>
   <ul>{g.summary.map((s) => <li>{s}</li>)}</ul>
