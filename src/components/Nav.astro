@@ -14,7 +14,6 @@ const guideGroups = guides.length === 0 ? [] : [
 ];
 const NAV = buildNav(plansFor(locale).map((p) => p.id), locale, guides.length > 0, guideGroups);
 ---
-<button id="menu-btn" class="menu-btn" aria-expanded="false" aria-controls="main-nav">{s.nav.menuButton}</button>
 <nav id="main-nav" class="main-nav" aria-label={s.nav.mainLabel}>
   <ul class="menu">
     {NAV.map((item, i) => (
