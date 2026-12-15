@@ -25,7 +25,7 @@ describe('NAV', () => {
   });
   it('uses only ASCII, root-relative internal hrefs', () => {
     for (const item of NAV) for (const g of item.groups) for (const l of g.links) {
-      if (!l.external) expect(l.href).toMatch(/^\/[A-Za-z0-9\-_/?=&#]*$/);
+      if (!l.external && !l.href.startsWith('mailto:')) expect(l.href).toMatch(/^\/[A-Za-z0-9\-_/?=&#]*$/);
     }
   });
   it('has links in every group and no placeholder sections', () => {
@@ -79,11 +79,11 @@ describe('buildNav en', () => {
     const tools = nav[1]!.groups.flatMap((g) => g.links);
     expect(tools).toHaveLength(toolsFor('en').length + 1); // plus the birth subsidy comparison
   });
-  it('About links to /en/about/, /en/privacy/ and the external issue tracker', () => {
+  it('About links to /en/about/, /en/privacy/ and the contact email', () => {
     const about = buildNav([], 'en').at(-1)!;
     const links = about.groups.flatMap((g) => g.links);
-    expect(links.map((l) => l.href)).toEqual(['/en/about/', 'https://github.com/tmwf1475/nowgist/issues', '/en/privacy/']);
-    expect(links.filter((l) => l.external).map((l) => l.href)).toEqual(['https://github.com/tmwf1475/nowgist/issues']);
+    expect(links.map((l) => l.href)).toEqual(['/en/about/', 'mailto:contact@nowgist.com', '/en/privacy/']);
+    expect(links.filter((l) => l.external)).toEqual([]);
     for (const l of links) expect(l.label).not.toMatch(/\p{Script=Han}/u);
   });
   it('zh default is unchanged', () => {

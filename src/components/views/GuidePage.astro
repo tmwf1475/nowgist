@@ -26,14 +26,14 @@ const L = {
     summary: '重點整理', sectionsLabel: '本文段落', colon: '：', cite: '來源', faq: '常見問題', sources: '來源', unofficial: '（非官方來源）',
     quotes: '原文引句', related: '延伸閱讀', more: '你可能也想看', allOf: `看全部${destName}攻略`,
     trip: '這篇是這份順序整理的一部分：',
-    wrong: ['發現錯誤請到 ', '回報頁面', '告訴我們。'],
+    wrong: ['發現錯誤請', '寄信告訴我們', '。'],
   },
   en: {
     crumb: 'Travel guides', meta: `Checked on ${g.checked}. Compiled with AI assistance from the sources listed below; not a first-hand travel account.`,
     summary: 'Key points', sectionsLabel: 'In this guide', colon: ': ', cite: 'Source', faq: 'Questions', sources: 'Sources', unofficial: ' (unofficial source)',
     quotes: 'Official wording (translated)', related: 'Related guides', more: 'You may also like', allOf: `All guides: ${destName}`,
     trip: 'Part of this step-by-step list: ',
-    wrong: ['Found a mistake? Tell us on the ', 'issue page', '.'],
+    wrong: ['Found a mistake? ', 'Email us', '.'],
   },
 }[locale];
 const crumbs = [
@@ -140,7 +140,7 @@ const jsonLd = JSON.stringify([
       <p><a href={destinationHref(dest.id, locale)}>{L.allOf}</a></p>
     </>
   )}
-  <p class="meta">{L.wrong[0]}<a href="https://github.com/tmwf1475/nowgist/issues" rel="noopener">{L.wrong[1]}</a>{L.wrong[2]}</p>
+  <p class="meta">{L.wrong[0]}<a href="mailto:contact@nowgist.com?subject={encodeURIComponent(g.title)}">{L.wrong[1]}</a>{L.wrong[2]}</p>
 </Base>
 
 <style>

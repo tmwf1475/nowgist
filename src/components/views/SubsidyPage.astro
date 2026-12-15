@@ -31,7 +31,7 @@ const L = {
     fields: { amount: 'Amount', deadline: 'Deadline', minAge: 'Minimum age', maxAge: 'Maximum age', counties: 'Areas', statuses: 'Status', requiresChildren: 'Children', requiresRenting: 'Renting', incomeBands: 'Income group' } as Record<string, string>,
   },
 }[locale];
-const reportUrl = `https://github.com/tmwf1475/nowgist/issues/new?title=${encodeURIComponent(L.issue + s.name)}`;
+const reportUrl = `mailto:contact@nowgist.com?subject=${encodeURIComponent(L.issue + s.name)}`;
 ---
 <Base title={title} description={subsidyDescription(s, locale)} locale={locale} noAlternate={noAlternate}>
   <p><a href={`${sitePrefix(locale)}/`}>{L.back}</a></p>
