@@ -5,7 +5,7 @@ const base: HomeInput = { subsidyCount: 10, closingCount: 0, recentCount: 0, pla
 
 describe('homeSections', () => {
   it('always includes the fixed set', () => {
-    expect(homeSections(base)).toEqual(['hero', 'stats', 'toolbox', 'scenarios', 'counties', 'how']);
+    expect(homeSections(base)).toEqual(['hero', 'stats', 'toolbox', 'scenarios', 'counties']);
   });
   it('omits closing at 0 and includes it at 3', () => {
     expect(homeSections(base)).not.toContain('closing');
@@ -24,7 +24,7 @@ describe('homeSections', () => {
   });
   it('preserves fixed order', () => {
     expect(homeSections({ ...base, closingCount: 3, recentCount: 2, planIds: ['birth'] })).toEqual([
-      'hero', 'stats', 'closing', 'planners', 'toolbox', 'scenarios', 'counties', 'recent', 'how',
+      'hero', 'stats', 'closing', 'planners', 'toolbox', 'scenarios', 'counties', 'recent',
     ]);
   });
 });
