@@ -606,9 +606,6 @@ export const en: Strings = {
     lead: 'Short, sourced summaries of what matters right now.',
     lead2: 'We start with one section and add more as each one earns your trust.',
     howHeading: 'How we work',
-    how1: 'Drafts are prepared with AI assistance from official public sources.',
-    how2: 'Each draft is checked against the original text by a person before it is published.',
-    how3: 'Key figures (amounts, dates, eligibility rules) show the official wording, translated, with the original one click away, and carry a "last verified" date. Entries not re-verified for 90 days are labeled as possibly out of date.',
     howMore: 'About NowGist',
   },
 };

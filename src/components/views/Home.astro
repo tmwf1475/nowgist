@@ -10,7 +10,6 @@ import ScenarioCards from '../home/ScenarioCards.astro';
 import CountyCards from '../home/CountyCards.astro';
 import TravelCards from '../home/TravelCards.astro';
 import RecentCards from '../home/RecentCards.astro';
-import HowWeWork from '../home/HowWeWork.astro';
 import { byCounty, closingSoon, recentlyVerified } from '../../lib/browse';
 import { today } from '../../lib/dates';
 import { homeSections, homeStats, type HomeInput } from '../../lib/home-sections';
@@ -75,7 +74,6 @@ const stats = homeStats({ ...input, countiesWithData: COUNTIES.filter((c) => byC
       case 'counties': return <CountyCards locale={locale} />;
       case 'travel': return <TravelCards locale={locale} guides={guides} />;
       case 'recent': return <RecentCards locale={locale} items={recent} />;
-      case 'how': return <HowWeWork locale={locale} />;
       default: {
         const unhandled: never = id;
         throw new Error(`No homepage case for section id: ${unhandled}`);

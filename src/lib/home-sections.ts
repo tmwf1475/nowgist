@@ -1,7 +1,7 @@
 import { PLAN_LINKS } from './nav';
 
 export type HomeSectionId =
-  | 'hero' | 'stats' | 'closing' | 'planners' | 'toolbox' | 'scenarios' | 'counties' | 'travel' | 'recent' | 'how';
+  | 'hero' | 'stats' | 'closing' | 'planners' | 'toolbox' | 'scenarios' | 'counties' | 'travel' | 'recent';
 
 export interface HomeStats { subsidies: number; counties: number; plans: number; tools: number }
 export interface HomeStatsInput { subsidyCount: number; countiesWithData: number; planIds: string[]; toolCount: number }
@@ -17,7 +17,6 @@ export function homeSections(i: HomeInput): HomeSectionId[] {
   if (knownPlans(i.planIds).length > 0) out.push('planners');
   out.push('toolbox', 'scenarios', 'counties');
   if (i.recentCount > 0) out.push('recent');
-  out.push('how');
   return out;
 }
 
