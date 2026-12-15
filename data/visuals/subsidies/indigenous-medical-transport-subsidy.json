@@ -1,0 +1,42 @@
+{
+ "source": "1a2bf76087dc640e",
+ "visuals": [
+  {
+   "type": "timeline",
+   "zh": {
+    "title": "申請到撥款期限",
+    "items": [
+     [
+      "就醫或入住日起三個月內",
+      "向居住地縣（市）政府提出並附收據等影本"
+     ],
+     [
+      "收件日起 1 個月內",
+      "縣市政府完成審核"
+     ],
+     [
+      "核定日起 1 個月內",
+      "撥款"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Deadlines from care to payment",
+    "items": [
+     [
+      "Within 3 months of care or admission",
+      "File with your city or county government, with copies of receipts and other documents"
+     ],
+     [
+      "Within 1 month of receipt",
+      "Local government completes its review"
+     ],
+     [
+      "Within 1 month of approval",
+      "Payment is made"
+     ]
+    ]
+   }
+  }
+ ]
+}

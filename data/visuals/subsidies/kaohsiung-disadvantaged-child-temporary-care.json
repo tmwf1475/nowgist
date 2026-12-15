@@ -1,0 +1,75 @@
+{
+ "source": "1db509cdd06a9b24",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "臨時托育補助每小時金額與上限（限符合資格者）",
+    "items": [
+     [
+      "符合資格的兒童",
+      "每小時 100 元，每年最高 240 小時"
+     ],
+     [
+      "發展遲緩或身心障礙兒童",
+      "每小時 120 元，每年最高 240 小時"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Temporary care subsidy per hour and cap (eligible families only)",
+    "items": [
+     [
+      "Eligible children",
+      "NT$100 per hour, up to 240 hours a year"
+     ],
+     [
+      "Developmental delay or disability",
+      "NT$120 per hour, up to 240 hours a year"
+     ]
+    ]
+   },
+   "values": [
+    100,
+    120
+   ]
+  },
+  {
+   "type": "flow",
+   "zh": {
+    "title": "申請步驟",
+    "items": [
+     [
+      "送托",
+      "符合資格的兒童送托"
+     ],
+     [
+      "備妥文件",
+      "申請書、身分文件、托育契約書或費用收據、存摺封面影本"
+     ],
+     [
+      "十五日內向社會局提出",
+      "自送托之日起算"
+     ]
+    ]
+   },
+   "en": {
+    "title": "How to apply",
+    "items": [
+     [
+      "Place the child in care",
+      "The eligible child is placed in care"
+     ],
+     [
+      "Gather documents",
+      "Application form, IDs of applicant and child, care contract or fee receipt, bankbook cover copy"
+     ],
+     [
+      "Apply within 15 days",
+      "Submit to the Social Affairs Bureau within 15 days of the day care begins"
+     ]
+    ]
+   }
+  }
+ ]
+}

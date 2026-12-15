@@ -1,0 +1,84 @@
+{
+ "source": "1ed1ff1e82f3b31c",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "優惠貸款最高額度",
+    "items": [
+     [
+      "臺北市 250 萬元",
+      "最高額度"
+     ],
+     [
+      "新北市 230 萬元",
+      "最高額度"
+     ],
+     [
+      "其餘縣市 210 萬元",
+      "最高額度；年限最長 20 年、寬限期最長 5 年"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Maximum preferential loan",
+    "items": [
+     [
+      "Taipei City: NT$2,500,000",
+      "Upper limit"
+     ],
+     [
+      "New Taipei City: NT$2,300,000",
+      "Upper limit"
+     ],
+     [
+      "Other counties and cities: NT$2,100,000",
+      "Upper limit; subsidy up to 20 years, grace period up to 5 years"
+     ]
+    ]
+   },
+   "values": [
+    250,
+    230,
+    210
+   ]
+  },
+  {
+   "type": "flow",
+   "zh": {
+    "title": "申請步驟",
+    "items": [
+     [
+      "受理期間內申請",
+      "臨櫃、郵寄或線上；與租金、修繕補貼只能擇一"
+     ],
+     [
+      "審查與評點",
+      "名額有限，依評點排序，同分抽籤"
+     ],
+     [
+      "取得補貼證明後簽約",
+      "1 年內與承貸金融機構簽約"
+     ]
+    ]
+   },
+   "en": {
+    "title": "How to apply",
+    "items": [
+     [
+      "Apply during the announced window",
+      "In person, by post or online; only one of this, rent or repair subsidy per year"
+     ],
+     [
+      "Review and scoring",
+      "Places are limited and ranked by points; ties are drawn by lot"
+     ],
+     [
+      "Sign after receiving the certificate",
+      "Sign the loan with the lender within 1 year"
+     ]
+    ]
+   }
+  }
+ ]
+}

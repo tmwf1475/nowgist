@@ -1,0 +1,84 @@
+{
+ "source": "7249d06a190493d2",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "死亡給付基數",
+    "items": [
+     [
+      "作戰死亡",
+      "48 個基數"
+     ],
+     [
+      "因公死亡",
+      "42 個基數"
+     ],
+     [
+      "因病或意外死亡",
+      "36 個基數"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Death benefit base units",
+    "items": [
+     [
+      "Killed in combat",
+      "48 base units"
+     ],
+     [
+      "Death on duty",
+      "42 base units"
+     ],
+     [
+      "Illness or accident",
+      "36 base units"
+     ]
+    ]
+   },
+   "values": [
+    48,
+    42,
+    36
+   ]
+  },
+  {
+   "type": "compare",
+   "zh": {
+    "title": "身心障礙給付基數",
+    "items": [
+     [
+      "作戰",
+      "一等 40、二等 30、三等 20、重機障 10"
+     ],
+     [
+      "因公",
+      "一等 36、二等 24、三等 16、重機障 8"
+     ],
+     [
+      "因病或意外",
+      "一等 30、二等 20、三等 12、重機障 6"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Disability benefit base units",
+    "items": [
+     [
+      "Combat",
+      "Grade 1: 40; grade 2: 30; grade 3: 20; serious functional impairment: 10"
+     ],
+     [
+      "On duty",
+      "Grade 1: 36; grade 2: 24; grade 3: 16; serious functional impairment: 8"
+     ],
+     [
+      "Illness or accident",
+      "Grade 1: 30; grade 2: 20; grade 3: 12; serious functional impairment: 6"
+     ]
+    ]
+   }
+  }
+ ]
+}

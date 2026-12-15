@@ -1,0 +1,102 @@
+{
+ "source": "c2357cebd89938e7",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "Mpass 外國人交通卡價格",
+    "items": [
+     [
+      "1 天 15,000 韓元",
+      ""
+     ],
+     [
+      "2 天 23,000 韓元",
+      ""
+     ],
+     [
+      "3 天 30,500 韓元",
+      ""
+     ],
+     [
+      "5 天 47,500 韓元",
+      ""
+     ],
+     [
+      "7 天 64,500 韓元",
+      ""
+     ]
+    ]
+   },
+   "en": {
+    "title": "Mpass prices for foreign visitors",
+    "items": [
+     [
+      "1 day: KRW 15,000",
+      ""
+     ],
+     [
+      "2 days: KRW 23,000",
+      ""
+     ],
+     [
+      "3 days: KRW 30,500",
+      ""
+     ],
+     [
+      "5 days: KRW 47,500",
+      ""
+     ],
+     [
+      "7 days: KRW 64,500",
+      ""
+     ]
+    ]
+   },
+   "values": [
+    15000,
+    23000,
+    30500,
+    47500,
+    64500
+   ]
+  },
+  {
+   "type": "compare",
+   "zh": {
+    "title": "各種卡的退款方式",
+    "items": [
+     [
+      "T-money",
+      "超過 50,000 韓元到首爾站 10 號出口附近 Tmoney Town；較小金額可在便利商店"
+     ],
+     [
+      "EZL",
+      "便利商店只能退 20,000 韓元以下"
+     ],
+     [
+      "WOWPASS",
+      "在 WOWPASS 自助機提領韓元"
+     ]
+    ]
+   },
+   "en": {
+    "title": "How to get your balance back by card",
+    "items": [
+     [
+      "T-money",
+      "Over KRW 50,000: Tmoney Town near Seoul Station exit 10; smaller amounts at convenience stores"
+     ],
+     [
+      "EZL",
+      "Convenience stores refund only up to KRW 20,000"
+     ],
+     [
+      "WOWPASS",
+      "Withdraw won at a WOWPASS kiosk"
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "source": "eb164a7e63fb8093",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "自用藥物每人限量",
+    "items": [
+     [
+      "非處方藥",
+      "每種至多 12 瓶（盒），合計不超過 36 瓶（盒）"
+     ],
+     [
+      "處方藥（無處方箋）",
+      "以 2 個月用量為限"
+     ],
+     [
+      "處方藥（有處方箋）",
+      "處方合理用量，最多 6 個月"
+     ],
+     [
+      "錠狀、膠囊狀食品",
+      "每種至多 12 瓶，合計不超過 36 瓶"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Per-person limits on personal medicine",
+    "items": [
+     [
+      "Non-prescription drugs",
+      "Up to 12 bottles or boxes per kind, 36 in total"
+     ],
+     [
+      "Prescription drugs, no prescription",
+      "Up to a 2-month supply"
+     ],
+     [
+      "Prescription drugs, with prescription",
+      "A reasonable prescribed amount, up to 6 months"
+     ],
+     [
+      "Food in tablet or capsule form",
+      "Up to 12 bottles per kind, 36 in total"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "flow",
+   "zh": {
+    "title": "超過限量時",
+    "items": [
+     [
+      "事先申請許可",
+      "食藥署「個人自用藥品專案進口許可證」"
+     ],
+     [
+      "入境時向海關申報",
+      "附上許可證"
+     ]
+    ]
+   },
+   "en": {
+    "title": "If you need more than the limit",
+    "items": [
+     [
+      "Apply for a permit in advance",
+      "The TFDA project import permit for personal-use medicine"
+     ],
+     [
+      "Declare on arrival",
+      "Present the permit to customs"
+     ]
+    ]
+   }
+  }
+ ]
+}

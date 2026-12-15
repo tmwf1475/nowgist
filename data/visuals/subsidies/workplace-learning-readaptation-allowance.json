@@ -1,0 +1,79 @@
+{
+ "source": "b74c88794b25207a",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "全時與部分時間",
+    "items": [
+     [
+      "全時",
+      "每月按基本工資核給"
+     ],
+     [
+      "部分時間",
+      "按每小時基本工資，每週不得超過 35 小時"
+     ],
+     [
+      "補助期間",
+      "每次最長 3 個月；特定類別經評估同意可至 6 個月"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Full time and part time",
+    "items": [
+     [
+      "Full time",
+      "Paid at the monthly basic wage"
+     ],
+     [
+      "Part time",
+      "Paid at the hourly basic wage, no more than 35 hours a week"
+     ],
+     [
+      "Duration",
+      "Up to 3 months each time; certain disability categories up to 6 months if approved"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "flow",
+   "zh": {
+    "title": "事前審核流程",
+    "items": [
+     [
+      "用人單位提出計畫",
+      "向提供機會所在地的公立就業服務機構申請"
+     ],
+     [
+      "審查",
+      "申請後 7 個工作天內完成"
+     ],
+     [
+      "個案領取津貼",
+      "須經公立就服機構評估為就業弱勢者"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Advance review process",
+    "items": [
+     [
+      "Employer files a plan",
+      "With the public employment service office where the placement is"
+     ],
+     [
+      "Review",
+      "Completed within 7 working days"
+     ],
+     [
+      "Participant is paid",
+      "The person must be assessed by the employment service as disadvantaged"
+     ]
+    ]
+   }
+  }
+ ]
+}

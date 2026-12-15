@@ -1,0 +1,76 @@
+{
+ "source": "fca387dd50516826",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "眷屬喪葬津貼月數",
+    "items": [
+     [
+      "父母及配偶",
+      "3 個月"
+     ],
+     [
+      "12 歲以上未滿 25 歲子女",
+      "2 個月"
+     ],
+     [
+      "已出生登記且未滿 12 歲子女",
+      "1 個月"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Bereavement allowance by relative",
+    "items": [
+     [
+      "Parents and spouse",
+      "3 months"
+     ],
+     [
+      "Child aged 12 to under 25",
+      "2 months"
+     ],
+     [
+      "Registered child under 12",
+      "1 month"
+     ]
+    ]
+   },
+   "values": [
+    3,
+    2,
+    1
+   ]
+  },
+  {
+   "type": "compare",
+   "zh": {
+    "title": "生育與育嬰給付",
+    "items": [
+     [
+      "生育給付",
+      "2 個月（雙生以上比例增給）；本人分娩或早產"
+     ],
+     [
+      "育嬰留職停薪津貼",
+      "保俸平均數 60%，最長 6 個月；須加保滿 1 年、子女 3 歲以下並繼續加保"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Maternity and parental leave benefits",
+    "items": [
+     [
+      "Maternity benefit",
+      "2 months (more in proportion for twins or more); for the insured's own delivery or premature birth"
+     ],
+     [
+      "Parental leave allowance",
+      "60% of average insured salary, up to 6 months; needs 1 year of coverage, a child aged 3 or under, and continued insurance"
+     ]
+    ]
+   }
+  }
+ ]
+}

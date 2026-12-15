@@ -1,0 +1,42 @@
+{
+ "source": "41e6aa2482feda6b",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "哪些兒童少年可申請",
+    "items": [
+     [
+      "困境中的中低收入戶兒少",
+      "遭遇困境的中低收入戶內兒童少年"
+     ],
+     [
+      "懷孕或生育而遭困境者",
+      "兒童少年本人及其子女"
+     ],
+     [
+      "經評估無力撫育者",
+      "無扶養義務人，或扶養義務人無力維持其生活"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Which children and youth qualify",
+    "items": [
+     [
+      "Middle-low-income children in hardship",
+      "Children and youth in middle-low-income households facing hardship"
+     ],
+     [
+      "Hardship due to pregnancy or birth",
+      "The child or youth and their own children"
+     ],
+     [
+      "Assessed as unable to be raised",
+      "No one is obliged to support them, or that person cannot maintain their living"
+     ]
+    ]
+   }
+  }
+ ]
+}

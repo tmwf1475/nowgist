@@ -1,0 +1,76 @@
+{
+ "source": "0e1c2e51719be71b",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "各身分每月加發金額",
+    "items": [
+     [
+      "低收入戶 1,000 元",
+      "每人每月；共 1 萬 3,000 元"
+     ],
+     [
+      "中低收入戶 750 元",
+      "每人每月；共 9,750 元"
+     ],
+     [
+      "其他指定津貼、扶助對象 500 元",
+      "每人每月；共 6,500 元；具 2 類資格從優擇一"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Extra monthly amount by status",
+    "items": [
+     [
+      "Low-income household: NT$1,000",
+      "Per person per month; 13,000 in total"
+     ],
+     [
+      "Mid-low-income household: NT$750",
+      "Per person per month; 9,750 in total"
+     ],
+     [
+      "Other listed allowance or aid recipients: NT$500",
+      "Per person per month; 6,500 in total; with 2 statuses, take the better 1 only"
+     ]
+    ]
+   },
+   "values": [
+    1000,
+    750,
+    500
+   ]
+  },
+  {
+   "type": "timeline",
+   "zh": {
+    "title": "發放時程",
+    "items": [
+     [
+      "115 年 1 月起",
+      "免申請，地方政府檢核後主動匯款"
+     ],
+     [
+      "至 116 年 1 月止",
+      "各月入帳時間請洽地方政府"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Payment schedule",
+    "items": [
+     [
+      "From January 2026",
+      "No application; local governments verify and transfer the money"
+     ],
+     [
+      "Until January 2027",
+      "Ask your local government for monthly deposit dates"
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,95 @@
+{
+ "source": "09d223fbbfcff7ab",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "閘道自助註冊自動查驗通關",
+    "items": [
+     [
+      "確認資格",
+      "有戶籍國民，年滿 10 歲、身高 120 公分以上"
+     ],
+     [
+      "在閘道掃描護照",
+      "持中華民國護照即可免費註冊"
+     ],
+     [
+      "點選同意錄存臉部影像",
+      "指紋是自願項目"
+     ],
+     [
+      "完成註冊",
+      "永久有效，換新護照不用重辦"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Self-registering for e-Gate at the gate",
+    "items": [
+     [
+      "Check eligibility",
+      "Nationals with household registration, age 10 or older and at least 120 cm tall"
+     ],
+     [
+      "Scan your passport at the gate",
+      "Free with an ROC passport"
+     ],
+     [
+      "Consent to face capture on screen",
+      "Fingerprints are optional"
+     ],
+     [
+      "Registration done",
+      "Valid permanently; no need to redo it with a new passport"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "compare",
+   "zh": {
+    "title": "哪些人不能用",
+    "items": [
+     [
+      "受禁止出國處分",
+      "依法受禁止出國處分的人"
+     ],
+     [
+      "戶籍已遷出",
+      "出國超過兩年以致戶籍遭遷出"
+     ],
+     [
+      "無法自行操作",
+      "行動不便者"
+     ],
+     [
+      "部分役男等",
+      "未經核准或資料未傳到移民署系統"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Who cannot use e-Gate",
+    "items": [
+     [
+      "Barred from leaving",
+      "People under a legal exit ban"
+     ],
+     [
+      "Registration moved out",
+      "Household registration removed after more than two years abroad"
+     ],
+     [
+      "Cannot operate the gate",
+      "People with limited mobility"
+     ],
+     [
+      "Some conscription-age men and others",
+      "Those not approved or whose data has not reached the immigration system"
+     ]
+    ]
+   }
+  }
+ ]
+}

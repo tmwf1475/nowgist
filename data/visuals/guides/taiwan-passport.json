@@ -1,0 +1,83 @@
+{
+ "source": "fb5d84b041a1e219",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "護照規費與效期",
+    "items": [
+     [
+      "年滿 14 歲：1,300 元",
+      "效期 10 年"
+     ],
+     [
+      "未滿 14 歲：900 元",
+      "效期 5 年"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Passport fee and validity",
+    "items": [
+     [
+      "Age 14 and up: NT$1,300",
+      "Valid 10 years"
+     ],
+     [
+      "Under 14: NT$900",
+      "Valid 5 years"
+     ]
+    ]
+   },
+   "values": [
+    1300,
+    900
+   ]
+  },
+  {
+   "type": "timeline",
+   "zh": {
+    "title": "申辦與出發的時間",
+    "items": [
+     [
+      "繳費後次半日起算",
+      "工作天數由此開始計算"
+     ],
+     [
+      "一般件 10 個工作天",
+      "出國旺季請提早辦"
+     ],
+     [
+      "遺失補發 11 個工作天",
+      "補發護照效期較短"
+     ],
+     [
+      "訂機票前看到期日",
+      "效期須半年以上始可入境其他國家"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Timing your application",
+    "items": [
+     [
+      "From the half-day after payment",
+      "Working days are counted from here"
+     ],
+     [
+      "Regular: 10 working days",
+      "Apply early in peak season"
+     ],
+     [
+      "Lost passport: 11 working days",
+      "The replacement has a shorter validity"
+     ],
+     [
+      "Check expiry before booking",
+      "At least half a year of validity is needed to enter other countries"
+     ]
+    ]
+   }
+  }
+ ]
+}

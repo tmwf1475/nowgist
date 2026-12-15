@@ -1,0 +1,42 @@
+{
+ "source": "c9fcb76ea93cabb8",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "申請步驟",
+    "items": [
+     [
+      "確認護照",
+      "申請時效期至少 6 個月、至少 2 頁空白"
+     ],
+     [
+      "備妥機票與旅費",
+      "回程或續程機票、足夠旅費"
+     ],
+     [
+      "上官方網站申請付費",
+      "抵達前至少 4 天；付款後通常不退"
+     ]
+    ]
+   },
+   "en": {
+    "title": "How to apply",
+    "items": [
+     [
+      "Check your passport",
+      "At least 6 months' validity when applying and at least 2 blank pages"
+     ],
+     [
+      "Have tickets and funds",
+      "Return or onward ticket and enough money"
+     ],
+     [
+      "Apply and pay on the official site",
+      "At least 4 days before arrival; the fee is usually non-refundable"
+     ]
+    ]
+   }
+  }
+ ]
+}

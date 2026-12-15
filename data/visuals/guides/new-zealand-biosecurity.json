@@ -1,0 +1,63 @@
+{
+ "source": "50c7e58caf94d484",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "避免漏報被罰",
+    "items": [
+     [
+      "打包時確認行李",
+      "包括同行小孩的行李"
+     ],
+     [
+      "申報或丟棄",
+      "有食物、植物、動物產品就申報；不想申報的，入境時丟進指定回收桶"
+     ]
+    ]
+   },
+   "en": {
+    "title": "How to avoid a fine",
+    "items": [
+     [
+      "Check your bags when packing",
+      "Including the bags of children travelling with you"
+     ],
+     [
+      "Declare or discard",
+      "Declare food, plants and animal products; if you do not want to, put them in the designated bins on arrival"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "compare",
+   "zh": {
+    "title": "申報違規的後果",
+    "items": [
+     [
+      "申報不實（含無心）",
+      "400 紐元即時罰款，不會留犯罪紀錄"
+     ],
+     [
+      "蓄意走私定罪",
+      "最高 10 萬紐元及 5 年徒刑"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Penalties for breaking declaration rules",
+    "items": [
+     [
+      "False declaration, even by mistake",
+      "Instant NZ$400 fine; no criminal record"
+     ],
+     [
+      "Convicted of deliberate smuggling",
+      "Up to NZ$100,000 and 5 years in prison"
+     ]
+    ]
+   }
+  }
+ ]
+}

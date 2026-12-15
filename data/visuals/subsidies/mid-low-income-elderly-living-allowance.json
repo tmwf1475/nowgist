@@ -1,0 +1,75 @@
+{
+ "source": "1eb40584cad31421",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "每月津貼金額（以戶籍地公告為準）",
+    "items": [
+     [
+      "8,329 元",
+      "列冊低收入戶、中低收入戶及未達最低生活費 1.5 倍者"
+     ],
+     [
+      "4,164 元",
+      "達 1.5 倍以上、未達 2.5 倍且未超過平均消費支出 1.5 倍者"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Monthly allowance (check your local notice)",
+    "items": [
+     [
+      "NT$8,329",
+      "Registered low or lower-middle income households, and those below 1.5 times the minimum living cost"
+     ],
+     [
+      "NT$4,164",
+      "At 1.5 times or more but below 2.5 times, and not over 1.5 times average consumption spending"
+     ]
+    ]
+   },
+   "values": [
+    8329,
+    4164
+   ]
+  },
+  {
+   "type": "flow",
+   "zh": {
+    "title": "申請流程",
+    "items": [
+     [
+      "向公所提出",
+      "填申請書附證明，送戶籍所在地鄉（鎮、市、區）公所"
+     ],
+     [
+      "一個月內調查初審",
+      "文件備齊後起算"
+     ],
+     [
+      "核定發給",
+      "溯自備齊文件的當月起算"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Application process",
+    "items": [
+     [
+      "Apply at the local office",
+      "File the form and proof with the township or district office of your household registration"
+     ],
+     [
+      "Review within 1 month",
+      "The office investigates and does the first review within 1 month of complete documents"
+     ],
+     [
+      "Approval and payment",
+      "Back-dated to the month your documents were complete"
+     ]
+    ]
+   }
+  }
+ ]
+}

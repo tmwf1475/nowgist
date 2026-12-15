@@ -1,0 +1,126 @@
+{
+ "source": "e7a53064e4671b1e",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "臺北市三級每月補貼上限",
+    "items": [
+     [
+      "第一級 8,000 元",
+      "每戶每月最高，以實際租金核計"
+     ],
+     [
+      "第二級 5,000 元",
+      "每戶每月最高"
+     ],
+     [
+      "第三級 3,000 元",
+      "每戶每月最高"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Taipei City monthly caps by tier",
+    "items": [
+     [
+      "Tier 1: NT$8,000",
+      "Maximum per household per month, based on actual rent"
+     ],
+     [
+      "Tier 2: NT$5,000",
+      "Maximum per household per month"
+     ],
+     [
+      "Tier 3: NT$3,000",
+      "Maximum per household per month"
+     ]
+    ]
+   },
+   "values": [
+    8000,
+    5000,
+    3000
+   ]
+  },
+  {
+   "type": "compare",
+   "zh": {
+    "title": "育有未成年子女的加碼倍數",
+    "items": [
+     [
+      "子女一人：1.4 倍",
+      "含胎兒；依附表五加碼"
+     ],
+     [
+      "子女二人：1.6 倍",
+      ""
+     ],
+     [
+      "子女三人：1.8 倍",
+      ""
+     ]
+    ]
+   },
+   "en": {
+    "title": "Multiplier for families with minor children",
+    "items": [
+     [
+      "1 child: 1.4 times",
+      "Includes a fetus; top-up under Appendix 5"
+     ],
+     [
+      "2 children: 1.6 times",
+      ""
+     ],
+     [
+      "3 children: 1.8 times",
+      ""
+     ]
+    ]
+   },
+   "values": [
+    1.4,
+    1.6,
+    1.8
+   ]
+  },
+  {
+   "type": "flow",
+   "zh": {
+    "title": "申請步驟",
+    "items": [
+     [
+      "確認受理期間",
+      "以內政部國土管理署公告為準"
+     ],
+     [
+      "備齊文件",
+      "申請書、租賃契約、金融帳戶證明等；可線上申請者免附申請書"
+     ],
+     [
+      "向租屋所在地縣市政府申請",
+      "地方主辦機關"
+     ]
+    ]
+   },
+   "en": {
+    "title": "How to apply",
+    "items": [
+     [
+      "Check the application window",
+      "As announced by the National Land Management Agency"
+     ],
+     [
+      "Prepare documents",
+      "Application form, lease, bank account proof and others; no form needed if applying online"
+     ],
+     [
+      "Apply to the local government",
+      "The city or county where the rented home is"
+     ]
+    ]
+   }
+  }
+ ]
+}

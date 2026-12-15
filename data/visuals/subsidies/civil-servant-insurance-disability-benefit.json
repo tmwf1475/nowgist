@@ -1,0 +1,134 @@
+{
+ "source": "3aea9e7a991f160e",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "因公或服兵役失能的給付月數",
+    "items": [
+     [
+      "全失能 36 個月",
+      ""
+     ],
+     [
+      "半失能 18 個月",
+      ""
+     ],
+     [
+      "部分失能 8 個月",
+      ""
+     ]
+    ]
+   },
+   "en": {
+    "title": "Months paid: disability from official duty or military service",
+    "items": [
+     [
+      "Total disability: 36 months",
+      ""
+     ],
+     [
+      "Half disability: 18 months",
+      ""
+     ],
+     [
+      "Partial disability: 8 months",
+      ""
+     ]
+    ]
+   },
+   "values": [
+    36,
+    18,
+    8
+   ]
+  },
+  {
+   "type": "compare",
+   "zh": {
+    "title": "因疾病或意外傷害失能的給付月數",
+    "items": [
+     [
+      "全失能 30 個月",
+      ""
+     ],
+     [
+      "半失能 15 個月",
+      ""
+     ],
+     [
+      "部分失能 6 個月",
+      ""
+     ]
+    ]
+   },
+   "en": {
+    "title": "Months paid: disability from illness or accident",
+    "items": [
+     [
+      "Total disability: 30 months",
+      ""
+     ],
+     [
+      "Half disability: 15 months",
+      ""
+     ],
+     [
+      "Partial disability: 6 months",
+      ""
+     ]
+    ]
+   },
+   "values": [
+    30,
+    15,
+    6
+   ]
+  },
+  {
+   "type": "flow",
+   "zh": {
+    "title": "請領流程",
+    "items": [
+     [
+      "醫治終止仍有無法改善的障礙",
+      "保險有效期間發生的傷害或疾病"
+     ],
+     [
+      "合格醫院鑑定永久失能",
+      "中央衛生主管機關評鑑合格的醫院"
+     ],
+     [
+      "備文件向承保機關請領",
+      "診斷與鑑定文件"
+     ],
+     [
+      "承保機關審核",
+      "得調查、複驗與鑑定"
+     ]
+    ]
+   },
+   "en": {
+    "title": "How to claim",
+    "items": [
+     [
+      "Lasting impairment after treatment ends",
+      "From an injury or illness that occurred while insured"
+     ],
+     [
+      "Permanent disability certified",
+      "By a hospital accredited by the central health authority"
+     ],
+     [
+      "File with the insurer",
+      "Diagnosis and assessment documents"
+     ],
+     [
+      "Insurer reviews",
+      "It may investigate, re-examine and assess"
+     ]
+    ]
+   }
+  }
+ ]
+}

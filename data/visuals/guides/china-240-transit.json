@@ -1,0 +1,34 @@
+{
+ "source": "4cda37f657cb0033",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "誰能用 240 小時過境免簽",
+    "items": [
+     [
+      "清單內 57 國國民",
+      "持普通護照及確認座位、日期的第三地聯程票，可在限定區域停留不超過 10 天"
+     ],
+     [
+      "台灣居民",
+      "清單未列台灣，赴陸使用台胞證"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Who can use the 240-hour visa-free transit",
+    "items": [
+     [
+      "Nationals of the 57 listed countries",
+      "With an ordinary passport and a confirmed onward ticket to a third place, stay up to 10 days in permitted areas"
+     ],
+     [
+      "Taiwan residents",
+      "Taiwan is not on the list; use the Taiwan Compatriot Travel Permit to go to mainland China"
+     ]
+    ]
+   }
+  }
+ ]
+}

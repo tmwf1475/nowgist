@@ -1,0 +1,75 @@
+{
+ "source": "07a4adb70c5cfff6",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "第一年最高金額",
+    "items": [
+     [
+      "最高 36 萬元",
+      "農業公費專班成績前 25%，或高中職以上畢業並完成見習農場 12 個月訓練"
+     ],
+     [
+      "最高 18 萬元",
+      "其餘符合者；最長可領 3 年"
+     ]
+    ]
+   },
+   "en": {
+    "title": "First-year maximum",
+    "items": [
+     [
+      "Up to NT$360,000",
+      "Top 25% of a publicly funded farming class, or senior high or above plus 12 months at a trainee farm"
+     ],
+     [
+      "Up to NT$180,000",
+      "All other eligible applicants; up to 3 years"
+     ]
+    ]
+   },
+   "values": [
+    36,
+    18
+   ]
+  },
+  {
+   "type": "timeline",
+   "zh": {
+    "title": "年齡與年期條件",
+    "items": [
+     [
+      "18 歲以上 45 歲以下",
+      "從農未達 2 年，已取得經營場域"
+     ],
+     [
+      "申請前逾 2 年",
+      "未以農民身分申請其他措施、補助或救助"
+     ],
+     [
+      "第 2、3 年續申請",
+      "須加入青農聯誼會並完成驗證等"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Age and time conditions",
+    "items": [
+     [
+      "Aged 18 to 45",
+      "Farming under 2 years, with a farm site"
+     ],
+     [
+      "More than 2 years before applying",
+      "No other farmer measures, subsidies or relief applied for"
+     ],
+     [
+      "Renewal in years 2 and 3",
+      "Requires joining the young farmers' club, certification and more"
+     ]
+    ]
+   }
+  }
+ ]
+}

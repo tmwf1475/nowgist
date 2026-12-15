@@ -1,0 +1,50 @@
+{
+ "source": "24e3344a667e95d3",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "搭機赴加拿大的 eTA 步驟",
+    "items": [
+     [
+      "確認護照",
+      "台灣外交部核發、載有身分證統一編號的普通護照"
+     ],
+     [
+      "官方網站申請",
+      "只用加拿大政府官網，費用 7 加幣，付款後不退"
+     ],
+     [
+      "持 eTA 與有效護照搭機",
+      ""
+     ],
+     [
+      "入境",
+      "停留最長 180 天，實際以入境核定為準"
+     ]
+    ]
+   },
+   "en": {
+    "title": "eTA steps for flying to Canada",
+    "items": [
+     [
+      "Check your passport",
+      "An ordinary passport from Taiwan's Foreign Ministry that includes the personal ID number"
+     ],
+     [
+      "Apply on the official site",
+      "Use only the Canadian government site; CAN$7, non-refundable"
+     ],
+     [
+      "Board with your eTA and a valid passport",
+      ""
+     ],
+     [
+      "Enter Canada",
+      "Stay of up to 180 days; the length granted at entry is what counts"
+     ]
+    ]
+   }
+  }
+ ]
+}

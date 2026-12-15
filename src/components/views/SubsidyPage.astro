@@ -1,5 +1,6 @@
 ---
 import Quote from '../Quote.astro';
+import Visuals from '../Visuals.astro';
 import Base from '../../layouts/Base.astro';
 import { labels } from '../../lib/labels';
 import type { SubsidyView } from '../../lib/load';
@@ -40,6 +41,7 @@ const reportUrl = `https://github.com/tmwf1475/nowgist/issues/new?title=${encode
   {s.stale && <p class="notice">{L.stale}</p>}
 
   <p>{s.summary}</p>
+  <Visuals kind="subsidies" id={s.id} locale={locale} />
   <h2>{L.who}</h2>
   {who.length + quotedAges.length > 0 ? (
     <ul>

@@ -1,0 +1,58 @@
+{
+ "source": "a2550938c8a56833",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "喪葬津貼與遺屬年金",
+    "items": [
+     [
+      "喪葬津貼",
+      "由支出殯葬費者請領；平均月投保薪資 5 個月"
+     ],
+     [
+      "喪葬津貼（無合格遺屬）",
+      "無遺屬或遺屬不符資格者發 10 個月"
+     ],
+     [
+      "遺屬年金（保險期間死亡）",
+      "平均月投保薪資 × 年資 × 1.55%，不足 3,000 元按 3,000 元"
+     ],
+     [
+      "遺屬年金（領年金期間等情形）",
+      "發給半數"
+     ],
+     [
+      "多名同順序遺屬",
+      "每多 1 人加發 25%，最多加計 50%"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Funeral allowance and survivor pension",
+    "items": [
+     [
+      "Funeral allowance",
+      "Claimed by whoever paid the funeral; 5 months of average monthly insured salary"
+     ],
+     [
+      "Funeral allowance, no eligible survivor",
+      "10 months if there is no survivor or none qualifies"
+     ],
+     [
+      "Survivor pension, death while insured",
+      "Average salary × years × 1.55%; raised to NT$3,000 if lower"
+     ],
+     [
+      "Survivor pension, death while on pension etc.",
+      "Paid at half"
+     ],
+     [
+      "Several survivors of the same rank",
+      "25% more for each 1 extra person, up to 50%"
+     ]
+    ]
+   }
+  }
+ ]
+}

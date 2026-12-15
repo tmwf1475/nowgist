@@ -1,0 +1,71 @@
+{
+ "source": "c3f1ed0c2ee183e8",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "出發到入境",
+    "items": [
+     [
+      "查旅遊警示與航班",
+      "訂票前查外交部旅遊警示"
+     ],
+     [
+      "線上申請 ETA-IL",
+      "出發前完成；費用 25 新謝克爾，不退"
+     ],
+     [
+      "抵達邊境",
+      "有 ETA 不保證入境，由官員決定"
+     ]
+    ]
+   },
+   "en": {
+    "title": "From planning to entry",
+    "items": [
+     [
+      "Check travel advisories and flights",
+      "Check the Foreign Ministry advisory before booking"
+     ],
+     [
+      "Apply online for ETA-IL",
+      "Before departure; fee 25 NIS, non-refundable"
+     ],
+     [
+      "Arrive at the border",
+      "An ETA does not guarantee entry; officers decide"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "timeline",
+   "zh": {
+    "title": "效期與停留天數",
+    "items": [
+     [
+      "ETA 效期最長 2 年",
+      "或至護照到期"
+     ],
+     [
+      "每次停留最多 90 天",
+      ""
+     ]
+    ]
+   },
+   "en": {
+    "title": "Validity and length of stay",
+    "items": [
+     [
+      "ETA valid up to 2 years",
+      "Or until the passport expires"
+     ],
+     [
+      "Up to 90 days per stay",
+      ""
+     ]
+    ]
+   }
+  }
+ ]
+}

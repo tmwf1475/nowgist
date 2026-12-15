@@ -1,0 +1,84 @@
+{
+ "source": "6dbc7c2c62f550fe",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "眷屬喪葬津貼基數",
+    "items": [
+     [
+      "父母及配偶",
+      "3 個基數"
+     ],
+     [
+      "子女 12 歲以上未滿 25 歲",
+      "2 個基數"
+     ],
+     [
+      "子女未滿 12 歲（已出生登記）",
+      "1 個基數"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Dependant funeral allowance units",
+    "items": [
+     [
+      "Parents and spouse",
+      "3 base units"
+     ],
+     [
+      "Child aged 12 to under 25",
+      "2 base units"
+     ],
+     [
+      "Child under 12 (birth registered)",
+      "1 base unit"
+     ]
+    ]
+   },
+   "values": [
+    3,
+    2,
+    1
+   ]
+  },
+  {
+   "type": "compare",
+   "zh": {
+    "title": "育嬰留職停薪津貼",
+    "items": [
+     [
+      "資格",
+      "年資滿一年、子女滿三歲前留停並選擇繼續加保"
+     ],
+     [
+      "金額",
+      "前六個月平均保險基數的 60%"
+     ],
+     [
+      "期間",
+      "按月發給，最長 6 個月"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Parental leave allowance",
+    "items": [
+     [
+      "Who qualifies",
+      "Insured for 1 year, on leave before the child turns 3 and choosing to stay insured"
+     ],
+     [
+      "Amount",
+      "60% of the average insured base over the previous 6 months"
+     ],
+     [
+      "Duration",
+      "Paid monthly for up to 6 months"
+     ]
+    ]
+   }
+  }
+ ]
+}

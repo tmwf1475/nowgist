@@ -1,0 +1,79 @@
+{
+ "source": "d2d6eaf60cbecba2",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "受照顧者與照顧者條件",
+    "items": [
+     [
+      "受照顧的老人",
+      "領有中低收入老人生活津貼、失能重度以上、由家人照顧"
+     ],
+     [
+      "照顧者（申請人）",
+      "年滿 16 歲未滿 65 歲、未從事全時工作"
+     ],
+     [
+      "每月津貼",
+      "發給照顧者 5,000 元"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Conditions for both people",
+    "items": [
+     [
+      "The older person",
+      "Receives the mid-low income elderly living allowance, is severely disabled or worse and is cared for by family"
+     ],
+     [
+      "The carer (applicant)",
+      "Aged 16 to under 65 and not in full-time work"
+     ],
+     [
+      "Monthly payment",
+      "NT$5,000 paid to the carer"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "flow",
+   "zh": {
+    "title": "申請步驟",
+    "items": [
+     [
+      "備妥文件",
+      "雙方身分證影本、重度以上失能證明"
+     ],
+     [
+      "向縣市政府申請",
+      "戶籍所在地主管機關"
+     ],
+     [
+      "實地評估",
+      "縣市政府派員評估"
+     ]
+    ]
+   },
+   "en": {
+    "title": "How to apply",
+    "items": [
+     [
+      "Gather documents",
+      "ID copies of both people and proof of severe or worse disability"
+     ],
+     [
+      "Apply to the local government",
+      "The county or city authority of your household registration"
+     ],
+     [
+      "On-site assessment",
+      "The local government sends staff to assess"
+     ]
+    ]
+   }
+  }
+ ]
+}

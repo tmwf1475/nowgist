@@ -1,0 +1,42 @@
+{
+ "source": "b67ee454897028e4",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "墊償申請步驟",
+    "items": [
+     [
+      "先向雇主請求",
+      "仍未獲清償"
+     ],
+     [
+      "勞工一次共同申請",
+      "向勞保局提出申請書、金額與名冊、歇業或債權證明、收據"
+     ],
+     [
+      "勞保局核定",
+      "收件日起 30 日內，需調查時可延長 20 日"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Claiming from the fund",
+    "items": [
+     [
+      "Claim from the employer first",
+      "And remain unpaid"
+     ],
+     [
+      "Workers apply together at once",
+      "File the form, amounts and worker list, closure or claim proof and receipt with the Bureau of Labor Insurance"
+     ],
+     [
+      "Bureau decision",
+      "Within 30 days of receipt, extendable by 20 days if investigation is needed"
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "source": "869ceb732184c1fb",
+ "visuals": [
+  {
+   "type": "timeline",
+   "zh": {
+    "title": "給付起算與期限",
+    "items": [
+     [
+      "住院不能工作第 4 日起",
+      "給付住院當月起前 6 個月平均月投保薪資的一半"
+     ],
+     [
+      "每半個月",
+      "給付 1 次"
+     ],
+     [
+      "6 個月為限",
+      "一般給付期限"
+     ],
+     [
+      "合計 1 年",
+      "事故前已加保滿 1 年者增加給付 6 個月"
+     ]
+    ]
+   },
+   "en": {
+    "title": "When payment starts and ends",
+    "items": [
+     [
+      "From day 4",
+      "Half of the 6-month average monthly insured salary (counted from the month of admission), from day 4 of hospitalised incapacity"
+     ],
+     [
+      "Every half month",
+      "Paid 1 time each half month"
+     ],
+     [
+      "Up to 6 months",
+      "The normal limit"
+     ],
+     [
+      "1 year in total",
+      "Those insured for 1 full year before the event get 6 more months"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "flow",
+   "zh": {
+    "title": "線上申辦步驟",
+    "items": [
+     [
+      "登入勞保局 e 化服務",
+      "自然人憑證或行動電話認證"
+     ],
+     [
+      "上傳診斷書",
+      "備妥正本並上傳電子檔"
+     ],
+     [
+      "通知投保單位確認",
+      "10 個工作日內確認，逾期未確認不予受理"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Applying online",
+    "items": [
+     [
+      "Log in",
+      "Sign in to the Bureau e-service with a Citizen Digital Certificate or mobile phone verification"
+     ],
+     [
+      "Upload the diagnosis",
+      "Have the original certificate ready and upload an electronic copy"
+     ],
+     [
+      "Have your unit confirm",
+      "Notify the insured unit to confirm within 10 working days, or the application is not accepted"
+     ]
+    ]
+   }
+  }
+ ]
+}

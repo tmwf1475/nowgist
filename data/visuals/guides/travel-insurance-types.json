@@ -1,0 +1,42 @@
+{
+ "source": "22fab6a62cfbb6da",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "三種保障各保什麼",
+    "items": [
+     [
+      "旅行平安保險",
+      "非疾病引起的意外事故致失能或死亡；意外受傷醫療費要加傷害醫療費用附加條款"
+     ],
+     [
+      "海外突發疾病醫療附約",
+      "海外突發疾病住院、門診或急診費用"
+     ],
+     [
+      "旅行不便保險",
+      "旅程取消或更改、班機與行李延誤、行李與旅行文件損失"
+     ]
+    ]
+   },
+   "en": {
+    "title": "What each of the three covers protects",
+    "items": [
+     [
+      "Travel accident insurance",
+      "Disability or death from accidents not caused by illness; injury medical costs need an accident medical rider"
+     ],
+     [
+      "Overseas sudden illness rider",
+      "Hospital, outpatient or emergency costs for sudden illness abroad"
+     ],
+     [
+      "Travel inconvenience insurance",
+      "Trip cancellation or changes, flight and baggage delays, loss of baggage and travel documents"
+     ]
+    ]
+   }
+  }
+ ]
+}

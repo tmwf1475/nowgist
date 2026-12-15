@@ -1,0 +1,84 @@
+{
+ "source": "f6c3abc27146431d",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "各胎次每月補助",
+    "items": [
+     [
+      "第 1 胎 5,000 元",
+      "111 年 8 月以後"
+     ],
+     [
+      "第 2 胎 6,000 元",
+      "111 年 8 月以後"
+     ],
+     [
+      "第 3 胎（含）以上 7,000 元",
+      "111 年 8 月以後"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Monthly subsidy by birth order",
+    "items": [
+     [
+      "1st child: NT$5,000",
+      "From August 2022"
+     ],
+     [
+      "2nd child: NT$6,000",
+      "From August 2022"
+     ],
+     [
+      "3rd child and later: NT$7,000",
+      "From August 2022"
+     ]
+    ]
+   },
+   "values": [
+    5000,
+    6000,
+    7000
+   ]
+  },
+  {
+   "type": "flow",
+   "zh": {
+    "title": "申請與撥款",
+    "items": [
+     [
+      "確認是否需申請",
+      "115 年 7 月已領育兒津貼者直接銜接，不用申請"
+     ],
+     [
+      "提出申請",
+      "未領者線上申請，或郵寄、親送至幼兒戶籍地公所"
+     ],
+     [
+      "核定後撥款",
+      "次月撥入家長帳戶"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Applying and payment",
+    "items": [
+     [
+      "Check whether you must apply",
+      "Those receiving the childcare allowance in July 2026 carry over automatically"
+     ],
+     [
+      "Submit an application",
+      "Others apply online, or by post or in person to the district office where the child is registered"
+     ],
+     [
+      "Payment after approval",
+      "Paid into the parent's account the following month"
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "source": "e63ecc961bfe7a1a",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "三種補貼（同年度擇一）",
+    "items": [
+     [
+      "租金補貼",
+      "每戶每月最高 3,600 元（中央基準上限，縣市得自訂）"
+     ],
+     [
+      "簡易修繕費用補貼",
+      "最高 6 萬元"
+     ],
+     [
+      "自購（建）貸款利息補貼",
+      "優惠額度最高 220 萬元，補貼最長 20 年"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Three subsidies (only one per year)",
+    "items": [
+     [
+      "Rent subsidy",
+      "Up to NT$3,600 per household a month (central ceiling; local rules may differ)"
+     ],
+     [
+      "Minor repair subsidy",
+      "Up to NT$60,000"
+     ],
+     [
+      "Home loan interest subsidy",
+      "Preferential loan amount up to NT$2,200,000, subsidised for up to 20 years"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "flow",
+   "zh": {
+    "title": "申請步驟",
+    "items": [
+     [
+      "查縣市公告",
+      "辦理項目、資格與受理期間由縣市公告"
+     ],
+     [
+      "受理期間內送件",
+      "向公告收件單位提出申請書與證明文件，同一戶限一人"
+     ]
+    ]
+   },
+   "en": {
+    "title": "How to apply",
+    "items": [
+     [
+      "Check the local notice",
+      "Your county or city announces which subsidies it runs, who qualifies and when"
+     ],
+     [
+      "Apply in the window",
+      "Submit the form and proof to the announced office; 1 applicant per household"
+     ]
+    ]
+   }
+  }
+ ]
+}

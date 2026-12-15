@@ -1,0 +1,71 @@
+{
+ "source": "915aa55bc87f4a23",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "申請與核定",
+    "items": [
+     [
+      "提出申請",
+      "向戶籍所在地縣市主管機關（部分委由公所受理）"
+     ],
+     [
+      "五日內派員調查",
+      "自受理日起五日內派員調查並核定"
+     ],
+     [
+      "核准生效",
+      "溯自備齊文件的當月生效"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Application and approval",
+    "items": [
+     [
+      "Apply",
+      "Apply to the county or city authority of your household registration (some use township or district offices)"
+     ],
+     [
+      "Investigation",
+      "Within 5 days of acceptance, staff are sent to investigate and a decision is made"
+     ],
+     [
+      "Takes effect",
+      "Once approved, effective from the month your documents were complete"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "compare",
+   "zh": {
+    "title": "現金給付與加發",
+    "items": [
+     [
+      "生活扶助",
+      "原則以現金給付，等級與金額由主管機關公告"
+     ],
+     [
+      "加發",
+      "年滿 65 歲、懷胎滿三個月或領有身心障礙手冊（證明）者得加發，最高原領金額 40%"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Cash aid and supplement",
+    "items": [
+     [
+      "Living assistance",
+      "In principle paid in cash; grades and amounts are announced by the authorities"
+     ],
+     [
+      "Supplement",
+      "May be added for members aged 65, 3 months pregnant or holding a disability certificate, up to 40% of the original amount"
+     ]
+    ]
+   }
+  }
+ ]
+}

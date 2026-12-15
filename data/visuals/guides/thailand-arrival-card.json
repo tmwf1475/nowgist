@@ -1,0 +1,42 @@
+{
+ "source": "2fba492b4b2fe520",
+ "visuals": [
+  {
+   "type": "timeline",
+   "zh": {
+    "title": "台灣護照入境泰國的時間點",
+    "items": [
+     [
+      "2026 年 9 月 15 日起",
+      "台灣護照免簽每次停留不超過 30 日"
+     ],
+     [
+      "停留超過 30 天",
+      "要事先線上申請相應的電子簽證"
+     ],
+     [
+      "抵達日前 3 天內",
+      "外國人送出泰國數位入境卡（TDAC），只用官方網站填寫"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Timing for Taiwan passport holders entering Thailand",
+    "items": [
+     [
+      "From September 15, 2026",
+      "Taiwan passport holders may enter visa-free for no more than 30 days per stay"
+     ],
+     [
+      "Staying more than 30 days",
+      "Apply online in advance for the appropriate e-visa"
+     ],
+     [
+      "Within 3 days before arrival",
+      "Foreigners submit the Thailand Digital Arrival Card (TDAC), using the official website only"
+     ]
+    ]
+   }
+  }
+ ]
+}

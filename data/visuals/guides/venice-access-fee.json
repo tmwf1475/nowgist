@@ -1,0 +1,50 @@
+{
+ "source": "4b34924c9ef28141",
+ "visuals": [
+  {
+   "type": "timeline",
+   "zh": {
+    "title": "威尼斯入城費時程",
+    "items": [
+     [
+      "2026 年度",
+      "收費期已結束"
+     ],
+     [
+      "12 月 31 日前",
+      "官方公布 2027 年的收取方式"
+     ],
+     [
+      "2027 年起",
+      "在指定日期再次收取，時段 08:30 到 16:30"
+     ],
+     [
+      "首批日期",
+      "包含 3 月 26–29 日、4 月至 8 月的多個週末與假日"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Venice access fee timeline",
+    "items": [
+     [
+      "2026 season",
+      "The charging period has ended"
+     ],
+     [
+      "By December 31",
+      "How the 2027 fee will be collected is due to be announced"
+     ],
+     [
+      "From 2027",
+      "Charged again on set dates, from 08:30 to 16:30"
+     ],
+     [
+      "First dates",
+      "Include March 26–29 and many weekends and holidays from April to August"
+     ]
+    ]
+   }
+  }
+ ]
+}

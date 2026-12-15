@@ -1,0 +1,42 @@
+{
+ "source": "23b59792fe32e1cb",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "SG Arrival Card 填寫步驟",
+    "items": [
+     [
+      "抵達前 3 天內",
+      "含抵達當天"
+     ],
+     [
+      "用 ICA 官方管道填寫",
+      "e-Service 網站或 MyICA App，含健康聲明"
+     ],
+     [
+      "如實填寫後送出",
+      "官方免費；填寫不實屬違法"
+     ]
+    ]
+   },
+   "en": {
+    "title": "How to submit the SG Arrival Card",
+    "items": [
+     [
+      "Within 3 days before arrival",
+      "Including the day of arrival"
+     ],
+     [
+      "Use official ICA channels",
+      "The e-Service website or MyICA app, with the health declaration"
+     ],
+     [
+      "Submit truthful information",
+      "The official service is free; a false declaration is an offence"
+     ]
+    ]
+   }
+  }
+ ]
+}

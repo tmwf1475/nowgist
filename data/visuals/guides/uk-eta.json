@@ -1,0 +1,87 @@
+{
+ "source": "0cc31748c397673c",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "申請英國 ETA",
+    "items": [
+     [
+      "確認資格",
+      "限護照內載有身分證統一編號的台灣護照"
+     ],
+     [
+      "準備資料",
+      "護照、電子郵件、付款方式和申請人臉部照片"
+     ],
+     [
+      "App 或 GOV.UK 申請",
+      "費用 20 英鎊（申請後不退款），嬰兒和兒童也要各自申請"
+     ],
+     [
+      "等審查結果",
+      "多半一天內回覆，最長可能 3 個工作天"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Applying for a UK ETA",
+    "items": [
+     [
+      "Check eligibility",
+      "Only Taiwan passports that show a national ID number"
+     ],
+     [
+      "Get ready",
+      "Passport, email, payment method and a photo of the applicant's face"
+     ],
+     [
+      "Apply in the app or on GOV.UK",
+      "Fee £20 (no refund once applied); babies and children need their own"
+     ],
+     [
+      "Wait for the decision",
+      "Usually within one day, but it can take up to 3 working days"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "timeline",
+   "zh": {
+    "title": "ETA 效期與停留期限",
+    "items": [
+     [
+      "效期",
+      "2 年或護照到期日，以先到者為準"
+     ],
+     [
+      "單次停留",
+      "最長 6 個月"
+     ],
+     [
+      "入境時",
+      "有 ETA 不代表一定能入境"
+     ]
+    ]
+   },
+   "en": {
+    "title": "ETA validity and length of stay",
+    "items": [
+     [
+      "Validity",
+      "2 years or until the passport expires, whichever comes first"
+     ],
+     [
+      "Each stay",
+      "Up to 6 months"
+     ],
+     [
+      "At the border",
+      "Having an ETA does not guarantee entry"
+     ]
+    ]
+   }
+  }
+ ]
+}

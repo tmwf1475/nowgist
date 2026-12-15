@@ -1,0 +1,93 @@
+{
+ "source": "db819bd10c8cc8ea",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "每名給付金額",
+    "items": [
+     [
+      "死亡或失蹤",
+      "200 萬元"
+     ],
+     [
+      "失能第一至五級",
+      "65 萬元"
+     ],
+     [
+      "失能第六至十級",
+      "49.5 萬元"
+     ],
+     [
+      "失能第十一至十五級",
+      "35 萬元"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Payment per person",
+    "items": [
+     [
+      "Death or missing",
+      "NT$2,000,000"
+     ],
+     [
+      "Disability grades 1 to 5",
+      "NT$650,000"
+     ],
+     [
+      "Disability grades 6 to 10",
+      "NT$495,000"
+     ],
+     [
+      "Disability grades 11 to 15",
+      "NT$350,000"
+     ]
+    ]
+   },
+   "values": [
+    2000000,
+    650000,
+    495000,
+    350000
+   ]
+  },
+  {
+   "type": "flow",
+   "zh": {
+    "title": "申請步驟",
+    "items": [
+     [
+      "事故發生日起二年內提出",
+      ""
+     ],
+     [
+      "依事故類型送件",
+      "死亡、失蹤或失能向區漁會；遭難或被扣滯留國外向對外漁業合作發展協會"
+     ],
+     [
+      "轉送漁業署審核",
+      ""
+     ]
+    ]
+   },
+   "en": {
+    "title": "How to claim",
+    "items": [
+     [
+      "File within 2 years of the incident",
+      ""
+     ],
+     [
+      "Submit by type of incident",
+      "Death, missing or disability: district fishermen's association. Distress or detention abroad: Overseas Fisheries Development Council"
+     ],
+     [
+      "Forwarded to the Fisheries Agency for review",
+      ""
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "source": "5368e7def43645c7",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "校園接種流程",
+    "items": [
+     [
+      "學校發通知單與同意書",
+      "公費對象為 113 年入學的全體國中生（含男女）"
+     ],
+     [
+      "學生與家長簽署同意書",
+      ""
+     ],
+     [
+      "醫療團隊到校接種",
+      "15 歲以下需 2 劑，間隔 6 個月以上"
+     ],
+     [
+      "錯過者補接種",
+      "憑補接種通知單於期限內到合約院所，仍有公費"
+     ]
+    ]
+   },
+   "en": {
+    "title": "School vaccination steps",
+    "items": [
+     [
+      "School sends notice and consent form",
+      "Publicly funded for all junior high students, boys and girls, who enrolled in ROC year 113"
+     ],
+     [
+      "Student and parent sign consent",
+      ""
+     ],
+     [
+      "Medical team vaccinates at school",
+      "Age 15 or under needs 2 doses, at least 6 months apart"
+     ],
+     [
+      "Catch up if missed",
+      "Take the catch-up notice to a contracted clinic within the deadline; still publicly funded"
+     ]
+    ]
+   }
+  }
+ ]
+}

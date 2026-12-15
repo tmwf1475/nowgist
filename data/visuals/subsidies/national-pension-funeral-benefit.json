@@ -1,0 +1,42 @@
+{
+ "source": "a6c446dd132f841f",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "請領喪葬給付",
+    "items": [
+     [
+      "加保期間死亡",
+      "被保險人於 65 歲前死亡"
+     ],
+     [
+      "支出殯葬費者申請",
+      "向勞保局請領"
+     ],
+     [
+      "一次發給",
+      "月投保金額 5 個月"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Claiming the funeral benefit",
+    "items": [
+     [
+      "Death while insured",
+      "The insured person dies before age 65"
+     ],
+     [
+      "Payer applies",
+      "Whoever paid the funeral claims from the Bureau of Labor Insurance"
+     ],
+     [
+      "Lump sum",
+      "5 months of the monthly insured amount for the month of death"
+     ]
+    ]
+   }
+  }
+ ]
+}

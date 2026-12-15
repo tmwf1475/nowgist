@@ -1,0 +1,50 @@
+{
+ "source": "e343a0e851bba2bb",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "取得臨時工作步驟",
+    "items": [
+     [
+      "求職登記",
+      "向公立就業服務機構辦理"
+     ],
+     [
+      "14 日內未能推介就業",
+      "或有正當理由無法接受推介"
+     ],
+     [
+      "諮詢評估後推介",
+      "至已核定臨時工作計畫的用人單位，名額依實際缺額"
+     ],
+     [
+      "按月領取津貼",
+      "按公告最低時薪，月合計不超過月最低工資，最長 6 個月"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Getting temporary work",
+    "items": [
+     [
+      "Register as a jobseeker",
+      "At a public employment service office"
+     ],
+     [
+      "No job referral within 14 days",
+      "Or a legitimate reason to decline the referral"
+     ],
+     [
+      "Assessment and referral",
+      "To an employer with an approved temporary work plan, subject to openings"
+     ],
+     [
+      "Receive monthly pay",
+      "At the minimum hourly wage, capped at the monthly minimum wage, for up to 6 months"
+     ]
+    ]
+   }
+  }
+ ]
+}

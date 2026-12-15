@@ -1,0 +1,50 @@
+{
+ "source": "79cdb06a9e5d843e",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "泰國退稅步驟",
+    "items": [
+     [
+      "到退稅標誌商店購物",
+      "貼有「VAT REFUND FOR TOURISTS」；同天同店至少 2,000 泰銖（含稅）"
+     ],
+     [
+      "結帳時出示護照",
+      "請店員開立退稅申請表"
+     ],
+     [
+      "60 天內帶出境",
+      "購買日起 60 天內由旅客帶出泰國，限搭機離境"
+     ],
+     [
+      "機場辦理",
+      "在國際機場旅客退稅櫃檯提出，或把文件寄回泰國稅務局"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Steps for a VAT refund in Thailand",
+    "items": [
+     [
+      "Shop at a marked store",
+      "Look for VAT REFUND FOR TOURISTS; at least 2,000 baht (VAT included) per store per day"
+     ],
+     [
+      "Show your passport at checkout",
+      "Ask the staff to issue the refund application form"
+     ],
+     [
+      "Take the goods out within 60 days",
+      "You must carry them out of Thailand within 60 days of purchase, departing by air"
+     ],
+     [
+      "File at the airport",
+      "Use the VAT Refund for Tourists counter at an international airport, or mail the documents to the Thai Revenue Department"
+     ]
+    ]
+   }
+  }
+ ]
+}

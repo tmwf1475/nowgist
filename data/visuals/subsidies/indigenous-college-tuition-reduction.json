@@ -1,0 +1,42 @@
+{
+ "source": "49ba46287c9845a3",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "申請步驟",
+    "items": [
+     [
+      "在學校規定期限內填表",
+      "具原住民身分且有學籍，修業年限內可申請"
+     ],
+     [
+      "檢附戶籍證明",
+      "註記原住民身分的戶口名簿（含詳細記事）或三個月內戶籍資料"
+     ],
+     [
+      "向就讀學校申請減免",
+      "固定數額；國立學校於註冊時逕予減免"
+     ]
+    ]
+   },
+   "en": {
+    "title": "How to apply",
+    "items": [
+     [
+      "Fill in the form by the school deadline",
+      "Indigenous students with enrollment status, within the standard study period"
+     ],
+     [
+      "Attach household records",
+      "Household register noting indigenous status (with detailed notes), or records issued within 3 months"
+     ],
+     [
+      "Apply to your school",
+      "A fixed amount; national schools deduct it at registration"
+     ]
+    ]
+   }
+  }
+ ]
+}

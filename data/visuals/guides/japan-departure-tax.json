@@ -1,0 +1,71 @@
+{
+ "source": "067b69ecb62a90df",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "每人每次出境稅額",
+    "items": [
+     [
+      "一般：3,000 日圓",
+      "2026/7/1 起"
+     ],
+     [
+      "過渡措施：1,000 日圓",
+      "2026/6/30 前開立的特定機票等；改票請問航空公司"
+     ],
+     [
+      "未滿 2 歲嬰幼兒等：免徵",
+      ""
+     ]
+    ]
+   },
+   "en": {
+    "title": "Tax per person per departure",
+    "items": [
+     [
+      "Standard: ¥3,000",
+      "From 7/1/2026"
+     ],
+     [
+      "Transitional: ¥1,000",
+      "Certain tickets issued by 6/30/2026; ask the airline if changed or reissued"
+     ],
+     [
+      "Infants under 2 and others: exempt",
+      ""
+     ]
+    ]
+   }
+  },
+  {
+   "type": "flow",
+   "zh": {
+    "title": "怎麼繳",
+    "items": [
+     [
+      "購票時併入票價",
+      "原則上由航空公司或船公司加在票價等方式收取"
+     ],
+     [
+      "業者代繳日本政府",
+      "通常不用在機場另外繳"
+     ]
+    ]
+   },
+   "en": {
+    "title": "How it is paid",
+    "items": [
+     [
+      "Added to your ticket",
+      "As a rule the airline or ship operator collects it, e.g. in the fare"
+     ],
+     [
+      "Carrier pays the government",
+      "You usually pay nothing extra at the airport"
+     ]
+    ]
+   }
+  }
+ ]
+}

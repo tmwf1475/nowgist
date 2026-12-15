@@ -1,0 +1,134 @@
+{
+ "source": "f12117bdd685aac6",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "極重度、重度、中度每月金額（臺中市公告）",
+    "items": [
+     [
+      "低收入戶",
+      "9,485 元"
+     ],
+     [
+      "中低收入戶",
+      "5,437 元"
+     ],
+     [
+      "其他符合資格者",
+      "5,437 元"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Monthly, profound/severe/moderate (Taichung figures)",
+    "items": [
+     [
+      "Low-income household",
+      "NT$9,485"
+     ],
+     [
+      "Middle-low-income household",
+      "NT$5,437"
+     ],
+     [
+      "Others who qualify",
+      "NT$5,437"
+     ]
+    ]
+   },
+   "values": [
+    9485,
+    5437,
+    5437
+   ]
+  },
+  {
+   "type": "compare",
+   "zh": {
+    "title": "輕度每月金額（臺中市公告）",
+    "items": [
+     [
+      "低收入戶",
+      "5,437 元"
+     ],
+     [
+      "中低收入戶",
+      "4,049 元"
+     ],
+     [
+      "其他符合資格者",
+      "4,049 元"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Monthly, mild disability (Taichung figures)",
+    "items": [
+     [
+      "Low-income household",
+      "NT$5,437"
+     ],
+     [
+      "Middle-low-income household",
+      "NT$4,049"
+     ],
+     [
+      "Others who qualify",
+      "NT$4,049"
+     ]
+    ]
+   },
+   "values": [
+    5437,
+    4049,
+    4049
+   ]
+  },
+  {
+   "type": "flow",
+   "zh": {
+    "title": "申請步驟",
+    "items": [
+     [
+      "填表備件",
+      "申請表、身分證正本等文件"
+     ],
+     [
+      "向戶籍地主管機關申請",
+      "部分縣市由鄉鎮市區公所受理"
+     ],
+     [
+      "1 個月內審核",
+      "備齊文件後起算"
+     ],
+     [
+      "核定後追溯發給",
+      "溯自備齊文件的當月起算"
+     ]
+    ]
+   },
+   "en": {
+    "title": "How to apply",
+    "items": [
+     [
+      "Fill in and gather",
+      "Application form, original ID card and other documents"
+     ],
+     [
+      "Apply where registered",
+      "In some places the township office takes applications"
+     ],
+     [
+      "Review within 1 month",
+      "Counted from when documents are complete"
+     ],
+     [
+      "Paid retroactively once approved",
+      "Counted from the month the documents were complete"
+     ]
+    ]
+   }
+  }
+ ]
+}

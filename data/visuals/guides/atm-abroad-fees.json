@@ -1,0 +1,76 @@
+{
+ "source": "1281650e7e3e76de",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "郵政 VISA 金融卡國外提款的兩項手續費",
+    "items": [
+     [
+      "每筆 100 元",
+      "國外 ATM 提款手續費；ATM 所在銀行也可能另收費"
+     ],
+     [
+      "提款金額 ×1.5%",
+      "國外交易手續費，含 VISA 1% 與郵局 0.5%"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Two fees on Post Office VISA debit card withdrawals abroad",
+    "items": [
+     [
+      "NT$100 per withdrawal",
+      "Overseas ATM withdrawal fee; the bank that owns the ATM may also charge"
+     ],
+     [
+      "1.5% of the amount",
+      "Foreign transaction fee: 1% for VISA plus 0.5% for the Post Office"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "compare",
+   "zh": {
+    "title": "郵政 VISA 金融卡國外提款限額",
+    "items": [
+     [
+      "每筆 2 萬元",
+      "新臺幣等值"
+     ],
+     [
+      "每日 10 萬元",
+      ""
+     ],
+     [
+      "每月 20 萬元",
+      ""
+     ]
+    ]
+   },
+   "en": {
+    "title": "Post Office VISA debit card limits abroad",
+    "items": [
+     [
+      "NT$20,000 per withdrawal",
+      "In New Taiwan dollar equivalent"
+     ],
+     [
+      "NT$100,000 per day",
+      ""
+     ],
+     [
+      "NT$200,000 per month",
+      ""
+     ]
+    ]
+   },
+   "values": [
+    20000,
+    100000,
+    200000
+   ]
+  }
+ ]
+}

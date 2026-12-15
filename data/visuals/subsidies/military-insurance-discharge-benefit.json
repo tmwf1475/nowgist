@@ -1,0 +1,66 @@
+{
+ "source": "57a79ce080c13604",
+ "visuals": [
+  {
+   "type": "timeline",
+   "zh": {
+    "title": "年資與給付基數",
+    "items": [
+     [
+      "未滿 5 年",
+      "未曾領身心障礙給付、育嬰津貼或眷屬喪葬津貼者，退還部分自付保費"
+     ],
+     [
+      "滿 5 年",
+      "給付 5 個基數"
+     ],
+     [
+      "第 6 至 10 年",
+      "每超過一年增給 1 個基數"
+     ],
+     [
+      "第 11 至 15 年",
+      "每超過一年增給 2 個基數"
+     ],
+     [
+      "第 16 年起",
+      "每超過一年增給 3 個基數"
+     ],
+     [
+      "滿 20 年者",
+      "每超過一年增給 1 個基數，最高 45 個"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Base units by years insured",
+    "items": [
+     [
+      "Under 5 years",
+      "Part of your own premiums is refunded if you never drew a disability benefit, parental allowance or dependant funeral allowance"
+     ],
+     [
+      "At 5 years",
+      "5 base units"
+     ],
+     [
+      "Years 6 to 10",
+      "1 more base unit for each extra year"
+     ],
+     [
+      "Years 11 to 15",
+      "2 more base units for each extra year"
+     ],
+     [
+      "From year 16",
+      "3 more base units for each extra year"
+     ],
+     [
+      "Beyond 20 years",
+      "1 more base unit for each extra year, up to 45 in total"
+     ]
+    ]
+   }
+  }
+ ]
+}

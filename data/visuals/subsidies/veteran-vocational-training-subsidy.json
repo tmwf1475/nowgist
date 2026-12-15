@@ -1,0 +1,83 @@
+{
+ "source": "22c8777147453e6c",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "訓練補助總額度",
+    "items": [
+     [
+      "第一類 12 萬元",
+      "總額度"
+     ],
+     [
+      "第二類 8 萬元",
+      "總額度"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Total training allowance",
+    "items": [
+     [
+      "Category 1: NT$120,000",
+      "Total allowance"
+     ],
+     [
+      "Category 2: NT$80,000",
+      "Total allowance"
+     ]
+    ]
+   },
+   "values": [
+    12,
+    8
+   ]
+  },
+  {
+   "type": "flow",
+   "zh": {
+    "title": "申請步驟",
+    "items": [
+     [
+      "參訓前備案",
+      "經榮民服務處同意"
+     ],
+     [
+      "完成核可訓練",
+      "政府、TTQS 合格機構等所辦或技能檢定職類訓練"
+     ],
+     [
+      "6 個月內就業且在職",
+      "自完訓翌日起算"
+     ],
+     [
+      "向原榮服處申請",
+      "首次超過總額度者，相關行業同一機構滿 3 個月以上得全額補助"
+     ]
+    ]
+   },
+   "en": {
+    "title": "How to claim",
+    "items": [
+     [
+      "Register before training",
+      "Get the veterans service office's consent"
+     ],
+     [
+      "Complete approved training",
+      "Run by government, TTQS-certified and other listed bodies, or skills-test trades"
+     ],
+     [
+      "Be employed within 6 months",
+      "Counted from the day after completion, and still employed"
+     ],
+     [
+      "Claim at the same office",
+      "A first claim above the cap may be fully paid after 3 months or more at one employer in a related trade"
+     ]
+    ]
+   }
+  }
+ ]
+}

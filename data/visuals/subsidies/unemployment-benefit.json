@@ -1,0 +1,124 @@
+{
+ "source": "686eb61147bacc0d",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "請領步驟",
+    "items": [
+     [
+      "求職登記與失業認定",
+      "親自至公立就業服務機構，接受就業諮詢並附文件"
+     ],
+     [
+      "14 日內未能就業或受訓",
+      "無法推介就業或安排職訓"
+     ],
+     [
+      "傳送勞保局",
+      "完成認定後傳送，勞保局翌日受理"
+     ],
+     [
+      "核付",
+      "審核完備者 10 個工作日內"
+     ]
+    ]
+   },
+   "en": {
+    "title": "How to claim",
+    "items": [
+     [
+      "Register and get certified",
+      "Go in person to a public employment service office, take counselling and submit documents"
+     ],
+     [
+      "No job or training within 14 days",
+      "No referral or training can be arranged"
+     ],
+     [
+      "Sent to the Bureau",
+      "After certification; the Bureau of Labor Insurance accepts it the next day"
+     ],
+     [
+      "Payment",
+      "Within 10 working days for complete cases"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "compare",
+   "zh": {
+    "title": "給付期間與加給",
+    "items": [
+     [
+      "一般：最長 6 個月",
+      "投保薪資（前 6 個月平均）60%"
+     ],
+     [
+      "45 歲以上或身心障礙：最長 9 個月",
+      "以離職退保時年齡認定"
+     ],
+     [
+      "無工作收入眷屬加給",
+      "扶養者每 1 人加給 10%，最多加給至 20%"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Duration and supplements",
+    "items": [
+     [
+      "General: up to 6 months",
+      "60% of average insured salary of the prior 6 months"
+     ],
+     [
+      "45 or over, or disabled: up to 9 months",
+      "Age is judged at job separation and insurance withdrawal"
+     ],
+     [
+      "Dependant supplement",
+      "10% more per eligible non-earning dependant, up to 20%"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "timeline",
+   "zh": {
+    "title": "期限與尚未施行的修正",
+    "items": [
+     [
+      "離職退保後 2 年內",
+      "提出初次申請"
+     ],
+     [
+      "前次領取期末翌日起 2 年內",
+      "繼續請領須辦理失業再認定"
+     ],
+     [
+      "修正案：尚未施行",
+      "等待期 14 日縮短為 7 日、刪除 65 歲投保上限；預計 116 年 1 月 1 日，行政院尚未指定"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Deadlines and a pending amendment",
+    "items": [
+     [
+      "Within 2 years of leaving",
+      "File the first application"
+     ],
+     [
+      "Within 2 years after the last benefit period",
+      "Get re-certified to continue claiming"
+     ],
+     [
+      "Amendment: not yet in force",
+      "Waiting period cut from 14 to 7 days, age 65 insurance cap removed; expected January 1, 2027, date not yet set"
+     ]
+    ]
+   }
+  }
+ ]
+}

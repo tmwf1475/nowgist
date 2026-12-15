@@ -1,0 +1,42 @@
+{
+ "source": "74ea3cd837c81e1d",
+ "visuals": [
+  {
+   "type": "timeline",
+   "zh": {
+    "title": "設籍與申請時點",
+    "items": [
+     [
+      "出生當日",
+      "父或母一方已設籍臺中市滿 180 天"
+     ],
+     [
+      "出生次日起六個月內",
+      "至各區戶政事務所申請，且仍設籍；逾期視為放棄"
+     ],
+     [
+      "申請當日",
+      "現金發放"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Residency and filing times",
+    "items": [
+     [
+      "On the day of birth",
+      "One parent has been registered in Taichung for at least 180 days"
+     ],
+     [
+      "Within six months from the day after birth",
+      "Apply at a district household office while still registered; late claims are forfeited"
+     ],
+     [
+      "On the day of filing",
+      "Paid in cash"
+     ]
+    ]
+   }
+  }
+ ]
+}

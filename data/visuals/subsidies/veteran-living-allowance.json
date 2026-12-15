@@ -1,0 +1,71 @@
+{
+ "source": "3eaf8bedf9078a33",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "可就養的兩種情形",
+    "items": [
+     [
+      "服役期間因戰（公）傷殘",
+      "且無固定職業；全戶所得低於標準並經核定就養"
+     ],
+     [
+      "年滿 61 歲",
+      "且無固定職業；全戶所得低於標準並經核定就養"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Two routes to qualify",
+    "items": [
+     [
+      "Service-related disability",
+      "No regular job; household income under the set level and placement approved"
+     ],
+     [
+      "Aged 61 or over",
+      "No regular job; household income under the set level and placement approved"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "flow",
+   "zh": {
+    "title": "申請到領取",
+    "items": [
+     [
+      "向榮民服務處申請",
+      "戶籍所在地或居住地"
+     ],
+     [
+      "經核定就養",
+      "條件與文件請洽榮服處"
+     ],
+     [
+      "每月領取 15,471 元",
+      "得依意願公費進住榮家"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Apply and receive",
+    "items": [
+     [
+      "Apply to a veterans service office",
+      "Where registered or living"
+     ],
+     [
+      "Placement approval",
+      "Ask the office about conditions and documents"
+     ],
+     [
+      "NT$15,471 a month",
+      "May choose publicly funded residence in a veterans home"
+     ]
+    ]
+   }
+  }
+ ]
+}

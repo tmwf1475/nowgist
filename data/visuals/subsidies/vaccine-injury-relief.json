@@ -1,0 +1,93 @@
+{
+ "source": "c271d639f81e2276",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "救濟申請流程",
+    "items": [
+     [
+      "向接種地縣市政府申請",
+      "附受害證明或相關資料"
+     ],
+     [
+      "縣市調查送中央",
+      "七日內調查"
+     ],
+     [
+      "中央審定",
+      "資料齊全後六個月內，可延長 1 次最長三個月"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Relief application process",
+    "items": [
+     [
+      "Apply where the shot was given",
+      "To the county or city authority, with proof of injury"
+     ],
+     [
+      "Local inquiry and forwarding",
+      "Investigated within seven days, then sent to the central panel"
+     ],
+     [
+      "Central decision",
+      "Within six months of complete files; 1 extension of up to three months if necessary"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "compare",
+   "zh": {
+    "title": "可酌予補助項目",
+    "items": [
+     [
+      "無關個案檢查醫療費 最高 20 萬元",
+      "經審議與接種無關者的釐清症狀費用"
+     ],
+     [
+      "喪葬補助 30 萬元",
+      "疑因接種致死並經病理解剖"
+     ],
+     [
+      "死產或流產 滿 20 週 10 萬元",
+      "孕婦疑因接種"
+     ],
+     [
+      "死產或流產 未滿 20 週 5 萬元",
+      "孕婦疑因接種"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Discretionary payments",
+    "items": [
+     [
+      "Tests in unrelated cases: up to NT$200,000",
+      "Symptom clarification where the panel finds no link"
+     ],
+     [
+      "Funeral aid: NT$300,000",
+      "Suspected vaccine death with autopsy"
+     ],
+     [
+      "Fetal loss at 20 weeks or more: NT$100,000",
+      "Suspected vaccine cause"
+     ],
+     [
+      "Fetal loss under 20 weeks: NT$50,000",
+      "Suspected vaccine cause"
+     ]
+    ]
+   },
+   "values": [
+    20,
+    30,
+    10,
+    5
+   ]
+  }
+ ]
+}

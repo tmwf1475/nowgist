@@ -1,0 +1,42 @@
+{
+ "source": "8c998b90c775f982",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "官方服務與假網站怎麼分",
+    "items": [
+     [
+      "官方 Visit Japan Web",
+      "免費；海關不收電子申報手續費；從官方連結進入"
+     ],
+     [
+      "假網站與代辦網站",
+      "以代辦報關、手續費名義要錢；要求刷卡付款就是假的"
+     ],
+     [
+      "已付款或輸入個資",
+      "聯絡發卡銀行"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Telling the official service from fake sites",
+    "items": [
+     [
+      "Official Visit Japan Web",
+      "Free; customs charges no fee for electronic declarations; enter through official links"
+     ],
+     [
+      "Fake and agent sites",
+      "Ask for money as declaration or handling fees; a request for card payment means it is fake"
+     ],
+     [
+      "Already paid or entered data",
+      "Contact your card-issuing bank"
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "source": "9befb64e0deaecb5",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "依身分與就醫院所的補助",
+    "items": [
+     [
+      "健保第六類第一目",
+      "依健保應自行負擔的就醫費用由輔導會補助"
+     ],
+     [
+      "其他榮民證、義士證持有者",
+      "至輔導會及國防部所屬院所就醫，自付費用全額補助"
+     ],
+     [
+      "掛號費",
+      "輔導會所屬院所免繳（高就診次數者除外）"
+     ],
+     [
+      "住院伙食費",
+      "自付；僅就養榮民住輔導會院所時補助差額"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Cover by status and provider",
+    "items": [
+     [
+      "NHI category 6, item 1",
+      "The Veterans Affairs Council covers the statutory self-pay costs of care"
+     ],
+     [
+      "Other veteran or hero card holders",
+      "Self-pay costs fully covered at Council and Defense Ministry facilities"
+     ],
+     [
+      "Registration fee",
+      "Waived at Council facilities, except for very frequent visitors"
+     ],
+     [
+      "Inpatient meals",
+      "Self-paid; only placed veterans in Council hospitals get the difference covered"
+     ]
+    ]
+   }
+  }
+ ]
+}

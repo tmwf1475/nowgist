@@ -1,0 +1,87 @@
+{
+ "source": "a0f083ee1ba69da2",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "旅館對刺青的常見做法",
+    "items": [
+     [
+      "不限制",
+      "近年有些旅館如此"
+     ],
+     [
+      "看情況判斷",
+      "例如只有一小處可以"
+     ],
+     [
+      "提供貸切風呂或房內浴池",
+      "通常是替代方案"
+     ],
+     [
+      "謝絕入浴",
+      "過去多半如此；訂房前直接問旅館"
+     ]
+    ]
+   },
+   "en": {
+    "title": "How inns handle tattoos",
+    "items": [
+     [
+      "No restriction",
+      "Some inns in recent years"
+     ],
+     [
+      "Case by case",
+      "For example, only one small tattoo is allowed"
+     ],
+     [
+      "Private or in-room bath",
+      "Usually the alternative"
+     ],
+     [
+      "Refused entry",
+      "Most did in the past; ask the inn before booking"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "flow",
+   "zh": {
+    "title": "泡湯前後",
+    "items": [
+     [
+      "訂房前問旅館",
+      "不要假設可以"
+     ],
+     [
+      "淋浴區先洗身體",
+      ""
+     ],
+     [
+      "再入浴",
+      "深夜或喝酒後不要入浴"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Bathing steps",
+    "items": [
+     [
+      "Ask the inn before booking",
+      "Do not assume it is allowed"
+     ],
+     [
+      "Wash at the shower area first",
+      ""
+     ],
+     [
+      "Then get in",
+      "Do not bathe late at night or after drinking"
+     ]
+    ]
+   }
+  }
+ ]
+}

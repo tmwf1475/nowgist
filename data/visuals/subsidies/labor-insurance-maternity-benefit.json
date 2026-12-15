@@ -1,0 +1,100 @@
+{
+ "source": "7351dd47af68ac52",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "給付內容",
+    "items": [
+     [
+      "勞保生育給付",
+      "平均月投保薪資一次給與 60 日；雙生以上按比例增給"
+     ],
+     [
+      "政府生育補助",
+      "符合勞工生育補助要點者，加計至 10 萬元，合併發給、無須另行申請"
+     ]
+    ]
+   },
+   "en": {
+    "title": "What is paid",
+    "items": [
+     [
+      "Maternity benefit",
+      "60 days of average monthly insured salary as a lump sum; increased proportionally for twins or more"
+     ],
+     [
+      "Government top-up",
+      "If eligible under the labor childbirth subsidy rules, topped up to NT$100,000, paid together with no separate application"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "timeline",
+   "zh": {
+    "title": "加保天數門檻",
+    "items": [
+     [
+      "加保滿 181 日後",
+      "早產可請領"
+     ],
+     [
+      "加保滿 280 日後",
+      "分娩可請領"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Minimum days insured",
+    "items": [
+     [
+      "After 181 days insured",
+      "Claimable for a premature birth"
+     ],
+     [
+      "After 280 days insured",
+      "Claimable for a full-term delivery"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "compare",
+   "zh": {
+    "title": "三種申辦方式",
+    "items": [
+     [
+      "個人線上申辦",
+      "行動電話認證或自然人憑證登入勞保局 e 化服務系統"
+     ],
+     [
+      "投保單位代辦",
+      "授權經辦人線上代辦，需被保險人同意書"
+     ],
+     [
+      "戶政事務所通報",
+      "辦理出生登記時通報申請"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Three ways to apply",
+    "items": [
+     [
+      "Apply online yourself",
+      "Log in to the Bureau e-service with mobile phone verification or a Citizen Digital Certificate"
+     ],
+     [
+      "Through your insured unit",
+      "An authorised staff member files online; your consent form is needed"
+     ],
+     [
+      "Household registration office",
+      "Apply by notification when registering the birth"
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "source": "2007292426ee666f",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "申請步驟",
+    "items": [
+     [
+      "通報或申請",
+      "向戶籍或居住地公所或社會局（處），也可撥打 1957"
+     ],
+     [
+      "訪視小組實地訪視",
+      ""
+     ],
+     [
+      "核定發放",
+      "依認定基準表發給 1 萬至 3 萬元關懷救助金"
+     ],
+     [
+      "仍陷困境可再申請",
+      "依社會救助法第 21 條申請地方政府急難救助"
+     ]
+    ]
+   },
+   "en": {
+    "title": "How to apply",
+    "items": [
+     [
+      "Report or apply",
+      "To the township office or social affairs department where registered or living, or call 1957"
+     ],
+     [
+      "A visit team comes in person",
+      ""
+     ],
+     [
+      "Approval and payment",
+      "NT$10,000 to NT$30,000 in care relief under the assessment table"
+     ],
+     [
+      "Still struggling? Apply again",
+      "Local emergency aid under Article 21 of the Public Assistance Act"
+     ]
+    ]
+   }
+  }
+ ]
+}

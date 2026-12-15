@@ -1,0 +1,34 @@
+{
+ "source": "26053f9e091eac43",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "旅遊稅怎麼算",
+    "items": [
+     [
+      "按房間算",
+      "每房每晚 10 令吉，由住宿業者向旅客收取"
+     ],
+     [
+      "不是按人頭",
+      "訂房總價未必已含，入住時留意"
+     ]
+    ]
+   },
+   "en": {
+    "title": "How the tourism tax is counted",
+    "items": [
+     [
+      "Per room",
+      "RM10 per room per night, collected from guests by the accommodation provider"
+     ],
+     [
+      "Not per person",
+      "The booking total may not include it, so check at check-in"
+     ]
+    ]
+   }
+  }
+ ]
+}

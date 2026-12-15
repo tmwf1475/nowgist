@@ -1,0 +1,66 @@
+{
+ "source": "6d20d801aaaec041",
+ "visuals": [
+  {
+   "type": "timeline",
+   "zh": {
+    "title": "年資與退伍給付基數",
+    "items": [
+     [
+      "未滿 5 年",
+      "未曾領受特定給付者退還自付保險費"
+     ],
+     [
+      "滿 5 年",
+      "給付 5 個基數"
+     ],
+     [
+      "第 6 至 10 年",
+      "每年增 1 個基數"
+     ],
+     [
+      "第 11 至 15 年",
+      "每年增 2 個基數"
+     ],
+     [
+      "第 16 年起",
+      "每年增 3 個基數"
+     ],
+     [
+      "滿 20 年後",
+      "每超過 1 年增 1 個，最高 45 個基數"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Discharge benefit units by years",
+    "items": [
+     [
+      "Under 5 years",
+      "Your own premiums are refunded if you never drew the specified benefits"
+     ],
+     [
+      "At 5 years",
+      "5 base units"
+     ],
+     [
+      "Years 6 to 10",
+      "1 more unit a year"
+     ],
+     [
+      "Years 11 to 15",
+      "2 more units a year"
+     ],
+     [
+      "From year 16",
+      "3 more units a year"
+     ],
+     [
+      "After 20 years",
+      "1 more unit for each 1 extra year, up to 45 units"
+     ]
+    ]
+   }
+  }
+ ]
+}

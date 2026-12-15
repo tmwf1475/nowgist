@@ -1,0 +1,79 @@
+{
+ "source": "9713a8fbb0763338",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "優待程度",
+    "items": [
+     [
+      "全額公費優待",
+      "因作戰或因公死亡、領年撫卹金者"
+     ],
+     [
+      "半額公費優待",
+      "因病或意外死亡、領年撫卹金者"
+     ],
+     [
+      "依規定減免學雜費",
+      "撫卹期滿及領一次撫卹金者"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Level of fee relief",
+    "items": [
+     [
+      "Full public funding",
+      "Death in combat or on duty, with an annual survivor pension"
+     ],
+     [
+      "Half public funding",
+      "Death from illness or accident, with an annual survivor pension"
+     ],
+     [
+      "Fee reduction as set by rules",
+      "Pension period ended, or a one-time pension was received"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "flow",
+   "zh": {
+    "title": "申請步驟",
+    "items": [
+     [
+      "備妥撫卹證明",
+      "卹亡給與令、撫卹令、撫卹金證書等"
+     ],
+     [
+      "向就讀學校申請",
+      "依學校規定期限"
+     ],
+     [
+      "核定後享優待",
+      "優待至畢業為止；休學、退學等即停止"
+     ]
+    ]
+   },
+   "en": {
+    "title": "How to apply",
+    "items": [
+     [
+      "Gather pension proof",
+      "Death benefit order, pension order, pension certificate or similar"
+     ],
+     [
+      "Apply to the school",
+      "By the school deadline"
+     ],
+     [
+      "Relief once approved",
+      "Lasts until graduation; it stops on leave of absence, withdrawal and similar events"
+     ]
+    ]
+   }
+  }
+ ]
+}

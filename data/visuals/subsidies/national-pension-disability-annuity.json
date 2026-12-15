@@ -1,0 +1,79 @@
+{
+ "source": "9dd8323423e18c23",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "取得年金的條件順序",
+    "items": [
+     [
+      "加保期間傷病",
+      "在國保加保期間受傷或罹病"
+     ],
+     [
+      "取得障礙證明",
+      "診斷重度以上並領有重度或極重度身心障礙證明"
+     ],
+     [
+      "工作能力評估",
+      "鑑定醫療機構評估沒有工作能力"
+     ],
+     [
+      "按月領取",
+      "直到死亡為止"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Path to the disability pension",
+    "items": [
+     [
+      "Injury or illness while insured",
+      "It happens while you are covered by National Pension insurance"
+     ],
+     [
+      "Certificate",
+      "Diagnosed severe or worse, holding a severe or profound disability certificate"
+     ],
+     [
+      "Work capacity assessment",
+      "An authorised medical institution finds no capacity to work"
+     ],
+     [
+      "Monthly pension",
+      "Paid each month until death"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "compare",
+   "zh": {
+    "title": "月給付怎麼算",
+    "items": [
+     [
+      "計算式",
+      "月投保金額 × 保險年資 × 1.3%"
+     ],
+     [
+      "基本保障 5,437 元",
+      "不足此數且無欠費不計年資、未領相關社福津貼等情形者按此發給"
+     ]
+    ]
+   },
+   "en": {
+    "title": "How the monthly amount works",
+    "items": [
+     [
+      "Formula",
+      "Monthly insured amount × years insured × 1.3%"
+     ],
+     [
+      "Guaranteed floor NT$5,437",
+      "Paid instead if the formula gives less, with no unpaid years excluded, no related welfare allowance and similar conditions"
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+---
+import type { Locale } from '../lib/i18n';
+import { loadVisuals, type VisualKind } from '../lib/visuals';
+interface Props { kind: VisualKind; id: string; locale: Locale }
+const { kind, id, locale } = Astro.props;
+const visuals = loadVisuals(kind, id);
+---
+{visuals.length > 0 && (
+  <section class="visuals">
+    <h2>{locale === 'en' ? 'At a glance' : '圖解'}</h2>
+    {visuals.map((v) => {
+      const { title, items } = v[locale];
+      const max = v.values ? Math.max(...v.values, 0) : 0;
+      const List = v.type === 'compare' ? 'ul' : 'ol';
+      return (
+        <figure class={`visual ${v.type}`}>
+          <figcaption>{title}</figcaption>
+          <List>
+            {items.map(([head, text], i) => (
+              <li>
+                <strong>{head}</strong>
+                {text && <span>{text}</span>}
+                {max > 0 && <span class="bar" aria-hidden="true"><span style={`width:${Math.max(3, (v.values![i]! / max) * 100)}%`} /></span>}
+              </li>
+            ))}
+          </List>
+        </figure>
+      );
+    })}
+  </section>
+)}
+
+<style is:global>
+  .visual { margin: 0 0 1.2rem; padding: 0.9rem 1rem 1rem; background: var(--paper-alt); border-radius: 12px; }
+  .visual figcaption { font-weight: 700; margin-bottom: 0.6rem; }
+  .visual ol, .visual ul { list-style: none; margin: 0; padding: 0; }
+  .visual li { overflow-wrap: anywhere; line-height: 1.55; }
+  .visual strong { display: block; }
+  .visual li > span:not(.bar) { display: block; color: var(--ink-soft); font-size: 0.93rem; }
+
+  .visual.flow ol { counter-reset: step; }
+  .visual.flow li { counter-increment: step; position: relative; background: var(--paper); border: 1px solid var(--border); border-radius: 10px; padding: 0.55rem 0.8rem 0.55rem 3.1rem; }
+  .visual.flow li + li { margin-top: 1.5rem; }
+  .visual.flow li::before { content: counter(step); position: absolute; left: 0.75rem; top: 0.6rem; width: 1.7rem; height: 1.7rem; line-height: 1.7rem; text-align: center; border-radius: 50%; background: var(--brand); color: var(--on-brand); font-weight: 700; font-size: 0.9rem; }
+  .visual.flow li + li::after { content: '↓'; position: absolute; top: -1.55rem; left: 1.2rem; color: var(--brand); font-weight: 700; }
+
+  .visual.timeline li { position: relative; padding: 0 0 0.9rem 1.6rem; }
+  .visual.timeline li::before { content: ''; position: absolute; left: 0; top: 0.35rem; width: 0.75rem; height: 0.75rem; border-radius: 50%; background: var(--accent); border: 2px solid var(--brand); box-sizing: border-box; }
+  .visual.timeline li:not(:last-child)::after { content: ''; position: absolute; left: 0.32rem; top: 1.15rem; bottom: -0.3rem; width: 2px; background: var(--brand); }
+  .visual.timeline li:last-child { padding-bottom: 0; }
+
+  .visual.compare ul { display: grid; gap: 0.6rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr)); }
+  .visual.compare li { background: var(--paper); border: 1px solid var(--border); border-radius: 10px; padding: 0.55rem 0.8rem; }
+  .visual.compare:has(.bar) ul { grid-template-columns: 1fr; }
+  .visual .bar { display: block; height: 0.7rem; margin-top: 0.4rem; background: var(--paper-alt); border-radius: 99px; overflow: hidden; }
+  .visual .bar > span { display: block; height: 100%; background: var(--brand); border-radius: inherit; }
+  @media (prefers-reduced-motion: no-preference) {
+    .visual .bar > span { animation: grow 0.9s ease-out; }
+  }
+  @keyframes grow { from { width: 0; } }
+</style>

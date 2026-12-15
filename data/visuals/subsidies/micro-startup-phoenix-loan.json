@@ -1,0 +1,128 @@
+{
+ "source": "67241c81ec6d1cfc",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "申貸步驟",
+    "items": [
+     [
+      "研習與輔導",
+      "三年內研習課程至少 18 小時並經創業諮詢輔導"
+     ],
+     [
+      "向分署提出申請",
+      "備計畫書、登記及稅籍證明、聯徵報告等"
+     ],
+     [
+      "審查會審查",
+      "通過後進入貸款辦理"
+     ],
+     [
+      "金融機構撥貸",
+      "由承貸金融機構辦理貸款"
+     ]
+    ]
+   },
+   "en": {
+    "title": "How to get the loan",
+    "items": [
+     [
+      "Course and counselling",
+      "At least 18 hours of government start-up courses within 3 years, plus business counselling"
+     ],
+     [
+      "Apply to a regional branch",
+      "Submit to a Workforce Development Agency branch with a business plan, registration and tax proof, credit report and more"
+     ],
+     [
+      "Review panel",
+      "The application is reviewed by a panel"
+     ],
+     [
+      "Lender handles the loan",
+      "The lending financial institution processes the loan"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "compare",
+   "zh": {
+    "title": "貸款額度上限",
+    "items": [
+     [
+      "免辦登記小規模商業",
+      "最高 50 萬元"
+     ],
+     [
+      "公司、行號、有限合夥等",
+      "含托嬰中心、幼兒園、補習班等，最高 200 萬元"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Loan ceilings",
+    "items": [
+     [
+      "Small business exempt from registration",
+      "Up to NT$500,000"
+     ],
+     [
+      "Companies, firms, partnerships etc.",
+      "Also infant care centres, preschools, cram schools and the like: up to NT$2,000,000"
+     ]
+    ]
+   },
+   "values": [
+    500000,
+    2000000
+   ]
+  },
+  {
+   "type": "timeline",
+   "zh": {
+    "title": "利息補貼期間",
+    "items": [
+     [
+      "前二年",
+      "每次貸款利息全額補貼"
+     ],
+     [
+      "前三年（特定身分者）",
+      "全額補貼"
+     ],
+     [
+      "第四年起（特定身分者）",
+      "年息超過 1.5% 的差額由署補貼"
+     ],
+     [
+      "最長 7 年",
+      "貸款期間，按月平均攤還本息"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Interest subsidy over time",
+    "items": [
+     [
+      "First 2 years",
+      "Interest on each loan is fully subsidised"
+     ],
+     [
+      "First 3 years (specific groups)",
+      "Fully subsidised"
+     ],
+     [
+      "From year 4 (specific groups)",
+      "The Agency pays the interest above 1.5% a year"
+     ],
+     [
+      "Up to 7 years",
+      "Loan term, repaid in equal monthly instalments"
+     ]
+    ]
+   }
+  }
+ ]
+}

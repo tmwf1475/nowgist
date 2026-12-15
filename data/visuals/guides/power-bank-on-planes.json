@@ -1,0 +1,95 @@
+{
+ "source": "f6939fc5a32cad4b",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "行動電源可以與不可以",
+    "items": [
+     [
+      "可以：手提，限 2 個",
+      "每位旅客；容量在規定內的也算"
+     ],
+     [
+      "不可以：託運",
+      "一律放手提行李"
+     ],
+     [
+      "不可以：機上使用或充電",
+      "不能用它供電，也不能幫它充電"
+     ],
+     [
+      "不要帶：有問題的產品",
+      "標示不清、損壞或膨脹"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Power banks: allowed and not allowed",
+    "items": [
+     [
+      "Allowed: up to 2 in carry-on",
+      "Per passenger; ones within the capacity rules count too"
+     ],
+     [
+      "Not allowed: checked baggage",
+      "They must go in carry-on"
+     ],
+     [
+      "Not allowed: using or charging on board",
+      "Do not power devices from it or charge it"
+     ],
+     [
+      "Do not bring: faulty units",
+      "Unclear labels, damage or swelling"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "flow",
+   "zh": {
+    "title": "打包步驟",
+    "items": [
+     [
+      "檢查產品",
+      "帶標示清楚、有合格認證的產品"
+     ],
+     [
+      "保護電極",
+      "原廠包裝、膠帶貼住端子，或個別裝塑膠袋"
+     ],
+     [
+      "放進手提行李",
+      "不要和硬幣、鑰匙等金屬混放"
+     ],
+     [
+      "確認航空公司規定",
+      "可能另有容量或擺放規定"
+     ]
+    ]
+   },
+   "en": {
+    "title": "How to pack",
+    "items": [
+     [
+      "Check the product",
+      "Bring clearly labeled, certified units"
+     ],
+     [
+      "Protect the terminals",
+      "Use the original box, tape over terminals, or bag each one"
+     ],
+     [
+      "Put it in your carry-on",
+      "Keep away from coins, keys and other metal"
+     ],
+     [
+      "Check your airline's rules",
+      "It may have extra capacity or stowage rules"
+     ]
+    ]
+   }
+  }
+ ]
+}

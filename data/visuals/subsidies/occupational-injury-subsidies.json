@@ -1,0 +1,87 @@
+{
+ "source": "1c1c8c87ff383c03",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "補助項目與金額",
+    "items": [
+     [
+      "器具補助",
+      "每人每年最多四項（人工電子耳除外），總額最高 10 萬元"
+     ],
+     [
+      "住院照護補助",
+      "每日 1,200 元"
+     ],
+     [
+      "失能照護補助",
+      "每月 12,400 元；被保險人最長 5 年，未加保者最長 3 年"
+     ],
+     [
+      "失能、死亡補助（未加保者）",
+      "按法定日數、月數計算"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Subsidy types and amounts",
+    "items": [
+     [
+      "Assistive devices",
+      "Up to 4 items a year per person (cochlear implants excepted), total up to NT$100,000"
+     ],
+     [
+      "Inpatient care",
+      "NT$1,200 a day"
+     ],
+     [
+      "Disability care",
+      "NT$12,400 a month; up to 5 years if insured, 3 years if not"
+     ],
+     [
+      "Disability or death (uninsured)",
+      "Calculated by statutory days and months"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "flow",
+   "zh": {
+    "title": "申請步驟",
+    "items": [
+     [
+      "分清受理機關",
+      "器具向職安署；照護、失能、死亡向勞保局"
+     ],
+     [
+      "備件申請",
+      "申請書、診斷證明與相關單據"
+     ],
+     [
+      "30 日內補正",
+      "書件未備齊者，接獲通知起算"
+     ]
+    ]
+   },
+   "en": {
+    "title": "How to apply",
+    "items": [
+     [
+      "Pick the office",
+      "Devices: Occupational Safety and Health Administration. Care, disability, death: Bureau of Labor Insurance"
+     ],
+     [
+      "Apply",
+      "Application form, diagnosis certificate and receipts"
+     ],
+     [
+      "Fix within 30 days",
+      "If documents are incomplete, supply them within 30 days of the notice"
+     ]
+    ]
+   }
+  }
+ ]
+}

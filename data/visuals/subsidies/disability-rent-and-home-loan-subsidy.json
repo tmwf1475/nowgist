@@ -1,0 +1,71 @@
+{
+ "source": "6683532eb5dced7e",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "租金補貼或購屋利息補貼（擇一）",
+    "items": [
+     [
+      "房屋租金補貼",
+      "每月每坪最高 330 元，且以租金總額 50% 為上限；不含保證金、管理費"
+     ],
+     [
+      "購屋貸款利息補貼",
+      "貸款最高 220 萬元，寬限期最長 5 年"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Rent subsidy or home loan subsidy (pick one)",
+    "items": [
+     [
+      "Rent subsidy",
+      "Up to NT$330 per ping a month, capped at 50% of total rent; deposits and management fees excluded"
+     ],
+     [
+      "Home loan interest subsidy",
+      "Loan of up to NT$2,200,000, with a grace period of up to 5 years"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "flow",
+   "zh": {
+    "title": "申請到撥款",
+    "items": [
+     [
+      "填申請書備齊文件",
+      "向戶籍所在地縣市政府申請"
+     ],
+     [
+      "縣市政府審查",
+      "應於 60 日內完成審查核定"
+     ],
+     [
+      "撥款",
+      "核定次月 10 日前匯入申請人帳戶"
+     ]
+    ]
+   },
+   "en": {
+    "title": "From application to payment",
+    "items": [
+     [
+      "File the form and documents",
+      "With the city or county where you are registered"
+     ],
+     [
+      "Local government review",
+      "Review and decision due within 60 days"
+     ],
+     [
+      "Payment",
+      "Paid to your account by day 10 of the month after approval"
+     ]
+    ]
+   }
+  }
+ ]
+}

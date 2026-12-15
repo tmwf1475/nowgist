@@ -1,0 +1,165 @@
+{
+ "source": "36262e38b2ffc2a0",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "申請長照服務",
+    "items": [
+     [
+      "聯絡照管中心",
+      "撥打 1966、聯絡照管中心或線上申請"
+     ],
+     [
+      "到府評估",
+      "照管專員確認等級與給付額度，須達 2 級以上"
+     ],
+     [
+      "擬定照顧計畫",
+      "與個案管理員擬定"
+     ],
+     [
+      "接受服務",
+      "由特約單位提供"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Getting long-term care",
+    "items": [
+     [
+      "Contact the care center",
+      "Call 1966, contact the local long-term care management center, or apply online"
+     ],
+     [
+      "Home assessment",
+      "A care specialist confirms your level and allowance; level 2 or higher is required"
+     ],
+     [
+      "Make a care plan",
+      "Draw up the plan with a case manager"
+     ],
+     [
+      "Receive services",
+      "Delivered by contracted providers"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "compare",
+   "zh": {
+    "title": "每月照顧及專業服務額度",
+    "items": [
+     [
+      "第 2 級",
+      "10,020 元"
+     ],
+     [
+      "第 3 級",
+      "15,460 元"
+     ],
+     [
+      "第 4 級",
+      "18,580 元"
+     ],
+     [
+      "第 5 級",
+      "24,100 元"
+     ],
+     [
+      "第 6 級",
+      "28,070 元"
+     ],
+     [
+      "第 7 級",
+      "32,090 元"
+     ],
+     [
+      "第 8 級",
+      "36,180 元"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Monthly care and professional service allowance",
+    "items": [
+     [
+      "Level 2",
+      "NT$10,020"
+     ],
+     [
+      "Level 3",
+      "NT$15,460"
+     ],
+     [
+      "Level 4",
+      "NT$18,580"
+     ],
+     [
+      "Level 5",
+      "NT$24,100"
+     ],
+     [
+      "Level 6",
+      "NT$28,070"
+     ],
+     [
+      "Level 7",
+      "NT$32,090"
+     ],
+     [
+      "Level 8",
+      "NT$36,180"
+     ]
+    ]
+   },
+   "values": [
+    10020,
+    15460,
+    18580,
+    24100,
+    28070,
+    32090,
+    36180
+   ]
+  },
+  {
+   "type": "compare",
+   "zh": {
+    "title": "依經濟狀況的自付比例",
+    "items": [
+     [
+      "第一類（低收入戶等）",
+      "政府全額補助"
+     ],
+     [
+      "第二類",
+      "自付 5% 至 10%"
+     ],
+     [
+      "第三類",
+      "自付 16% 至 30%"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Co-payment by financial category",
+    "items": [
+     [
+      "Category 1 (low-income etc.)",
+      "Fully paid by the government"
+     ],
+     [
+      "Category 2",
+      "You pay 5% to 10%"
+     ],
+     [
+      "Category 3",
+      "You pay 16% to 30%"
+     ]
+    ]
+   }
+  }
+ ]
+}

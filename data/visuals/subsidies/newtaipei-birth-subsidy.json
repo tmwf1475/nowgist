@@ -1,0 +1,76 @@
+{
+ "source": "9362e8aae6452609",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "各胎次獎勵金（114 年以前出生依舊規定）",
+    "items": [
+     [
+      "第一名新生兒",
+      "4 萬元"
+     ],
+     [
+      "第二名",
+      "4.5 萬元"
+     ],
+     [
+      "第三名以後",
+      "每名 5 萬元"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Grant by birth order (born in ROC year 114 or earlier: old rules)",
+    "items": [
+     [
+      "First newborn",
+      "NT$40,000"
+     ],
+     [
+      "Second",
+      "NT$45,000"
+     ],
+     [
+      "Third and later",
+      "NT$50,000 each"
+     ]
+    ]
+   },
+   "values": [
+    40000,
+    45000,
+    50000
+   ]
+  },
+  {
+   "type": "timeline",
+   "zh": {
+    "title": "兩個期限",
+    "items": [
+     [
+      "出生次日起六十日內",
+      "辦妥出生登記"
+     ],
+     [
+      "出生次日起一年內",
+      "到戶政事務所申辦，逾期不受理"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Two deadlines",
+    "items": [
+     [
+      "Within 60 days",
+      "Complete birth registration, counted from the day after birth"
+     ],
+     [
+      "Within 1 year",
+      "Apply at a household registration office, counted from the day after birth; late ones are refused"
+     ]
+    ]
+   }
+  }
+ ]
+}

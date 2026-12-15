@@ -1,0 +1,58 @@
+{
+ "source": "27d1cf20e6beb2ca",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "各項免費篩檢對象與頻率",
+    "items": [
+     [
+      "乳房 X 光攝影",
+      "40 至 74 歲婦女，每 2 年 1 次"
+     ],
+     [
+      "子宮頸抹片",
+      "25 至 29 歲每 3 年 1 次，30 歲以上每年 1 次"
+     ],
+     [
+      "糞便潛血",
+      "45 至未滿 75 歲每 2 年 1 次；40 至 44 歲有家族史者亦適用"
+     ],
+     [
+      "口腔黏膜檢查",
+      "30 歲以上嚼檳榔或吸菸者，每 2 年 1 次"
+     ],
+     [
+      "肺癌低劑量電腦斷層",
+      "符合家族史或重度吸菸條件者，每 2 年 1 次"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Who gets each free screening, how often",
+    "items": [
+     [
+      "Mammogram",
+      "Women aged 40 to 74, once every 2 years"
+     ],
+     [
+      "Pap smear",
+      "Ages 25 to 29: once every 3 years; 30 and over: once a year"
+     ],
+     [
+      "Fecal occult blood test",
+      "Ages 45 to under 75, every 2 years; also ages 40 to 44 with a family history"
+     ],
+     [
+      "Oral mucosa exam",
+      "Ages 30 and over who chew betel nut or smoke, every 2 years"
+     ],
+     [
+      "Low-dose CT for lung cancer",
+      "Those meeting family history or heavy smoking conditions, every 2 years"
+     ]
+    ]
+   }
+  }
+ ]
+}

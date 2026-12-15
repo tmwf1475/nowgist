@@ -1,0 +1,63 @@
+{
+ "source": "48f09c62ea850d7f",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "用 Visit Japan Web 通關",
+    "items": [
+     [
+      "事先登錄資料",
+      "登錄入境審查與海關申報資料；電腦也能登錄"
+     ],
+     [
+      "辦手續時出示二維碼",
+      "需要自己的智慧型手機或平板"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Clearing entry with Visit Japan Web",
+    "items": [
+     [
+      "Register your details in advance",
+      "Enter immigration and customs declaration data; a computer works for this"
+     ],
+     [
+      "Show the QR code at the checkpoint",
+      "You need your own smartphone or tablet"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "compare",
+   "zh": {
+    "title": "出境退稅確認的兩種方式",
+    "items": [
+     [
+      "Visit Japan Web 線上確認",
+      "限成田、羽田、關西、中部、福岡、新千歲、那霸機場，在安檢前區域連手續專用 Wi-Fi"
+     ],
+     [
+      "免稅手續機",
+      "在機場刷護照辦理"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Two ways to confirm tax-free purchases on departure",
+    "items": [
+     [
+      "Visit Japan Web online",
+      "Narita, Haneda, Kansai, Chubu, Fukuoka, New Chitose and Naha airports only; connect to the dedicated Wi-Fi before security"
+     ],
+     [
+      "Tax-free kiosk",
+      "Scan your passport at the airport machine"
+     ]
+    ]
+   }
+  }
+ ]
+}

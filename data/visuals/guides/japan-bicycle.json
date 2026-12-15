@@ -1,0 +1,101 @@
+{
+ "source": "8b0747b5030beb06",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "自行車反則金舉例",
+    "items": [
+     [
+      "拿著手機使用：12,000 日圓",
+      ""
+     ],
+     [
+      "闖越放下的平交道：7,000 日圓",
+      ""
+     ],
+     [
+      "無視號誌：6,000 日圓",
+      ""
+     ],
+     [
+      "逆向等通行區分違反：6,000 日圓",
+      ""
+     ]
+    ]
+   },
+   "en": {
+    "title": "Sample bicycle violation fines",
+    "items": [
+     [
+      "Using a handheld phone: ¥12,000",
+      ""
+     ],
+     [
+      "Entering a closed rail crossing: ¥7,000",
+      ""
+     ],
+     [
+      "Ignoring a traffic signal: ¥6,000",
+      ""
+     ],
+     [
+      "Wrong-way or wrong-lane riding: ¥6,000",
+      ""
+     ]
+    ]
+   },
+   "values": [
+    12000,
+    7000,
+    6000,
+    6000
+   ]
+  },
+  {
+   "type": "compare",
+   "zh": {
+    "title": "違規後怎麼處理",
+    "items": [
+     [
+      "輕微違規",
+      "原則上給指導警告"
+     ],
+     [
+      "惡質危險行為",
+      "舉發；反則金持繳納單到銀行或郵局繳"
+     ],
+     [
+      "酒駕、危險逼車等重大違規",
+      "不是繳反則金了事，走刑事程序"
+     ],
+     [
+      "有人當場要你交錢",
+      "警察不會當場收款，請打 110"
+     ]
+    ]
+   },
+   "en": {
+    "title": "How enforcement works",
+    "items": [
+     [
+      "Minor violations",
+      "A warning, as a rule"
+     ],
+     [
+      "Dangerous conduct",
+      "A ticket; pay the fine with the slip at a bank or post office"
+     ],
+     [
+      "Serious offences such as drunk riding or tailgating",
+      "Not settled by a fine: they go to criminal procedure"
+     ],
+     [
+      "If someone asks for cash on the spot",
+      "Police never collect on the spot; call 110"
+     ]
+    ]
+   }
+  }
+ ]
+}

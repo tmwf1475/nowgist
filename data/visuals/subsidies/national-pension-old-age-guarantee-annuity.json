@@ -1,0 +1,79 @@
+{
+ "source": "3c9f428f850d256a",
+ "visuals": [
+  {
+   "type": "timeline",
+   "zh": {
+    "title": "出生與領取時間（另有所得、財產等條件）",
+    "items": [
+     [
+      "民國 32 年 10 月 1 日以前出生",
+      "含當日"
+     ],
+     [
+      "97 年 10 月 1 日",
+      "國民年金施行時已年滿 65 歲"
+     ],
+     [
+      "每月 4,049 元",
+      "領至死亡當月為止"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Birth date and payment (income, property and other tests apply)",
+    "items": [
+     [
+      "Born by October 1, 1943",
+      "On or before October 1 of ROC year 32"
+     ],
+     [
+      "October 1, 2008",
+      "Already 65 when the National Pension began (ROC year 97)"
+     ],
+     [
+      "NT$4,049 a month",
+      "Paid until the month of death"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "flow",
+   "zh": {
+    "title": "申請步驟",
+    "items": [
+     [
+      "填申請書",
+      "國民年金老年基本保證年金申請書及給付收據"
+     ],
+     [
+      "附存簿影本",
+      "有土地或房屋扣除情形者另附證明"
+     ],
+     [
+      "送件",
+      "寄勞保局國民年金組或送各地辦事處"
+     ]
+    ]
+   },
+   "en": {
+    "title": "How to apply",
+    "items": [
+     [
+      "Fill in the form",
+      "The guarantee annuity application and benefit receipt"
+     ],
+     [
+      "Attach documents",
+      "Bankbook cover copy; extra proof if land or house deductions apply"
+     ],
+     [
+      "Submit",
+      "Mail to the Bureau National Pension division or take it to a local office"
+     ]
+    ]
+   }
+  }
+ ]
+}

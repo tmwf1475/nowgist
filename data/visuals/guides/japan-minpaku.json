@@ -1,0 +1,50 @@
+{
+ "source": "2f84182993e9a6ab",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "訂房到入住",
+    "items": [
+     [
+      "看有沒有申報或許可編號",
+      "沒寫的，問清楚再訂"
+     ],
+     [
+      "帶護照登記",
+      "沒有日本住址的房客，業者要登記國籍與護照號碼"
+     ],
+     [
+      "看清楚住宿規定",
+      "垃圾分類、噪音與退房"
+     ],
+     [
+      "同住人數照訂單",
+      "不要私自增加"
+     ]
+    ]
+   },
+   "en": {
+    "title": "From booking to stay",
+    "items": [
+     [
+      "Look for a notification or permit number",
+      "If none is shown, ask before booking"
+     ],
+     [
+      "Bring your passport",
+      "Hosts must record nationality and passport number of guests with no Japan address"
+     ],
+     [
+      "Read the house rules",
+      "Garbage sorting, noise and check-out"
+     ],
+     [
+      "Keep to the booked guest count",
+      "Do not add people on your own"
+     ]
+    ]
+   }
+  }
+ ]
+}

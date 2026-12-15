@@ -1,0 +1,34 @@
+{
+ "source": "36d7a93e8beb8645",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "EES 與 ETIAS 的現況",
+    "items": [
+     [
+      "EES：已上路",
+      "2026 年 4 月 10 日起全面運作；免簽旅客入境登錄臉部影像和 4 枚指紋（兒童指紋另有例外）"
+     ],
+     [
+      "ETIAS：尚未啟用",
+      "現在不收申請；啟用後費用 20 歐元、停留最多 90 天，日期會提前幾個月公告"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Where EES and ETIAS stand",
+    "items": [
+     [
+      "EES: in operation",
+      "Fully running since April 10, 2026; visa-free travellers have a face image and 4 fingerprints recorded (fingerprint exception for children)"
+     ],
+     [
+      "ETIAS: not yet in force",
+      "No applications now; once live it costs EUR 20, stays of up to 90 days; the start date will be announced months ahead"
+     ]
+    ]
+   }
+  }
+ ]
+}

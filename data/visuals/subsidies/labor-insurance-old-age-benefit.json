@@ -1,0 +1,100 @@
+{
+ "source": "b019b1d48a30276b",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "年金與一次金（須辦理離職退保）",
+    "items": [
+     [
+      "老年年金",
+      "年資合計滿 15 年且達請領年齡；兩式擇優按月發給"
+     ],
+     [
+      "老年一次金",
+      "年資合計未滿 15 年且已達請領年齡；每滿 1 年發 1 個月"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Pension vs. lump sum (after leaving work and ending coverage)",
+    "items": [
+     [
+      "Old-age pension",
+      "At least 15 years of coverage and at the claiming age; paid monthly under the better of two formulas"
+     ],
+     [
+      "Old-age lump sum",
+      "Under 15 years of coverage and at the claiming age; 1 month of average salary per full 1 year"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "compare",
+   "zh": {
+    "title": "老年年金兩種算法（擇優）",
+    "items": [
+     [
+      "第一式",
+      "平均月投保薪資 × 年資 × 0.775% + 3,000 元"
+     ],
+     [
+      "第二式",
+      "平均月投保薪資 × 年資 × 1.55%"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Two pension formulas (the higher applies)",
+    "items": [
+     [
+      "Formula 1",
+      "Average monthly insured salary × years × 0.775% + NT$3,000"
+     ],
+     [
+      "Formula 2",
+      "Average monthly insured salary × years × 1.55%"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "timeline",
+   "zh": {
+    "title": "提前或延後請領",
+    "items": [
+     [
+      "提前請領（最多 5 年）",
+      "每提前 1 年減給 4%，最多 20%"
+     ],
+     [
+      "法定請領年齡",
+      "出生年次 52 年（含）以後為 65 歲"
+     ],
+     [
+      "延後請領",
+      "每延後 1 年增給 4%，最多 20%"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Claiming early or late",
+    "items": [
+     [
+      "Early, at most 5 years",
+      "4% less for each 1 year early, up to 20%"
+     ],
+     [
+      "Statutory claiming age",
+      "65 for those born in ROC year 52 (1963) or later"
+     ],
+     [
+      "Delayed",
+      "4% more for each 1 year of delay, up to 20%"
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,84 @@
+{
+ "source": "6529c38c97cdb7c5",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "航空票價各航線補貼比率",
+    "items": [
+     [
+      "馬公、金門尚義航線 20%",
+      "按全額票價計"
+     ],
+     [
+      "南竿、北竿航線 30%",
+      "連江航線"
+     ],
+     [
+      "七美、望安、蘭嶼、綠島航線 40%",
+      "澎湖七美與望安、臺東蘭嶼與綠島"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Air fare subsidy rate by route",
+    "items": [
+     [
+      "Magong and Kinmen Shangyi routes: 20%",
+      "Share of the full fare"
+     ],
+     [
+      "Nangan and Beigan routes: 30%",
+      "Lienchiang routes"
+     ],
+     [
+      "Qimei, Wangan, Lanyu and Green Island routes: 40%",
+      "Qimei and Wangan in Penghu; Lanyu and Green Island in Taitung"
+     ]
+    ]
+   },
+   "values": [
+    20,
+    30,
+    40
+   ]
+  },
+  {
+   "type": "compare",
+   "zh": {
+    "title": "海運與航空怎麼申請",
+    "items": [
+     [
+      "海運",
+      "全額票價 30%（原額度較高航線維持原額度）；向戶籍地縣市主管機關申請"
+     ],
+     [
+      "航空",
+      "購票時出示身分證或戶口名簿正本，航空公司確認後先行墊付補貼"
+     ],
+     [
+      "澎湖、金門籍往返本島",
+      "另可申請 10%"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Sea and air: how to claim",
+    "items": [
+     [
+      "Sea travel",
+      "30% of the full fare (routes with a higher existing rate keep it); apply to the county or city authority where registered"
+     ],
+     [
+      "Air travel",
+      "Show the original ID card or household register when buying; the airline verifies and advances the subsidy"
+     ],
+     [
+      "Penghu and Kinmen residents flying to Taiwan proper",
+      "May apply for an extra 10%"
+     ]
+    ]
+   }
+  }
+ ]
+}

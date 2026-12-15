@@ -1,0 +1,79 @@
+{
+ "source": "6671936f054bc700",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "養老年金的年資與年齡條件",
+    "items": [
+     [
+      "繳費滿 15 年",
+      "且年滿 65 歲"
+     ],
+     [
+      "繳費滿 20 年",
+      "且年滿 60 歲"
+     ],
+     [
+      "繳費滿 30 年",
+      "且年滿 55 歲"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Service and age conditions for the pension",
+    "items": [
+     [
+      "15 years of premiums",
+      "And aged 65"
+     ],
+     [
+      "20 years of premiums",
+      "And aged 60"
+     ],
+     [
+      "30 years of premiums",
+      "And aged 55"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "flow",
+   "zh": {
+    "title": "請領步驟",
+    "items": [
+     [
+      "符合請領事由",
+      "依法退休（職）、資遣，或繳費滿 15 年且年滿 55 歲以上離職退保"
+     ],
+     [
+      "向原服務機關洽辦",
+      "原服務機關（構）學校"
+     ],
+     [
+      "由機關向承保機關請領",
+      "請求權 10 年內不行使即消滅"
+     ]
+    ]
+   },
+   "en": {
+    "title": "How to claim",
+    "items": [
+     [
+      "Meet a qualifying event",
+      "Lawful retirement or layoff, or leaving and ending coverage with 15 years of premiums at age 55 or older"
+     ],
+     [
+      "Contact your former employer",
+      "Your former agency or school"
+     ],
+     [
+      "It files with the insurer",
+      "The right lapses if not used within 10 years"
+     ]
+    ]
+   }
+  }
+ ]
+}

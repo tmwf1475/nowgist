@@ -1,0 +1,42 @@
+{
+ "source": "6d0bb5b46de158ef",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "公費產檢內容",
+    "items": [
+     [
+      "產前檢查 14 次",
+      "免費"
+     ],
+     [
+      "超音波 3 次",
+      "孕期前、中、後各 1 次，含在產檢中"
+     ],
+     [
+      "篩檢項目",
+      "貧血檢驗、妊娠糖尿病篩檢、產前乙型鏈球菌篩檢等"
+     ]
+    ]
+   },
+   "en": {
+    "title": "What the free prenatal care includes",
+    "items": [
+     [
+      "14 prenatal checkups",
+      "Free of charge"
+     ],
+     [
+      "3 ultrasound scans",
+      "1 each in early, middle and late pregnancy, within the checkups"
+     ],
+     [
+      "Screening tests",
+      "Anaemia test, gestational diabetes screening, prenatal group B streptococcus screening and more"
+     ]
+    ]
+   }
+  }
+ ]
+}

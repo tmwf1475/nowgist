@@ -1,0 +1,58 @@
+{
+ "source": "8c54784e27f363f6",
+ "visuals": [
+  {
+   "type": "timeline",
+   "zh": {
+    "title": "出國前到返國後的健康時程",
+    "items": [
+     [
+      "出發前",
+      "到疾管署網站查目的地疫情，準備口罩、防蚊液、乾洗手"
+     ],
+     [
+      "出發前 4 至 6 週",
+      "前往特定地區，到旅遊醫學門診評估"
+     ],
+     [
+      "旅途中",
+      "勤洗手、吃熟食、喝瓶裝水，噴防蚊液，不接觸禽鳥、犬貓和野生動物"
+     ],
+     [
+      "返國入境時",
+      "有症狀主動告知檢疫人員"
+     ],
+     [
+      "返國後 21 天內",
+      "身體不適就醫時告知旅遊史"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Health timeline from before the trip to after return",
+    "items": [
+     [
+      "Before departure",
+      "Check the CDC website for outbreaks at your destination; pack masks, insect repellent and hand sanitizer"
+     ],
+     [
+      "4 to 6 weeks before departure",
+      "For certain destinations, get assessed at a travel medicine clinic"
+     ],
+     [
+      "During the trip",
+      "Wash hands often, eat cooked food, drink bottled water, use repellent, avoid birds, dogs, cats and wildlife"
+     ],
+     [
+      "On arrival home",
+      "Tell quarantine officers if you have symptoms"
+     ],
+     [
+      "Within 21 days after return",
+      "If you feel unwell, tell the doctor your travel history"
+     ]
+    ]
+   }
+  }
+ ]
+}

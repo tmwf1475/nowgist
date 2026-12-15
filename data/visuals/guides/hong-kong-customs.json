@@ -1,0 +1,87 @@
+{
+ "source": "735001fee178fdc4",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "香港菸酒免稅額（18 歲以上）",
+    "items": [
+     [
+      "香菸 19 支",
+      "菸類三項擇一"
+     ],
+     [
+      "或雪茄 1 支／25 公克",
+      "菸類三項擇一"
+     ],
+     [
+      "或其他煙草 25 公克",
+      "菸類三項擇一"
+     ],
+     [
+      "30 度以上酒類 1 公升",
+      "香港身分證持有人另有停留時間條件"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Hong Kong duty-free tobacco and liquor (age 18 and over)",
+    "items": [
+     [
+      "19 cigarettes",
+      "Choose one of the three tobacco options"
+     ],
+     [
+      "Or 1 cigar / 25 g of cigars",
+      "Choose one of the three tobacco options"
+     ],
+     [
+      "Or 25 g of other tobacco",
+      "Choose one of the three tobacco options"
+     ],
+     [
+      "1 litre of liquor of 30% or more",
+      "Hong Kong ID card holders also face a length-of-absence condition"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "compare",
+   "zh": {
+    "title": "電子煙、加熱煙等另類吸煙產品",
+    "items": [
+     [
+      "進口",
+      "禁止進口"
+     ],
+     [
+      "公眾地方管有指定產品、使用啟動中產品",
+      "2026 年 4 月 30 日起違法"
+     ],
+     [
+      "少量非商業用途",
+      "可罰定額 3,000 港元；超量改以檢控處理"
+     ]
+    ]
+   },
+   "en": {
+    "title": "E-cigarettes, heated tobacco and other alternative products",
+    "items": [
+     [
+      "Import",
+      "Banned"
+     ],
+     [
+      "Public possession of specified items, or use of active ones",
+      "Illegal from April 30, 2026"
+     ],
+     [
+      "Small non-commercial amount",
+      "Fixed penalty of HK$3,000; larger amounts are prosecuted instead"
+     ]
+    ]
+   }
+  }
+ ]
+}

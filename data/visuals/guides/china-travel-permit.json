@@ -1,0 +1,38 @@
+{
+ "source": "0898c6be8d379e58",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "兩種台胞證（大陸官方收費，台灣旅行社代辦另計）",
+    "items": [
+     [
+      "五年期台胞證",
+      "多次出入境，200 元人民幣"
+     ],
+     [
+      "一次證",
+      "三個月、一次往返，40 元人民幣"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Two travel permits (mainland official fees; agency fees are extra)",
+    "items": [
+     [
+      "5-year permit",
+      "Multiple entries, RMB 200"
+     ],
+     [
+      "Single-trip permit",
+      "Valid three months for one round trip, RMB 40"
+     ]
+    ]
+   },
+   "values": [
+    200,
+    40
+   ]
+  }
+ ]
+}

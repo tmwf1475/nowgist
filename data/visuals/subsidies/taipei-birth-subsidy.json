@@ -1,0 +1,93 @@
+{
+ "source": "f97d950e6d8fce03",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "各胎次補助金額",
+    "items": [
+     [
+      "第 1 名 4 萬元",
+      ""
+     ],
+     [
+      "第二名 4.5 萬元",
+      ""
+     ],
+     [
+      "第三名以後每名 5 萬元",
+      ""
+     ],
+     [
+      "死產 4 萬元",
+      "懷孕滿 20 週以上，不分胎次"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Amount by birth order",
+    "items": [
+     [
+      "1st child: NT$40,000",
+      ""
+     ],
+     [
+      "Second child: NT$45,000",
+      ""
+     ],
+     [
+      "Third child onward: NT$50,000 each",
+      ""
+     ],
+     [
+      "Stillbirth: NT$40,000",
+      "Pregnancy of 20 weeks or more, any birth order"
+     ]
+    ]
+   },
+   "values": [
+    4,
+    4.5,
+    5,
+    4
+   ]
+  },
+  {
+   "type": "timeline",
+   "zh": {
+    "title": "設籍與申請期限",
+    "items": [
+     [
+      "出生日或預產日起 10 個月前",
+      "父或母開始連續設籍臺北市（申請前連續設籍新北、基隆或臺北可視為連續）"
+     ],
+     [
+      "出生日次日起 60 日內",
+      "完成出生登記者；有正當理由經核准可延長為 1 年"
+     ],
+     [
+      "1 年內",
+      "初設戶籍登記者"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Residency and deadlines",
+    "items": [
+     [
+      "10 months before the birth or due date",
+      "A parent's continuous Taipei registration begins (prior continuous New Taipei, Keelung or Taipei registration counts)"
+     ],
+     [
+      "Within 60 days from the day after birth",
+      "If the birth is registered; extendable to 1 year with approved reason"
+     ],
+     [
+      "Within 1 year",
+      "For first-time household registration"
+     ]
+    ]
+   }
+  }
+ ]
+}

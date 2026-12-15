@@ -1,0 +1,87 @@
+{
+ "source": "f3eb3f07c6842d8c",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "失能年金與失能一次金",
+    "items": [
+     [
+      "失能年金",
+      "每滿 1 年年資發平均月投保薪資 1.55%，不足 4,000 元按 4,000 元"
+     ],
+     [
+      "年金眷屬補助",
+      "每人 25%，最多 50%"
+     ],
+     [
+      "一次金（第 1 等級）",
+      "最高等級，給付 1,200 日"
+     ],
+     [
+      "一次金（第 15 等級）",
+      "最低等級，給付 30 日"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Disability pension vs. lump sum",
+    "items": [
+     [
+      "Disability pension",
+      "1.55% of average monthly insured salary per full 1 year of coverage; raised to NT$4,000 if lower"
+     ],
+     [
+      "Dependant supplement",
+      "25% per dependant, up to 50%"
+     ],
+     [
+      "Lump sum, grade 1",
+      "Highest grade: 1,200 days of benefit"
+     ],
+     [
+      "Lump sum, grade 15",
+      "Lowest grade: 30 days of benefit"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "flow",
+   "zh": {
+    "title": "請領步驟",
+    "items": [
+     [
+      "治療後症狀固定",
+      "普通傷病經治療"
+     ],
+     [
+      "特約醫院診斷",
+      "經健保特約醫院診斷為永久失能並符合給付標準"
+     ],
+     [
+      "向勞保局申請",
+      "檢附診斷書等文件"
+     ]
+    ]
+   },
+   "en": {
+    "title": "How to claim",
+    "items": [
+     [
+      "Condition stabilises",
+      "Symptoms are fixed after treatment of an ordinary injury or illness"
+     ],
+     [
+      "Diagnosis",
+      "A National Health Insurance contracted hospital diagnoses permanent disability that meets the standards"
+     ],
+     [
+      "Apply to the Bureau",
+      "File with the Bureau of Labor Insurance with the diagnosis certificate and other documents"
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,84 @@
+{
+ "source": "1bcf0ad20c2db49d",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "三種門票怎麼選",
+    "items": [
+     [
+      "1 日票 37 美元",
+      "當天使用"
+     ],
+     [
+      "3 日票 62 美元",
+      "7 天內可用"
+     ],
+     [
+      "7 日票 72 美元",
+      "30 天內可用"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Which of the three passes",
+    "items": [
+     [
+      "1-day pass: US$37",
+      "Used the same day"
+     ],
+     [
+      "3-day pass: US$62",
+      "Valid within 7 days"
+     ],
+     [
+      "7-day pass: US$72",
+      "Valid within 30 days"
+     ]
+    ]
+   },
+   "values": [
+    37,
+    62,
+    72
+   ]
+  },
+  {
+   "type": "flow",
+   "zh": {
+    "title": "出發到入園",
+    "items": [
+     [
+      "辦落地簽",
+      "台灣護照可停留 30 天"
+     ],
+     [
+      "向官方買票",
+      "只向官方管道購票"
+     ],
+     [
+      "入園",
+      "清晨 5:00 起，傍晚 6:30 關閉"
+     ]
+    ]
+   },
+   "en": {
+    "title": "From departure to the park",
+    "items": [
+     [
+      "Get a visa on arrival",
+      "Taiwan passport holders may stay 30 days"
+     ],
+     [
+      "Buy from the official seller",
+      "Use official channels only"
+     ],
+     [
+      "Enter the park",
+      "Opens 5:00 a.m., closes 6:30 p.m."
+     ]
+    ]
+   }
+  }
+ ]
+}

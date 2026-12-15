@@ -1,0 +1,75 @@
+{
+ "source": "07027617e43f20df",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "全額與半額津貼",
+    "items": [
+     [
+      "全額：每月 8,110 元",
+      "農保年資合計 15 年以上"
+     ],
+     [
+      "半額：每月 4,055 元",
+      "103 年 7 月 17 日（含）以前已加保且持續加保，年資 6 個月以上未滿 15 年"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Full and half allowance",
+    "items": [
+     [
+      "Full: NT$8,110 a month",
+      "Total farmer insurance of 15 years or more"
+     ],
+     [
+      "Half: NT$4,055 a month",
+      "Insured on or before July 17, 2014 and continuously since, with at least 6 months but under 15 years"
+     ]
+    ]
+   },
+   "values": [
+    8110,
+    4055
+   ]
+  },
+  {
+   "type": "flow",
+   "zh": {
+    "title": "申請到撥款",
+    "items": [
+     [
+      "向農會或漁會申請",
+      "漁民向漁會申請"
+     ],
+     [
+      "審核並造冊",
+      "農會、漁會審核後送勞保局"
+     ],
+     [
+      "勞保局審核撥款",
+      "收到後次月 20 日前完成審核並撥款"
+     ]
+    ]
+   },
+   "en": {
+    "title": "From application to payment",
+    "items": [
+     [
+      "Apply at your farmers' or fishermen's association",
+      "Fishers apply to the fishermen's association"
+     ],
+     [
+      "Review and listing",
+      "The association reviews, then sends the list to the Bureau of Labor Insurance"
+     ],
+     [
+      "Bureau review and payment",
+      "Reviewed and paid by the 20th of the month after receipt"
+     ]
+    ]
+   }
+  }
+ ]
+}

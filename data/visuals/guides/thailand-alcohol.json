@@ -1,0 +1,50 @@
+{
+ "source": "472d02d6f126d03d",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "哪裡能買、哪裡受限",
+    "items": [
+     [
+      "一般販售",
+      "11:00 到 24:00（2026 年 5 月 29 日起）"
+     ],
+     [
+      "機場、飯店、合法娛樂場所",
+      "國際機場、飯店、合法娛樂場所等另有規定"
+     ],
+     [
+      "寺廟、公園等公共地點",
+      "寺廟、政府機關、加油站、公園、大眾運輸場所限制飲酒與販售（法律另有允許者除外）"
+     ],
+     [
+      "選舉與節日",
+      "選舉期間、重要宗教節日或官方公告期間可能限制販售"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Where and when alcohol is sold or restricted",
+    "items": [
+     [
+      "General sales",
+      "11:00 to 24:00 (from May 29, 2026)"
+     ],
+     [
+      "Airports, hotels, licensed venues",
+      "International airports, hotels, legal entertainment venues and others have separate rules"
+     ],
+     [
+      "Temples, parks, public places",
+      "Drinking and sales are restricted at temples, government offices, petrol stations, parks and public transport areas (unless the law allows)"
+     ],
+     [
+      "Elections and holidays",
+      "Sales may be restricted during elections, major religious days or officially announced periods"
+     ]
+    ]
+   }
+  }
+ ]
+}

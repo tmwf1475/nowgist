@@ -1,0 +1,79 @@
+{
+ "source": "c8cde0ceb1ced93f",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "行李沒出現時的處理步驟",
+    "items": [
+     [
+      "到航空公司櫃台登記",
+      "行李轉盤沒有就立刻辦理"
+     ],
+     [
+      "保留憑證並存證",
+      "保留登機證、行李條、收據；拍照，寫下遺失物清單與價值"
+     ],
+     [
+      "通知保險公司",
+      "旅遊不便險或信用卡保險公司"
+     ]
+    ]
+   },
+   "en": {
+    "title": "What to do when your bag does not arrive",
+    "items": [
+     [
+      "Report it at the airline desk",
+      "Do this as soon as the bag fails to appear on the carousel"
+     ],
+     [
+      "Keep proof and record the loss",
+      "Keep boarding pass, bag tag and receipts; take photos and list the missing items and their value"
+     ],
+     [
+      "Notify your insurer",
+      "Your travel inconvenience insurer or credit card insurer"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "compare",
+   "zh": {
+    "title": "行李賠償上限（適用哪套要看航線與締約情形）",
+    "items": [
+     [
+      "蒙特婁公約",
+      "每位乘客 1,519 SDR（約 2,000 美元），2024/12/28 起"
+     ],
+     [
+      "民用航空法：託運",
+      "每公斤最高 1,000 元；事前聲明價值者除外"
+     ],
+     [
+      "民用航空法：隨身",
+      "按實際損害，每人最高 20,000 元"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Baggage liability caps (which applies depends on route and treaty)",
+    "items": [
+     [
+      "Montreal Convention",
+      "1,519 SDR per passenger (about US$2,000), from December 28, 2024"
+     ],
+     [
+      "Civil Aviation Act: checked bags",
+      "Up to NT$1,000 per kg, unless a value was declared in advance"
+     ],
+     [
+      "Civil Aviation Act: carry-on",
+      "Actual damage, up to NT$20,000 per person"
+     ]
+    ]
+   }
+  }
+ ]
+}

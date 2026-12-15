@@ -1,0 +1,71 @@
+{
+ "source": "d714617f728c7e11",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "公費接種對象",
+    "items": [
+     [
+      "65 歲（含）以上長者",
+      "單劑 20 價或 21 價"
+     ],
+     [
+      "55 至 64 歲原住民",
+      "單劑 20 價或 21 價"
+     ],
+     [
+      "19 至 64 歲高風險對象",
+      "侵襲性肺炎鏈球菌感染症高風險；接種間隔另有規定"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Who gets it free",
+    "items": [
+     [
+      "People aged 65 and over",
+      "A single 20-valent or 21-valent dose"
+     ],
+     [
+      "Indigenous people aged 55 to 64",
+      "A single 20-valent or 21-valent dose"
+     ],
+     [
+      "High-risk people aged 19 to 64",
+      "High risk of invasive pneumococcal disease; separate dose intervals apply"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "timeline",
+   "zh": {
+    "title": "分階段開放",
+    "items": [
+     [
+      "第一階段：115 年 1 月 15 日起",
+      "未曾接種肺鏈疫苗，或僅接種 23 價且已滿 1 年"
+     ],
+     [
+      "第二階段：預估 115 年年中後",
+      "僅接種 1 劑 13 價或 15 價且已滿 1 年"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Phased rollout",
+    "items": [
+     [
+      "Phase 1: from January 15, 2026",
+      "Never had a pneumococcal vaccine, or only the 23-valent one at least 1 year ago"
+     ],
+     [
+      "Phase 2: estimated after mid-2026",
+      "Only 1 dose of 13-valent or 15-valent, at least 1 year ago"
+     ]
+    ]
+   }
+  }
+ ]
+}

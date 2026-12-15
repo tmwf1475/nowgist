@@ -1,0 +1,50 @@
+{
+ "source": "3733b30b39233b8e",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "乘車金申請與使用",
+    "items": [
+     [
+      "預產期前線上申請",
+      "備身分證、孕婦健康手冊、最近產檢收據或診斷證明書"
+     ],
+     [
+      "台中通 APP 收取",
+      "1 萬點（1 點折 1 元）"
+     ],
+     [
+      "搭乘合作計程車",
+      "40 趟次，單趟上限 250 點；限中、苗、彰、投"
+     ],
+     [
+      "使用期限",
+      "至預產期後六個月止"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Applying for and using ride credit",
+    "items": [
+     [
+      "Apply online before the due date",
+      "ID, maternal health handbook, and latest checkup receipt or medical certificate"
+     ],
+     [
+      "Receive it in the Taichung Pass app",
+      "10,000 points, 1 point = NT$1"
+     ],
+     [
+      "Ride partner taxis",
+      "40 rides, up to 250 points each; only in Taichung, Miaoli, Changhua and Nantou"
+     ],
+     [
+      "Expiry",
+      "Valid until six months after the due date"
+     ]
+    ]
+   }
+  }
+ ]
+}

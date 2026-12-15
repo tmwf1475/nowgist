@@ -1,0 +1,79 @@
+{
+ "source": "2644ab3a80e6abb6",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "主要扶助項目",
+    "items": [
+     [
+      "緊急生活扶助",
+      "低收入戶每人每月最低生活費標準 1 倍，每人每次以 3 個月為原則"
+     ],
+     [
+      "子女生活津貼",
+      "每名子女或孫子女每月為最低工資的十分之一"
+     ],
+     [
+      "子女教育補助",
+      "高中高職及大專院校減免學雜費 60%"
+     ],
+     [
+      "其他項目",
+      "傷病醫療、兒童托育、法律訴訟、創業貸款補助（條件見官方條文）"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Main types of aid",
+    "items": [
+     [
+      "Emergency living aid",
+      "1 times the monthly low-income minimum living cost per person, in principle for 3 months each time"
+     ],
+     [
+      "Child living allowance",
+      "One tenth of the minimum wage per child or grandchild each month"
+     ],
+     [
+      "Child education aid",
+      "60% off tuition and fees at senior high, vocational, college and university"
+     ],
+     [
+      "Other aid",
+      "Medical, childcare, legal action and business loan support (see the official provisions)"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "timeline",
+   "zh": {
+    "title": "申請時間",
+    "items": [
+     [
+      "事實發生後 6 個月內",
+      "申請緊急生活扶助"
+     ],
+     [
+      "每年",
+      "子女生活津貼、教育補助、兒童托育津貼須申請認定"
+     ]
+    ]
+   },
+   "en": {
+    "title": "When to apply",
+    "items": [
+     [
+      "Within 6 months of the event",
+      "Apply for emergency living aid"
+     ],
+     [
+      "Every year",
+      "Child living allowance, education aid and childcare allowance need yearly approval"
+     ]
+    ]
+   }
+  }
+ ]
+}

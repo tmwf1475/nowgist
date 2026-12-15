@@ -1,0 +1,71 @@
+{
+ "source": "52680c148ed745c5",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "各種付款方式",
+    "items": [
+     [
+      "信用卡",
+      "Visa、JCB、Mastercard 接受度最高；限合作店家"
+     ],
+     [
+      "海外行動支付",
+      "Apple Pay 等有時不能用"
+     ],
+     [
+      "現金",
+      "偏遠地區部分店家、旅館只收現金"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Ways to pay",
+    "items": [
+     [
+      "Credit card",
+      "Visa, JCB and Mastercard most widely accepted; at participating shops"
+     ],
+     [
+      "Overseas mobile payment",
+      "Apple Pay and others sometimes do not work"
+     ],
+     [
+      "Cash",
+      "Some shops and inns in remote areas take cash only"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "compare",
+   "zh": {
+    "title": "兩種 IC 交通卡",
+    "items": [
+     [
+      "一般實體 IC 卡",
+      "押金多為 500 日圓，退卡可返還；售票機購卡與加值只收現金"
+     ],
+     [
+      "外國旅客用 IC 卡",
+      "免押金（如 Welcome Suica、PASMO PASSPORT），有使用期限，存入金額不能退"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Two kinds of IC transit card",
+    "items": [
+     [
+      "Regular physical IC card",
+      "Deposit usually ¥500, refunded on return; station machines take cash only"
+     ],
+     [
+      "IC card for visitors",
+      "No deposit (e.g. Welcome Suica, PASMO PASSPORT); expires and stored money is not refunded"
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,84 @@
+{
+ "source": "36dccd9086b1dfc3",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "每月補貼上限",
+    "items": [
+     [
+      "單身",
+      "最高 2,400 元"
+     ],
+     [
+      "二人家庭",
+      "最高 3,200 元"
+     ],
+     [
+      "三人以上家庭",
+      "最高 4,400 元"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Monthly caps",
+    "items": [
+     [
+      "Single person",
+      "Up to NT$2,400"
+     ],
+     [
+      "2-person household",
+      "Up to NT$3,200"
+     ],
+     [
+      "3 or more people",
+      "Up to NT$4,400"
+     ]
+    ]
+   },
+   "values": [
+    2400,
+    3200,
+    4400
+   ]
+  },
+  {
+   "type": "flow",
+   "zh": {
+    "title": "申請步驟",
+    "items": [
+     [
+      "備妥文件",
+      "申請表、租約影本、郵局存簿封面影本等"
+     ],
+     [
+      "向區公所提出",
+      "戶籍所在地區公所"
+     ],
+     [
+      "三十日內初審",
+      "補貼期限依租約最長一年，每年須複查"
+     ]
+    ]
+   },
+   "en": {
+    "title": "How to apply",
+    "items": [
+     [
+      "Gather documents",
+      "Application form, lease copy, post office passbook cover copy and more"
+     ],
+     [
+      "Apply at the district office",
+      "The district office of your household registration"
+     ],
+     [
+      "First review in 30 days",
+      "Subsidy follows the lease for up to 1 year, with a yearly re-check"
+     ]
+    ]
+   }
+  }
+ ]
+}

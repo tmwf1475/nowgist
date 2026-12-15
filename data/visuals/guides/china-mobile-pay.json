@@ -1,0 +1,83 @@
+{
+ "source": "f8a0e519898fc1b6",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "出發前設定行動支付",
+    "items": [
+     [
+      "下載 App",
+      "在台灣下載支付寶或微信支付，完成要求的驗證"
+     ],
+     [
+      "綁定國際信用卡",
+      "如 Visa、Mastercard，先綁兩張不同的卡"
+     ],
+     [
+      "試過再去",
+      ""
+     ],
+     [
+      "備好現金",
+      "帶少量人民幣現金備用"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Set up mobile payment before you go",
+    "items": [
+     [
+      "Download the app",
+      "Get Alipay or WeChat Pay in Taiwan and complete the verification it asks for"
+     ],
+     [
+      "Link international cards",
+      "Such as Visa or Mastercard; link two different cards"
+     ],
+     [
+      "Test it before you go",
+      ""
+     ],
+     [
+      "Carry backup cash",
+      "Bring a little cash in renminbi"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "compare",
+   "zh": {
+    "title": "境外旅客單筆上限（2024 年 4 月指南，可能調整）",
+    "items": [
+     [
+      "原本 1,000 美元",
+      ""
+     ],
+     [
+      "提高到 5,000 美元",
+      ""
+     ]
+    ]
+   },
+   "en": {
+    "title": "Per-payment limit for visitors (April 2024 guide, may change)",
+    "items": [
+     [
+      "Before: US$1,000",
+      ""
+     ],
+     [
+      "Raised to US$5,000",
+      ""
+     ]
+    ]
+   },
+   "values": [
+    1000,
+    5000
+   ]
+  }
+ ]
+}
