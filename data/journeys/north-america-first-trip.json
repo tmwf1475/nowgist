@@ -1,0 +1,52 @@
+{
+ "id": "north-america-first-trip",
+ "zh": {
+  "title": "第一次去美加：出發前到入境要看的攻略",
+  "description": "美國 ESTA、加拿大 eTA、入境申報、手機檢查和食物限制，依順序排好。",
+  "intro": "這一頁只是目錄：依「出發前到回國」的順序，把本站已有的攻略排好，每篇的重點和官方來源請點進去看。"
+ },
+ "en": {
+  "title": "First trip to the US and Canada: the guides to read before you fly",
+  "description": "US ESTA, Canada eTA, customs declarations, device searches and food limits, in order.",
+  "intro": "This page is only an index: our guides in the order you need them. Open each one for its key points and official sources."
+ },
+ "stages": [
+  {
+   "zh": "入境許可",
+   "en": "Entry permission",
+   "slugs": [
+    "taiwan-passport-visa-free",
+    "passport-six-months",
+    "usa-esta",
+    "canada-eta"
+   ]
+  },
+  {
+   "zh": "入境申報與檢查",
+   "en": "Declarations and inspections",
+   "slugs": [
+    "usa-arrival-rules",
+    "canada-food-declare",
+    "us-device-search"
+   ]
+  },
+  {
+   "zh": "行李與錢",
+   "en": "Baggage and money",
+   "slugs": [
+    "power-bank-on-planes",
+    "cabin-liquid-rules",
+    "dcc-home-currency"
+   ]
+  },
+  {
+   "zh": "出事怎麼辦",
+   "en": "If something goes wrong",
+   "slugs": [
+    "consular-emergency-help",
+    "overseas-theft-report",
+    "travel-insurance-types"
+   ]
+  }
+ ]
+}

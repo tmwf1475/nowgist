@@ -1,0 +1,72 @@
+{
+ "id": "europe-first-trip",
+ "zh": {
+  "title": "第一次去歐洲：出發前到回國要看的攻略",
+  "description": "申根天數、EES 與 ETIAS、入境限制、租車、訂房、航班權益和退稅，依順序排好。",
+  "intro": "這一頁只是目錄：依「出發前到回國」的順序，把本站已有的攻略排好，每篇的重點和官方來源請點進去看。"
+ },
+ "en": {
+  "title": "First trip to Europe: the guides to read, from planning to coming home",
+  "description": "Schengen days, EES and ETIAS, entry limits, car hire, bookings, flight rights and VAT refund, in order.",
+  "intro": "This page is only an index: our guides in the order you need them. Open each one for its key points and official sources."
+ },
+ "stages": [
+  {
+   "zh": "入境規定",
+   "en": "Entry rules",
+   "slugs": [
+    "taiwan-passport-visa-free",
+    "passport-six-months",
+    "europe-ees-etias",
+    "schengen-90-180",
+    "uk-eta"
+   ]
+  },
+  {
+   "zh": "行李與帶進去的東西",
+   "en": "What you bring in",
+   "slugs": [
+    "eu-arrival-rules",
+    "uk-food-rules",
+    "switzerland-cash"
+   ]
+  },
+  {
+   "zh": "訂房、機票與權益",
+   "en": "Bookings and your rights",
+   "slugs": [
+    "eu-booking-cancel",
+    "eu-flight-rights",
+    "hotel-overbooking"
+   ]
+  },
+  {
+   "zh": "在歐洲移動",
+   "en": "Getting around Europe",
+   "slugs": [
+    "eurail-reservations",
+    "car-rental-abroad",
+    "spain-traffic-fines",
+    "iceland-driving"
+   ]
+  },
+  {
+   "zh": "城市費用與退稅",
+   "en": "City fees and VAT refund",
+   "slugs": [
+    "paris-tourist-tax",
+    "venice-access-fee",
+    "europe-vat-refund"
+   ]
+  },
+  {
+   "zh": "出事怎麼辦",
+   "en": "If something goes wrong",
+   "slugs": [
+    "consular-emergency-help",
+    "overseas-theft-report",
+    "lost-passport-abroad"
+   ]
+  }
+ ]
+}

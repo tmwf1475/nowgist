@@ -19,3 +19,6 @@ Goal: more reasons to stay and return, without inventing any fact.
 - Email / LINE subscription: needs a mail service and a privacy-page change; the site has zero external requests today. Owner decision.
 - FAQ for the other 119 guides, per-category fixed elements, checklist and printable cards: content work; do it per guide from official sources, starting with the 10 most searched, after Search Console shows impressions.
 - "Total overview" page per topic: the new journey page is the pattern; add more journeys by adding a JSON file.
+
+## Round 2 (same day)
+Seven more journeys (Korea, Thailand, Europe, Southeast Asia, US and Canada, China/Hong Kong/Macau, "before any trip"), and each guide now links to the journeys it belongs to.

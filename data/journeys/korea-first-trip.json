@@ -1,0 +1,59 @@
+{
+ "id": "korea-first-trip",
+ "zh": {
+  "title": "第一次去韓國：出發前到回國要看的攻略",
+  "description": "韓國入境卡、K-ETA、海關、交通卡、退稅和緊急電話，依出發前到回國的順序排好。",
+  "intro": "這一頁只是目錄：依「出發前到回國」的順序，把本站已有的攻略排好，每篇的重點和官方來源請點進去看。"
+ },
+ "en": {
+  "title": "First trip to South Korea: the guides to read, from planning to coming home",
+  "description": "Korea entry card, K-ETA, customs, transport card, tax refund and emergency numbers, in the order you need them.",
+  "intro": "This page is only an index: our guides in the order you need them. Open each one for its key points and official sources."
+ },
+ "stages": [
+  {
+   "zh": "先確認能去、證件夠不夠",
+   "en": "Can you go, and is your passport enough",
+   "slugs": [
+    "taiwan-passport-visa-free",
+    "passport-six-months",
+    "korea-k-eta",
+    "korea-e-arrival"
+   ]
+  },
+  {
+   "zh": "行李怎麼打包",
+   "en": "Packing your bags",
+   "slugs": [
+    "power-bank-on-planes",
+    "cabin-liquid-rules",
+    "korea-customs",
+    "korea-quarantine"
+   ]
+  },
+  {
+   "zh": "在韓國移動",
+   "en": "Getting around in Korea",
+   "slugs": [
+    "korea-transport-card",
+    "korea-driving"
+   ]
+  },
+  {
+   "zh": "買東西與離境",
+   "en": "Shopping and leaving",
+   "slugs": [
+    "korea-tax-refund"
+   ]
+  },
+  {
+   "zh": "出事怎麼辦",
+   "en": "If something goes wrong",
+   "slugs": [
+    "korea-emergency",
+    "consular-emergency-help",
+    "overseas-theft-report"
+   ]
+  }
+ ]
+}

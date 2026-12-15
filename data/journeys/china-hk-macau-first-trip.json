@@ -1,0 +1,51 @@
+{
+ "id": "china-hk-macau-first-trip",
+ "zh": {
+  "title": "去中國、香港、澳門：入境證件與規定要看的攻略",
+  "description": "台胞證、香港預辦登記、澳門免簽、行動支付、VPN 和海關規定，依順序排好。",
+  "intro": "這一頁只是目錄：依「出發前到回國」的順序，把本站已有的攻略排好，每篇的重點和官方來源請點進去看。"
+ },
+ "en": {
+  "title": "Going to China, Hong Kong and Macau: documents and rules to read first",
+  "description": "Travel permit, Hong Kong pre-arrival registration, Macau entry, mobile pay, VPN and customs, in order.",
+  "intro": "This page is only an index: our guides in the order you need them. Open each one for its key points and official sources."
+ },
+ "stages": [
+  {
+   "zh": "證件與入境",
+   "en": "Documents and entry",
+   "slugs": [
+    "china-travel-permit",
+    "hong-kong-pre-arrival",
+    "macau-entry",
+    "passport-six-months"
+   ]
+  },
+  {
+   "zh": "海關與行李",
+   "en": "Customs and baggage",
+   "slugs": [
+    "hong-kong-customs",
+    "power-bank-on-planes",
+    "cabin-liquid-rules"
+   ]
+  },
+  {
+   "zh": "在當地付款與上網",
+   "en": "Paying and going online",
+   "slugs": [
+    "china-mobile-pay",
+    "china-vpn-rules"
+   ]
+  },
+  {
+   "zh": "出事怎麼辦",
+   "en": "If something goes wrong",
+   "slugs": [
+    "china-lost-passport",
+    "consular-emergency-help",
+    "overseas-theft-report"
+   ]
+  }
+ ]
+}
