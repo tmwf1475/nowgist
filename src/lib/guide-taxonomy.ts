@@ -100,6 +100,20 @@ export const META_MAX_CHARS = 110;
 /** English needs about twice the characters to say the same thing. */
 const META = { zh: { enough: 60, max: META_MAX_CHARS }, en: { enough: 110, max: 200 } } as const;
 
+const displayWidth = (s: string) => [...s].reduce((n, c) => n + (c.codePointAt(0)! > 0x2e80 ? 2 : 1), 0);
+
+/**
+ * The text of the page <title>: the guide title, plus the year of its check date when the title names no year
+ * and the whole title still fits a search result line (about 30 Chinese characters). The year is the check
+ * date's own year, so it is never a claim the data does not make.
+ */
+export function guideTabTitle(g: { title: string; checked: string }, locale: Locale = 'zh'): string {
+  const brand = ' | NowGist';
+  const year = g.checked.slice(0, 4);
+  const withYear = locale === 'en' ? `${g.title} (${year})${brand}` : `${g.title}（${year}）${brand}`;
+  return !/20\d\d/.test(g.title) && displayWidth(withYear) <= 62 ? withYear : `${g.title}${brand}`;
+}
+
 /** A short description is extended with the article's own summary points; nothing new is written. */
 export function guideMetaDescription(g: { description: string; summary: string[] }, locale: Locale = 'zh'): string {
   const { enough, max } = META[locale];

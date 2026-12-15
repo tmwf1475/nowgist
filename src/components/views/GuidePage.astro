@@ -1,7 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import { guideHref, sitePrefix } from '../../lib/guides-href';
-import { destinationHref, destinationLabel, destinationOf, guideMetaDescription, moreLike, topicHref, topicLabel, topicOf } from '../../lib/guide-taxonomy';
+import { destinationHref, destinationLabel, destinationOf, guideMetaDescription, guideTabTitle, moreLike, topicHref, topicLabel, topicOf } from '../../lib/guide-taxonomy';
 import type { Guide } from '../../lib/guide-schema';
 import { htmlLang, type Locale } from '../../lib/i18n';
 import Quote from '../Quote.astro';
@@ -55,7 +55,7 @@ const jsonLd = JSON.stringify([
   },
 ]).replace(/</g, '\\u003c');
 ---
-<Base title={`${g.title} | NowGist`} description={description} locale={locale} noAlternate={noAlternate} ogType="article">
+<Base title={guideTabTitle(g, locale)} description={description} locale={locale} noAlternate={noAlternate} ogType="article">
   <script type="application/ld+json" is:inline set:html={jsonLd}></script>
   <p><a href={`${base}/guides/`}>{L.crumb}</a> › <a href={destinationHref(dest.id, locale)}>{destName}</a> › <a href={topicHref(topic, locale)}>{topicLabel(topic, locale)}</a></p>
   <h1>{g.title}</h1>
