@@ -62,7 +62,11 @@ describe('formatMoney', () => {
 describe('altPath', () => {
   it('home', () => { expect(altPath('/zh-tw/', 'en')).toBe('/en/'); expect(altPath('/en/', 'zh')).toBe('/zh-tw/'); });
   it('tools', () => expect(altPath('/zh-tw/tools/severance/', 'en')).toBe('/en/tools/severance/'));
-  it('shared pages', () => expect(altPath('/about/', 'en')).toBe('/about/'));
+  it('shared root', () => expect(altPath('/', 'en')).toBe('/'));
+  it('about and privacy have one page per language', () => {
+    expect(altPath('/about/', 'en')).toBe('/en/about/');
+    expect(altPath('/en/privacy/', 'zh')).toBe('/privacy/');
+  });
   it('no counterpart', () => {
     expect(altPath('/zh-tw/nothing/', 'en')).toBeNull();
     expect(altPath('/zh-tw/tools/unknown/', 'en')).toBeNull();
@@ -86,7 +90,7 @@ describe('switchTarget', () => {
   it('is enabled in production', () => expect(EN_PAGES_READY).toBe(true));
   it('uses the production flag for tool pages', () => expect(switchTarget('/zh-tw/tools/annual-leave/', 'zh', EN_PAGES_READY)).toEqual({ locale: 'en', href: '/en/tools/annual-leave/' }));
   it('null when not ready', () => expect(switchTarget('/zh-tw/tools/', 'zh', false)).toBeNull());
-  it('null on shared pages', () => expect(switchTarget('/about/', 'en', true)).toBeNull());
+  it('null on the shared root', () => expect(switchTarget('/', 'en', true)).toBeNull());
   it('counterpart when available', () => {
     expect(switchTarget('/zh-tw/tools/severance/', 'zh', true)).toEqual({ locale: 'en', href: '/en/tools/severance/' });
     expect(switchTarget('/en/', 'en', true)).toEqual({ locale: 'zh', href: '/zh-tw/' });

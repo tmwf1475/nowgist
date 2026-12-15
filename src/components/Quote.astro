@@ -1,0 +1,17 @@
+---
+import type { Locale } from '../lib/i18n';
+import { quoteLang } from '../lib/quote-lang';
+import { quoteEn } from '../lib/quote-en';
+interface Props { q: string; locale: Locale }
+const { q, locale } = Astro.props;
+const source = quoteLang(q);
+const fold = locale === 'en' && source !== undefined;
+---
+{fold ? (
+  <>
+    {quoteEn(q) && <span>{quoteEn(q)}</span>}
+    <details class="original"><summary>Original official text</summary><span lang={source}>{q}</span></details>
+  </>
+) : (
+  <span lang={source}>{q}</span>
+)}

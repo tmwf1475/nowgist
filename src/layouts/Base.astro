@@ -36,6 +36,7 @@ const enAlt = !EN_PAGES_READY ? null : loc === 'en' && localized ? path : altPat
 // Shared pages (same URL in both languages) and pages without a counterpart emit no alternates.
 const alternates = !noAlternate && zhAlt && enAlt && zhAlt !== enAlt;
 const s = t(loc);
+const root = loc === 'en' ? '/en' : '';
 ---
 <!doctype html>
 <html lang={htmlLangAttr}>
@@ -61,7 +62,7 @@ const s = t(loc);
   <body>
     <header class="site-header">
       <div class="header-top">
-        <a class="brand" href="/">NowGist</a>
+        <a class="brand" href={loc === 'en' ? '/en/' : '/'}>NowGist</a>
         <SearchBox locale={loc} />
         <LangSwitch locale={loc} noAlternate={noAlternate} />
       </div>
@@ -72,7 +73,7 @@ const s = t(loc);
     </main>
     <footer class="site-footer">
       <p lang={loc === 'en' ? 'en' : 'zh-Hant-TW'}>
-        NowGist · <a href="/about/">{s.nav.aboutSources}</a> · <a href="/privacy/">{s.nav.privacy}</a>
+        NowGist · <a href={`${root}/about/`}>{s.nav.aboutSources}</a> · <a href={`${root}/privacy/`}>{s.nav.privacy}</a>
       </p>
     </footer>
   </body>
@@ -131,6 +132,8 @@ const s = t(loc);
   .notice { background: var(--warn-bg); color: var(--on-warn); border-left: 4px solid var(--accent); padding: 0.6rem 0.9rem; }
   .badge { display: inline-block; background: var(--danger); color: var(--on-danger); border-radius: 4px; padding: 0 0.5rem; font-size: 0.85rem; }
   blockquote { margin: 0.4rem 0; padding-left: 0.8rem; border-left: 3px solid var(--border); color: var(--ink-soft); }
+  details.original summary { font-size: 0.85rem; cursor: pointer; }
+  details.original [lang] { display: block; overflow-wrap: anywhere; }
   a { color: var(--link); }
   main a { text-decoration: underline; text-underline-offset: 3px; }
 </style>

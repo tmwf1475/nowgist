@@ -1,10 +1,15 @@
 ---
+import Quote from '../Quote.astro';
+import { quoteMap } from '../../lib/quote-en';
 import { jsonForScript, t, type Locale } from '../../lib/i18n';
 import { loadPlans } from '../../lib/plans';
+import { RULES } from '../../lib/unemployment';
 interface Props { locale: Locale }
 const { locale } = Astro.props;
 const s = t(locale).unemployment;
+const ALL_QUOTES = Object.values(RULES).map((r) => r.quote);
 const i18n = {
+  quotes: locale === 'en' ? quoteMap(ALL_QUOTES) : {},
   errSalary: s.errSalary,
   errDependants: s.errDependants,
   resultMonthly: s.resultMonthly,
@@ -41,7 +46,7 @@ const hasLaidOffPlan = !isEn && loadPlans().some((p) => p.id === 'laid-off');
 <form id="tool-form" autocomplete="off" novalidate>
   <p><label>{s.salary} <input name="salary" type="number" aria-describedby="tool-error" min="0" step="any" inputmode="decimal" /></label></p>
   <p>{s.salaryHelp}</p>
-  <blockquote lang="zh-Hant-TW">{s.salaryQuote}</blockquote>
+  <blockquote><Quote q={s.salaryQuote} locale={locale} /></blockquote>
   <p><a href={BLI_CALC} target="_blank" rel="noopener noreferrer" hreflang={zhLink}>{s.salarySource}</a>{s.newTab}</p>
   <p><label><input name="age45" type="checkbox" value="1" /> {s.age45}</label></p>
   <p>{s.age45Help}</p>
@@ -75,6 +80,7 @@ const hasLaidOffPlan = !isEn && loadPlans().some((p) => p.id === 'laid-off');
 </section>
 <script type="application/json" data-i18n set:html={jsonForScript(i18n)} />
 <script>
+  import { quoteBlock } from '../../lib/quote-dom';
   import { RULES, unemploymentBenefit } from '../../lib/unemployment';
   import { fmt, plural } from '../../lib/i18n/format';
   import { el, fmtMoney, pageLocale, showResult, textField, wireResults } from '../../lib/tool-dom';
@@ -145,9 +151,7 @@ const hasLaidOffPlan = !isEn && loadPlans().some((p) => p.id === 'laid-off');
         head.append(a, document.createTextNode(m.lawLinkNote!));
         li.append(head);
         if (para) li.append(el('p', para));
-        const q = el('blockquote', rule.quote);
-        q.lang = 'zh-Hant-TW';
-        li.append(q);
+        li.append(quoteBlock(rule.quote, locale, (m as unknown as { quotes: Record<string, string> }).quotes));
         rules.append(li);
       }
       nodes.push(rules);

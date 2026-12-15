@@ -4,7 +4,7 @@ import { guideHref, sitePrefix } from '../../lib/guides-href';
 import { destinationHref, destinationLabel, destinationOf, guideMetaDescription, moreLike, topicHref, topicLabel, topicOf } from '../../lib/guide-taxonomy';
 import type { Guide } from '../../lib/guide-schema';
 import { htmlLang, type Locale } from '../../lib/i18n';
-import { quoteLang } from '../../lib/quote-lang';
+import Quote from '../Quote.astro';
 
 interface Props { locale: Locale; guide: Guide; all: Guide[]; noAlternate?: boolean }
 const { locale, guide: g, all, noAlternate } = Astro.props;
@@ -27,7 +27,7 @@ const L = {
   en: {
     crumb: 'Travel guides', meta: `Checked on ${g.checked}. Compiled with AI assistance from the sources listed below; not a first-hand travel account.`,
     summary: 'Key points', sectionsLabel: 'In this guide', colon: ': ', cite: 'Source', faq: 'Questions', sources: 'Sources', unofficial: ' (unofficial source)',
-    quotes: 'Original wording', related: 'Related guides', more: 'You may also like', allOf: `All guides: ${destName}`,
+    quotes: 'Official wording (translated)', related: 'Related guides', more: 'You may also like', allOf: `All guides: ${destName}`,
     wrong: ['Found a mistake? Tell us on the ', 'issue page', '.'],
   },
 }[locale];
@@ -110,7 +110,7 @@ const jsonLd = JSON.stringify([
     {g.sources.map((s) => (
       <li id={`source-${s.id}`}>
         <a href={s.url} rel="nofollow noopener">{s.name}</a>{!s.official && L.unofficial}
-        <details><summary>{L.quotes}</summary>{s.quotes.map((q) => <blockquote lang={quoteLang(q)}>{q}</blockquote>)}</details>
+        <details><summary>{L.quotes}</summary>{s.quotes.map((q) => <blockquote><Quote q={q} locale={locale} /></blockquote>)}</details>
       </li>
     ))}
   </ol>
