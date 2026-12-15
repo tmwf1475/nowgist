@@ -1,0 +1,21 @@
+{
+ "id": "japan-first-trip",
+ "zh": {
+  "title": "第一次去日本：出發前到回國要看的攻略",
+  "description": "把日本入境、行李、錢、交通、退稅和急難攻略，依出發前到回國的順序排好。",
+  "intro": "這一頁只是目錄：依「出發前到回國」的順序，把本站已有的日本與出國攻略排好，每篇的重點和官方來源請點進去看。"
+ },
+ "en": {
+  "title": "First trip to Japan: the guides to read, from planning to coming home",
+  "description": "Our Japan entry, baggage, money, transport, tax refund and emergency guides, in the order you need them.",
+  "intro": "This page is only an index: our Japan and travel guides in the order you need them, from planning to coming home. Open each one for its key points and official sources."
+ },
+ "stages": [
+  { "zh": "先確認能去、證件夠不夠", "en": "Can you go, and is your passport enough", "slugs": ["taiwan-passport-visa-free", "passport-six-months", "passport-renewal"] },
+  { "zh": "入境登錄、錢與網路", "en": "Entry registration, money and connectivity", "slugs": ["visit-japan-web", "visit-japan-web-fake", "japan-payment", "japan-atm", "dcc-home-currency", "japan-sim-passport"] },
+  { "zh": "行李怎麼打包", "en": "Packing your bags", "slugs": ["power-bank-on-planes", "cabin-liquid-rules", "japan-customs-limits", "japan-medicine", "japan-meat-ban", "japan-cash-declaration"] },
+  { "zh": "在日本移動與生活", "en": "Getting around and daily life in Japan", "slugs": ["suica-card", "japan-taxi", "japan-women-only-cars", "japan-alcohol-age", "shibuya-drinking", "japan-onsen-tattoo", "japan-accommodation-tax"] },
+  { "zh": "買東西與離境", "en": "Shopping and leaving", "slugs": ["japan-tax-free-refund", "japan-tax-refund-kiosk", "japan-departure-tax"] },
+  { "zh": "出事怎麼辦", "en": "If something goes wrong", "slugs": ["japan-emergency", "japan-hospital-foreigners", "consular-emergency-help", "overseas-theft-report"] }
+ ]
+}

@@ -1,0 +1,9 @@
+---
+import View from '../../../components/views/JourneyPage.astro';
+import { journeyRoutes } from '../../../lib/routes';
+
+export function getStaticPaths() {
+  return journeyRoutes('zh');
+}
+---
+<View {...Astro.props} locale="zh" />

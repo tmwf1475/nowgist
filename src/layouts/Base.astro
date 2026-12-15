@@ -65,7 +65,7 @@ const root = loc === 'en' ? '/en' : '';
   <body>
     <header class="site-header">
       <div class="header-top">
-        <a class="brand" href={loc === 'en' ? '/en/' : '/'}>NowGist</a>
+        <a class="brand" href={loc === 'en' ? '/en/' : '/zh-tw/'}>NowGist</a>
         {!bare && <SearchBox locale={loc} />}
         {!bare && <LangSwitch locale={loc} noAlternate={noAlternate} />}
       </div>

@@ -5,6 +5,7 @@ import { labels } from './labels';
 import { guidesFor, hasEnglish, plansFor, subsidiesFor } from './localized';
 import { loadGuides } from './guides';
 import { loadSubsidies } from './load';
+import { loadJourneys } from './journeys';
 import { loadPlans } from './plans';
 import { COUNTY_SLUGS } from './nav';
 import { COUNTIES } from './schema';
@@ -71,6 +72,11 @@ export function planRoutes(locale: Locale) {
       ),
     },
   }));
+}
+
+export function journeyRoutes(locale: Locale) {
+  const guides = guidesFor(locale);
+  return loadJourneys().map((journey) => ({ params: { id: journey.id }, props: { journey, guides } }));
 }
 
 export function searchIndexResponse(locale: Locale): Response {

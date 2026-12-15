@@ -1,0 +1,46 @@
+---
+import Base from '../../layouts/Base.astro';
+import { guideHref, sitePrefix } from '../../lib/guides-href';
+import type { Guide } from '../../lib/guide-schema';
+import type { Journey } from '../../lib/journeys';
+import type { Locale } from '../../lib/i18n';
+interface Props { locale: Locale; journey: Journey; guides: Guide[] }
+const { locale, journey, guides } = Astro.props;
+const T = journey[locale];
+const bySlug = new Map(guides.map((g) => [g.slug, g]));
+const stages = journey.stages
+  .map((s) => ({ name: s[locale], items: s.slugs.flatMap((slug) => bySlug.get(slug) ?? []) }))
+  .filter((s) => s.items.length > 0);
+const L = { zh: { crumb: '旅遊攻略', checked: '查核日期' }, en: { crumb: 'Travel guides', checked: 'Checked' } }[locale];
+---
+<Base title={`${T.title} | NowGist`} description={T.description} locale={locale}>
+  <p><a href={`${sitePrefix(locale)}/guides/`}>{L.crumb}</a></p>
+  <h1>{T.title}</h1>
+  <p>{T.intro}</p>
+  <ol class="journey">
+    {stages.map((s) => (
+      <li>
+        <h2>{s.name}</h2>
+        <ul>
+          {s.items.map((g) => (
+            <li>
+              <a href={guideHref(g.slug, locale)}>{g.title}</a>
+              <span class="meta">{g.summary[0]}</span>
+            </li>
+          ))}
+        </ul>
+      </li>
+    ))}
+  </ol>
+</Base>
+
+<style>
+  .journey { list-style: none; margin: 1.2rem 0 0; padding: 0; counter-reset: stage; }
+  .journey > li { counter-increment: stage; position: relative; padding: 0 0 1.4rem 2.6rem; border-left: 2px solid var(--brand); margin-left: 1rem; }
+  .journey > li::before { content: counter(stage); position: absolute; left: -1rem; top: 0; width: 2rem; height: 2rem; line-height: 2rem; text-align: center; border-radius: 50%; background: var(--brand); color: var(--on-brand); font-weight: 700; }
+  .journey > li:last-child { border-left-color: transparent; }
+  .journey h2 { margin: 0 0 0.4rem; font-size: 1.2rem; }
+  .journey ul { margin: 0; padding-left: 1.1rem; }
+  .journey ul li { margin-bottom: 0.5rem; }
+  .meta { display: block; color: var(--ink-soft); font-size: 0.9rem; }
+</style>
