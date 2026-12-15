@@ -14,6 +14,8 @@ interface Props {
   ogType?: 'website' | 'article';
   /** This page has no page in the other language (e.g. not translated yet). */
   noAlternate?: boolean;
+  /** The language-choice page: brand only in the header and a footer in both languages. */
+  bare?: boolean;
 }
 const {
   title,
@@ -24,6 +26,7 @@ const {
   wide = false,
   ogType = 'website',
   noAlternate = false,
+  bare = false,
 } = Astro.props;
 const path = Astro.url.pathname;
 const loc: Locale = locale ?? (path.startsWith('/en/') ? 'en' : 'zh'); // shared pages keep today's zh chrome
@@ -63,18 +66,24 @@ const root = loc === 'en' ? '/en' : '';
     <header class="site-header">
       <div class="header-top">
         <a class="brand" href={loc === 'en' ? '/en/' : '/'}>NowGist</a>
-        <SearchBox locale={loc} />
-        <LangSwitch locale={loc} noAlternate={noAlternate} />
+        {!bare && <SearchBox locale={loc} />}
+        {!bare && <LangSwitch locale={loc} noAlternate={noAlternate} />}
       </div>
-      <Nav locale={loc} />
+      {!bare && <Nav locale={loc} />}
     </header>
     <main class={wide ? 'wide' : undefined}>
       <slot />
     </main>
     <footer class="site-footer">
-      <p lang={loc === 'en' ? 'en' : 'zh-Hant-TW'}>
-        NowGist · <a href={`${root}/about/`}>{s.nav.aboutSources}</a> · <a href={`${root}/privacy/`}>{s.nav.privacy}</a>
-      </p>
+      {bare ? (
+        <p>
+          NowGist · <a href="/about/" lang="zh-Hant-TW">關於本站</a> · <a href="/privacy/" lang="zh-Hant-TW">隱私權政策</a> · <a href="/en/about/" lang="en">About</a> · <a href="/en/privacy/" lang="en">Privacy</a>
+        </p>
+      ) : (
+        <p lang={loc === 'en' ? 'en' : 'zh-Hant-TW'}>
+          NowGist · <a href={`${root}/about/`}>{s.nav.aboutSources}</a> · <a href={`${root}/privacy/`}>{s.nav.privacy}</a>
+        </p>
+      )}
     </footer>
   </body>
 </html>
