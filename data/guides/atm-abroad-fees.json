@@ -1,19 +1,21 @@
 {
   "slug": "atm-abroad-fees",
-  "title": "海外用金融卡領現：郵政 Visa 金融卡手續費範例",
-  "description": "郵政 VISA 金融卡國外提款每筆 100 元加 1.5%，每筆上限 2 萬元；各銀行收費不同，出發前問清楚。",
+  "title": "出國刷卡提款怎麼省：海外 ATM 手續費、DCC 與漫遊上限",
+  "description": "海外提款手續費、刷卡要選當地幣別，以及漫遊帳單上限。",
   "region": "通用",
   "topic": "money",
-  "checked": "2026-12-14",
+  "checked": "2026-12-16",
   "summary": [
     "郵政 VISA 金融卡：每筆 100 元＋1.5%。",
     "單筆上限新臺幣 2 萬元等值，每日 10 萬元。",
-    "要用 VISA 密碼（6 位數），與晶片密碼不同。",
-    "其他銀行收費另查。"
+    "DCC 是店家或 ATM 幫你換成台幣結帳。",
+    "應顯示匯率與加收費用。",
+    "數據漫遊預設關閉，要用先申請。",
+    "最高警示額度預設新臺幣 5,000 元。"
   ],
   "sections": [
     {
-      "heading": "郵政卡費用",
+      "heading": "海外提款：郵政卡費用",
       "blocks": [
         {
           "type": "table",
@@ -49,7 +51,7 @@
       ]
     },
     {
-      "heading": "出發前",
+      "heading": "海外提款：出發前",
       "blocks": [
         {
           "type": "list",
@@ -57,6 +59,107 @@
             "設好 VISA 密碼。",
             "少次多量可減少固定手續費。",
             "確認卡片效期。"
+          ]
+        },
+        {
+          "type": "list",
+          "items": [
+            "要用 VISA 密碼（6 位數），與晶片密碼不同。"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "刷卡幣別：Visa 的說明",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "店家與 ATM 應提供你接受或拒絕貨幣轉換的選擇，不得替你決定；交易前應揭露匯率與加收費用。",
+          "sources": [
+            "visa"
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "沒看到必要資訊，或覺得被迫選擇時，Visa 建議拒絕轉換並向發卡銀行反映。",
+          "sources": [
+            "visa"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "刷卡幣別：拒絕之後",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "改以當地貨幣交易，之後由發卡組織匯率結算。信用卡契約範本另訂明國外交易服務費的收取上限為交易金額 0.5%（國際組織手續費另計）。",
+          "sources": [
+            "fx"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "漫遊上限：消費者保護措施",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "每次國際數據漫遊設最高警示額度（預設 5,000 元），可另行約定。",
+            "返國後業者應自動關閉，未關而生爭議由業者吸收。",
+            "非優惠網路需說明收費並經同意。"
+          ],
+          "sources": [
+            "cpc"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "漫遊上限：出國前",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "確認手機支援當地頻段。",
+            "留意用量通知簡訊。",
+            "不在優惠網路上就先關漫遊。",
+            "關閉自動同步。"
+          ],
+          "sources": [
+            "cpc"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "郵政 VISA 金融卡在國外怎麼用",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "國外貼有 VISA 標誌的 ATM，輸入 VISA 密碼就能提當地貨幣。刷卡時是在帳戶可用餘額和刷卡限額內圈存扣款，餘額不足不能刷，沒有預借現金、也沒有循環利息。",
+          "sources": [
+            "post"
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "卡片效期過了仍可當郵政金融卡用，但刷卡和國外 ATM 提款會停用；出發前看一下效期。",
+          "sources": [
+            "post"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "卡不見了",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "遺失或被竊要立即打電話或用其他方式辦理掛失停用，再儘速到郵局補發。接到指示你去 ATM 操作的「客服」電話是詐騙，掛斷、不要回撥。",
+          "sources": [
+            "post"
           ]
         }
       ]
@@ -73,12 +176,50 @@
         "國外ATM提款每筆手續費新臺幣100元",
         "另加計提款金額×1.5%之國外交易",
         "每筆不超過新臺幣2萬元",
-        "VISA密碼(6位數)"
+        "VISA密碼(6位數)",
+        "可於國外貼有VISA標誌的ATM，輸入VISA密碼提領當地貨幣",
+        "凡卡片因遺失或被竊等情形，應立即以電話或其他方式通知本公司辦理掛失停用手續"
+      ]
+    },
+    {
+      "id": "visa",
+      "name": "Visa：動態貨幣轉換須知",
+      "url": "https://usa.visa.com/travel-with-visa/dynamic-currency-conversion.html",
+      "official": true,
+      "quotes": [
+        "Merchants and ATMs should give you a choice to accept or decline currency conversion and must not choose on your behalf",
+        "Visa recommends that you decline the currency conversion offer",
+        "Additional fees or markup assessed",
+        "will not impact your ability to make purchases"
+      ]
+    },
+    {
+      "id": "fx",
+      "name": "金融監督管理委員會：信用卡定型化契約範本",
+      "url": "https://law.fsc.gov.tw/LawContent.aspx?id=FL049932",
+      "official": true,
+      "quotes": [
+        "不得逾交易金額之百分之○‧五",
+        "依各信用卡國際組織依約所列之結匯日匯率"
+      ]
+    },
+    {
+      "id": "cpc",
+      "name": "行政院消費者保護會：出國使用手機漫遊上網注意事項",
+      "url": "https://cpc.ey.gov.tw/Page/8644AFB8F5DCB8A3/a12ad0ff-4007-4cb5-a7fd-946c869b0115",
+      "official": true,
+      "quotes": [
+        "預設值新臺幣5,000元",
+        "應自動關閉國際數據漫遊",
+        "漫遊功能預設為關閉",
+        "非優惠網"
       ]
     }
   ],
   "related": [
-    "japan-atm",
-    "dcc-home-currency"
+    "japan-payment",
+    "travel-insurance-types",
+    "china-mobile-pay",
+    "japan-onsen-tattoo"
   ]
 }

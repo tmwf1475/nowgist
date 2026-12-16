@@ -28,7 +28,7 @@ const TEXT = {
     plans: '情境規劃', byCategory: '依分類', byCounty: '依縣市', otherCounties: '其他縣市', picks: '精選',
     closing: '即將截止', closingDesc: '30 天內截止', recent: '最近新增', recentDesc: '最近核對的補助',
     tools: '工具與試算', compare: '比較', guides: '旅遊攻略', allGuides: '全部文章', allGuidesDesc: '入境、簽證、退稅與行李規定',
-    about: '關於本站', sources: '資料來源與方法', report: '回報錯誤', privacy: '隱私權政策',
+    life: '生活指南', allLife: '全部生活指南', about: '關於本站', sources: '資料來源與方法', report: '回報錯誤', privacy: '隱私權政策',
     birthCompare: '六都生育補助比較', birthCompareDesc: '金額與申請方式並列',
     birth: '我要生小孩', birthDesc: '輸入預產期或出生日，產出時間軸與截止日',
     laidOff: '被資遣了', laidOffDesc: '輸入離職日，列出失業給付等申請期限',
@@ -39,7 +39,7 @@ const TEXT = {
     plans: 'Planners', byCategory: 'By category', byCounty: 'By county or city', otherCounties: 'Other areas', picks: 'Highlights',
     closing: 'Closing soon', closingDesc: 'Deadlines within 30 days', recent: 'Recently added', recentDesc: 'Most recently checked',
     tools: 'Tools & calculators', compare: 'Compare', guides: 'Travel guides', allGuides: 'All articles', allGuidesDesc: 'Entry, visas, tax refunds and baggage rules',
-    about: 'About', sources: 'Sources and method', report: 'Report an error', privacy: 'Privacy policy',
+    life: 'Life guides', allLife: 'All life guides', about: 'About', sources: 'Sources and method', report: 'Report an error', privacy: 'Privacy policy',
     birthCompare: 'Birth subsidies in six cities', birthCompareDesc: 'Amounts and how to apply, side by side',
     birth: 'Having a baby', birthDesc: 'Enter the due date or birth date to get a timeline with deadlines',
     laidOff: 'Laid off', laidOffDesc: 'Enter your last working day to list deadlines for unemployment benefit and more',
@@ -81,7 +81,7 @@ function toolGroups(locale: Locale): NavGroup[] {
   });
 }
 
-export function buildNav(planIds: readonly string[], locale: Locale = 'zh', hasGuides = false, guideGroups: NavGroup[] = []): NavItem[] {
+export function buildNav(planIds: readonly string[], locale: Locale = 'zh', hasGuides = false, guideGroups: NavGroup[] = [], lifeLinks: NavLink[] = []): NavItem[] {
   const x = TEXT[locale];
   const base = sitePrefix(locale);
   const plans = planLinks(locale);
@@ -125,6 +125,10 @@ export function buildNav(planIds: readonly string[], locale: Locale = 'zh', hasG
     label: x.guides, href: `${base}/guides/`,
     groups: [{ title: x.guides, links: [{ label: x.allGuides, href: `${base}/guides/`, desc: x.allGuidesDesc }] }, ...guideGroups],
   };
+  const life: NavItem = {
+    label: x.life, href: `${base}/life/`,
+    groups: [{ title: x.life, links: [{ label: x.allLife, href: `${base}/life/` }, ...lifeLinks] }],
+  };
   const root = locale === 'en' ? '/en' : '';
   const about: NavItem = {
     label: x.about, href: `${root}/about/`,
@@ -137,7 +141,7 @@ export function buildNav(planIds: readonly string[], locale: Locale = 'zh', hasG
       ],
     }],
   };
-  return [subsidies, tools, ...(hasGuides ? [guides] : []), about];
+  return [subsidies, tools, ...(hasGuides ? [guides] : []), ...(lifeLinks.length ? [life] : []), about];
 }
 
 // Full nav as shipped when every known plan exists (used by tests).

@@ -1,0 +1,42 @@
+{
+ "source": "185303b5c4cffffb",
+ "visuals": [
+  {
+   "type": "timeline",
+   "zh": {
+    "title": "理賠期限",
+    "items": [
+     [
+      "5 日內",
+      "通知保險公司"
+     ],
+     [
+      "15 日內",
+      "給付（無約定）"
+     ],
+     [
+      "2 年",
+      "請求權時效"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Claim deadlines",
+    "items": [
+     [
+      "Within 5 days",
+      "Notify the insurer"
+     ],
+     [
+      "Within 15 days",
+      "Payment if none agreed"
+     ],
+     [
+      "2 years",
+      "Limitation"
+     ]
+    ]
+   }
+  }
+ ]
+}

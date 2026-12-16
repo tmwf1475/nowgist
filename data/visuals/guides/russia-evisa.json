@@ -1,5 +1,5 @@
 {
- "source": "2c87fd563853d127",
+ "source": "f1008587f3d28b66",
  "visuals": [
   {
    "type": "timeline",
@@ -34,6 +34,43 @@
      [
       "No more than 30 days from entry",
       "Maximum stay"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "flow",
+   "zh": {
+    "title": "蒙古電子簽證申請",
+    "items": [
+     [
+      "確認護照效期",
+      "距出發至少 180 天"
+     ],
+     [
+      "到 evisa.mn 申請",
+      "官方網站；簽證費送出後不退"
+     ],
+     [
+      "持簽證前往",
+      "至多停留 30 天，不可延期或轉換；有簽證不保證一定入境"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Applying for a Mongolian e-visa",
+    "items": [
+     [
+      "Check passport validity",
+      "At least 180 days from departure"
+     ],
+     [
+      "Apply at evisa.mn",
+      "The official site; the fee is not refunded once submitted"
+     ],
+     [
+      "Travel with the visa",
+      "Stay up to 30 days; no extension or conversion, and a visa does not guarantee entry"
      ]
     ]
    }

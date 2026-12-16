@@ -1,0 +1,87 @@
+{
+ "source": "28a6cc60774ee4cd",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "平日加班費怎麼疊",
+    "items": [
+     [
+      "前 2 小時",
+      "時薪加 1/3 以上"
+     ],
+     [
+      "第 3～4 小時",
+      "時薪加 2/3 以上"
+     ],
+     [
+      "一天上限",
+      "含正常工時 12 小時"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Weekday overtime steps",
+    "items": [
+     [
+      "First 2 hours",
+      "At least 1/3 on top"
+     ],
+     [
+      "Hours 3 and 4",
+      "At least 2/3 on top"
+     ],
+     [
+      "Daily limit",
+      "12 hours including normal time"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "flow",
+   "zh": {
+    "title": "未休特休變工資",
+    "items": [
+     [
+      "年度終結或離職",
+      "清點未休日數"
+     ],
+     [
+      "一日工資",
+      "月薪 ÷ 30"
+     ],
+     [
+      "未休日數 × 一日工資",
+      "應發金額"
+     ],
+     [
+      "發放",
+      "約定發薪日或 30 日內"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Unused leave turned into pay",
+    "items": [
+     [
+      "Year end or leaving",
+      "Count the unused days"
+     ],
+     [
+      "One day's wage",
+      "Monthly wage ÷ 30"
+     ],
+     [
+      "Unused days × daily wage",
+      "Amount due"
+     ],
+     [
+      "Payment",
+      "Agreed payday or within 30 days"
+     ]
+    ]
+   }
+  }
+ ]
+}

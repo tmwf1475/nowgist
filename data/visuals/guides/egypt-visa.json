@@ -1,5 +1,5 @@
 {
- "source": "617b5123d1840bb8",
+ "source": "61877d7c7e724548",
  "visuals": [
   {
    "type": "compare",
@@ -37,36 +37,89 @@
   {
    "type": "flow",
    "zh": {
-    "title": "用電子簽入境前後",
+    "title": "赴摩洛哥的簽證函流程",
     "items": [
      [
-      "確認護照效期",
-      "自抵達日起至少 6 個月"
+      "行前申請簽證確認函",
+      "A4 文件，不是貼在護照上的簽證"
      ],
      [
-      "列印 e-Visa",
-      "並準備旅遊行程表"
+      "拍照備份",
+      "出境時會收回"
      ],
      [
-      "入境時帶列印本",
-      ""
+      "入境看章戳",
+      "停留天數以機場章戳為準，常見 14–15 天"
+     ],
+     [
+      "出境交回",
+      "查驗收回，交不出可能無法出境"
      ]
     ]
    },
    "en": {
-    "title": "Entering with an e-Visa",
+    "title": "Using the visa confirmation letter",
     "items": [
      [
-      "Check passport validity",
-      "At least 6 months from the day of arrival"
+      "Apply for the letter before travel",
+      "An A4 document, not a visa stuck in the passport"
      ],
      [
-      "Print the e-Visa",
-      "Also prepare your travel itinerary"
+      "Photograph a backup",
+      "It is collected when you leave"
      ],
      [
-      "Carry the printout at entry",
-      ""
+      "Check your entry stamp",
+      "The airport stamp sets your length of stay, commonly 14–15 days"
+     ],
+     [
+      "Hand it in on departure",
+      "It is checked and collected; without it you may be unable to leave"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "flow",
+   "zh": {
+    "title": "赴南非出發前準備",
+    "items": [
+     [
+      "檢查護照",
+      "效期 6 個月以上、內頁 2 頁以上空白，否則遣返"
+     ],
+     [
+      "不足頁數先加頁",
+      "向領事事務局或中、南、東部辦事處免費申請"
+     ],
+     [
+      "帶未滿 18 歲子女備妥證明",
+      "完整出生證明（台灣可用英文戶籍謄本）"
+     ],
+     [
+      "完成 SARS 線上旅客申報",
+      "2026 年 7 月 1 日起實施，出入境前要完成"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Preparing for South Africa",
+    "items": [
+     [
+      "Check your passport",
+      "At least 6 months' validity and 2 blank pages, or you will be sent back"
+     ],
+     [
+      "Add pages if needed",
+      "Free at the Bureau of Consular Affairs or its Central, Southern or Eastern office"
+     ],
+     [
+      "Travelling with children under 18",
+      "Bring a full birth certificate (an English household registration transcript works for Taiwan)"
+     ],
+     [
+      "File the SARS online traveller declaration",
+      "In force since July 1, 2026; complete it before entering or leaving"
      ]
     ]
    }

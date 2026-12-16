@@ -17,45 +17,22 @@
    "slugs": [
     "southeast-asia-visas",
     "taiwan-passport-visa-free",
-    "passport-six-months"
-   ]
-  },
-  {
-   "zh": "各國入境登記",
-   "en": "Arrival registration by country",
-   "slugs": [
-    "singapore-arrival-card",
-    "malaysia-mdac",
-    "philippines-etravel",
-    "vietnam-evisa",
-    "indonesia-voa"
+    "taiwan-passport"
    ]
   },
   {
    "zh": "行李、現金與禁令",
    "en": "Baggage, cash and bans",
    "slugs": [
-    "vietnam-cash",
-    "vietnam-e-cigarette",
-    "power-bank-on-planes"
-   ]
-  },
-  {
-   "zh": "當地費用與景點",
-   "en": "Local fees and sights",
-   "slugs": [
-    "bali-tourist-levy",
     "bali-rules",
-    "malaysia-tourism-tax",
-    "angkor-wat-tickets"
+    "power-bank-on-planes"
    ]
   },
   {
    "zh": "出事怎麼辦",
    "en": "If something goes wrong",
    "slugs": [
-    "consular-emergency-help",
-    "overseas-theft-report"
+    "lost-passport-abroad"
    ]
   }
  ]

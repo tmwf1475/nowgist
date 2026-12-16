@@ -1,5 +1,5 @@
 {
- "source": "2fba492b4b2fe520",
+ "source": "659f9da6aa665e93",
  "visuals": [
   {
    "type": "timeline",
@@ -34,6 +34,96 @@
      [
       "Within 3 days before arrival",
       "Foreigners submit the Thailand Digital Arrival Card (TDAC), using the official website only"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "flow",
+   "zh": {
+    "title": "泰國退稅步驟",
+    "items": [
+     [
+      "到退稅標誌商店購物",
+      "貼有「VAT REFUND FOR TOURISTS」；同天同店至少 2,000 泰銖（含稅）"
+     ],
+     [
+      "結帳時出示護照",
+      "請店員開立退稅申請表"
+     ],
+     [
+      "60 天內帶出境",
+      "購買日起 60 天內由旅客帶出泰國，限搭機離境"
+     ],
+     [
+      "機場辦理",
+      "在國際機場旅客退稅櫃檯提出，或把文件寄回泰國稅務局"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Steps for a VAT refund in Thailand",
+    "items": [
+     [
+      "Shop at a marked store",
+      "Look for VAT REFUND FOR TOURISTS; at least 2,000 baht (VAT included) per store per day"
+     ],
+     [
+      "Show your passport at checkout",
+      "Ask the staff to issue the refund application form"
+     ],
+     [
+      "Take the goods out within 60 days",
+      "You must carry them out of Thailand within 60 days of purchase, departing by air"
+     ],
+     [
+      "File at the airport",
+      "Use the VAT Refund for Tourists counter at an international airport, or mail the documents to the Thai Revenue Department"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "compare",
+   "zh": {
+    "title": "泰國承認的駕照",
+    "items": [
+     [
+      "泰國駕照",
+      "依泰國法律核發的駕照"
+     ],
+     [
+      "國際駕照（IDP）",
+      "需符合國際協定"
+     ],
+     [
+      "東協國家駕照",
+      "東協國家的本國駕照；台灣不是東協成員"
+     ],
+     [
+      "台灣的國際駕照",
+      "官方資料沒有明講是否被承認，出發前向駐泰國台北經濟文化辦事處或租車公司確認"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Driving licences Thailand recognizes",
+    "items": [
+     [
+      "Thai licence",
+      "A licence issued under Thai law"
+     ],
+     [
+      "International Driving Permit (IDP)",
+      "Must be valid under international agreements"
+     ],
+     [
+      "ASEAN licence",
+      "A licence from an ASEAN member country; Taiwan is not a member"
+     ],
+     [
+      "Taiwan's international permit",
+      "The official material does not say if it is accepted; confirm with the Taipei Economic and Cultural Office in Thailand or the rental company"
      ]
     ]
    }

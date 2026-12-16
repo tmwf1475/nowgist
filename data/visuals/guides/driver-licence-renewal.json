@@ -1,0 +1,42 @@
+{
+ "source": "e5b5039c0dd00747",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "駕照要不要換或審驗",
+    "items": [
+     [
+      "普通駕照",
+      "原則免換"
+     ],
+     [
+      "職業（未滿 60）",
+      "每 3 年審驗"
+     ],
+     [
+      "職業（60 以上）",
+      "每年審驗"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Renewal and checks",
+    "items": [
+     [
+      "Ordinary licence",
+      "No renewal in general"
+     ],
+     [
+      "Professional under 60",
+      "Every 3 years"
+     ],
+     [
+      "Professional 60+",
+      "Every year"
+     ]
+    ]
+   }
+  }
+ ]
+}

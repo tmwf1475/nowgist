@@ -1,0 +1,50 @@
+{
+ "source": "aa90ed716ca2f515",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "7 天退貨",
+    "items": [
+     [
+      "收到貨",
+      "起算 7 日"
+     ],
+     [
+      "寄回或書面",
+      "保留證明"
+     ],
+     [
+      "視為解除",
+      "不必理由"
+     ],
+     [
+      "例外",
+      "依公告"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Returning within 7 days",
+    "items": [
+     [
+      "Goods arrive",
+      "7 days start"
+     ],
+     [
+      "Return or write",
+      "Keep proof"
+     ],
+     [
+      "Cancelled",
+      "No reason needed"
+     ],
+     [
+      "Exceptions",
+      "As announced"
+     ]
+    ]
+   }
+  }
+ ]
+}

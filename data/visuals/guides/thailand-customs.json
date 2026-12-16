@@ -1,5 +1,5 @@
 {
- "source": "d088ee7a6533daae",
+ "source": "3cf0b5d705feb06b",
  "visuals": [
   {
    "type": "compare",
@@ -42,6 +42,80 @@
      [
       "Over the limit without a permit",
       "All items are confiscated, plus a fine of 4 times their value"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "compare",
+   "zh": {
+    "title": "泰國電子菸違規的可能後果",
+    "items": [
+     [
+      "使用",
+      "可能被逮捕並面臨刑期，或處以違法物品價值數倍的罰款"
+     ],
+     [
+      "走私進口",
+      "最高可處 10 年有期徒刑或商品價格 5 倍罰金"
+     ],
+     [
+      "持有或收受",
+      "屬於協助藏匿違禁品，也會觸法"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Possible consequences of e-cigarette offences in Thailand",
+    "items": [
+     [
+      "Using one",
+      "Possible arrest and jail time, or a fine several times the value of the illegal items"
+     ],
+     [
+      "Smuggling them in",
+      "Up to 10 years in prison or a fine of 5 times the product price"
+     ],
+     [
+      "Possessing or accepting one",
+      "Counts as helping conceal prohibited goods, which also breaks the law"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "compare",
+   "zh": {
+    "title": "大麻花：可以與不可以",
+    "items": [
+     [
+      "沒有泰國合格處方",
+      "不得使用、購買、攜帶大麻花"
+     ],
+     [
+      "持有泰國合格處方",
+      "合格醫療人員開立的有效處方，以不超過 30 天用量為限"
+     ],
+     [
+      "帶回台灣",
+      "大麻在台灣是第二級毒品，絕對不要帶回來"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Cannabis flower: what is and is not allowed",
+    "items": [
+     [
+      "Without a valid Thai prescription",
+      "You may not use, buy or carry cannabis flower"
+     ],
+     [
+      "With a valid Thai prescription",
+      "It must be issued by a qualified medical practitioner in Thailand, and no more than a 30-day supply"
+     ],
+     [
+      "Bringing it back to Taiwan",
+      "Cannabis is a Category 2 drug in Taiwan; never bring it back"
      ]
     ]
    }

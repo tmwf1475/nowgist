@@ -2,12 +2,12 @@
 import Base from '../../layouts/Base.astro';
 import GuideCards from '../GuideCards.astro';
 import { guidesFor } from '../../lib/localized';
-import { destinationHref, destinationLabel, destinationOf, featuredGuides, topicHref, topicLabel, usedDestinations, usedTopics } from '../../lib/guide-taxonomy';
+import { destinationHref, destinationLabel, destinationOf, featuredGuides, travelOnly, topicHref, topicLabel, usedDestinations, usedTopics } from '../../lib/guide-taxonomy';
 import type { Locale } from '../../lib/i18n';
 
 interface Props { locale: Locale }
 const { locale } = Astro.props;
-const guides = guidesFor(locale);
+const guides = travelOnly(guidesFor(locale));
 const destinations = usedDestinations(guides);
 const topics = usedTopics(guides);
 const featured = featuredGuides(guides).slice(0, 6);

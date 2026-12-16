@@ -1,0 +1,34 @@
+---
+import Base from '../../layouts/Base.astro';
+import GuideCards from '../GuideCards.astro';
+import { guidesFor } from '../../lib/localized';
+import { lifeOnly, topicHref, topicLabel, topicOf, usedTopics } from '../../lib/guide-taxonomy';
+import type { Locale } from '../../lib/i18n';
+
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const guides = lifeOnly(guidesFor(locale));
+const groups = usedTopics(guides).map((t) => ({ id: t, guides: guides.filter((g) => topicOf(g) === t) }));
+const L = {
+  zh: {
+    title: '生活指南：連假、稅務、勞工權益與生活手續 | NowGist',
+    description: '台灣的連假行事曆、稅務發票、薪資勞健保、防詐與生活手續重點整理，依官方公開資料撰寫，每篇附來源與查核日期。',
+    heading: '生活指南', intro: `連假怎麼排、稅什麼時候繳、薪水怎麼算。共 ${guides.length} 篇，每篇都附來源與查核日期。`, preparing: '文章整理中。',
+  },
+  en: {
+    title: 'Life guides for Taiwan: holidays, tax, work and paperwork | NowGist',
+    description: 'Taiwan holidays, tax and invoices, pay and labour insurance, scams and everyday paperwork, with official sources and check dates.',
+    heading: 'Life guides', intro: `Holidays, tax deadlines, pay and paperwork in Taiwan. ${guides.length} guides, each with sources and a check date.`, preparing: 'Guides are being prepared.',
+  },
+}[locale];
+---
+<Base title={L.title} description={L.description} locale={locale} noindex={guides.length === 0} wide>
+  <h1>{L.heading}</h1>
+  <p>{guides.length === 0 ? L.preparing : L.intro}</p>
+  {groups.map((g) => (
+    <section>
+      <h2><a href={topicHref(g.id, locale)}>{topicLabel(g.id, locale)}</a></h2>
+      <GuideCards locale={locale} guides={g.guides} />
+    </section>
+  ))}
+</Base>

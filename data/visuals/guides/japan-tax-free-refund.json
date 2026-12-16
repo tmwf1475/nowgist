@@ -1,5 +1,5 @@
 {
- "source": "baee9f32cf2d354b",
+ "source": "827a10b01506adca",
  "visuals": [
   {
    "type": "timeline",
@@ -47,46 +47,71 @@
    }
   },
   {
-   "type": "flow",
+   "type": "compare",
    "zh": {
-    "title": "出境當天步驟",
+    "title": "含稅 11,000 日圓可退的稅額（日圓）",
     "items": [
      [
-      "提早到機場",
-      "手續須在搭機手續前完成"
+      "10% 商品",
+      "1,000 日圓"
      ],
      [
-      "到 Kiosk 掃描護照",
-      "部分機場可用 Visit Japan Web"
-     ],
-     [
-      "看判定結果",
-      "綠色完成；紅色到海關檢查處出示商品"
-     ],
-     [
-      "辦理搭機手續",
-      "中途放棄不算完成確認；因手續搭不上飛機不賠償"
+      "8% 商品",
+      "約 814 日圓"
      ]
     ]
    },
    "en": {
-    "title": "Steps on departure day",
+    "title": "Tax inside a 11,000 yen price",
     "items": [
      [
-      "Arrive early",
-      "The refund steps must be done before flight check-in"
+      "10% goods",
+      "1,000 yen"
      ],
      [
-      "Scan passport at the kiosk",
-      "Some airports also allow Visit Japan Web"
+      "8% goods",
+      "about 814 yen"
+     ]
+    ]
+   },
+   "values": [
+    1000,
+    814
+   ]
+  },
+  {
+   "type": "flow",
+   "zh": {
+    "title": "離境退稅流程",
+    "items": [
+     [
+      "到出境大廳終端刷護照",
+      "購買日起 90 天內；在託運行李前"
      ],
      [
-      "Read the result",
-      "Green: done. Red: show the goods at the customs inspection counter"
+      "紅燈：帶商品去檢查區",
+      "綠燈則海關確認完成"
      ],
      [
-      "Check in for your flight",
-      "Giving up midway means no confirmation; no compensation if this makes you miss your flight"
+      "完成後再託運行李",
+      "託運後無法檢查，也無法退稅"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Refund steps at departure",
+    "items": [
+     [
+      "Scan passport at the departure terminal",
+      "Within 90 days of purchase and before checking bags"
+     ],
+     [
+      "Red: take goods to inspection",
+      "Green means customs confirmation is complete"
+     ],
+     [
+      "Then check your luggage",
+      "Once bags are checked, no inspection and no refund"
      ]
     ]
    }

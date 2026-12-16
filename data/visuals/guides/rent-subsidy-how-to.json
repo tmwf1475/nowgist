@@ -1,0 +1,87 @@
+{
+ "source": "f6a5136b3862c5f9",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "申請租金補貼",
+    "items": [
+     [
+      "確認資格",
+      "無自有房屋、所得門檻"
+     ],
+     [
+      "備齊文件",
+      "租約與帳戶證明"
+     ],
+     [
+      "向縣市政府申請",
+      "公告期間內"
+     ],
+     [
+      "審查",
+      "三個月內"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Applying for the rent subsidy",
+    "items": [
+     [
+      "Check eligibility",
+      "No home owned; income limit"
+     ],
+     [
+      "Gather documents",
+      "Lease and bank account proof"
+     ],
+     [
+      "Apply to the city or county",
+      "Within the announced period"
+     ],
+     [
+      "Review",
+      "Within three months"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "compare",
+   "zh": {
+    "title": "提前終止通知期",
+    "items": [
+     [
+      "房客（法定事由）",
+      "30 日"
+     ],
+     [
+      "房東（一般事由）",
+      "30 日"
+     ],
+     [
+      "房東（重建收回）",
+      "3 個月"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Notice to end a lease early",
+    "items": [
+     [
+      "Tenant, legal grounds",
+      "30 days"
+     ],
+     [
+      "Landlord, general grounds",
+      "30 days"
+     ],
+     [
+      "Landlord, rebuilding",
+      "3 months"
+     ]
+    ]
+   }
+  }
+ ]
+}

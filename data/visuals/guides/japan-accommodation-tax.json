@@ -1,5 +1,5 @@
 {
- "source": "da6d1fb4df790e5e",
+ "source": "2673d5fd0b1c522e",
  "visuals": [
   {
    "type": "compare",
@@ -64,89 +64,81 @@
   {
    "type": "compare",
    "zh": {
-    "title": "大阪府：每人每晚稅額",
+    "title": "每人每次出境稅額",
     "items": [
      [
-      "未滿 5,000 日圓：不課稅",
-      ""
+      "一般：3,000 日圓",
+      "2026/7/1 起"
      ],
      [
-      "5,000 至未滿 15,000：200 日圓",
-      ""
+      "過渡措施：1,000 日圓",
+      "2026/6/30 前開立的特定機票等；改票請問航空公司"
      ],
      [
-      "15,000 至未滿 20,000：400 日圓",
-      ""
-     ],
-     [
-      "20,000 以上：500 日圓",
+      "未滿 2 歲嬰幼兒等：免徵",
       ""
      ]
     ]
    },
    "en": {
-    "title": "Osaka Prefecture: tax per person per night",
+    "title": "Tax per person per departure",
     "items": [
      [
-      "Under ¥5,000: no tax",
-      ""
+      "Standard: ¥3,000",
+      "From 7/1/2026"
      ],
      [
-      "¥5,000 to under ¥15,000: ¥200",
-      ""
+      "Transitional: ¥1,000",
+      "Certain tickets issued by 6/30/2026; ask the airline if changed or reissued"
      ],
      [
-      "¥15,000 to under ¥20,000: ¥400",
-      ""
-     ],
-     [
-      "¥20,000 or more: ¥500",
+      "Infants under 2 and others: exempt",
       ""
      ]
     ]
    }
   },
   {
-   "type": "timeline",
+   "type": "flow",
    "zh": {
-    "title": "東京都：新舊制",
+    "title": "訂房到入住",
     "items": [
      [
-      "到 2027/3/31：未滿 10,000 日圓",
-      "不課稅"
+      "看有沒有申報或許可編號",
+      "沒寫的，問清楚再訂"
      ],
      [
-      "到 2027/3/31：10,000 至未滿 15,000",
-      "100 日圓"
+      "帶護照登記",
+      "沒有日本住址的房客，業者要登記國籍與護照號碼"
      ],
      [
-      "到 2027/3/31：15,000 以上",
-      "200 日圓"
+      "看清楚住宿規定",
+      "垃圾分類、噪音與退房"
      ],
      [
-      "2027/4/1 起：住宿費的 3%",
-      "未滿 13,000 日圓不課稅；簡易宿所與民泊也納入"
+      "同住人數照訂單",
+      "不要私自增加"
      ]
     ]
    },
    "en": {
-    "title": "Tokyo: current and new rules",
+    "title": "From booking to stay",
     "items": [
      [
-      "Through 3/31/2027: under ¥10,000",
-      "No tax"
+      "Look for a notification or permit number",
+      "If none is shown, ask before booking"
      ],
      [
-      "Through 3/31/2027: ¥10,000 to under ¥15,000",
-      "¥100"
+      "Bring your passport",
+      "Hosts must record nationality and passport number of guests with no Japan address"
      ],
      [
-      "Through 3/31/2027: ¥15,000 or more",
-      "¥200"
+      "Read the house rules",
+      "Garbage sorting, noise and check-out"
      ],
      [
-      "From 4/1/2027: 3% of the room charge",
-      "No tax under ¥13,000; budget lodgings and private lodgings are also covered"
+      "Keep to the booked guest count",
+      "Do not add people on your own"
      ]
     ]
    }

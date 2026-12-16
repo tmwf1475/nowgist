@@ -1,0 +1,124 @@
+{
+ "source": "fe2d07a8f301fc1f",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "要不要扣補充保費",
+    "items": [
+     [
+      "是哪一類所得",
+      "獎金、兼職、股利等"
+     ],
+     [
+      "單次達 2 萬元",
+      "獎金看投保金額 4 倍"
+     ],
+     [
+      "有沒有免扣身分",
+      "有就先交證明"
+     ],
+     [
+      "給付單位代扣",
+      "你不用自己繳"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Is the premium taken?",
+    "items": [
+     [
+      "Which kind of income",
+      "Bonus, side job, dividends and so on"
+     ],
+     [
+      "NT$20,000 in one payment",
+      "Bonuses: four times insured salary"
+     ],
+     [
+      "Exempt status",
+      "Show proof first"
+     ],
+     [
+      "Withheld by the payer",
+      "You do not pay it yourself"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "flow",
+   "zh": {
+    "title": "年終獎金的兩種扣款",
+    "items": [
+     [
+      "公司發年終",
+      "非每月給付的薪資"
+     ],
+     [
+      "扣繳 5%",
+      "達起扣點才扣"
+     ],
+     [
+      "超過投保金額 4 倍",
+      "超過部分扣補充保費"
+     ],
+     [
+      "隔年 5 月",
+      "併入結算，多退少補"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Two deductions from a year-end bonus",
+    "items": [
+     [
+      "The company pays the bonus",
+      "Pay that is not monthly"
+     ],
+     [
+      "5% withholding",
+      "Only at or above the threshold"
+     ],
+     [
+      "Above 4 times the insured amount",
+      "Supplementary premium on the excess"
+     ],
+     [
+      "Next May",
+      "Settled in the tax return"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "compare",
+   "zh": {
+    "title": "接案報酬會扣多少稅",
+    "items": [
+     [
+      "15,000 元",
+      "免扣（1,500 元）"
+     ],
+     [
+      "30,000 元",
+      "扣 3,000 元"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Tax withheld on a fee",
+    "items": [
+     [
+      "NT$15,000",
+      "None (1,500)"
+     ],
+     [
+      "NT$30,000",
+      "NT$3,000 withheld"
+     ]
+    ]
+   }
+  }
+ ]
+}

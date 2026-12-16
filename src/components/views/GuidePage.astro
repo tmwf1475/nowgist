@@ -1,7 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import { guideHref, sitePrefix } from '../../lib/guides-href';
-import { destinationHref, destinationLabel, destinationOf, guideMetaDescription, guideTabTitle, moreLike, topicHref, topicLabel, topicOf } from '../../lib/guide-taxonomy';
+import { destinationHref, destinationLabel, destinationOf, guideMetaDescription, guideTabTitle, isLife, lifeHref, moreLike, topicHref, topicLabel, topicOf } from '../../lib/guide-taxonomy';
 import type { Guide } from '../../lib/guide-schema';
 import { htmlLang, type Locale } from '../../lib/i18n';
 import Quote from '../Quote.astro';
@@ -22,23 +22,29 @@ const url = (p: string) => new URL(p, Astro.site).href;
 const base = sitePrefix(locale);
 const L = {
   zh: {
-    crumb: '旅遊攻略', meta: `查核日期：${g.checked}。本文由 AI 協助整理自文末來源，不是親身遊記。`,
+    crumb: '旅遊攻略', meta: `查核日期：${g.checked}。資料整理自文末來源，以官方公告為準。`,
     summary: '重點整理', sectionsLabel: '本文段落', colon: '：', cite: '來源', faq: '常見問題', sources: '來源', unofficial: '（非官方來源）',
     quotes: '原文引句', related: '延伸閱讀', more: '你可能也想看', allOf: `看全部${destName}攻略`,
     trip: '這篇是這份順序整理的一部分：',
     wrong: ['發現錯誤請', '寄信告訴我們', '。'],
   },
   en: {
-    crumb: 'Travel guides', meta: `Checked on ${g.checked}. Compiled with AI assistance from the sources listed below; not a first-hand travel account.`,
+    crumb: 'Travel guides', meta: `Checked on ${g.checked}. Compiled from the sources listed below; official announcements prevail.`,
     summary: 'Key points', sectionsLabel: 'In this guide', colon: ': ', cite: 'Source', faq: 'Questions', sources: 'Sources', unofficial: ' (unofficial source)',
     quotes: 'Official wording (translated)', related: 'Related guides', more: 'You may also like', allOf: `All guides: ${destName}`,
     trip: 'Part of this step-by-step list: ',
     wrong: ['Found a mistake? ', 'Email us', '.'],
   },
 }[locale];
+const life = isLife(g);
+const lifeName = locale === 'en' ? 'Life guides' : '生活指南';
+const meta = life
+  ? (locale === 'en' ? `Checked on ${g.checked}. Compiled from the sources listed below; official announcements prevail.` : `查核日期：${g.checked}。資料整理自文末來源，以官方公告為準。`)
+  : L.meta;
 const crumbs = [
-  { name: L.crumb, path: `${base}/guides/` },
-  { name: destName, path: destinationHref(dest.id, locale) },
+  ...(life
+    ? [{ name: lifeName, path: lifeHref(locale) }, { name: topicLabel(topic, locale), path: topicHref(topic, locale) }]
+    : [{ name: L.crumb, path: `${base}/guides/` }, { name: destName, path: destinationHref(dest.id, locale) }]),
   { name: g.title, path: guideHref(g.slug, locale) },
 ];
 const jsonLd = JSON.stringify([
@@ -61,9 +67,9 @@ const jsonLd = JSON.stringify([
 ---
 <Base title={guideTabTitle(g, locale)} description={description} locale={locale} noAlternate={noAlternate} ogType="article">
   <script type="application/ld+json" is:inline set:html={jsonLd}></script>
-  <p><a href={`${base}/guides/`}>{L.crumb}</a> › <a href={destinationHref(dest.id, locale)}>{destName}</a> › <a href={topicHref(topic, locale)}>{topicLabel(topic, locale)}</a></p>
+  <p>{crumbs.slice(0, -1).map((c, i) => <>{i > 0 && ' › '}<a href={c.path}>{c.name}</a></>)}{!life && <> › <a href={topicHref(topic, locale)}>{topicLabel(topic, locale)}</a></>}</p>
   <h1>{g.title}</h1>
-  <p class="meta">{L.meta}</p>
+  <p class="meta">{meta}</p>
 
   {trips.length > 0 && <p class="meta">{L.trip}{trips.map((j, i) => <>{i > 0 && (locale === 'en' ? ', ' : '、')}<a href={`${base}/journeys/${j.id}/`}>{j[locale].title}</a></>)}</p>}
 
@@ -137,7 +143,7 @@ const jsonLd = JSON.stringify([
     <>
       <h2>{L.more}</h2>
       <ul>{more.map((r) => <li><a href={guideHref(r.slug, locale)}>{r.title}</a></li>)}</ul>
-      <p><a href={destinationHref(dest.id, locale)}>{L.allOf}</a></p>
+      <p>{life ? <a href={lifeHref(locale)}>{lifeName}</a> : <a href={destinationHref(dest.id, locale)}>{L.allOf}</a>}</p>
     </>
   )}
   <p class="meta">{L.wrong[0]}<a href="mailto:contact@nowgist.com?subject={encodeURIComponent(g.title)}">{L.wrong[1]}</a>{L.wrong[2]}</p>

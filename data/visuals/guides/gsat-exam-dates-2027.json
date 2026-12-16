@@ -1,0 +1,79 @@
+{
+ "source": "0cbaf7338cbefd3e",
+ "visuals": [
+  {
+   "type": "timeline",
+   "zh": {
+    "title": "2027 大考時間",
+    "items": [
+     [
+      "1 月 22～24 日",
+      "學測"
+     ],
+     [
+      "6 月 3～15 日",
+      "分科報名（暫定）"
+     ],
+     [
+      "7 月 10～11 日",
+      "分科測驗（暫定）"
+     ]
+    ]
+   },
+   "en": {
+    "title": "University entrance exams in 2027",
+    "items": [
+     [
+      "January 22–24",
+      "GSAT"
+     ],
+     [
+      "June 3–15",
+      "Subject test sign-up (provisional)"
+     ],
+     [
+      "July 10–11",
+      "Subject tests (provisional)"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "timeline",
+   "zh": {
+    "title": "就學貸款時間",
+    "items": [
+     [
+      "註冊前",
+      "向銀行申貸"
+     ],
+     [
+      "畢業後",
+      "寬限"
+     ],
+     [
+      "滿 2 年次日起",
+      "分期償還"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Student loan timeline",
+    "items": [
+     [
+      "Before registration",
+      "Apply at the bank"
+     ],
+     [
+      "After graduation",
+      "Grace period"
+     ],
+     [
+      "From two years after",
+      "Repay monthly"
+     ]
+    ]
+   }
+  }
+ ]
+}

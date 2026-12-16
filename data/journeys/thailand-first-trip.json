@@ -16,7 +16,7 @@
    "en": "Can you go, and is your passport enough",
    "slugs": [
     "taiwan-passport-visa-free",
-    "passport-six-months",
+    "taiwan-passport",
     "thailand-arrival-card"
    ]
   },
@@ -25,32 +25,14 @@
    "en": "Packing and banned items",
    "slugs": [
     "thailand-customs",
-    "thailand-e-cigarette",
-    "thailand-cannabis",
     "power-bank-on-planes"
-   ]
-  },
-  {
-   "zh": "在泰國生活",
-   "en": "Daily life in Thailand",
-   "slugs": [
-    "thailand-alcohol",
-    "thailand-driving"
-   ]
-  },
-  {
-   "zh": "買東西與離境",
-   "en": "Shopping and leaving",
-   "slugs": [
-    "thailand-vat-refund"
    ]
   },
   {
    "zh": "出事怎麼辦",
    "en": "If something goes wrong",
    "slugs": [
-    "consular-emergency-help",
-    "overseas-theft-report",
+    "lost-passport-abroad",
     "travel-insurance-types"
    ]
   }

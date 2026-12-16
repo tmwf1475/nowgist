@@ -1,5 +1,5 @@
 {
- "source": "3588bd686b139278",
+ "source": "741eaab095548041",
  "visuals": [
   {
    "type": "compare",
@@ -26,6 +26,80 @@
      [
       "ETIAS: not yet in force",
       "No applications now; once live it costs EUR 20, stays of up to 90 days; the start date will be announced months ahead"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "flow",
+   "zh": {
+    "title": "怎麼檢查有沒有超過 90/180",
+    "items": [
+     [
+      "先確認適不適用",
+      "持歐盟居留證或長期簽證者不適用"
+     ],
+     [
+      "看簽證貼紙",
+      "核准停留少於 90 天就以貼紙為準，不用計算器"
+     ],
+     [
+      "往回推 180 天",
+      "加總這段期間在申根區的天數，最多 90 天"
+     ],
+     [
+      "用歐盟官方計算器",
+      "查停留是否合規，或估算某天入境能待多久"
+     ]
+    ]
+   },
+   "en": {
+    "title": "How to check the 90/180 limit",
+    "items": [
+     [
+      "See whether the rule applies",
+      "It does not apply to holders of an EU residence permit or long-stay visa"
+     ],
+     [
+      "Read your visa sticker",
+      "If it allows fewer than 90 days, follow the sticker and do not use the calculator"
+     ],
+     [
+      "Look back 180 days",
+      "Add up your days in the Schengen area in that window: 90 at most"
+     ],
+     [
+      "Use the official EU calculator",
+      "Check compliance, or estimate how long you can stay from a given entry date"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "compare",
+   "zh": {
+    "title": "從非歐盟國家帶食物入境歐盟",
+    "items": [
+     [
+      "不得攜帶",
+      "任何肉類或乳製品"
+     ],
+     [
+      "可限量攜帶",
+      "蔬果、蛋、蛋製品、蜂蜜"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Food you bring into the EU from outside it",
+    "items": [
+     [
+      "Not allowed",
+      "Any meat or dairy products"
+     ],
+     [
+      "Allowed in limited amounts",
+      "Fruit and vegetables, eggs, egg products and honey"
      ]
     ]
    }

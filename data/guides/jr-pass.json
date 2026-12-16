@@ -1,19 +1,21 @@
 {
   "slug": "jr-pass",
-  "title": "Japan Rail Pass 價格：網路購買與海外代理不一樣",
-  "description": "全國版 JR Pass 普通車廂 7 天：官網線上 50,000 日圓、海外代理 53,000 日圓（2026/10/1 起的價格）。",
+  "title": "JR Pass 與新幹線：周遊券資格、大型行李預約",
+  "description": "JR Pass 誰能買、怎麼用，以及新幹線特大行李要預約的規定。",
   "region": "日本",
   "topic": "transport",
-  "checked": "2026-12-14",
+  "checked": "2026-12-16",
   "summary": [
     "普通車廂 7 天：官網線上 50,000 日圓，海外指定代理 53,000 日圓。",
     "兒童（6 至 11 歲）約為半價。",
     "官網維持舊價是限期措施，結束時間另行公告。",
-    "搭 NOZOMI、MIZUHO 要另外購買專用票。"
+    "三邊合計 160 公分以下：直接帶上車。",
+    "超過 160 到 250 公分：要預約「特大荷物スペースつき座席」，不加價。",
+    "沒預約就帶上車，手續費 1,000 日圓（含稅）。"
   ],
   "sections": [
     {
-      "heading": "大人價格",
+      "heading": "JR Pass：大人價格",
       "blocks": [
         {
           "type": "table",
@@ -76,11 +78,95 @@
       ]
     },
     {
-      "heading": "划不划算",
+      "heading": "JR Pass：划不划算",
       "blocks": [
         {
           "type": "p",
           "text": "把你行程中的新幹線單程票價加總，和上表比較；只在一個地區移動的話，也可以看各 JR 公司的區域周遊券。"
+        }
+      ]
+    },
+    {
+      "heading": "大型行李：尺寸對照",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "三邊合計",
+            "能不能帶"
+          ],
+          "rows": [
+            [
+              "160 公分以下",
+              "可以"
+            ],
+            [
+              "超過 160 到 250 公分",
+              "要預約特大行李座位（不加價）"
+            ],
+            [
+              "超過 250 公分",
+              "不能帶上車"
+            ]
+          ],
+          "sources": [
+            "jr"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "大型行李：注意",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "特大行李座位在部分指定席車廂最後排，沒有這種座位的自由席與部分車廂不能帶特大行李。",
+          "sources": [
+            "jr"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "運動用品、樂器、輪椅、嬰兒車等不需事先預約。",
+          "sources": [
+            "jr"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "兒童票的年齡算法",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "兒童指使用時 6 到 11 歲；12 歲以上的小學生算大人。但在網路或海外代理購買時，如果付款日（或兌換券開立日）當天是 11 歲，之後滿 12 歲仍以兒童計。",
+          "sources": [
+            "price"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "搭 NOZOMI、MIZUHO 要另外買票",
+      "blocks": [
+        {
+          "type": "warn",
+          "text": "在東海道、山陽、九州新幹線搭「NOZOMI」或「MIZUHO」列車，要另外購買只賣給 JR Pass 持有者的專用券。",
+          "sources": [
+            "price"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "大行李沒預約會怎樣",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "三邊合計超過 160 公分的特大行李要在買票時一併預約，不加價。沒預約就帶上車，會收 1,000 日圓（含稅）手續費；運動用品、樂器、輪椅、嬰兒車不論大小都不用預約。",
+          "sources": [
+            "jr"
+          ]
         }
       ]
     }
@@ -108,7 +194,9 @@
         "14-day 116,000 YEN 58,000 YEN 84,000 YEN 42,000 YEN",
         "21-day 147,000 YEN 74,000 YEN 105,000 YEN 53,000 YEN",
         "When using “NOZOMI” or “MIZUHO”",
-        "those aged 6 to 11"
+        "those aged 6 to 11",
+        "“Children” are defined as those aged 6 to 11 at the time of use",
+        "you need to have a special ticket issuable only to JAPAN RAIL PASS holders"
       ]
     },
     {
@@ -120,10 +208,25 @@
         "For purchases made on or after October 1, 2026",
         "price-freeze period for our online purchasing service"
       ]
+    },
+    {
+      "id": "jr",
+      "name": "JR 東海：行李須知",
+      "url": "https://railway.jr-central.co.jp/oversized-baggage/",
+      "official": true,
+      "quotes": [
+        "3辺の合計が160cm超250cm",
+        "事前予約せず特⼤荷物を⾞内に持ち込みされた場合、所定の⼿数料（1,000円・税込）",
+        "250cm～ 持込不可",
+        "追加料金不要",
+        "車いす・ベビーカー等については、そのサイズに関わらず事前のご予約は不要です",
+        "所定の手数料（1,000円・税込）をいただきます"
+      ]
     }
   ],
   "related": [
     "japan-accommodation-tax",
-    "suica-card"
+    "suica-card",
+    "japan-emergency"
   ]
 }

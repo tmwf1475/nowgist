@@ -1,19 +1,19 @@
 {
   "slug": "car-rental-abroad",
-  "title": "歐洲租車保險與事故：第三人責任之外要看條款",
-  "description": "歐盟租車租金應含第三人責任險，車損、失竊等是選配；事故要拍照、記資料、通知保險公司。",
+  "title": "歐洲自駕與鐵路：租車、冰島、西班牙罰單與歐洲火車通行證",
+  "description": "國外租車注意事項、冰島道路規定、西班牙罰單與 Eurail 訂位。",
   "region": "歐洲",
   "topic": "transport",
-  "checked": "2026-12-14",
+  "checked": "2026-12-16",
   "summary": [
     "第三人責任險在歐盟有效，應含在租金內。",
-    "車損、失竊、駕駛傷害是加購。",
-    "事故填表、拍照、找證人或警察報告。",
-    "別隨便承認責任。"
+    "F 路需合適車款，先查是否開放。",
+    "限 DGT 開的罰單。",
+    "部分直達高速列車和夜車要另外買訂位。"
   ],
   "sections": [
     {
-      "heading": "保險",
+      "heading": "租車：保險",
       "blocks": [
         {
           "type": "p",
@@ -32,7 +32,7 @@
       ]
     },
     {
-      "heading": "事故處理",
+      "heading": "租車：事故處理",
       "blocks": [
         {
           "type": "list",
@@ -43,6 +43,145 @@
             "即使不理賠也要通知保險公司。",
             "不同意內容就不要簽。"
           ],
+          "sources": [
+            "accident"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "冰島：高地路",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Safetravel：並非所有四輪驅動車都能走 F 路；渡河造成的車損沒有保險承保，風險自負。",
+          "sources": [
+            "st"
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "不確定能不能渡河就折返。",
+          "sources": [
+            "st"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "冰島：日常規則",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "前後座都要繫安全帶。",
+            "全年開大燈，不可只靠自動模式。",
+            "不要把車停在路中或路肩拍照。"
+          ],
+          "sources": [
+            "tips"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "西班牙罰單：折扣",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "DGT：收到通知次日起 20 個自然日內可付 50%，適用多數違規。",
+          "sources": [
+            "dgt"
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "提出申訴即失去 50% 折扣，敗訴須繳全額。",
+          "sources": [
+            "dgt"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "西班牙罰單：租車族",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "保留租車合約與罰單。",
+            "詢問租車公司是否另收處理費。"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "火車訂位：訂位規則",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "官方說明：使用通行券時，直達高速列車、夜車等部分列車需要另外購買座位預約。",
+          "sources": [
+            "eur"
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "例如倫敦到歐陸的 Eurostar 必須訂位，且給通行券旅客的名額有限。",
+          "sources": [
+            "eur"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "火車訂位：實用建議",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "排行程時先查哪幾段必須訂位。",
+            "熱門路線盡早訂。",
+            "不想訂位可找區間慢車，但耗時較久。"
+          ],
+          "sources": [
+            "eur"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "租車：訂車前看清楚是跟誰訂",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "租車公司和仲介平台不一樣。仲介本身不提供車，只是替你向租車公司訂；發生爭議時，除非契約另有約定，負責履行契約的是租車公司。",
+          "sources": [
+            "rental"
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "在歐盟透過網路、電話或電子郵件訂車，沒有當然的取消退款權，也不適用 14 天猶豫期；能不能取消看租車公司條款。",
+          "sources": [
+            "rental"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "歐盟規定禁止因為你的國籍或居住國而給不同待遇，例如知道你住哪裡就抬高價格。",
+          "sources": [
+            "rental"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "出車禍適用哪國法律",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "在國外發生事故，適用事故發生地的法律，求償程序可能和你熟悉的不同。緊急狀況在歐盟可以用任何電話免費打緊急號碼。對事故經過看法一致才簽聲明表，不要承認責任。",
           "sources": [
             "accident"
           ]
@@ -60,7 +199,8 @@
       "quotes": [
         "needs to be covered by the third party liability insurance, which is valid in all EU countries",
         "This insurance should be included in the rental price",
-        "Make sure you know what damage your insurance contract covers"
+        "Make sure you know what damage your insurance contract covers",
+        "Car hire is not covered by EU rules entitling you to a 14-day cooling off period."
       ]
     },
     {
@@ -71,12 +211,58 @@
       "quotes": [
         "European Accident Statement",
         "do not admit liability",
-        "You must report the accident to your insurance company even if you don"
+        "You must report the accident to your insurance company even if you don",
+        "the law of the country where the accident took"
+      ]
+    },
+    {
+      "id": "st",
+      "name": "Safetravel：高地駕駛",
+      "url": "https://safetravel.is/driving/summer/highland-driving/",
+      "official": true,
+      "quotes": [
+        "no insurance covers any damage of a vehicle while crossing a river",
+        "not all 4WD vehicles are good for the F-roads",
+        "Off-road driving is strictly forbidden"
+      ]
+    },
+    {
+      "id": "tips",
+      "name": "Safetravel：冰島駕駛 12 招",
+      "url": "https://safetravel.is/top-12-tips-for-driving-in-iceland",
+      "official": true,
+      "quotes": [
+        "All passengers are required to wear seatbelts at all times",
+        "All year round you need headlights",
+        "No stopping in the middle or on the side of the road for photos"
+      ]
+    },
+    {
+      "id": "dgt",
+      "name": "西班牙交通總局 DGT：繳納罰款",
+      "url": "https://sede.dgt.gob.es/es/multas/pago-de-multas/",
+      "official": true,
+      "quotes": [
+        "En el caso de la multa sea de la DGT, en el plazo de 20 días naturales",
+        "con una reducción del 50%",
+        "pierdes el derecho al descuento del 50%"
+      ]
+    },
+    {
+      "id": "eur",
+      "name": "Interrail／Eurail：座位預約說明",
+      "url": "https://www.eurail.com/en/book-reservations/all-about-seat-reservations",
+      "official": true,
+      "quotes": [
+        "some trains such as direct high-speed trains and night trains will require you to purchase an additional seat reservation",
+        "Most high-speed trains will require you to make a reservation",
+        "Eurostar",
+        "travelling will take longer"
       ]
     }
   ],
   "related": [
     "japan-driving-license",
-    "iceland-driving"
+    "europe-ees-etias"
   ]
 }

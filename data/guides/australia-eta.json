@@ -1,19 +1,21 @@
 {
   "slug": "australia-eta",
-  "title": "澳洲 ETA：台灣旅客用手機 App 申請",
-  "description": "持含身分證字號的台灣護照可用 AustraliaETA App 申請赴澳簽證，效期 1 年、單次最長停留 3 個月。",
+  "title": "紐澳入境攻略：澳洲 ETA、紐西蘭 NZeTA 與生物安全",
+  "description": "澳洲 ETA 與紐西蘭 NZeTA 申請方式，以及紐西蘭嚴格的生物安全申報。",
   "region": "紐澳",
   "topic": "entry",
-  "checked": "2026-12-14",
+  "checked": "2026-12-16",
   "summary": [
     "含國民身分證統一編號的台灣護照可申請。",
     "用手機 App「AustraliaETA」自行申請。",
-    "效期 1 年，單次停留不超過 3 個月。",
-    "適用觀光、探親訪友或商務訪問。"
+    "台灣旅客須為台灣的永久居民並持台灣護照（以護照上的身分證字號確認）。",
+    "NZeTA：App 申請 NZD 17、網頁 NZD 23；另加 IVL NZD 100。",
+    "帶了食物就申報。",
+    "不小心漏報也會罰 400 紐元。"
   ],
   "sections": [
     {
-      "heading": "重點",
+      "heading": "澳洲 ETA",
       "blocks": [
         {
           "type": "table",
@@ -55,6 +57,114 @@
           ]
         }
       ]
+    },
+    {
+      "heading": "紐西蘭 NZeTA：費用",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "項目",
+            "金額"
+          ],
+          "rows": [
+            [
+              "NZeTA（手機 App）",
+              "NZD 17"
+            ],
+            [
+              "NZeTA（網頁）",
+              "NZD 23"
+            ],
+            [
+              "國際旅客保育及觀光稅（IVL）",
+              "NZD 100"
+            ]
+          ],
+          "sources": [
+            "app"
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "被拒絕入境核發簽證時，NZeTA 費用不退。",
+          "sources": [
+            "waiver"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "紐西蘭 NZeTA：效期與停留",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "旅客的 NZeTA 效期 2 年，期間可多次入境，每次最長 3 個月；任何 12 個月內最多停留 6 個月。",
+          "sources": [
+            "nzeta"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "請在出發前至少 72 小時申請。",
+          "sources": [
+            "app"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "生物安全：罰則",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "情況",
+            "後果"
+          ],
+          "rows": [
+            [
+              "申報不實（含無心）",
+              "400 紐元即時罰款（不會留犯罪紀錄）"
+            ],
+            [
+              "蓄意走私定罪",
+              "最高 10 萬紐元及 5 年徒刑"
+            ]
+          ],
+          "sources": [
+            "mpi"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "生物安全：避免被罰",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "打包時確認行李（含同行小孩的）裡有什麼。",
+            "有食物、植物、動物產品就申報。",
+            "不想申報的，入境時丟進指定回收桶。"
+          ],
+          "sources": [
+            "mpi"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "紐西蘭 NZeTA 的效期與護照要求",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "NZeTA 有效期間內可多次入境，一般旅客效期 2 年（航空組員 5 年）。護照要在預定離境日之後至少還有 3 個月效期。需要靠他人贊助旅費的人不符合 NZeTA 條件，要先申請簽證。",
+          "sources": [
+            "nzeta"
+          ]
+        }
+      ]
     }
   ],
   "faq": [],
@@ -80,10 +190,55 @@
         "Download the Australian ETA app for free",
         "If you wish to travel to Australia for other purposes"
       ]
+    },
+    {
+      "id": "app",
+      "name": "紐西蘭移民局：NZeTA 申請網站",
+      "url": "https://nzeta.immigration.govt.nz/",
+      "official": true,
+      "quotes": [
+        "NZD $23 for NZeTA, if applying on the web, or NZD $17 for NZeTA, if applying on the mobile app",
+        "NZD $100 for the International Visitor Conservation and Tourism",
+        "Most NZeTA requests are processed within 72 hours"
+      ]
+    },
+    {
+      "id": "nzeta",
+      "name": "紐西蘭移民局：NZeTA 說明",
+      "url": "https://www.immigration.govt.nz/visas/new-zealand-electronic-travel-authority-nzeta/",
+      "official": true,
+      "quotes": [
+        "An NZeTA is valid for 2 years for travellers",
+        "You can only be in New Zealand for up to 6 months within any 12-month period",
+        "visit for up to 3 months at a time",
+        "Your passport must be valid for at least 3 months after the date you intend to leave New Zealand."
+      ]
+    },
+    {
+      "id": "waiver",
+      "name": "紐西蘭移民局：免簽入境",
+      "url": "https://www.immigration.govt.nz/visas/visa-waiver-visitor-visa/",
+      "official": true,
+      "quotes": [
+        "if you are a permanent resident of Taiwan and travel on a Taiwan passport",
+        "personal identity number",
+        "There is no refund of the NZeTA fee"
+      ]
+    },
+    {
+      "id": "mpi",
+      "name": "紐西蘭初級產業部 MPI：未申報的後果",
+      "url": "https://www.mpi.govt.nz/bring-send-to-nz/bringing-and-posting-items-to-nz/what-happens-if-you-fail-to-declare",
+      "official": true,
+      "quotes": [
+        "NZD$400 infringement fee",
+        "You do not get a criminal conviction",
+        "fined up to NZD$100,000 and be sentenced to up to 5 years in prison"
+      ]
     }
   ],
   "related": [
-    "new-zealand-nzeta",
-    "usa-esta"
+    "usa-esta",
+    "canada-eta"
   ]
 }

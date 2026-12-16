@@ -1,19 +1,21 @@
 {
   "slug": "japan-onsen-tattoo",
-  "title": "有刺青能泡日本溫泉嗎：看旅館，先問再訂",
-  "description": "日本觀光廳：各旅館對刺青的做法差異很大，有的不限制、有的看大小，也有貸切風呂可選。",
+  "title": "日本旅遊常見規定：刺青泡湯、飲酒年齡、富士山、空拍機與上網",
+  "description": "刺青能不能泡湯、幾歲能喝酒、澀谷路上飲酒、富士山登山規定、空拍機與 SIM 卡辦理。",
   "region": "日本",
   "topic": "local",
   "checked": "2026-12-14",
   "summary": [
     "各家旅館規定不同，沒有全國統一答案。",
-    "有的完全不限制，有的小範圍可以。",
-    "貸切風呂或房內浴池通常是替代方案。",
-    "下水前先洗身體。"
+    "未滿 20 歲不能喝酒。",
+    "全年適用，不只萬聖節和跨年。",
+    "以下是 2026 年度規定；2027 年要重新確認。",
+    "100 公克以上、戶外飛行的無人機要登錄。",
+    "可通話的 SIM 要做身分核對。"
   ],
   "sections": [
     {
-      "heading": "刺青",
+      "heading": "刺青與溫泉：刺青",
       "blocks": [
         {
           "type": "p",
@@ -32,7 +34,7 @@
       ]
     },
     {
-      "heading": "入浴禮儀",
+      "heading": "刺青與溫泉：入浴禮儀",
       "blocks": [
         {
           "type": "list",
@@ -42,6 +44,151 @@
           ],
           "sources": [
             "jta"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "飲酒年齡",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "日本國稅廳：法律禁止未滿 20 歲飲酒；酒類販賣業者與餐飲業者不得在知情下向未滿 20 歲者販售、提供，違反可處 50 萬日圓以下罰金，並應做年齡確認。",
+          "sources": [
+            "nta"
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "台灣 18 歲成年，但在日本喝酒仍要滿 20 歲。"
+        }
+      ]
+    },
+    {
+      "heading": "澀谷路上飲酒",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "澀谷區修正條例，自令和 6 年（2024 年）10 月 1 日起，晚上 6 點到隔天早上 5 點禁止在路上、公園等公共場所飲酒，全年適用並擴大禁止範圍。",
+          "sources": [
+            "shibuya"
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "在便利商店買了酒別站在街邊喝；帶回住宿或到店內喝。",
+          "sources": [
+            "shibuya"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "富士山登山：2026 年吉田路線",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "項目",
+            "內容"
+          ],
+          "rows": [
+            [
+              "開山期",
+              "7 月 1 日至 9 月 10 日（天候可能延後）"
+            ],
+            [
+              "費用",
+              "4,000 日圓／人／次"
+            ],
+            [
+              "每日上限",
+              "4,000 人（不含住山屋）"
+            ],
+            [
+              "關閘",
+              "14:00 至隔日 3:00"
+            ]
+          ],
+          "sources": [
+            "fuji"
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "登山口五合目會檢查裝備：禦寒衣物、兩截式雨衣、登山用鞋。",
+          "sources": [
+            "fuji"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "富士山登山：出發前",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "以富士登山官方網站最新公告為準，其他路線（靜岡側）規定不同。",
+          "sources": [
+            "fuji"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "空拍機：登錄規定",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "日本國土交通省：所有 100 公克以上、在戶外飛行的無人機或模型飛機都在登錄對象內。",
+          "sources": [
+            "mlit"
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "未登錄飛行，依航空法最高可處 50 萬日圓罰金或 1 年以下有期徒刑。",
+          "sources": [
+            "mlit"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "空拍機：出發前",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "在官方登錄網站確認流程與費用。",
+            "飛行地點的管制（機場周邊、高度、人口密集區）另外查。",
+            "行李中的電池依航空公司規定隨身攜帶。"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "辦 SIM 要護照",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "日本總務省：對訪日外國人，原則上以當面出示護照方式確認身分。",
+          "sources": [
+            "mic"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "同一份問答說明，資料通訊專用 SIM 不能通話，不在該法對象內。",
+          "sources": [
+            "mic"
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "修正法已於 2026 年 5 月 29 日公布，把資料專用 SIM 納入本人確認，施行日由政令決定（公布起 1 年內）。帶著護照最保險。",
+          "sources": [
+            "law"
           ]
         }
       ]
@@ -61,10 +208,80 @@
         "深夜の入浴や飲酒後の入浴は事故防止のためお控えください",
         "大浴場に浸かる前に、シャワーで身体を洗い"
       ]
+    },
+    {
+      "id": "nta",
+      "name": "日本國稅廳：防止未滿 20 歲飲酒",
+      "url": "https://www.nta.go.jp/publication/pamph/koho/campaign/r2/Apr/03.htm",
+      "official": true,
+      "quotes": [
+        "20歳未満の者の飲酒を禁ずる法律があります",
+        "50万円以下の罰金",
+        "年齢確認"
+      ]
+    },
+    {
+      "id": "shibuya",
+      "name": "澀谷區：澀谷站周邊地區安全條例修正",
+      "url": "https://www.city.shibuya.tokyo.jp/kusei/shisaku/jorei-toshin/sbykankyo.html",
+      "official": true,
+      "quotes": [
+        "令和6年10月1日より午後6時から翌朝5時の間、路上や公園など公共の場所における飲酒を通年で禁止",
+        "禁止エリアも拡大"
+      ]
+    },
+    {
+      "id": "fuji",
+      "name": "富士登山官方網站：吉田路線登山限制（2026）",
+      "url": "https://www.fujisan-climb.jp/en/info/28/",
+      "official": true,
+      "quotes": [
+        "July 1st to September 10th",
+        "4,000 yen per person per trip",
+        "14:00 to 3:00 the following day",
+        "Maximum number of climbers per day: 4,000",
+        "Winter clothes",
+        "Two-piece rain gear"
+      ]
+    },
+    {
+      "id": "mlit",
+      "name": "日本國土交通省：無人航空器登錄網站",
+      "url": "https://www.mlit.go.jp/koku/drone/en/",
+      "official": true,
+      "quotes": [
+        "All drones or model aircraft weighing 100 g or more that fly outdoors",
+        "fine of up to 500,000 yen or imprisonment for up to one year"
+      ]
+    },
+    {
+      "id": "mic",
+      "name": "日本總務省：行動電話不正利用防止法 Q&A",
+      "url": "https://www.soumu.go.jp/main_sosiki/joho_tsusin/d_syohi/050526_1.files/Page444.html",
+      "official": true,
+      "quotes": [
+        "訪日外国人については、その取引の性質上、対面でのパスポートの提示を受ける方法が基本となります",
+        "データ通信専用SIMカードは、通話可能ではなく"
+      ]
+    },
+    {
+      "id": "law",
+      "name": "日本總務省：行動電話不正利用防止法修正資料",
+      "url": "https://www.soumu.go.jp/main_content/001081454.pdf",
+      "official": true,
+      "quotes": [
+        "令和8年5月22日成立、同月29日公布",
+        "公布から1年以内の政令で定める日に施行",
+        "データSIMを措置の対象に追加"
+      ]
     }
   ],
   "related": [
-    "japan-minpaku",
-    "japan-emergency"
+    "japan-accommodation-tax",
+    "japan-emergency",
+    "suica-card",
+    "power-bank-on-planes",
+    "visit-japan-web",
+    "japan-payment"
   ]
 }

@@ -1,19 +1,19 @@
 {
   "slug": "europe-vat-refund",
-  "title": "歐洲退稅（VAT）：3 個月內帶出境、離境前海關驗證",
-  "description": "非歐盟居民在歐盟購物可申請退增值稅：購買後 3 個月內帶商品出境，離境前讓海關驗證退稅文件。",
+  "title": "歐洲花費攻略：退稅、城市稅與瑞士現金",
+  "description": "歐洲購物退稅、巴黎住宿稅、威尼斯進城費與瑞士用錢習慣。",
   "region": "歐洲",
   "topic": "money",
-  "checked": "2026-12-14",
+  "checked": "2026-12-16",
   "summary": [
     "限住在歐盟以外的旅客，商品為自己或家人使用。",
-    "購買後 3 個月內出境，出境時向海關出示商品和退稅文件。",
-    "離開歐盟前一定要完成海關驗證。",
-    "有些國家設最低消費金額，做法各國不同。"
+    "依星級按每人每晚計。",
+    "2026 年度的收費期已結束。",
+    "金額沒有上限，不必主動申報。"
   ],
   "sections": [
     {
-      "heading": "流程",
+      "heading": "購物退稅",
       "blocks": [
         {
           "type": "list",
@@ -30,6 +30,147 @@
         {
           "type": "warn",
           "text": "退稅流程沒有歐盟統一做法，請在購買時問清楚。",
+          "sources": [
+            "eu"
+          ]
+        },
+        {
+          "type": "list",
+          "items": [
+            "購買後 3 個月內出境，出境時向海關出示商品和退稅文件。"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "巴黎住宿稅：2026 價目（每位成人每晚）",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "等級",
+            "歐元"
+          ],
+          "rows": [
+            [
+              "Palace",
+              "15.93"
+            ],
+            [
+              "五星",
+              "11.70"
+            ],
+            [
+              "四星",
+              "8.45"
+            ],
+            [
+              "三星",
+              "5.53"
+            ],
+            [
+              "二星",
+              "3.25"
+            ]
+          ],
+          "sources": [
+            "sp"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "市政府公告 2027 年價目與 2026 年相同，但保留修法可能；稅款在住宿時收取。",
+          "sources": [
+            "paris"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "巴黎住宿稅：免稅",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "未成年人、季節工、巴黎居民（需證明）等可免。",
+          "sources": [
+            "paris"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "威尼斯進城費：2027 年公告",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "官方網站：入城費自 2027 年起再次收取，方式將於 12 月 31 日前公布；首批日期包含 3 月 26–29 日、4 月至 8 月的多個週末與假日。",
+          "sources": [
+            "venice"
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "金額與豁免條件以官方公布為準，本文不寫未確認的數字。",
+          "sources": [
+            "venice"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "威尼斯進城費：做法",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "排定威尼斯日期後，到官方網站看當天是否收費、是否可豁免。",
+          "sources": [
+            "venice"
+          ]
+        },
+        {
+          "type": "list",
+          "items": [
+            "適用時段 08:30 到 16:30。"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "瑞士現金",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "瑞士聯邦海關：現金與外幣、不記名票券可不限金額進出與過境，無申報義務。",
+          "sources": [
+            "bazg"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "受查時若持有或疑似持有 1 萬瑞郎以上，須告知身分、資金來源、用途與實質受益人。",
+          "sources": [
+            "bazg"
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "從台灣出境仍有台灣的現金申報規定，別只看瑞士。"
+        }
+      ]
+    },
+    {
+      "heading": "歐盟退稅的共同原則",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "不住在歐盟的旅客，停留期間在歐盟買的商品可以退 VAT，條件是在購買後 3 個月內，連同退稅文件把商品交給海關查驗。",
+          "sources": [
+            "eu"
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "離開歐盟前，申請一定要經海關以電子或實體方式驗證。部分國家有最低消費金額等條件，申請流程也不是全歐盟一致。",
           "sources": [
             "eu"
           ]
@@ -58,12 +199,61 @@
         "is not harmonised at EU level",
         "All claims must be validated by the customs authority",
         "some countries set a minimum value of purchases",
-        "personal use, and not intended for resale"
+        "personal use, and not intended for resale",
+        "before you leave the EU"
+      ]
+    },
+    {
+      "id": "sp",
+      "name": "法國政府 service-public：2026 年巴黎住宿稅",
+      "url": "https://entreprendre.service-public.gouv.fr/actualites/A17929?lang=en",
+      "official": true,
+      "quotes": [
+        "4 stars €2.60 €0.26 €0.39 €5.20 €8.45",
+        "3 stars €1.70 €0.17 €0.26 €3.40 €5.53",
+        "Palace €4.90 €0.49 €0.74 €9.80 €15.93"
+      ]
+    },
+    {
+      "id": "paris",
+      "name": "巴黎市住宿稅官網",
+      "url": "https://taxedesejour.paris.fr/",
+      "official": true,
+      "quotes": [
+        "sera identique à celle applicable en 2026",
+        "les mineurs",
+        "au moment du séjour"
+      ]
+    },
+    {
+      "id": "venice",
+      "name": "威尼斯市官方：Contributo di Accesso",
+      "url": "https://cda.veneziaunica.it/en/access-fee",
+      "official": true,
+      "quotes": [
+        "Il Contributo sarà nuovamente dovuto a partire dal 2027",
+        "che verranno rese note entro il 31.12",
+        "marzo 2027: 26, 27, 28, 29",
+        "08:30"
+      ]
+    },
+    {
+      "id": "bazg",
+      "name": "瑞士聯邦海關與邊境安全局：現金、外幣與證券",
+      "url": "https://www.bazg.admin.ch/bazg/en/home/information-individuals/bans--restrictions-and-authorisations/cash--foreign-currencies--securities.html",
+      "official": true,
+      "quotes": [
+        "Unrestricted amounts of cash",
+        "You are not obliged to declare this",
+        "carrying CHF 10,000 or more",
+        "cash may be temporarily seized"
       ]
     }
   ],
   "related": [
     "europe-ees-etias",
-    "japan-tax-free-refund"
+    "japan-tax-free-refund",
+    "japan-accommodation-tax",
+    "taiwan-cash-limit"
   ]
 }

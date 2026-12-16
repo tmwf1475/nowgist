@@ -1,5 +1,5 @@
 {
- "source": "1281650e7e3e76de",
+ "source": "7004d11a690b644e",
  "visuals": [
   {
    "type": "compare",
@@ -31,46 +31,86 @@
    }
   },
   {
-   "type": "compare",
+   "type": "flow",
    "zh": {
-    "title": "郵政 VISA 金融卡國外提款限額",
+    "title": "刷卡跳出換匯選項時",
     "items": [
      [
-      "每筆 2 萬元",
-      "新臺幣等值"
+      "看清揭露資訊",
+      "交易前應顯示匯率與加收費用"
      ],
      [
-      "每日 10 萬元",
+      "拒絕轉換",
+      "看不懂或被催促，就選當地貨幣；拒絕不影響刷卡"
+     ],
+     [
+      "由發卡組織匯率結算",
       ""
      ],
      [
-      "每月 20 萬元",
-      ""
+      "有問題向發卡銀行反映",
+      "沒看到必要資訊或覺得被迫選擇時"
      ]
     ]
    },
    "en": {
-    "title": "Post Office VISA debit card limits abroad",
+    "title": "When a currency conversion choice appears",
     "items": [
      [
-      "NT$20,000 per withdrawal",
-      "In New Taiwan dollar equivalent"
+      "Read what is disclosed",
+      "The exchange rate and extra charges should be shown before the transaction"
      ],
      [
-      "NT$100,000 per day",
+      "Decline the conversion",
+      "If unclear or rushed, pick the local currency; declining does not stop the card payment"
+     ],
+     [
+      "Settled at the card network's rate",
       ""
      ],
      [
-      "NT$200,000 per month",
-      ""
+      "Report problems to your card bank",
+      "If required information was missing or you felt forced to choose"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "timeline",
+   "zh": {
+    "title": "漫遊帳單：出國前到返國後",
+    "items": [
+     [
+      "出國前",
+      "要用數據漫遊先申請；問清費率、確認手機支援當地頻段"
+     ],
+     [
+      "旅途中",
+      "警示額度預設 5,000 元（可另行約定）；留意用量簡訊"
+     ],
+     [
+      "返國後",
+      "業者應自動關閉，未關而生爭議由業者吸收"
      ]
     ]
    },
-   "values": [
-    20000,
-    100000,
-    200000
-   ]
+   "en": {
+    "title": "Roaming: before, during and after the trip",
+    "items": [
+     [
+      "Before leaving",
+      "Apply first to use data roaming; ask about rates and check your phone supports local bands"
+     ],
+     [
+      "During the trip",
+      "The alert limit defaults to NT$5,000 (another can be agreed); watch usage text messages"
+     ],
+     [
+      "After returning",
+      "The carrier should switch roaming off; if it does not and a dispute arises, the carrier bears it"
+     ]
+    ]
+   }
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "source": "40d88e02234e53c5",
+ "source": "b19d875f0d103756",
  "visuals": [
   {
    "type": "compare",
@@ -39,46 +39,75 @@
    }
   },
   {
-   "type": "timeline",
+   "type": "compare",
    "zh": {
-    "title": "ESTA 申請與效期",
+    "title": "入境美國的現金與食物規定",
     "items": [
      [
-      "規劃行程時",
-      "美國海關建議一開始規劃行程就申請，官網費用 40.62 美元"
+      "超過 10,000 美元",
+      "貨幣或貨幣工具出入境必須向 CBP 申報；家庭或團體以合計總額計算"
      ],
      [
-      "核准後",
-      "通常效期 2 年，或到護照到期日，以先到者為準"
+      "肉品與含肉食品",
+      "多數外國的生鮮、乾燥或罐頭肉品不得進口，肉類調製食品也不行"
      ],
      [
-      "每次停留",
-      "最多 90 天"
-     ],
-     [
-      "換護照、改名或國籍變更後",
-      "要重新申請"
+      "農產品未申報",
+      "首次違規民事罰款 300 美元，第二次 500 美元"
      ]
     ]
    },
    "en": {
-    "title": "ESTA application and validity",
+    "title": "US rules on cash and food at the border",
     "items": [
      [
-      "When planning the trip",
-      "US customs advises applying as soon as you start planning; the official fee is US$40.62"
+      "Over US$10,000",
+      "Currency or monetary instruments must be declared to CBP entering or leaving; families or groups count the combined total"
      ],
      [
-      "After approval",
-      "Usually valid 2 years, or until the passport expires, whichever comes first"
+      "Meat and meat products",
+      "Fresh, dried or canned meat from most countries is not allowed, nor are foods prepared with meat"
      ],
      [
-      "Each stay",
-      "Up to 90 days"
+      "Undeclared farm products",
+      "Civil penalty of US$300 for a first violation, US$500 for a second"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "flow",
+   "zh": {
+    "title": "美國入境前與查驗時",
+    "items": [
+     [
+      "出發前",
+      "備份重要資料；工作機裡的機密資料先問公司資安規定"
      ],
      [
-      "New passport, name or nationality",
-      "You must apply again"
+      "接受查驗時",
+      "旅客有義務出示電子設備，並讓設備與內容處於可供檢查的狀態"
+     ],
+     [
+      "若無法檢查",
+      "因密碼、加密等無法檢查時，可能被排除、扣留或做其他處置"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Before departure and during US inspection",
+    "items": [
+     [
+      "Before departure",
+      "Back up important data; for confidential data on a work device, ask your company's security rules"
+     ],
+     [
+      "During inspection",
+      "Travelers must present devices with the device and its contents in a condition that allows examination"
+     ],
+     [
+      "If it cannot be examined",
+      "If passwords, encryption or other security block it, the device may be excluded, detained or otherwise handled"
      ]
     ]
    }

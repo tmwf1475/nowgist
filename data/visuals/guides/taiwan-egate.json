@@ -1,5 +1,5 @@
 {
- "source": "09d223fbbfcff7ab",
+ "source": "90f7ba5a13e78478",
  "visuals": [
   {
    "type": "flow",
@@ -42,6 +42,35 @@
      [
       "Registration done",
       "Valid permanently; no need to redo it with a new passport"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "timeline",
+   "zh": {
+    "title": "役男出境需經核准的年齡範圍",
+    "items": [
+     [
+      "滿 18 歲翌年 1 月 1 日起",
+      "尚未履行兵役義務者出境要經核准；依法免役、禁役者不受此辦法限制"
+     ],
+     [
+      "到滿 36 歲當年 12 月 31 日止",
+      "役男年齡範圍到此為止"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Ages when exit approval is required",
+    "items": [
+     [
+      "From January 1 of the year after turning 18",
+      "Men who have not done military service need approval to leave; those lawfully exempted or barred from service are not restricted by these rules"
+     ],
+     [
+      "Until December 31 of the year of turning 36",
+      "The age range for these rules ends here"
      ]
     ]
    }

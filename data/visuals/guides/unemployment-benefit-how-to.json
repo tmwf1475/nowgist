@@ -1,0 +1,58 @@
+{
+ "source": "1eab2dbdb43d5b64",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "申請流程",
+    "items": [
+     [
+      "非自願離職",
+      "退保後 2 年內辦理"
+     ],
+     [
+      "求職登記",
+      "公立就業服務機構"
+     ],
+     [
+      "等待期",
+      "現行 14 天"
+     ],
+     [
+      "失業認定",
+      "轉勞保局核發"
+     ],
+     [
+      "每月再認定",
+      "至少 2 次求職紀錄"
+     ]
+    ]
+   },
+   "en": {
+    "title": "How to claim",
+    "items": [
+     [
+      "Involuntary job loss",
+      "Apply within 2 years"
+     ],
+     [
+      "Register as a job seeker",
+      "At a public employment service office"
+     ],
+     [
+      "Waiting period",
+      "Currently 14 days"
+     ],
+     [
+      "Recognition of unemployment",
+      "Sent to the Bureau for payment"
+     ],
+     [
+      "Monthly re-recognition",
+      "At least 2 job-search records"
+     ]
+    ]
+   }
+  }
+ ]
+}

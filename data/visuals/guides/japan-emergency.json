@@ -1,5 +1,5 @@
 {
- "source": "2905534d34fca733",
+ "source": "eecc281fa3b2f51f",
  "visuals": [
   {
    "type": "compare",
@@ -33,28 +33,89 @@
   {
    "type": "flow",
    "zh": {
-    "title": "出發前準備",
+    "title": "緊急時的順序",
     "items": [
      [
-      "存下熱線與旅館地址",
-      "手機存一份，紙上寫一份"
+      "人身安全",
+      "先避難"
      ],
      [
-      "確認保險急難聯絡方式",
-      "旅遊保險的海外急難聯絡"
+      "打 110",
+      "危急時"
+     ],
+     [
+      "JNTO 熱線",
+      "24 小時"
+     ],
+     [
+      "聯絡保險",
+      "留收據"
      ]
     ]
    },
    "en": {
-    "title": "Before you leave",
+    "title": "Order in an emergency",
     "items": [
      [
-      "Save the hotline and hotel address",
-      "On your phone and on paper"
+      "Stay safe",
+      "Take cover first"
      ],
      [
-      "Check insurance emergency contacts",
-      "Your travel insurer's overseas emergency line"
+      "Call 110",
+      "If urgent"
+     ],
+     [
+      "JNTO hotline",
+      "24 hours"
+     ],
+     [
+      "Tell the insurer",
+      "Keep receipts"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "flow",
+   "zh": {
+    "title": "就醫流程",
+    "items": [
+     [
+      "先打給保險公司",
+      "即使有海外旅行保險，仍可能有自付部分"
+     ],
+     [
+      "出示護照",
+      "院方會影印"
+     ],
+     [
+      "問概算費用與付款方式",
+      "可否刷卡、現金或保險直接結算；費用全額自費"
+     ],
+     [
+      "索取收據與診斷書",
+      "回台理賠用"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Seeing a doctor",
+    "items": [
+     [
+      "Call your insurer first",
+      "Even with travel insurance you may still pay part yourself"
+     ],
+     [
+      "Show your passport",
+      "The hospital will copy it"
+     ],
+     [
+      "Ask estimate and payment options",
+      "Card, cash or direct insurance billing; you bear the full cost"
+     ],
+     [
+      "Get a receipt and medical certificate",
+      "For your insurance claim back home"
      ]
     ]
    }

@@ -1,0 +1,145 @@
+{
+ "source": "9e001716b47d0218",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "從應發到實領",
+    "items": [
+     [
+      "薪資總額",
+      "本薪加津貼"
+     ],
+     [
+      "扣勞保就保",
+      "你付 20%"
+     ],
+     [
+      "扣健保",
+      "你付 30%"
+     ],
+     [
+      "扣勞退自提與稅款",
+      "有自提、達扣繳標準才扣"
+     ],
+     [
+      "實領金額",
+      "匯入帳戶"
+     ]
+    ]
+   },
+   "en": {
+    "title": "From gross pay to take-home",
+    "items": [
+     [
+      "Gross pay",
+      "Salary plus allowances"
+     ],
+     [
+      "Labour and employment insurance",
+      "You pay 20%"
+     ],
+     [
+      "Health insurance",
+      "You pay 30%"
+     ],
+     [
+      "Voluntary pension and tax",
+      "Only if you opt in or reach the threshold"
+     ],
+     [
+      "Take-home pay",
+      "Into your account"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "compare",
+   "zh": {
+    "title": "2027 每月自付（勞保＋就保）",
+    "items": [
+     [
+      "投保 30,900 元",
+      "804 元"
+     ],
+     [
+      "投保 40,100 元",
+      "1,042 元"
+     ],
+     [
+      "投保 45,800 元",
+      "1,191 元"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Your monthly share in 2027 (labour + employment insurance)",
+    "items": [
+     [
+      "Insured at NT$30,900",
+      "NT$804"
+     ],
+     [
+      "Insured at NT$40,100",
+      "NT$1,042"
+     ],
+     [
+      "Insured at NT$45,800",
+      "NT$1,191"
+     ]
+    ]
+   },
+   "values": [
+    804,
+    1042,
+    1191
+   ]
+  },
+  {
+   "type": "flow",
+   "zh": {
+    "title": "健保費怎麼算出來",
+    "items": [
+     [
+      "投保金額 × 費率",
+      "費率上限 6%"
+     ],
+     [
+      "依身分分擔",
+      "受僱者自付 30%"
+     ],
+     [
+      "加上眷屬",
+      "最多算 3 口"
+     ],
+     [
+      "大筆獎金等",
+      "另扣補充保費"
+     ]
+    ]
+   },
+   "en": {
+    "title": "How the premium is worked out",
+    "items": [
+     [
+      "Insured amount × rate",
+      "Rate capped at 6%"
+     ],
+     [
+      "Split by status",
+      "Employees pay 30%"
+     ],
+     [
+      "Add dependants",
+      "At most 3 counted"
+     ],
+     [
+      "Large bonuses and more",
+      "Supplementary premium"
+     ]
+    ]
+   }
+  }
+ ]
+}

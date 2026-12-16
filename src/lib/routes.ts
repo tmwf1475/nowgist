@@ -1,5 +1,5 @@
 // getStaticPaths for the data pages, shared by the zh-tw and en route files.
-import { destinationLabel, destinationOf, topicLabel, topicOf, usedDestinations, usedTopics } from './guide-taxonomy';
+import { destinationLabel, destinationOf, topicLabel, topicOf, travelOnly, usedDestinations, usedTopics } from './guide-taxonomy';
 import type { Locale } from './i18n/format';
 import { labels } from './labels';
 import { guidesFor, hasEnglish, plansFor, subsidiesFor } from './localized';
@@ -24,7 +24,7 @@ export function guideRoutes(locale: Locale) {
 }
 
 export function destinationRoutes(locale: Locale) {
-  const all = guidesFor(locale);
+  const all = travelOnly(guidesFor(locale));
   const other = usedDestinations(guidesFor(locale === 'en' ? 'zh' : 'en')).map((d) => d.id);
   return usedDestinations(all).map((d) => ({
     params: { id: d.id },

@@ -1,0 +1,95 @@
+{
+ "source": "18c7e7237cae44c3",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "遺失先後順序",
+    "items": [
+     [
+      "掛失金融卡",
+      "銀行"
+     ],
+     [
+      "身分證",
+      "戶政"
+     ],
+     [
+      "護照、駕照",
+      "領務局、監理"
+     ],
+     [
+      "防冒用",
+      "165"
+     ]
+    ]
+   },
+   "en": {
+    "title": "What to do first",
+    "items": [
+     [
+      "Block bank cards",
+      "Bank"
+     ],
+     [
+      "ID card",
+      "Household office"
+     ],
+     [
+      "Passport and licence",
+      "Consular and vehicle offices"
+     ],
+     [
+      "Guard against misuse",
+      "165"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "compare",
+   "zh": {
+    "title": "要不要本人",
+    "items": [
+     [
+      "初領",
+      "要"
+     ],
+     [
+      "補領",
+      "要"
+     ],
+     [
+      "換領",
+      "可委託"
+     ],
+     [
+      "換相片",
+      "要"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Must you attend?",
+    "items": [
+     [
+      "First issue",
+      "Yes"
+     ],
+     [
+      "Replacement",
+      "Yes"
+     ],
+     [
+      "Renewal",
+      "Can delegate"
+     ],
+     [
+      "New photo",
+      "Yes"
+     ]
+    ]
+   }
+  }
+ ]
+}

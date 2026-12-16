@@ -1,19 +1,21 @@
 {
   "slug": "korea-e-arrival",
-  "title": "韓國電子入境卡：抵達前 3 天內線上填",
-  "description": "赴韓旅客可在抵達 3 天內於官網填寫 e-Arrival Card；持有效 K-ETA 或居留證者免填。",
+  "title": "韓國入境攻略：K-ETA 與電子入境卡",
+  "description": "台灣人去韓國要不要 K-ETA、入境卡怎麼線上填，一次看懂。",
   "region": "韓國",
   "topic": "entry",
-  "checked": "2026-12-14",
+  "checked": "2026-12-16",
   "summary": [
     "抵達韓國日前 3 天內（以韓國時間計算）可線上填寫。",
     "持有效 K-ETA、居留證或電子團體簽證者免填。",
     "台灣旅客若使用 K-ETA 豁免、沒有申請 K-ETA，就要留意填入境卡。",
-    "官網：e-arrivalcard.go.kr。"
+    "台灣等豁免對象的 K-ETA 暫時豁免延長到 2027 年 12 月 31 日。",
+    "台灣護照赴韓免簽可停留 90 天。",
+    "K-ETA 官網列出的申請費是 10,000 韓元。"
   ],
   "sections": [
     {
-      "heading": "什麼時候填",
+      "heading": "電子入境卡：什麼時候填",
       "blocks": [
         {
           "type": "p",
@@ -25,11 +27,79 @@
       ]
     },
     {
-      "heading": "誰免填",
+      "heading": "電子入境卡：誰免填",
       "blocks": [
         {
           "type": "p",
           "text": "持有效居留證（含永久居留）、K-ETA 或電子團體簽證的旅客免填。",
+          "sources": [
+            "vk"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "K-ETA：現在要不要申請",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "韓國政府宣布，K-ETA 的暫時豁免再延長一年，持續到 2027 年 12 月 31 日。豁免名單維持不變，台灣在名單上。",
+          "sources": [
+            "korea",
+            "firm"
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "豁免期間有期限，2027 年底後的做法要以屆時公告為準。",
+          "sources": [
+            "korea"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "K-ETA：還是想申請的話",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "官網列出的手續費為 10,000 韓元（約 7～8 美元），一般 72 小時內審查完畢。只認官網 www.k-eta.go.kr，小心收高額費用的代辦網站。",
+          "sources": [
+            "keta"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "K-ETA：停留天數",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "依外交部清單，持台灣護照赴韓免簽可停留 90 天。",
+          "sources": [
+            "boca"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "辦 K-ETA 小心代辦網站",
+      "blocks": [
+        {
+          "type": "warn",
+          "text": "K-ETA 只能在 www.k-eta.go.kr 或官方手機 App 申請，費用約 7 到 8 美元。以代辦或加急名義收高額費用的類似網站和釣魚網站要避開。",
+          "sources": [
+            "keta"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "填入境卡的時間怎麼抓",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "線上電子入境卡在抵達韓國前 3 天內（以韓國時間計）可以送出，網站有韓、英、日、中等語言。",
           "sources": [
             "vk"
           ]
@@ -57,12 +127,52 @@
         "if you are arriving on January 31, the earliest you can turn in your submission is on January 29",
         "K-ETA, or e-Group visa",
         "www.e-arrivalcard.go.kr",
-        "it is not required for presentation upon immigration clearance"
+        "it is not required for presentation upon immigration clearance",
+        "E-Arrival card submission is accepted within three days of your arrival in Korea"
+      ]
+    },
+    {
+      "id": "korea",
+      "name": "Korea.net（韓國政府官方網站）：K-ETA 暫免措施延長",
+      "url": "https://www.korea.net/NewsFocus/policies/view?articleId=303446",
+      "official": true,
+      "quotes": [
+        "remain in effect through Dec. 31, 2027",
+        "a pop-up notification indicates exemption from the requirement"
+      ]
+    },
+    {
+      "id": "firm",
+      "name": "Magrath Sheldrick：韓國 K-ETA 豁免延長至 2027 年底",
+      "url": "https://www.magrath.sg/resources/news/south-korea-extension-of-k-eta-exemptions-till-end-2027/",
+      "official": false,
+      "quotes": [
+        "Asia: Hong Kong, Singapore, Japan, Macao, Taiwan"
+      ]
+    },
+    {
+      "id": "keta",
+      "name": "K-ETA 官方網站",
+      "url": "https://www.k-eta.go.kr/portal/apply/index.do",
+      "official": true,
+      "quotes": [
+        "KRW : 10,000원",
+        "www.k-eta.go.kr",
+        "일반적으로 72시간 이내",
+        "Application fee: approximately USD 7~8"
+      ]
+    },
+    {
+      "id": "boca",
+      "name": "外交部領事事務局：國人可以免簽證、落地簽證及電子簽證前往之國家與地區",
+      "url": "https://www.boca.gov.tw/dl-4250-bc7da479a4d2418ab92b51a6dae38019.html",
+      "official": true,
+      "quotes": [
+        "韓國 Republic of Korea 90 天"
       ]
     }
   ],
   "related": [
-    "korea-k-eta",
     "taiwan-passport-visa-free"
   ]
 }

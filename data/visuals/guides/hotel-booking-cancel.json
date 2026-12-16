@@ -1,5 +1,5 @@
 {
- "source": "f56efbb86b3a6997",
+ "source": "cd7a2f52af6543cc",
  "visuals": [
   {
    "type": "compare",
@@ -73,35 +73,72 @@
   {
    "type": "compare",
    "zh": {
-    "title": "定金上限（占房價總額）",
+    "title": "可請求的賠償（台灣旅宿）",
     "items": [
      [
-      "原則：不得超過 30%",
-      "收定金制"
+      "可歸責業者而無法履約",
+      "請求房價總金額 1 倍"
      ],
      [
-      "3 天以上連假：可到 50%",
-      ""
+      "業者故意所致",
+      "請求房價總金額 3 倍"
      ]
     ]
    },
    "en": {
-    "title": "Deposit cap as share of total room price",
+    "title": "Compensation you can claim (Taiwan lodging)",
     "items": [
      [
-      "General rule: no more than 30%",
-      "Where a deposit is charged"
+      "Failure attributable to the business",
+      "Claim 1 times the total room price"
      ],
      [
-      "Holidays of 3 days or more: up to 50%",
-      ""
+      "Caused intentionally by the business",
+      "Claim 3 times the total room price"
      ]
     ]
    },
    "values": [
-    30,
-    50
+    1,
+    3
    ]
+  },
+  {
+   "type": "compare",
+   "zh": {
+    "title": "14 天解約權適用嗎",
+    "items": [
+     [
+      "指定日期的住宿、租車、餐飲",
+      "不適用，能否退款看訂房條款"
+     ],
+     [
+      "機票、車票、活動票",
+      "不適用"
+     ],
+     [
+      "套裝行程",
+      "另有規定，看套裝旅遊條款"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Does the 14-day withdrawal right apply?",
+    "items": [
+     [
+      "Dated lodging, car hire, catering",
+      "It does not; refunds depend on the booking terms"
+     ],
+     [
+      "Flight, transport and event tickets",
+      "It does not"
+     ],
+     [
+      "Package trips",
+      "Separate rules; see the package travel terms"
+     ]
+    ]
+   }
   }
  ]
 }

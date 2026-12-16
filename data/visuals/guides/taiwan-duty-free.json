@@ -1,5 +1,5 @@
 {
- "source": "688e5999214f2a67",
+ "source": "04236da30b9a6a8d",
  "visuals": [
   {
    "type": "compare",
@@ -47,38 +47,75 @@
    }
   },
   {
-   "type": "flow",
+   "type": "compare",
    "zh": {
-    "title": "其他物品怎麼通關",
+    "title": "返台時各類物品怎麼處理",
     "items": [
      [
-      "算自用物品總值",
-      "完稅價格 3 萬 5 千元以下免稅（管制品、菸酒除外）"
+      "沒吃完的肉類食品：回國前處理掉",
+      "沒吃完的肉類食品不要帶回"
      ],
      [
-      "確認是否適用",
-      "明顯帶貨營利，或經常出入境且有違規紀錄者不適用"
+      "豬肉及相關產品嚴禁帶入",
+      "依法最高可罰 100 萬元"
      ],
      [
-      "超過或不確定走紅線檯",
-      "紅線檯通關申報"
+      "水產品或動植物類產品申報",
+      "走紅線檯；不確定就不要帶"
      ]
     ]
    },
    "en": {
-    "title": "Clearing your other belongings",
+    "title": "What to do with food and farm products",
     "items": [
      [
-      "Total your personal goods",
-      "Duty-free up to a dutiable value of NT$35,000, excluding controlled goods, alcohol and tobacco"
+      "Leftover meat food: dispose before returning",
+      "Do not bring back leftover meat foods"
      ],
      [
-      "Check you qualify",
-      "Not for obvious commercial carrying, or frequent travellers with a violation record"
+      "Pork and related products are banned",
+      "Fines of up to NT$1,000,000 under the law"
      ],
      [
-      "Over or unsure: use the red channel",
-      "Declare at the red channel"
+      "Declare aquatic, animal or plant goods",
+      "Use the red channel; if unsure, do not bring them"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "compare",
+   "zh": {
+    "title": "植物類：禁止、須檢疫、免檢疫",
+    "items": [
+     [
+      "禁止",
+      "鮮果實、土壤、帶土植物、活昆蟲；隨身、託運都不行"
+     ],
+     [
+      "須檢疫",
+      "活植物、蔬菜、切花、種子；主動申請並附輸出植物檢疫證明書"
+     ],
+     [
+      "免檢疫",
+      "茶葉、熟花生、水果乾、蜜餞等高度加工品"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Plant items: banned, inspected, exempt",
+    "items": [
+     [
+      "Banned",
+      "Fresh fruit, soil, plants with soil, live insects; not in carry-on or checked bags"
+     ],
+     [
+      "Inspection required",
+      "Live plants, vegetables, cut flowers, seeds: apply yourself, with the exporting country's phytosanitary certificate"
+     ],
+     [
+      "Exempt",
+      "Highly processed goods such as tea, cooked peanuts, dried or candied fruit"
      ]
     ]
    }

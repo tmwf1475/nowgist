@@ -1,0 +1,87 @@
+{
+ "source": "c847d3db0fd06d31",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "自付比例",
+    "items": [
+     [
+      "一般",
+      "60%"
+     ],
+     [
+      "所得未達標",
+      "30～45%"
+     ],
+     [
+      "中低收入戶",
+      "30%"
+     ],
+     [
+      "低收入戶",
+      "0%"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Share you pay",
+    "items": [
+     [
+      "General",
+      "60%"
+     ],
+     [
+      "Below income line",
+      "30–45%"
+     ],
+     [
+      "Lower-middle income",
+      "30%"
+     ],
+     [
+      "Low income",
+      "0%"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "compare",
+   "zh": {
+    "title": "誰付錢",
+    "items": [
+     [
+      "勞保",
+      "勞雇與政府分擔"
+     ],
+     [
+      "勞退",
+      "雇主提繳、可自提"
+     ],
+     [
+      "國保",
+      "自付 60% 一般身分"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Who pays",
+    "items": [
+     [
+      "Labour insurance",
+      "Worker, employer, state"
+     ],
+     [
+      "Labour pension",
+      "Employer; optional own"
+     ],
+     [
+      "National pension",
+      "You pay 60% normally"
+     ]
+    ]
+   }
+  }
+ ]
+}

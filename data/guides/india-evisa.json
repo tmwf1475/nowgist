@@ -1,19 +1,21 @@
 {
   "slug": "india-evisa",
-  "title": "印度電子簽證：至少 4 天前申請，護照 6 個月",
-  "description": "台灣護照可線上申請印度電子簽；需在抵達前至少 4 天付費，護照效期至少 6 個月、有回程票。",
+  "title": "南亞簽證總整理：印度、尼泊爾、斯里蘭卡",
+  "description": "印度電子簽、尼泊爾簽證與斯里蘭卡 ETA 的申請重點。",
   "region": "印度中東",
   "topic": "entry",
-  "checked": "2026-12-14",
+  "checked": "2026-12-16",
   "summary": [
     "至少在抵達前 4 天申請並付費。",
     "護照效期至少 6 個月、至少 2 頁空白。",
-    "準備回程或續程機票與足夠旅費。",
-    "只用官方網站，官方說明不需仲介代辦。"
+    "15 天 30 美元。",
+    "30 天 50 美元。",
+    "出發前在官方網站申請 ETA。",
+    "護照自抵達日起至少 6 個月。"
   ],
   "sections": [
     {
-      "heading": "申請條件",
+      "heading": "印度：申請條件",
       "blocks": [
         {
           "type": "list",
@@ -36,11 +38,106 @@
       ]
     },
     {
-      "heading": "費用",
+      "heading": "印度：費用",
       "blocks": [
         {
           "type": "warn",
           "text": "簽證費依國家與季節不同，且付款後通常不退；以官方網站查詢為準。",
+          "sources": [
+            "in"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "尼泊爾：簽證費",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "天數",
+            "費用（美元）"
+          ],
+          "rows": [
+            [
+              "15 天",
+              "30"
+            ],
+            [
+              "30 天",
+              "50"
+            ],
+            [
+              "90 天",
+              "125"
+            ]
+          ],
+          "sources": [
+            "np"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "外交部清單：尼泊爾落地簽證 30 天。",
+          "sources": [
+            "boca"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "尼泊爾：健行與登山",
+      "blocks": [
+        {
+          "type": "warn",
+          "text": "進山前向旅行社或尼泊爾主管機關確認健行許可與管制區規定。"
+        }
+      ]
+    },
+    {
+      "heading": "斯里蘭卡",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "護照自抵達日起效期不少於 6 個月。",
+            "已確認的回程機票。",
+            "足以支付停留期間的費用。"
+          ],
+          "sources": [
+            "lk"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "線上付款只接受 Visa、Master、American Express 卡。",
+          "sources": [
+            "lk"
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "費用與免費名單常調整，以官方網站為準。"
+        },
+        {
+          "type": "list",
+          "items": [
+            "初次停留最多 30 天，可延長。"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "印度電子簽的時間與付款",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "觀光與商務電子簽最晚要在抵達日前 4 天線上申請。",
+            "申請時護照效期至少還要有 6 個月。",
+            "簽證費之外另收 3% 銀行手續費，費用最晚在預定出發日前 4 天繳清。",
+            "把電子旅行許可（ETA）印出來，在入境查驗時出示，簽證會蓋在護照上。"
+          ],
           "sources": [
             "in"
           ]
@@ -60,7 +157,9 @@
         "return ticket or onward journey ticket",
         "minimum 4 days in advance",
         "at least two blank pages",
-        "no facilitation is required by any intermediary"
+        "no facilitation is required by any intermediary",
+        "Print ETA and present at Immigration Check Post where eVisa will be stamped on passport.",
+        "Bank transaction charges of 3% will be charged additionally"
       ]
     },
     {
@@ -69,12 +168,36 @@
       "url": "https://www.boca.gov.tw/dl-4250-bc7da479a4d2418ab92b51a6dae38019.html",
       "official": true,
       "quotes": [
-        "可於預定啟程前至少 4 天上網申請電子簽證"
+        "可於預定啟程前至少 4 天上網申請電子簽證",
+        "尼泊爾 Nepal 30 天"
+      ]
+    },
+    {
+      "id": "np",
+      "name": "尼泊爾移民局：簽證費用與文件",
+      "url": "https://immigration.gov.np/visa-fees-and-documents",
+      "official": true,
+      "quotes": [
+        "15 days - $30",
+        "30 days - $50",
+        "90 days - $125"
+      ]
+    },
+    {
+      "id": "lk",
+      "name": "斯里蘭卡移民局 ETA 官方網站",
+      "url": "https://eta.gov.lk/slvisa/visainfo/apply.jsp?locale=en_US",
+      "official": true,
+      "quotes": [
+        "A passport valid for not less than 6 months from the date of arrival",
+        "A confirmed return ticket",
+        "Sufficient funds to meet the expenses",
+        "The ETA is initially limited",
+        "Only Visa, Master and American Express Cards are accepted"
       ]
     }
   ],
   "related": [
-    "nepal-visa",
-    "travel-vaccines"
+    "travel-insurance-types"
   ]
 }

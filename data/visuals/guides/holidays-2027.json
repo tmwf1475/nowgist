@@ -1,0 +1,140 @@
+{
+ "source": "241354b3d15f01b8",
+ "visuals": [
+  {
+   "type": "timeline",
+   "zh": {
+    "title": "2027 上半年連假",
+    "items": [
+     [
+      "1/1～1/3 元旦",
+      "3 天"
+     ],
+     [
+      "2/4～2/10 春節",
+      "7 天"
+     ],
+     [
+      "2/27～3/1 和平紀念日",
+      "3 天"
+     ],
+     [
+      "4/3～4/6 清明",
+      "4 天"
+     ],
+     [
+      "4/30～5/2 勞動節",
+      "3 天"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Long weekends, first half of 2027",
+    "items": [
+     [
+      "1/1–1/3 New Year",
+      "3 days"
+     ],
+     [
+      "2/4–2/10 Lunar New Year",
+      "7 days"
+     ],
+     [
+      "2/27–3/1 Peace Memorial Day",
+      "3 days"
+     ],
+     [
+      "4/3–4/6 Tomb Sweeping",
+      "4 days"
+     ],
+     [
+      "4/30–5/2 Labour Day",
+      "3 days"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "timeline",
+   "zh": {
+    "title": "2027 大節日",
+    "items": [
+     [
+      "2/4～10",
+      "春節"
+     ],
+     [
+      "4/3～6",
+      "兒童清明"
+     ],
+     [
+      "6/9",
+      "端午"
+     ],
+     [
+      "9/15",
+      "中秋"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Main festivals of 2027",
+    "items": [
+     [
+      "2/4–10",
+      "Lunar New Year"
+     ],
+     [
+      "4/3–6",
+      "Children's Day and Tomb Sweeping"
+     ],
+     [
+      "6/9",
+      "Dragon Boat"
+     ],
+     [
+      "9/15",
+      "Mid-Autumn"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "flow",
+   "zh": {
+    "title": "國定假日遇到週末怎麼辦",
+    "items": [
+     [
+      "國定假日遇到例假或休息日",
+      "要補假"
+     ],
+     [
+      "補哪一天",
+      "勞雇雙方協商排定"
+     ],
+     [
+      "休假日經同意上班",
+      "工資加倍發給"
+     ]
+    ]
+   },
+   "en": {
+    "title": "When a holiday falls on your day off",
+    "items": [
+     [
+      "Holiday falls on a regular or rest day",
+      "A make-up day is due"
+     ],
+     [
+      "Which day",
+      "Agreed between you and your employer"
+     ],
+     [
+      "Working a holiday with consent",
+      "Double wages"
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,101 @@
+{
+ "source": "a08990a4d1616aa6",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "未經轉診門診自付比例",
+    "items": [
+     [
+      "基層（原則）",
+      "20%"
+     ],
+     [
+      "地區醫院",
+      "30%"
+     ],
+     [
+      "區域醫院",
+      "40%"
+     ],
+     [
+      "醫學中心",
+      "50%"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Share without referral",
+    "items": [
+     [
+      "Basic (usual)",
+      "20%"
+     ],
+     [
+      "District hospital",
+      "30%"
+     ],
+     [
+      "Regional hospital",
+      "40%"
+     ],
+     [
+      "Medical center",
+      "50%"
+     ]
+    ]
+   },
+   "values": [
+    20,
+    30,
+    40,
+    50
+   ]
+  },
+  {
+   "type": "flow",
+   "zh": {
+    "title": "欠費處理",
+    "items": [
+     [
+      "查明細",
+      "健保署"
+     ],
+     [
+      "辦分期",
+      "經濟困難"
+     ],
+     [
+      "繳清",
+      "恢復給付"
+     ],
+     [
+      "期限內核退",
+      "停付期間自墊"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Handling arrears",
+    "items": [
+     [
+      "Check what is owed",
+      "NHI Administration"
+     ],
+     [
+      "Ask for instalments",
+      "If in difficulty"
+     ],
+     [
+      "Pay off",
+      "Cover resumes"
+     ],
+     [
+      "Claim back in time",
+      "Costs paid meanwhile"
+     ]
+    ]
+   }
+  }
+ ]
+}

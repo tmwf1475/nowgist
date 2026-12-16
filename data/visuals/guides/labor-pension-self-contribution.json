@@ -1,0 +1,84 @@
+{
+ "source": "3b7bf88f0cac4ed5",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "月薪 5 萬自提 6% 一年約省（元）",
+    "items": [
+     [
+      "稅率 5%",
+      "1,800"
+     ],
+     [
+      "稅率 12%",
+      "4,320"
+     ],
+     [
+      "稅率 20%",
+      "7,200"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Yearly tax saved, NT$50,000 monthly pay, 6%",
+    "items": [
+     [
+      "5% rate",
+      "1,800"
+     ],
+     [
+      "12% rate",
+      "4,320"
+     ],
+     [
+      "20% rate",
+      "7,200"
+     ]
+    ]
+   },
+   "values": [
+    1800,
+    4320,
+    7200
+   ]
+  },
+  {
+   "type": "compare",
+   "zh": {
+    "title": "舊制基數上限",
+    "items": [
+     [
+      "前 15 年",
+      "每年 2 基數"
+     ],
+     [
+      "超過 15 年",
+      "每年 1 基數"
+     ],
+     [
+      "最高",
+      "45 基數"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Old-system base units",
+    "items": [
+     [
+      "First 15 years",
+      "2 a year"
+     ],
+     [
+      "Beyond 15",
+      "1 a year"
+     ],
+     [
+      "Maximum",
+      "45"
+     ]
+    ]
+   }
+  }
+ ]
+}

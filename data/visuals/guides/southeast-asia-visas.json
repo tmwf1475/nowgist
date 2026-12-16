@@ -1,5 +1,5 @@
 {
- "source": "febbb7b397659b9d",
+ "source": "a15d24d50ee27e4b",
  "visuals": [
   {
    "type": "compare",
@@ -51,6 +51,76 @@
     30,
     90
    ]
+  },
+  {
+   "type": "compare",
+   "zh": {
+    "title": "越南電子簽證費用",
+    "items": [
+     [
+      "單次入境",
+      "25 美元"
+     ],
+     [
+      "多次入境",
+      "50 美元"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Vietnam e-visa fees",
+    "items": [
+     [
+      "Single entry",
+      "US$25"
+     ],
+     [
+      "Multiple entry",
+      "US$50"
+     ]
+    ]
+   },
+   "values": [
+    25,
+    50
+   ]
+  },
+  {
+   "type": "flow",
+   "zh": {
+    "title": "落地簽或 e-VoA 怎麼辦",
+    "items": [
+     [
+      "確認護照",
+      "申請時效期 6 個月以上"
+     ],
+     [
+      "付費 500,000 印尼盾",
+      "e-VoA 線上刷卡；臨櫃在指定銀行櫃台"
+     ],
+     [
+      "停留 30 天",
+      "可延長一次 30 天"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Getting a visa on arrival or e-VoA",
+    "items": [
+     [
+      "Check your passport",
+      "At least 6 months' validity when applying"
+     ],
+     [
+      "Pay IDR 500,000",
+      "e-VoA: debit or credit card online; on arrival: designated bank counters"
+     ],
+     [
+      "Stay 30 days",
+      "Can be extended once by 30 days"
+     ]
+    ]
+   }
   }
  ]
 }

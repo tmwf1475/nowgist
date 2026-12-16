@@ -1,5 +1,5 @@
 {
- "source": "c2357cebd89938e7",
+ "source": "a538a26dbea2f25f",
  "visuals": [
   {
    "type": "compare",
@@ -62,38 +62,91 @@
    ]
   },
   {
-   "type": "compare",
+   "type": "flow",
    "zh": {
-    "title": "各種卡的退款方式",
+    "title": "台灣旅客赴韓開車準備",
     "items": [
      [
-      "T-money",
-      "超過 50,000 韓元到首爾站 10 號出口附近 Tmoney Town；較小金額可在便利商店"
+      "申請國際駕照",
+      "監理所站辦理：身分證、2 吋照片 2 張、駕照正本、護照影本，250 元"
      ],
      [
-      "EZL",
-      "便利商店只能退 20,000 韓元以下"
+      "向租車公司確認",
+      "訂車前確認是否接受、保險怎麼算"
      ],
      [
-      "WOWPASS",
-      "在 WOWPASS 自助機提領韓元"
+      "帶台灣駕照正本",
+      "和國際駕照一起帶著"
+     ],
+     [
+      "在韓國駕駛",
+      "短期旅遊、商務、探親可開自用小客車；公告內容不含機車"
      ]
     ]
    },
    "en": {
-    "title": "How to get your balance back by card",
+    "title": "Preparing to drive in Korea",
     "items": [
      [
-      "T-money",
-      "Over KRW 50,000: Tmoney Town near Seoul Station exit 10; smaller amounts at convenience stores"
+      "Apply for an international permit",
+      "At a motor vehicle office: ID card, two 2-inch photos, original licence, passport copy, NT$250"
      ],
      [
-      "EZL",
-      "Convenience stores refund only up to KRW 20,000"
+      "Check with the rental company",
+      "Before booking, confirm it accepts the permit and how insurance works"
      ],
      [
-      "WOWPASS",
-      "Withdraw won at a WOWPASS kiosk"
+      "Carry your Taiwan licence",
+      "Bring the original together with the international permit"
+     ],
+     [
+      "Drive in Korea",
+      "Short tourism, business or family visits: private passenger cars; motorcycles are not in the announcement"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "compare",
+   "zh": {
+    "title": "韓國緊急與求助電話",
+    "items": [
+     [
+      "警察 112",
+      "境外撥打格式 +82-112"
+     ],
+     [
+      "消防、醫療急救 119",
+      "境外撥打格式 +82-119"
+     ],
+     [
+      "傳染病 1339",
+      "境外撥打格式 +82-1339"
+     ],
+     [
+      "旅遊諮詢與翻譯 1330",
+      "境外撥打格式 +82-2-1330；有中文服務"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Emergency and help numbers in Korea",
+    "items": [
+     [
+      "Police 112",
+      "Overseas dialling format: +82-112"
+     ],
+     [
+      "Fire and ambulance 119",
+      "Overseas dialling format: +82-119"
+     ],
+     [
+      "Infectious disease 1339",
+      "Overseas dialling format: +82-1339"
+     ],
+     [
+      "Travel info and interpretation 1330",
+      "Overseas dialling format: +82-2-1330; Chinese is available"
      ]
     ]
    }

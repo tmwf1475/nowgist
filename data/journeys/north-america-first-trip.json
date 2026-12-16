@@ -16,18 +16,9 @@
    "en": "Entry permission",
    "slugs": [
     "taiwan-passport-visa-free",
-    "passport-six-months",
+    "taiwan-passport",
     "usa-esta",
     "canada-eta"
-   ]
-  },
-  {
-   "zh": "入境申報與檢查",
-   "en": "Declarations and inspections",
-   "slugs": [
-    "usa-arrival-rules",
-    "canada-food-declare",
-    "us-device-search"
    ]
   },
   {
@@ -35,16 +26,14 @@
    "en": "Baggage and money",
    "slugs": [
     "power-bank-on-planes",
-    "cabin-liquid-rules",
-    "dcc-home-currency"
+    "atm-abroad-fees"
    ]
   },
   {
    "zh": "出事怎麼辦",
    "en": "If something goes wrong",
    "slugs": [
-    "consular-emergency-help",
-    "overseas-theft-report",
+    "lost-passport-abroad",
     "travel-insurance-types"
    ]
   }
