@@ -26,8 +26,8 @@
 
 ## Tasks
 
-- [ ] **1. Life section.** `guide-taxonomy.ts`: topics `holiday, tax, labor, fraud, admin, money, health, education, consumer` + `LIFE_TOPICS`, `isLife(g)`; tests in `tests/guide-taxonomy.test.ts`. `/zh-tw/life/` and `/en/guides/life` equivalent hub, nav item, home block; travel index, travel cards and destinations exclude life articles; article breadcrumb says 生活指南. Sitemap and smoke cover the hub.
-- [ ] **2. Holidays (ships first in order):** J1, J2, J3, J4, J5, J8, J7, J6.
+- [x] **1. Life section.** `guide-taxonomy.ts`: topics `holiday, tax, labor, fraud, admin, money, health, education, consumer` + `LIFE_TOPICS`, `isLife(g)`; tests in `tests/guide-taxonomy.test.ts`. `/zh-tw/life/` and `/en/guides/life` equivalent hub, nav item, home block; travel index, travel cards and destinations exclude life articles; article breadcrumb says 生活指南. Sitemap and smoke cover the hub.
+- [x] **2. Holidays (ships first in order):** J1, J2, J3, J4, J5, J8, J7, J6.
 - [ ] **3. Work and pay:** A1, A2, A3, A5, A17, B2.
 - [ ] **4. Work tools and rent:** B1, B4, B6, B7, D7.
 - [ ] **5. Japan:** check I1–I4, I6; write I5, I7, I13.
