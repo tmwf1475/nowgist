@@ -1,0 +1,50 @@
+{
+ "source": "e80f6f956d099ba1",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "罰單處理",
+    "items": [
+     [
+      "查詢",
+      "監理服務網"
+     ],
+     [
+      "30 天內",
+      "繳款或陳述意見"
+     ],
+     [
+      "裁決",
+      "不服可起訴"
+     ],
+     [
+      "起訴",
+      "送達後 30 天內"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Handling a ticket",
+    "items": [
+     [
+      "Check",
+      "Service site"
+     ],
+     [
+      "Within 30 days",
+      "Pay or object"
+     ],
+     [
+      "Ruling",
+      "You may sue"
+     ],
+     [
+      "Suit",
+      "Within 30 days of delivery"
+     ]
+    ]
+   }
+  }
+ ]
+}

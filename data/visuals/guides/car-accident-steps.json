@@ -1,0 +1,50 @@
+{
+ "source": "854573ffbb57719f",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "車禍現場",
+    "items": [
+     [
+      "警示",
+      "放標誌"
+     ],
+     [
+      "救護",
+      "通知消防、警察"
+     ],
+     [
+      "蒐證",
+      "拍照、標繪"
+     ],
+     [
+      "之後",
+      "7 天、30 天申請資料"
+     ]
+    ]
+   },
+   "en": {
+    "title": "At the scene",
+    "items": [
+     [
+      "Warn",
+      "Place a sign"
+     ],
+     [
+      "Help",
+      "Call fire service and police"
+     ],
+     [
+      "Record",
+      "Photograph and mark"
+     ],
+     [
+      "Later",
+      "Request records after 7 and 30 days"
+     ]
+    ]
+   }
+  }
+ ]
+}

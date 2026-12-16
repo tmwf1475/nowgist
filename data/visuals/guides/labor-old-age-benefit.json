@@ -1,0 +1,50 @@
+{
+ "source": "25d7e58831e332f5",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "你能領哪一種",
+    "items": [
+     [
+      "年資滿 15 年",
+      "老年年金，按月領"
+     ],
+     [
+      "年資未滿 15 年",
+      "老年一次金"
+     ],
+     [
+      "98 年前有年資",
+      "符合條件可選一次請領"
+     ],
+     [
+      "提前或延後",
+      "最多 5 年，每年 4%"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Which benefit applies",
+    "items": [
+     [
+      "15 years or more",
+      "Monthly old-age annuity"
+     ],
+     [
+      "Under 15 years",
+      "Old-age lump sum"
+     ],
+     [
+      "Insured before 2009",
+      "One-off payment if conditions are met (98 in ROC years)"
+     ],
+     [
+      "Early or late",
+      "Up to 5 years, 4% a year"
+     ]
+    ]
+   }
+  }
+ ]
+}

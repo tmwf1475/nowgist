@@ -1,0 +1,50 @@
+{
+ "source": "dd0e148037854647",
+ "visuals": [
+  {
+   "type": "timeline",
+   "zh": {
+    "title": "寶寶出生後要辦的事",
+    "items": [
+     [
+      "60 天內",
+      "出生登記與健保依附"
+     ],
+     [
+      "出生後",
+      "申請生育給付與補助"
+     ],
+     [
+      "登記後 2 到 3 天",
+      "線上申請育兒津貼"
+     ],
+     [
+      "未滿 2 歲",
+      "每月發給津貼"
+     ]
+    ]
+   },
+   "en": {
+    "title": "After the birth",
+    "items": [
+     [
+      "Within 60 days",
+      "Register the birth and add health insurance"
+     ],
+     [
+      "After the birth",
+      "Claim the benefit and subsidy"
+     ],
+     [
+      "2 to 3 days after registration",
+      "Apply online for the allowance"
+     ],
+     [
+      "Under 2",
+      "Monthly allowance"
+     ]
+    ]
+   }
+  }
+ ]
+}

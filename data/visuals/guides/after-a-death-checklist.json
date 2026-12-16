@@ -1,0 +1,50 @@
+{
+ "source": "a37830d1661e3de8",
+ "visuals": [
+  {
+   "type": "timeline",
+   "zh": {
+    "title": "過世後的期限",
+    "items": [
+     [
+      "30 天",
+      "死亡登記"
+     ],
+     [
+      "3 個月",
+      "決定是否拋棄繼承"
+     ],
+     [
+      "6 個月",
+      "申報遺產稅"
+     ],
+     [
+      "5 年",
+      "勞保給付請求時效"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Deadlines after a death",
+    "items": [
+     [
+      "30 days",
+      "Register the death"
+     ],
+     [
+      "3 months",
+      "Decide on giving up the inheritance"
+     ],
+     [
+      "6 months",
+      "File estate tax"
+     ],
+     [
+      "5 years",
+      "Limit for labour insurance claims"
+     ]
+    ]
+   }
+  }
+ ]
+}
