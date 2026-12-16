@@ -1,0 +1,38 @@
+{
+ "source": "56ed33ae07e44348",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "新舊制每年資遣費（月）",
+    "items": [
+     [
+      "新制",
+      "0.5 個月"
+     ],
+     [
+      "舊制",
+      "1 個月"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Severance per year of service (months)",
+    "items": [
+     [
+      "New system",
+      "0.5 month"
+     ],
+     [
+      "Old system",
+      "1 month"
+     ]
+    ]
+   },
+   "values": [
+    0.5,
+    1
+   ]
+  }
+ ]
+}

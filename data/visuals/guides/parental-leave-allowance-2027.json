@@ -1,0 +1,38 @@
+{
+ "source": "e62d2e4b69829d82",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "現行與修正後的子女年齡上限",
+    "items": [
+     [
+      "現行",
+      "未滿 3 歲"
+     ],
+     [
+      "修正後",
+      "滿 9 歲前"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Child age limit, now and after the change",
+    "items": [
+     [
+      "Now",
+      "Under 3"
+     ],
+     [
+      "After the change",
+      "Before age 9"
+     ]
+    ]
+   },
+   "values": [
+    3,
+    9
+   ]
+  }
+ ]
+}
