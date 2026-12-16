@@ -1,0 +1,42 @@
+{
+ "source": "b656e8152c4e6522",
+ "visuals": [
+  {
+   "type": "timeline",
+   "zh": {
+    "title": "一期發票的時間",
+    "items": [
+     [
+      "單月 25 日",
+      "開獎"
+     ],
+     [
+      "次月 6 日起",
+      "開始領獎"
+     ],
+     [
+      "3 個月內",
+      "領獎期限"
+     ]
+    ]
+   },
+   "en": {
+    "title": "One draw period",
+    "items": [
+     [
+      "25th of an odd month",
+      "Draw"
+     ],
+     [
+      "From the 6th of the next month",
+      "Claims open"
+     ],
+     [
+      "Within 3 months",
+      "Claim deadline"
+     ]
+    ]
+   }
+  }
+ ]
+}

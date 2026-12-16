@@ -1,0 +1,34 @@
+{
+ "source": "79798c68ad95d7a5",
+ "visuals": [
+  {
+   "type": "timeline",
+   "zh": {
+    "title": "2027 報稅時間",
+    "items": [
+     [
+      "5 月 1 日",
+      "開始申報"
+     ],
+     [
+      "5 月 31 日",
+      "申報截止"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Filing window in 2027",
+    "items": [
+     [
+      "May 1",
+      "Filing opens"
+     ],
+     [
+      "May 31",
+      "Filing closes"
+     ]
+    ]
+   }
+  }
+ ]
+}

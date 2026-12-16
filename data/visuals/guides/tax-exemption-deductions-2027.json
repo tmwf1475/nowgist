@@ -1,0 +1,47 @@
+{
+ "source": "852845178ab5e8f3",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "單身上班族的三項基本扣除（萬元）",
+    "items": [
+     [
+      "免稅額",
+      "10.1 萬"
+     ],
+     [
+      "標準扣除額",
+      "13.6 萬"
+     ],
+     [
+      "薪資特別扣除",
+      "22.7 萬"
+     ]
+    ]
+   },
+   "en": {
+    "title": "The three basics for a single employee",
+    "items": [
+     [
+      "Exemption",
+      "NT$101,000"
+     ],
+     [
+      "Standard deduction",
+      "NT$136,000"
+     ],
+     [
+      "Salary deduction",
+      "NT$227,000"
+     ]
+    ]
+   },
+   "values": [
+    101000,
+    136000,
+    227000
+   ]
+  }
+ ]
+}

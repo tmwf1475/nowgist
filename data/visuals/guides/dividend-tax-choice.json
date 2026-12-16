@@ -1,0 +1,34 @@
+{
+ "source": "2b67c9d45545385f",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "兩種股利計稅",
+    "items": [
+     [
+      "合併計稅",
+      "8.5% 抵減，上限 8 萬"
+     ],
+     [
+      "分開計稅",
+      "28% 單一稅率"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Two ways to tax dividends",
+    "items": [
+     [
+      "Combined",
+      "8.5% credit, up to NT$80,000"
+     ],
+     [
+      "Separate",
+      "Flat 28% rate"
+     ]
+    ]
+   }
+  }
+ ]
+}

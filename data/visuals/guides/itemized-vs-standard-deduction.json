@@ -1,0 +1,50 @@
+{
+ "source": "6be6b55b252b236f",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "選哪一種扣除",
+    "items": [
+     [
+      "加總列舉項目",
+      "各自受限度限制"
+     ],
+     [
+      "比標準扣除額",
+      "單身 13.6 萬"
+     ],
+     [
+      "超過才列舉",
+      "否則用標準"
+     ],
+     [
+      "特別扣除另外扣",
+      "薪資、房租等"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Choosing a deduction",
+    "items": [
+     [
+      "Add up the itemised amounts",
+      "Each within its limit"
+     ],
+     [
+      "Compare with the standard",
+      "NT$136,000 if single"
+     ],
+     [
+      "Itemise only if higher",
+      "Otherwise take the standard"
+     ],
+     [
+      "Special deductions come on top",
+      "Salary, rent and others"
+     ]
+    ]
+   }
+  }
+ ]
+}

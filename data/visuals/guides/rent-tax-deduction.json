@@ -1,0 +1,50 @@
+{
+ "source": "0f9247dffd151484",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "可不可以扣房租",
+    "items": [
+     [
+      "租屋供自住",
+      "非營業使用"
+     ],
+     [
+      "名下無房屋",
+      "本人、配偶、受扶養直系親屬"
+     ],
+     [
+      "扣掉政府補助",
+      "每戶最高 18 萬"
+     ],
+     [
+      "排富條件",
+      "稅率 20% 以上不適用"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Can you deduct rent?",
+    "items": [
+     [
+      "A home you rent and live in",
+      "Not used for business"
+     ],
+     [
+      "No home owned",
+      "You, spouse, dependent relatives"
+     ],
+     [
+      "Less government subsidy",
+      "Up to NT$180,000 per household"
+     ],
+     [
+      "Income limit",
+      "Not at a 20% rate or above"
+     ]
+    ]
+   }
+  }
+ ]
+}

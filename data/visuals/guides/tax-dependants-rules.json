@@ -1,0 +1,38 @@
+{
+ "source": "944c8edc604b0016",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "每人免稅額",
+    "items": [
+     [
+      "一般扶養親屬",
+      "10.1 萬元"
+     ],
+     [
+      "70 歲以上直系尊親屬",
+      "15.15 萬元"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Exemption per person",
+    "items": [
+     [
+      "Ordinary dependant",
+      "NT$101,000"
+     ],
+     [
+      "Parent or grandparent 70+",
+      "NT$151,500"
+     ]
+    ]
+   },
+   "values": [
+    101000,
+    151500
+   ]
+  }
+ ]
+}

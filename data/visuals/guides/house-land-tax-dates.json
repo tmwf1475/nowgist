@@ -1,0 +1,42 @@
+{
+ "source": "405c4c0ced0ac2c0",
+ "visuals": [
+  {
+   "type": "timeline",
+   "zh": {
+    "title": "一年的房地稅",
+    "items": [
+     [
+      "5 月",
+      "房屋稅開徵"
+     ],
+     [
+      "開徵 40 日前",
+      "地價稅自用住宅申請期限"
+     ],
+     [
+      "11 月",
+      "地價稅開徵"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Property taxes through the year",
+    "items": [
+     [
+      "May",
+      "House tax is collected"
+     ],
+     [
+      "40 days before collection",
+      "Deadline to apply for the home land-tax rate"
+     ],
+     [
+      "November",
+      "Land value tax is collected"
+     ]
+    ]
+   }
+  }
+ ]
+}
