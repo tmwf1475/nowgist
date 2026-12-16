@@ -4,7 +4,7 @@
   "description": "國外租車注意事項、冰島道路規定、西班牙罰單與 Eurail 訂位。",
   "region": "歐洲",
   "topic": "transport",
-  "checked": "2026-12-14",
+  "checked": "2026-12-16",
   "summary": [
     "第三人責任險在歐盟有效，應含在租金內。",
     "F 路需合適車款，先查是否開放。",
@@ -149,6 +149,44 @@
           ]
         }
       ]
+    },
+    {
+      "heading": "租車：訂車前看清楚是跟誰訂",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "租車公司和仲介平台不一樣。仲介本身不提供車，只是替你向租車公司訂；發生爭議時，除非契約另有約定，負責履行契約的是租車公司。",
+          "sources": [
+            "rental"
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "在歐盟透過網路、電話或電子郵件訂車，沒有當然的取消退款權，也不適用 14 天猶豫期；能不能取消看租車公司條款。",
+          "sources": [
+            "rental"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "歐盟規定禁止因為你的國籍或居住國而給不同待遇，例如知道你住哪裡就抬高價格。",
+          "sources": [
+            "rental"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "出車禍適用哪國法律",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "在國外發生事故，適用事故發生地的法律，求償程序可能和你熟悉的不同。緊急狀況在歐盟可以用任何電話免費打緊急號碼。對事故經過看法一致才簽聲明表，不要承認責任。",
+          "sources": [
+            "accident"
+          ]
+        }
+      ]
     }
   ],
   "faq": [],
@@ -161,7 +199,8 @@
       "quotes": [
         "needs to be covered by the third party liability insurance, which is valid in all EU countries",
         "This insurance should be included in the rental price",
-        "Make sure you know what damage your insurance contract covers"
+        "Make sure you know what damage your insurance contract covers",
+        "Car hire is not covered by EU rules entitling you to a 14-day cooling off period."
       ]
     },
     {
@@ -172,7 +211,8 @@
       "quotes": [
         "European Accident Statement",
         "do not admit liability",
-        "You must report the accident to your insurance company even if you don"
+        "You must report the accident to your insurance company even if you don",
+        "the law of the country where the accident took"
       ]
     },
     {

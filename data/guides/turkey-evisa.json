@@ -4,7 +4,7 @@
   "description": "土耳其電子簽、以色列 ETA、約旦 Jordan Pass 與阿聯穿著禮儀。",
   "region": "印度中東",
   "topic": "entry",
-  "checked": "2026-12-14",
+  "checked": "2026-12-16",
   "summary": [
     "出發前在 evisa.gov.tr 申請。",
     "出發前線上申請 ETA-IL。",
@@ -147,6 +147,66 @@
           ]
         }
       ]
+    },
+    {
+      "heading": "土耳其：效期怎麼算",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "你的停留期",
+            "入境時護照至少剩"
+          ],
+          "rows": [
+            [
+              "30 天",
+              "90 天（30 天加 60 天）"
+            ],
+            [
+              "90 天",
+              "150 天（90 天加 60 天）"
+            ]
+          ],
+          "sources": [
+            "mfa"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "土耳其官方另建議抵達時護照至少剩 6 個月，照這個準備最保險。",
+          "sources": [
+            "mfa"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "約旦：Jordan Pass 的使用期限",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "購買後 3 個月內要啟用，在第一個景點掃描即啟用。",
+            "啟用後 1 個月自動失效。",
+            "它不是簽證，只是在符合停留天數時免簽證費。"
+          ],
+          "sources": [
+            "jp"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "阿聯：菸品與禮品限量",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "阿聯官方列出的免稅條件包括：禮品、香水與隨身行李總價值不超過 3,000 迪拉姆；香菸 200 支、或雪茄 50 支、或菸草 500 公克。",
+          "sources": [
+            "uae"
+          ]
+        }
+      ]
     }
   ],
   "faq": [],
@@ -169,7 +229,8 @@
       "official": true,
       "quotes": [
         "at least 60 days beyond",
-        "30 days + 60 days"
+        "30 days + 60 days",
+        "You are kindly advised to have a travel document/passport valid for at least 6 months as from the date of your arrival"
       ]
     },
     {
@@ -193,7 +254,8 @@
         "it only waives the visa fees if you stay minimum of 2 whole nights",
         "40 JDs",
         "buy it before arrival to Jordan",
-        "single entry to each attraction"
+        "single entry to each attraction",
+        "The Jordan Pass is valid for use within 3 months following date of purchase."
       ]
     },
     {
@@ -216,7 +278,8 @@
         "more than AED 60,000 in cash",
         "controlled/recreational drugs and narcotic substances",
         "gambling tools and machines",
-        "medication for personal use, that is in compliance with the applicable regulations"
+        "medication for personal use, that is in compliance with the applicable regulations",
+        "value of gifts, perfumes and personal luggage does not exceed AED 3,000"
       ]
     }
   ],
