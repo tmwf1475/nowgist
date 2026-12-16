@@ -1,0 +1,50 @@
+{
+ "source": "9bcf5c223a1b6a3a",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "自用限量",
+    "items": [
+     [
+      "非處方藥",
+      "每種 12、合計 36"
+     ],
+     [
+      "膠囊、錠狀食品",
+      "每種 12、合計 36"
+     ],
+     [
+      "一般食品",
+      "1,000 美元、6 公斤內"
+     ],
+     [
+      "肉製品",
+      "要申報，違規重罰"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Personal-use limits",
+    "items": [
+     [
+      "OTC drugs",
+      "12 per kind, 36 total"
+     ],
+     [
+      "Tablet or capsule food",
+      "12 per kind, 36 total"
+     ],
+     [
+      "Ordinary food",
+      "Up to US$1,000 and 6 kg"
+     ],
+     [
+      "Meat products",
+      "Declare; heavy fines"
+     ]
+    ]
+   }
+  }
+ ]
+}

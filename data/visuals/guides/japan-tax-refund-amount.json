@@ -1,0 +1,38 @@
+{
+ "source": "578b485efb5f608c",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "含稅 11,000 日圓可退的稅額（日圓）",
+    "items": [
+     [
+      "10% 商品",
+      "1,000 日圓"
+     ],
+     [
+      "8% 商品",
+      "約 814 日圓"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Tax inside a 11,000 yen price",
+    "items": [
+     [
+      "10% goods",
+      "1,000 yen"
+     ],
+     [
+      "8% goods",
+      "about 814 yen"
+     ]
+    ]
+   },
+   "values": [
+    1000,
+    814
+   ]
+  }
+ ]
+}

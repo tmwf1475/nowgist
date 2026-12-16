@@ -1,0 +1,58 @@
+{
+ "source": "0620088d6a4cd457",
+ "visuals": [
+  {
+   "type": "timeline",
+   "zh": {
+    "title": "平年滿開順序",
+    "items": [
+     [
+      "3 月 31 日",
+      "東京、福岡"
+     ],
+     [
+      "4 月 2 日",
+      "名古屋"
+     ],
+     [
+      "4 月 4 日",
+      "京都、大阪"
+     ],
+     [
+      "4 月 13 日",
+      "仙台"
+     ],
+     [
+      "5 月 6 日",
+      "札幌"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Usual full-bloom order",
+    "items": [
+     [
+      "March 31",
+      "Tokyo, Fukuoka"
+     ],
+     [
+      "April 2",
+      "Nagoya"
+     ],
+     [
+      "April 4",
+      "Kyoto, Osaka"
+     ],
+     [
+      "April 13",
+      "Sendai"
+     ],
+     [
+      "May 6",
+      "Sapporo"
+     ]
+    ]
+   }
+  }
+ ]
+}
