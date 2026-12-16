@@ -32,7 +32,7 @@
 - [x] **4. Work tools and rent:** B1, B4, B6, B7, D7.
 - [x] **5. Japan:** check I1–I4, I6; write I5, I7, I13.
 - [x] **6. Tax and invoices:** H1, A15, A6, A7, A14, C1.
-- [ ] **7. Rest of A and B:** A4, A8–A13, A16, A18, B5, B8–B12.
+- [x] **7. Rest of A and B:** A4, A8–A13, A16, A18, B5, B8–B12.
 - [ ] **8. C:** C2–C10. **D:** D1–D6, D8–D14.
 - [ ] **9. E:** E1–E10. **F:** F1–F8.
 - [ ] **10. G:** G1–G8. **H:** H2–H10.
