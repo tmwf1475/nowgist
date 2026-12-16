@@ -1,0 +1,50 @@
+{
+ "source": "f191075a352e2b81",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "申請良民證",
+    "items": [
+     [
+      "備文件",
+      "申請書、身分證明"
+     ],
+     [
+      "向警察局申請",
+      "可委託"
+     ],
+     [
+      "3 個工作日",
+      "原則核發"
+     ],
+     [
+      "領取",
+      "有疑義可查證"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Applying for a police certificate",
+    "items": [
+     [
+      "Prepare documents",
+      "Form and ID"
+     ],
+     [
+      "Apply to the police",
+      "Can delegate"
+     ],
+     [
+      "3 working days",
+      "Normally issued"
+     ],
+     [
+      "Collect",
+      "Query errors"
+     ]
+    ]
+   }
+  }
+ ]
+}

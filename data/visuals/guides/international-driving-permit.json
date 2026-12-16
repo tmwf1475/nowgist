@@ -1,0 +1,50 @@
+{
+ "source": "e8352b35ac2c1953",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "換國際駕照",
+    "items": [
+     [
+      "駕照有效",
+      "先確認"
+     ],
+     [
+      "監理機關",
+      "填異動登記書"
+     ],
+     [
+      "帶證件",
+      "身分證明、原照"
+     ],
+     [
+      "查目的地",
+      "是否承認"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Getting an international permit",
+    "items": [
+     [
+      "Valid licence",
+      "Check first"
+     ],
+     [
+      "Motor vehicles office",
+      "Fill in the form"
+     ],
+     [
+      "Bring documents",
+      "ID and licence"
+     ],
+     [
+      "Check destination",
+      "Whether it is accepted"
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,105 @@
+{
+  "slug": "driver-licence-renewal",
+  "title": "駕照要換嗎？普通駕照免換、職業駕照定期審驗",
+  "description": "2013/7/1 起普通駕照原則免定期換發、到期仍有效；職業駕照每 3 年審驗，60 歲以上每年審驗。高齡等另有規定。",
+  "region": "台灣",
+  "topic": "admin",
+  "checked": "2026-12-16",
+  "summary": [
+    "普通駕照原則免換發。",
+    "職業駕照每 3 年審驗一次。",
+    "60 歲以上職業駕駛每年審驗。",
+    "有另訂有效期間者仍要換。"
+  ],
+  "sections": [
+    {
+      "heading": "普通駕照",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "自 102 年 7 月 1 日起，新領或已領的各類普通駕駛執照免再依期間換發，期間屆滿後仍有效。",
+          "sources": [
+            "traffic"
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "但規則另有有效期間規定（例如高齡或特定身分）時仍要依規定辦；逾期未換發不得駕駛。",
+          "sources": [
+            "traffic"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "職業駕照",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "年齡",
+            "審驗頻率"
+          ],
+          "rows": [
+            [
+              "未滿 60 歲",
+              "每 3 年"
+            ],
+            [
+              "60 歲以上",
+              "每年"
+            ]
+          ],
+          "sources": [
+            "traffic"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "審驗日期前後 1 個月內辦理，並附體格檢查合格證明。",
+          "sources": [
+            "traffic"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "遺失或損毀",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "填異動登記書並繳驗身分證明，向公路監理機關申請補發或換發。",
+          "sources": [
+            "traffic"
+          ]
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "外國人的駕照呢？",
+      "a": "無戶籍者、外國人等的駕照有效期間與換發另有規定，請看條文。",
+      "sources": [
+        "traffic"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "traffic",
+      "name": "全國法規資料庫：道路交通安全規則",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0040013",
+      "official": true,
+      "quotes": [
+        "免再依第一項前段規定期間申請換發",
+        "每滿三年審驗一次",
+        "並應每年審驗一次",
+        "汽車駕駛執照遺失或損毀時"
+      ]
+    }
+  ],
+  "related": [
+    "international-driving-permit"
+  ]
+}

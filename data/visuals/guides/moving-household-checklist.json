@@ -1,0 +1,34 @@
+{
+ "source": "6dfc66401ccfac39",
+ "visuals": [
+  {
+   "type": "timeline",
+   "zh": {
+    "title": "搬家後期限",
+    "items": [
+     [
+      "30 日內",
+      "遷徙登記"
+     ],
+     [
+      "開徵 40 日前",
+      "地價稅自用住宅申請"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Deadlines after moving",
+    "items": [
+     [
+      "Within 30 days",
+      "Register the move"
+     ],
+     [
+      "40 days before collection",
+      "Apply for home land-tax rate"
+     ]
+    ]
+   }
+  }
+ ]
+}

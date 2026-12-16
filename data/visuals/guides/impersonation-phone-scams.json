@@ -1,0 +1,50 @@
+{
+ "source": "466c15c085696a6b",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "接到可疑來電",
+    "items": [
+     [
+      "先掛掉",
+      "不必說明"
+     ],
+     [
+      "自己查電話",
+      "104、105、官網"
+     ],
+     [
+      "回撥查證",
+      "165 或 110"
+     ],
+     [
+      "告知家人",
+      "避免下一個受害"
+     ]
+    ]
+   },
+   "en": {
+    "title": "A suspicious call",
+    "items": [
+     [
+      "Hang up",
+      "No explanation needed"
+     ],
+     [
+      "Look up the number",
+      "104, 105 or the official site"
+     ],
+     [
+      "Call back to check",
+      "165 or 110"
+     ],
+     [
+      "Tell your family",
+      "So they are not next"
+     ]
+    ]
+   }
+  }
+ ]
+}

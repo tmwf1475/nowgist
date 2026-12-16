@@ -1,0 +1,123 @@
+{
+  "slug": "property-purchase-taxes",
+  "title": "買房要繳哪些稅？契稅 6% 與印花稅千分之 1",
+  "description": "買賣契稅按契價 6% 課徵，不動產讓售契據印花稅按金額千分之 1；買後每年有房屋稅與地價稅。",
+  "region": "台灣",
+  "topic": "finance",
+  "checked": "2026-12-16",
+  "summary": [
+    "買賣契稅 6%。",
+    "讓售不動產契據印花稅千分之 1。",
+    "贈與契稅同為 6%。",
+    "持有期間另有房屋稅、地價稅。"
+  ],
+  "sections": [
+    {
+      "heading": "交易當下",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "稅目",
+            "稅率"
+          ],
+          "rows": [
+            [
+              "契稅（買賣）",
+              "契價的 6%"
+            ],
+            [
+              "契稅（贈與）",
+              "6%"
+            ],
+            [
+              "契稅（交換、分割）",
+              "2%"
+            ],
+            [
+              "印花稅（讓售不動產契據）",
+              "金額的 0.1%"
+            ]
+          ],
+          "sources": [
+            "deed",
+            "stamp"
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "契稅以核定契價計算，不一定等於成交價；土地增值稅由賣方依土地規定繳，本文不列。",
+          "sources": [
+            "deed",
+            "land"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "持有之後",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "房屋稅每年 5 月開徵；地價稅 11 月開徵，自住用地要另外申請 2‰ 稅率。",
+          "sources": [
+            "house",
+            "land"
+          ]
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "契稅和房屋稅一樣嗎？",
+      "a": "不一樣，契稅是取得時繳一次，房屋稅每年繳。",
+      "sources": [
+        "deed",
+        "house"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "deed",
+      "name": "全國法規資料庫：契稅條例",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0340105",
+      "official": true,
+      "quotes": [
+        "一、買賣契稅為其契價百分之六。",
+        "三、交換契稅為其契價百分之二。"
+      ]
+    },
+    {
+      "id": "stamp",
+      "name": "全國法規資料庫：印花稅法",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0340091",
+      "official": true,
+      "quotes": [
+        "四、典賣、讓售及分割不動產契據：每件按金額千分之一"
+      ]
+    },
+    {
+      "id": "house",
+      "name": "全國法規資料庫：房屋稅條例",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0340102",
+      "official": true,
+      "quotes": [
+        "於每年五月一日起至五月三十一日止一次徵收"
+      ]
+    },
+    {
+      "id": "land",
+      "name": "全國法規資料庫：土地稅法",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0340096",
+      "official": true,
+      "quotes": [
+        "其地價稅按千分之二計徵"
+      ]
+    }
+  ],
+  "related": [
+    "house-land-tax-dates"
+  ]
+}

@@ -1,0 +1,50 @@
+{
+ "source": "6e97b02e7ebe6382",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "遺失先後順序",
+    "items": [
+     [
+      "掛失金融卡",
+      "銀行"
+     ],
+     [
+      "身分證",
+      "戶政"
+     ],
+     [
+      "護照、駕照",
+      "領務局、監理"
+     ],
+     [
+      "防冒用",
+      "165"
+     ]
+    ]
+   },
+   "en": {
+    "title": "What to do first",
+    "items": [
+     [
+      "Block bank cards",
+      "Bank"
+     ],
+     [
+      "ID card",
+      "Household office"
+     ],
+     [
+      "Passport and licence",
+      "Consular and vehicle offices"
+     ],
+     [
+      "Guard against misuse",
+      "165"
+     ]
+    ]
+   }
+  }
+ ]
+}

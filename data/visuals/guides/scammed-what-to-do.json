@@ -1,0 +1,50 @@
+{
+ "source": "a84bf85f1a503f8d",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "被騙後的順序",
+    "items": [
+     [
+      "報案 165/110",
+      "越快越好"
+     ],
+     [
+      "列警示帳戶",
+      "銀行圈存"
+     ],
+     [
+      "保存證據",
+      "單據與對話"
+     ],
+     [
+      "洽詢發還",
+      "看帳戶餘額"
+     ]
+    ]
+   },
+   "en": {
+    "title": "After being scammed",
+    "items": [
+     [
+      "Report to 165 or 110",
+      "The sooner the better"
+     ],
+     [
+      "Account flagged",
+      "Bank freezes funds"
+     ],
+     [
+      "Keep evidence",
+      "Slips and chats"
+     ],
+     [
+      "Ask about return",
+      "Depends on balance"
+     ]
+    ]
+   }
+  }
+ ]
+}

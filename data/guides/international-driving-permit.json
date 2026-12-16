@@ -1,0 +1,77 @@
+{
+  "slug": "international-driving-permit",
+  "title": "國際駕照怎麼換？出國自駕前要確認什麼",
+  "description": "有效的台灣駕照可向監理機關申請換領同等車類的國際駕照；各國是否承認、能開多久不同，出發前要先查目的地規定。",
+  "region": "台灣",
+  "topic": "admin",
+  "checked": "2026-12-16",
+  "summary": [
+    "持有效駕照向監理機關換領。",
+    "要帶身分證明與原駕照。",
+    "各國承認與否不同。",
+    "有些國家要求的文件不同，先查清楚。"
+  ],
+  "sections": [
+    {
+      "heading": "怎麼換",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "原駕照仍在有效期間內。",
+            "填異動登記書。",
+            "帶身分證明與原駕照到公路監理機關。"
+          ],
+          "ordered": true,
+          "sources": [
+            "traffic"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "出國用之前",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "可否使用、可開多久，依目的地規定。",
+          "sources": [
+            "traffic"
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "有些國家不接受國際駕照而要求其他文件（例如譯本），出發前向監理機關確認。",
+          "sources": [
+            "traffic"
+          ]
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "順便換駕照可以嗎？",
+      "a": "換領國際駕照同時申請換發新照者，不受屆滿前一個月內申請的限制。",
+      "sources": [
+        "traffic"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "traffic",
+      "name": "全國法規資料庫：道路交通安全規則",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0040013",
+      "official": true,
+      "quotes": [
+        "得憑原駕駛執照向公路監理機關申請換領同等車類之國際駕駛執照",
+        "應填具異動登記書",
+        "同時申請換發新照者"
+      ]
+    }
+  ],
+  "related": [
+    "driver-licence-renewal"
+  ]
+}

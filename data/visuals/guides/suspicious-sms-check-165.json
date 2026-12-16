@@ -1,0 +1,50 @@
+{
+ "source": "d8eb8f1f4073c9b9",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "可疑訊息處理",
+    "items": [
+     [
+      "不點不回",
+      "先停下"
+     ],
+     [
+      "自己找官方電話",
+      "卡片背面"
+     ],
+     [
+      "打 165 或 110",
+      "查證"
+     ],
+     [
+      "已輸入資料",
+      "停卡改密碼"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Handling a suspicious message",
+    "items": [
+     [
+      "Do not click or reply",
+      "Stop first"
+     ],
+     [
+      "Find the official number",
+      "Back of your card"
+     ],
+     [
+      "Call 165 or 110",
+      "Verify"
+     ],
+     [
+      "If you entered data",
+      "Block cards, change passwords"
+     ]
+    ]
+   }
+  }
+ ]
+}

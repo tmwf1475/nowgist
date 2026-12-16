@@ -1,0 +1,118 @@
+{
+  "slug": "scammed-what-to-do",
+  "title": "被詐騙匯款了怎麼辦？越快越好的處理順序",
+  "description": "立刻報警或打 165，警察通報金融機構把人頭帳戶列為警示並圈存；帳戶有剩餘款項可洽銀行協商發還。",
+  "region": "台灣",
+  "topic": "fraud",
+  "checked": "2026-12-16",
+  "summary": [
+    "第一件事：打 165 或 110 報案。",
+    "警方通報銀行列警示帳戶。",
+    "保留匯款單、對話與帳號。",
+    "帳戶剩餘款項可向金融機構洽詢發還。"
+  ],
+  "sections": [
+    {
+      "heading": "立刻做",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "打 165 或 110，說明匯款時間、金額、對方帳號。",
+            "通知自己的銀行。",
+            "保存匯款證明、簡訊、對話截圖。",
+            "到派出所做筆錄。"
+          ],
+          "ordered": true,
+          "sources": [
+            "mw",
+            "spc"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "警示帳戶是什麼",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "警示帳戶是法院、檢察署或司法警察機關通報銀行列為警示的存款帳戶。警示期限自通報起 2 年失效，必要時可延長一次一年。",
+          "sources": [
+            "warn"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "款項若已轉到別家銀行，金融機構會依匯款路徑處理。",
+          "sources": [
+            "mw"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "拿回錢",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "被害人可向警示帳戶所屬金融機構洽詢有無剩餘款項；金融機構確認有剩餘款項後會主動通知協商發還。",
+          "sources": [
+            "mw"
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "能追回多少取決於款項是否還在帳戶內，愈早報案愈有機會。不要相信「代追款」收費服務。",
+          "sources": [
+            "mw",
+            "spc"
+          ]
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "我自己的帳戶被列警示怎麼辦？",
+      "a": "向原通報機關處理；銀行必要時應協助。",
+      "sources": [
+        "warn"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "mw",
+      "name": "金管會金融智慧網：防詐宣導",
+      "url": "https://moneywise.fsc.gov.tw/home.jsp?id=4&parentpath=0&mcustomize=publicizeinfo_view.jsp&dataserno=35",
+      "official": true,
+      "quotes": [
+        "請立刻向警方報案或撥打警政署「165」專線",
+        "警察機關會通報金融機構將歹徒所開立的人頭帳戶設為「警示帳戶」",
+        "被害人可向「警示帳戶」所屬的金融機構洽詢帳戶內有無剩餘款項"
+      ]
+    },
+    {
+      "id": "warn",
+      "name": "全國法規資料庫：存款帳戶及其疑似不法或顯屬異常交易管理辦法",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0380199",
+      "official": true,
+      "quotes": [
+        "警示帳戶之警示期限自通報時起算，逾二年自動失其效力",
+        "開戶人洽原通報機關處理"
+      ]
+    },
+    {
+      "id": "spc",
+      "name": "內政部警政署保三總隊：防詐專區",
+      "url": "https://www.3spc.npa.gov.tw/ch/app/data/view?module=govinfo&id=18710&serno=e671597a-172b-4da1-b08a-bd0e77631fa9",
+      "official": true,
+      "quotes": [
+        "任何要求匯款💸、提供遊戲點數或身分🪪及金融證件💳的資訊，請先撥打165、110諮詢。"
+      ]
+    }
+  ],
+  "related": [
+    "suspicious-sms-check-165"
+  ]
+}

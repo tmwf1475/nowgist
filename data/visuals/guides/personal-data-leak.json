@@ -1,0 +1,50 @@
+{
+ "source": "7b7f01950c7b7d49",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "外洩後四步",
+    "items": [
+     [
+      "改密碼",
+      "不要共用"
+     ],
+     [
+      "兩步驟驗證",
+      "立刻開"
+     ],
+     [
+      "看交易",
+      "必要時掛失"
+     ],
+     [
+      "行使權利",
+      "查詢、刪除"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Four steps after a leak",
+    "items": [
+     [
+      "Change passwords",
+      "No reuse"
+     ],
+     [
+      "Two-step login",
+      "Turn it on"
+     ],
+     [
+      "Check transactions",
+      "Block cards if needed"
+     ],
+     [
+      "Use your rights",
+      "Access and deletion"
+     ]
+    ]
+   }
+  }
+ ]
+}

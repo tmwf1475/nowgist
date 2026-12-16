@@ -1,0 +1,111 @@
+{
+  "slug": "moving-household-checklist",
+  "title": "搬家遷戶籍：30 天期限與別忘記的幾件事",
+  "description": "遷徙登記要在事件發生後 30 日內申請，逾期可罰 300～900 元；駕照地址、地價稅自用住宅等也要一起處理。",
+  "region": "台灣",
+  "topic": "admin",
+  "checked": "2026-12-16",
+  "summary": [
+    "30 日內申請遷徙登記。",
+    "逾期罰 300～900 元，催告不辦罰 900 元。",
+    "駕照地址要辦異動。",
+    "自用住宅地價稅要另外申請。"
+  ],
+  "sections": [
+    {
+      "heading": "期限",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "戶籍登記應於事件發生或確定後 30 日內申請；出生登記 60 日內。逾期仍可受理但會罰。",
+          "sources": [
+            "hj"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "經催告仍不辦，戶政事務所可直接代為遷徙登記。",
+          "sources": [
+            "hj"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "清單",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "辦遷徙登記（戶內人口要同時換領身分證）。",
+            "駕照住址異動：在原照背面簽註。",
+            "地價稅自用住宅：開徵 40 日前申請。",
+            "房屋使用情形變更：向稅務機關申報房屋稅。",
+            "通知銀行、保險、電信、健保投保單位更新地址。"
+          ],
+          "ordered": true,
+          "sources": [
+            "hj",
+            "traffic",
+            "land",
+            "house"
+          ]
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "出國兩年以上呢？",
+      "a": "出境二年以上應為遷出登記，但有公務派駐等例外。",
+      "sources": [
+        "hj"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "hj",
+      "name": "全國法規資料庫：戶籍法",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0030006",
+      "official": true,
+      "quotes": [
+        "應於事件發生或確定後三十日內為之",
+        "處新臺幣三百元以上九百元以下罰鍰",
+        "經催告而仍不為申請者，處新臺幣九百元罰鍰",
+        "出境二年以上，應為遷出登記",
+        "須同時申請戶內人口之換領國民身分證"
+      ]
+    },
+    {
+      "id": "traffic",
+      "name": "全國法規資料庫：道路交通安全規則",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0040013",
+      "official": true,
+      "quotes": [
+        "變更住址，就原照背面地址欄簽註之"
+      ]
+    },
+    {
+      "id": "land",
+      "name": "全國法規資料庫：土地稅法",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0340096",
+      "official": true,
+      "quotes": [
+        "土地所有權人應於每年地價稅開徵四十日前提出申請"
+      ]
+    },
+    {
+      "id": "house",
+      "name": "全國法規資料庫：房屋稅條例",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0340102",
+      "official": true,
+      "quotes": [
+        "房屋使用情形變更"
+      ]
+    }
+  ],
+  "related": [
+    "house-land-tax-dates"
+  ]
+}

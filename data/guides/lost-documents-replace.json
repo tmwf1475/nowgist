@@ -1,0 +1,130 @@
+{
+  "slug": "lost-documents-replace",
+  "title": "證件遺失怎麼辦？身分證、護照、駕照、金融卡補辦",
+  "description": "身分證向戶政事務所本人補領；護照向領務局申請補發，效期原則 5 年；駕照向監理機關補發。同時防冒用。",
+  "region": "台灣",
+  "topic": "admin",
+  "checked": "2026-12-16",
+  "summary": [
+    "身分證：戶政事務所，本人辦。",
+    "護照：補發效期原則 5 年。",
+    "駕照：監理機關補發。",
+    "遺失後留意冒用。"
+  ],
+  "sections": [
+    {
+      "heading": "各證件",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "證件",
+            "去哪辦",
+            "重點"
+          ],
+          "rows": [
+            [
+              "身分證",
+              "戶政事務所",
+              "本人親自"
+            ],
+            [
+              "護照",
+              "領務局或指定單位",
+              "補發效期原則 5 年"
+            ],
+            [
+              "駕照",
+              "公路監理機關",
+              "填異動登記書"
+            ],
+            [
+              "信用卡、提款卡",
+              "發卡銀行",
+              "打卡片背面或官網電話掛失"
+            ]
+          ],
+          "sources": [
+            "hj",
+            "pl",
+            "traffic",
+            "mw"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "防冒用",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "若懷疑遭冒用開戶或詐騙，打 165 諮詢。",
+          "sources": [
+            "spc"
+          ]
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "找回舊護照還能用嗎？",
+      "a": "申報遺失後於補發前尋獲且原效期逾 5 年，得依原效期補發；是否可續用請向領務局確認。",
+      "sources": [
+        "pl"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "hj",
+      "name": "全國法規資料庫：戶籍法",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0030006",
+      "official": true,
+      "quotes": [
+        "初領或補領國民身分證，應由本人親自為之"
+      ]
+    },
+    {
+      "id": "pl",
+      "name": "全國法規資料庫：護照條例",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=E0030001",
+      "official": true,
+      "quotes": [
+        "得申請補發，其效期為五年",
+        "護照申報遺失後於補發前尋獲"
+      ]
+    },
+    {
+      "id": "traffic",
+      "name": "全國法規資料庫：道路交通安全規則",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0040013",
+      "official": true,
+      "quotes": [
+        "汽車駕駛執照遺失或損毀時"
+      ]
+    },
+    {
+      "id": "mw",
+      "name": "金管會金融智慧網：防詐宣導",
+      "url": "https://moneywise.fsc.gov.tw/home.jsp?id=4&parentpath=0&mcustomize=publicizeinfo_view.jsp&dataserno=35",
+      "official": true,
+      "quotes": [
+        "要利用信用卡及金融卡背面電話直接與銀行聯絡"
+      ]
+    },
+    {
+      "id": "spc",
+      "name": "內政部警政署保三總隊：防詐專區",
+      "url": "https://www.3spc.npa.gov.tw/ch/app/data/view?module=govinfo&id=18710&serno=e671597a-172b-4da1-b08a-bd0e77631fa9",
+      "official": true,
+      "quotes": [
+        "任何要求匯款💸、提供遊戲點數或身分🪪及金融證件💳的資訊，請先撥打165、110諮詢。"
+      ]
+    }
+  ],
+  "related": [
+    "id-card-replace",
+    "passport-apply-renew"
+  ]
+}
