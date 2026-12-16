@@ -4,7 +4,7 @@
   "description": "去日本怎麼付款、哪裡提款、帶多少現金要申報，一次整理。",
   "region": "日本",
   "topic": "money",
-  "checked": "2026-12-14",
+  "checked": "2026-12-16",
   "summary": [
     "偏遠地區有些店家、旅館只收現金，要備一些日圓。",
     "Visa、JCB、Mastercard 接受度最高。",
@@ -119,6 +119,46 @@
           ]
         }
       ]
+    },
+    {
+      "heading": "出發前的付款準備",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "信用卡帶 Visa、JCB 或 Mastercard，這三種在日本接受度最高。",
+            "出發前確認想去的店家和餐廳能不能刷卡，入口或櫃台通常會貼可用的卡別。",
+            "一定要留一些日幣現金，很多地方仍然只收現金。"
+          ],
+          "sources": [
+            "jnto"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "行動支付",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "在日本最通行的非接觸式 App 或 QR Code 支付是 PayPay、LINE Pay、R pay（樂天 Pay）和 merpay。台灣常用的海外行動支付不一定能用。",
+          "sources": [
+            "jnto"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "交通 IC 卡怎麼買、怎麼加值",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "大部分車站的櫃台和自動售票機都買得到實體 IC 卡；兒童卡只能在櫃台買，要出示護照或可確認年齡的證件。自動售票機購卡與加值只收現金，不能用信用卡加值。Mobile Suica、Mobile PASMO 等手機 App 可以綁信用卡。",
+          "sources": [
+            "jnto"
+          ]
+        }
+      ]
     }
   ],
   "faq": [],
@@ -136,7 +176,8 @@
         "僅接受現金付款",
         "無須押金的 IC 旅遊卡",
         "存入卡片的金額也無法退款",
-        "PASMO PASSPORT"
+        "PASMO PASSPORT",
+        "兒童用的 IC 旅遊卡僅能透過售票櫃台購買"
       ]
     },
     {
