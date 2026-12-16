@@ -1,5 +1,5 @@
 {
- "source": "b656e8152c4e6522",
+ "source": "048f69b5d66e97f3",
  "text": [
   "Uniform invoice lottery: draw dates, prizes, claim deadline and cloud invoices",
   "Draws on the 25th of odd months, claims within 3 months from the 6th of the next month; top prize NT$10,000,000, then NT$2,000,000 and NT$200,000, plus cloud invoice prizes.",
@@ -51,6 +51,18 @@
   "Claim deadline",
   "Claim within 3 months from the 6th of the month after the draw; after that nothing is paid. At a counter bring ID and the winning invoice.",
   "No prize for invoices with wrong amounts, damaged or illegible, voided, or issued to a business buyer, among others.",
+  "Draw dates",
+  "Winning numbers for the previous period are drawn on the 25th of every odd month, and the cloud invoice prizes the same day.",
+  "Who counts as the winner",
+  "If the buyer is printed on the invoice, the buyer wins.",
+  "Otherwise the holder of the paper receipt or electronic invoice proof wins.",
+  "For a cloud invoice with a nominated account or payment tool, the account holder or cardholder wins.",
+  "Invoices that cannot claim",
+  "No amount, or an amount of zero or less.",
+  "Damaged or illegible, unless the seller can prove it matches.",
+  "Marked void, or zero-rated for business tax.",
+  "The buyer is a government body, state enterprise, public school, military unit or business.",
+  "A foreign-visitor tax refund was claimed, or the claim period has passed.",
   "Can one winning invoice take two prizes?",
   "Each invoice gets one prize.",
   "Laws and Regulations Database: Uniform Invoice Award Regulations"
