@@ -1,0 +1,50 @@
+{
+ "source": "5d205c9908cb54da",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "海外核退",
+    "items": [
+     [
+      "緊急就醫",
+      "保留收據病歷"
+     ],
+     [
+      "回國",
+      "6 個月內申請"
+     ],
+     [
+      "補件",
+      "不算處理期間"
+     ],
+     [
+      "3 個月內",
+      "核定"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Claiming back overseas care",
+    "items": [
+     [
+      "Emergency care",
+      "Keep receipts and records"
+     ],
+     [
+      "Back home",
+      "Apply within 6 months"
+     ],
+     [
+      "Extra documents",
+      "Time not counted"
+     ],
+     [
+      "Within 3 months",
+      "Decision"
+     ]
+    ]
+   }
+  }
+ ]
+}

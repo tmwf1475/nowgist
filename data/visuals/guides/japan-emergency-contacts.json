@@ -1,0 +1,50 @@
+{
+ "source": "0a9a742d14a388f9",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "緊急時的順序",
+    "items": [
+     [
+      "人身安全",
+      "先避難"
+     ],
+     [
+      "打 110",
+      "危急時"
+     ],
+     [
+      "JNTO 熱線",
+      "24 小時"
+     ],
+     [
+      "聯絡保險",
+      "留收據"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Order in an emergency",
+    "items": [
+     [
+      "Stay safe",
+      "Take cover first"
+     ],
+     [
+      "Call 110",
+      "If urgent"
+     ],
+     [
+      "JNTO hotline",
+      "24 hours"
+     ],
+     [
+      "Tell the insurer",
+      "Keep receipts"
+     ]
+    ]
+   }
+  }
+ ]
+}

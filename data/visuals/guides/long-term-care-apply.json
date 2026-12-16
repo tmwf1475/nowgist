@@ -1,0 +1,50 @@
+{
+ "source": "9449d4627b8cd87b",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "申請長照",
+    "items": [
+     [
+      "提出申請",
+      "照管中心"
+     ],
+     [
+      "評估",
+      "失能程度"
+     ],
+     [
+      "核定",
+      "等級與額度"
+     ],
+     [
+      "使用服務",
+      "部分自付"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Applying for long-term care",
+    "items": [
+     [
+      "Apply",
+      "Care centre"
+     ],
+     [
+      "Assessment",
+      "Level of disability"
+     ],
+     [
+      "Approval",
+      "Level and allowance"
+     ],
+     [
+      "Use services",
+      "Pay a share"
+     ]
+    ]
+   }
+  }
+ ]
+}

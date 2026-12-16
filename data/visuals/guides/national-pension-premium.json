@@ -1,0 +1,50 @@
+{
+ "source": "cdf004acc111510b",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "自付比例",
+    "items": [
+     [
+      "一般",
+      "60%"
+     ],
+     [
+      "所得未達標",
+      "30～45%"
+     ],
+     [
+      "中低收入戶",
+      "30%"
+     ],
+     [
+      "低收入戶",
+      "0%"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Share you pay",
+    "items": [
+     [
+      "General",
+      "60%"
+     ],
+     [
+      "Below income line",
+      "30–45%"
+     ],
+     [
+      "Lower-middle income",
+      "30%"
+     ],
+     [
+      "Low income",
+      "0%"
+     ]
+    ]
+   }
+  }
+ ]
+}
