@@ -4,7 +4,7 @@ import type { Locale } from '../lib/i18n';
 interface Props { id?: string; label?: string; locale?: Locale }
 const { id = 'site-search', locale = 'zh' } = Astro.props;
 const L = {
-  zh: { form: '全站搜尋', input: '搜尋旅遊攻略與補助', placeholder: '搜尋，例如：日本退稅、簽證、生育', button: '搜尋' },
+  zh: { form: '全站搜尋', input: '搜尋生活指南、旅遊攻略與補助', placeholder: '搜尋，例如：日本退稅、簽證、生育', button: '搜尋' },
   en: { form: 'Site search', input: 'Search travel guides and subsidies', placeholder: 'Search: Japan tax refund, visa, birth', button: 'Search' },
 }[locale];
 const { label = L.form } = Astro.props;
