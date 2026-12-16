@@ -4,7 +4,7 @@
   "description": "台灣人去韓國要不要 K-ETA、入境卡怎麼線上填，一次看懂。",
   "region": "韓國",
   "topic": "entry",
-  "checked": "2026-12-14",
+  "checked": "2026-12-16",
   "summary": [
     "抵達韓國日前 3 天內（以韓國時間計算）可線上填寫。",
     "持有效 K-ETA、居留證或電子團體簽證者免填。",
@@ -81,6 +81,30 @@
           ]
         }
       ]
+    },
+    {
+      "heading": "辦 K-ETA 小心代辦網站",
+      "blocks": [
+        {
+          "type": "warn",
+          "text": "K-ETA 只能在 www.k-eta.go.kr 或官方手機 App 申請，費用約 7 到 8 美元。以代辦或加急名義收高額費用的類似網站和釣魚網站要避開。",
+          "sources": [
+            "keta"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "填入境卡的時間怎麼抓",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "線上電子入境卡在抵達韓國前 3 天內（以韓國時間計）可以送出，網站有韓、英、日、中等語言。",
+          "sources": [
+            "vk"
+          ]
+        }
+      ]
     }
   ],
   "faq": [
@@ -103,7 +127,8 @@
         "if you are arriving on January 31, the earliest you can turn in your submission is on January 29",
         "K-ETA, or e-Group visa",
         "www.e-arrivalcard.go.kr",
-        "it is not required for presentation upon immigration clearance"
+        "it is not required for presentation upon immigration clearance",
+        "E-Arrival card submission is accepted within three days of your arrival in Korea"
       ]
     },
     {
@@ -133,7 +158,8 @@
       "quotes": [
         "KRW : 10,000원",
         "www.k-eta.go.kr",
-        "일반적으로 72시간 이내"
+        "일반적으로 72시간 이내",
+        "Application fee: approximately USD 7~8"
       ]
     },
     {

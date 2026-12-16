@@ -4,7 +4,7 @@
   "description": "澳洲 ETA 與紐西蘭 NZeTA 申請方式，以及紐西蘭嚴格的生物安全申報。",
   "region": "紐澳",
   "topic": "entry",
-  "checked": "2026-12-14",
+  "checked": "2026-12-16",
   "summary": [
     "含國民身分證統一編號的台灣護照可申請。",
     "用手機 App「AustraliaETA」自行申請。",
@@ -153,6 +153,18 @@
           ]
         }
       ]
+    },
+    {
+      "heading": "紐西蘭 NZeTA 的效期與護照要求",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "NZeTA 有效期間內可多次入境，一般旅客效期 2 年（航空組員 5 年）。護照要在預定離境日之後至少還有 3 個月效期。需要靠他人贊助旅費的人不符合 NZeTA 條件，要先申請簽證。",
+          "sources": [
+            "nzeta"
+          ]
+        }
+      ]
     }
   ],
   "faq": [],
@@ -198,7 +210,8 @@
       "quotes": [
         "An NZeTA is valid for 2 years for travellers",
         "You can only be in New Zealand for up to 6 months within any 12-month period",
-        "visit for up to 3 months at a time"
+        "visit for up to 3 months at a time",
+        "Your passport must be valid for at least 3 months after the date you intend to leave New Zealand."
       ]
     },
     {

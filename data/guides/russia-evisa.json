@@ -4,7 +4,7 @@
   "description": "俄羅斯電子簽與蒙古簽證的申請方式與注意事項。",
   "region": "東北亞",
   "topic": "entry",
-  "checked": "2026-12-14",
+  "checked": "2026-12-16",
   "summary": [
     "清單列「China (including Taiwan)」。",
     "效期簽發日起 120 天，停留最多 30 天。",
@@ -64,6 +64,18 @@
           ]
         }
       ]
+    },
+    {
+      "heading": "俄羅斯：從哪裡入出境、怎麼查驗",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "單次電子簽證可經公告的口岸搭飛機、公路、鐵路或船舶入出境，也包含不搭交通工具通行的情形，但限於指定的國境檢查站。運輸業者可以在俄羅斯外交部的查驗網站確認旅客的電子簽是否有效，出發前把核准文件帶在身上。",
+          "sources": [
+            "ru"
+          ]
+        }
+      ]
     }
   ],
   "faq": [],
@@ -77,7 +89,8 @@
         "China (including Taiwan)",
         "120 days from the day of its issuance",
         "not exceeding 30 days",
-        "no later than 4 calendar days before"
+        "no later than 4 calendar days before",
+        "only through checkpoints across the state border"
       ]
     },
     {
