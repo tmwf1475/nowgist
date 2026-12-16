@@ -1,18 +1,21 @@
 {
   "slug": "usa-esta",
-  "title": "美國 ESTA：台灣旅客申請費用、效期與停留天數",
-  "description": "赴美觀光商務 90 天內用 ESTA：官網費用 40.62 美元，通常效期兩年，台灣護照要填身分證字號。",
+  "title": "美國入境攻略：ESTA、海關攜帶與電子產品查驗",
+  "description": "台灣人免簽赴美要辦 ESTA，能帶什麼入境，以及海關查手機電腦的規定。",
   "region": "美國",
   "topic": "entry",
   "checked": "2026-12-14",
   "summary": [
     "台灣在美國免簽證計畫中，短期觀光或商務可用 ESTA。",
     "官方申請網站列出的費用是 40.62 美元。",
-    "核准後通常效期兩年或到護照到期為止，每次停留最多 90 天。"
+    "超過 1 萬美元要申報，帶多少都合法，但要報。",
+    "家人或同行一起帶時，看合計總額。",
+    "所有入境旅客都受海關查驗，少數情況會檢查手機、電腦、相機。",
+    "CBP 表示旅客有義務讓設備處於可檢查的狀態。"
   ],
   "sections": [
     {
-      "heading": "誰可以用",
+      "heading": "ESTA：誰可以用",
       "blocks": [
         {
           "type": "list",
@@ -29,7 +32,7 @@
       ]
     },
     {
-      "heading": "費用與效期",
+      "heading": "ESTA：費用與效期",
       "blocks": [
         {
           "type": "table",
@@ -61,6 +64,81 @@
           "text": "只用官方網站 esta.cbp.dhs.gov；換護照、改名或國籍變更後要重新申請。",
           "sources": [
             "faq"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "入境攜帶：現金",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "聯邦法律規定：出入美國攜帶超過 10,000 美元的貨幣或貨幣工具，必須向 CBP 申報。",
+          "sources": [
+            "money"
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "家庭或團體同行時，10,000 美元是以合計總額計算，不是每人分開。",
+          "sources": [
+            "money"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "入境攜帶：食物",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "CBP：多數外國的生鮮、乾燥或罐頭肉品不得進口，以肉類調製的食品也不行；規定常變。",
+          "sources": [
+            "food"
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "農產品未申報，首次違規民事罰款 300 美元，第二次 500 美元。帶了就申報。",
+          "sources": [
+            "food"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "電子產品查驗：官方怎麼說",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "美國海關及邊境保衛局（CBP）：旅客接受查驗時，有義務出示電子設備，並讓設備與內容處於可供檢查的狀態。",
+          "sources": [
+            "cbp"
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "設備因密碼、加密或其他安全機制無法檢查時，可能被排除、扣留或做其他處置。",
+          "sources": [
+            "cbp"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "電子產品查驗：實務準備",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "出發前備份重要資料。",
+            "工作機裡的機密資料，先問公司的資安規定。"
+          ]
+        },
+        {
+          "type": "list",
+          "items": [
+            "官方數據：2026 財年被查的比例低於入境國際旅客的 0.017%。"
           ]
         }
       ]
@@ -97,6 +175,40 @@
         "An approved ESTA is generally valid for two years, or until the passport expires, whichever comes first, and allows multiple visits of up to 90 days each",
         "CBP recommends applying as soon as travel is planned",
         "A new ESTA is required when a traveler receives a new passport, changes their name or citizenship"
+      ]
+    },
+    {
+      "id": "money",
+      "name": "美國 CBP：貨幣與貨幣工具申報",
+      "url": "https://www.cbp.gov/travel/international-visitors/kbyg/money",
+      "official": true,
+      "quotes": [
+        "when entering or leaving the United States you must report amounts exceeding $10,000",
+        "the $10,000 threshold applies to the total amount they are carrying or sending collectively, not per individual"
+      ]
+    },
+    {
+      "id": "food",
+      "name": "美國 CBP：禁止與限制物品",
+      "url": "https://www.cbp.gov/travel/us-citizens/know-before-you-go/prohibited-and-restricted-items",
+      "official": true,
+      "quotes": [
+        "You may not import fresh, dried or canned meats or meat products from most foreign countries",
+        "you may not import food products that have been prepared with meat",
+        "will cost first time offenders $300",
+        "goes up to $500"
+      ]
+    },
+    {
+      "id": "cbp",
+      "name": "美國海關及邊境保衛局：入境口岸的電子設備檢查",
+      "url": "https://www.cbp.gov/travel/cbp-search-authority/border-search-electronic-devices",
+      "official": true,
+      "quotes": [
+        "All travelers crossing the United States border are subject to CBP inspection",
+        "all travelers are obligated to present their electronic devices",
+        "that device may be subject to exclusion, detention, or other appropriate action",
+        "less than 0.017% of all arriving international travelers"
       ]
     }
   ],

@@ -1,5 +1,5 @@
 {
- "source": "7d0d201d252bba58",
+ "source": "1e78854e1fcda192",
  "visuals": [
   {
    "type": "compare",
@@ -49,36 +49,89 @@
   {
    "type": "compare",
    "zh": {
-    "title": "申報與禁帶",
+    "title": "不用事先申請的藥量",
     "items": [
      [
-      "現金等超過 100 萬日圓：申報",
-      "含支票、有價證券；台灣出境端另有限額"
+      "處方藥、毒藥、劇藥：1 個月份",
+      "以內"
      ],
      [
-      "肉製品：大多不能帶",
-      "手提、郵寄、宅配都一樣；最高 3 年以下拘禁刑或 300 萬日圓以下罰金"
+      "其他藥品、指定藥妝：2 個月份",
+      "以內"
      ],
      [
-      "處方藥：一般以 1 個月份為限",
+      "外用藥（非處方）：每項 24 個",
+      "以內"
+     ],
+     [
+      "拋棄式隱形眼鏡：2 個月份",
       ""
      ]
     ]
    },
    "en": {
-    "title": "Declare or leave behind",
+    "title": "Amounts allowed without advance approval",
     "items": [
      [
-      "Cash etc. over ¥1,000,000: declare",
-      "Includes checks and securities; Taiwan has its own exit limit"
+      "Prescription and potent drugs: 1 month",
+      "Up to 1 month's supply, including poisonous and powerful drugs"
      ],
      [
-      "Meat products: mostly banned",
-      "Carry-on, post or courier alike; up to 3 years' imprisonment or a fine of up to ¥3,000,000"
+      "Other medicines and quasi-drugs: 2 months",
+      "Up to 2 months' supply"
      ],
      [
-      "Prescription drugs: generally up to 1 month's supply",
+      "Non-prescription topicals: 24 per item",
+      "Up to 24 of each item"
+     ],
+     [
+      "Disposable contact lenses: 2 months",
       ""
+     ]
+    ]
+   }
+  },
+  {
+   "type": "compare",
+   "zh": {
+    "title": "不能帶進日本的例子",
+    "items": [
+     [
+      "肉品與內臟",
+      "生鮮、冷藏、冷凍或加熱調理過都算"
+     ],
+     [
+      "加工品",
+      "肉乾、火腿、香腸、培根、肉包等；真空包裝也不行"
+     ],
+     [
+      "其他動物來源",
+      "蛋（含蛋殼）、骨、脂肪、血液等"
+     ],
+     [
+      "機上沒吃完的含肉餐點",
+      "別帶下機"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Examples you cannot bring in",
+    "items": [
+     [
+      "Meat and offal",
+      "Raw, chilled, frozen or cooked"
+     ],
+     [
+      "Processed meat",
+      "Jerky, ham, sausage, bacon, meat buns etc.; vacuum-packed too"
+     ],
+     [
+      "Other animal products",
+      "Eggs (incl. shells), bone, fat, blood and so on"
+     ],
+     [
+      "Leftover in-flight meals with meat",
+      "Do not take them off the plane"
      ]
     ]
    }

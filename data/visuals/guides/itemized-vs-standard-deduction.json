@@ -1,5 +1,5 @@
 {
- "source": "6be6b55b252b236f",
+ "source": "8116b0909d2d5069",
  "visuals": [
   {
    "type": "flow",
@@ -45,6 +45,84 @@
      ]
     ]
    }
+  },
+  {
+   "type": "flow",
+   "zh": {
+    "title": "可不可以扣房租",
+    "items": [
+     [
+      "租屋供自住",
+      "非營業使用"
+     ],
+     [
+      "名下無房屋",
+      "本人、配偶、受扶養直系親屬"
+     ],
+     [
+      "扣掉政府補助",
+      "每戶最高 18 萬"
+     ],
+     [
+      "排富條件",
+      "稅率 20% 以上不適用"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Can you deduct rent?",
+    "items": [
+     [
+      "A home you rent and live in",
+      "Not used for business"
+     ],
+     [
+      "No home owned",
+      "You, spouse, dependent relatives"
+     ],
+     [
+      "Less government subsidy",
+      "Up to NT$180,000 per household"
+     ],
+     [
+      "Income limit",
+      "Not at a 20% rate or above"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "compare",
+   "zh": {
+    "title": "每人免稅額",
+    "items": [
+     [
+      "一般扶養親屬",
+      "10.1 萬元"
+     ],
+     [
+      "70 歲以上直系尊親屬",
+      "15.15 萬元"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Exemption per person",
+    "items": [
+     [
+      "Ordinary dependant",
+      "NT$101,000"
+     ],
+     [
+      "Parent or grandparent 70+",
+      "NT$151,500"
+     ]
+    ]
+   },
+   "values": [
+    101000,
+    151500
+   ]
   }
  ]
 }

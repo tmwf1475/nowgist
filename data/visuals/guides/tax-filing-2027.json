@@ -1,5 +1,5 @@
 {
- "source": "79798c68ad95d7a5",
+ "source": "0266d9793ed40415",
  "visuals": [
   {
    "type": "timeline",
@@ -26,6 +26,85 @@
      [
       "May 31",
       "Filing closes"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "compare",
+   "zh": {
+    "title": "單身上班族的三項基本扣除（萬元）",
+    "items": [
+     [
+      "免稅額",
+      "10.1 萬"
+     ],
+     [
+      "標準扣除額",
+      "13.6 萬"
+     ],
+     [
+      "薪資特別扣除",
+      "22.7 萬"
+     ]
+    ]
+   },
+   "en": {
+    "title": "The three basics for a single employee",
+    "items": [
+     [
+      "Exemption",
+      "NT$101,000"
+     ],
+     [
+      "Standard deduction",
+      "NT$136,000"
+     ],
+     [
+      "Salary deduction",
+      "NT$227,000"
+     ]
+    ]
+   },
+   "values": [
+    101000,
+    136000,
+    227000
+   ]
+  },
+  {
+   "type": "timeline",
+   "zh": {
+    "title": "退稅三批",
+    "items": [
+     [
+      "7 月 31 日",
+      "第 1 批"
+     ],
+     [
+      "10 月 31 日",
+      "第 2 批"
+     ],
+     [
+      "次年 1 月 20 日",
+      "第 3 批"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Three refund batches",
+    "items": [
+     [
+      "July 31",
+      "Batch 1"
+     ],
+     [
+      "October 31",
+      "Batch 2"
+     ],
+     [
+      "January 20 next year",
+      "Batch 3"
      ]
     ]
    }

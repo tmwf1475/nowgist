@@ -15,30 +15,23 @@
    "zh": "證件",
    "en": "Documents",
    "slugs": [
-    "passport-six-months",
-    "passport-renewal",
-    "taiwan-passport-visa-free",
-    "child-passport"
+    "taiwan-passport",
+    "taiwan-passport-visa-free"
    ]
   },
   {
    "zh": "保險與健康",
    "en": "Insurance and health",
    "slugs": [
-    "travel-insurance-types",
-    "credit-card-travel-insurance",
-    "travel-vaccines",
-    "overseas-medical-reimbursement"
+    "travel-insurance-types"
    ]
   },
   {
    "zh": "錢與手機",
    "en": "Money and phone",
    "slugs": [
-    "dcc-home-currency",
     "atm-abroad-fees",
-    "roaming-bill-cap",
-    "travel-voltage",
+    "power-bank-on-planes",
     "taiwan-cash-limit"
    ]
   },
@@ -46,9 +39,6 @@
    "zh": "行李",
    "en": "Baggage",
    "slugs": [
-    "power-bank-on-planes",
-    "cabin-liquid-rules",
-    "taiwan-medicine-limits",
     "taiwan-duty-free"
    ]
   },
@@ -56,10 +46,7 @@
    "zh": "出事怎麼辦",
    "en": "If something goes wrong",
    "slugs": [
-    "consular-emergency-help",
-    "overseas-theft-report",
-    "lost-passport-abroad",
-    "travel-warning-levels"
+    "lost-passport-abroad"
    ]
   }
  ]

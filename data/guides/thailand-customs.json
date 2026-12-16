@@ -1,19 +1,19 @@
 {
   "slug": "thailand-customs",
-  "title": "入境泰國的菸酒限量：超過會沒收加罰 4 倍",
-  "description": "外交部提醒：入境泰國每人限酒 1 公升 1 瓶、香菸 200 支或菸草 250 公克，超量沒收並處商品價值 4 倍罰款。",
+  "title": "泰國禁忌與海關：電子煙、大麻、酒類規定",
+  "description": "泰國的電子煙禁令、大麻規定、禁酒時段與海關限量，避免被罰。",
   "region": "泰國",
   "topic": "customs",
   "checked": "2026-12-14",
   "summary": [
     "酒：1 公升 1 瓶。",
-    "香菸 200 支，或菸草製品 250 公克。",
-    "超量且沒有許可證明：全數沒收，另罰商品價值 4 倍。",
-    "同行者各自保管自己的收據與物品。"
+    "電子菸在泰國違法，外國人和本國人一樣適用。",
+    "2025 年 6 月 23 日起，大麻花是管制物品。",
+    "酒類一般販售時段 11:00 到 24:00。"
   ],
   "sections": [
     {
-      "heading": "限量",
+      "heading": "海關限量：限量",
       "blocks": [
         {
           "type": "table",
@@ -49,13 +49,110 @@
       ]
     },
     {
-      "heading": "提醒",
+      "heading": "海關限量：提醒",
       "blocks": [
         {
           "type": "p",
           "text": "不要幫別人代拿菸酒；分開買的人各自保管收據。",
           "sources": [
             "mofa"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "電子煙：規定",
+      "blocks": [
+        {
+          "type": "warn",
+          "text": "泰國駐英國大使館提醒：在泰國使用電子菸可能被逮捕並面臨刑期，或處以違法物品價值數倍的罰款；外國人同樣適用，已有不知情的外國旅客被當場罰款或逮捕。",
+          "sources": [
+            "emb"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "大使館建議旅客不要帶任何電子菸，以及相關器材、液體。",
+          "sources": [
+            "emb"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "電子煙：罰則",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "泰國政府網站列出：走私進口最高可處 10 年有期徒刑或商品價格 5 倍罰金；持有或收受屬於協助藏匿違禁品，也會觸法。",
+          "sources": [
+            "gov"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "大麻：泰國規定",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "泰國觀光局公告：除非持有泰國合格醫療人員（傳統泰醫、中醫、牙醫等）開立的有效處方，不得使用、購買、攜帶大麻花；即使有處方，也以不超過 30 天用量為限。",
+          "sources": [
+            "tat"
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "看到公開販售的大麻商品，不要以為合法或安全。",
+          "sources": [
+            "tat"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "大麻：食物與飲料",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "點餐、買伴手禮時留意是否含大麻成分，不確定就不要吃、不要買。"
+        }
+      ]
+    },
+    {
+      "heading": "酒類：時段與例外",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "泰國觀光局公告：自 2026 年 5 月 29 日起，一般販售時段為 11:00 到 24:00。國際機場、飯店、合法娛樂場所等另有規定。",
+          "sources": [
+            "tat-2"
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "時段以外能不能買，要看場所許可；不要以為便利商店隨時能買。",
+          "sources": [
+            "tat-2"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "酒類：哪些地方不行",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "寺廟、政府機關、加油站、公園、大眾運輸場所等公共地點限制飲酒與販售（法律另有允許者除外）。",
+          "sources": [
+            "tat-2"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "選舉期間、重要宗教節日或官方公告期間可能限制販售。",
+          "sources": [
+            "tat-2"
           ]
         }
       ]
@@ -73,10 +170,54 @@
         "所攜物品將遭全數沒收，並處以商品價值4倍罰款",
         "代提或代管"
       ]
+    },
+    {
+      "id": "emb",
+      "name": "泰國駐英國大使館：禁止電子菸",
+      "url": "https://london.thaiembassy.org/en/publicservice/86207-prohibition-of-e-cigarettes",
+      "official": true,
+      "quotes": [
+        "could be arrested and face jail time, or a fine several times the value of the illegal item(s). This applies to both foreigners and Thais",
+        "advised not to bring any electronic cigarettes with them"
+      ]
+    },
+    {
+      "id": "gov",
+      "name": "泰國政府網站 Thailand.go.th：電子菸禁令",
+      "url": "https://thailand.go.th/issue-focus-detail/009_130",
+      "official": true,
+      "quotes": [
+        "imprisonment for not more than 10 years or a fine of 5 times the price of the product",
+        "In case of possession or acceptance of electric cigarettes"
+      ]
+    },
+    {
+      "id": "tat",
+      "name": "泰國觀光局 TAT Newsroom：大麻花管制公告",
+      "url": "https://www.tatnews.org/2025/06/cannabis-flower-now-strictly-regulated-in-thailand-important-notice-for-tourists/",
+      "official": true,
+      "quotes": [
+        "as of 23 June 2025, cannabis flower is now classified as a controlled substance",
+        "unless they have a valid prescription issued in Thailand",
+        "must not exceed a 30-day supply",
+        "Tourists should not assume that cannabis products on public display are legal"
+      ]
+    },
+    {
+      "id": "tat-2",
+      "name": "泰國觀光局 TAT Newsroom：酒類販售與飲用規定更新",
+      "url": "https://www.tatnews.org/2026/05/alcohol-sales-and-consumption-rules-updated-in-thailand-what-tourists-need-to-know/",
+      "official": true,
+      "quotes": [
+        "temples, government offices, petrol stations, public parks, and public transport areas",
+        "elections, major religious days",
+        "from 11.00 to 24.00 Hrs",
+        "Effective 29 May 2026"
+      ]
     }
   ],
   "related": [
-    "thailand-e-cigarette",
-    "taiwan-cash-limit"
+    "taiwan-cash-limit",
+    "thailand-arrival-card"
   ]
 }

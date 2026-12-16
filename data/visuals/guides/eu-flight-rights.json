@@ -1,5 +1,5 @@
 {
- "source": "a2952f0b211f4773",
+ "source": "dd133ccbf96f3df0",
  "visuals": [
   {
    "type": "compare",
@@ -34,6 +34,35 @@
      [
       "From outside into the EU",
       "EU airlines only"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "timeline",
+   "zh": {
+    "title": "延誤多久、可以怎麼做（在台灣的規定）",
+    "items": [
+     [
+      "國際線延誤 30 分鐘以上",
+      "航空公司要立即說明原因和處理方式"
+     ],
+     [
+      "延誤 5 小時以上",
+      "不接受航空公司安排時，可向原售票單位退票，不得收退票手續費"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Delay length and your rights (Taiwan rules)",
+    "items": [
+     [
+      "International delay of 30 minutes or more",
+      "The airline must promptly explain the cause and how it is handling it"
+     ],
+     [
+      "Delay of 5 hours or more",
+      "If you reject the airline's arrangements, you may refund the ticket at the point of sale with no refund fee"
      ]
     ]
    }

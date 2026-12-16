@@ -1,5 +1,5 @@
 {
- "source": "27b7b256b4c450b8",
+ "source": "186425e9377bb358",
  "visuals": [
   {
    "type": "flow",
@@ -41,28 +41,70 @@
   {
    "type": "compare",
    "zh": {
-    "title": "ETA 適用與不適用的目的",
+    "title": "NZeTA 相關費用",
     "items": [
      [
-      "可用 ETA",
-      "觀光、探親訪友或商務訪問；效期 1 年，單次停留不超過 3 個月"
+      "App 申請 NZD 17",
+      "NZeTA（手機 App）"
      ],
      [
-      "要另查簽證",
-      "工作、唸書等其他目的"
+      "網頁申請 NZD 23",
+      "NZeTA（網頁）"
+     ],
+     [
+      "IVL NZD 100",
+      "國際旅客保育及觀光稅，另外加收"
      ]
     ]
    },
    "en": {
-    "title": "What the ETA does and does not cover",
+    "title": "NZeTA costs",
     "items": [
      [
-      "ETA applies",
-      "Tourism, visiting family or friends, or business visits; valid 1 year, each stay no more than 3 months"
+      "App application: NZD 17",
+      "NZeTA through the phone app"
      ],
      [
-      "Check for another visa",
-      "Other purposes such as work or study"
+      "Web application: NZD 23",
+      "NZeTA through the website"
+     ],
+     [
+      "IVL: NZD 100",
+      "International Visitor Conservation and Tourism Levy, charged on top"
+     ]
+    ]
+   },
+   "values": [
+    17,
+    23,
+    100
+   ]
+  },
+  {
+   "type": "flow",
+   "zh": {
+    "title": "避免漏報被罰",
+    "items": [
+     [
+      "打包時確認行李",
+      "包括同行小孩的行李"
+     ],
+     [
+      "申報或丟棄",
+      "有食物、植物、動物產品就申報；不想申報的，入境時丟進指定回收桶"
+     ]
+    ]
+   },
+   "en": {
+    "title": "How to avoid a fine",
+    "items": [
+     [
+      "Check your bags when packing",
+      "Including the bags of children travelling with you"
+     ],
+     [
+      "Declare or discard",
+      "Declare food, plants and animal products; if you do not want to, put them in the designated bins on arrival"
      ]
     ]
    }

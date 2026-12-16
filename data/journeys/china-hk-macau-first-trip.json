@@ -16,35 +16,22 @@
    "en": "Documents and entry",
    "slugs": [
     "china-travel-permit",
-    "hong-kong-pre-arrival",
-    "macau-entry",
-    "passport-six-months"
+    "taiwan-passport"
    ]
   },
   {
    "zh": "海關與行李",
    "en": "Customs and baggage",
    "slugs": [
-    "hong-kong-customs",
-    "power-bank-on-planes",
-    "cabin-liquid-rules"
-   ]
-  },
-  {
-   "zh": "在當地付款與上網",
-   "en": "Paying and going online",
-   "slugs": [
     "china-mobile-pay",
-    "china-vpn-rules"
+    "power-bank-on-planes"
    ]
   },
   {
    "zh": "出事怎麼辦",
    "en": "If something goes wrong",
    "slugs": [
-    "china-lost-passport",
-    "consular-emergency-help",
-    "overseas-theft-report"
+    "lost-passport-abroad"
    ]
   }
  ]

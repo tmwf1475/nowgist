@@ -22,14 +22,14 @@ const url = (p: string) => new URL(p, Astro.site).href;
 const base = sitePrefix(locale);
 const L = {
   zh: {
-    crumb: '旅遊攻略', meta: `查核日期：${g.checked}。本文由 AI 協助整理自文末來源，不是親身遊記。`,
+    crumb: '旅遊攻略', meta: `查核日期：${g.checked}。資料整理自文末來源，以官方公告為準。`,
     summary: '重點整理', sectionsLabel: '本文段落', colon: '：', cite: '來源', faq: '常見問題', sources: '來源', unofficial: '（非官方來源）',
     quotes: '原文引句', related: '延伸閱讀', more: '你可能也想看', allOf: `看全部${destName}攻略`,
     trip: '這篇是這份順序整理的一部分：',
     wrong: ['發現錯誤請', '寄信告訴我們', '。'],
   },
   en: {
-    crumb: 'Travel guides', meta: `Checked on ${g.checked}. Compiled with AI assistance from the sources listed below; not a first-hand travel account.`,
+    crumb: 'Travel guides', meta: `Checked on ${g.checked}. Compiled from the sources listed below; official announcements prevail.`,
     summary: 'Key points', sectionsLabel: 'In this guide', colon: ': ', cite: 'Source', faq: 'Questions', sources: 'Sources', unofficial: ' (unofficial source)',
     quotes: 'Official wording (translated)', related: 'Related guides', more: 'You may also like', allOf: `All guides: ${destName}`,
     trip: 'Part of this step-by-step list: ',
@@ -39,7 +39,7 @@ const L = {
 const life = isLife(g);
 const lifeName = locale === 'en' ? 'Life guides' : '生活指南';
 const meta = life
-  ? (locale === 'en' ? `Checked on ${g.checked}. Compiled with AI assistance from the sources listed below; not professional advice.` : `查核日期：${g.checked}。本文由 AI 協助整理自文末來源，不是專業建議，以官方公告為準。`)
+  ? (locale === 'en' ? `Checked on ${g.checked}. Compiled from the sources listed below; official announcements prevail.` : `查核日期：${g.checked}。資料整理自文末來源，以官方公告為準。`)
   : L.meta;
 const crumbs = [
   ...(life

@@ -1,5 +1,5 @@
 {
- "source": "e53d793fedc1871f",
+ "source": "9e001716b47d0218",
  "visuals": [
   {
    "type": "flow",
@@ -50,6 +50,93 @@
      [
       "Take-home pay",
       "Into your account"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "compare",
+   "zh": {
+    "title": "2027 每月自付（勞保＋就保）",
+    "items": [
+     [
+      "投保 30,900 元",
+      "804 元"
+     ],
+     [
+      "投保 40,100 元",
+      "1,042 元"
+     ],
+     [
+      "投保 45,800 元",
+      "1,191 元"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Your monthly share in 2027 (labour + employment insurance)",
+    "items": [
+     [
+      "Insured at NT$30,900",
+      "NT$804"
+     ],
+     [
+      "Insured at NT$40,100",
+      "NT$1,042"
+     ],
+     [
+      "Insured at NT$45,800",
+      "NT$1,191"
+     ]
+    ]
+   },
+   "values": [
+    804,
+    1042,
+    1191
+   ]
+  },
+  {
+   "type": "flow",
+   "zh": {
+    "title": "健保費怎麼算出來",
+    "items": [
+     [
+      "投保金額 × 費率",
+      "費率上限 6%"
+     ],
+     [
+      "依身分分擔",
+      "受僱者自付 30%"
+     ],
+     [
+      "加上眷屬",
+      "最多算 3 口"
+     ],
+     [
+      "大筆獎金等",
+      "另扣補充保費"
+     ]
+    ]
+   },
+   "en": {
+    "title": "How the premium is worked out",
+    "items": [
+     [
+      "Insured amount × rate",
+      "Rate capped at 6%"
+     ],
+     [
+      "Split by status",
+      "Employees pay 30%"
+     ],
+     [
+      "Add dependants",
+      "At most 3 counted"
+     ],
+     [
+      "Large bonuses and more",
+      "Supplementary premium"
      ]
     ]
    }

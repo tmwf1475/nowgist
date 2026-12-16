@@ -1,5 +1,5 @@
 {
- "source": "e62d2e4b69829d82",
+ "source": "ff103065cfb67dc4",
  "visuals": [
   {
    "type": "compare",
@@ -33,6 +33,51 @@
     3,
     9
    ]
+  },
+  {
+   "type": "compare",
+   "zh": {
+    "title": "產假天數",
+    "items": [
+     [
+      "現行產假",
+      "8 週"
+     ],
+     [
+      "新制產假",
+      "14 週"
+     ],
+     [
+      "現行陪產",
+      "7 天"
+     ],
+     [
+      "新制陪產",
+      "14 天"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Leave length",
+    "items": [
+     [
+      "Maternity now",
+      "8 weeks"
+     ],
+     [
+      "Maternity new",
+      "14 weeks"
+     ],
+     [
+      "Partner now",
+      "7 days"
+     ],
+     [
+      "Partner new",
+      "14 days"
+     ]
+    ]
+   }
   }
  ]
 }

@@ -1,19 +1,21 @@
 {
   "slug": "korea-transport-card",
-  "title": "韓國交通卡 T-money：哪裡買、剩下的錢怎麼退",
-  "description": "T-money 等交通卡可在便利商店購買加值；T-money 餘額超過 5 萬韓元要到首爾站附近的服務中心退。",
+  "title": "韓國交通與急難：交通卡、自駕與緊急電話",
+  "description": "韓國交通卡怎麼買、台灣駕照能不能開車，以及緊急時打哪支電話。",
   "region": "韓國",
   "topic": "transport",
   "checked": "2026-12-14",
   "summary": [
     "T-money、EZL 卡可在全國便利商店購買與加值。",
     "可搭大眾運輸，也能在貼有標誌的商店付款。",
-    "T-money 餘額超過 50,000 韓元要到首爾站 10 號出口附近的 Tmoney Town 退。",
-    "沒有韓國銀行帳戶退款較麻煩，建議出境前用完。"
+    "短期旅遊、商務、探親可用台灣核發的有效國際駕照。",
+    "範圍是自用小客車。",
+    "警察 112；消防、急救 119。",
+    "傳染病問題 1339。"
   ],
   "sections": [
     {
-      "heading": "買卡與加值",
+      "heading": "交通卡：買卡與加值",
       "blocks": [
         {
           "type": "p",
@@ -32,7 +34,7 @@
       ]
     },
     {
-      "heading": "退款",
+      "heading": "交通卡：退款",
       "blocks": [
         {
           "type": "table",
@@ -66,6 +68,81 @@
           ]
         }
       ]
+    },
+    {
+      "heading": "自駕：可以開什麼",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "外交部公告：臺韓備忘錄生效後，短期赴韓旅遊、商務、探親的國人，可持我國核發的有效國際駕照在韓國駕駛自用小客車。",
+          "sources": [
+            "mofa"
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "這裡說的是「自用小客車」，機車不在公告內容裡。",
+          "sources": [
+            "mofa"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "自駕：出發前準備",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "到監理所站申請國際駕照（身分證、2 吋照片 2 張、駕照正本、護照影本，250 元）。",
+            "台灣駕照正本一起帶著。",
+            "向租車公司確認是否接受、保險怎麼算。"
+          ],
+          "sources": [
+            "thb"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "急難",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "情況",
+            "電話（境外撥打格式）"
+          ],
+          "rows": [
+            [
+              "警察",
+              "112（+82-112）"
+            ],
+            [
+              "消防、醫療急救",
+              "119（+82-119）"
+            ],
+            [
+              "傳染病",
+              "1339（+82-1339）"
+            ],
+            [
+              "旅遊諮詢與翻譯",
+              "1330（+82-2-1330）"
+            ]
+          ],
+          "sources": [
+            "vk-2"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "1330 提供中文、英文、日文等多國語言。",
+          "sources": [
+            "vk-2"
+          ]
+        }
+      ]
     }
   ],
   "faq": [],
@@ -84,10 +161,44 @@
         "WOWPASS kiosk",
         "This page was last updated in August 2026"
       ]
+    },
+    {
+      "id": "mofa",
+      "name": "中華民國外交部：臺韓國際駕照相互承認瞭解備忘錄",
+      "url": "https://www.mofa.gov.tw/News_Content.aspx?n=95&sms=73&s=97368",
+      "official": true,
+      "quotes": [
+        "短期赴韓國旅遊、商務、探親等國人，可持我國核發的有效國際駕照在韓國駕駛自用小客車"
+      ]
+    },
+    {
+      "id": "thb",
+      "name": "交通部公路局：申領國際駕照",
+      "url": "https://www.thb.gov.tw/cp.aspx?n=96",
+      "official": true,
+      "quotes": [
+        "規費新臺幣250元",
+        "須與我國駕照搭配一起使用"
+      ]
+    },
+    {
+      "id": "vk-2",
+      "name": "韓國觀光公社 VISITKOREA：緊急狀況",
+      "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=140042",
+      "official": true,
+      "quotes": [
+        "Police Department: +82-112",
+        "Fire Department: +82-119",
+        "Medical Emergencies: +82-119",
+        "Infectious Disease Emergencies: +82-1339",
+        "1330 Korea Travel Hotline Tel: +82-2-1330"
+      ]
     }
   ],
   "related": [
-    "korea-tax-refund",
-    "korea-k-eta"
+    "korea-customs",
+    "korea-e-arrival",
+    "japan-driving-license",
+    "lost-passport-abroad"
   ]
 }

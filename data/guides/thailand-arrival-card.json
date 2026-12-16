@@ -1,18 +1,21 @@
 {
   "slug": "thailand-arrival-card",
-  "title": "泰國入境：免簽 30 天與 TDAC 數位入境卡",
-  "description": "2026 年 9 月 15 日起台灣護照免簽每次最多 30 天；抵達前要先填泰國數位入境卡（TDAC）。",
+  "title": "泰國入境與實用規定：入境卡、退稅與自駕",
+  "description": "泰國入境卡怎麼填、購物退稅怎麼辦、台灣人租車要什麼文件。",
   "region": "泰國",
   "topic": "entry",
   "checked": "2026-12-14",
   "summary": [
     "2026 年 9 月 15 日起，台灣護照免簽每次停留不超過 30 日。",
     "所有旅客都要填泰國數位入境卡（TDAC），外國人在抵達日前 3 天內送出。",
-    "想停留超過 30 天，要事先線上申請相應的電子簽證。"
+    "只在貼「VAT REFUND FOR TOURISTS」的商店。",
+    "每店每天滿 2,000 泰銖（含稅）。",
+    "租汽車或機車都要出示有效駕照或國際駕照。",
+    "機車騎士和乘客都要戴安全帽。"
   ],
   "sections": [
     {
-      "heading": "免簽怎麼算",
+      "heading": "入境卡：免簽怎麼算",
       "blocks": [
         {
           "type": "p",
@@ -31,13 +34,77 @@
       ]
     },
     {
-      "heading": "TDAC 數位入境卡",
+      "heading": "入境卡：TDAC 數位入境卡",
       "blocks": [
         {
           "type": "p",
           "text": "泰國移民局規定所有旅客都要填寫；外國人須在抵達泰國日期前 3 天內提交。請只用官方網站填寫。",
           "sources": [
             "tdac"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "退稅：條件",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "商品要在購買日起 60 天內由旅客帶出泰國。",
+            "每天每家店至少 2,000 泰銖（含稅）。",
+            "結帳時出示護照，請店員開立退稅申請表。",
+            "搭飛機離境時，在機場辦理。"
+          ],
+          "sources": [
+            "rd"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "退稅：在機場",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "可在國際機場的旅客退稅櫃檯提出，或把文件寄回泰國稅務局。出發前預留時間。",
+          "sources": [
+            "rd"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "自駕：泰國承認的駕照",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "依泰國法律核發的駕照",
+            "符合國際協定的國際駕照（IDP）",
+            "東協國家的本國駕照"
+          ],
+          "sources": [
+            "tat"
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "台灣不是東協成員。台灣的國際駕照是否屬於「符合國際協定」的駕照，上述資料沒有說明，出發前請向駐泰國台北經濟文化辦事處或租車公司確認。",
+          "sources": [
+            "tat"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "自駕：上路規定",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "騎乘機車的駕駛與乘客都必須戴安全帽；租車時挑有登記和保險的合格業者。",
+          "sources": [
+            "tat"
           ]
         }
       ]
@@ -66,10 +133,37 @@
         "All passengers must complete the Thailand Digital Arrival Card",
         "submit their arrival card information 3 days in advance of their arrival date in Thailand"
       ]
+    },
+    {
+      "id": "rd",
+      "name": "泰國稅務局：旅客退稅條件",
+      "url": "https://vrtweb.rd.go.th/81.html",
+      "official": true,
+      "quotes": [
+        "Goods must take out of Thailand with the traveler within 60 days from the date of purchase",
+        "Goods must be purchased at least 2,000 baht (VAT included) per day per store",
+        "tourists must present passport",
+        "at the VAT Refund for Tourists Counter at an international airport, or mail the documents"
+      ]
+    },
+    {
+      "id": "tat",
+      "name": "泰國觀光局 TAT Newsroom：外國人在泰國開車指南（2024/11）",
+      "url": "https://www.tatnews.org/2024/11/driving-in-thailand-essential-guidelines-for-tourists-and-foreigners/",
+      "official": true,
+      "quotes": [
+        "A licence issued under Thai law",
+        "An International Driving Permit (IDP), valid under international agreements",
+        "A licence from an ASEAN member country",
+        "Motorbike riders and passengers must wear helmets",
+        "you must present a valid driving licence or IDP"
+      ]
     }
   ],
   "related": [
     "taiwan-passport-visa-free",
-    "power-bank-on-planes"
+    "power-bank-on-planes",
+    "thailand-customs",
+    "korea-transport-card"
   ]
 }

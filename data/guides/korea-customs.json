@@ -1,19 +1,21 @@
 {
   "slug": "korea-customs",
-  "title": "入境韓國：免稅額度、線上申報與旅遊熱線",
-  "description": "每人免稅總額 800 美元；酒 2 瓶合計 2 公升且 400 美元以內、香菸 200 支；遇到問題可打 1330 旅遊熱線。",
+  "title": "韓國海關、檢疫與退稅：能帶什麼、怎麼退稅",
+  "description": "韓國入境免稅額、檢疫禁帶品與購物退稅方式。",
   "region": "韓國",
   "topic": "customs",
   "checked": "2026-12-14",
   "summary": [
     "免稅總額每人 800 美元。",
     "酒類：2 瓶、合計 2 公升、價值 400 美元以內。",
-    "香菸 200 支、香水 100 ml。",
-    "19 歲以下沒有菸酒免稅。"
+    "香腸、火腿、肉乾、肉罐頭都屬要申報的肉製品。",
+    "所有新鮮水果與蔬菜禁止攜入。",
+    "單張收據滿 15,000 韓元才能退稅。",
+    "店內即時退稅：單筆未滿 100 萬韓元、整趟累計 500 萬韓元以內。"
   ],
   "sections": [
     {
-      "heading": "免稅限量（每人）",
+      "heading": "海關：免稅限量（每人）",
       "blocks": [
         {
           "type": "table",
@@ -54,7 +56,7 @@
       ]
     },
     {
-      "heading": "線上申報",
+      "heading": "海關：線上申報",
       "blocks": [
         {
           "type": "p",
@@ -66,13 +68,113 @@
       ]
     },
     {
-      "heading": "遇到問題",
+      "heading": "海關：遇到問題",
       "blocks": [
         {
           "type": "p",
           "text": "韓國旅遊熱線 1330（從國外撥打 +82-2-1330），提供中文、英文、日文等語言。",
           "sources": [
             "vk"
+          ]
+        },
+        {
+          "type": "list",
+          "items": [
+            "19 歲以下沒有菸酒免稅。"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "檢疫：要申報的肉品",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "牛、豬、羊、雞等肉類。",
+            "火腿、香腸、牛肉乾、醃肉、肉罐頭等加工品。",
+            "鹿茸、骨頭、角等動物骨製品。",
+            "蛋製品。"
+          ],
+          "sources": [
+            "vk-2"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "檢疫：蔬果與植物",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "攜帶植物、水果、蔬菜、種子、切花、土壤等須向海關申報並接受檢查。",
+          "sources": [
+            "vk-2"
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "所有新鮮水果與蔬菜屬禁止攜入品。",
+          "sources": [
+            "vk-2"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "退稅：三種常見方式",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "方式",
+            "怎麼做",
+            "限額"
+          ],
+          "rows": [
+            [
+              "店內即時退稅",
+              "結帳出示護照，直接扣掉稅額",
+              "單筆未滿 100 萬、累計 500 萬韓元以內"
+            ],
+            [
+              "市區退稅",
+              "拿退稅單到市區櫃檯或自助機辦理",
+              "單筆 600 萬韓元以下"
+            ],
+            [
+              "機場退稅",
+              "出境時在海關確認後，到櫃檯或自助機領取",
+              "滿 15,000 韓元即可"
+            ]
+          ],
+          "sources": [
+            "vk-3"
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "機場的退稅點可能更換位置，抵達後先確認；要託運的商品請在託運前辦海關確認，預留時間。",
+          "sources": [
+            "vk-3"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "退稅：資格與例外",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "適用停留韓國 6 個月以內的外國人。免稅店商品、熟食、按摩服務、已拆封或使用過的物品不在退稅範圍。",
+          "sources": [
+            "vk-3"
+          ]
+        },
+        {
+          "type": "list",
+          "items": [
+            "購買的商品要在 3 個月內帶出韓國。"
           ]
         }
       ]
@@ -102,10 +204,37 @@
       "quotes": [
         "Not more than 1L, Not more than US$400"
       ]
+    },
+    {
+      "id": "vk-2",
+      "name": "韓國觀光公社 VISITKOREA：動植物檢疫",
+      "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=140629",
+      "official": true,
+      "quotes": [
+        "Processed meat products such as ham, sausage, beef jerky, marinated beef, canned meats",
+        "Meat and poultry items such as beef, pork, lamb, chicken",
+        "All fresh fruits and vegetables"
+      ]
+    },
+    {
+      "id": "vk-3",
+      "name": "韓國觀光公社 VISITKOREA：退稅指南",
+      "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=248765",
+      "official": true,
+      "quotes": [
+        "Purchased goods must be worth KRW 15,000 or more",
+        "Purchased goods must be sent overseas within 3 months",
+        "single transaction amount is under KRW 1 million and the total transaction amount is KRW 5 million or less",
+        "single transaction is KRW 6 million or less",
+        "Foreigners staying in South Korea up to 6 months",
+        "Opened or used items",
+        "Duty-free items are not eligible for refund"
+      ]
     }
   ],
   "related": [
     "korea-e-arrival",
-    "korea-tax-refund"
+    "japan-customs-limits",
+    "korea-transport-card"
   ]
 }

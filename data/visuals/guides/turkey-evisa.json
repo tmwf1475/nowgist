@@ -1,5 +1,5 @@
 {
- "source": "e091cab8332dc615",
+ "source": "c92a082cb92f73e4",
  "visuals": [
   {
    "type": "compare",
@@ -34,6 +34,80 @@
      [
       "Taiwan foreign ministry list",
       "An ordinary passport with 6 months or more of validity; prepare to the stricter of the two"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "flow",
+   "zh": {
+    "title": "出發到入境",
+    "items": [
+     [
+      "查旅遊警示與航班",
+      "訂票前查外交部旅遊警示"
+     ],
+     [
+      "線上申請 ETA-IL",
+      "出發前完成；費用 25 新謝克爾，不退"
+     ],
+     [
+      "抵達邊境",
+      "有 ETA 不保證入境，由官員決定"
+     ]
+    ]
+   },
+   "en": {
+    "title": "From planning to entry",
+    "items": [
+     [
+      "Check travel advisories and flights",
+      "Check the Foreign Ministry advisory before booking"
+     ],
+     [
+      "Apply online for ETA-IL",
+      "Before departure; fee 25 NIS, non-refundable"
+     ],
+     [
+      "Arrive at the border",
+      "An ETA does not guarantee entry; officers decide"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "flow",
+   "zh": {
+    "title": "用 Jordan Pass 免簽證費",
+    "items": [
+     [
+      "抵達約旦前購買",
+      "入境前買，列印或出示；Pass 不是簽證"
+     ],
+     [
+      "辦落地簽證",
+      "可辦落地簽證 30 天；Pass 只免單次入境簽的 40 約旦第納爾"
+     ],
+     [
+      "住滿最低晚數",
+      "官方寫法有 2 晚或 3 晚，建議排 3 晚以上並在購買前確認"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Getting the visa fee waived with Jordan Pass",
+    "items": [
+     [
+      "Buy before arriving in Jordan",
+      "Buy before entry, then print or show it; the Pass is not a visa"
+     ],
+     [
+      "Get a visa on arrival",
+      "A 30-day visa on arrival is available; the Pass waives only the 40 Jordanian dinar single-entry fee"
+     ],
+     [
+      "Stay the minimum nights",
+      "Official pages say 2 or 3 nights; plan at least 3 and confirm before buying"
      ]
     ]
    }

@@ -1,5 +1,5 @@
 {
- "source": "a9baa648319b6a2d",
+ "source": "90f272862e4a4b58",
  "visuals": [
   {
    "type": "compare",
@@ -51,6 +51,51 @@
     40,
     50
    ]
+  },
+  {
+   "type": "flow",
+   "zh": {
+    "title": "欠費處理",
+    "items": [
+     [
+      "查明細",
+      "健保署"
+     ],
+     [
+      "辦分期",
+      "經濟困難"
+     ],
+     [
+      "繳清",
+      "恢復給付"
+     ],
+     [
+      "期限內核退",
+      "停付期間自墊"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Handling arrears",
+    "items": [
+     [
+      "Check what is owed",
+      "NHI Administration"
+     ],
+     [
+      "Ask for instalments",
+      "If in difficulty"
+     ],
+     [
+      "Pay off",
+      "Cover resumes"
+     ],
+     [
+      "Claim back in time",
+      "Costs paid meanwhile"
+     ]
+    ]
+   }
   }
  ]
 }

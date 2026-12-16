@@ -1,19 +1,21 @@
 {
   "slug": "china-mobile-pay",
-  "title": "中國行動支付：支付寶、微信可綁國際信用卡",
-  "description": "外國旅客可在支付寶與微信支付綁定 Visa、Mastercard 等國際卡；單筆上限提高到 5,000 美元。",
+  "title": "港澳中國實用規定：行動支付、網路與香港海關",
+  "description": "在中國怎麼用行動支付、VPN 的規定，以及香港入境海關限制。",
   "region": "港澳中國",
   "topic": "connect",
   "checked": "2026-12-14",
   "summary": [
     "支付寶、微信支付可綁國際信用卡。",
     "單筆上限 5,000 美元。",
-    "現金與實體卡也能用，先準備備案。",
-    "出發前先綁卡、試過再去。"
+    "工信部通知限制未經批准的 VPN 跨境經營。",
+    "通知條文沒有逐一說明個人旅客。",
+    "18 歲以上免稅：香菸 19 支，或雪茄 1 支／25 公克，或其他煙草 25 公克。",
+    "30 度以上酒類 1 公升（香港身分證持有人另有停留時間條件）。"
   ],
   "sections": [
     {
-      "heading": "怎麼用",
+      "heading": "行動支付：怎麼用",
       "blocks": [
         {
           "type": "p",
@@ -39,7 +41,7 @@
       ]
     },
     {
-      "heading": "實用建議",
+      "heading": "行動支付：實用建議",
       "blocks": [
         {
           "type": "list",
@@ -47,6 +49,90 @@
             "出發前在台灣下載 App，完成它要求的驗證步驟。",
             "先綁兩張不同的卡。",
             "帶少量人民幣現金備用。"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "網路與 VPN：官方文字",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "2017 年工信部通知：未經電信主管部門批准，不得自行建立或租用專線（含 VPN）等其他信道開展跨境經營活動。",
+          "sources": [
+            "miit"
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "這份通知針對經營活動，沒有寫明個人旅客使用 VPN 是否合法；本文不下結論。",
+          "sources": [
+            "miit"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "網路與 VPN：旅客準備",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "出發前下載地圖、翻譯與訂房資料。",
+            "問清楚手機漫遊是否能用常用服務。",
+            "備妥不依賴特定 App 的聯絡方式。"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "香港海關：免稅額",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "品項",
+            "限量（18 歲以上）"
+          ],
+          "rows": [
+            [
+              "香菸",
+              "19 支"
+            ],
+            [
+              "雪茄",
+              "1 支或 25 公克"
+            ],
+            [
+              "其他煙草",
+              "25 公克"
+            ],
+            [
+              "30 度以上酒類",
+              "1 公升"
+            ]
+          ],
+          "sources": [
+            "cus"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "香港海關：電子煙與加熱煙",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "衛生署控煙酒辦公室：2026 年 4 月 30 日起，任何人不得在公眾地方管有指定另類吸煙產品，或使用啟動中的另類吸煙產品。",
+          "sources": [
+            "taco"
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "少量非商業用途可罰定額 3,000 港元；超量會改以檢控處理。",
+          "sources": [
+            "taco"
           ]
         }
       ]
@@ -63,10 +149,40 @@
         "foreign users can link their international credit cards, including Visa and Mastercard",
         "raised from 1,000 U.S. dollars to 5,000 dollars"
       ]
+    },
+    {
+      "id": "miit",
+      "name": "中國工信部：清理規範互聯網網絡接入服務市場的通知",
+      "url": "https://www.cac.gov.cn/2017-01/23/c_1120366809.htm",
+      "official": true,
+      "quotes": [
+        "不得自行建立或租用专线（含虚拟专用网络VPN）等其他信道开展跨境经营活动"
+      ]
+    },
+    {
+      "id": "cus",
+      "name": "香港海關：旅客免稅優惠",
+      "url": "https://www.customs.gov.hk/en/service-enforcement-information/passenger-clearance/duty-free-concessions/index.html",
+      "official": true,
+      "quotes": [
+        "19 cigarettes; or 1 cigar or 25 grams of cigars; or 25 grams of other manufactured tobacco",
+        "1 litre of alcoholic liquor with an alcoholic strength above 30% by volume"
+      ]
+    },
+    {
+      "id": "taco",
+      "name": "香港衛生署控煙酒辦公室：控煙法例",
+      "url": "https://www.taco.gov.hk/t/english/legislation/legislation_asp.html",
+      "official": true,
+      "quotes": [
+        "Starting 30 April 2026, no person may possess a specified alternative smoking product in a public place",
+        "$3,000 fixed penalty for cases involving small quantities"
+      ]
     }
   ],
   "related": [
     "china-travel-permit",
-    "japan-payment"
+    "japan-payment",
+    "atm-abroad-fees"
   ]
 }

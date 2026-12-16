@@ -1,5 +1,5 @@
 {
- "source": "1a5f7877e2329b03",
+ "source": "96e56689a39653d7",
  "visuals": [
   {
    "type": "compare",
@@ -50,6 +50,117 @@
     9,
     10,
     4
+   ]
+  },
+  {
+   "type": "compare",
+   "zh": {
+    "title": "請假天數換到的連休天數",
+    "items": [
+     [
+      "不請假：7 天",
+      "2/4～2/10"
+     ],
+     [
+      "請 2 天：11 天",
+      "2/4～2/14"
+     ],
+     [
+      "請 3 天：12 天",
+      "1/30～2/10"
+     ],
+     [
+      "請 5 天：16 天",
+      "1/30～2/14"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Days off you get for the leave you take",
+    "items": [
+     [
+      "No leave: 7 days",
+      "2/4–2/10"
+     ],
+     [
+      "2 days leave: 11 days",
+      "2/4–2/14"
+     ],
+     [
+      "3 days leave: 12 days",
+      "1/30–2/10"
+     ],
+     [
+      "5 days leave: 16 days",
+      "1/30–2/14"
+     ]
+    ]
+   },
+   "values": [
+    7,
+    11,
+    12,
+    16
+   ]
+  },
+  {
+   "type": "compare",
+   "zh": {
+    "title": "年資與特休天數",
+    "items": [
+     [
+      "滿 6 個月",
+      "3 天"
+     ],
+     [
+      "滿 1 年",
+      "7 天"
+     ],
+     [
+      "滿 2 年",
+      "10 天"
+     ],
+     [
+      "滿 3 年",
+      "14 天"
+     ],
+     [
+      "滿 5 年",
+      "15 天"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Annual leave by length of service",
+    "items": [
+     [
+      "6 months",
+      "3 days"
+     ],
+     [
+      "1 year",
+      "7 days"
+     ],
+     [
+      "2 years",
+      "10 days"
+     ],
+     [
+      "3 years",
+      "14 days"
+     ],
+     [
+      "5 years",
+      "15 days"
+     ]
+    ]
+   },
+   "values": [
+    3,
+    7,
+    10,
+    14,
+    15
    ]
   }
  ]

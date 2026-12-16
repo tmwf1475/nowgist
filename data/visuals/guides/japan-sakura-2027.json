@@ -1,5 +1,5 @@
 {
- "source": "0620088d6a4cd457",
+ "source": "96890265836c1eee",
  "visuals": [
   {
    "type": "timeline",
@@ -50,6 +50,51 @@
      [
       "May 6",
       "Sapporo"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "timeline",
+   "zh": {
+    "title": "2026 年紅葉日",
+    "items": [
+     [
+      "11/9",
+      "札幌"
+     ],
+     [
+      "11/19",
+      "仙台"
+     ],
+     [
+      "11/30",
+      "東京"
+     ],
+     [
+      "12/7",
+      "京都、福岡"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Leaf-colour dates in 2026",
+    "items": [
+     [
+      "11/9",
+      "Sapporo"
+     ],
+     [
+      "11/19",
+      "Sendai"
+     ],
+     [
+      "11/30",
+      "Tokyo"
+     ],
+     [
+      "12/7",
+      "Kyoto, Fukuoka"
      ]
     ]
    }

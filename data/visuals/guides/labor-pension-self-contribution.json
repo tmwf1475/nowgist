@@ -1,5 +1,5 @@
 {
- "source": "ac4e26d57f711250",
+ "source": "3b7bf88f0cac4ed5",
  "visuals": [
   {
    "type": "compare",
@@ -42,6 +42,43 @@
     4320,
     7200
    ]
+  },
+  {
+   "type": "compare",
+   "zh": {
+    "title": "舊制基數上限",
+    "items": [
+     [
+      "前 15 年",
+      "每年 2 基數"
+     ],
+     [
+      "超過 15 年",
+      "每年 1 基數"
+     ],
+     [
+      "最高",
+      "45 基數"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Old-system base units",
+    "items": [
+     [
+      "First 15 years",
+      "2 a year"
+     ],
+     [
+      "Beyond 15",
+      "1 a year"
+     ],
+     [
+      "Maximum",
+      "45"
+     ]
+    ]
+   }
   }
  ]
 }

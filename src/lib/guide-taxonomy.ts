@@ -105,7 +105,7 @@ export const guidePaths = (guides: readonly { slug: string }[], locale: Locale =
 /** Editor's picks for the home and index pages; slugs that do not exist are skipped. */
 export const FEATURED_SLUGS = [
   'japan-tax-free-refund', 'visit-japan-web', 'power-bank-on-planes', 'korea-e-arrival',
-  'thailand-arrival-card', 'taiwan-passport-visa-free', 'taiwan-meat-ban', 'dcc-home-currency',
+  'thailand-arrival-card', 'taiwan-passport-visa-free', 'taiwan-duty-free', 'atm-abroad-fees',
   'europe-ees-etias',
 ];
 

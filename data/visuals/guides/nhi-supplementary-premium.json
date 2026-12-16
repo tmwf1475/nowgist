@@ -1,5 +1,5 @@
 {
- "source": "3f1e120e631f6de4",
+ "source": "fe2d07a8f301fc1f",
  "visuals": [
   {
    "type": "flow",
@@ -42,6 +42,80 @@
      [
       "Withheld by the payer",
       "You do not pay it yourself"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "flow",
+   "zh": {
+    "title": "年終獎金的兩種扣款",
+    "items": [
+     [
+      "公司發年終",
+      "非每月給付的薪資"
+     ],
+     [
+      "扣繳 5%",
+      "達起扣點才扣"
+     ],
+     [
+      "超過投保金額 4 倍",
+      "超過部分扣補充保費"
+     ],
+     [
+      "隔年 5 月",
+      "併入結算，多退少補"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Two deductions from a year-end bonus",
+    "items": [
+     [
+      "The company pays the bonus",
+      "Pay that is not monthly"
+     ],
+     [
+      "5% withholding",
+      "Only at or above the threshold"
+     ],
+     [
+      "Above 4 times the insured amount",
+      "Supplementary premium on the excess"
+     ],
+     [
+      "Next May",
+      "Settled in the tax return"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "compare",
+   "zh": {
+    "title": "接案報酬會扣多少稅",
+    "items": [
+     [
+      "15,000 元",
+      "免扣（1,500 元）"
+     ],
+     [
+      "30,000 元",
+      "扣 3,000 元"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Tax withheld on a fee",
+    "items": [
+     [
+      "NT$15,000",
+      "None (1,500)"
+     ],
+     [
+      "NT$30,000",
+      "NT$3,000 withheld"
      ]
     ]
    }

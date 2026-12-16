@@ -16,8 +16,7 @@
    "en": "Can you go, and is your passport enough",
    "slugs": [
     "taiwan-passport-visa-free",
-    "passport-six-months",
-    "korea-k-eta",
+    "taiwan-passport",
     "korea-e-arrival"
    ]
   },
@@ -26,33 +25,21 @@
    "en": "Packing your bags",
    "slugs": [
     "power-bank-on-planes",
-    "cabin-liquid-rules",
-    "korea-customs",
-    "korea-quarantine"
+    "korea-customs"
    ]
   },
   {
    "zh": "在韓國移動",
    "en": "Getting around in Korea",
    "slugs": [
-    "korea-transport-card",
-    "korea-driving"
-   ]
-  },
-  {
-   "zh": "買東西與離境",
-   "en": "Shopping and leaving",
-   "slugs": [
-    "korea-tax-refund"
+    "korea-transport-card"
    ]
   },
   {
    "zh": "出事怎麼辦",
    "en": "If something goes wrong",
    "slugs": [
-    "korea-emergency",
-    "consular-emergency-help",
-    "overseas-theft-report"
+    "lost-passport-abroad"
    ]
   }
  ]

@@ -1,5 +1,5 @@
 {
- "source": "a3c18fc011ebb1ba",
+ "source": "5585d5303669294a",
  "visuals": [
   {
    "type": "timeline",
@@ -34,6 +34,35 @@
      [
       "At immigration",
       "Once submitted successfully, you do not need to show it"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "compare",
+   "zh": {
+    "title": "台灣旅客要不要申請 K-ETA",
+    "items": [
+     [
+      "使用暫時豁免",
+      "豁免到 2027 年 12 月 31 日；台灣護照免簽可停留 90 天"
+     ],
+     [
+      "自願申請",
+      "官網列 10,000 韓元，一般 72 小時內審查完畢；只認官網 www.k-eta.go.kr"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Should Taiwanese travellers apply for K-ETA?",
+    "items": [
+     [
+      "Use the temporary exemption",
+      "Exempt until December 31, 2027; Taiwan passport holders may stay 90 days visa-free"
+     ],
+     [
+      "Apply voluntarily",
+      "The official site lists KRW 10,000, usually reviewed within 72 hours; use only www.k-eta.go.kr"
      ]
     ]
    }

@@ -26,13 +26,13 @@ describe('classification', () => {
 describe('travel search', () => {
   it('matches a place and a subject, with or without a space', () => {
     expect(queryTerms('日本退稅')).toEqual(['日本', '退稅']);
-    expect(found('日本 退稅')).toContain('japan-tax-refund-kiosk');
-    expect(found('日本 退稅')).not.toContain('japan-atm');
+    expect(found('日本 退稅')).toContain('japan-tax-free-refund');
+    expect(found('日本 退稅')).not.toContain('japan-payment');
     expect(found('日本退稅')).toEqual(found('日本 退稅'));
   });
   it('understands everyday words', () => {
     expect(found('行充')).toContain('power-bank-on-planes');
-    expect(found('泰國電子煙')).toContain('thailand-e-cigarette');
+    expect(found('泰國電子煙')).toContain('thailand-customs');
   });
   it('links guide hits to guide pages', () => {
     expect(search(index, '退稅')[0].url).toMatch(/^\/zh-tw\/guides\//);
@@ -41,10 +41,10 @@ describe('travel search', () => {
 
 describe('further reading and descriptions', () => {
   it('suggests other guides from the same destination first', () => {
-    const g = guides.find((x) => x.slug === 'japan-taxi')!;
+    const g = guides.find((x) => x.slug === 'suica-card')!;
     const more = moreLike(g, guides);
     expect(more.length).toBeGreaterThan(0);
-    expect(more.every((x) => destinationOf(x.region).id === 'japan')).toBe(true);
+    expect(destinationOf(more[0]!.region).id).toBe('japan');
     expect(more.map((x) => x.slug)).not.toContain(g.slug);
   });
   it('keeps meta descriptions within the limit', () => {

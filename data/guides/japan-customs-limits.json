@@ -1,19 +1,21 @@
 {
   "slug": "japan-customs-limits",
-  "title": "入境日本能帶什麼：免稅限量、現金申報與肉製品禁令",
-  "description": "日本入境免稅限量為酒 3 瓶、紙菸 200 支、其他物品 20 萬日圓；肉製品幾乎都不能帶，違法最高可判刑。",
+  "title": "日本入境能帶什麼：免稅限量、藥品與肉品禁令",
+  "description": "入境日本的菸酒免稅額、藥品攜帶規定與肉製品禁令，打包前先對照。",
   "region": "日本",
   "topic": "customs",
   "checked": "2026-12-14",
   "summary": [
     "酒 3 瓶（每瓶 760ml）、紙菸 200 支、其他物品海外市價合計 20 萬日圓以內免稅。",
     "未滿 20 歲沒有菸酒免稅額。",
-    "現金、支票等合計超過 100 萬日圓要申報。",
-    "肉品和動物來源製品幾乎都不能帶進日本。"
+    "處方藥、劇藥等：1 個月份以內。",
+    "其他藥品與指定藥妝類：2 個月份以內。",
+    "幾乎所有肉類和肉製品都不能帶進日本。",
+    "肉乾、火腿、香腸、肉包都算。"
   ],
   "sections": [
     {
-      "heading": "免稅限量（每人）",
+      "heading": "免稅限量：免稅限量（每人）",
       "blocks": [
         {
           "type": "table",
@@ -53,7 +55,7 @@
       ]
     },
     {
-      "heading": "現金",
+      "heading": "免稅限量：現金",
       "blocks": [
         {
           "type": "p",
@@ -65,7 +67,7 @@
       ]
     },
     {
-      "heading": "肉製品不要帶",
+      "heading": "免稅限量：肉製品不要帶",
       "blocks": [
         {
           "type": "warn",
@@ -82,12 +84,114 @@
           ]
         }
       ]
+    },
+    {
+      "heading": "藥品：不用事先申請的量",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "種類",
+            "限量"
+          ],
+          "rows": [
+            [
+              "處方藥、毒藥、劇藥",
+              "1 個月份"
+            ],
+            [
+              "其他藥品、指定藥妝",
+              "2 個月份"
+            ],
+            [
+              "外用藥（非處方）",
+              "每項 24 個"
+            ],
+            [
+              "拋棄式隱形眼鏡",
+              "2 個月份"
+            ]
+          ],
+          "sources": [
+            "med",
+            "ja"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "藥品：超過限量時",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "出發前向日本主管機關申請「輸入確認證」（Import Confirmation），入境時出示給海關。",
+          "sources": [
+            "med"
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "麻醉藥品與興奮劑原料受其他法律管制，不能只靠上面的限量判斷，帶之前一定要查官方說明或詢問醫師。",
+          "sources": [
+            "med"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "肉製品：哪些不能帶",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "生鮮、冷藏、冷凍或加熱調理過的肉品與內臟。",
+            "肉乾、火腿、香腸、培根、肉包等加工品。",
+            "蛋（含蛋殼）、骨、脂肪、血液等。"
+          ],
+          "sources": [
+            "zh"
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "飛機上沒吃完的含肉餐點也別帶下機。",
+          "sources": [
+            "zh"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "肉製品：罰則",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "日本動物檢疫所：未經許可攜帶肉類製品入境，處 3 年以下拘禁刑或 300 萬日圓以下罰款（法人最高 5,000 萬日圓）。",
+          "sources": [
+            "zh"
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "自己丟掉也可能仍被追究，最好一開始就不要帶。",
+          "sources": [
+            "zh"
+          ]
+        }
+      ]
     }
   ],
   "faq": [
     {
       "q": "藥可以帶多少？",
       "a": "處方藥一般以 1 個月份為限，詳見「帶藥去日本」那篇。",
+      "sources": [
+        "med"
+      ]
+    },
+    {
+      "q": "症狀類似的市售藥算哪一種？",
+      "a": "依藥品分類而定；不確定時，保留原包裝和處方箋，並先查官方頁面。",
       "sources": [
         "med"
       ]
@@ -133,12 +237,43 @@
       "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iyakuhin/kojinyunyu/topics/tp010401-1_00001.html",
       "official": true,
       "quotes": [
-        "Prescription drug : Up to 1 month supply"
+        "Prescription drug : Up to 1 month supply",
+        "Up to 1 month supply",
+        "you have to apply for Import Confirmation, and receive it before you leave home",
+        "Narcotics",
+        "Disposable contact lens: Up to 2 month supply"
+      ]
+    },
+    {
+      "id": "ja",
+      "name": "日本厚生勞動省：醫藥品個人輸入",
+      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iyakuhin/kojinyunyu/topics/tp010401-1.html",
+      "official": true,
+      "quotes": [
+        "外用剤(毒薬、劇薬及び処方箋薬を除く。):標準サイズで1品目24個以内",
+        "毒薬、劇薬又は処方箋薬:用法用量からみて1ヶ月分以内",
+        "上記以外の医薬品・医薬部外品:用法用量からみて2ヶ月分以内"
+      ]
+    },
+    {
+      "id": "zh",
+      "name": "日本動物檢疫所：攜帶肉製品入境日本",
+      "url": "https://www.maff.go.jp/aqs/languages/bring_meat_cn_han.html",
+      "official": true,
+      "quotes": [
+        "肉乾、火腿、香腸、培根、肉包等",
+        "蛋（包括蛋殼）",
+        "300萬日圓以下",
+        "3年以下的拘禁刑",
+        "5，000萬日圓以下",
+        "無論旅客是否自願放棄從海外帶來的動物產品",
+        "幾乎所有肉類產品及動物產品，均不得攜帶進入日本"
       ]
     }
   ],
   "related": [
-    "japan-medicine",
-    "japan-tax-free-refund"
+    "japan-tax-free-refund",
+    "japan-driving-license",
+    "taiwan-duty-free"
   ]
 }

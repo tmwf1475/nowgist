@@ -1,5 +1,5 @@
 {
- "source": "9449d4627b8cd87b",
+ "source": "d674b8b518f54613",
  "visuals": [
   {
    "type": "flow",
@@ -42,6 +42,43 @@
      [
       "Use services",
       "Pay a share"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "timeline",
+   "zh": {
+    "title": "效期與重鑑",
+    "items": [
+     [
+      "到期前 90 日",
+      "申請重新鑑定"
+     ],
+     [
+      "5 年",
+      "證明最長效期"
+     ],
+     [
+      "到期後 60 日",
+      "正當理由可補辦"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Validity and renewal",
+    "items": [
+     [
+      "90 days before expiry",
+      "Apply to re-assess"
+     ],
+     [
+      "5 years",
+      "Longest validity"
+     ],
+     [
+      "60 days after",
+      "Late, with good reason"
      ]
     ]
    }

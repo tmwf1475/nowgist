@@ -1,5 +1,5 @@
 {
- "source": "cdf004acc111510b",
+ "source": "3aa51d526a8f6e87",
  "visuals": [
   {
    "type": "compare",
@@ -42,6 +42,43 @@
      [
       "Low income",
       "0%"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "compare",
+   "zh": {
+    "title": "誰付錢",
+    "items": [
+     [
+      "勞保",
+      "勞雇與政府分擔"
+     ],
+     [
+      "勞退",
+      "雇主提繳、可自提"
+     ],
+     [
+      "國保",
+      "自付 60% 一般身分"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Who pays",
+    "items": [
+     [
+      "Labour insurance",
+      "Worker, employer, state"
+     ],
+     [
+      "Labour pension",
+      "Employer; optional own"
+     ],
+     [
+      "National pension",
+      "You pay 60% normally"
      ]
     ]
    }

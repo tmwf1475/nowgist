@@ -1,5 +1,5 @@
 {
- "source": "f8a0e519898fc1b6",
+ "source": "2ec910780a2461dc",
  "visuals": [
   {
    "type": "flow",
@@ -49,35 +49,76 @@
   {
    "type": "compare",
    "zh": {
-    "title": "境外旅客單筆上限（2024 年 4 月指南，可能調整）",
+    "title": "工信部 VPN 通知寫了什麼、沒寫什麼",
     "items": [
      [
-      "原本 1,000 美元",
-      ""
+      "有寫",
+      "未經電信主管部門批准，不得自建或租用專線（含 VPN）等開展跨境經營活動"
      ],
      [
-      "提高到 5,000 美元",
-      ""
+      "沒寫明",
+      "個人旅客使用 VPN 是否合法"
      ]
     ]
    },
    "en": {
-    "title": "Per-payment limit for visitors (April 2024 guide, may change)",
+    "title": "What the MIIT notice on VPNs says and does not say",
     "items": [
      [
-      "Before: US$1,000",
-      ""
+      "It says",
+      "Without telecom regulator approval, no self-built or leased lines (including VPNs) or other channels for cross-border business activities"
      ],
      [
-      "Raised to US$5,000",
-      ""
+      "It does not say",
+      "Whether an individual traveller's use of a VPN is legal"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "compare",
+   "zh": {
+    "title": "香港菸酒免稅額（18 歲以上）",
+    "items": [
+     [
+      "香菸 19 支",
+      "菸類三項擇一"
+     ],
+     [
+      "或雪茄 1 支／25 公克",
+      "菸類三項擇一"
+     ],
+     [
+      "或其他煙草 25 公克",
+      "菸類三項擇一"
+     ],
+     [
+      "30 度以上酒類 1 公升",
+      "香港身分證持有人另有停留時間條件"
      ]
     ]
    },
-   "values": [
-    1000,
-    5000
-   ]
+   "en": {
+    "title": "Hong Kong duty-free tobacco and liquor (age 18 and over)",
+    "items": [
+     [
+      "19 cigarettes",
+      "Choose one of the three tobacco options"
+     ],
+     [
+      "Or 1 cigar / 25 g of cigars",
+      "Choose one of the three tobacco options"
+     ],
+     [
+      "Or 25 g of other tobacco",
+      "Choose one of the three tobacco options"
+     ],
+     [
+      "1 litre of liquor of 30% or more",
+      "Hong Kong ID card holders also face a length-of-absence condition"
+     ]
+    ]
+   }
   }
  ]
 }

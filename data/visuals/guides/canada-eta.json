@@ -1,5 +1,5 @@
 {
- "source": "24e3344a667e95d3",
+ "source": "94c0c4d1d465f09c",
  "visuals": [
   {
    "type": "flow",
@@ -42,6 +42,35 @@
      [
       "Enter Canada",
       "Stay of up to 180 days; the length granted at entry is what counts"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "compare",
+   "zh": {
+    "title": "入境加拿大要申報的兩大類",
+    "items": [
+     [
+      "動物與動物產品",
+      "活體動物、生熟肉、皮革、蛋、乳製品、海鮮"
+     ],
+     [
+      "植物產品",
+      "蔬果、種子、堅果、植物、木製工藝品"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Two main groups to declare in Canada",
+    "items": [
+     [
+      "Animals and animal products",
+      "Live animals, raw and cooked meat, hides and leather, eggs, dairy, seafood"
+     ],
+     [
+      "Plant products",
+      "Fruit and vegetables, seeds, nuts, plants, wooden crafts"
      ]
     ]
    }

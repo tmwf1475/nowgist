@@ -1,18 +1,21 @@
 {
   "slug": "canada-eta",
-  "title": "加拿大 eTA：台灣旅客搭機入境要先申請",
-  "description": "持含身分證字號的台灣護照搭機前往加拿大需要 eTA，官方費用 7 加幣；免簽最長可停留 180 天。",
+  "title": "加拿大入境攻略：eTA 與食品申報",
+  "description": "加拿大 eTA 怎麼申請、入境食品要怎麼申報。",
   "region": "加拿大",
   "topic": "entry",
   "checked": "2026-12-14",
   "summary": [
     "台灣護照（外交部核發、含身分證字號）屬於加拿大需要 eTA 的對象。",
     "官方網站費用是 7 加幣，付款後不退。",
-    "依外交部清單，停留天數最長 180 天。"
+    "依外交部清單，停留天數最長 180 天。",
+    "食品、植物、動物產品都要申報。",
+    "熟肉、生肉、乳製品、蔬果是常漏項目。",
+    "木製品、種子也在範圍內。"
   ],
   "sections": [
     {
-      "heading": "誰要申請",
+      "heading": "eTA：誰要申請",
       "blocks": [
         {
           "type": "p",
@@ -25,7 +28,7 @@
       ]
     },
     {
-      "heading": "費用與停留",
+      "heading": "eTA：費用與停留",
       "blocks": [
         {
           "type": "table",
@@ -54,6 +57,26 @@
           "sources": [
             "fee"
           ]
+        }
+      ]
+    },
+    {
+      "heading": "食品申報",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "活體動物與動物產品：生熟肉、皮革、蛋、乳製品、海鮮。",
+            "植物產品：蔬果、種子、堅果、植物、木製工藝品。",
+            "醃肉、熟肉、優格等常被忘記。"
+          ],
+          "sources": [
+            "cbsa"
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "台灣帶過去的肉鬆、肉乾、含肉泡麵要特別留意：不確定就不要帶。"
         }
       ]
     }
@@ -96,6 +119,18 @@
       "quotes": [
         "加拿大 Canada",
         "180 天"
+      ]
+    },
+    {
+      "id": "cbsa",
+      "name": "加拿大邊境服務署 CBSA：申報食品、植物與動物產品",
+      "url": "https://www.cbsa-asfc.gc.ca/services/fpa-apa/regs-eng.html",
+      "official": true,
+      "quotes": [
+        "cooked or raw meats",
+        "cooked or cured meats",
+        "milk products, such as butter, yogurt, kefir",
+        "fruits and vegetables"
       ]
     }
   ],

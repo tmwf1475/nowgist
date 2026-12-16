@@ -1,5 +1,5 @@
 {
- "source": "d8eb8f1f4073c9b9",
+ "source": "f2a46823aa532b87",
  "visuals": [
   {
    "type": "flow",
@@ -42,6 +42,88 @@
      [
       "If you entered data",
       "Block cards, change passwords"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "flow",
+   "zh": {
+    "title": "接到可疑來電",
+    "items": [
+     [
+      "先掛掉",
+      "不必說明"
+     ],
+     [
+      "自己查電話",
+      "104、105、官網"
+     ],
+     [
+      "回撥查證",
+      "165 或 110"
+     ],
+     [
+      "告知家人",
+      "避免下一個受害"
+     ]
+    ]
+   },
+   "en": {
+    "title": "A suspicious call",
+    "items": [
+     [
+      "Hang up",
+      "No explanation needed"
+     ],
+     [
+      "Look up the number",
+      "104, 105 or the official site"
+     ],
+     [
+      "Call back to check",
+      "165 or 110"
+     ],
+     [
+      "Tell your family",
+      "So they are not next"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "flow",
+   "zh": {
+    "title": "收到退稅訊息時",
+    "items": [
+     [
+      "先不要點",
+      "連結與附件都不開"
+     ],
+     [
+      "看網址",
+      "要是 .gov.tw"
+     ],
+     [
+      "查證",
+      "165 或 0800-000321"
+     ]
+    ]
+   },
+   "en": {
+    "title": "When a refund message arrives",
+    "items": [
+     [
+      "Do not click",
+      "Neither links nor attachments"
+     ],
+     [
+      "Check the address",
+      "It must be .gov.tw"
+     ],
+     [
+      "Verify",
+      "165 or 0800-000321"
      ]
     ]
    }

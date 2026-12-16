@@ -1,5 +1,5 @@
 {
- "source": "c9fcb76ea93cabb8",
+ "source": "3af8133cf35942b5",
  "visuals": [
   {
    "type": "flow",
@@ -34,6 +34,85 @@
      [
       "Apply and pay on the official site",
       "At least 4 days before arrival; the fee is usually non-refundable"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "compare",
+   "zh": {
+    "title": "尼泊爾觀光簽費用",
+    "items": [
+     [
+      "15 天 30 美元",
+      ""
+     ],
+     [
+      "30 天 50 美元",
+      "台灣護照可辦落地簽 30 天"
+     ],
+     [
+      "90 天 125 美元",
+      ""
+     ]
+    ]
+   },
+   "en": {
+    "title": "Nepal tourist visa fees",
+    "items": [
+     [
+      "15 days: US$30",
+      ""
+     ],
+     [
+      "30 days: US$50",
+      "Taiwan passport holders can get a 30-day visa on arrival"
+     ],
+     [
+      "90 days: US$125",
+      ""
+     ]
+    ]
+   },
+   "values": [
+    30,
+    50,
+    125
+   ]
+  },
+  {
+   "type": "flow",
+   "zh": {
+    "title": "斯里蘭卡 ETA 申請步驟",
+    "items": [
+     [
+      "備妥條件",
+      "護照自抵達日起至少 6 個月、回程票、足夠旅費"
+     ],
+     [
+      "出發前在官網申請",
+      "線上付款只收 Visa、Master、American Express 卡"
+     ],
+     [
+      "入境停留",
+      "初次最多 30 天，可延長"
+     ]
+    ]
+   },
+   "en": {
+    "title": "How to apply for a Sri Lanka ETA",
+    "items": [
+     [
+      "Meet the conditions",
+      "Passport valid 6 months or more from arrival, a confirmed return ticket, enough funds"
+     ],
+     [
+      "Apply on the official site before leaving",
+      "Online payment takes only Visa, Master and American Express cards"
+     ],
+     [
+      "Enter and stay",
+      "Initially up to 30 days, extendable"
      ]
     ]
    }

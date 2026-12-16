@@ -1,5 +1,5 @@
 {
- "source": "fb5d84b041a1e219",
+ "source": "d5057cf5251a1e9b",
  "visuals": [
   {
    "type": "compare",
@@ -35,49 +35,88 @@
    ]
   },
   {
-   "type": "timeline",
+   "type": "compare",
    "zh": {
-    "title": "申辦與出發的時間",
+    "title": "一般件與速件規費",
     "items": [
      [
-      "繳費後次半日起算",
-      "工作天數由此開始計算"
+      "14 歲以上一般件 1,300 元",
+      "10 個工作天"
      ],
      [
-      "一般件 10 個工作天",
-      "出國旺季請提早辦"
+      "未滿 14 歲一般件 900 元",
+      "10 個工作天"
      ],
      [
-      "遺失補發 11 個工作天",
-      "補發護照效期較短"
+      "14 歲以上速件 2,200 元",
+      "含速件費，最多可提前 9 個工作天"
      ],
      [
-      "訂機票前看到期日",
-      "效期須半年以上始可入境其他國家"
+      "未滿 14 歲速件 1,800 元",
+      "含速件費，最多可提前 9 個工作天"
      ]
     ]
    },
    "en": {
-    "title": "Timing your application",
+    "title": "Regular and express fees",
     "items": [
      [
-      "From the half-day after payment",
-      "Working days are counted from here"
+      "Age 14 and up, regular: NT$1,300",
+      "10 working days"
      ],
      [
-      "Regular: 10 working days",
-      "Apply early in peak season"
+      "Under 14, regular: NT$900",
+      "10 working days"
      ],
      [
-      "Lost passport: 11 working days",
-      "The replacement has a shorter validity"
+      "Age 14 and up, express: NT$2,200",
+      "Includes the express fee; up to 9 working days earlier"
      ],
      [
-      "Check expiry before booking",
-      "At least half a year of validity is needed to enter other countries"
+      "Under 14, express: NT$1,800",
+      "Includes the express fee; up to 9 working days earlier"
      ]
     ]
-   }
+   },
+   "values": [
+    1300,
+    900,
+    2200,
+    1800
+   ]
+  },
+  {
+   "type": "compare",
+   "zh": {
+    "title": "國內護照規費",
+    "items": [
+     [
+      "滿 14 歲",
+      "1,300 元"
+     ],
+     [
+      "未滿 14 歲",
+      "900 元"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Passport fee in Taiwan",
+    "items": [
+     [
+      "14 and over",
+      "NT$1,300"
+     ],
+     [
+      "Under 14",
+      "NT$900"
+     ]
+    ]
+   },
+   "values": [
+    1300,
+    900
+   ]
   }
  ]
 }

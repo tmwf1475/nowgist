@@ -1,5 +1,5 @@
 {
- "source": "22fab6a62cfbb6da",
+ "source": "1f7864d6bf8d80b0",
  "visuals": [
   {
    "type": "compare",
@@ -34,6 +34,88 @@
      [
       "Travel inconvenience insurance",
       "Trip cancellation or changes, flight and baggage delays, loss of baggage and travel documents"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "compare",
+   "zh": {
+    "title": "信用卡附贈險與旅平險差在哪",
+    "items": [
+     [
+      "信用卡綜合保險",
+      "主要保飛機上、起飛前往機場及抵達後離開機場期間（少數卡保全程）"
+     ],
+     [
+      "旅行平安保險",
+      "保旅遊全程的意外死亡或失能，可附加醫療"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Credit card cover versus travel accident insurance",
+    "items": [
+     [
+      "Credit card insurance",
+      "Mainly covers the flight and travel to and from the airport (a few cards cover the whole trip)"
+     ],
+     [
+      "Travel accident insurance",
+      "Covers accidental death or disability for the whole trip; medical cover can be added"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "flow",
+   "zh": {
+    "title": "健保自墊醫療費用核退步驟",
+    "items": [
+     [
+      "確認屬緊急傷病",
+      "限緊急傷病等法定情形"
+     ],
+     [
+      "離院前拿齊收據與證明",
+      "含診斷證明"
+     ],
+     [
+      "6 個月內申請",
+      "自急診、門診當天或出院日起算（出海作業船員自返國入境日起算）"
+     ],
+     [
+      "被通知補件就補齊",
+      "要在 2 個月內"
+     ],
+     [
+      "審查後核實給付",
+      "有上限，不一定拿回全額"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Claiming back overseas medical costs",
+    "items": [
+     [
+      "Confirm it was an emergency",
+      "Only emergency illness or injury and other cases set by law qualify"
+     ],
+     [
+      "Collect receipts and proof before leaving",
+      "Including the medical certificate"
+     ],
+     [
+      "Apply within 6 months",
+      "From the ER or clinic visit day or discharge day (for seafarers at sea, from the day of return to Taiwan)"
+     ],
+     [
+      "Supply any missing documents",
+      "Within 2 months of being notified"
+     ],
+     [
+      "Reimbursed after review",
+      "Capped, so you may not get the full amount back"
      ]
     ]
    }

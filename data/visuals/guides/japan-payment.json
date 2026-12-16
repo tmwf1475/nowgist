@@ -1,5 +1,5 @@
 {
- "source": "52680c148ed745c5",
+ "source": "a29a83c962d51e00",
  "visuals": [
   {
    "type": "compare",
@@ -41,28 +41,61 @@
   {
    "type": "compare",
    "zh": {
-    "title": "兩種 IC 交通卡",
+    "title": "Seven Bank ATM 單次提款上限",
     "items": [
      [
-      "一般實體 IC 卡",
-      "押金多為 500 日圓，退卡可返還；售票機購卡與加值只收現金"
+      "IC 卡：100,000 日圓",
+      "手續費依卡片品牌而異"
      ],
      [
-      "外國旅客用 IC 卡",
-      "免押金（如 Welcome Suica、PASMO PASSPORT），有使用期限，存入金額不能退"
+      "磁條卡：30,000 日圓",
+      "手續費依卡片品牌而異"
      ]
     ]
    },
    "en": {
-    "title": "Two kinds of IC transit card",
+    "title": "Seven Bank ATM limit per withdrawal",
     "items": [
      [
-      "Regular physical IC card",
-      "Deposit usually ¥500, refunded on return; station machines take cash only"
+      "IC chip card: ¥100,000",
+      "Fee depends on the card brand"
      ],
      [
-      "IC card for visitors",
-      "No deposit (e.g. Welcome Suica, PASMO PASSPORT); expires and stored money is not refunded"
+      "Magnetic stripe: ¥30,000",
+      "Fee depends on the card brand"
+     ]
+    ]
+   },
+   "values": [
+    100000,
+    30000
+   ]
+  },
+  {
+   "type": "compare",
+   "zh": {
+    "title": "要不要申報",
+    "items": [
+     [
+      "合計超過 100 萬日圓：要申報",
+      "現金（含外幣）、支票、旅支、本票、有價證券合計"
+     ],
+     [
+      "合計未超過 100 萬日圓",
+      "不在申報門檻內"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Do you need to declare?",
+    "items": [
+     [
+      "Total over ¥1,000,000: declare",
+      "Cash incl. foreign currency, checks, traveler's checks, promissory notes and securities combined"
+     ],
+     [
+      "Total of ¥1,000,000 or less",
+      "Below the declaration threshold"
      ]
     ]
    }

@@ -1,5 +1,5 @@
 {
- "source": "293ba76922ec92c7",
+ "source": "f6a5136b3862c5f9",
  "visuals": [
   {
    "type": "flow",
@@ -42,6 +42,43 @@
      [
       "Review",
       "Within three months"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "compare",
+   "zh": {
+    "title": "提前終止通知期",
+    "items": [
+     [
+      "房客（法定事由）",
+      "30 日"
+     ],
+     [
+      "房東（一般事由）",
+      "30 日"
+     ],
+     [
+      "房東（重建收回）",
+      "3 個月"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Notice to end a lease early",
+    "items": [
+     [
+      "Tenant, legal grounds",
+      "30 days"
+     ],
+     [
+      "Landlord, general grounds",
+      "30 days"
+     ],
+     [
+      "Landlord, rebuilding",
+      "3 months"
      ]
     ]
    }

@@ -1,5 +1,5 @@
 {
- "source": "dafc2dc5d279ab66",
+ "source": "670eebb5579f6807",
  "visuals": [
   {
    "type": "timeline",
@@ -37,6 +37,86 @@
      ]
     ]
    }
+  },
+  {
+   "type": "timeline",
+   "zh": {
+    "title": "深夜早朝加成時段",
+    "items": [
+     [
+      "晚上 10 點起",
+      "原則上適用加成，加成率 2 成"
+     ],
+     [
+      "清晨 5 點止",
+      "原則時段結束；實際金額以車內公告與各地核定費率為準"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Late-night surcharge hours",
+    "items": [
+     [
+      "From 10 p.m.",
+      "The surcharge applies in principle, at 20% (2 tenths)"
+     ],
+     [
+      "Until 5 a.m.",
+      "The standard window ends; actual fares follow the notice in the taxi and locally approved rates"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "compare",
+   "zh": {
+    "title": "自行車反則金舉例",
+    "items": [
+     [
+      "拿著手機使用：12,000 日圓",
+      ""
+     ],
+     [
+      "闖越放下的平交道：7,000 日圓",
+      ""
+     ],
+     [
+      "無視號誌：6,000 日圓",
+      ""
+     ],
+     [
+      "逆向等通行區分違反：6,000 日圓",
+      ""
+     ]
+    ]
+   },
+   "en": {
+    "title": "Sample bicycle violation fines",
+    "items": [
+     [
+      "Using a handheld phone: ¥12,000",
+      ""
+     ],
+     [
+      "Entering a closed rail crossing: ¥7,000",
+      ""
+     ],
+     [
+      "Ignoring a traffic signal: ¥6,000",
+      ""
+     ],
+     [
+      "Wrong-way or wrong-lane riding: ¥6,000",
+      ""
+     ]
+    ]
+   },
+   "values": [
+    12000,
+    7000,
+    6000,
+    6000
+   ]
   }
  ]
 }

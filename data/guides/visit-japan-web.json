@@ -1,18 +1,21 @@
 {
   "slug": "visit-japan-web",
-  "title": "Visit Japan Web 是什麼：入境、海關申報與退稅一次登錄",
-  "description": "日本官方的 Visit Japan Web 可先登錄入境與海關資料，出示二維碼通關；外國旅客也能用它辦退稅確認。",
+  "title": "Visit Japan Web 教學：能做什麼與假網站辨別",
+  "description": "Visit Japan Web 可辦入境審查、海關申報與退稅確認；也要小心仿冒網站。",
   "region": "日本",
   "topic": "entry",
   "checked": "2026-12-14",
   "summary": [
     "Visit Japan Web 是日本數位廳提供的網路服務，用來辦理入境審查與海關申報。",
     "事先登錄資料，辦手續時出示手機上的二維碼。",
-    "外國旅客在日本免稅購物、出境時的退稅確認也能用它。"
+    "外國旅客在日本免稅購物、出境時的退稅確認也能用它。",
+    "官方服務免費。",
+    "海關不收電子申報手續費。",
+    "要求刷卡付款就是假的。"
   ],
   "sections": [
     {
-      "heading": "能做什麼",
+      "heading": "服務內容：能做什麼",
       "blocks": [
         {
           "type": "list",
@@ -35,7 +38,7 @@
       ]
     },
     {
-      "heading": "出境退稅要用的機場",
+      "heading": "服務內容：出境退稅要用的機場",
       "blocks": [
         {
           "type": "p",
@@ -43,6 +46,22 @@
           "sources": [
             "customs"
           ]
+        }
+      ]
+    },
+    {
+      "heading": "假網站",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "日本海關確認有假網站與代辦網站以代辦報關、手續費名義要錢；海關不會就入境電子申報手續收費。",
+          "sources": [
+            "customs-2"
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "已付款或輸入個資，聯絡發卡銀行。"
         }
       ]
     }
@@ -79,10 +98,22 @@
         "成田、羽田、関西、中部、福岡、新千歳、那覇",
         "免税手続用の端末"
       ]
+    },
+    {
+      "id": "customs-2",
+      "name": "日本海關：小心海關手續假網站",
+      "url": "https://www.customs.go.jp/news/news/oshirase/20260528.html",
+      "official": true,
+      "quotes": [
+        "手数料の支払いを求めるケース",
+        "手数料を求めることはありません",
+        "「Visit Japan Web」は無料で利用できます"
+      ]
     }
   ],
   "related": [
     "japan-tax-free-refund",
-    "japan-departure-tax"
+    "japan-accommodation-tax",
+    "japan-customs-limits"
   ]
 }

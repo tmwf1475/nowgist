@@ -1,5 +1,5 @@
 {
- "source": "ba09ba28820beaec",
+ "source": "3ab5f36e416bba73",
  "visuals": [
   {
    "type": "compare",
@@ -29,6 +29,85 @@
      ]
     ]
    }
+  },
+  {
+   "type": "timeline",
+   "zh": {
+    "title": "觀光稅什麼時候繳",
+    "items": [
+     [
+      "出發前",
+      "官方鼓勵在 lovebali.baliprov.go.id 線上繳"
+     ],
+     [
+      "在機場、港口",
+      "也可在峇里島機場與港口櫃檯繳"
+     ],
+     [
+      "離開峇里島前",
+      "每人 150,000 印尼盾，停留期間繳一次即可；特定身分可豁免"
+     ]
+    ]
+   },
+   "en": {
+    "title": "When to pay the tourist levy",
+    "items": [
+     [
+      "Before departure",
+      "Paying online at lovebali.baliprov.go.id is officially encouraged"
+     ],
+     [
+      "At the airport or port",
+      "You can also pay at counters at Bali's airport and ports"
+     ],
+     [
+      "Before leaving Bali",
+      "IDR 150,000 per person, paid once per trip; certain categories are exempt"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "compare",
+   "zh": {
+    "title": "三種門票怎麼選",
+    "items": [
+     [
+      "1 日票 37 美元",
+      "當天使用"
+     ],
+     [
+      "3 日票 62 美元",
+      "7 天內可用"
+     ],
+     [
+      "7 日票 72 美元",
+      "30 天內可用"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Which of the three passes",
+    "items": [
+     [
+      "1-day pass: US$37",
+      "Used the same day"
+     ],
+     [
+      "3-day pass: US$62",
+      "Valid within 7 days"
+     ],
+     [
+      "7-day pass: US$72",
+      "Valid within 30 days"
+     ]
+    ]
+   },
+   "values": [
+    37,
+    62,
+    72
+   ]
   }
  ]
 }

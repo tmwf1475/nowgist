@@ -16,9 +16,8 @@
    "en": "Entry rules",
    "slugs": [
     "taiwan-passport-visa-free",
-    "passport-six-months",
+    "taiwan-passport",
     "europe-ees-etias",
-    "schengen-90-180",
     "uk-eta"
    ]
   },
@@ -26,45 +25,28 @@
    "zh": "行李與帶進去的東西",
    "en": "What you bring in",
    "slugs": [
-    "eu-arrival-rules",
-    "uk-food-rules",
-    "switzerland-cash"
+    "europe-vat-refund"
    ]
   },
   {
    "zh": "訂房、機票與權益",
    "en": "Bookings and your rights",
    "slugs": [
-    "eu-booking-cancel",
-    "eu-flight-rights",
-    "hotel-overbooking"
+    "hotel-booking-cancel",
+    "eu-flight-rights"
    ]
   },
   {
    "zh": "在歐洲移動",
    "en": "Getting around Europe",
    "slugs": [
-    "eurail-reservations",
-    "car-rental-abroad",
-    "spain-traffic-fines",
-    "iceland-driving"
-   ]
-  },
-  {
-   "zh": "城市費用與退稅",
-   "en": "City fees and VAT refund",
-   "slugs": [
-    "paris-tourist-tax",
-    "venice-access-fee",
-    "europe-vat-refund"
+    "car-rental-abroad"
    ]
   },
   {
    "zh": "出事怎麼辦",
    "en": "If something goes wrong",
    "slugs": [
-    "consular-emergency-help",
-    "overseas-theft-report",
     "lost-passport-abroad"
    ]
   }

@@ -1,19 +1,21 @@
 {
   "slug": "bali-rules",
-  "title": "峇里島旅客守則：寺廟穿著、交通與觀光稅",
-  "description": "峇里省政府要求外國旅客進寺廟穿著得體、遵守交通規則，並繳 15 萬印尼盾觀光稅。",
+  "title": "東南亞旅遊規定：峇里島、吳哥窟、越南現金與馬來西亞旅遊稅",
+  "description": "峇里島行為規範與旅遊捐、吳哥窟門票、越南現金與電子煙、馬來西亞旅遊稅。",
   "region": "東南亞",
   "topic": "local",
   "checked": "2026-12-14",
   "summary": [
     "進寺廟或參加儀式要穿著得體。",
-    "不要踩踏或破壞地上的供品。",
-    "換錢找有執照的兌換店。",
-    "外國旅客觀光稅每人 150,000 印尼盾。"
+    "每人 150,000 印尼盾，停留期間只需繳一次。",
+    "1 日票 37 美元、3 日票 62 美元、7 日票 72 美元。",
+    "外幣超過 5,000 美元要申報。",
+    "越南禁止電子菸和加熱菸。",
+    "每房每晚 10 令吉。"
   ],
   "sections": [
     {
-      "heading": "要做的事",
+      "heading": "峇里島規範：要做的事",
       "blocks": [
         {
           "type": "list",
@@ -30,7 +32,7 @@
       ]
     },
     {
-      "heading": "不要做的事",
+      "heading": "峇里島規範：不要做的事",
       "blocks": [
         {
           "type": "list",
@@ -47,7 +49,7 @@
       ]
     },
     {
-      "heading": "觀光稅",
+      "heading": "峇里島規範：觀光稅",
       "blocks": [
         {
           "type": "p",
@@ -57,9 +59,196 @@
           ]
         }
       ]
+    },
+    {
+      "heading": "峇里島旅遊捐：怎麼繳",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "官方鼓勵出發前線上繳納；也可以在峇里島機場與港口的櫃檯繳，離開峇里島前繳一次即可。",
+          "sources": [
+            "bali-2"
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "只認官方網站 lovebali.baliprov.go.id。",
+          "sources": [
+            "bali-2"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "峇里島旅遊捐：簽證",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "外交部清單：印尼落地簽證 30 天，也可申請電子落地簽（eVOA）。",
+          "sources": [
+            "boca"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "吳哥窟門票：票價",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "票種",
+            "價格",
+            "使用期限"
+          ],
+          "rows": [
+            [
+              "1 日",
+              "37 美元",
+              "當天"
+            ],
+            [
+              "3 日",
+              "62 美元",
+              "7 天內"
+            ],
+            [
+              "7 日",
+              "72 美元",
+              "30 天內"
+            ]
+          ],
+          "sources": [
+            "angkor"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "入場時間為清晨 5:00 起，傍晚 6:30 關閉。",
+          "sources": [
+            "angkor"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "吳哥窟門票：簽證",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "外交部清單：柬埔寨落地簽證可停留 30 天。",
+          "sources": [
+            "boca"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "越南現金：門檻",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "現金超過 1,500 萬越南盾或 5,000 美元（或等值）時，須填寫申報表交給口岸海關。",
+          "sources": [
+            "vlm"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "這個門檻不適用於旅行支票、銀行卡、存摺、有價證券等支付工具或憑證。",
+          "sources": [
+            "vlm"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "越南現金：提醒",
+      "blocks": [
+        {
+          "type": "warn",
+          "text": "來源為越南法律媒體的整理，出發前建議再向越南海關確認最新規定。",
+          "sources": [
+            "vlm"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "台灣護照入境越南的簽證方式，以外交部最新清單為準。",
+          "sources": [
+            "boca"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "越南電子煙",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "行為",
+            "罰款（越南盾）"
+          ],
+          "rows": [
+            [
+              "使用電子菸、加熱菸",
+              "3,000,000–5,000,000"
+            ],
+            [
+              "容留他人在管理場所使用",
+              "5,000,000–10,000,000"
+            ]
+          ],
+          "sources": [
+            "gov"
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "加熱菸（例如 IQOS 類）也在禁止範圍，台灣或日本能用的裝置不要帶過去。",
+          "sources": [
+            "gov"
+          ]
+        },
+        {
+          "type": "list",
+          "items": [
+            "使用者罰 300 萬至 500 萬越南盾。",
+            "讓別人在自己管理的地方使用，罰 500 萬至 1,000 萬越南盾。"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "馬來西亞旅遊稅",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "馬來西亞皇家海關旅遊稅指南：住宿旅客依每房每晚 10 令吉計收，旅客應向業者繳付。",
+          "sources": [
+            "my"
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "此指南日期為 2018 年，出發前請以住宿業者與海關最新公告為準。",
+          "sources": [
+            "my"
+          ]
+        }
+      ]
     }
   ],
-  "faq": [],
+  "faq": [
+    {
+      "q": "有人可以免繳嗎？",
+      "a": "持外交或公務簽證、交通工具機組人員、特定居留許可持有人等可以豁免，細節看官方問答。",
+      "sources": [
+        "bali-2"
+      ]
+    }
+  ],
   "sources": [
     {
       "id": "bali",
@@ -72,10 +261,86 @@
         "Do not step on, damage, or interfere with religious offerings or ceremonial items",
         "Foreign Tourist Levy of IDR 150,000 per person"
       ]
+    },
+    {
+      "id": "bali-2",
+      "name": "峇里省政府 Love Bali：常見問答",
+      "url": "https://lovebali.baliprov.go.id/faq",
+      "official": true,
+      "quotes": [
+        "Foreign Tourists levy are subject to Rp 150,000 per person",
+        "The levy is paid only 1 (one) time while traveling in Bali",
+        "strongly encouraged to make online payments before departure",
+        "payment counter which is available at the Airport and Port",
+        "Holders of diplomatic and official visas",
+        "Crew members on transportation vehicles"
+      ]
+    },
+    {
+      "id": "boca",
+      "name": "外交部領事事務局：國人可以免簽證、落地簽證及電子簽證前往之國家與地區",
+      "url": "https://www.boca.gov.tw/dl-4250-bc7da479a4d2418ab92b51a6dae38019.html",
+      "official": true,
+      "quotes": [
+        "印尼 Indonesia 落地簽證 30 天亦得申請",
+        "電子落地簽（eVOA）",
+        "柬埔寨 Cambodia 30 天",
+        "越南 Vietnam"
+      ]
+    },
+    {
+      "id": "angkor",
+      "name": "Angkor Enterprise 官方售票網站",
+      "url": "https://www.angkorenterprise.gov.kh/en/available-tickets",
+      "official": true,
+      "quotes": [
+        "$37.00",
+        "3 Day(s) Pass",
+        "Expires In 7 Day(s)",
+        "$62.00",
+        "7 Day(s) Pass",
+        "Expires In 30 Day(s)",
+        "$72.00",
+        "Entry: 5:00 AM · Closing: 6:30 PM"
+      ]
+    },
+    {
+      "id": "vlm",
+      "name": "Vietnam Law and Legal Forum 雜誌：攜帶現金入境越南",
+      "url": "https://vietnamlawmagazine.vn/bringing-cash-to-vietnam-70130.html",
+      "official": false,
+      "quotes": [
+        "exceeds VND 15 million or USD 5,000",
+        "bank cards",
+        "traveler"
+      ]
+    },
+    {
+      "id": "gov",
+      "name": "越南政府入口網：電子菸與加熱菸罰則",
+      "url": "https://xaydungchinhsach.chinhphu.vn/hanh-vi-su-dung-chua-chap-thuoc-la-dien-tu-thuoc-la-nung-nong-bi-phat-bao-nhieu-tien-119260406120632868.htm",
+      "official": true,
+      "quotes": [
+        "Nghị định số 90/2026/NĐ-CP",
+        "từ 3.000.000 đồng đến 5.000.000 đồng đối với hành vi sử dụng thuốc lá điện tử, thuốc lá nung nóng",
+        "Phạt tiền từ 5.000.000 đồng đến 10.000.000 đồng đối với hành vi chứa chấp"
+      ]
+    },
+    {
+      "id": "my",
+      "name": "馬來西亞皇家海關：Tourism Tax 一般指南",
+      "url": "https://www.myttx.customs.gov.my/wp-content/uploads/2022/05/APPENDIX-A-General-Guide.pdf",
+      "official": true,
+      "quotes": [
+        "RM 10.00 per room per night",
+        "It is the duty of the tourist to pay TTx to the operator",
+        "As at 17 May 2018"
+      ]
     }
   ],
   "related": [
-    "bali-tourist-levy",
-    "indonesia-voa"
+    "southeast-asia-visas",
+    "taiwan-cash-limit",
+    "thailand-customs"
   ]
 }

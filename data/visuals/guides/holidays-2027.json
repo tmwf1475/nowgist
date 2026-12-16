@@ -1,5 +1,5 @@
 {
- "source": "8ebdf74f1e984e35",
+ "source": "241354b3d15f01b8",
  "visuals": [
   {
    "type": "timeline",
@@ -57,44 +57,81 @@
   {
    "type": "timeline",
    "zh": {
-    "title": "2027 下半年連假",
+    "title": "2027 大節日",
     "items": [
      [
-      "10/9～10/11 國慶日",
-      "3 天"
+      "2/4～10",
+      "春節"
      ],
      [
-      "10/23～10/25 光復紀念日",
-      "3 天"
+      "4/3～6",
+      "兒童清明"
      ],
      [
-      "12/24～12/26 行憲紀念日",
-      "3 天"
+      "6/9",
+      "端午"
      ],
      [
-      "12/31～1/2 跨年",
-      "3 天"
+      "9/15",
+      "中秋"
      ]
     ]
    },
    "en": {
-    "title": "Long weekends, second half of 2027",
+    "title": "Main festivals of 2027",
     "items": [
      [
-      "10/9–10/11 National Day",
-      "3 days"
+      "2/4–10",
+      "Lunar New Year"
      ],
      [
-      "10/23–10/25 Retrocession Day",
-      "3 days"
+      "4/3–6",
+      "Children's Day and Tomb Sweeping"
      ],
      [
-      "12/24–12/26 Constitution Day",
-      "3 days"
+      "6/9",
+      "Dragon Boat"
      ],
      [
-      "12/31–1/2 New Year",
-      "3 days"
+      "9/15",
+      "Mid-Autumn"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "flow",
+   "zh": {
+    "title": "國定假日遇到週末怎麼辦",
+    "items": [
+     [
+      "國定假日遇到例假或休息日",
+      "要補假"
+     ],
+     [
+      "補哪一天",
+      "勞雇雙方協商排定"
+     ],
+     [
+      "休假日經同意上班",
+      "工資加倍發給"
+     ]
+    ]
+   },
+   "en": {
+    "title": "When a holiday falls on your day off",
+    "items": [
+     [
+      "Holiday falls on a regular or rest day",
+      "A make-up day is due"
+     ],
+     [
+      "Which day",
+      "Agreed between you and your employer"
+     ],
+     [
+      "Working a holiday with consent",
+      "Double wages"
      ]
     ]
    }

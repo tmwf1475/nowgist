@@ -1,5 +1,5 @@
 {
- "source": "f6939fc5a32cad4b",
+ "source": "48b6d2b29ca488b8",
  "visuals": [
   {
    "type": "compare",
@@ -49,44 +49,97 @@
   {
    "type": "flow",
    "zh": {
-    "title": "打包步驟",
+    "title": "隨身液體過安檢的步驟",
     "items": [
      [
-      "檢查產品",
-      "帶標示清楚、有合格認證的產品"
+      "分裝",
+      "每容器不超過 100 毫升"
      ],
      [
-      "保護電極",
-      "原廠包裝、膠帶貼住端子，或個別裝塑膠袋"
+      "裝袋",
+      "全部裝入 1 個不超過 1 公升的可密封透明袋，每人限 1 袋"
      ],
      [
-      "放進手提行李",
-      "不要和硬幣、鑰匙等金屬混放"
-     ],
-     [
-      "確認航空公司規定",
-      "可能另有容量或擺放規定"
+      "安檢時取出",
+      ""
      ]
     ]
    },
    "en": {
-    "title": "How to pack",
+    "title": "Taking liquids through security",
     "items": [
      [
-      "Check the product",
-      "Bring clearly labeled, certified units"
+      "Use small containers",
+      "No more than 100 ml each"
      ],
      [
-      "Protect the terminals",
-      "Use the original box, tape over terminals, or bag each one"
+      "Bag them",
+      "Put them all in 1 resealable clear bag of up to 1 litre; 1 bag per person"
      ],
      [
-      "Put it in your carry-on",
-      "Keep away from coins, keys and other metal"
+      "Take the bag out at security",
+      ""
+     ]
+    ]
+   }
+  },
+  {
+   "type": "compare",
+   "zh": {
+    "title": "各國電壓",
+    "items": [
+     [
+      "日本",
+      "100V（東 50Hz、西 60Hz）"
      ],
      [
-      "Check your airline's rules",
-      "It may have extra capacity or stowage rules"
+      "美國",
+      "110V"
+     ],
+     [
+      "韓國、泰國、越南、菲律賓",
+      "220V"
+     ],
+     [
+      "印尼",
+      "220V，插頭圓形雙頭"
+     ],
+     [
+      "新加坡",
+      "220–240V，50Hz，插頭 3 孔"
+     ],
+     [
+      "英國",
+      "240V，插頭三個平針"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Mains voltage by country",
+    "items": [
+     [
+      "Japan",
+      "100V (50Hz in the east, 60Hz in the west)"
+     ],
+     [
+      "United States",
+      "110V"
+     ],
+     [
+      "Korea, Thailand, Vietnam, Philippines",
+      "220V"
+     ],
+     [
+      "Indonesia",
+      "220V, two round pins"
+     ],
+     [
+      "Singapore",
+      "220–240V, 50Hz, 3-hole socket"
+     ],
+     [
+      "United Kingdom",
+      "240V, three flat pins"
      ]
     ]
    }

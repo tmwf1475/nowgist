@@ -1,5 +1,5 @@
 {
- "source": "405c4c0ced0ac2c0",
+ "source": "a1c7d34cc865d2dc",
  "visuals": [
   {
    "type": "timeline",
@@ -37,6 +37,86 @@
      ]
     ]
    }
+  },
+  {
+   "type": "timeline",
+   "zh": {
+    "title": "牌照稅繳納時間",
+    "items": [
+     [
+      "4 月",
+      "自用車全年一次；營業用第一期"
+     ],
+     [
+      "10 月",
+      "營業用第二期"
+     ]
+    ]
+   },
+   "en": {
+    "title": "When licence tax is paid",
+    "items": [
+     [
+      "April",
+      "Private vehicles pay the year; commercial first half"
+     ],
+     [
+      "October",
+      "Commercial second half"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "compare",
+   "zh": {
+    "title": "契稅稅率",
+    "items": [
+     [
+      "買賣",
+      "6%"
+     ],
+     [
+      "贈與",
+      "6%"
+     ],
+     [
+      "交換",
+      "2%"
+     ],
+     [
+      "分割",
+      "2%"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Deed tax rates",
+    "items": [
+     [
+      "Sale",
+      "6%"
+     ],
+     [
+      "Gift",
+      "6%"
+     ],
+     [
+      "Exchange",
+      "2%"
+     ],
+     [
+      "Partition",
+      "2%"
+     ]
+    ]
+   },
+   "values": [
+    6,
+    6,
+    2,
+    2
+   ]
   }
  ]
 }

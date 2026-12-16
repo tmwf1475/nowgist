@@ -1,5 +1,5 @@
 {
- "source": "0eb9140a00d618d6",
+ "source": "522f713c432b3e59",
  "visuals": [
   {
    "type": "timeline",
@@ -34,6 +34,43 @@
      [
       "July 10–11",
       "Subject tests (provisional)"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "timeline",
+   "zh": {
+    "title": "就學貸款時間",
+    "items": [
+     [
+      "註冊前",
+      "向銀行申貸"
+     ],
+     [
+      "畢業後",
+      "寬限"
+     ],
+     [
+      "滿 2 年次日起",
+      "分期償還"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Student loan timeline",
+    "items": [
+     [
+      "Before registration",
+      "Apply at the bank"
+     ],
+     [
+      "After graduation",
+      "Grace period"
+     ],
+     [
+      "From two years after",
+      "Repay monthly"
      ]
     ]
    }

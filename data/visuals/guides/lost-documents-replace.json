@@ -1,5 +1,5 @@
 {
- "source": "6e97b02e7ebe6382",
+ "source": "f0b7e0f74da23f5b",
  "visuals": [
   {
    "type": "flow",
@@ -42,6 +42,51 @@
      [
       "Guard against misuse",
       "165"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "compare",
+   "zh": {
+    "title": "要不要本人",
+    "items": [
+     [
+      "初領",
+      "要"
+     ],
+     [
+      "補領",
+      "要"
+     ],
+     [
+      "換領",
+      "可委託"
+     ],
+     [
+      "換相片",
+      "要"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Must you attend?",
+    "items": [
+     [
+      "First issue",
+      "Yes"
+     ],
+     [
+      "Replacement",
+      "Yes"
+     ],
+     [
+      "Renewal",
+      "Can delegate"
+     ],
+     [
+      "New photo",
+      "Yes"
      ]
     ]
    }

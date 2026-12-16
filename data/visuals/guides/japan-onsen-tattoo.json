@@ -1,5 +1,5 @@
 {
- "source": "a0f083ee1ba69da2",
+ "source": "2eeb09b4d5124861",
  "visuals": [
   {
    "type": "compare",
@@ -47,38 +47,75 @@
    }
   },
   {
-   "type": "flow",
+   "type": "compare",
    "zh": {
-    "title": "泡湯前後",
+    "title": "在日本喝酒的年齡界線",
     "items": [
      [
-      "訂房前問旅館",
-      "不要假設可以"
+      "未滿 20 歲",
+      "禁止飲酒；台灣 18 歲成年也一樣"
      ],
      [
-      "淋浴區先洗身體",
-      ""
+      "滿 20 歲",
+      "可能被要求出示年齡證明，建議帶護照或有生日的證件"
      ],
      [
-      "再入浴",
-      "深夜或喝酒後不要入浴"
+      "店家",
+      "不得明知而販售或提供給未滿 20 歲者，違反可處 50 萬日圓以下罰金"
      ]
     ]
    },
    "en": {
-    "title": "Bathing steps",
+    "title": "Japan's drinking age line",
     "items": [
      [
-      "Ask the inn before booking",
-      "Do not assume it is allowed"
+      "Under 20",
+      "No drinking, even though Taiwan's age of majority is 18"
      ],
      [
-      "Wash at the shower area first",
-      ""
+      "20 or older",
+      "You may be asked for proof of age; carry a passport or ID showing your birth date"
      ],
      [
-      "Then get in",
-      "Do not bathe late at night or after drinking"
+      "Sellers and restaurants",
+      "Must not knowingly sell or serve to under-20s; fines of up to ¥500,000"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "timeline",
+   "zh": {
+    "title": "澀谷路上飲酒禁止時段",
+    "items": [
+     [
+      "2024 年 10 月 1 日起",
+      "全年適用，不只萬聖節和跨年"
+     ],
+     [
+      "每天 18:00",
+      "指定區域的道路、公園等公共場所開始禁止飲酒"
+     ],
+     [
+      "到隔天 05:00",
+      "禁止時段結束；區公所核准的活動可能例外"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Shibuya street drinking ban hours",
+    "items": [
+     [
+      "From October 1, 2024",
+      "All year, not only Halloween and New Year"
+     ],
+     [
+      "Daily from 18:00",
+      "Drinking is banned on streets, parks and other public places in the designated area"
+     ],
+     [
+      "Until 05:00 the next morning",
+      "The ban ends; events approved by the ward office may be exempt"
      ]
     ]
    }

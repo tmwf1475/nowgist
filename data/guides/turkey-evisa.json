@@ -1,19 +1,19 @@
 {
   "slug": "turkey-evisa",
-  "title": "土耳其電子簽：停留 30 天，護照效期要夠",
-  "description": "台灣護照先上網辦土耳其電子簽；護照效期要比簽證停留期多 60 天以上。",
+  "title": "中東旅遊入境：土耳其、以色列、約旦與阿聯",
+  "description": "土耳其電子簽、以色列 ETA、約旦 Jordan Pass 與阿聯穿著禮儀。",
   "region": "印度中東",
   "topic": "entry",
   "checked": "2026-12-14",
   "summary": [
     "出發前在 evisa.gov.tr 申請。",
-    "外交部清單：半年內多次入境、總停留最多 30 天。",
-    "護照效期至少比簽證停留期多 60 天。",
-    "只用官方網站。"
+    "出發前線上申請 ETA-IL。",
+    "要在抵達約旦前購買。",
+    "公共場所遮住肩膀與腹部。"
   ],
   "sections": [
     {
-      "heading": "簽證",
+      "heading": "土耳其：簽證",
       "blocks": [
         {
           "type": "p",
@@ -25,7 +25,7 @@
       ]
     },
     {
-      "heading": "護照效期",
+      "heading": "土耳其：護照效期",
       "blocks": [
         {
           "type": "p",
@@ -42,6 +42,111 @@
           ]
         }
       ]
+    },
+    {
+      "heading": "以色列：ETA-IL",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "以色列人口及移民署：申請費 25 新謝克爾且不退；效期最長 2 年或至護照到期；每次停留最多 90 天。",
+          "sources": [
+            "il"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "外交部清單：台灣護照 90 天免簽，須事先填報旅行授權電子許可。",
+          "sources": [
+            "boca"
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "ETA 只讓你抵達邊境，入境與否由官員決定。",
+          "sources": [
+            "il"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "以色列：安全",
+      "blocks": [
+        {
+          "type": "warn",
+          "text": "以色列及周邊情勢變動大，訂票前查外交部旅遊警示與航班狀況。"
+        }
+      ]
+    },
+    {
+      "heading": "約旦：重點",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "免除的簽證費為 40 約旦第納爾。",
+            "入境前買，列印或出示。",
+            "多數景點只能進一次。"
+          ],
+          "sources": [
+            "jp"
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "官網價格頁與常見問答對最低住宿晚數寫法不一（2 晚或 3 晚），建議排 3 晚以上並在購買前確認。",
+          "sources": [
+            "jp"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "約旦：簽證",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "外交部清單：約旦可辦落地簽證 30 天。",
+          "sources": [
+            "boca"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "阿聯穿著：穿著",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "泳裝限海灘與泳池，商業區、商場不宜。",
+            "公共場所肩膀與腹部要遮住。",
+            "清真寺需寬鬆、蓋到腳踝的衣服，女性需頭巾。"
+          ],
+          "sources": [
+            "dxb"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "阿聯穿著：海關",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "攜帶超過 60,000 迪拉姆現金或等值工具、貴金屬、寶石出入境須申報。",
+          "sources": [
+            "uae"
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "毒品、賭博用具、盜版品等禁止；個人用藥須符合當地規定，出發前查清楚並帶處方。",
+          "sources": [
+            "uae"
+          ]
+        }
+      ]
     }
   ],
   "faq": [],
@@ -52,7 +157,9 @@
       "url": "https://www.boca.gov.tw/dl-4250-bc7da479a4d2418ab92b51a6dae38019.html",
       "official": true,
       "quotes": [
-        "半年內多次入 境，總停留時間最多 30 天的電子簽證"
+        "半年內多次入 境，總停留時間最多 30 天的電子簽證",
+        "90 天（自 2025 年 1 月起",
+        "約旦 Jordan 30 天"
       ]
     },
     {
@@ -64,10 +171,57 @@
         "at least 60 days beyond",
         "30 days + 60 days"
       ]
+    },
+    {
+      "id": "il",
+      "name": "以色列人口及移民署 ETA-IL",
+      "url": "https://israel-entry.piba.gov.il/learn-about",
+      "official": true,
+      "quotes": [
+        "25 NIS",
+        "stay valid for up to 2 years",
+        "90 days or less",
+        "does not constitute a guarantee of entry"
+      ]
+    },
+    {
+      "id": "jp",
+      "name": "Jordan Pass 官方網站：常見問題",
+      "url": "https://www.jordanpass.jo/contents/FAQs.aspx",
+      "official": true,
+      "quotes": [
+        "it only waives the visa fees if you stay minimum of 2 whole nights",
+        "40 JDs",
+        "buy it before arrival to Jordan",
+        "single entry to each attraction"
+      ]
+    },
+    {
+      "id": "dxb",
+      "name": "Visit Dubai 官方旅遊網站：穿著指南",
+      "url": "https://www.visitdubai.com/en/articles/what-to-wear-in-dubai-clothing-guide",
+      "official": true,
+      "quotes": [
+        "Swimwear is fine at beaches and pools, but not appropriate in business districts or malls",
+        "Shoulders and midriff should be covered in public areas",
+        "Mosques require loose, modest clothing covering the ankles, with women needing a headscarf"
+      ]
+    },
+    {
+      "id": "uae",
+      "name": "阿聯政府官方平台 u.ae：海關通關",
+      "url": "https://u.ae/en/information-and-services/visiting-and-exploring-the-uae/Tourist-services-and-information/Customs-clearance",
+      "official": true,
+      "quotes": [
+        "more than AED 60,000 in cash",
+        "controlled/recreational drugs and narcotic substances",
+        "gambling tools and machines",
+        "medication for personal use, that is in compliance with the applicable regulations"
+      ]
     }
   ],
   "related": [
-    "uae-dress-customs",
-    "jordan-pass"
+    "lost-passport-abroad",
+    "china-mobile-pay"
   ]
 }
