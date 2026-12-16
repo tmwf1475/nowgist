@@ -4,7 +4,7 @@
   "description": "印度電子簽、尼泊爾簽證與斯里蘭卡 ETA 的申請重點。",
   "region": "印度中東",
   "topic": "entry",
-  "checked": "2026-12-14",
+  "checked": "2026-12-16",
   "summary": [
     "至少在抵達前 4 天申請並付費。",
     "護照效期至少 6 個月、至少 2 頁空白。",
@@ -126,6 +126,23 @@
           ]
         }
       ]
+    },
+    {
+      "heading": "印度電子簽的時間與付款",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "觀光與商務電子簽最晚要在抵達日前 4 天線上申請。",
+            "申請時護照效期至少還要有 6 個月。",
+            "簽證費之外另收 3% 銀行手續費，費用最晚在預定出發日前 4 天繳清。",
+            "把電子旅行許可（ETA）印出來，在入境查驗時出示，簽證會蓋在護照上。"
+          ],
+          "sources": [
+            "in"
+          ]
+        }
+      ]
     }
   ],
   "faq": [],
@@ -140,7 +157,9 @@
         "return ticket or onward journey ticket",
         "minimum 4 days in advance",
         "at least two blank pages",
-        "no facilitation is required by any intermediary"
+        "no facilitation is required by any intermediary",
+        "Print ETA and present at Immigration Check Post where eVisa will be stamped on passport.",
+        "Bank transaction charges of 3% will be charged additionally"
       ]
     },
     {
