@@ -1,0 +1,20 @@
+---
+import GuideCards from '../GuideCards.astro';
+import { lifeHref } from '../../lib/guide-taxonomy';
+import type { Guide } from '../../lib/guide-schema';
+import type { Locale } from '../../lib/i18n';
+interface Props { locale: Locale; guides: Guide[] }
+const { locale, guides } = Astro.props;
+const L = {
+  zh: { heading: '生活指南', lead: '連假、稅務、薪資與生活手續，依官方公告整理。', all: `看全部 ${guides.length} 篇生活指南` },
+  en: { heading: 'Life guides', lead: 'Holidays, tax, pay and paperwork in Taiwan, from official notices.', all: `See all ${guides.length} life guides` },
+}[locale];
+// Holiday articles are the time-sensitive ones, so they lead.
+const cards = [...guides].sort((a, b) => Number(b.topic === 'holiday') - Number(a.topic === 'holiday') || b.checked.localeCompare(a.checked) || a.slug.localeCompare(b.slug)).slice(0, 6);
+---
+<section class="band" id="life" aria-labelledby="life-title">
+  <h2 id="life-title">{L.heading}</h2>
+  <p class="lead">{L.lead}</p>
+  <GuideCards locale={locale} guides={cards} />
+  <p class="section-more"><a href={lifeHref(locale)}>{L.all}</a></p>
+</section>

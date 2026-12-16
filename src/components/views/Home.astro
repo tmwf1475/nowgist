@@ -15,6 +15,8 @@ import { today } from '../../lib/dates';
 import { homeSections, homeStats, type HomeInput } from '../../lib/home-sections';
 import { COUNTIES } from '../../lib/schema';
 import { guidesFor, plansFor, subsidiesFor } from '../../lib/localized';
+import { lifeOnly, travelOnly } from '../../lib/guide-taxonomy';
+import LifeCards from '../home/LifeCards.astro';
 import { TOOL_LINKS, planLinks } from '../../lib/nav';
 import { scenariosFor } from '../../lib/scenarios';
 import type { Locale } from '../../lib/i18n';
@@ -43,7 +45,8 @@ const plans = Object.keys(links).filter((id) => planIds.includes(id)).map((id) =
 const closing = closingSoon(all, now, CLOSING_WINDOW_DAYS);
 const recent = recentlyVerified(all, 6);
 
-const guides = guidesFor(locale);
+const guides = travelOnly(guidesFor(locale));
+const life = lifeOnly(guidesFor(locale));
 
 const input: HomeInput = {
   guideCount: guides.length,
@@ -72,7 +75,7 @@ const stats = homeStats({ ...input, countiesWithData: COUNTIES.filter((c) => byC
       case 'toolbox': return <ToolCards locale={locale} />;
       case 'scenarios': return <ScenarioCards locale={locale} scenarios={scenariosFor(locale)} />;
       case 'counties': return <CountyCards locale={locale} />;
-      case 'travel': return <TravelCards locale={locale} guides={guides} />;
+      case 'travel': return <>{life.length > 0 && <LifeCards locale={locale} guides={life} />}<TravelCards locale={locale} guides={guides} /></>;
       case 'recent': return <RecentCards locale={locale} items={recent} />;
       default: {
         const unhandled: never = id;

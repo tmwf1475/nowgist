@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { loadGuides } from '../src/lib/guides';
-import { DESTINATIONS, FEATURED_SLUGS, META_MAX_CHARS, destinationOf, guideMetaDescription, hubPaths, moreLike } from '../src/lib/guide-taxonomy';
+import { DESTINATIONS, FEATURED_SLUGS, LIFE_TOPICS, META_MAX_CHARS, destinationOf, isLife, travelOnly, usedDestinations, guideMetaDescription, hubPaths, moreLike } from '../src/lib/guide-taxonomy';
 import { buildSearchIndex, queryTerms, search } from '../src/lib/search';
 
 const guides = loadGuides('data/guides');
@@ -11,7 +11,7 @@ describe('classification', () => {
   it('gives every published guide a topic and a listed region', () => {
     const listed = new Set(DESTINATIONS.flatMap((d) => d.regions));
     expect(guides.filter((g) => !g.topic).map((g) => g.slug)).toEqual([]);
-    expect(guides.filter((g) => !listed.has(g.region)).map((g) => g.region)).toEqual([]);
+    expect(travelOnly(guides).filter((g) => !listed.has(g.region)).map((g) => g.region)).toEqual([]);
   });
   it('falls back to the general group for an unknown region', () => {
     expect(destinationOf('火星').id).toBe('general');
@@ -49,5 +49,25 @@ describe('further reading and descriptions', () => {
   });
   it('keeps meta descriptions within the limit', () => {
     for (const g of guides) expect([...guideMetaDescription(g)].length).toBeLessThanOrEqual(Math.max(META_MAX_CHARS, [...g.description].length));
+  });
+});
+
+describe('life guides', () => {
+  const trip = { slug: 'a', region: '日本', topic: 'money' as const, related: [] };
+  const life = { slug: 'b', region: '台灣', topic: 'tax' as const, related: [] };
+  const other = { slug: 'c', region: '台灣', topic: 'tax' as const, related: [] };
+  it('separates life articles from travel', () => {
+    expect([isLife(trip), isLife(life)]).toEqual([false, true]);
+    expect(travelOnly([trip, life])).toEqual([trip]);
+    expect(LIFE_TOPICS).toContain('holiday');
+  });
+  it('gives life articles no destination', () => {
+    expect(usedDestinations([life])).toEqual([]);
+    expect(hubPaths([life])).toEqual(['/zh-tw/life/', '/zh-tw/guides/topic/tax/']);
+    expect(hubPaths([trip])).not.toContain('/zh-tw/life/');
+  });
+  it('suggests life articles by topic only', () => {
+    const general = { slug: 'd', region: '通用', topic: 'money' as const, related: [] };
+    expect(moreLike(life, [life, other, general])).toEqual([other]);
   });
 });

@@ -11,6 +11,15 @@ export const TOPICS = {
   safety: '安全、保險與健康',
   local: '當地規定與景點',
   connect: '上網與通訊',
+  holiday: '連假與行事曆',
+  tax: '稅務與發票',
+  labor: '勞工與薪資',
+  fraud: '防詐與數位安全',
+  admin: '生活手續與居住',
+  finance: '保險與理財',
+  health: '健保與醫療制度',
+  education: '教育與考試',
+  consumer: '消費與節費',
 } as const;
 export type Topic = keyof typeof TOPICS;
 const TOPICS_EN: Record<Topic, string> = {
@@ -22,9 +31,25 @@ const TOPICS_EN: Record<Topic, string> = {
   safety: 'Safety, insurance and health',
   local: 'Local rules and sights',
   connect: 'Internet and phones',
+  holiday: 'Holidays and calendar',
+  tax: 'Tax and invoices',
+  labor: 'Work and pay',
+  fraud: 'Scams and online safety',
+  admin: 'Paperwork and housing',
+  finance: 'Insurance and money',
+  health: 'Health insurance and care system',
+  education: 'Education and exams',
+  consumer: 'Shopping and bills',
 };
 export const topicLabel = (t: Topic, locale: Locale = 'zh'): string => (locale === 'en' ? TOPICS_EN[t] : TOPICS[t]);
 export const TOPIC_IDS = Object.keys(TOPICS) as [Topic, ...Topic[]];
+
+/** Topics of the life guides section (生活指南); every other topic is travel. */
+export const LIFE_TOPICS: readonly Topic[] = ['holiday', 'tax', 'labor', 'fraud', 'admin', 'finance', 'health', 'education', 'consumer'];
+export const isLife = (g: { topic?: Topic }): boolean => LIFE_TOPICS.includes(topicOf(g));
+export const travelOnly = <T extends { topic?: Topic }>(guides: readonly T[]) => guides.filter((g) => !isLife(g));
+export const lifeOnly = <T extends { topic?: Topic }>(guides: readonly T[]) => guides.filter(isLife);
+export const lifeHref = (locale: Locale = 'zh') => `${sitePrefix(locale)}/life/`;
 
 export interface Destination {
   id: string;
@@ -63,9 +88,10 @@ interface Classified { region: string; topic?: Topic }
 
 /** Only groups that have at least one guide get a page or a link. */
 export const usedDestinations = (guides: readonly Classified[]) =>
-  DESTINATIONS.filter((d) => guides.some((g) => destinationOf(g.region).id === d.id));
+  DESTINATIONS.filter((d) => travelOnly(guides).some((g) => destinationOf(g.region).id === d.id));
 export const usedTopics = (guides: readonly Classified[]) => TOPIC_IDS.filter((t) => guides.some((g) => topicOf(g) === t));
 export const hubPaths = (guides: readonly Classified[], locale: Locale = 'zh') => [
+  ...(guides.some(isLife) ? [lifeHref(locale)] : []),
   ...usedDestinations(guides).map((d) => destinationHref(d.id, locale)),
   ...usedTopics(guides).map((t) => topicHref(t, locale)),
 ];
@@ -89,9 +115,9 @@ interface Related { slug: string; region: string; topic?: Topic; related: string
 export function moreLike<T extends Related>(g: T, all: readonly T[], limit = 6): T[] {
   const skip = new Set([g.slug, ...g.related]);
   const dest = destinationOf(g.region).id;
-  const score = (x: T) => (destinationOf(x.region).id === dest ? 2 : 0) + (topicOf(x) === topicOf(g) ? 1 : 0);
+  const score = (x: T) => (!isLife(g) && destinationOf(x.region).id === dest ? 2 : 0) + (topicOf(x) === topicOf(g) ? 1 : 0);
   return all
-    .filter((x) => !skip.has(x.slug) && score(x) > 0)
+    .filter((x) => !skip.has(x.slug) && isLife(x) === isLife(g) && score(x) > 0)
     .sort((a, b) => score(b) - score(a) || a.slug.localeCompare(b.slug))
     .slice(0, limit);
 }
