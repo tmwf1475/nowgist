@@ -21,3 +21,9 @@
 - [ ] 3. Deepen life guides that are still under 700 Chinese characters.
 - [ ] 4. Deepen travel guides that are still under 700 Chinese characters.
 - [ ] 5. Full checks, browser look at key pages, PR. Report what is still thin.
+
+## Status after the first pass (2026-12-16)
+- Tasks 1 and 2 done. 206 articles are now 77.
+- Tasks 3 and 4 partly done: 17 articles deepened; 31 are still under 600 Chinese characters (median 644, 7 at 1,000 or more).
+- Task 5: validate, test, typecheck, build and smoke pass; redirects have no chains or missing targets. No browser check (libgbm missing on this machine). Nobody has proofread the articles.
+- Next: deepen the remaining short ones (entry-visa and Japan payment pages need their official sites fetched again).
