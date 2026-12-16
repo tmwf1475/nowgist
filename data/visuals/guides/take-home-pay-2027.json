@@ -1,0 +1,58 @@
+{
+ "source": "e53d793fedc1871f",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "從應發到實領",
+    "items": [
+     [
+      "薪資總額",
+      "本薪加津貼"
+     ],
+     [
+      "扣勞保就保",
+      "你付 20%"
+     ],
+     [
+      "扣健保",
+      "你付 30%"
+     ],
+     [
+      "扣勞退自提與稅款",
+      "有自提、達扣繳標準才扣"
+     ],
+     [
+      "實領金額",
+      "匯入帳戶"
+     ]
+    ]
+   },
+   "en": {
+    "title": "From gross pay to take-home",
+    "items": [
+     [
+      "Gross pay",
+      "Salary plus allowances"
+     ],
+     [
+      "Labour and employment insurance",
+      "You pay 20%"
+     ],
+     [
+      "Health insurance",
+      "You pay 30%"
+     ],
+     [
+      "Voluntary pension and tax",
+      "Only if you opt in or reach the threshold"
+     ],
+     [
+      "Take-home pay",
+      "Into your account"
+     ]
+    ]
+   }
+  }
+ ]
+}

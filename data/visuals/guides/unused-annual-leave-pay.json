@@ -1,0 +1,50 @@
+{
+ "source": "96293f1959f5c82d",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "未休特休變工資",
+    "items": [
+     [
+      "年度終結或離職",
+      "清點未休日數"
+     ],
+     [
+      "一日工資",
+      "月薪 ÷ 30"
+     ],
+     [
+      "未休日數 × 一日工資",
+      "應發金額"
+     ],
+     [
+      "發放",
+      "約定發薪日或 30 日內"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Unused leave turned into pay",
+    "items": [
+     [
+      "Year end or leaving",
+      "Count the unused days"
+     ],
+     [
+      "One day's wage",
+      "Monthly wage ÷ 30"
+     ],
+     [
+      "Unused days × daily wage",
+      "Amount due"
+     ],
+     [
+      "Payment",
+      "Agreed payday or within 30 days"
+     ]
+    ]
+   }
+  }
+ ]
+}
