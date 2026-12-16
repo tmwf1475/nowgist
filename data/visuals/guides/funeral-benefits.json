@@ -1,0 +1,50 @@
+{
+ "source": "f2bf75616d1ac816",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "喪葬津貼幾個月",
+    "items": [
+     [
+      "父母、配偶",
+      "3 個月"
+     ],
+     [
+      "子女 12 歲以上",
+      "2.5 個月"
+     ],
+     [
+      "子女未滿 12 歲",
+      "1.5 個月"
+     ],
+     [
+      "本人過世",
+      "5 個月，無遺屬 10 個月"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Months of funeral allowance",
+    "items": [
+     [
+      "Parent or spouse",
+      "3 months"
+     ],
+     [
+      "Child 12 or over",
+      "2.5 months"
+     ],
+     [
+      "Child under 12",
+      "1.5 months"
+     ],
+     [
+      "Insured person",
+      "5 months, or 10 without eligible survivors"
+     ]
+    ]
+   }
+  }
+ ]
+}

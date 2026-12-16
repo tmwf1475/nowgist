@@ -1,0 +1,191 @@
+{
+  "slug": "japan-pre-departure-checklist",
+  "title": "日本行前清單：上網、保險、緊急電話與入境退稅準備",
+  "description": "出發去日本前要確認的事：旅平險、上網方式（機場 Wi-Fi、租分享器、SIM）、旅客熱線、入境與退稅準備。",
+  "region": "日本",
+  "topic": "entry",
+  "checked": "2026-12-16",
+  "summary": [
+    "出發前投保含海外醫療的旅行保險。",
+    "主要機場有免費 Wi-Fi，移動多可租分享器或買 SIM。",
+    "JNTO 旅客熱線 24 小時、有中文。"
+  ],
+  "sections": [
+    {
+      "heading": "出發前清單",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "護照效期與簽證規定：看本站「台灣護照免簽」。",
+            "入境與海關：看「日本入境能帶什麼」，藥品和肉品有限制。",
+            "想線上填資料，看「Visit Japan Web 教學」。",
+            "購物退稅看「日本退稅完整攻略」，住宿稅和出國稅看「日本旅遊稅費」。",
+            "要搭新幹線看「JR Pass」，刷卡與現金看「日本付錢攻略」。"
+          ],
+          "sources": [
+            "ins"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "保險",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "日本的醫療服務先進，但治療費用可能很高。日本觀光局建議事前購買旅行平安險；部分信用卡也有提供，出發前向發卡公司確認承保範圍。",
+          "sources": [
+            "ins"
+          ]
+        },
+        {
+          "type": "list",
+          "items": [
+            "帶著保險公司的緊急聯絡電話。",
+            "問清楚是保險公司直接付給醫院，還是先自費再申請。",
+            "確認滑雪、登山等活動有沒有承保。"
+          ],
+          "sources": [
+            "ins"
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "曾在日本積欠醫療費用的人，可能被限制或拒絕入境。",
+          "sources": [
+            "ins"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "怎麼上網",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "方式",
+            "適合",
+            "注意"
+          ],
+          "rows": [
+            [
+              "免費 Wi-Fi",
+              "機場、飯店、部分店家",
+              "可能斷斷續續、速度不快"
+            ],
+            [
+              "租 Wi-Fi 分享器",
+              "多人、常移動",
+              "機場櫃台或事先預約"
+            ],
+            [
+              "SIM 卡",
+              "一個人、自己手機用",
+              "機場或電器行購買"
+            ]
+          ],
+          "sources": [
+            "wifi"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "成田、羽田、關西、新千歲、中部、福岡等主要機場有免費 Wi-Fi。山區、郊區的旅館或民宿不一定提供，訂房時先確認。",
+          "sources": [
+            "wifi"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "費用和方案會變動，出發前比較業者最新資訊；台灣門號漫遊的上限保護見本站「出國刷卡提款」那篇。",
+          "sources": [
+            "wifi"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "緊急聯絡",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "用途",
+            "電話"
+          ],
+          "rows": [
+            [
+              "JNTO 旅客熱線（24 小時，英中韓）",
+              "050-3816-2787"
+            ],
+            [
+              "從日本境外打",
+              "+81-50-3816-2787"
+            ],
+            [
+              "救護車",
+              "119"
+            ]
+          ],
+          "sources": [
+            "hot",
+            "ins"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "更多急難處理（地震、就醫、外交部急難電話）看本站「日本急難處理」。",
+          "sources": [
+            "hot"
+          ]
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "要帶多少現金？",
+      "a": "沒有固定答案。帶現金和信用卡兩種，超過規定金額要申報，詳見本站付款與現金申報的文章。",
+      "sources": [
+        "ins"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "ins",
+      "name": "日本觀光局（JNTO）：日本旅行保險",
+      "url": "https://www.japan.travel/en/plan/travel-insurance-in-japan/",
+      "official": true,
+      "quotes": [
+        "事前購買旅行平安險實屬明智之舉"
+      ]
+    },
+    {
+      "id": "wifi",
+      "name": "日本觀光局（JNTO）：Wi-Fi 與上網",
+      "url": "https://www.japan.travel/en/plan/wifi-and-connectivity/",
+      "official": true,
+      "quotes": [
+        "日本主要國際機場的航廈內均有免費 Wi-Fi"
+      ]
+    },
+    {
+      "id": "hot",
+      "name": "日本觀光局（JNTO）：旅客熱線",
+      "url": "https://www.japan.travel/en/plan/hotline/",
+      "official": true,
+      "quotes": [
+        "050-3816-2787"
+      ]
+    }
+  ],
+  "related": [
+    "japan-tax-free-refund",
+    "japan-emergency",
+    "visit-japan-web",
+    "japan-customs-limits"
+  ]
+}

@@ -1,0 +1,50 @@
+{
+ "source": "61d449fe0c769e9d",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "拋棄繼承流程",
+    "items": [
+     [
+      "知道可以繼承",
+      "開始起算 3 個月"
+     ],
+     [
+      "向法院",
+      "以書面聲請"
+     ],
+     [
+      "通知",
+      "書面告知遞補的人"
+     ],
+     [
+      "次順位",
+      "也各有 3 個月"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Giving up an inheritance",
+    "items": [
+     [
+      "You learn you can inherit",
+      "3 months start"
+     ],
+     [
+      "Court",
+      "File in writing"
+     ],
+     [
+      "Notify",
+      "Tell whoever is next in writing"
+     ],
+     [
+      "Next order",
+      "Also has 3 months"
+     ]
+    ]
+   }
+  }
+ ]
+}

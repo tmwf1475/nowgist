@@ -1,0 +1,34 @@
+{
+ "source": "4dc6a7243e6ed92d",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "每人每事故上限",
+    "items": [
+     [
+      "傷害醫療",
+      "20 萬元"
+     ],
+     [
+      "死亡給付",
+      "300 萬元"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Limits per person",
+    "items": [
+     [
+      "Medical",
+      "NT$200,000"
+     ],
+     [
+      "Death",
+      "NT$3,000,000"
+     ]
+    ]
+   }
+  }
+ ]
+}

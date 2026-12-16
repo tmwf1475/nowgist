@@ -51,12 +51,19 @@ The list refers to `nowgist-topic-plan-100.md` for the remaining topics; that fi
 
 Each task: fetch the official pages, write zh + en + diagram, `validate`, commit.
 
-- [ ] **Task 1: birth** `newborn-checklist` (K12, admin): birth registration deadline and documents, NHI enrolment, childbirth benefit, childcare allowance; links to parental-leave-allowance-2027.
-- [ ] **Task 2: old age** `labor-old-age-benefit` (K10 + K11, labor): eligibility age, annuity and lump sum, official formulas with a worked example, how to apply.
-- [ ] **Task 3: bereavement** `after-a-death-checklist` (K4, admin, hub) and `funeral-benefits` (K7, finance).
-- [ ] **Task 4: inheritance** `waive-inheritance` (K5, admin) and `estate-tax-filing` (K6, tax).
-- [ ] **Task 5: accidents** `car-accident-steps` (K1, admin, hub), `compulsory-car-insurance-claim` (K2, finance), `car-accident-mediation` (K3, admin).
-- [ ] **Task 6: tickets** `traffic-ticket-pay-appeal` (K8, admin, hub) and `traffic-points-suspension` (K9, admin).
-- [ ] **Task 7: Japan** `japan-pre-departure-checklist` (I10 + I9, entry): links to the existing Japan articles; internet options only as official pages state them.
-- [ ] **Task 8: gap** append fuel fee (A15) to `house-land-tax-dates`.
-- [ ] **Task 9: finish**: cross-link hubs and branches via `related`, run all checks, push, open the PR, stop.
+- [x] **Task 1: birth** `newborn-checklist` (K12, admin): birth registration deadline and documents, NHI enrolment, childbirth benefit, childcare allowance; links to parental-leave-allowance-2027.
+- [x] **Task 2: old age** `labor-old-age-benefit` (K10 + K11, labor): eligibility age, annuity and lump sum, official formulas with a worked example, how to apply.
+- [x] **Task 3: bereavement** `after-a-death-checklist` (K4, admin, hub) and `funeral-benefits` (K7, finance).
+- [x] **Task 4: inheritance** `waive-inheritance` (K5, admin) and `estate-tax-filing` (K6, tax).
+- [x] **Task 5: accidents** `car-accident-steps` (K1, admin, hub), `compulsory-car-insurance-claim` (K2, finance), `car-accident-mediation` (K3, admin).
+- [x] **Task 6: tickets** `traffic-ticket-pay-appeal` (K8, admin, hub) and `traffic-points-suspension` (K9, admin).
+- [x] **Task 7: Japan** `japan-pre-departure-checklist` (I10 + I9, entry): links to the existing Japan articles; internet options only as official pages state them.
+- [x] **Task 8: gap** append fuel fee (A15) to `house-land-tax-dates`.
+- [x] **Task 9: finish**: cross-link hubs and branches via `related`, run all checks, push, open the PR, stop.
+
+## Result (2026-12-16)
+
+- 12 new articles, fuel fee section added to house-land-tax-dates.
+- Fixed parental-leave-allowance-2027: the 30-day delivery fee no longer applies and births from 2026-01-01 are topped up to NT$100,000.
+- Only 2 new articles exceed 1,000 Chinese characters; the rest are about 630 to 970.
+- Not proofread by a person; pages not visually checked.

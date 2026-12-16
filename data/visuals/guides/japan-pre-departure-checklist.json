@@ -1,0 +1,50 @@
+{
+ "source": "3923a077afc7da6e",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "出發前準備",
+    "items": [
+     [
+      "證件",
+      "護照與簽證"
+     ],
+     [
+      "保險",
+      "海外醫療"
+     ],
+     [
+      "上網",
+      "Wi-Fi 或 SIM"
+     ],
+     [
+      "緊急",
+      "旅客熱線"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Before departure",
+    "items": [
+     [
+      "Documents",
+      "Passport and visa"
+     ],
+     [
+      "Insurance",
+      "Overseas medical"
+     ],
+     [
+      "Internet",
+      "Wi-Fi or SIM"
+     ],
+     [
+      "Emergency",
+      "Visitor hotline"
+     ]
+    ]
+   }
+  }
+ ]
+}

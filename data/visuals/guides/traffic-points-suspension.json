@@ -1,0 +1,42 @@
+{
+ "source": "a3b8c3ae101fb2da",
+ "visuals": [
+  {
+   "type": "timeline",
+   "zh": {
+    "title": "記點門檻",
+    "items": [
+     [
+      "6 點",
+      "可講習扣 2 點"
+     ],
+     [
+      "12 點",
+      "吊扣 2 個月"
+     ],
+     [
+      "2 年內 2 次",
+      "再記點就吊銷"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Point thresholds",
+    "items": [
+     [
+      "6 points",
+      "Course removes 2"
+     ],
+     [
+      "12 points",
+      "2 month suspension"
+     ],
+     [
+      "2 in 2 years",
+      "More points then revokes"
+     ]
+    ]
+   }
+  }
+ ]
+}

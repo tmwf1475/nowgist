@@ -1,0 +1,50 @@
+{
+ "source": "d79bc7d217aa8747",
+ "visuals": [
+  {
+   "type": "timeline",
+   "zh": {
+    "title": "車禍後的期限",
+    "items": [
+     [
+      "6 個月",
+      "過失傷害告訴"
+     ],
+     [
+      "2 年",
+      "民事求償"
+     ],
+     [
+      "2 年",
+      "強制險請求"
+     ],
+     [
+      "10 年",
+      "民事最長期限"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Time limits",
+    "items": [
+     [
+      "6 months",
+      "Criminal complaint"
+     ],
+     [
+      "2 years",
+      "Civil damages"
+     ],
+     [
+      "2 years",
+      "Compulsory insurance"
+     ],
+     [
+      "10 years",
+      "Civil longstop"
+     ]
+    ]
+   }
+  }
+ ]
+}
