@@ -1,0 +1,56 @@
+{
+ "source": "1a5f7877e2329b03",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "請假換到的連休天數",
+    "items": [
+     [
+      "春節請 2 天",
+      "11 天"
+     ],
+     [
+      "清明請 3 天",
+      "9 天"
+     ],
+     [
+      "年底請 4 天",
+      "10 天"
+     ],
+     [
+      "教師節請 1 天",
+      "4 天"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Break length for the leave taken",
+    "items": [
+     [
+      "Lunar New Year, 2 days",
+      "11 days"
+     ],
+     [
+      "Tomb Sweeping, 3 days",
+      "9 days"
+     ],
+     [
+      "Year end, 4 days",
+      "10 days"
+     ],
+     [
+      "Teachers' Day, 1 day",
+      "4 days"
+     ]
+    ]
+   },
+   "values": [
+    11,
+    9,
+    10,
+    4
+   ]
+  }
+ ]
+}

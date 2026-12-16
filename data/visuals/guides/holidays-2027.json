@@ -1,0 +1,103 @@
+{
+ "source": "8ebdf74f1e984e35",
+ "visuals": [
+  {
+   "type": "timeline",
+   "zh": {
+    "title": "2027 上半年連假",
+    "items": [
+     [
+      "1/1～1/3 元旦",
+      "3 天"
+     ],
+     [
+      "2/4～2/10 春節",
+      "7 天"
+     ],
+     [
+      "2/27～3/1 和平紀念日",
+      "3 天"
+     ],
+     [
+      "4/3～4/6 清明",
+      "4 天"
+     ],
+     [
+      "4/30～5/2 勞動節",
+      "3 天"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Long weekends, first half of 2027",
+    "items": [
+     [
+      "1/1–1/3 New Year",
+      "3 days"
+     ],
+     [
+      "2/4–2/10 Lunar New Year",
+      "7 days"
+     ],
+     [
+      "2/27–3/1 Peace Memorial Day",
+      "3 days"
+     ],
+     [
+      "4/3–4/6 Tomb Sweeping",
+      "4 days"
+     ],
+     [
+      "4/30–5/2 Labour Day",
+      "3 days"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "timeline",
+   "zh": {
+    "title": "2027 下半年連假",
+    "items": [
+     [
+      "10/9～10/11 國慶日",
+      "3 天"
+     ],
+     [
+      "10/23～10/25 光復紀念日",
+      "3 天"
+     ],
+     [
+      "12/24～12/26 行憲紀念日",
+      "3 天"
+     ],
+     [
+      "12/31～1/2 跨年",
+      "3 天"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Long weekends, second half of 2027",
+    "items": [
+     [
+      "10/9–10/11 National Day",
+      "3 days"
+     ],
+     [
+      "10/23–10/25 Retrocession Day",
+      "3 days"
+     ],
+     [
+      "12/24–12/26 Constitution Day",
+      "3 days"
+     ],
+     [
+      "12/31–1/2 New Year",
+      "3 days"
+     ]
+    ]
+   }
+  }
+ ]
+}

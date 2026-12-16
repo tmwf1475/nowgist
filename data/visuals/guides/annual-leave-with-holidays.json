@@ -1,0 +1,65 @@
+{
+ "source": "0d0dd81c1839d94c",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "年資與特休天數",
+    "items": [
+     [
+      "滿 6 個月",
+      "3 天"
+     ],
+     [
+      "滿 1 年",
+      "7 天"
+     ],
+     [
+      "滿 2 年",
+      "10 天"
+     ],
+     [
+      "滿 3 年",
+      "14 天"
+     ],
+     [
+      "滿 5 年",
+      "15 天"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Annual leave by length of service",
+    "items": [
+     [
+      "6 months",
+      "3 days"
+     ],
+     [
+      "1 year",
+      "7 days"
+     ],
+     [
+      "2 years",
+      "10 days"
+     ],
+     [
+      "3 years",
+      "14 days"
+     ],
+     [
+      "5 years",
+      "15 days"
+     ]
+    ]
+   },
+   "values": [
+    3,
+    7,
+    10,
+    14,
+    15
+   ]
+  }
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "source": "772124b32c662e8a",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "停班通報到薪水",
+    "items": [
+     [
+      "縣市首長發布停班",
+      "依風力、雨量等標準"
+     ],
+     [
+      "民間公司",
+      "勞資協商；要點保障出勤權益"
+     ],
+     [
+      "沒出勤",
+      "不得記曠工，工資宜不扣"
+     ],
+     [
+      "被要求出勤",
+      "工資照給並宜加給，提供通勤協助"
+     ]
+    ]
+   },
+   "en": {
+    "title": "From announcement to pay",
+    "items": [
+     [
+      "The mayor or magistrate announces",
+      "Based on wind, rain and other criteria"
+     ],
+     [
+      "Private companies",
+      "Negotiated; guidelines protect attendance rights"
+     ],
+     [
+      "You do not go in",
+      "No absence record; wages preferably not deducted"
+     ],
+     [
+      "You are asked to go in",
+      "Full pay, preferably extra, and commuting help"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "timeline",
+   "zh": {
+    "title": "停班發布時間",
+    "items": [
+     [
+      "晚上 7 點～10 點",
+      "全日或上午停班（前一天）"
+     ],
+     [
+      "上午 4 點 30 分前",
+      "當天凌晨風雨增強"
+     ],
+     [
+      "上午 10 點 30 分前",
+      "下午半日或晚間停班"
+     ]
+    ]
+   },
+   "en": {
+    "title": "When closures are announced",
+    "items": [
+     [
+      "7 p.m. to 10 p.m.",
+      "Full day or morning, the evening before"
+     ],
+     [
+      "Before 4:30 a.m.",
+      "If the storm strengthens overnight"
+     ],
+     [
+      "Before 10:30 a.m.",
+      "Afternoon or evening closure"
+     ]
+    ]
+   }
+  }
+ ]
+}

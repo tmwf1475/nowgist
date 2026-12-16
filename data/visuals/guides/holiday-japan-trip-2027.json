@@ -1,0 +1,58 @@
+{
+ "source": "0e72153e8d89f684",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "連假去日本的順序",
+    "items": [
+     [
+      "確認連假與請假",
+      "先看公司行事曆"
+     ],
+     [
+      "護照與機票",
+      "效期半年以上"
+     ],
+     [
+      "登錄 Visit Japan Web",
+      "出示二維碼"
+     ],
+     [
+      "在日本購物",
+      "先付含稅價"
+     ],
+     [
+      "回程出境",
+      "先辦退稅，旅客稅 3,000 日圓"
+     ]
+    ]
+   },
+   "en": {
+    "title": "A holiday trip to Japan, step by step",
+    "items": [
+     [
+      "Check the holiday and leave",
+      "Your company's calendar first"
+     ],
+     [
+      "Passport and tickets",
+      "At least six months of validity"
+     ],
+     [
+      "Register on Visit Japan Web",
+      "Show the QR code"
+     ],
+     [
+      "Shop in Japan",
+      "Pay the price with tax"
+     ],
+     [
+      "Departure",
+      "Refund steps first; ¥3,000 tourist tax"
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "source": "4f40b1d2bd162047",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "請假後的連休天數",
+    "items": [
+     [
+      "清明請 3 天",
+      "9 天"
+     ],
+     [
+      "端午請 4 天",
+      "9 天"
+     ],
+     [
+      "中秋請 4 天",
+      "9 天"
+     ],
+     [
+      "國慶請 4 天",
+      "9 天"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Break length after taking leave",
+    "items": [
+     [
+      "Tomb Sweeping, 3 days",
+      "9 days"
+     ],
+     [
+      "Dragon Boat, 4 days",
+      "9 days"
+     ],
+     [
+      "Mid-Autumn, 4 days",
+      "9 days"
+     ],
+     [
+      "National Day, 4 days",
+      "9 days"
+     ]
+    ]
+   },
+   "values": [
+    9,
+    9,
+    9,
+    9
+   ]
+  }
+ ]
+}

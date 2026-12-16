@@ -1,0 +1,42 @@
+{
+ "source": "91320e1249a2c397",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "國定假日遇到週末怎麼辦",
+    "items": [
+     [
+      "國定假日遇到例假或休息日",
+      "要補假"
+     ],
+     [
+      "補哪一天",
+      "勞雇雙方協商排定"
+     ],
+     [
+      "休假日經同意上班",
+      "工資加倍發給"
+     ]
+    ]
+   },
+   "en": {
+    "title": "When a holiday falls on your day off",
+    "items": [
+     [
+      "Holiday falls on a regular or rest day",
+      "A make-up day is due"
+     ],
+     [
+      "Which day",
+      "Agreed between you and your employer"
+     ],
+     [
+      "Working a holiday with consent",
+      "Double wages"
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,192 @@
+{
+  "slug": "holiday-japan-trip-2027",
+  "title": "2027 連假去日本：出發日期怎麼抓、退稅新制與行前清單",
+  "description": "2027 年春節、清明等連假去日本的行前整理：連休日期、護照、Visit Japan Web、先付後退的退稅新制與出國稅 3,000 日圓。",
+  "region": "台灣",
+  "topic": "holiday",
+  "checked": "2026-12-16",
+  "summary": [
+    "2027 春節連假 2/4～2/10 共 7 天，清明連假 4/3～4/6 共 4 天。",
+    "日本 2026 年 11 月起改為先付含稅價、出境確認後退稅。",
+    "每次從日本出境的旅客稅是 3,000 日圓。",
+    "護照效期要有半年以上；一般件辦理 10 個工作天。"
+  ],
+  "sections": [
+    {
+      "heading": "哪幾個連假適合去",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "連假",
+            "日期",
+            "天數"
+          ],
+          "rows": [
+            [
+              "春節",
+              "2/4～2/10",
+              "7 天（請 2 天可到 11 天）"
+            ],
+            [
+              "清明",
+              "4/3～4/6",
+              "4 天"
+            ],
+            [
+              "勞動節",
+              "4/30～5/2",
+              "3 天"
+            ],
+            [
+              "國慶日",
+              "10/9～10/11",
+              "3 天"
+            ]
+          ],
+          "sources": [
+            "dgpa"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "日期依政府辦公日曆表整理；請假排法是本站推算。連假機票與住宿需求大，請自己比價並確認退改規定。",
+          "sources": [
+            "dgpa"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "出發前要辦的",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "護照：一般件 10 個工作天，效期要有半年以上。",
+            "Visit Japan Web：事先登錄，入境時出示二維碼。",
+            "要買免稅品：確認店家流程與退款方式。"
+          ],
+          "sources": [
+            "boca",
+            "vjw"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "在日本：退稅新制",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "2026 年 11 月 1 日起購買的商品改走新制。同一家店一天的購買額（未稅）滿 5,000 日圓才適用。",
+          "sources": [
+            "kanko2",
+            "kanko"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "出境時要在報到、搭機手續前完成免稅手續，檢查需要時出示商品，請提早到機場。",
+          "sources": [
+            "kanko"
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "消耗品在日本國內用掉，就拿不到退稅。",
+          "sources": [
+            "kanko"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "回程：出國稅",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "自 2026 年 7 月 1 日起，每次從日本出境徵收 3,000 日圓，通常加在票價裡收取。",
+          "sources": [
+            "leaf"
+          ]
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "未滿 2 歲要付出國稅嗎？",
+      "a": "未滿 2 歲的嬰幼兒等免徵收旅客稅。",
+      "sources": [
+        "leaf"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "dgpa",
+      "name": "行政院人事行政總處：中華民國116年政府行政機關辦公日曆表",
+      "url": "https://www.dgpa.gov.tw/information?uid=30&pid=12982",
+      "official": true,
+      "quotes": [
+        "中華民國116年（西元2027年）政府行政機關辦公日曆表"
+      ]
+    },
+    {
+      "id": "boca",
+      "name": "外交部領事事務局：在臺有戶籍國民首次申請普通護照說明書",
+      "url": "https://www.boca.gov.tw/cp-18-7140-fc0d5-1.html",
+      "official": true,
+      "quotes": [
+        "一般件為10個工作天；遺失補發為11個工作天",
+        "護照有效期限須半年以上始可入境其他國家"
+      ]
+    },
+    {
+      "id": "vjw",
+      "name": "日本數位廳：Visit Japan Web",
+      "url": "https://services.digital.go.jp/visit-japan-web/",
+      "official": true,
+      "quotes": [
+        "事前に登録し、入国・帰国手続時に二次元コードを提示する"
+      ]
+    },
+    {
+      "id": "kanko",
+      "name": "日本觀光廳免稅店網站：旅客專頁",
+      "url": "https://www.mlit.go.jp/kankocho/tax-free/page01_000001_00021.html",
+      "official": true,
+      "quotes": [
+        "同一店舗における１日の購入額（税抜）が5,000円以上の購入が対象です",
+        "国内で消費した場合、税関確認（返金）を受けることができません",
+        "搭乗手続に間に合わない等"
+      ]
+    },
+    {
+      "id": "kanko2",
+      "name": "日本觀光廳免稅店網站：退款方式說明",
+      "url": "https://www.mlit.go.jp/kankocho/tax-free/page01_000001_00019.html",
+      "official": true,
+      "quotes": [
+        "2026年11月１日の販売からは"
+      ]
+    },
+    {
+      "id": "leaf",
+      "name": "日本觀光廳：國際觀光旅客稅繁體中文說明",
+      "url": "https://www.mlit.go.jp/kankocho/content/001997101.pdf",
+      "official": true,
+      "quotes": [
+        "每次出境日本將徵收 3,000 日圓（自 2026 年 7 月 1 日起）",
+        "未滿 2 歲的嬰幼兒等免徵收旅客稅"
+      ]
+    }
+  ],
+  "related": [
+    "japan-tax-free-refund",
+    "japan-departure-tax",
+    "visit-japan-web",
+    "holidays-2027"
+  ]
+}
