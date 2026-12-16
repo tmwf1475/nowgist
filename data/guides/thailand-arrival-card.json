@@ -4,7 +4,7 @@
   "description": "泰國入境卡怎麼填、購物退稅怎麼辦、台灣人租車要什麼文件。",
   "region": "泰國",
   "topic": "entry",
-  "checked": "2026-12-14",
+  "checked": "2026-12-16",
   "summary": [
     "2026 年 9 月 15 日起，台灣護照免簽每次停留不超過 30 日。",
     "所有旅客都要填泰國數位入境卡（TDAC），外國人在抵達日前 3 天內送出。",
@@ -108,6 +108,32 @@
           ]
         }
       ]
+    },
+    {
+      "heading": "退稅的金額門檻與期限",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "要在貼有「VAT REFUND FOR TOURISTS」標誌的店買。",
+            "同一天在同一家店消費至少 2,000 泰銖（含稅）。",
+            "結帳時出示護照，請店家開 P.P.10 退稅申請表和原始稅務發票。",
+            "購買日起 60 天內帶出泰國。",
+            "總額 20,000 泰銖以上，報到前要把商品、表單和發票拿給海關查驗。",
+            "單件 40,000 泰銖以上的珠寶、手錶、手機、筆電、包包等貴重品另有查驗要求。"
+          ],
+          "sources": [
+            "rd"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "在國際機場的退稅櫃台辦理，或把文件寄給泰國稅務廳；每趟旅程在離境當天申請。",
+          "sources": [
+            "rd"
+          ]
+        }
+      ]
     }
   ],
   "faq": [],
@@ -143,7 +169,9 @@
         "Goods must take out of Thailand with the traveler within 60 days from the date of purchase",
         "Goods must be purchased at least 2,000 baht (VAT included) per day per store",
         "tourists must present passport",
-        "at the VAT Refund for Tourists Counter at an international airport, or mail the documents"
+        "at the VAT Refund for Tourists Counter at an international airport, or mail the documents",
+        "Goods must be purchased at least 2,000 baht (VAT included) per day per store.",
+        "Goods must take out of Thailand with the traveler within 60 days from the date of purchase."
       ]
     },
     {

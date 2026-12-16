@@ -4,7 +4,7 @@
   "description": "歐洲購物退稅、巴黎住宿稅、威尼斯進城費與瑞士用錢習慣。",
   "region": "歐洲",
   "topic": "money",
-  "checked": "2026-12-14",
+  "checked": "2026-12-16",
   "summary": [
     "限住在歐盟以外的旅客，商品為自己或家人使用。",
     "依星級按每人每晚計。",
@@ -157,6 +157,25 @@
           "text": "從台灣出境仍有台灣的現金申報規定，別只看瑞士。"
         }
       ]
+    },
+    {
+      "heading": "歐盟退稅的共同原則",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "不住在歐盟的旅客，停留期間在歐盟買的商品可以退 VAT，條件是在購買後 3 個月內，連同退稅文件把商品交給海關查驗。",
+          "sources": [
+            "eu"
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "離開歐盟前，申請一定要經海關以電子或實體方式驗證。部分國家有最低消費金額等條件，申請流程也不是全歐盟一致。",
+          "sources": [
+            "eu"
+          ]
+        }
+      ]
     }
   ],
   "faq": [
@@ -180,7 +199,8 @@
         "is not harmonised at EU level",
         "All claims must be validated by the customs authority",
         "some countries set a minimum value of purchases",
-        "personal use, and not intended for resale"
+        "personal use, and not intended for resale",
+        "before you leave the EU"
       ]
     },
     {
