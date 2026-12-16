@@ -1,0 +1,47 @@
+{
+ "source": "75066f32ef1b94c6",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "自請離職預告天數",
+    "items": [
+     [
+      "滿 3 個月",
+      "10 日"
+     ],
+     [
+      "滿 1 年",
+      "20 日"
+     ],
+     [
+      "滿 3 年",
+      "30 日"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Notice when you resign",
+    "items": [
+     [
+      "3 months+",
+      "10 days"
+     ],
+     [
+      "1 year+",
+      "20 days"
+     ],
+     [
+      "3 years+",
+      "30 days"
+     ]
+    ]
+   },
+   "values": [
+    10,
+    20,
+    30
+   ]
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "source": "3f1e120e631f6de4",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "要不要扣補充保費",
+    "items": [
+     [
+      "是哪一類所得",
+      "獎金、兼職、股利等"
+     ],
+     [
+      "單次達 2 萬元",
+      "獎金看投保金額 4 倍"
+     ],
+     [
+      "有沒有免扣身分",
+      "有就先交證明"
+     ],
+     [
+      "給付單位代扣",
+      "你不用自己繳"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Is the premium taken?",
+    "items": [
+     [
+      "Which kind of income",
+      "Bonus, side job, dividends and so on"
+     ],
+     [
+      "NT$20,000 in one payment",
+      "Bonuses: four times insured salary"
+     ],
+     [
+      "Exempt status",
+      "Show proof first"
+     ],
+     [
+      "Withheld by the payer",
+      "You do not pay it yourself"
+     ]
+    ]
+   }
+  }
+ ]
+}

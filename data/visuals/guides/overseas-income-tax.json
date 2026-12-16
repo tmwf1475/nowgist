@@ -1,0 +1,50 @@
+{
+ "source": "5100fbbdd051da4a",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "海外所得怎麼算",
+    "items": [
+     [
+      "全年 100 萬元以上？",
+      "未達就不計"
+     ],
+     [
+      "加回基本所得額",
+      "全數計入"
+     ],
+     [
+      "超過 750 萬元？",
+      "以下不繳"
+     ],
+     [
+      "超過部分 × 20%",
+      "可扣抵國外稅"
+     ]
+    ]
+   },
+   "en": {
+    "title": "How overseas income counts",
+    "items": [
+     [
+      "NT$1,000,000 or more?",
+      "Below it, not counted"
+     ],
+     [
+      "Add to basic income",
+      "All of it"
+     ],
+     [
+      "Above NT$7,500,000?",
+      "Otherwise nothing due"
+     ],
+     [
+      "Excess × 20%",
+      "Foreign tax creditable"
+     ]
+    ]
+   }
+  }
+ ]
+}

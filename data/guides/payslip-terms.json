@@ -1,0 +1,124 @@
+{
+  "slug": "payslip-terms",
+  "title": "薪資單看不懂？公司必須提供的明細與常見扣項",
+  "description": "雇主每次發薪要提供工資各項目、金額、扣除項目與實發金額的明細，可以是電子檔；工資清冊要保存 5 年。",
+  "region": "台灣",
+  "topic": "labor",
+  "checked": "2026-12-16",
+  "summary": [
+    "明細至少含工資總額、各項目、扣除項目、實發。",
+    "電子薪資單要能隨時取得、列印。",
+    "常見扣項：勞保、健保、自提勞退、所得稅。",
+    "雇主保存工資清冊 5 年。"
+  ],
+  "sections": [
+    {
+      "heading": "明細要有什麼",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "雙方議定的工資總額。",
+            "各項目給付金額。",
+            "依法或約定扣除的金額。",
+            "實際發給金額。"
+          ],
+          "ordered": true,
+          "sources": [
+            "rules"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "常見扣項",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "名稱",
+            "是什麼"
+          ],
+          "rows": [
+            [
+              "勞保費",
+              "勞工保險自付額"
+            ],
+            [
+              "健保費",
+              "健保自付額（含眷屬）"
+            ],
+            [
+              "勞退自提",
+              "你自願提繳，進個人專戶"
+            ],
+            [
+              "所得稅扣繳",
+              "預扣的稅，年度申報再結算"
+            ]
+          ],
+          "sources": [
+            "rules",
+            "lp"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "有問題怎麼辦",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "先向人資要明細；雇主沒提供或扣款不明，可向地方勞工局申訴。",
+          "sources": [
+            "lsa"
+          ]
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "只給現金不給明細可以嗎？",
+      "a": "不行，工資給付應提供各項目計算方式明細。",
+      "sources": [
+        "lsa"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "lsa",
+      "name": "全國法規資料庫：勞動基準法",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0030001",
+      "official": true,
+      "quotes": [
+        "並應提供工資各項目計算方式明細",
+        "工資清冊應保存五年"
+      ]
+    },
+    {
+      "id": "rules",
+      "name": "全國法規資料庫：勞動基準法施行細則",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0030002",
+      "official": true,
+      "quotes": [
+        "一、勞雇雙方議定之工資總額。",
+        "勞工可隨時取得及得列印之資料為之"
+      ]
+    },
+    {
+      "id": "lp",
+      "name": "全國法規資料庫：勞工退休金條例",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0030020",
+      "official": true,
+      "quotes": [
+        "得在其每月工資百分之六範圍內，自願提繳退休金"
+      ]
+    }
+  ],
+  "related": [
+    "take-home-pay-2027",
+    "labor-pension-self-contribution"
+  ]
+}

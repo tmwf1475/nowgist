@@ -1,0 +1,50 @@
+{
+ "source": "b89dc6960fbb95a0",
+ "visuals": [
+  {
+   "type": "timeline",
+   "zh": {
+    "title": "傷病給付怎麼算",
+    "items": [
+     [
+      "第 4 天起",
+      "開始給付"
+     ],
+     [
+      "前 2 個月",
+      "按投保薪資發給"
+     ],
+     [
+      "第 3 個月起",
+      "70%"
+     ],
+     [
+      "最長 2 年",
+      "給付上限"
+     ]
+    ]
+   },
+   "en": {
+    "title": "How injury benefit runs",
+    "items": [
+     [
+      "From day 4",
+      "Payment starts"
+     ],
+     [
+      "First 2 months",
+      "Full insured salary"
+     ],
+     [
+      "From month 3",
+      "70%"
+     ],
+     [
+      "2 years at most",
+      "Limit"
+     ]
+    ]
+   }
+  }
+ ]
+}

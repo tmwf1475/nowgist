@@ -1,0 +1,50 @@
+{
+ "source": "1cb7a7997b47d4e9",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "申訴與調解",
+    "items": [
+     [
+      "蒐證",
+      "契約、薪資、紀錄"
+     ],
+     [
+      "1955 諮詢申訴",
+      "免付費"
+     ],
+     [
+      "申請調解",
+      "工作地縣市政府"
+     ],
+     [
+      "仲裁或訴訟",
+      "調解不成時"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Complaint and mediation",
+    "items": [
+     [
+      "Collect proof",
+      "Contract, pay, records"
+     ],
+     [
+      "Call 1955",
+      "Free"
+     ],
+     [
+      "Apply for mediation",
+      "City or county of work"
+     ],
+     [
+      "Arbitration or court",
+      "If mediation fails"
+     ]
+    ]
+   }
+  }
+ ]
+}
