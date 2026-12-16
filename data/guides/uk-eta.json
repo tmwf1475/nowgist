@@ -4,7 +4,7 @@
   "description": "持含身分證字號的台灣護照赴英短期停留需要 ETA：費用 20 英鎊、效期 2 年、最長可停留 6 個月。",
   "region": "英國",
   "topic": "entry",
-  "checked": "2026-12-14",
+  "checked": "2026-12-16",
   "summary": [
     "含身分證字號的台灣護照在英國 ETA 適用名單上。",
     "費用 20 英鎊，嬰兒和小孩也要各自申請。",
@@ -70,6 +70,58 @@
           ]
         }
       ]
+    },
+    {
+      "heading": "能待多久、有效多久",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "ETA 可用於前往英國、澤西、根西或曼島，停留最長 6 個月，可做觀光、探親等。ETA 有效 2 年，或到護照到期為止（以先到者為準），期間可多次入境。",
+          "sources": [
+            "gov",
+            "apply"
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "有 ETA 不保證一定能入境。",
+          "sources": [
+            "gov"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "申請要準備什麼、多久有結果",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "準備要帶去旅行的那本護照。",
+            "用 UK ETA app 或線上申請，拍護照與臉部照片。",
+            "通常 1 天內收到電子郵件，最久 3 個工作天；超過時先看垃圾信件匣。"
+          ],
+          "sources": [
+            "apply"
+          ],
+          "ordered": true
+        },
+        {
+          "type": "p",
+          "text": "家人同行時，每個人（包含嬰兒、兒童）都要各自有 ETA。在英國機場轉機但要通過邊境查驗的人也需要。",
+          "sources": [
+            "gov"
+          ]
+        },
+        {
+          "type": "warn",
+          "text": "費用 20 英鎊，送出後不退款。別的網站可能收更多，也不會比較快。",
+          "sources": [
+            "gov",
+            "apply"
+          ]
+        }
+      ]
     }
   ],
   "faq": [
@@ -101,7 +153,8 @@
         "for up to 6 months",
         "Each person travelling needs an ETA, including babies and children",
         "An ETA does not guarantee entry",
-        "Avoid websites that imitate government services"
+        "Avoid websites that imitate government services",
+        "Each person travelling needs an ETA, including babies and children."
       ]
     },
     {
@@ -114,7 +167,9 @@
         "An ETA lasts for 2 years or until your passport expires, whichever is sooner",
         "You’ll usually get a decision by email within a day, but it can take up to 3 working days",
         "Download the UK ETA app",
-        "you’ll need to upload or take photos of the face of the person applying"
+        "you’ll need to upload or take photos of the face of the person applying",
+        "An ETA lasts for 2 years or until your passport expires, whichever is sooner.",
+        "it can take up to 3 working days"
       ]
     }
   ],

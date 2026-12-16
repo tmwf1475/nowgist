@@ -4,7 +4,7 @@
   "description": "加拿大 eTA 怎麼申請、入境食品要怎麼申報。",
   "region": "加拿大",
   "topic": "entry",
-  "checked": "2026-12-14",
+  "checked": "2026-12-16",
   "summary": [
     "台灣護照（外交部核發、含身分證字號）屬於加拿大需要 eTA 的對象。",
     "官方網站費用是 7 加幣，付款後不退。",
@@ -79,6 +79,30 @@
           "text": "台灣帶過去的肉鬆、肉乾、含肉泡麵要特別留意：不確定就不要帶。"
         }
       ]
+    },
+    {
+      "heading": "搭飛機才要 eTA",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "免簽國籍旅客搭飛機前往加拿大需要 eTA；開車、搭巴士、火車或搭船（含郵輪）抵達，多數情況不需要 eTA，但仍要有效護照。eTA 和訪客簽證只需要其中一種。",
+          "sources": [
+            "about"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "多久會下來",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "多數申請幾分鐘內就核准；如果需要補件，會在 72 小時內寄電子郵件說明。申請表只有英文和法文、不能中途存檔，先把護照、信用卡和電子郵件準備好。",
+          "sources": [
+            "fee"
+          ]
+        }
+      ]
     }
   ],
   "faq": [],
@@ -98,7 +122,8 @@
       "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/eta/eligibility.html",
       "official": true,
       "quotes": [
-        "You need an electronic travel authorization (eTA) and a valid passport to board your flight to Canada"
+        "You need an electronic travel authorization (eTA) and a valid passport to board your flight to Canada",
+        "You either need a visitor visa or an electronic travel authorization (eTA) to travel to Canada. You only need one or the other, not both."
       ]
     },
     {
@@ -108,7 +133,9 @@
       "official": true,
       "quotes": [
         "It only costs CAN$7",
-        "pay the $7 CAD fee (non-refundable)"
+        "pay the $7 CAD fee (non-refundable)",
+        "Most applications are approved within minutes.",
+        "an email will be sent with instructions within 72 hours"
       ]
     },
     {
