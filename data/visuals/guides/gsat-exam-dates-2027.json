@@ -1,0 +1,42 @@
+{
+ "source": "0eb9140a00d618d6",
+ "visuals": [
+  {
+   "type": "timeline",
+   "zh": {
+    "title": "2027 大考時間",
+    "items": [
+     [
+      "1 月 22～24 日",
+      "學測"
+     ],
+     [
+      "6 月 3～15 日",
+      "分科報名（暫定）"
+     ],
+     [
+      "7 月 10～11 日",
+      "分科測驗（暫定）"
+     ]
+    ]
+   },
+   "en": {
+    "title": "University entrance exams in 2027",
+    "items": [
+     [
+      "January 22–24",
+      "GSAT"
+     ],
+     [
+      "June 3–15",
+      "Subject test sign-up (provisional)"
+     ],
+     [
+      "July 10–11",
+      "Subject tests (provisional)"
+     ]
+    ]
+   }
+  }
+ ]
+}

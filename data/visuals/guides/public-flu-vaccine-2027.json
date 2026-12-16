@@ -1,0 +1,50 @@
+{
+ "source": "a10f9c614b8431b3",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "接種步驟",
+    "items": [
+     [
+      "確認資格",
+      "65 歲以上、本季未打"
+     ],
+     [
+      "查院所",
+      "1922"
+     ],
+     [
+      "帶證件",
+      "健保卡"
+     ],
+     [
+      "醫師評估",
+      "再接種"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Getting the shot",
+    "items": [
+     [
+      "Check eligibility",
+      "65+, not yet this season"
+     ],
+     [
+      "Find a clinic",
+      "Call 1922"
+     ],
+     [
+      "Bring ID",
+      "Health card"
+     ],
+     [
+      "Doctor checks",
+      "Then vaccinate"
+     ]
+    ]
+   }
+  }
+ ]
+}
