@@ -44,3 +44,18 @@ Per batch: fetch official pages → write zh → verify quotes → en + visuals 
 ## Skipped
 
 - A3: the 2027 health insurance rate and amount table could not be read (nhi.gov.tw returns 403). Article explains the calculation from the law only; A2/A5 state no health premium amounts.
+
+### Not yet written (2026-12-16, after 72 articles)
+
+No official source fetched yet, or the topic changes too often / would need rankings:
+- C4, C5, C6, C8, C10
+- D8, D11, D12, D14
+- E1, E2, E3, E4, E8, E9, E10 (E3/E4 would rank banks or rates — out of scope unless reframed)
+- F1 (nhi.gov.tw returns 403)
+- G2, G3, G5, G6, G7, G8
+- H2 (Taipower tariff page did not load), H3, H4, H5, H8
+- I8, I9, I10, I11, I15, I16
+- H9 and I17: covered by the existing taiwan-duty-free guide.
+
+Partial: A15 omits the fuel fee; the lost-documents guide omits the health card; A3 and A4 omit NHI rates.
+
