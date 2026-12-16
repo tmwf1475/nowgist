@@ -130,7 +130,7 @@
             ]
           ],
           "sources": [
-            "etax"
+            "gazette"
           ]
         },
         {
@@ -225,6 +225,15 @@
       "quotes": [
         "前項申請延長期限以三個月為限。",
         "遺產稅未繳清前，不得分割遺產"
+      ]
+    },
+    {
+      "id": "gazette",
+      "name": "行政院公報：115 年遺產稅課稅級距公告",
+      "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=161862&log=detailLog",
+      "official": true,
+      "quotes": [
+        "遺產淨額5,621萬元以下者"
       ]
     }
   ],
