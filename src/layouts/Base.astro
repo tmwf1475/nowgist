@@ -70,6 +70,7 @@ const root = loc === 'en' ? '/en' : '';
     {alternates && <link rel="alternate" hreflang="zh-Hant-TW" href={abs(zhAlt)} />}
     {alternates && <link rel="alternate" hreflang="en" href={abs(enAlt)} />}
     {noindex && <meta name="robots" content="noindex" />}
+    <slot name="head" />
   </head>
   <body>
     <header class="site-header">
