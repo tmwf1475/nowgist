@@ -168,7 +168,7 @@ A	Q11	P2	電信門號攜碼與解約金：流程與費用	NCC	todo
 A	Q12	P3	信用卡繳費優惠與年費減免：怎麼看條件	各銀行	merged	credit-card-statement-basics
 A	Q13	P1	信用卡循環利息怎麼算：最低應繳的陷阱	金管會	done	credit-card-statement-basics
 A	Q14	P1	信用卡分期與卡債協商：前置協商流程	金融聯合徵信中心、金管會	done	debt-clearance-negotiation
-A	Q15	P1	聯徵與信用評分：怎麼查、怎麼改善	聯徵中心	todo	
+A	Q15	P1	聯徵與信用評分：怎麼查、怎麼改善	聯徵中心	done	credit-report-jcic
 A	Q16	P2	房貸提前還款與轉貸：違約金與試算	各銀行	todo	
 A	Q17	P3	定存、高利活存與數位帳戶利率怎麼比	各銀行	todo	
 A	Q18	P2	電子支付與行動支付：街口、LINE Pay、悠遊付怎麼選	金管會	todo	
@@ -191,7 +191,7 @@ A	R9	P2	測速照相與罰單：被拍後的處理	公路局、警政署	merged	
 A	R10	P2	高速公路電子收費 eTag：計費與欠費補繳	遠通	done	highway-toll-etag
 A	R11	P2	停車費與違停申訴：被拖吊怎麼領車	地方交通局	done	parking-towing-rules
 A	R12	P3	機車與汽車保險理賠：怎麼準備	各保險公司	merged	insurance-claim-steps
-A	R13	P1	大眾運輸月票與通勤優惠：TPASS 範圍	交通部	todo	
+A	R13	P1	大眾運輸月票與通勤優惠：TPASS 範圍	交通部	done	tpass-commuter-pass-basics
 A	R14	P2	高鐵與台鐵訂票退票規則	高鐵、台鐵	done	thsr-booking-refund-change
 A	S1	P1	租屋契約注意事項：押金、提前解約、修繕	內政部	merged	rental-deposit-termination
 A	S2	P2	租賃住宅專案：房東租稅優惠與租客權益	財政部、內政部	todo	
