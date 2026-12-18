@@ -1,0 +1,50 @@
+{
+ "source": "84925250fd09bd3f",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "打工權益",
+    "items": [
+     [
+      "談好條件",
+      "書面"
+     ],
+     [
+      "工時休息",
+      "8 與 40"
+     ],
+     [
+      "未成年限制",
+      "同意書"
+     ],
+     [
+      "留紀錄",
+      "勞工專線"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Work rights",
+    "items": [
+     [
+      "Agree terms",
+      "In writing"
+     ],
+     [
+      "Hours, rest",
+      "8 and 40"
+     ],
+     [
+      "Under 18",
+      "Consent"
+     ],
+     [
+      "Keep records",
+      "Hotline"
+     ]
+    ]
+   }
+  }
+ ]
+}

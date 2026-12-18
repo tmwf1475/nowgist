@@ -447,16 +447,16 @@ B	JB23	P2	新人報到文件與投保確認清單	勞動部、勞保局	todo
 B	JB24	P3	新人 90 天怎麼過：建立信任與設定期待	無單一官方來源（一般建議）	skipped	沒有單一官方依據（清單原註記），不編內容
 B	JB25	P2	轉職時機判斷：何時該走、何時再等	無單一官方來源（一般建議）	skipped	沒有單一官方依據（清單原註記），不編內容
 B	JB26	P2	跨產業轉職：技能盤點與敘事方式	勞動部台灣就業通	todo	
-B	JB27	P2	離職信範本與交接清單	勞動部	todo	
+B	JB27	P2	離職信範本與交接清單	勞動部	merged	resign-notice-period
 B	JB28	P2	空窗期怎麼寫履歷、面試怎麼回答	無單一官方來源（一般建議）	skipped	沒有單一官方依據（清單原註記），不編內容
 B	JB29	P2	中高齡求職策略：履歷、面試與政府資源	勞動部	todo	
 B	JB30	P3	公務員、國營事業與一般企業差異入門比較	考選部、人事行政總處	todo	
 B	JB31	P3	外商面試入門：英文面試與職場文化	無單一官方來源（一般建議）	skipped	沒有單一官方依據（清單原註記），不編內容
 B	JB32	P2	遠端工作與混合辦公：台灣常見規範與自我管理	勞動部	todo	
 B	JB33	P2	勞務派遣與委外：身分、勞保與權益	勞動部	done	dispatched-worker-rights
-B	JB34	P2	打工與兼職的權益：工時、休息與薪資給付（投保另見既有）	勞動部	todo	
+B	JB34	P2	打工與兼職的權益：工時、休息與薪資給付（投保另見既有）	勞動部	done	part-time-youth-work-rights
 B	JB35	P1	副業怎麼開始：技能盤點與合規注意	財政部、勞動部	todo	
-B	JB36	P2	上班族做副業：公司規定與勞動契約的限制	勞動部	todo	
+B	JB36	P2	上班族做副業：公司規定與勞動契約的限制	勞動部	skipped	兼職限制依公司規定與個別契約，無單一法規可引
 B	JB37	P3	作品集與個人品牌：自由工作者的曝光管道	無單一官方來源（一般建議）	skipped	沒有單一官方依據（清單原註記），不編內容
 B	JB38	P3	知識變現與線上課程販售：稅務與平台規範	財政部	todo	
 B	JB39	P2	內容創作者收入怎麼報稅：影音、Podcast 與分潤	財政部	todo	
@@ -464,9 +464,9 @@ B	JB40	P1	職訓課程怎麼找、怎麼報名	勞動部勞動力發展署	todo
 B	JB41	P2	公立就業服務站：預約諮詢與徵才活動	勞動部勞動力發展署	todo	
 B	JB42	P3	職涯盤點：興趣、技能與價值觀怎麼整理	勞動部台灣就業通	todo	
 B	JB43	P3	職場溝通：向主管回報與爭取資源	無單一官方來源（一般建議）	skipped	沒有單一官方依據（清單原註記），不編內容
-B	JB44	P1	職場霸凌：先做哪些紀錄、申訴管道	勞動部	todo	
+B	JB44	P1	職場霸凌：先做哪些紀錄、申訴管道	勞動部	done	workplace-bullying-complaint
 B	JB45	P1	職場性騷擾申訴流程與期限	勞動部、性別平等工作法	done	workplace-sexual-harassment-complaint
-B	JB46	P2	績效考核與 PIP：被列入績效改善計畫怎麼辦	勞動部	todo	
+B	JB46	P2	績效考核與 PIP：被列入績效改善計畫怎麼辦	勞動部	merged	dismissal-probation-rules
 B	JB47	P2	加薪與升遷談話：怎麼準備有證據的溝通	無單一官方來源（一般建議）	skipped	沒有單一官方依據（清單原註記），不編內容
 B	JB48	P2	證照值不值得考：怎麼評估投入與回報	勞動部技能檢定中心	todo	
 B	JB49	P2	技能檢定報名流程與費用	勞動部勞動力發展署	merged	skills-certificate-levels
