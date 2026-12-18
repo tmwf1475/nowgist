@@ -1,0 +1,50 @@
+{
+ "source": "c86aea1aa593e4d0",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "家暴求助",
+    "items": [
+     [
+      "危險先報警",
+      "110"
+     ],
+     [
+      "求助專線",
+      "113"
+     ],
+     [
+      "聲請保護令",
+      "免裁判費"
+     ],
+     [
+      "違反就報警",
+      "保留證據"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Getting help",
+    "items": [
+     [
+      "In danger",
+      "Call 110"
+     ],
+     [
+      "Hotline",
+      "Call 113"
+     ],
+     [
+      "Protection order",
+      "No court fee"
+     ],
+     [
+      "If broken",
+      "Call police, keep proof"
+     ]
+    ]
+   }
+  }
+ ]
+}
