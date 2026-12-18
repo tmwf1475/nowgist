@@ -1,0 +1,50 @@
+{
+ "source": "57dd17fdaebe5366",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "墊償申請",
+    "items": [
+     [
+      "確認歇業或破產",
+      "地方主管機關證明"
+     ],
+     [
+      "蒐集債權證明",
+      "薪資單等"
+     ],
+     [
+      "向勞保局申請",
+      "同事一起"
+     ],
+     [
+      "30 日內核定",
+      "可延長 20 日"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Claiming from the fund",
+    "items": [
+     [
+      "Confirm closure",
+      "Authority proof"
+     ],
+     [
+      "Collect proof",
+      "Payslips etc."
+     ],
+     [
+      "Apply to Bureau",
+      "With colleagues"
+     ],
+     [
+      "Decision in 30 days",
+      "Plus 20 if needed"
+     ]
+    ]
+   }
+  }
+ ]
+}

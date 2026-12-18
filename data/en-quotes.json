@@ -1297,5 +1297,22 @@
  "每逾一日加徵其應納費額百分之零點一滯納金": "a late fee of 0.1% of the amount for each day",
  "於保險對象為其應納費額之百分之五。": "5% of the amount for an insured individual",
  "對有能力繳納，拒不繳納之保險對象暫行停止保險給付。": "suspend benefits for those able to pay who refuse",
- "保險對象於依家庭暴力防治法之規定受保護期間時，不在此限。": "not during protection under the Domestic Violence Prevention Act"
+ "保險對象於依家庭暴力防治法之規定受保護期間時，不在此限。": "not during protection under the Domestic Violence Prevention Act",
+ "受僱於僱用五人以上公司、行號之員工。": "Employees of companies and firms employing five or more.",
+ "投保單位違反本條例規定，將投保薪資金額以多報少或以少報多者，自事實發生之日起，按其短報或多報之保險費金額，處四倍罰鍰，並追繳其溢領給付金額。勞工因此所受損失，應由投保單位賠償之。": "An employer that misreports the insured salary is fined four times the premium difference and must compensate the worker's loss.",
+ "按自僱用之日起，至參加保險之前一日或勞工離職日止應負擔之保險費金額，處四倍罰鍰。": "fined four times the premium owed from hiring until enrollment or departure.",
+ "各投保單位應於其所屬勞工到職、入會、到訓、離職、退會、結訓之當日，列表通知保險人": "Insured units must notify the insurer on the day a worker starts or leaves.",
+ "其每月收入不固定者，以最近三個月收入之平均為準": "Irregular income is averaged over the last three months.",
+ "處新臺幣二萬元以上十萬元以下罰鍰，並令其限期改善": "fined NT$20,000 to NT$100,000 and ordered to fix it",
+ "受僱於領有執業證照、依法已辦理登記、設有稅籍或經中央主管機關依法核發聘僱許可之雇主。": "Employed by a licensed, registered, tax-registered or permitted employer.",
+ "雇主提供之前項明細，得以紙本、電子資料傳輸方式或其他勞工可隨時取得及得列印之資料為之。": "The statement may be on paper, electronic or otherwise retrievable and printable.",
+ "本於勞動契約所積欠之工資未滿六個月部分。": "Unpaid wages under the labor contract, for the portion under six months.",
+ "其合計數額以六個月平均工資為限。": "the combined amount is capped at six months of average wages.",
+ "本基金由雇主依勞工保險投保薪資總額萬分之二．五按月提繳。": "Employers pay 2.5 per 10,000 of total insured salaries monthly.",
+ "勞保局應自收件日起三十日內核定。": "The Bureau decides within 30 days of receipt.",
+ "勞保局或雇主為勞工辦理墊償手續，不得收取任何費用。": "No fee may be charged for processing.",
+ "受監護宣告之人，無行為能力。": "A person under guardianship has no capacity to act.",
+ "意定監護契約之訂立或變更，應由公證人作成公證書始為成立。": "A voluntary guardianship agreement requires a notarial deed.",
+ "公證人作成公證書後七日內，以書面通知本人住所地之法院。": "The notary notifies the court within seven days.",
+ "監護人對於受監護人之財產，非為受監護人之利益，不得使用、代為或同意處分。": "A guardian may use or dispose of property only for the person's benefit."
 }

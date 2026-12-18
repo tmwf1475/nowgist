@@ -1,0 +1,50 @@
+{
+ "source": "72456e07a6575f1f",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "查核投保薪資",
+    "items": [
+     [
+      "整理薪資單",
+      "算月薪資總額"
+     ],
+     [
+      "查投保資料",
+      "勞保局"
+     ],
+     [
+      "比對級距",
+      "分級表"
+     ],
+     [
+      "有落差就反映",
+      "留存證據"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Checking your insured salary",
+    "items": [
+     [
+      "Gather payslips",
+      "Total monthly pay"
+     ],
+     [
+      "Check records",
+      "Insurance Bureau"
+     ],
+     [
+      "Compare grade",
+      "Grade table"
+     ],
+     [
+      "Report gaps",
+      "Keep evidence"
+     ]
+    ]
+   }
+  }
+ ]
+}

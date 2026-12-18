@@ -1,0 +1,50 @@
+{
+ "source": "10c2c8019605abea",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "家人失能後",
+    "items": [
+     [
+      "評估狀況",
+      "就醫與生活"
+     ],
+     [
+      "選擇類型",
+      "監護或輔助"
+     ],
+     [
+      "向法院聲請",
+      "聲請權人"
+     ],
+     [
+      "宣告後管理",
+      "重大行為守限制"
+     ]
+    ]
+   },
+   "en": {
+    "title": "When capacity declines",
+    "items": [
+     [
+      "Assess",
+      "Care and daily life"
+     ],
+     [
+      "Pick the order",
+      "Guardianship or assistance"
+     ],
+     [
+      "Apply to court",
+      "Entitled applicants"
+     ],
+     [
+      "Manage",
+      "Follow limits"
+     ]
+    ]
+   }
+  }
+ ]
+}
