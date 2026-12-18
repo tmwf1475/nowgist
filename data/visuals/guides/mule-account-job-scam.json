@@ -1,0 +1,50 @@
+{
+ "source": "72b0d5fff0e92a91",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "帳戶自保",
+    "items": [
+     [
+      "拒絕交卡",
+      "密碼不外給"
+     ],
+     [
+      "停卡掛失",
+      "通知銀行"
+     ],
+     [
+      "撥 165",
+      "報案"
+     ],
+     [
+      "留存證據",
+      "對話匯款"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Protect your account",
+    "items": [
+     [
+      "Refuse",
+      "No card or PIN"
+     ],
+     [
+      "Block",
+      "Call bank"
+     ],
+     [
+      "Call 165",
+      "Report"
+     ],
+     [
+      "Keep proof",
+      "Chats"
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -19,8 +19,8 @@ A	L17	P2	儲蓄投資特別扣除額（利息 27 萬）怎麼用	財政部	done	
 A	L18	P2	保險費與醫藥費列舉扣除：收據怎麼備、哪些不能扣	財政部	done	itemized-deductions-receipts
 A	L19	P2	捐贈列舉扣除：捐給誰可以扣、要什麼憑證	財政部	done	itemized-deductions-receipts
 A	L20	P2	購屋借款利息列舉扣除：條件與申報方式	財政部	done	itemized-deductions-receipts
-A	L21	P2	報稅常見錯誤整理：被補稅或被罰的 10 個原因	財政部	todo	
-A	L22	P2	報稅後被通知補件或補稅：回覆與申復步驟	財政部	todo	
+A	L21	P2	報稅常見錯誤整理：被補稅或被罰的 10 個原因	財政部	merged	tax-assessment-recheck
+A	L22	P2	報稅後被通知補件或補稅：回覆與申復步驟	財政部	done	tax-assessment-recheck
 A	L23	P3	結算申報電腦試算 vs 稅額試算：兩種申報方式差在哪	財政部	todo	
 A	L24	P2	夫妻分開報稅還是合併報稅：怎麼比較才划算	財政部	done	spouses-tax-filing-methods
 A	L25	P2	海外匯入款項與贈與稅：每年免稅額與申報時間	財政部	done	gift-tax-basics
@@ -34,7 +34,7 @@ A	M2	P2	結婚後要改的 12 件事：戶籍、保險、銀行、勞退	戶政�
 A	M3	P3	跨國婚姻登記：外籍配偶文件與驗證	戶政司、外交部	todo	
 A	M4	P1	離婚怎麼辦：兩願離婚與裁判離婚流程	司法院、戶政司	done	divorce-guide
 A	M5	P2	離婚後子女監護權與扶養費怎麼定	司法院	done	divorce-guide
-A	M6	P2	婚前財產與夫妻財產制：法定財產制與約定	法務部	todo	
+A	M6	P2	婚前財產與夫妻財產制：法定財產制與約定	法務部	done	marital-property-regime
 A	M7	P1	懷孕時要做的事：產檢、媽媽手冊、職場權益	國健署	todo	
 A	M8	P1	孕期職場保障：調職、不得解僱、產檢假規定	勞動部	done	pregnancy-work-rights
 A	M9	P2	哺乳室與哺乳時間：雇主要提供什麼	勞動部	done	pregnancy-work-rights
@@ -80,8 +80,8 @@ A	N19	P1	網拍與二手交易詐騙：7-11 賣貨便等平台怎麼查	165、�
 A	N20	P1	假物流、包裹簡訊與釣魚連結怎麼辨	165 反詐騙	todo	
 A	N21	P1	銀行 App 與帳戶被盜刷：通報與申訴流程	金管會、銀行	todo	
 A	N22	P2	警示帳戶與帳戶被凍結：原因與解除	金管會、警政署	merged	scammed-what-to-do
-A	N23	P2	出借人頭帳戶的法律風險：求職陷阱	警政署	todo	
-A	N24	P1	求職詐騙：高薪打字員、代操、海外工作警訊	勞動部、165	todo	
+A	N23	P2	出借人頭帳戶的法律風險：求職陷阱	警政署	done	mule-account-job-scam
+A	N24	P1	求職詐騙：高薪打字員、代操、海外工作警訊	勞動部、165	merged	mule-account-job-scam
 A	N25	P2	租屋與買房詐騙：假房東、假仲介怎麼查	內政部、165	todo	
 A	N26	P1	長輩防詐：家人先設定的 5 件事	165 反詐騙	todo	
 A	N27	P3	兒童與青少年網路安全：家長設定與詐騙	教育部	todo	
@@ -592,7 +592,7 @@ B	PE18	P1	幼兒與兒童螢幕時間：不同年齡的參考	衛福部國民健
 B	PE19	P1	青少年第一支手機：什麼時候給、怎麼約定	教育部	todo	
 B	PE20	P1	手機家長監護功能：iPhone 與 Android 設定教學	蘋果、Google 官方說明	todo	
 B	PE21	P2	青少年沉迷遊戲：溝通方式與求助資源（非診斷）	教育部、衛福部	todo	
-B	PE22	P1	青少年社群帳號隱私與網路霸凌預防	教育部、iWIN 網路內容防護機構	merged	school-bullying-report
+B	PE22	P1	青少年社群帳號隱私與網路霸凌預防	教育部、iWIN 網路內容防護機構	todo	
 B	PE23	P2	iWIN 怎麼檢舉與申訴不當網路內容	iWIN 網路內容防護機構	todo	
 B	PE24	P1	校園霸凌：家長怎麼做、通報管道	教育部	done	school-bullying-report
 B	PE25	P1	青春期親子溝通：怎麼聊、怎麼傾聽	教育部	todo	
