@@ -234,12 +234,12 @@ A	U16	P2	失智症照顧資源：確診後的福利與據點	衛福部	todo
 A	U17	P2	照顧者的支持：家庭照顧者喘息與請假、留停	衛福部、勞動部	todo	
 A	U18	P3	長照保險規劃與討論：現行制度與保險給付差別	金管會、衛福部	todo	
 A	U19	P3	退休後的居家安全與防詐：長輩金融安排	金管會、165	todo	
-A	V1	P1	個人接案要不要成立公司或行號：登記方式比較	經濟部、財政部	todo	
-A	V2	P1	商業登記流程：獨資、合夥、公司差別與費用	經濟部商工登記	todo	
-A	V3	P1	統一編號與稅籍登記：申請順序與時間	財政部	todo	
-A	V4	P1	小規模營業人與免用統一發票：門檻與稅額	財政部	todo	
-A	V5	P1	營業稅申報：每兩個月一次怎麼報	財政部	todo	
-A	V6	P1	開立發票與收據：電子發票、收據、免開發票情形	財政部	todo	
+A	V1	P1	個人接案要不要成立公司或行號：登記方式比較	經濟部、財政部	done	sole-proprietorship-vs-company
+A	V2	P1	商業登記流程：獨資、合夥、公司差別與費用	經濟部商工登記	merged	sole-proprietorship-vs-company
+A	V3	P1	統一編號與稅籍登記：申請順序與時間	財政部	merged	business-tax-invoice-basics
+A	V4	P1	小規模營業人與免用統一發票：門檻與稅額	財政部	done	business-tax-invoice-basics
+A	V5	P1	營業稅申報：每兩個月一次怎麼報	財政部	merged	business-tax-invoice-basics
+A	V6	P1	開立發票與收據：電子發票、收據、免開發票情形	財政部	merged	business-tax-invoice-basics
 A	V7	P2	營所稅（營利事業所得稅）怎麼申報：暫繳與結算	財政部	todo	
 A	V8	P3	營所稅暫繳：9 月申報的條件與怎麼算	財政部	todo	
 A	V9	P2	合法節稅：費用認列與常見不能扣的項目	財政部	todo	
@@ -249,7 +249,7 @@ A	V12	P1	接案收款：款項沒收到怎麼催、存證信函、支付命令	�
 A	V13	P2	勞務報酬單與扣繳憑單怎麼處理：個人接案怎麼報	財政部	todo	
 A	V14	P1	創業貸款與補助：青創貸款、微型創業鳳凰	經濟部、勞動部	todo	
 A	V15	P1	創業初期的勞健保與員工聘僱：第一個員工要辦什麼	勞保局、勞動部	todo	
-A	V16	P1	網拍與電商賣家：何時要辦稅籍、何時要開發票	財政部	todo	
+A	V16	P1	網拍與電商賣家：何時要辦稅籍、何時要開發票	財政部	merged	business-tax-invoice-basics
 A	V17	P2	跨境接案與海外收款：外幣所得與申報	財政部	todo	
 A	V18	P2	擺攤與市集創業：攤販登記、食品衛生、營業稅	地方政府、衛福部	todo	
 A	V19	P3	商標與品牌登記：怎麼查詢、申請與費用	智慧財產局	todo	
