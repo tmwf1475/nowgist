@@ -44,7 +44,7 @@ A	M12	P1	家庭照顧假與請假規定：家人生病怎麼請	勞動部	done	t
 A	M13	P1	生理假與病假規定：薪資、年度計算、診斷證明	勞動部	done	taiwan-leave-days
 A	M14	P1	婚假、喪假、公傷病假天數整理	勞動部	done	taiwan-leave-days
 A	M15	P1	育兒津貼與托育補助怎麼選：公托、準公共、保母	衛福部	todo	
-A	M16	P2	幼兒園入學流程：報名、抽籤、公私立比較	教育部	todo	
+A	M16	P2	幼兒園入學流程：報名、抽籤、公私立比較	教育部	merged	preschool-choosing-rules
 A	M17	P2	孩子入學戶籍與學區：遷戶口要注意什麼	教育局	done	school-enrolment-special-education
 A	M18	P2	監護宣告與輔助宣告：長輩失智後怎麼處理財產	司法院	done	adult-guardianship-assistance
 A	M19	P2	預立醫療決定與安寧緩和：怎麼簽、怎麼註記健保卡	衛福部	done	advance-decision-organ-donation
@@ -205,11 +205,11 @@ A	S9	P2	房貸月付金與利率試算：固定與機動利率比較	各銀行	t
 A	S10	P3	水電瓦斯、網路搬家過戶流程	各公司	merged	moving-household-checklist
 A	S11	P3	社區大樓管理費與爭議處理	內政部	done	condo-fee-arrears
 A	S12	P3	裝修與室內設計契約：規格、分期付款	消保處	todo	
-A	T1	P2	健保卡遺失補辦與健保 App	健保署	todo	
+A	T1	P2	健保卡遺失補辦與健保 App	健保署	done	nhi-card-lost-replace
 A	T2	P2	健保欠費、停保與復保：分期與紓困	健保署	merged	health-insurance-arrears
 A	T3	P1	重大傷病卡申請資格與流程	健保署	merged	nhi-copayment
 A	T4	P2	掛號費與部分負擔：哪些情況可免	健保署	merged	nhi-copayment
-A	T5	P3	自費醫材與健保給付：怎麼申請	健保署	todo	
+A	T5	P3	自費醫材與健保給付：怎麼申請	健保署	done	nhi-special-materials-self-pay
 A	T6	P2	住院與出院準備：醫療險理賠文件怎麼備	各保險公司	merged	insurance-claim-steps
 A	T7	P2	實支實付與日額型醫療險差別	金管會	todo	
 A	T8	P1	長照 2.0 申請與補助	衛福部	merged	long-term-care-apply
@@ -571,12 +571,12 @@ B	MH47	P2	步道與森林浴入門：台灣步道分級與裝備	農業部林業
 B	MH48	P3	衝動購物的一般管理方式	消保會	todo	
 B	MH49	P2	夏天熱傷害與冬天低溫：日常預防（一般生活）	衛福部疾管署、中央氣象署	todo	
 B	MH50	P1	空氣品質 AQI 怎麼看：外出與運動安排	環境部	todo	
-B	PE1	P1	幼兒園公立、私立與非營利怎麼比：費用與師生比	教育部、各縣市教育局	todo	
-B	PE2	P1	準公共幼兒園是什麼：收費上限與家長補助	教育部	todo	
-B	PE3	P1	參觀幼兒園要看什麼：10 項檢查清單	教育部	todo	
-B	PE4	P2	幼兒園適應期：新生入園前準備與家長心態	教育部	todo	
-B	PE5	P3	幼兒園接送與園內安全規定	教育部	todo	
-B	PE6	P2	幼兒園收費項目：學費、雜費與才藝課怎麼看	教育部、各縣市教育局	todo	
+B	PE1	P1	幼兒園公立、私立與非營利怎麼比：費用與師生比	教育部、各縣市教育局	done	preschool-choosing-rules
+B	PE2	P1	準公共幼兒園是什麼：收費上限與家長補助	教育部	skipped	準公共收費上限未取得可引用的官方條文
+B	PE3	P1	參觀幼兒園要看什麼：10 項檢查清單	教育部	merged	preschool-choosing-rules
+B	PE4	P2	幼兒園適應期：新生入園前準備與家長心態	教育部	merged	preschool-choosing-rules
+B	PE5	P3	幼兒園接送與園內安全規定	教育部	merged	preschool-choosing-rules
+B	PE6	P2	幼兒園收費項目：學費、雜費與才藝課怎麼看	教育部、各縣市教育局	merged	preschool-choosing-rules
 B	PE7	P3	幼兒才藝班怎麼選：開始時間與避免過度	教育部	todo	
 B	PE8	P1	國小新生報到流程與要備文件	各縣市教育局	merged	school-enrolment-special-education
 B	PE9	P1	小一新生準備清單：書包、文具與作息	教育部	todo	
