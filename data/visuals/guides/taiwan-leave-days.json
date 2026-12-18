@@ -1,0 +1,50 @@
+{
+ "source": "69dd7d102dcc1dc7",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "請假天數",
+    "items": [
+     [
+      "婚假",
+      "14 日"
+     ],
+     [
+      "喪假",
+      "8／6／3 日"
+     ],
+     [
+      "病假",
+      "30 日半薪"
+     ],
+     [
+      "事假",
+      "14 日無薪"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Days of leave",
+    "items": [
+     [
+      "Marriage",
+      "14 days"
+     ],
+     [
+      "Bereavement",
+      "8 / 6 / 3 days"
+     ],
+     [
+      "Sick",
+      "30 days, half pay"
+     ],
+     [
+      "Personal",
+      "14 days unpaid"
+     ]
+    ]
+   }
+  }
+ ]
+}

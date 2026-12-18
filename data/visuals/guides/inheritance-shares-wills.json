@@ -1,0 +1,50 @@
+{
+ "source": "1d6719eff1cfe426",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "繼承流程",
+    "items": [
+     [
+      "確認繼承人",
+      "順位與配偶"
+     ],
+     [
+      "查財產債務",
+      "限定責任"
+     ],
+     [
+      "3 個月內",
+      "拋棄或清冊"
+     ],
+     [
+      "6 個月內",
+      "遺產稅"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Inheritance steps",
+    "items": [
+     [
+      "Identify heirs",
+      "Order and spouse"
+     ],
+     [
+      "List assets and debts",
+      "Limited liability"
+     ],
+     [
+      "Within 3 months",
+      "Renounce or inventory"
+     ],
+     [
+      "Within 6 months",
+      "Estate tax"
+     ]
+    ]
+   }
+  }
+ ]
+}

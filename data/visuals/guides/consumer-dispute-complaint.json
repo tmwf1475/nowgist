@@ -1,0 +1,50 @@
+{
+ "source": "52d89b3c217ab29c",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "消費申訴",
+    "items": [
+     [
+      "向業者申訴",
+      "15 日處理"
+     ],
+     [
+      "消保官",
+      "未獲妥適處理"
+     ],
+     [
+      "申請調解",
+      "調解委員會"
+     ],
+     [
+      "方案異議",
+      "10 日內"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Consumer complaint",
+    "items": [
+     [
+      "Complain",
+      "15 days"
+     ],
+     [
+      "Protection officer",
+      "If unresolved"
+     ],
+     [
+      "Mediation",
+      "Committee"
+     ],
+     [
+      "Object",
+      "Within 10 days"
+     ]
+    ]
+   }
+  }
+ ]
+}

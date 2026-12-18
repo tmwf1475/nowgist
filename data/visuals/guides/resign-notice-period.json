@@ -1,0 +1,50 @@
+{
+ "source": "fbc048771dfe49b8",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "離職預告",
+    "items": [
+     [
+      "3 個月以上",
+      "10 日前"
+     ],
+     [
+      "1 年以上",
+      "20 日前"
+     ],
+     [
+      "3 年以上",
+      "30 日前"
+     ],
+     [
+      "離職當下",
+      "結清工資"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Notice to resign",
+    "items": [
+     [
+      "3 months+",
+      "10 days ahead"
+     ],
+     [
+      "1 year+",
+      "20 days ahead"
+     ],
+     [
+      "3 years+",
+      "30 days ahead"
+     ],
+     [
+      "On leaving",
+      "Wages settled"
+     ]
+    ]
+   }
+  }
+ ]
+}

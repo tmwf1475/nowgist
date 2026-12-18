@@ -1,0 +1,50 @@
+{
+ "source": "47d7550a5da4d724",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "配偶歸化",
+    "items": [
+     [
+      "合法居留",
+      "3 年、每年 183 日"
+     ],
+     [
+      "素行與語言",
+      "無刑事紀錄"
+     ],
+     [
+      "歸化許可",
+      "向主管機關申請"
+     ],
+     [
+      "1 年內",
+      "喪失原國籍證明"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Spouse naturalisation",
+    "items": [
+     [
+      "Residence",
+      "3 years, 183 days"
+     ],
+     [
+      "Conduct and language",
+      "Clean record"
+     ],
+     [
+      "Approval",
+      "Apply"
+     ],
+     [
+      "Within 1 year",
+      "Proof of renunciation"
+     ]
+    ]
+   }
+  }
+ ]
+}
