@@ -1,7 +1,7 @@
 ---
 import { buildNav } from '../lib/nav';
 import { guidesFor, plansFor } from '../lib/localized';
-import { destinationHref, destinationLabel, topicHref, topicLabel, usedDestinations, usedTopics, lifeOnly, travelOnly } from '../lib/guide-taxonomy';
+import { destinationHref, destinationLabel, topicHref, topicLabel, usedDestinations, usedTopics, usedLifeGroups, lifeOnly, travelOnly } from '../lib/guide-taxonomy';
 import { fmt, t, type Locale } from '../lib/i18n';
 
 interface Props { locale?: Locale }
@@ -13,7 +13,10 @@ const guideGroups = guides.length === 0 ? [] : [
   { title: locale === 'en' ? 'By destination' : '依目的地', links: usedDestinations(guides).map((d) => ({ label: destinationLabel(d, locale), href: destinationHref(d.id, locale) })) },
   { title: locale === 'en' ? 'By topic' : '依主題', links: usedTopics(guides).map((id) => ({ label: topicLabel(id, locale), href: topicHref(id, locale) })) },
 ];
-const NAV = buildNav(plansFor(locale).map((p) => p.id), locale, guides.length > 0, guideGroups, usedTopics(lifeOnly(all)).map((id) => ({ label: topicLabel(id, locale), href: topicHref(id, locale) })));
+const NAV = buildNav(plansFor(locale).map((p) => p.id), locale, guides.length > 0, guideGroups, usedLifeGroups(lifeOnly(all)).map((g) => ({
+  title: locale === 'en' ? g.en : g.label,
+  links: g.topics.map((id) => ({ label: topicLabel(id, locale), href: topicHref(id, locale) })),
+})));
 ---
 <nav id="main-nav" class="main-nav" aria-label={s.nav.mainLabel}>
   <ul class="menu">
