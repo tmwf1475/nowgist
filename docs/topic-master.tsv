@@ -400,7 +400,7 @@ B	FN26	P1	ETF 是什麼：概念與股票、基金的差別（教育用，不推
 B	FN27	P2	ETF 費用怎麼看：管理費、保管費與內扣費用	臺灣證券交易所、投信投顧公會	todo	
 B	FN28	P2	ETF 配息是什麼：配息來源與除息概念	臺灣證券交易所	todo	
 B	FN29	P1	股票交易基本單位：整股、零股、手續費與證交稅	臺灣證券交易所、財政部	done	securities-transaction-tax-basics
-B	FN30	P2	證券開戶流程：證券戶、銀行戶與交割戶概念	臺灣證券交易所	merged	securities-transaction-tax-basics
+B	FN30	P2	證券開戶流程：證券戶、銀行戶與交割戶概念	臺灣證券交易所	skipped	開戶流程依各券商規定，未取得可引用的官方說明
 B	FN31	P3	共同基金是什麼：類型與費用結構（概念）	投信投顧公會	todo	
 B	FN32	P2	投資風險是什麼：波動、虧損與風險承受度	金管會、投信投顧公會	todo	
 B	FN33	P3	資產配置的基本概念（不做建議）	金管會	todo	
