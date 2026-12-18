@@ -54,7 +54,7 @@ A	M22	P1	遺產分配與特留分：法定繼承人順位怎麼算	法務部	don
 A	M23	P1	銀行存款繼承：領取流程與需要的文件	金管會、各銀行	todo	
 A	M24	P1	房屋與土地繼承登記：期限與罰款	地政司	done	inheritance-property-registration
 A	M25	P2	勞保與國保死亡給付怎麼比：家屬能領哪一種	勞保局	todo	
-A	M26	P1	父母年老照顧安排：長照 vs 外籍看護 vs 機構比較	勞動部、衛福部	todo	
+A	M26	P1	父母年老照顧安排：長照 vs 外籍看護 vs 機構比較	勞動部、衛福部	merged	choosing-care-institution
 A	M27	P2	申請外籍看護工：資格、流程與費用	勞動部	todo	
 A	M28	P2	敬老福利整理：敬老卡、愛心卡、重陽禮金	各縣市	todo	
 A	M29	P2	身心障礙證明鑑定流程：怎麼申請、換證	衛福部	merged	long-term-care-apply
@@ -226,12 +226,12 @@ A	U8	P1	長照 2.0 服務項目一覽：居家、日照、喘息、交通	衛福
 A	U9	P1	長照失能等級（CMS）評估怎麼進行：照管專員到府評估	衛福部	merged	long-term-care-apply
 A	U10	P2	長照照顧費用與部分負擔：低收、中低收減免	衛福部	todo	
 A	U11	P2	喘息服務怎麼申請：居家與機構喘息比較	衛福部	merged	long-term-care-service-types
-A	U12	P2	日間照顧中心與社區據點怎麼選：怎麼查、怎麼參觀	衛福部	todo	
-A	U13	P1	住宿式機構怎麼挑：護理之家、養護機構、長照機構差別	衛福部	todo	
-A	U14	P2	機構住宿費用與補助：如何查評鑑與收費	衛福部	todo	
+A	U12	P2	日間照顧中心與社區據點怎麼選：怎麼查、怎麼參觀	衛福部	done	choosing-care-institution
+A	U13	P1	住宿式機構怎麼挑：護理之家、養護機構、長照機構差別	衛福部	merged	choosing-care-institution
+A	U14	P2	機構住宿費用與補助：如何查評鑑與收費	衛福部	merged	choosing-care-institution
 A	U15	P2	輔具租借與居家無障礙改善補助	衛福部、地方政府	todo	
 A	U16	P2	失智症照顧資源：確診後的福利與據點	衛福部	todo	
-A	U17	P2	照顧者的支持：家庭照顧者喘息與請假、留停	衛福部、勞動部	todo	
+A	U17	P2	照顧者的支持：家庭照顧者喘息與請假、留停	衛福部、勞動部	done	family-caregiver-support
 A	U18	P3	長照保險規劃與討論：現行制度與保險給付差別	金管會、衛福部	todo	
 A	U19	P3	退休後的居家安全與防詐：長輩金融安排	金管會、165	todo	
 A	V1	P1	個人接案要不要成立公司或行號：登記方式比較	經濟部、財政部	done	sole-proprietorship-vs-company

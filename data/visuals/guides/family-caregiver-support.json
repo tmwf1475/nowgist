@@ -1,0 +1,50 @@
+{
+ "source": "154ab98bb318eda1",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "兼顧照顧與工作",
+    "items": [
+     [
+      "列照顧需求",
+      "分工"
+     ],
+     [
+      "請假工時",
+      "依法"
+     ],
+     [
+      "申請支持",
+      "喘息"
+     ],
+     [
+      "照顧自己",
+      "求助"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Care and work",
+    "items": [
+     [
+      "List needs",
+      "Share"
+     ],
+     [
+      "Leave, hours",
+      "By law"
+     ],
+     [
+      "Support",
+      "Respite"
+     ],
+     [
+      "Self care",
+      "Ask"
+     ]
+    ]
+   }
+  }
+ ]
+}
