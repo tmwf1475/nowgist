@@ -1657,5 +1657,11 @@
  "未經請假或不明原因未到校上課達三天以上": "absent 3 or more days without leave or reason",
  "國民小學一年級新生，應完成入學前之預防接種": "first graders should complete pre-entry vaccinations",
  "必要時，得禁止到校。": "may be barred from attending if necessary",
- "各級主管機關得命其停課。": "the authorities may order classes suspended"
+ "各級主管機關得命其停課。": "the authorities may order classes suspended",
+ "訂位後，請於期限內完成付款，未於期限內完成付款，訂位紀錄將不予保留。": "Unpaid bookings lapse.",
+ "限變更行程一次，免收手續費": "one free change",
+ "每張車票須支付 20 元退票手續費": "a NT$20 refund fee per ticket",
+ "請務必於原訂列車發車前 30 分鐘前完成辦理": "complete at least 30 minutes before departure",
+ "預訂 30 分鐘內車次者，付款後恕不受理退費/退票。": "No refund for trains within 30 minutes after payment.",
+ "每張車票須支付 10 元手續費。": "NT$10 fee per ticket."
 }
