@@ -1,0 +1,50 @@
+{
+ "source": "026ab733bdff158f",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "租借流程",
+    "items": [
+     [
+      "註冊綁卡",
+      "確認保險"
+     ],
+     [
+      "找場站借車",
+      "先檢查"
+     ],
+     [
+      "還車上鎖",
+      "看 APP"
+     ],
+     [
+      "看帳單",
+      "補助與費率"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Renting",
+    "items": [
+     [
+      "Register",
+      "Insurance"
+     ],
+     [
+      "Borrow",
+      "Check bike"
+     ],
+     [
+      "Return",
+      "Check app"
+     ],
+     [
+      "Bill",
+      "Subsidy"
+     ]
+    ]
+   }
+  }
+ ]
+}

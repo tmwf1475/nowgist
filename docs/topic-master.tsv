@@ -293,8 +293,8 @@ B	HM19	P1	跳電原因與復歸：無熔絲開關與漏電斷路器怎麼看	台
 B	HM20	P1	延長線與插座負載：多大功率才安全	經濟部標準檢驗局、內政部消防署	done	home-electrical-kitchen-fire-safety
 B	HM21	P2	家電該修還是該換：用年限與維修費的判斷方式	消保會	todo	
 B	HM22	P3	家電維修報價糾紛：先問清楚的 5 件事	消保會	todo	
-B	HM23	P1	漏水怎麼找源頭：自家管線與樓上滲水的初步判斷	台灣自來水公司、內政部營建署	todo	
-B	HM24	P2	水錶空轉測漏法：確認自家管線有沒有漏水	台灣自來水公司	todo	
+B	HM23	P1	漏水怎麼找源頭：自家管線與樓上滲水的初步判斷	台灣自來水公司、內政部營建署	merged	home-water-leak-check
+B	HM24	P2	水錶空轉測漏法：確認自家管線有沒有漏水	台灣自來水公司	done	home-water-leak-check
 B	HM25	P1	樓上漏水的責任歸屬與溝通：鄰居、管委會與調解	內政部營建署、法務部	done	condo-neighbor-leak-common-areas
 B	HM26	P1	壁癌是什麼：結露、滲水、返潮的成因差別	內政部建築研究所	todo	
 B	HM27	P2	壁癌處理費用與施工流程：怎麼避免白做	內政部建築研究所、消保會	todo	
@@ -635,10 +635,10 @@ B	LC11	P2	外送餐盒與飲料杯怎麼回收	環境部	todo
 B	LC12	P3	裝潢與搬家廢棄物清運方式與費用	環境部、各縣市環保局	merged	waste-recycling-rules
 B	LC13	P3	舊衣回收與捐贈：哪些可以投	各縣市環保局	todo	
 B	LC14	P2	亂丟垃圾與環境違規怎麼檢舉	環境部、各縣市環保局	merged	waste-recycling-rules
-B	LC15	P1	YouBike 2.0 註冊與租借：第一次怎麼用	YouBike 官方、各縣市交通局	todo	
-B	LC16	P1	YouBike 費用與優惠：前 30 分鐘、悠遊卡與月票	YouBike 官方	todo	
-B	LC17	P2	YouBike 還車常見問題：找不到柱、鎖車與賠償	YouBike 官方	todo	
-B	LC18	P2	YouBike 各縣市通用與路線規劃	YouBike 官方、各縣市交通局	todo	
+B	LC15	P1	YouBike 2.0 註冊與租借：第一次怎麼用	YouBike 官方、各縣市交通局	done	youbike-rental-fees-guide
+B	LC16	P1	YouBike 費用與優惠：前 30 分鐘、悠遊卡與月票	YouBike 官方	merged	youbike-rental-fees-guide
+B	LC17	P2	YouBike 還車常見問題：找不到柱、鎖車與賠償	YouBike 官方	skipped	故障遺失賠償細節未取得官方說明
+B	LC18	P2	YouBike 各縣市通用與路線規劃	YouBike 官方、各縣市交通局	merged	youbike-rental-fees-guide
 B	LC19	P3	共享電動滑板車與電動輔助自行車：法規與停放	交通部公路局	done	bicycle-riding-rules
 B	LC20	P2	腳踏車騎乘規則：路權、夜間燈光與紅燈	交通部公路局、內政部警政署	done	bicycle-riding-rules
 B	LC21	P1	路邊停車格怎麼繳費：人工、智慧與 App	各縣市交通局	done	parking-towing-rules
