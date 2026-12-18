@@ -64,10 +64,10 @@ A	N3	P1	Instagram 帳號被盜：找回與通知好友	Meta 說明	skipped	未�
 A	N4	P1	LINE 帳號被盜用：找回、通知好友、防再被盜	LINE 說明	skipped	LINE官方說明頁無法取得文字來源
 A	N5	P1	兩步驟驗證怎麼設：Google、LINE、銀行 App 對照	各平台	done	two-step-verification-passkeys
 A	N6	P2	Passkey 通行密鑰是什麼：怎麼設、換手機怎麼辦	Google、Apple	merged	two-step-verification-passkeys
-A	N7	P2	密碼管理員怎麼選與怎麼設：瀏覽器內建比較	各平台	merged	two-step-verification-passkeys
+A	N7	P2	密碼管理員怎麼選與怎麼設：瀏覽器內建比較	各平台	skipped	本批未取得可引用的官方說明（內容未涵蓋於併篇文章）
 A	N8	P1	iPhone 備份：iCloud 與電腦備份怎麼選	Apple 支援	done	iphone-backup-icloud-storage
 A	N9	P1	Android 換手機搬資料步驟	Google 支援	skipped	未取得可引用的官方說明
-A	N10	P2	電腦檔案備份：3-2-1 原則與實作	—	merged	iphone-backup-icloud-storage
+A	N10	P2	電腦檔案備份：3-2-1 原則與實作	—	skipped	本批未取得可引用的官方說明（內容未涵蓋於併篇文章）
 A	N11	P1	手機遺失：立即停話、鎖定、找回、報案	電信業者、Apple、Google	done	lost-phone-find-lock
 A	N12	P1	手機被偷後的金融與帳號止損清單	警政署、銀行	merged	lost-phone-find-lock
 A	N13	P2	iPhone 容量不足：怎麼清、哪些可刪	Apple 支援	merged	iphone-backup-icloud-storage
