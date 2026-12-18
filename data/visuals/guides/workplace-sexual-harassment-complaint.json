@@ -1,0 +1,50 @@
+{
+ "source": "2c15fc91ecfc05b1",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "申訴流程",
+    "items": [
+     [
+      "保存紀錄",
+      "訊息與時間"
+     ],
+     [
+      "向雇主申訴",
+      "公告管道"
+     ],
+     [
+      "雇主調查處理",
+      "通知主管機關"
+     ],
+     [
+      "不服可再申訴",
+      "地方主管機關"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Complaint route",
+    "items": [
+     [
+      "Keep records",
+      "Messages, dates"
+     ],
+     [
+      "Tell employer",
+      "Posted channel"
+     ],
+     [
+      "Employer acts",
+      "Notifies authority"
+     ],
+     [
+      "Escalate",
+      "Local authority"
+     ]
+    ]
+   }
+  }
+ ]
+}

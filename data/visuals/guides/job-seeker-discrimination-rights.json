@@ -1,0 +1,50 @@
+{
+ "source": "d53486d9540ae440",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "遇到不當招募",
+    "items": [
+     [
+      "留存證據",
+      "廣告與訊息"
+     ],
+     [
+      "記錄經過",
+      "時間與原話"
+     ],
+     [
+      "洽詢或申訴",
+      "地方勞工機關"
+     ],
+     [
+      "等待調查",
+      "保留收件紀錄"
+     ]
+    ]
+   },
+   "en": {
+    "title": "If recruiting seems unlawful",
+    "items": [
+     [
+      "Keep evidence",
+      "Ads, messages"
+     ],
+     [
+      "Note it",
+      "Time and words"
+     ],
+     [
+      "Ask or complain",
+      "Local authority"
+     ],
+     [
+      "Investigation",
+      "Keep the receipt"
+     ]
+    ]
+   }
+  }
+ ]
+}
