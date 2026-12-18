@@ -579,8 +579,8 @@ B	PE5	P3	幼兒園接送與園內安全規定	教育部	merged	preschool-choosin
 B	PE6	P2	幼兒園收費項目：學費、雜費與才藝課怎麼看	教育部、各縣市教育局	merged	preschool-choosing-rules
 B	PE7	P3	幼兒才藝班怎麼選：開始時間與避免過度	教育部	todo	
 B	PE8	P1	國小新生報到流程與要備文件	各縣市教育局	merged	school-enrolment-special-education
-B	PE9	P1	小一新生準備清單：書包、文具與作息	教育部	todo	
-B	PE10	P1	幼小銜接：識字與數學要不要先學	教育部	todo	
+B	PE9	P1	小一新生準備清單：書包、文具與作息	教育部	done	elementary-school-entry-checklist
+B	PE10	P1	幼小銜接：識字與數學要不要先學	教育部	skipped	幼小銜接是否先學屬教育觀點，無官方依據
 B	PE11	P1	國小下課後怎麼安排：安親班、課後班與社區托育比較	教育部、各縣市教育局	done	after-school-care-options
 B	PE12	P1	安親班契約怎麼看：收費、接送與退費	教育部、消保會	merged	subscription-prepaid-contracts
 B	PE13	P2	學校課後照顧服務班：報名與收費	教育部、各縣市教育局	merged	after-school-care-options
@@ -600,14 +600,14 @@ B	PE26	P2	青春期性教育：家長怎麼開口（一般層面）	教育部、
 B	PE27	P1	國中會考與免試入學：基本概念	國中教育會考工作委員會	done	junior-high-exam-admission-basics
 B	PE28	P2	五專、高職、高中怎麼比：升學選擇	教育部	merged	junior-high-exam-admission-basics
 B	PE29	P3	國中階段要不要補習：怎麼評估	教育部	todo	
-B	PE30	P3	孩子生病請假：學校請假與證明文件	教育部	todo	
-B	PE31	P2	學校傳染病停課與復學規定	衛福部疾管署、教育部	todo	
+B	PE30	P3	孩子生病請假：學校請假與證明文件	教育部	merged	elementary-school-entry-checklist
+B	PE31	P2	學校傳染病停課與復學規定	衛福部疾管署、教育部	merged	elementary-school-entry-checklist
 B	PE32	P2	孩子自己上下學：幾歲可以、安全教育	教育部、警政署	todo	
 B	PE33	P1	兒童安全座椅法規：幾歲要用、怎麼選	交通部公路局	done	child-car-seat-rules
 B	PE34	P3	兒童騎腳踏車與滑板車：護具與場地	交通部	todo	
 B	PE35	P2	兒童水域安全：夏天家長提醒	教育部體育署、內政部消防署	todo	
 B	PE36	P1	幼兒居家安全：防跌、防燙、防噎的環境設置	衛福部、消保會	todo	
-B	PE37	P1	兒童預防接種時程：怎麼查、要帶什麼	衛福部疾管署	todo	
+B	PE37	P1	兒童預防接種時程：怎麼查、要帶什麼	衛福部疾管署	skipped	現行接種時程表為PDF且版本不一，未能核對最新劑次
 B	PE38	P2	兒童牙齒保健：塗氟與第一次看牙科	衛福部國民健康署	todo	
 B	PE39	P2	孩子挑食：生活層面的處理方式	衛福部國民健康署	todo	
 B	PE40	P2	孩子作息與睡眠：不同年齡的規律建立	衛福部國民健康署	todo	
