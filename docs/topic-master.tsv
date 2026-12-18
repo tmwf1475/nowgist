@@ -198,9 +198,9 @@ A	S2	P2	租賃住宅專案：房東租稅優惠與租客權益	財政部、內�
 A	S3	P1	買房稅費總整理：契稅、土增稅、代書費	財政部	merged	house-land-tax-dates
 A	S4	P2	房屋買賣流程與履約保證	內政部	todo	
 A	S5	P1	青年安心成家貸款資格	內政部	todo	
-A	S6	P1	社會住宅申請資格與抽籤	內政部	todo	
+A	S6	P1	社會住宅申請資格與抽籤	內政部	done	social-housing-basics
 A	S7	P2	房屋稅自用住宅稅率與申請	地方稅務局	merged	house-land-tax-dates
-A	S8	P2	土地增值稅：自用住宅優惠怎麼申請	地方稅務局	todo	
+A	S8	P2	土地增值稅：自用住宅優惠怎麼申請	地方稅務局	done	land-value-increment-tax
 A	S9	P2	房貸月付金與利率試算：固定與機動利率比較	各銀行	todo	
 A	S10	P3	水電瓦斯、網路搬家過戶流程	各公司	merged	moving-household-checklist
 A	S11	P3	社區大樓管理費與爭議處理	內政部	todo	
@@ -240,10 +240,10 @@ A	V3	P1	統一編號與稅籍登記：申請順序與時間	財政部	merged	bus
 A	V4	P1	小規模營業人與免用統一發票：門檻與稅額	財政部	done	business-tax-invoice-basics
 A	V5	P1	營業稅申報：每兩個月一次怎麼報	財政部	merged	business-tax-invoice-basics
 A	V6	P1	開立發票與收據：電子發票、收據、免開發票情形	財政部	merged	business-tax-invoice-basics
-A	V7	P2	營所稅（營利事業所得稅）怎麼申報：暫繳與結算	財政部	todo	
-A	V8	P3	營所稅暫繳：9 月申報的條件與怎麼算	財政部	todo	
-A	V9	P2	合法節稅：費用認列與常見不能扣的項目	財政部	todo	
-A	V10	P2	帳簿憑證保存：要留多久、發票怎麼整理	財政部	todo	
+A	V7	P2	營所稅（營利事業所得稅）怎麼申報：暫繳與結算	財政部	done	profit-enterprise-tax-books
+A	V8	P3	營所稅暫繳：9 月申報的條件與怎麼算	財政部	merged	profit-enterprise-tax-books
+A	V9	P2	合法節稅：費用認列與常見不能扣的項目	財政部	merged	profit-enterprise-tax-books
+A	V10	P2	帳簿憑證保存：要留多久、發票怎麼整理	財政部	merged	profit-enterprise-tax-books
 A	V11	P1	接案報價與合約：必備條款、著作權與驗收	經濟部、消保處	todo	
 A	V12	P1	接案收款：款項沒收到怎麼催、存證信函、支付命令	司法院	todo	
 A	V13	P2	勞務報酬單與扣繳憑單怎麼處理：個人接案怎麼報	財政部	merged	freelance-income-tax-withholding
