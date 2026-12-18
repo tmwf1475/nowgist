@@ -1,0 +1,50 @@
+{
+ "source": "30f3b7ef5a3ab728",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "押金與退租",
+    "items": [
+     [
+      "簽約",
+      "押金上限 2 月"
+     ],
+     [
+      "提前解約",
+      "30 日前通知"
+     ],
+     [
+      "退租",
+      "雙方點交"
+     ],
+     [
+      "清償後",
+      "返還押金"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Deposit and move-out",
+    "items": [
+     [
+      "Signing",
+      "Max 2 months"
+     ],
+     [
+      "End early",
+      "30 days' notice"
+     ],
+     [
+      "Move out",
+      "Joint handover"
+     ],
+     [
+      "Debts paid",
+      "Deposit back"
+     ]
+    ]
+   }
+  }
+ ]
+}

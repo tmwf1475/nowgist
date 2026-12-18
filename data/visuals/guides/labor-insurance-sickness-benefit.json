@@ -1,0 +1,50 @@
+{
+ "source": "f3a76e2e21cef900",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "住院傷病給付",
+    "items": [
+     [
+      "住院診療",
+      "不能工作"
+     ],
+     [
+      "第 4 日起",
+      "開始計算"
+     ],
+     [
+      "投保薪資半數",
+      "每半月發"
+     ],
+     [
+      "5 年內",
+      "要申請"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Sickness benefit",
+    "items": [
+     [
+      "In hospital",
+      "Cannot work"
+     ],
+     [
+      "From day 4",
+      "Counting starts"
+     ],
+     [
+      "Half salary",
+      "Paid half-monthly"
+     ],
+     [
+      "Within 5 years",
+      "Claim it"
+     ]
+    ]
+   }
+  }
+ ]
+}
