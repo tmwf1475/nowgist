@@ -39,7 +39,7 @@ A	M7	P1	懷孕時要做的事：產檢、媽媽手冊、職場權益	國健署	t
 A	M8	P1	孕期職場保障：調職、不得解僱、產檢假規定	勞動部	done	pregnancy-work-rights
 A	M9	P2	哺乳室與哺乳時間：雇主要提供什麼	勞動部	done	pregnancy-work-rights
 A	M10	P1	新生兒報戶口與健保加保：時限與流程	戶政司、健保署	merged	newborn-checklist
-A	M11	P3	孩子姓名登記：改名、從母姓規定	戶政司	todo	
+A	M11	P3	孩子姓名登記：改名、從母姓規定	戶政司	done	change-name-rules
 A	M12	P1	家庭照顧假與請假規定：家人生病怎麼請	勞動部	done	taiwan-leave-days
 A	M13	P1	生理假與病假規定：薪資、年度計算、診斷證明	勞動部	done	taiwan-leave-days
 A	M14	P1	婚假、喪假、公傷病假天數整理	勞動部	done	taiwan-leave-days
@@ -316,7 +316,7 @@ B	HM42	P2	白蟻與木材蛀蟲：徵兆與求助對象	內政部建築研究所
 B	HM43	P2	米蟲與食物蛾：乾貨儲存與清除	食藥署	todo	
 B	HM44	P3	塵蟎與居家清潔：寢具清洗與除濕做法	衛福部	todo	
 B	HM45	P2	家用殺蟲劑安全使用：寵物與小孩要避開什麼	環境部	todo	
-B	HM46	P1	住宅用火災警報器：怎麼挑、裝在哪、怎麼測試	內政部消防署	todo	
+B	HM46	P1	住宅用火災警報器：怎麼挑、裝在哪、怎麼測試	內政部消防署	done	home-smoke-alarm
 B	HM47	P1	颱風前家中準備：門窗、陽台與排水孔	中央氣象署、內政部消防署	todo	
 B	HM48	P2	地震後居家檢查與家具固定	內政部消防署、中央氣象署	todo	
 B	HM49	P2	家庭備災包清單：放什麼、多久檢查一次	內政部消防署	todo	
@@ -375,9 +375,9 @@ B	FN1	P1	薪水進帳後怎麼分配：50/30/20 與其他預算框架	無單一�
 B	FN2	P1	記帳怎麼開始：App、試算表與手寫怎麼選	無單一官方來源（一般建議）	todo	
 B	FN3	P2	記帳分類怎麼設才不放棄：從 6 類開始	無單一官方來源（一般建議）	todo	
 B	FN4	P2	固定與變動支出盤點：找出每月漏財的地方	無單一官方來源（一般建議）	todo	
-B	FN5	P1	緊急預備金放哪裡：活存、定存與數位帳戶的取用差異	金管會、中央存款保險公司	todo	
-B	FN6	P1	存款保險保障額度：同一家銀行存超過會怎樣	中央存款保險公司	todo	
-B	FN7	P1	活存、定存與外幣存款的基本概念	金管會	todo	
+B	FN5	P1	緊急預備金放哪裡：活存、定存與數位帳戶的取用差異	金管會、中央存款保險公司	merged	deposit-insurance-limit
+B	FN6	P1	存款保險保障額度：同一家銀行存超過會怎樣	中央存款保險公司	done	deposit-insurance-limit
+B	FN7	P1	活存、定存與外幣存款的基本概念	金管會	merged	deposit-insurance-limit
 B	FN8	P2	利息所得怎麼課稅與補充保費：定存與活存利息要不要報	財政部、健保署	todo	
 B	FN9	P2	薪轉、生活、儲蓄三帳戶設計	無單一官方來源（一般建議）	todo	
 B	FN10	P2	銀行手續費怎麼省：轉帳、跨行與 ATM	金管會、銀行公會	todo	
@@ -592,9 +592,9 @@ B	PE18	P1	幼兒與兒童螢幕時間：不同年齡的參考	衛福部國民健
 B	PE19	P1	青少年第一支手機：什麼時候給、怎麼約定	教育部	todo	
 B	PE20	P1	手機家長監護功能：iPhone 與 Android 設定教學	蘋果、Google 官方說明	todo	
 B	PE21	P2	青少年沉迷遊戲：溝通方式與求助資源（非診斷）	教育部、衛福部	todo	
-B	PE22	P1	青少年社群帳號隱私與網路霸凌預防	教育部、iWIN 網路內容防護機構	todo	
+B	PE22	P1	青少年社群帳號隱私與網路霸凌預防	教育部、iWIN 網路內容防護機構	merged	school-bullying-report
 B	PE23	P2	iWIN 怎麼檢舉與申訴不當網路內容	iWIN 網路內容防護機構	todo	
-B	PE24	P1	校園霸凌：家長怎麼做、通報管道	教育部	todo	
+B	PE24	P1	校園霸凌：家長怎麼做、通報管道	教育部	done	school-bullying-report
 B	PE25	P1	青春期親子溝通：怎麼聊、怎麼傾聽	教育部	todo	
 B	PE26	P2	青春期性教育：家長怎麼開口（一般層面）	教育部、衛福部	todo	
 B	PE27	P1	國中會考與免試入學：基本概念	國中教育會考工作委員會	todo	
