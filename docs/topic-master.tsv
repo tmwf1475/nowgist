@@ -321,13 +321,13 @@ B	HM47	P1	颱風前家中準備：門窗、陽台與排水孔	中央氣象署、
 B	HM48	P2	地震後居家檢查與家具固定	內政部消防署、中央氣象署	todo	
 B	HM49	P2	家庭備災包清單：放什麼、多久檢查一次	內政部消防署	todo	
 B	HM50	P2	廚房用火安全：油鍋起火與爐火怎麼處理	內政部消防署	todo	
-B	PT1	P1	第一次養狗要準備什麼：用品、空間與第一年費用	農業部	todo	
-B	PT2	P1	第一次養貓要準備什麼：用品與居家安全檢查	農業部	todo	
-B	PT3	P2	養寵物前先問自己的 10 個問題：時間、費用與租屋限制	農業部	todo	
-B	PT4	P1	領養代替購買：怎麼找合法收容所與認養流程	農業部動物保護資訊網	todo	
+B	PT1	P1	第一次養狗要準備什麼：用品、空間與第一年費用	農業部	done	pet-owner-legal-duties
+B	PT2	P1	第一次養貓要準備什麼：用品與居家安全檢查	農業部	merged	pet-owner-legal-duties
+B	PT3	P2	養寵物前先問自己的 10 個問題：時間、費用與租屋限制	農業部	merged	pet-owner-legal-duties
+B	PT4	P1	領養代替購買：怎麼找合法收容所與認養流程	農業部動物保護資訊網	merged	pet-owner-legal-duties
 B	PT5	P1	寵物登記與晶片植入：流程、費用與換飼主怎麼辦	農業部	done	pet-registration-chip
 B	PT6	P2	寵物登記異動與死亡註銷：搬家與過世後要辦什麼	農業部	done	pet-registration-chip
-B	PT7	P1	犬貓絕育：一般流程、時機考量與術後照顧	農業部、獸醫師公會	todo	
+B	PT7	P1	犬貓絕育：一般流程、時機考量與術後照顧	農業部、獸醫師公會	merged	pet-owner-legal-duties
 B	PT8	P1	寵物疫苗與狂犬病：施打時程怎麼查、證明怎麼留	農業部、衛福部疾管署	todo	
 B	PT9	P2	預防性驅蟲：體內外寄生蟲的一般概念	農業部	todo	
 B	PT10	P2	心絲蟲預防：為什麼台灣特別要做	獸醫師公會	todo	
@@ -358,7 +358,7 @@ B	PT34	P3	鞭炮、煙火與雷雨：寵物怕聲音的居家安排	無單一官
 B	PT35	P2	寵物口腔保健：刷牙與潔牙零食怎麼選	獸醫師公會	todo	
 B	PT36	P2	寵物洗澡與美容頻率：自己洗還是送美容	無單一官方來源（一般建議）	skipped	沒有單一官方依據（清單原註記），不編內容
 B	PT37	P3	寵物剪指甲、清耳朵與梳毛基本護理	無單一官方來源（一般建議）	skipped	沒有單一官方依據（清單原註記），不編內容
-B	PT38	P1	租屋養寵物：房東同意與租約怎麼寫	內政部、農業部	todo	
+B	PT38	P1	租屋養寵物：房東同意與租約怎麼寫	內政部、農業部	skipped	租約與寵物無專門法規條文可引
 B	PT39	P2	公寓大廈養寵物：規約與鄰居糾紛	內政部營建署	done	condo-neighbor-leak-common-areas
 B	PT40	P1	寵物走失：24 小時內找回步驟與通報	農業部動物保護資訊網	done	stray-lost-pet-rules
 B	PT41	P1	撿到流浪動物：先做什麼、通報誰、能不能收養	農業部、各縣市動物保護處	merged	stray-lost-pet-rules

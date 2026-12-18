@@ -1,0 +1,50 @@
+{
+ "source": "d5a2658e1aae61ff",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "飼主義務",
+    "items": [
+     [
+      "成年飼主",
+      "確認照顧者"
+     ],
+     [
+      "給水食物醫療",
+      "24 小時水"
+     ],
+     [
+      "登記晶片",
+      "指定寵物"
+     ],
+     [
+      "不棄養不虐待",
+      "有罰鍰"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Owner duties",
+    "items": [
+     [
+      "Adult owner",
+      "Who cares"
+     ],
+     [
+      "Food, water, care",
+      "24 hours"
+     ],
+     [
+      "Register",
+      "Chip"
+     ],
+     [
+      "No abandoning",
+      "Fines"
+     ]
+    ]
+   }
+  }
+ ]
+}
