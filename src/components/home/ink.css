@@ -1,8 +1,8 @@
 /* Ink-landscape homepage top. Colours come from tokens.css (contrast-tested pairs). Class names are all
    prefixed ink- so nothing here touches the older homepage sections below. */
 .ink-home {
-  --serif: "NG Fraunces", "NG Kai", "LXGW WenKai TC", "Songti TC", "Noto Serif CJK TC", "Noto Serif TC", serif;
-  --sans: "NG Sans", "Noto Sans TC", system-ui, -apple-system, sans-serif;
+  --serif: "NG Fraunces", "NG Kai", "NG Kai Web", serif;
+  --sans: "NG Sans", "NG Kai", "NG Kai Web", system-ui, -apple-system, sans-serif;
   font-family: var(--sans);
   color: var(--ink);
 }
@@ -18,8 +18,6 @@ html:has(.ink-home) body { overflow-x: hidden; }
 .ink-home .tone-work { --c: var(--t-work); }
 .ink-home .tone-family { --c: var(--t-family); }
 .ink-home .tone-fraud { --c: var(--t-fraud); }
-/* The Chinese heading font ships one weight; thicken it a little so headings hold their own. */
-html:lang(zh-Hant-TW) .ink-home :is(h2, h3, h2 a) { -webkit-text-stroke: 0.5px currentColor; }
 .ink-home ul { list-style: none; margin: 0; padding: 0; }
 .ink-home p { margin: 0; }
 
