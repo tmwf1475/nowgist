@@ -318,7 +318,7 @@ B	HM44	P3	塵蟎與居家清潔：寢具清洗與除濕做法	衛福部	todo
 B	HM45	P2	家用殺蟲劑安全使用：寵物與小孩要避開什麼	環境部	todo	
 B	HM46	P1	住宅用火災警報器：怎麼挑、裝在哪、怎麼測試	內政部消防署	done	home-smoke-alarm
 B	HM47	P1	颱風前家中準備：門窗、陽台與排水孔	中央氣象署、內政部消防署	skipped	本批未找到可引用的官方準備清單
-B	HM48	P2	地震後居家檢查與家具固定	內政部消防署、中央氣象署	todo	
+B	HM48	P2	地震後居家檢查與家具固定	內政部消防署、中央氣象署	done	earthquake-home-preparedness
 B	HM49	P2	家庭備災包清單：放什麼、多久檢查一次	內政部消防署	merged	emergency-go-bag
 B	HM50	P2	廚房用火安全：油鍋起火與爐火怎麼處理	內政部消防署	merged	home-electrical-kitchen-fire-safety
 B	PT1	P1	第一次養狗要準備什麼：用品、空間與第一年費用	農業部	done	pet-owner-legal-duties
