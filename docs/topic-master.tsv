@@ -88,8 +88,8 @@ A	N27	P3	兒童與青少年網路安全：家長設定與詐騙	教育部	skippe
 A	N28	P2	深偽 AI 換臉與語音詐騙：怎麼防	165 反詐騙	skipped	未取得可引用的官方說明
 A	N29	P2	AI 使用個資風險：哪些資料不要貼	數發部	skipped	未取得可引用的官方說明
 A	N30	P3	用 AI 整理文件與看懂扣繳憑單：正確用法與限制	—	skipped	未取得可引用的官方說明
-A	N31	P2	自然人憑證與行動自然人憑證申辦與用途	內政部	todo	
-A	N32	P3	TW FidO 與數位身分驗證怎麼用	數發部	todo	
+A	N31	P2	自然人憑證與行動自然人憑證申辦與用途	內政部	done	citizen-digital-certificate
+A	N32	P3	TW FidO 與數位身分驗證怎麼用	數發部	merged	citizen-digital-certificate
 A	N33	P2	個資外洩後的處理清單	數發部	merged	scammed-what-to-do
 A	O1	P1	日本機場退稅 Kiosk 流程：還需要排隊嗎	日本觀光廳、JNTO	merged	japan-tax-free-refund
 A	O2	P3	日本電車禮儀與搭乘規則：新手常犯錯	各鐵道公司	merged	suica-card
@@ -154,9 +154,9 @@ A	P38	P2	國外駕照翻譯與台灣駕照國際使用：免辦國際駕照的�
 A	P39	P2	行李託運與手提規定：液體、電池、刀具	民航局	merged	power-bank-on-planes
 A	P40	P2	機票改期退票規定：航空公司與旅行社差在哪	民航局	todo	
 A	P41	P2	旅遊契約與旅行社糾紛：怎麼申訴	交通部觀光署	merged	hotel-booking-cancel
-A	Q1	P1	電費級距與夏月電價怎麼算	台電	todo	
-A	Q2	P2	時間電價與三段式電價：誰適合、怎麼申請	台電	todo	
-A	Q3	P1	冷氣、冰箱用電量與每月電費估算	能源署	todo	
+A	Q1	P1	電費級距與夏月電價怎麼算	台電	skipped	現行電價表為無法抽取文字的PDF或網頁阻擋，未能逐字引用
+A	Q2	P2	時間電價與三段式電價：誰適合、怎麼申請	台電	skipped	現行時間電價表未能逐字引用
+A	Q3	P1	冷氣、冰箱用電量與每月電費估算	能源署	skipped	用電量估算無單一官方依據
 A	Q4	P2	家電能源效率分級與補助	能源署	todo	
 A	Q5	P1	電動機車與電動車購車補助比較	環境部、地方環保局	todo	
 A	Q6	P2	電動車充電費用與家用充電樁申請	台電、能源署	todo	

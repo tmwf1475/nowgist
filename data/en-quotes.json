@@ -1663,5 +1663,9 @@
  "每張車票須支付 20 元退票手續費": "a NT$20 refund fee per ticket",
  "請務必於原訂列車發車前 30 分鐘前完成辦理": "complete at least 30 minutes before departure",
  "預訂 30 分鐘內車次者，付款後恕不受理退費/退票。": "No refund for trains within 30 minutes after payment.",
- "每張車票須支付 10 元手續費。": "NT$10 fee per ticket."
+ "每張車票須支付 10 元手續費。": "NT$10 fee per ticket.",
+ "年滿 18 歲（含）以上，設籍於本國之國民（即為自然人），且未受監護宣告者。": "age 18 or over, registered nationals not under guardianship",
+ "民眾僅申辦自然人憑證 IC 卡，收取新臺幣（以下同）250 元。": "NT$250 for the card alone",
+ "綁定裝置作業費新臺幣30元": "NT$30 binding fee",
+ "行動自然人憑證每次簽發之金鑰效期為1年": "each mobile key is valid for 1 year"
 }
