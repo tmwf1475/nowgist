@@ -101,7 +101,9 @@ const root = loc === 'en' ? '/en' : '';
 
 <style is:global>
   html { font-size: 17px; }
-  body { font-family: "NG Sans", "NG Kai", "NG Kai Web", system-ui, -apple-system, "Noto Sans TC", sans-serif; line-height: 1.75; margin: 0; color: var(--ink); background: var(--paper); }
+  body { font-family: system-ui, -apple-system, "Noto Sans TC", sans-serif; line-height: 1.75; margin: 0; color: var(--ink); background: var(--paper); }
+  /* Only headings and the logo use the Kai script; body text stays in the sans-serif (黑體). */
+  h1, h2, h3, h4 { font-family: "NG Kai", "NG Kai Web", system-ui, -apple-system, "Noto Sans TC", sans-serif; }
   main { max-width: 46rem; margin: 0 auto; padding: 1.5rem 1rem 3rem; }
   main.wide { max-width: 60rem; }
   /* Accent ring on dark brand/nav backgrounds; brand ring (>= 3:1 on paper and paper-alt) on light ones. */

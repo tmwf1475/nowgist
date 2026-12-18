@@ -2,7 +2,7 @@
    prefixed ink- so nothing here touches the older homepage sections below. */
 .ink-home {
   --serif: "NG Fraunces", "NG Kai", "NG Kai Web", serif;
-  --sans: "NG Sans", "NG Kai", "NG Kai Web", system-ui, -apple-system, sans-serif;
+  --sans: "NG Sans", system-ui, -apple-system, "Noto Sans TC", sans-serif;
   font-family: var(--sans);
   color: var(--ink);
 }

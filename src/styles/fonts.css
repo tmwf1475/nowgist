@@ -5,10 +5,11 @@
    text never jumps (CLS). The tiny logo fonts are preloaded and use swap. */
 @font-face { font-family: "NG Playball"; src: url("/fonts/playball-logo.woff2") format("woff2"); font-display: swap; }
 @font-face { font-family: "NG Seal"; src: url("/fonts/zhimang-seal.woff2") format("woff2"); font-display: swap; }
-/* Chinese text everywhere uses the standard Kai script (標楷體) that ships with the computer: Windows "標楷體"
+/* Chinese headings and the logo use the standard Kai script (標楷體) that ships with the computer: Windows "標楷體"
    (DFKai-SB), macOS/iOS "標楷體-繁" (BiauKai) or Kaiti TC. Nothing is downloaded for it. It only covers CJK
    characters (unicode-range), so Latin text keeps the site's Latin fonts. Where no Kai font is installed (e.g.
-   Android) the homepage headings use the small WenKai subset, and everything else the system font. */
+   Android) the homepage headings use the small WenKai subset, and everything else the system font.
+   Body text is never set in Kai. */
 @font-face {
   font-family: "NG Kai"; font-weight: 400; font-display: swap;
   src: local("DFKai-SB"), local("標楷體"), local("BiauKai"), local("標楷體-繁"), local("Kaiti TC"), local("KaiTC-Regular"), local("STKaiti");
