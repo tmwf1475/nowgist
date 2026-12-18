@@ -53,7 +53,7 @@ A	M21	P2	遺囑怎麼寫才有效：自書、公證、密封	法務部	done	inhe
 A	M22	P1	遺產分配與特留分：法定繼承人順位怎麼算	法務部	done	inheritance-shares-wills
 A	M23	P1	銀行存款繼承：領取流程與需要的文件	金管會、各銀行	todo	
 A	M24	P1	房屋與土地繼承登記：期限與罰款	地政司	done	inheritance-property-registration
-A	M25	P2	勞保與國保死亡給付怎麼比：家屬能領哪一種	勞保局	todo	
+A	M25	P2	勞保與國保死亡給付怎麼比：家屬能領哪一種	勞保局	done	death-benefits-labor-national-pension
 A	M26	P1	父母年老照顧安排：長照 vs 外籍看護 vs 機構比較	勞動部、衛福部	merged	choosing-care-institution
 A	M27	P2	申請外籍看護工：資格、流程與費用	勞動部	todo	
 A	M28	P2	敬老福利整理：敬老卡、愛心卡、重陽禮金	各縣市	todo	
@@ -215,13 +215,13 @@ A	T7	P2	實支實付與日額型醫療險差別	金管會	todo
 A	T8	P1	長照 2.0 申請與補助	衛福部	merged	long-term-care-apply
 A	T9	P2	成人預防保健與癌症篩檢：資格與預約	國健署	merged	adult-health-check
 A	T10	P3	病歷申請與影像複製：流程與費用	衛福部	done	medical-records-request
-A	U1	P1	退休前 10 年準備清單：勞保、勞退、國保、健保怎麼銜接	勞保局、勞動部	todo	
+A	U1	P1	退休前 10 年準備清單：勞保、勞退、國保、健保怎麼銜接	勞保局、勞動部	done	retirement-transition-checklist
 A	U2	P1	勞保老年年金 vs 一次領：請領前怎麼比較（試算以官方為準）	勞保局	merged	labor-old-age-benefit
 A	U3	P2	延後請領與提前請領老年年金：加減給規則	勞保局	merged	labor-old-age-benefit
 A	U4	P2	勞保年金與國民年金可否同時領：重複請領限制	勞保局	merged	national-pension-premium
-A	U5	P1	退休後的健保：眷屬、投保身分與保費怎麼變	健保署	todo	
+A	U5	P1	退休後的健保：眷屬、投保身分與保費怎麼變	健保署	merged	retirement-transition-checklist
 A	U6	P2	退休後的收入與稅：年金、利息、股利要不要報稅	財政部	todo	
-A	U7	P3	年金與退休金試算題庫：常見 5 種組合怎麼算	勞保局	todo	
+A	U7	P3	年金與退休金試算題庫：常見 5 種組合怎麼算	勞保局	merged	retirement-transition-checklist
 A	U8	P1	長照 2.0 服務項目一覽：居家、日照、喘息、交通	衛福部	merged	long-term-care-service-types
 A	U9	P1	長照失能等級（CMS）評估怎麼進行：照管專員到府評估	衛福部	merged	long-term-care-apply
 A	U10	P2	長照照顧費用與部分負擔：低收、中低收減免	衛福部	todo	

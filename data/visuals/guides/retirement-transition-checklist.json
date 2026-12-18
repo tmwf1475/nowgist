@@ -1,0 +1,50 @@
+{
+ "source": "4ed913481ef877cf",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "退休銜接",
+    "items": [
+     [
+      "盤點三筆",
+      "勞保勞退國保"
+     ],
+     [
+      "試算比較",
+      "核付難改"
+     ],
+     [
+      "安排健保",
+      "不要中斷"
+     ],
+     [
+      "分次請領",
+      "保留紀錄"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Retiring",
+    "items": [
+     [
+      "Three pots",
+      "Check each"
+     ],
+     [
+      "Estimate",
+      "Often final"
+     ],
+     [
+      "Health cover",
+      "No gap"
+     ],
+     [
+      "Claim",
+      "Keep proof"
+     ]
+    ]
+   }
+  }
+ ]
+}
