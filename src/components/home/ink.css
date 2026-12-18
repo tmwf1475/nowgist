@@ -31,7 +31,7 @@ html:lang(zh-Hant-TW) .ink-home :is(h2, h3, h2 a) { -webkit-text-stroke: 0.5px c
 .ink-front { display: grid; grid-template-columns: minmax(0, 1fr) 350px; gap: 0 28px; margin-top: 14px; border-bottom: 3px double var(--ink); padding-bottom: 18px; }
 .ink-main { min-width: 0; }
 .ink-car { border-bottom: 1px solid var(--ink); padding: 4px 0 10px; }
-.ink-slides { display: grid; touch-action: pan-y; }
+.ink-slides { display: grid; touch-action: pan-y; overflow-x: clip; overflow-y: visible; }
 .ink-slide { grid-area: 1 / 1; position: relative; visibility: hidden; opacity: 0; transform: translateX(24px); transition: opacity 0.4s, transform 0.4s, visibility 0.4s; }
 .ink-slide.on { visibility: visible; opacity: 1; transform: none; }
 .ink-fig { font-weight: 900; font-variant-numeric: tabular-nums; white-space: nowrap; }

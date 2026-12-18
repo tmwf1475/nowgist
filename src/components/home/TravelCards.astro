@@ -6,15 +6,17 @@ import type { Guide } from '../../lib/guide-schema';
 import { guideHref, sitePrefix } from '../../lib/guides-href';
 import { loadJourneys } from '../../lib/journeys';
 import type { Locale } from '../../lib/i18n';
-interface Props { locale: Locale; guides: Guide[] }
-const { locale, guides } = Astro.props;
+/** `skip`: slugs already shown higher up on the page, so no article appears twice. */
+interface Props { locale: Locale; guides: Guide[]; skip?: ReadonlySet<string> }
+const { locale, guides, skip = new Set<string>() } = Astro.props;
 const L = {
   zh: { heading: '出國旅遊攻略', lead: '能不能入境、什麼不能帶、錢怎麼退，出發前先查清楚。', must: '出發前必看', fresh: '最近更新', trip: '依時間順序看', all: `看全部 ${guides.length} 篇旅遊攻略` },
   en: { heading: 'Travel guides', lead: 'Whether you can enter, what you cannot bring and how to get money back: check before you go.', must: 'Read before you go', fresh: 'Recently updated', trip: 'In order, start to finish', all: `See all ${guides.length} travel guides` },
 }[locale];
 const picked = featuredGuides(guides);
-const cards = (picked.length > 0 ? picked : guides).slice(0, 6);
-const fresh = [...guides].sort((a, b) => b.checked.localeCompare(a.checked) || a.slug.localeCompare(b.slug)).slice(0, 5);
+const cards = (picked.length > 0 ? picked : guides).filter((g) => !skip.has(g.slug)).slice(0, 6);
+const inCards = new Set(cards.map((g) => g.slug));
+const fresh = guides.filter((g) => !skip.has(g.slug) && !inCards.has(g.slug)).sort((a, b) => b.checked.localeCompare(a.checked) || a.slug.localeCompare(b.slug)).slice(0, 5);
 const journeys = loadJourneys();
 ---
 <section class="band" id="travel" aria-labelledby="travel-title">

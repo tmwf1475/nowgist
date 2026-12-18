@@ -20,6 +20,7 @@ import { COUNTIES } from '../../lib/schema';
 import { guidesFor, plansFor, subsidiesFor } from '../../lib/localized';
 import { lifeOnly, travelOnly } from '../../lib/guide-taxonomy';
 import LifeCards from '../home/LifeCards.astro';
+import { homeContent, homeSlugs } from '../../lib/home-content';
 import { TOOL_LINKS, planLinks } from '../../lib/nav';
 import { scenariosFor } from '../../lib/scenarios';
 import type { Locale } from '../../lib/i18n';
@@ -60,6 +61,7 @@ const input: HomeInput = {
   toolCount: TOOL_LINKS.length,
 };
 const sections = homeSections(input);
+const shown = new Set(homeSlugs(homeContent(locale))); // articles already in the new top: not repeated below
 const stats = homeStats({ ...input, countiesWithData: COUNTIES.filter((c) => byCounty(all, c).length > 0).length });
 ---
 <Base title={L.title} description={L.description} locale={locale} canonicalPath={canonicalPath} wide>
@@ -83,7 +85,7 @@ const stats = homeStats({ ...input, countiesWithData: COUNTIES.filter((c) => byC
       case 'toolbox': return <ToolCards locale={locale} />;
       case 'scenarios': return <ScenarioCards locale={locale} scenarios={scenariosFor(locale)} />;
       case 'counties': return <CountyCards locale={locale} />;
-      case 'travel': return <>{life.length > 0 && <LifeCards locale={locale} guides={life} />}<TravelCards locale={locale} guides={guides} /></>;
+      case 'travel': return <>{life.length > 0 && <LifeCards locale={locale} guides={life} skip={shown} />}<TravelCards locale={locale} guides={guides} skip={shown} /></>;
       case 'recent': return <RecentCards locale={locale} items={recent} />;
       default: {
         const unhandled: never = id;
