@@ -182,9 +182,9 @@ A	Q25	P3	團購與預購退款：商家倒閉怎麼辦	消保處	todo
 A	R1	P1	牌照稅與燃料費：繳費期限、減免與分期	監理、地方稅務局	merged	house-land-tax-dates
 A	R2	P1	汽車強制險到期與投保：沒保被罰多少	保險發展中心	merged	compulsory-car-insurance-claim
 A	R3	P2	汽車第三人責任險與車體險怎麼選	金管會	todo	
-A	R4	P2	機車驗車與排氣檢驗：期限與費用	環境部、監理	todo	
-A	R5	P3	汽車定檢與換照：期限與流程	公路局	todo	
-A	R6	P2	車輛過戶與報廢：怎麼辦、要什麼文件	公路局	todo	
+A	R4	P2	機車驗車與排氣檢驗：期限與費用	環境部、監理	merged	vehicle-inspection-schedule
+A	R5	P3	汽車定檢與換照：期限與流程	公路局	done	vehicle-inspection-schedule
+A	R6	P2	車輛過戶與報廢：怎麼辦、要什麼文件	公路局	done	vehicle-transfer-scrap
 A	R7	P3	新手駕照考照：路考筆試流程與費用	公路局	todo	
 A	R8	P1	酒駕規定與罰則：測值、處分、補救	公路局	done	drunk-driving-penalties
 A	R9	P2	測速照相與罰單：被拍後的處理	公路局、警政署	merged	traffic-ticket-pay-appeal

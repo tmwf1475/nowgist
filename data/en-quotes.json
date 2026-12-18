@@ -1429,5 +1429,11 @@
  "主管機關應書面通知駕駛人於七日內補繳": "The authority writes giving 7 days to pay.",
  "汽車駕駛人於公共停車場，應依規劃之位置停放車輛": "Park in the designated spaces in public car parks.",
  "得向通行之汽車徵收通行費": "tolls may be collected from vehicles.",
- "汽車通行應徵收通行費之公路，未依第十條規定繳費者，徵收機關或營運單位應書面通知汽車所有人或駕駛人限期補繳": "Unpaid tolls are billed to the owner or driver with a deadline."
+ "汽車通行應徵收通行費之公路，未依第十條規定繳費者，徵收機關或營運單位應書面通知汽車所有人或駕駛人限期補繳": "Unpaid tolls are billed to the owner or driver with a deadline.",
+ "出廠年份未滿五年者，免予定期檢驗": "Vehicles under five years old are exempt.",
+ "汽車不依限期參加定期檢驗或臨時檢驗者，處汽車所有人新臺幣九百元以上一千八百元以下罰鍰": "Missing inspection: owner fined NT$900 to 1,800.",
+ "汽車應實施排放空氣污染物定期檢驗": "Vehicles must undergo periodic emissions testing.",
+ "汽車過戶登記應由讓與人與受讓人共同填具汽車過戶登記書": "The seller and buyer jointly complete the transfer form.",
+ "汽車因故停駛期限最多不得超過一年": "Suspension may not exceed one year.",
+ "汽車所有人或駕駛人應於向公路監理機關辦理車輛過戶、停駛、復駛、繳交牌照、註銷牌照、換發牌照或駕駛執照前，繳清其所有違反本條例第二章、第三章尚未結案之罰鍰。": "Clear all outstanding fines before transfer, suspension or plate changes."
 }

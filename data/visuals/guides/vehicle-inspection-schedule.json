@@ -1,0 +1,50 @@
+{
+ "source": "9050c41d7b8b1844",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "車輛定檢",
+    "items": [
+     [
+      "看指定日期",
+      "前後 1 個月"
+     ],
+     [
+      "繳清罰鍰",
+      "備行照"
+     ],
+     [
+      "不合格整修",
+      "1 個月覆驗"
+     ],
+     [
+      "排氣另驗",
+      "依公告"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Inspection",
+    "items": [
+     [
+      "Due date",
+      "±1 month"
+     ],
+     [
+      "Clear fines",
+      "Registration"
+     ],
+     [
+      "Fix",
+      "1 month"
+     ],
+     [
+      "Emissions",
+      "Announced"
+     ]
+    ]
+   }
+  }
+ ]
+}
