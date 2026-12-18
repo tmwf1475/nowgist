@@ -1,0 +1,50 @@
+{
+ "source": "7a817632477b9b85",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "開始運動",
+    "items": [
+     [
+      "每天 10 分鐘",
+      "先走路"
+     ],
+     [
+      "增加到 30 分",
+      "5 天"
+     ],
+     [
+      "累積 150 分",
+      "每週"
+     ],
+     [
+      "不適就停",
+      "看醫師"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Get moving",
+    "items": [
+     [
+      "10 minutes",
+      "Walk"
+     ],
+     [
+      "Up to 30",
+      "5 days"
+     ],
+     [
+      "150 minutes",
+      "Weekly"
+     ],
+     [
+      "Stop if unwell",
+      "Doctor"
+     ]
+    ]
+   }
+  }
+ ]
+}
