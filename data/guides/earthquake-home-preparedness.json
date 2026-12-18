@@ -1,0 +1,353 @@
+{
+ "slug": "earthquake-home-preparedness",
+ "title": "地震前後做什麼？家具固定、避難動作和震後檢查",
+ "description": "依消防署宣導整理趴下掩護穩住、睡覺時地震、家具固定、避難包和震後居家檢查。",
+ "region": "台灣",
+ "topic": "consumer",
+ "checked": "2026-12-18",
+ "summary": [
+  "記住趴下、掩護、穩住。",
+  "睡覺時遇地震先留在床上，用枕頭護頭頸。",
+  "平時固定家具、準備避難包。",
+  "震後先看人、瓦斯和結構。"
+ ],
+ "sections": [
+  {
+   "heading": "地震時的三步驟",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "趴下：壓低身體。",
+      "掩護：躲在堅固桌下或靠牆角，保護頭頸。",
+      "穩住：抓牢掩蔽物到搖晃停止。"
+     ],
+     "ordered": true,
+     "sources": [
+      "nfabag"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "不要在劇烈搖晃中跑向門口或樓梯。",
+     "sources": [
+      "nfabag"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "睡覺時遇到地震",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "劇烈搖晃時急著下床移動，反而可能被掉落物或翻倒的家具砸傷。轉身臉朝下趴著、縮起雙腳，用枕頭保護頭頸部，直到搖晃停止。",
+     "sources": [
+      "nfaeq"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "固定家具",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "高櫃、書櫃用 L 型鐵件或防傾倒配件固定在牆上。",
+      "重物放低處。",
+      "床頭和沙發上方不掛重物、不放易碎品。",
+      "電視、魚缸加固。"
+     ],
+     "ordered": false,
+     "sources": [
+      "nfabag"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "避難包放什麼",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "糧食飲水、禦寒保暖衣物、醫療和清潔用品；家有嬰幼兒加尿布、奶粉奶瓶、濕紙巾。和家人一起討論需要什麼，詳見緊急避難包專文。",
+     "sources": [
+      "nfabag"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "放在出門順手拿得到的地方。",
+      "定期檢查食物、水和藥品期限。",
+      "備一份聯絡人和常用藥清單。"
+     ],
+     "ordered": false,
+     "sources": [
+      "nfabag"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "和家人約定",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "約好震後怎麼聯絡、在哪集合；知道住家附近的避難收容處所和逃生路線。",
+     "sources": [
+      "nfabag"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "震後居家檢查",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "先確認家人受傷情況。",
+      "聞到瓦斯味：不開關電器、不點火，關瓦斯、開窗、到戶外通報。",
+      "看樑柱和牆有沒有明顯裂痕、傾斜；有疑慮就撤離並請專業評估。",
+      "檢查水電管線有無破損。",
+      "穿鞋行走，注意碎玻璃。"
+     ],
+     "ordered": true,
+     "sources": [
+      "nfabag"
+     ]
+    },
+    {
+     "type": "warn",
+     "text": "有餘震可能，受損建築不要再進去拿東西。",
+     "sources": [
+      "nfabag"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "需要撤離時",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "帶避難包走樓梯，不搭電梯；注意外牆掉落物，往空曠處或指定避難處所。",
+     "sources": [
+      "nfabag"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "打電話和訊息",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "有人受困或受傷撥 119。非緊急時少打電話、改傳訊息，把線路留給急難。",
+     "sources": [
+      "nfa119"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "高樓和外出中",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "在室內不搭電梯。",
+      "在街上遠離招牌、圍牆和電線。",
+      "開車時減速靠邊停。",
+      "在海邊遇強震，往高處走。"
+     ],
+     "ordered": false,
+     "sources": [
+      "nfabag"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "一個例子",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "半夜大搖晃，阿明轉身趴在床上用枕頭護頭，停了才穿鞋起身，先叫家人確認沒受傷，聞聞有無瓦斯味，看一下牆面，再決定是否撤離。",
+     "sources": [
+      "nfaeq"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "常見誤解",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "一是以為躲門框最安全；找堅固掩護物並保護頭頸更重要。二是以為小震不用準備。三是以為避難包買了就好；要定期更新。",
+     "sources": [
+      "nfabag"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "每年演練一次",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "挑一天和家人模擬趴下掩護穩住、走一次逃生路線、檢查避難包和家具固定件。",
+     "sources": [
+      "nfabag"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "分房間檢查清單",
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "位置",
+      "檢查"
+     ],
+     "rows": [
+      [
+       "臥室",
+       "床邊沒有高櫃、上方沒重物"
+      ],
+      [
+       "客廳",
+       "電視和櫃子固定"
+      ],
+      [
+       "廚房",
+       "櫥櫃門扣、重物放下層"
+      ],
+      [
+       "玄關",
+       "通道淨空、避難包就位"
+      ]
+     ],
+     "sources": [
+      "nfabag"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "照顧家中需要協助的人",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "有長輩、嬰幼兒、行動不便者，先分配誰負責誰；常用藥、輔具和聯絡資料放在固定位置。",
+     "sources": [
+      "nfabag"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "寵物",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "準備寵物的水、飼料、牽繩或提籠，避難時一起考慮，也先查收容所是否接受寵物。",
+     "sources": [
+      "nfabag"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "資訊來源",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "以中央氣象署和政府災防告警為準，不轉傳來路不明的預測訊息。",
+     "sources": [
+      "nfabag"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "停電停水時",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "手電筒和行動電源放固定處，存一些飲用水；不要在室內燃燒炭火取暖或煮食。",
+     "sources": [
+      "nfabag"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "工作場所和學校",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "知道公司和孩子學校的避難地點與接送方式；辦公桌下留一雙好走的鞋和一瓶水。",
+     "sources": [
+      "nfabag"
+     ]
+    }
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "要不要先開門？",
+   "a": "先保護自己，搖晃停止後再開門確保出口。",
+   "sources": [
+    "nfabag"
+   ]
+  },
+  {
+   "q": "租屋能固定家具嗎？",
+   "a": "先和房東確認打孔方式，或用免鑽孔的防傾倒配件。",
+   "sources": [
+    "nfabag"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "nfaeq",
+   "name": "內政部消防署公告：睡覺時發生地震要先留在床上",
+   "url": "https://www.nfa.gov.tw/cht/index.php?code=list&flag=detail&ids=21&article_id=16068",
+   "official": true,
+   "quotes": [
+    "轉身臉部朝下趴著、縮起雙腳，並用枕頭保護自己頭頸部"
+   ]
+  },
+  {
+   "id": "nfa119",
+   "name": "內政部消防署：119、112 報案專線",
+   "url": "https://www.nfa.gov.tw/cht/index.php?code=list&flag=detail&ids=66&article_id=795",
+   "official": true,
+   "quotes": [
+    "119是我國消防機關提供民眾於火災、急難救助發生時的報案專線。"
+   ]
+  },
+  {
+   "id": "nfabag",
+   "name": "內政部消防署公告：緊急避難包是什麼？要裝那些東西？",
+   "url": "https://www.nfa.gov.tw/cht/index.php?code=list&flag=detail&ids=21&article_id=12618",
+   "official": true,
+   "quotes": [
+    "趴下、掩護、穩住",
+    "像是糧食飲水、禦寒保暖衣物、醫療及清潔用品等"
+   ]
+  }
+ ],
+ "related": [
+  "emergency-go-bag",
+  "water-heater-co-safety"
+ ]
+}

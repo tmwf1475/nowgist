@@ -1,0 +1,50 @@
+{
+ "source": "5d2dcb071b5988c4",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "看懂保單",
+    "items": [
+     [
+      "分清險種",
+      "壽健傷年"
+     ],
+     [
+      "誠實告知",
+      "書面詢問"
+     ],
+     [
+      "查除外期",
+      "等待期"
+     ],
+     [
+      "繳費受益",
+      "定期檢視"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Read a policy",
+    "items": [
+     [
+      "Types",
+      "Four"
+     ],
+     [
+      "Disclose",
+      "Written"
+     ],
+     [
+      "Exclusions",
+      "Waiting"
+     ],
+     [
+      "Premiums",
+      "Review"
+     ]
+    ]
+   }
+  }
+ ]
+}

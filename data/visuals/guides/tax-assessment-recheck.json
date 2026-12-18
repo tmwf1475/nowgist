@@ -1,0 +1,50 @@
+{
+ "source": "a46604c4cc485bbd",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "補稅通知",
+    "items": [
+     [
+      "看通知",
+      "期限與稅額"
+     ],
+     [
+      "比對資料",
+      "找差異"
+     ],
+     [
+      "繳或復查",
+      "30 天"
+     ],
+     [
+      "留存紀錄",
+      "憑證利息"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Tax notice",
+    "items": [
+     [
+      "Read notice",
+      "Due date"
+     ],
+     [
+      "Compare",
+      "Find gap"
+     ],
+     [
+      "Pay or review",
+      "30 days"
+     ],
+     [
+      "Keep records",
+      "Proof"
+     ]
+    ]
+   }
+  }
+ ]
+}

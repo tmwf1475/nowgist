@@ -1,0 +1,50 @@
+{
+ "source": "2a08b2c44c593577",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "繼承登記",
+    "items": [
+     [
+      "死亡登記",
+      "取得謄本"
+     ],
+     [
+      "清查財產債務",
+      "考慮拋棄"
+     ],
+     [
+      "申報遺產稅",
+      "取得證明"
+     ],
+     [
+      "地政登記",
+      "6 個月內"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Inheritance registration",
+    "items": [
+     [
+      "Register death",
+      "Get transcripts"
+     ],
+     [
+      "List assets, debts",
+      "Consider renouncing"
+     ],
+     [
+      "File estate tax",
+      "Get certificate"
+     ],
+     [
+      "Land office",
+      "Within 6 months"
+     ]
+    ]
+   }
+  }
+ ]
+}

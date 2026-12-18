@@ -1,0 +1,50 @@
+{
+ "source": "0a2ef93f597de1bb",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "漏氣處理",
+    "items": [
+     [
+      "不開電源",
+      "動作輕"
+     ],
+     [
+      "關開關開窗",
+      "自然通風"
+     ],
+     [
+      "離開現場",
+      "大量通報"
+     ],
+     [
+      "瓦斯行檢修",
+      "定期檢查"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Gas leak",
+    "items": [
+     [
+      "No switches",
+      "Move gently"
+     ],
+     [
+      "Shut, open",
+      "Natural air"
+     ],
+     [
+      "Leave",
+      "Call if large"
+     ],
+     [
+      "Supplier",
+      "Inspect"
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "source": "165d06c060405f4d",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "垃圾處理",
+    "items": [
+     [
+      "查當地規定",
+      "分類時間"
+     ],
+     [
+      "分類打包",
+      "應回收另放"
+     ],
+     [
+      "大型物預約",
+      "清潔隊"
+     ],
+     [
+      "違規檢舉",
+      "留證據"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Waste",
+    "items": [
+     [
+      "Local rules",
+      "Times"
+     ],
+     [
+      "Sort",
+      "Recyclables"
+     ],
+     [
+      "Book bulky",
+      "Team"
+     ],
+     [
+      "Report",
+      "Evidence"
+     ]
+    ]
+   }
+  }
+ ]
+}

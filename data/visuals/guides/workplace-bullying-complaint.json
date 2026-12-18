@@ -1,0 +1,50 @@
+{
+ "source": "2d87ac7bf0516854",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "霸凌申訴",
+    "items": [
+     [
+      "記錄事實",
+      "日期與人"
+     ],
+     [
+      "向雇主申訴",
+      "公開管道"
+     ],
+     [
+      "最高負責人",
+      "改向縣市"
+     ],
+     [
+      "期限",
+      "3 年與 1 年"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Complaint",
+    "items": [
+     [
+      "Record",
+      "Dates, people"
+     ],
+     [
+      "Employer",
+      "Channel"
+     ],
+     [
+      "Top person",
+      "Go local"
+     ],
+     [
+      "Limits",
+      "3 and 1 years"
+     ]
+    ]
+   }
+  }
+ ]
+}

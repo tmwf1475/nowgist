@@ -1,0 +1,50 @@
+{
+ "source": "62e3e7d68ebc22d1",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "英檢流程",
+    "items": [
+     [
+      "對照能力",
+      "看官網"
+     ],
+     [
+      "聽讀先過",
+      "160 與 72"
+     ],
+     [
+      "加考說寫",
+      "人工閱卷"
+     ],
+     [
+      "查簡章要求",
+      "再報名"
+     ]
+    ]
+   },
+   "en": {
+    "title": "GEPT steps",
+    "items": [
+     [
+      "Match level",
+      "Official site"
+     ],
+     [
+      "Listening, reading",
+      "160, 72"
+     ],
+     [
+      "Speaking, writing",
+      "By raters"
+     ],
+     [
+      "Check need",
+      "Then enter"
+     ]
+    ]
+   }
+  }
+ ]
+}

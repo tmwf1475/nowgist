@@ -1,0 +1,50 @@
+{
+ "source": "ff3c9e4981acdbfd",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "查漏步驟",
+    "items": [
+     [
+      "關掉用水",
+      "全部"
+     ],
+     [
+      "看指針",
+      "是否轉動"
+     ],
+     [
+      "找水電修",
+      "留證明"
+     ],
+     [
+      "申請減免",
+      "合格條件"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Leak check",
+    "items": [
+     [
+      "Shut off",
+      "All"
+     ],
+     [
+      "Watch needle",
+      "Moving?"
+     ],
+     [
+      "Plumber",
+      "Keep proof"
+     ],
+     [
+      "Apply",
+      "Conditions"
+     ]
+    ]
+   }
+  }
+ ]
+}

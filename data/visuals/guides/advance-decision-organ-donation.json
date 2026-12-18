@@ -1,0 +1,50 @@
+{
+ "source": "961217c0131bd779",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "預立醫療決定",
+    "items": [
+     [
+      "預約諮商",
+      "指定醫療機構"
+     ],
+     [
+      "諮商核章",
+      "親屬參與"
+     ],
+     [
+      "公證或見證",
+      "擇一辦理"
+     ],
+     [
+      "健保卡註記",
+      "可隨時撤回"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Making the decision",
+    "items": [
+     [
+      "Book counselling",
+      "Approved hospital"
+     ],
+     [
+      "Counsel and stamp",
+      "Family attends"
+     ],
+     [
+      "Notary or witnesses",
+      "Either one"
+     ],
+     [
+      "Card note",
+      "Withdraw anytime"
+     ]
+    ]
+   }
+  }
+ ]
+}

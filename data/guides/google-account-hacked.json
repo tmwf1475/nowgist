@@ -1,0 +1,306 @@
+{
+ "slug": "google-account-hacked",
+ "title": "Google 帳戶或 Gmail 被盜怎麼辦？找回帳戶與後續清查步驟",
+ "description": "依 Google 帳戶說明整理被盜跡象、帳戶救援、檢查活動與陌生裝置、改相同密碼的服務、檢查付款方式。",
+ "region": "台灣",
+ "topic": "admin",
+ "checked": "2026-12-18",
+ "summary": [
+  "登不進去就走帳戶救援頁面。",
+  "看到不是本人的活動，選「否，不是我本人」。",
+  "用過相同密碼的網站和 App 也要改。",
+  "不要把驗證碼告訴任何人。"
+ ],
+ "sections": [
+  {
+   "heading": "可能被盜的跡象",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "帳戶、Gmail 或其他 Google 產品出現你沒印象的活動。",
+      "密碼或備援電話號碼被改掉。",
+      "出現不認識的裝置登入。",
+      "出現陌生的付款方式或扣款。"
+     ],
+     "ordered": false,
+     "sources": [
+      "g-hacked"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "不確定是不是盜用時，先到帳戶檢查活動，不要點信件裡的連結，自己開網頁登入。",
+     "sources": [
+      "g-hacked"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "步驟 1：登入或救援",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "登入你的 Google 帳戶；登不進去就前往帳戶救援頁面，盡可能回答相關問題。用以前常用的裝置和網路操作，比較容易想起答案。",
+     "sources": [
+      "g-hacked"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "步驟 2：檢查活動",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "查看最近的安全性活動。",
+      "有不是本人做的，選「否，不是我本人」並照畫面步驟保護帳戶。",
+      "檢查是否有陌生裝置，有就照步驟處理。",
+      "檢查備援電話和信箱是否還是自己的。"
+     ],
+     "ordered": true,
+     "sources": [
+      "g-hacked"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "步驟 3：改密碼的範圍",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "如果認為有人擅自登入，立即改 Google 帳戶密碼，以及和它用相同密碼的 App 與網站、用這個信箱聯絡你或登入的服務、還有在 Google 帳戶裡儲存密碼的網站。",
+     "sources": [
+      "g-hacked"
+     ]
+    },
+    {
+     "type": "warn",
+     "text": "先改信箱，再改銀行、購物、社群，因為信箱可以重設其他密碼。",
+     "sources": [
+      "g-hacked"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "檢查錢的部分",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "帳戶裡如果有儲存信用卡、金融卡或儲值卡，逐一確認；有不認識的付款方式就移除，並向銀行或發卡機構詢問可疑扣款。",
+     "sources": [
+      "g-hacked"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "電腦和手機清一清",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "可疑活動也可能來自有害軟體。Google 建議移除有害軟體、安裝並執行可信任的防毒軟體，必要時把電腦恢復原廠設定、重裝作業系統。",
+     "sources": [
+      "g-hacked"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "清完之後再改一次密碼，避免密碼又被記錄。",
+     "sources": [
+      "g-hacked"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "之後加強保護",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "開啟兩步驟驗證。",
+      "考慮建立密碼金鑰。",
+      "下載備用碼收好，不要給任何人。",
+      "不要把驗證碼告訴任何人，Google 不會打電話要你提供。"
+     ],
+     "ordered": false,
+     "sources": [
+      "g-2sv",
+      "g-passkey"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "有人冒充客服要驗證碼，就是詐騙；疑似詐騙可撥 165 查證。",
+     "sources": [
+      "g-2sv",
+      "npa165"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "通知身邊的人",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "帳戶被盜期間可能寄出假訊息，告訴常聯絡的人不要點近期從你帳號寄出的連結或匯款要求。",
+     "sources": [
+      "g-hacked"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "一個處理順序的例子",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "早上收到「有新裝置登入」的提醒，你沒換過手機：自己開 Google 帳戶檢查活動，選「否，不是我本人」；改密碼；移除不認識的裝置；看付款方式有沒有多出來；把用同一組密碼的購物網站也改掉；最後開兩步驟驗證。",
+     "sources": [
+      "g-hacked"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "清查表",
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "項目",
+      "要確認"
+     ],
+     "rows": [
+      [
+       "密碼與備援資料",
+       "是自己的"
+      ],
+      [
+       "登入裝置",
+       "都認得"
+      ],
+      [
+       "付款方式",
+       "沒有陌生的"
+      ],
+      [
+       "相同密碼的服務",
+       "都改了"
+      ],
+      [
+       "兩步驟驗證",
+       "已開啟"
+      ]
+     ],
+     "sources": [
+      "g-hacked",
+      "g-2sv"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "常見誤解",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "一是以為改了 Google 密碼就結束；共用同一組密碼的網站還是開著門。二是以為收到警示信點裡面的連結最快；應自己開網頁登入。三是以為沒有存信用卡就沒有風險；信箱裡的資料一樣能被拿去冒用。",
+     "sources": [
+      "g-hacked"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "家人的帳戶",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "幫長輩處理時，讓本人操作、你在旁邊看，不要代存密碼和驗證碼。處理完一起開兩步驟驗證，並把備援電話設成本人的號碼。",
+     "sources": [
+      "g-2sv",
+      "g-hacked"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "留下紀錄",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "記下發現的時間、看到的陌生裝置和扣款，並截圖。之後向銀行申訴或向警方說明時用得到。",
+     "sources": [
+      "g-hacked"
+     ]
+    }
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "救援失敗怎麼辦？",
+   "a": "依頁面指示再試，盡量用熟悉的裝置和地點；需要時查 Google 帳戶說明的其他做法，不要找自稱能代為找回的人付費。",
+   "sources": [
+    "g-hacked"
+   ]
+  },
+  {
+   "q": "只是收到登入提醒要理嗎？",
+   "a": "不是本人就選「否，不是我本人」並照步驟處理。",
+   "sources": [
+    "g-hacked"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "npa165",
+   "name": "內政部警政署保三總隊：防詐專區",
+   "url": "https://www.3spc.npa.gov.tw/ch/app/data/view?module=govinfo&id=18710&serno=e671597a-172b-4da1-b08a-bd0e77631fa9",
+   "official": true,
+   "quotes": [
+    "任何要求匯款💸、提供遊戲點數或身分🪪及金融證件💳的資訊，請先撥打165、110諮詢。"
+   ]
+  },
+  {
+   "id": "g-hacked",
+   "name": "Google 帳戶說明：保護遭到入侵或盜用的 Google 帳戶",
+   "url": "https://support.google.com/accounts/answer/6294825?hl=zh-Hant",
+   "official": true,
+   "quotes": [
+    "如果發現不是您本人所進行的活動，請選取「否，不是我本人」，然後按照畫面上的步驟保護帳戶安全。"
+   ]
+  },
+  {
+   "id": "g-2sv",
+   "name": "Google 帳戶說明：開啟兩步驟驗證功能",
+   "url": "https://support.google.com/accounts/answer/185839?hl=zh-Hant",
+   "official": true,
+   "quotes": [
+    "Google 不會透過通話要求您提供驗證碼。"
+   ]
+  },
+  {
+   "id": "g-passkey",
+   "name": "Google 帳戶說明：以密碼金鑰登入",
+   "url": "https://support.google.com/accounts/answer/13548313?hl=zh-Hant",
+   "official": true,
+   "quotes": [
+    "與密碼不同，密碼金鑰無法分享、複製、寫在紙上，也不會意外洩露給他人"
+   ]
+  }
+ ],
+ "related": [
+  "two-step-verification-passkeys",
+  "scammed-what-to-do",
+  "suspicious-sms-check-165"
+ ]
+}

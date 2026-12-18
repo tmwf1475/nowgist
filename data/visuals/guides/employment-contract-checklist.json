@@ -1,0 +1,50 @@
+{
+ "source": "c899ce964206444b",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "簽約檢查",
+    "items": [
+     [
+      "核對條件",
+      "廣告與口頭"
+     ],
+     [
+      "契約類型",
+      "定期或不定期"
+     ],
+     [
+      "限制條款",
+      "扣款年限競業"
+     ],
+     [
+      "留存副本",
+      "簽名版本"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Signing checks",
+    "items": [
+     [
+      "Match terms",
+      "Advert, talk"
+     ],
+     [
+      "Contract type",
+      "Fixed or open"
+     ],
+     [
+      "Restrictions",
+      "Deductions, service"
+     ],
+     [
+      "Keep copy",
+      "Signed version"
+     ]
+    ]
+   }
+  }
+ ]
+}

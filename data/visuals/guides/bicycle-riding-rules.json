@@ -1,0 +1,50 @@
+{
+ "source": "e8b7afcb26e36d6b",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "上路檢查",
+    "items": [
+     [
+      "檢查車況",
+      "煞車與燈"
+     ],
+     [
+      "走對位置",
+      "靠右"
+     ],
+     [
+      "守號誌與燈光",
+      "不滑手機"
+     ],
+     [
+      "不酒後騎",
+      "超標開罰"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Before riding",
+    "items": [
+     [
+      "Check bike",
+      "Brakes, lights"
+     ],
+     [
+      "Right place",
+      "Keep right"
+     ],
+     [
+      "Signals, lights",
+      "No phone"
+     ],
+     [
+      "No drinking",
+      "Fines apply"
+     ]
+    ]
+   }
+  }
+ ]
+}

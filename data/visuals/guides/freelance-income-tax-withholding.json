@@ -1,0 +1,50 @@
+{
+ "source": "176a5563250f3c2a",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "接案報稅",
+    "items": [
+     [
+      "確認類別",
+      "薪資或執業"
+     ],
+     [
+      "看扣繳",
+      "2,000 元內不扣"
+     ],
+     [
+      "保存憑單收據",
+      "備份"
+     ],
+     [
+      "年度合併",
+      "多退少補"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Freelance tax",
+    "items": [
+     [
+      "Classify",
+      "Salary or fees"
+     ],
+     [
+      "Withholding",
+      "Under 2,000"
+     ],
+     [
+      "Keep",
+      "Slips"
+     ],
+     [
+      "Return",
+      "Settle"
+     ]
+    ]
+   }
+  }
+ ]
+}

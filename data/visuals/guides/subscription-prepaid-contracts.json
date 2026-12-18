@@ -1,0 +1,50 @@
+{
+ "source": "d041f67260a5fd37",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "預付與訂閱",
+    "items": [
+     [
+      "看條款",
+      "退款與保證"
+     ],
+     [
+      "截圖廣告",
+      "留紀錄"
+     ],
+     [
+      "取消留證",
+      "防續扣"
+     ],
+     [
+      "申訴調解",
+      "15 日"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Prepaid and subscriptions",
+    "items": [
+     [
+      "Read terms",
+      "Refunds, guarantee"
+     ],
+     [
+      "Save ads",
+      "Records"
+     ],
+     [
+      "Cancel",
+      "Proof"
+     ],
+     [
+      "Complain",
+      "15 days"
+     ]
+    ]
+   }
+  }
+ ]
+}

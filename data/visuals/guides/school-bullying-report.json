@@ -1,0 +1,50 @@
+{
+ "source": "54a0a6752dc16e72",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "霸凌處理",
+    "items": [
+     [
+      "保全證據",
+      "截圖紀錄"
+     ],
+     [
+      "向學校檢舉",
+      "檢舉書"
+     ],
+     [
+      "調和或調查",
+      "2 個月"
+     ],
+     [
+      "不服陳情",
+      "30 天"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Bullying steps",
+    "items": [
+     [
+      "Keep proof",
+      "Screenshots"
+     ],
+     [
+      "Report",
+      "Written"
+     ],
+     [
+      "Mediate or probe",
+      "2 months"
+     ],
+     [
+      "Petition",
+      "30 days"
+     ]
+    ]
+   }
+  }
+ ]
+}

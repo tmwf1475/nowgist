@@ -1,0 +1,50 @@
+{
+ "source": "b6a95ebb1901cd9d",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "選月票",
+    "items": [
+     [
+      "算車資",
+      "一個月"
+     ],
+     [
+      "比價格",
+      "三區不同"
+     ],
+     [
+      "買卡加值",
+      "捷運臺鐵"
+     ],
+     [
+      "到期續購",
+      "看公告"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Pass",
+    "items": [
+     [
+      "Add fares",
+      "Monthly"
+     ],
+     [
+      "Compare",
+      "By region"
+     ],
+     [
+      "Buy",
+      "Stations"
+     ],
+     [
+      "Renew",
+      "Check notice"
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "source": "4544fe97381f1988",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "選園步驟",
+    "items": [
+     [
+      "查公告收費",
+      "學期前 1 個月"
+     ],
+     [
+      "參觀環境",
+      "人數與安全"
+     ],
+     [
+      "簽書面契約",
+      "看退費"
+     ],
+     [
+      "保存收據",
+      "接送確認"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Choosing",
+    "items": [
+     [
+      "Check fees",
+      "1 month ahead"
+     ],
+     [
+      "Visit",
+      "Size, safety"
+     ],
+     [
+      "Sign",
+      "Refund terms"
+     ],
+     [
+      "Keep receipts",
+      "Check pick-up"
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,773 @@
+list	id	priority	title	source	status	slug_or_reason
+A	L1	P2	年終獎金與績效獎金：要不要併入月薪投保、勞保費怎麼變	勞保局、勞動部	todo	
+A	L2	P1	兼職或打工的勞健保怎麼加：職業工會、投保單位、第二份工作	勞保局、健保署	done	freelancer-insurance-enrolment
+A	L3	P2	雙薪上班族的健保補充保費：兼職薪資何時被扣 2.11%	健保署	merged	nhi-supplementary-premium
+A	L4	P1	勞保投保級距調整：公司少報薪資怎麼查、怎麼申訴	勞保局、勞動部	done	labor-insurance-underreported-salary
+A	L5	P1	勞保 e 化服務：投保年資、勞保明細怎麼線上查	勞保局	done	labor-insurance-underreported-salary
+A	L6	P1	勞退個人專戶查詢與雇主提繳 6% 有沒有被少提	勞保局	done	labor-pension-account
+A	L7	P3	勞退基金收益與本金怎麼看：每年收益分配與試算	勞保局	todo	
+A	L8	P2	退休金請領條件：勞退新制 60 歲與提前、延後領	勞保局	merged	labor-pension-account
+A	L9	P2	特定行業與外送員、司機的勞保：職業工會與雇主投保差別	勞動部、勞保局	merged	freelancer-insurance-enrolment
+A	L10	P1	自由工作者如何投保：職業工會、勞保、健保、國民年金怎麼選	勞保局	merged	freelancer-insurance-enrolment
+A	L11	P2	接案與稿費的 9B、50 扣繳率與免扣繳門檻	財政部	done	freelance-income-tax-withholding
+A	L12	P2	執行業務所得報稅：成本費用率與帳簿查核怎麼選	財政部	todo	
+A	L13	P1	綜所稅級距與累進稅率：自己會落在哪一級	財政部	done	income-tax-brackets-2027
+A	L14	P2	薪資特別扣除額與身心障礙特別扣除額誰適用	財政部	done	special-deductions-guide
+A	L15	P2	教育學費、幼兒學前特別扣除額申報條件	財政部	done	special-deductions-guide
+A	L16	P2	長期照顧特別扣除額：誰能扣、要什麼證明	財政部	done	special-deductions-guide
+A	L17	P2	儲蓄投資特別扣除額（利息 27 萬）怎麼用	財政部	done	special-deductions-guide
+A	L18	P2	保險費與醫藥費列舉扣除：收據怎麼備、哪些不能扣	財政部	done	itemized-deductions-receipts
+A	L19	P2	捐贈列舉扣除：捐給誰可以扣、要什麼憑證	財政部	done	itemized-deductions-receipts
+A	L20	P2	購屋借款利息列舉扣除：條件與申報方式	財政部	done	itemized-deductions-receipts
+A	L21	P2	報稅常見錯誤整理：被補稅或被罰的 10 個原因	財政部	merged	tax-assessment-recheck
+A	L22	P2	報稅後被通知補件或補稅：回覆與申復步驟	財政部	done	tax-assessment-recheck
+A	L23	P3	結算申報電腦試算 vs 稅額試算：兩種申報方式差在哪	財政部	todo	
+A	L24	P2	夫妻分開報稅還是合併報稅：怎麼比較才划算	財政部	done	spouses-tax-filing-methods
+A	L25	P2	海外匯入款項與贈與稅：每年免稅額與申報時間	財政部	done	gift-tax-basics
+A	L26	P2	父母給的錢要報贈與稅嗎：購屋、結婚贈與的規定	財政部	done	gift-tax-basics
+A	L27	P3	勞工保險紓困與延緩繳費：公司欠繳保費時怎麼辦	勞保局	done	unpaid-wage-guarantee-fund
+A	L28	P2	工資墊償基金與公司倒閉欠薪的求助順序	勞動部	done	unpaid-wage-guarantee-fund
+A	L29	P1	試用期的權利：能不能不給付、能不能隨時解僱	勞動部	done	dismissal-probation-rules
+A	L30	P2	競業禁止條款：什麼情況有效、離職後多久	勞動部	done	non-compete-clause
+A	M1	P1	結婚登記流程：需要文件、證人、登記日期	戶政司	done	marriage-registration
+A	M2	P2	結婚後要改的 12 件事：戶籍、保險、銀行、勞退	戶政司	done	after-marriage-checklist
+A	M3	P3	跨國婚姻登記：外籍配偶文件與驗證	戶政司、外交部	todo	
+A	M4	P1	離婚怎麼辦：兩願離婚與裁判離婚流程	司法院、戶政司	done	divorce-guide
+A	M5	P2	離婚後子女監護權與扶養費怎麼定	司法院	done	divorce-guide
+A	M6	P2	婚前財產與夫妻財產制：法定財產制與約定	法務部	done	marital-property-regime
+A	M7	P1	懷孕時要做的事：產檢、媽媽手冊、職場權益	國健署	todo	
+A	M8	P1	孕期職場保障：調職、不得解僱、產檢假規定	勞動部	done	pregnancy-work-rights
+A	M9	P2	哺乳室與哺乳時間：雇主要提供什麼	勞動部	done	pregnancy-work-rights
+A	M10	P1	新生兒報戶口與健保加保：時限與流程	戶政司、健保署	merged	newborn-checklist
+A	M11	P3	孩子姓名登記：改名、從母姓規定	戶政司	done	change-name-rules
+A	M12	P1	家庭照顧假與請假規定：家人生病怎麼請	勞動部	done	taiwan-leave-days
+A	M13	P1	生理假與病假規定：薪資、年度計算、診斷證明	勞動部	done	taiwan-leave-days
+A	M14	P1	婚假、喪假、公傷病假天數整理	勞動部	done	taiwan-leave-days
+A	M15	P1	育兒津貼與托育補助怎麼選：公托、準公共、保母	衛福部	todo	
+A	M16	P2	幼兒園入學流程：報名、抽籤、公私立比較	教育部	skipped	報名與抽籤流程依各縣市公告，未取得可引用的官方說明
+A	M17	P2	孩子入學戶籍與學區：遷戶口要注意什麼	教育局	done	school-enrolment-special-education
+A	M18	P2	監護宣告與輔助宣告：長輩失智後怎麼處理財產	司法院	done	adult-guardianship-assistance
+A	M19	P2	預立醫療決定與安寧緩和：怎麼簽、怎麼註記健保卡	衛福部	done	advance-decision-organ-donation
+A	M20	P3	器官捐贈同意書與註記：流程與注意	衛福部	done	advance-decision-organ-donation
+A	M21	P2	遺囑怎麼寫才有效：自書、公證、密封	法務部	done	inheritance-shares-wills
+A	M22	P1	遺產分配與特留分：法定繼承人順位怎麼算	法務部	done	inheritance-shares-wills
+A	M23	P1	銀行存款繼承：領取流程與需要的文件	金管會、各銀行	done	bank-deposit-inheritance
+A	M24	P1	房屋與土地繼承登記：期限與罰款	地政司	done	inheritance-property-registration
+A	M25	P2	勞保與國保死亡給付怎麼比：家屬能領哪一種	勞保局	done	death-benefits-labor-national-pension
+A	M26	P1	父母年老照顧安排：長照 vs 外籍看護 vs 機構比較	勞動部、衛福部	merged	choosing-care-institution
+A	M27	P2	申請外籍看護工：資格、流程與費用	勞動部	done	foreign-caregiver-application
+A	M28	P2	敬老福利整理：敬老卡、愛心卡、重陽禮金	各縣市	todo	
+A	M29	P2	身心障礙證明鑑定流程：怎麼申請、換證	衛福部	merged	long-term-care-apply
+A	N1	P1	Google 帳號被盜：怎麼找回與檢查登入裝置	Google 說明	done	google-account-hacked
+A	N2	P1	Facebook 帳號被盜與被盜用：找回與回報流程	Meta 說明	skipped	臉書官方說明頁無法取得文字來源
+A	N3	P1	Instagram 帳號被盜：找回與通知好友	Meta 說明	skipped	未取得可引用的官方說明
+A	N4	P1	LINE 帳號被盜用：找回、通知好友、防再被盜	LINE 說明	skipped	LINE官方說明頁無法取得文字來源
+A	N5	P1	兩步驟驗證怎麼設：Google、LINE、銀行 App 對照	各平台	done	two-step-verification-passkeys
+A	N6	P2	Passkey 通行密鑰是什麼：怎麼設、換手機怎麼辦	Google、Apple	merged	two-step-verification-passkeys
+A	N7	P2	密碼管理員怎麼選與怎麼設：瀏覽器內建比較	各平台	skipped	本批未取得可引用的官方說明（內容未涵蓋於併篇文章）
+A	N8	P1	iPhone 備份：iCloud 與電腦備份怎麼選	Apple 支援	done	iphone-backup-icloud-storage
+A	N9	P1	Android 換手機搬資料步驟	Google 支援	skipped	未取得可引用的官方說明
+A	N10	P2	電腦檔案備份：3-2-1 原則與實作	—	skipped	本批未取得可引用的官方說明（內容未涵蓋於併篇文章）
+A	N11	P1	手機遺失：立即停話、鎖定、找回、報案	電信業者、Apple、Google	done	lost-phone-find-lock
+A	N12	P1	手機被偷後的金融與帳號止損清單	警政署、銀行	merged	lost-phone-find-lock
+A	N13	P2	iPhone 容量不足：怎麼清、哪些可刪	Apple 支援	merged	iphone-backup-icloud-storage
+A	N14	P3	Android 容量不足：清理與雲端搬移	Google 支援	skipped	未取得可引用的官方說明
+A	N15	P2	公共 Wi-Fi 安全：什麼時候需要 VPN	—	skipped	未取得可引用的官方說明
+A	N16	P1	假檢警詐騙：流程、話術與官方不會做的事	165 反詐騙	done	fake-police-prosecutor-scam
+A	N17	P1	假投資與殺豬盤：特徵與求助流程	165 反詐騙	done	investment-scam-warning-signs
+A	N18	P1	解除分期付款詐騙（假客服）：怎麼辨識	165 反詐騙	done	online-shopping-installment-scam
+A	N19	P1	網拍與二手交易詐騙：7-11 賣貨便等平台怎麼查	165、消保處	merged	online-shopping-installment-scam
+A	N20	P1	假物流、包裹簡訊與釣魚連結怎麼辨	165 反詐騙	merged	suspicious-sms-check-165
+A	N21	P1	銀行 App 與帳戶被盜刷：通報與申訴流程	金管會、銀行	skipped	未取得可引用的官方申訴流程
+A	N22	P2	警示帳戶與帳戶被凍結：原因與解除	金管會、警政署	merged	scammed-what-to-do
+A	N23	P2	出借人頭帳戶的法律風險：求職陷阱	警政署	done	mule-account-job-scam
+A	N24	P1	求職詐騙：高薪打字員、代操、海外工作警訊	勞動部、165	merged	mule-account-job-scam
+A	N25	P2	租屋與買房詐騙：假房東、假仲介怎麼查	內政部、165	todo	
+A	N26	P1	長輩防詐：家人先設定的 5 件事	165 反詐騙	merged	fake-police-prosecutor-scam
+A	N27	P3	兒童與青少年網路安全：家長設定與詐騙	教育部	skipped	未取得可引用的官方說明
+A	N28	P2	深偽 AI 換臉與語音詐騙：怎麼防	165 反詐騙	skipped	未取得可引用的官方說明
+A	N29	P2	AI 使用個資風險：哪些資料不要貼	數發部	skipped	未取得可引用的官方說明
+A	N30	P3	用 AI 整理文件與看懂扣繳憑單：正確用法與限制	—	skipped	未取得可引用的官方說明
+A	N31	P2	自然人憑證與行動自然人憑證申辦與用途	內政部	done	citizen-digital-certificate
+A	N32	P3	TW FidO 與數位身分驗證怎麼用	數發部	merged	citizen-digital-certificate
+A	N33	P2	個資外洩後的處理清單	數發部	merged	scammed-what-to-do
+A	O1	P1	日本機場退稅 Kiosk 流程：還需要排隊嗎	日本觀光廳、JNTO	merged	japan-tax-free-refund
+A	O2	P3	日本電車禮儀與搭乘規則：新手常犯錯	各鐵道公司	merged	suica-card
+A	O3	P2	日本計程車與 Go、Uber 叫車 App 怎麼用	各營運公司	merged	suica-card
+A	O4	P1	日本新幹線訂票：智慧 EX、e5489 怎麼選	JR 各社	skipped	內容取決於民間業者服務、費率常變，沒有可逐字引用的政府依據，本次未寫
+A	O5	P2	日本 IC 卡行動版：Apple 錢包與 Suica 儲值	JR 東日本	merged	suica-card
+A	O6	P2	日本投幣式置物櫃與行李寄送：黑貓與機場配送	各公司	skipped	內容取決於民間業者服務、費率常變，沒有可逐字引用的政府依據，本次未寫
+A	O7	P2	日本便利商店與藥妝購物：免稅商品與消耗品封袋	日本觀光廳	merged	japan-tax-free-refund
+A	O8	P1	日本入境攜帶藥品：處方藥與感冒藥限制	厚生勞動省、日本海關	merged	japan-customs-limits
+A	O9	P3	日本電子機器與行動電源搭機規定	各航空公司	merged	power-bank-on-planes
+A	O10	P1	日本 eSIM 與漫遊與網卡比較	各電信	skipped	內容取決於民間業者服務、費率常變，沒有可逐字引用的政府依據，本次未寫
+A	O11	P3	日本機場與入境所需時間：VJW 後可省多少	日本法務省	skipped	內容取決於民間業者服務、費率常變，沒有可逐字引用的政府依據，本次未寫
+A	O12	P3	日本飯店與民宿規定：民泊、押金、噪音	觀光廳	merged	japan-accommodation-tax
+A	O13	P3	日本溫泉與公共澡堂規則：禮儀與常見疑問	各設施	merged	japan-onsen-tattoo
+A	O14	P3	日本餐廳小費與服務費：不用給的原因與例外	JNTO	todo	
+A	O15	P2	日本生病與就醫：旅客怎麼看診、怎麼申請核退	JNTO、健保署	merged	japan-emergency
+A	O16	P2	日本地震與颱風：旅客應變與通報 App	氣象廳、JNTO	merged	japan-emergency
+A	O17	P3	日本和服、神社寺廟參拜禮儀	各神社	todo	
+A	O18	P2	日本打工度假簽證：台灣資格與申請	交流協會	todo	
+A	O19	P3	日本留學與長期簽證：台灣人怎麼申請	交流協會	todo	
+A	O20	P2	日本機票與行李重量規定：廉航常見加價	各航空	skipped	內容取決於民間業者服務、費率常變，沒有可逐字引用的政府依據，本次未寫
+A	O21	P2	日本楓葉預測與賞楓時間表	日本氣象協會	merged	japan-sakura-2027
+A	O22	P3	日本煙火大會與祭典日程：怎麼查、怎麼訂位	各主辦方	skipped	內容取決於民間業者服務、費率常變，沒有可逐字引用的政府依據，本次未寫
+A	P1	P1	韓國退稅：即時退稅與事後退稅怎麼選	韓國關稅廳、各退稅公司	merged	korea-customs
+A	P2	P1	韓國 K-ETA 台灣免辦？現況與常見誤會	K-ETA 官網	merged	korea-e-arrival
+A	P3	P1	韓國 eSIM 與 Wi-Fi 蛋與漫遊比較	各電信	skipped	內容取決於民間業者服務、費率常變，沒有可逐字引用的政府依據，本次未寫
+A	P4	P2	韓國地鐵與 Naver Map、Kakao Map 使用教學	官方 App	skipped	內容取決於民間業者服務、費率常變，沒有可逐字引用的政府依據，本次未寫
+A	P5	P3	韓國叫車與 Kakao T 使用	Kakao	skipped	內容取決於民間業者服務、費率常變，沒有可逐字引用的政府依據，本次未寫
+A	P6	P1	韓國帶回台灣的禁帶與限量：泡菜、肉製品	防檢署、關務署	merged	korea-customs
+A	P7	P3	韓國醫美與藥局購藥旅客注意	食藥署	todo	
+A	P8	P1	泰國 TDAC 入境卡以外：落地簽、免簽天數	泰國外交部	merged	thailand-arrival-card
+A	P9	P2	泰國 eSIM、GrabTaxi、Bolt 使用	官方	skipped	內容取決於民間業者服務、費率常變，沒有可逐字引用的政府依據，本次未寫
+A	P10	P2	泰國購物退稅 VAT Refund 流程	泰國稅務局	merged	thailand-arrival-card
+A	P11	P1	越南電子簽證 E-visa 申請與台灣免簽現況	越南移民局	merged	southeast-asia-visas
+A	P12	P3	越南 Grab 與支付：現金與 QR	官方	skipped	內容取決於民間業者服務、費率常變，沒有可逐字引用的政府依據，本次未寫
+A	P13	P1	新加坡入境 SG Arrival Card 填寫	ICA	merged	southeast-asia-visas
+A	P14	P2	新加坡交通 EZ-Link、SimplyGo 與信用卡搭乘	LTA	todo	
+A	P15	P1	馬來西亞 MDAC 入境卡填寫	馬來西亞移民局	merged	southeast-asia-visas
+A	P16	P2	菲律賓 eTravel 入境登記與免簽天數	官方	merged	southeast-asia-visas
+A	P17	P3	印尼峇里島以外：落地簽與入境規定	印尼移民局	merged	southeast-asia-visas
+A	P18	P2	香港入境：台灣旅客規定與八達通	港府	merged	china-travel-permit
+A	P19	P3	澳門入境與交通：免簽、巴士、輕軌	澳門政府	merged	china-travel-permit
+A	P20	P1	中國入境：台胞證電子版與落地簽	陸委會、國台辦	merged	china-travel-permit
+A	P21	P2	中國大陸支付：支付寶、微信對台灣旅客	各平台	merged	china-mobile-pay
+A	P22	P1	歐洲申根 90/180 天規則怎麼算	歐盟	merged	europe-ees-etias
+A	P23	P2	歐洲火車 Eurail 與單程票怎麼買	各鐵路	merged	car-rental-abroad
+A	P24	P3	歐洲電源插座、時差與緊急電話	歐盟	todo	
+A	P25	P1	美國 ESTA 以外：入境審查與海關申報	CBP	merged	usa-esta
+A	P26	P2	美國租車與國際駕照：台灣駕照可否直接開	各州	todo	
+A	P27	P3	美國小費文化與稅外加：怎麼算	—	todo	
+A	P28	P2	加拿大與紐西蘭 NZeTA：台灣旅客入境	紐西蘭移民局	merged	canada-eta
+A	P29	P2	澳洲打工度假：台灣資格與申請	澳洲內政部	todo	
+A	P30	P3	杜拜與中東入境：電子簽與禁帶品	各國政府	merged	turkey-evisa
+A	P31	P1	出國前 30 天檢查表：護照、保險、手機、金融	外交部	todo	
+A	P32	P1	海外刷卡手續費：Visa/Master/JCB 組成與 DCC	各銀行、金管會	merged	atm-abroad-fees
+A	P33	P1	外幣換匯：銀行、機場、網路預約怎麼選	各銀行	todo	
+A	P34	P1	旅平險怎麼買：保額、不便險與信用卡附贈	金管會	merged	travel-insurance-types
+A	P35	P1	海外就醫與核退：收據與申請文件	健保署	merged	travel-insurance-types
+A	P36	P2	海外遺失信用卡與提款卡：緊急補發	各銀行	todo	
+A	P37	P2	海外手機漫遊費用爆表怎麼避免	各電信、NCC	merged	atm-abroad-fees
+A	P38	P2	國外駕照翻譯與台灣駕照國際使用：免辦國際駕照的國家	公路局	merged	japan-driving-license
+A	P39	P2	行李託運與手提規定：液體、電池、刀具	民航局	merged	power-bank-on-planes
+A	P40	P2	機票改期退票規定：航空公司與旅行社差在哪	民航局	skipped	內容取決於民間業者服務、費率常變，沒有可逐字引用的政府依據，本次未寫
+A	P41	P2	旅遊契約與旅行社糾紛：怎麼申訴	交通部觀光署	merged	hotel-booking-cancel
+A	Q1	P1	電費級距與夏月電價怎麼算	台電	skipped	現行電價表為無法抽取文字的PDF或網頁阻擋，未能逐字引用
+A	Q2	P2	時間電價與三段式電價：誰適合、怎麼申請	台電	skipped	現行時間電價表未能逐字引用
+A	Q3	P1	冷氣、冰箱用電量與每月電費估算	能源署	skipped	用電量估算無單一官方依據
+A	Q4	P2	家電能源效率分級與補助	能源署	todo	
+A	Q5	P1	電動機車與電動車購車補助比較	環境部、地方環保局	todo	
+A	Q6	P2	電動車充電費用與家用充電樁申請	台電、能源署	todo	
+A	Q7	P3	太陽能與住宅節電補助：資格與申請	能源署	todo	
+A	Q8	P3	水費計算與節水撇步	台水	todo	
+A	Q9	P3	瓦斯費計算與天然氣、桶裝瓦斯比較	能源署	todo	
+A	Q10	P2	手機與網路資費怎麼選：吃到飽與月租比較	NCC、各電信	todo	
+A	Q11	P2	電信門號攜碼與解約金：流程與費用	NCC	todo	
+A	Q12	P3	信用卡繳費優惠與年費減免：怎麼看條件	各銀行	merged	credit-card-statement-basics
+A	Q13	P1	信用卡循環利息怎麼算：最低應繳的陷阱	金管會	done	credit-card-statement-basics
+A	Q14	P1	信用卡分期與卡債協商：前置協商流程	金融聯合徵信中心、金管會	done	debt-clearance-negotiation
+A	Q15	P1	聯徵與信用評分：怎麼查、怎麼改善	聯徵中心	done	credit-report-jcic
+A	Q16	P2	房貸提前還款與轉貸：違約金與試算	各銀行	todo	
+A	Q17	P3	定存、高利活存與數位帳戶利率怎麼比	各銀行	todo	
+A	Q18	P2	電子支付與行動支付：街口、LINE Pay、悠遊付怎麼選	金管會	todo	
+A	Q19	P2	電子發票載具與雲端發票：歸戶與中獎領取	財政部	merged	uniform-invoice-lottery
+A	Q20	P1	網購退換貨規定：不適用七天鑑賞期的商品	消保處	merged	seven-day-return-right
+A	Q21	P1	消費爭議申訴：1950、消保官、調解怎麼走	消保處	merged	consumer-dispute-complaint
+A	Q22	P2	訂閱制陷阱：怎麼取消、被扣款怎麼辦	消保處	merged	subscription-prepaid-contracts
+A	Q23	P3	二手車與中古屋交易糾紛：先查什麼	消保處	merged	product-defect-warranty
+A	Q24	P3	家電保固與延長保固：保固期怎麼算	經濟部	done	product-defect-warranty
+A	Q25	P3	團購與預購退款：商家倒閉怎麼辦	消保處	done	subscription-prepaid-contracts
+A	R1	P1	牌照稅與燃料費：繳費期限、減免與分期	監理、地方稅務局	merged	house-land-tax-dates
+A	R2	P1	汽車強制險到期與投保：沒保被罰多少	保險發展中心	merged	compulsory-car-insurance-claim
+A	R3	P2	汽車第三人責任險與車體險怎麼選	金管會	done	car-insurance-compulsory-voluntary
+A	R4	P2	機車驗車與排氣檢驗：期限與費用	環境部、監理	merged	vehicle-inspection-schedule
+A	R5	P3	汽車定檢與換照：期限與流程	公路局	done	vehicle-inspection-schedule
+A	R6	P2	車輛過戶與報廢：怎麼辦、要什麼文件	公路局	done	vehicle-transfer-scrap
+A	R7	P3	新手駕照考照：路考筆試流程與費用	公路局	done	driving-test-basics
+A	R8	P1	酒駕規定與罰則：測值、處分、補救	公路局	done	drunk-driving-penalties
+A	R9	P2	測速照相與罰單：被拍後的處理	公路局、警政署	merged	traffic-ticket-pay-appeal
+A	R10	P2	高速公路電子收費 eTag：計費與欠費補繳	遠通	done	highway-toll-etag
+A	R11	P2	停車費與違停申訴：被拖吊怎麼領車	地方交通局	done	parking-towing-rules
+A	R12	P3	機車與汽車保險理賠：怎麼準備	各保險公司	merged	insurance-claim-steps
+A	R13	P1	大眾運輸月票與通勤優惠：TPASS 範圍	交通部	done	tpass-commuter-pass-basics
+A	R14	P2	高鐵與台鐵訂票退票規則	高鐵、台鐵	done	thsr-booking-refund-change
+A	S1	P1	租屋契約注意事項：押金、提前解約、修繕	內政部	merged	rental-deposit-termination
+A	S2	P2	租賃住宅專案：房東租稅優惠與租客權益	財政部、內政部	todo	
+A	S3	P1	買房稅費總整理：契稅、土增稅、代書費	財政部	merged	house-land-tax-dates
+A	S4	P2	房屋買賣流程與履約保證	內政部	todo	
+A	S5	P1	青年安心成家貸款資格	內政部	todo	
+A	S6	P1	社會住宅申請資格與抽籤	內政部	done	social-housing-basics
+A	S7	P2	房屋稅自用住宅稅率與申請	地方稅務局	merged	house-land-tax-dates
+A	S8	P2	土地增值稅：自用住宅優惠怎麼申請	地方稅務局	done	land-value-increment-tax
+A	S9	P2	房貸月付金與利率試算：固定與機動利率比較	各銀行	todo	
+A	S10	P3	水電瓦斯、網路搬家過戶流程	各公司	merged	moving-household-checklist
+A	S11	P3	社區大樓管理費與爭議處理	內政部	done	condo-fee-arrears
+A	S12	P3	裝修與室內設計契約：規格、分期付款	消保處	todo	
+A	T1	P2	健保卡遺失補辦與健保 App	健保署	done	nhi-card-lost-replace
+A	T2	P2	健保欠費、停保與復保：分期與紓困	健保署	merged	health-insurance-arrears
+A	T3	P1	重大傷病卡申請資格與流程	健保署	merged	nhi-copayment
+A	T4	P2	掛號費與部分負擔：哪些情況可免	健保署	merged	nhi-copayment
+A	T5	P3	自費醫材與健保給付：怎麼申請	健保署	done	nhi-special-materials-self-pay
+A	T6	P2	住院與出院準備：醫療險理賠文件怎麼備	各保險公司	merged	insurance-claim-steps
+A	T7	P2	實支實付與日額型醫療險差別	金管會	todo	
+A	T8	P1	長照 2.0 申請與補助	衛福部	merged	long-term-care-apply
+A	T9	P2	成人預防保健與癌症篩檢：資格與預約	國健署	merged	adult-health-check
+A	T10	P3	病歷申請與影像複製：流程與費用	衛福部	done	medical-records-request
+A	U1	P1	退休前 10 年準備清單：勞保、勞退、國保、健保怎麼銜接	勞保局、勞動部	done	retirement-transition-checklist
+A	U2	P1	勞保老年年金 vs 一次領：請領前怎麼比較（試算以官方為準）	勞保局	merged	labor-old-age-benefit
+A	U3	P2	延後請領與提前請領老年年金：加減給規則	勞保局	merged	labor-old-age-benefit
+A	U4	P2	勞保年金與國民年金可否同時領：重複請領限制	勞保局	merged	national-pension-premium
+A	U5	P1	退休後的健保：眷屬、投保身分與保費怎麼變	健保署	merged	retirement-transition-checklist
+A	U6	P2	退休後的收入與稅：年金、利息、股利要不要報稅	財政部	todo	
+A	U7	P3	年金與退休金試算題庫：常見 5 種組合怎麼算	勞保局	merged	retirement-transition-checklist
+A	U8	P1	長照 2.0 服務項目一覽：居家、日照、喘息、交通	衛福部	merged	long-term-care-service-types
+A	U9	P1	長照失能等級（CMS）評估怎麼進行：照管專員到府評估	衛福部	merged	long-term-care-apply
+A	U10	P2	長照照顧費用與部分負擔：低收、中低收減免	衛福部	todo	
+A	U11	P2	喘息服務怎麼申請：居家與機構喘息比較	衛福部	merged	long-term-care-service-types
+A	U12	P2	日間照顧中心與社區據點怎麼選：怎麼查、怎麼參觀	衛福部	done	choosing-care-institution
+A	U13	P1	住宿式機構怎麼挑：護理之家、養護機構、長照機構差別	衛福部	merged	choosing-care-institution
+A	U14	P2	機構住宿費用與補助：如何查評鑑與收費	衛福部	merged	choosing-care-institution
+A	U15	P2	輔具租借與居家無障礙改善補助	衛福部、地方政府	todo	
+A	U16	P2	失智症照顧資源：確診後的福利與據點	衛福部	todo	
+A	U17	P2	照顧者的支持：家庭照顧者喘息與請假、留停	衛福部、勞動部	done	family-caregiver-support
+A	U18	P3	長照保險規劃與討論：現行制度與保險給付差別	金管會、衛福部	todo	
+A	U19	P3	退休後的居家安全與防詐：長輩金融安排	金管會、165	todo	
+A	V1	P1	個人接案要不要成立公司或行號：登記方式比較	經濟部、財政部	done	sole-proprietorship-vs-company
+A	V2	P1	商業登記流程：獨資、合夥、公司差別與費用	經濟部商工登記	merged	sole-proprietorship-vs-company
+A	V3	P1	統一編號與稅籍登記：申請順序與時間	財政部	merged	business-tax-invoice-basics
+A	V4	P1	小規模營業人與免用統一發票：門檻與稅額	財政部	done	business-tax-invoice-basics
+A	V5	P1	營業稅申報：每兩個月一次怎麼報	財政部	merged	business-tax-invoice-basics
+A	V6	P1	開立發票與收據：電子發票、收據、免開發票情形	財政部	merged	business-tax-invoice-basics
+A	V7	P2	營所稅（營利事業所得稅）怎麼申報：暫繳與結算	財政部	done	profit-enterprise-tax-books
+A	V8	P3	營所稅暫繳：9 月申報的條件與怎麼算	財政部	merged	profit-enterprise-tax-books
+A	V9	P2	合法節稅：費用認列與常見不能扣的項目	財政部	merged	profit-enterprise-tax-books
+A	V10	P2	帳簿憑證保存：要留多久、發票怎麼整理	財政部	merged	profit-enterprise-tax-books
+A	V11	P1	接案報價與合約：必備條款、著作權與驗收	經濟部、消保處	todo	
+A	V12	P1	接案收款：款項沒收到怎麼催、存證信函、支付命令	司法院	done	payment-order-collect-debt
+A	V13	P2	勞務報酬單與扣繳憑單怎麼處理：個人接案怎麼報	財政部	merged	freelance-income-tax-withholding
+A	V14	P1	創業貸款與補助：青創貸款、微型創業鳳凰	經濟部、勞動部	todo	
+A	V15	P1	創業初期的勞健保與員工聘僱：第一個員工要辦什麼	勞保局、勞動部	todo	
+A	V16	P1	網拍與電商賣家：何時要辦稅籍、何時要開發票	財政部	merged	business-tax-invoice-basics
+A	V17	P2	跨境接案與海外收款：外幣所得與申報	財政部	todo	
+A	V18	P2	擺攤與市集創業：攤販登記、食品衛生、營業稅	地方政府、衛福部	todo	
+A	V19	P3	商標與品牌登記：怎麼查詢、申請與費用	智慧財產局	done	trademark-registration-basics
+A	W1	P1	外籍配偶入境與居留簽證：流程與所需文件	移民署、外交部	done	foreign-spouse-residency
+A	W2	P1	外籍配偶居留證與外僑居留證換發	移民署	merged	foreign-spouse-residency
+A	W3	P1	外籍配偶申請歸化：條件、流程與考試	移民署	merged	foreign-spouse-naturalization
+A	W4	P1	永久居留申請：資格、財力證明與申請方式	移民署	done	permanent-residency-conditions
+A	W5	P1	外籍配偶在台工作：是否需要工作許可	勞動部、移民署	merged	foreign-spouse-residency
+A	W6	P1	新住民加入健保與全民健保欠費處理	健保署	merged	health-insurance-arrears
+A	W7	P2	新住民子女教育：入學、課輔與母語課	教育部	todo	
+A	W8	P2	外籍配偶生活適應輔導與家庭服務中心	移民署	todo	
+A	W9	P2	新住民基金補助：語言與技能訓練	移民署	todo	
+A	W10	P1	外籍配偶遭遇家暴：保護令、庇護、通報管道	衛福部、移民署	merged	domestic-violence-protection-order
+A	W11	P1	離婚後外籍配偶的居留與權益：能不能繼續留在台灣	移民署	merged	foreign-spouse-naturalization
+A	W12	P2	外籍配偶的所得稅：居住天數與申報	財政部	todo	
+A	W13	P3	新住民語言與翻譯資源：官方通譯與多語文件	移民署	todo	
+A	W14	P2	外籍配偶開戶與金融服務：銀行開戶文件	金管會、各銀行	todo	
+A	W15	P2	外籍配偶考駕照與換照：外國駕照可否換台灣	公路局	todo	
+A	W16	P2	外籍配偶與家人探親簽證：邀請函與申請	外交部、移民署	todo	
+A	W17	P2	新住民子女國籍與戶籍登記：出生在台灣怎麼辦	戶政司	merged	newborn-checklist
+A	W18	P2	外籍配偶的勞保與職災：在台工作的社會保險	勞保局	merged	work-injury-compensation
+B	HM1	P1	冷氣不冷怎麼辦：叫修前先自己檢查的 7 件事	經濟部能源署、消保會	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	HM2	P1	冷氣濾網怎麼清：頻率、步驟與常見清錯	經濟部能源署	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	HM3	P1	冷氣滴水與室內機漏水：排水管堵塞的初步判斷	經濟部能源署、消保會	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	HM4	P2	冷氣清洗行情與師傅怎麼挑：避免被加價	消保會	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	HM5	P2	分離式冷氣噸數怎麼選：坪數、樓層與西曬對照	經濟部能源署	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	HM6	P2	冷氣除濕、送風、自動模式差在哪：常見設定誤區	經濟部能源署	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	HM7	P3	電風扇與循環扇搭配冷氣：擺放位置與風向	經濟部能源署	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	HM8	P2	除濕機怎麼用：濕度目標、擺放位置與水箱清潔	經濟部能源署	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	HM9	P3	除濕機不除濕或結霜：基本排查步驟	經濟部能源署	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	HM10	P1	冰箱不冷與結霜：溫度設定與除霜的一般檢查	經濟部能源署、消保會	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	HM11	P2	冰箱清潔與分區收納：避免異味與食物交叉汙染	食藥署	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	HM12	P2	洗衣機異味與清槽：自己清還是叫專業	經濟部能源署	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	HM13	P2	洗衣機不排水或不脫水：叫修前的基本排查	消保會	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	HM14	P3	滾筒與直立式洗衣機怎麼選：容量、水電與衣物差異	經濟部能源署	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	HM15	P1	熱水器不熱或忽冷忽熱：電熱與瓦斯熱水器簡單排查	經濟部能源署、消防署	skipped	熱水器故障排查屬廠牌維修，無官方依據
+B	HM16	P1	熱水器安裝位置與一氧化碳安全：為什麼不能裝室內	內政部消防署、經濟部能源署	done	water-heater-co-safety
+B	HM17	P1	聞到瓦斯味怎麼辦：漏氣當下的處理順序	內政部消防署	done	gas-leak-response
+B	HM18	P3	氣炸鍋、微波爐與電鍋：清潔保養與安全使用	食藥署、經濟部標準檢驗局	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	HM19	P1	跳電原因與復歸：無熔絲開關與漏電斷路器怎麼看	台電、經濟部能源署	skipped	跳電排查屬水電維修技術，無可引用的官方說明
+B	HM20	P1	延長線與插座負載：多大功率才安全	經濟部標準檢驗局、內政部消防署	done	home-electrical-kitchen-fire-safety
+B	HM21	P2	家電該修還是該換：用年限與維修費的判斷方式	消保會	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	HM22	P3	家電維修報價糾紛：先問清楚的 5 件事	消保會	todo	
+B	HM23	P1	漏水怎麼找源頭：自家管線與樓上滲水的初步判斷	台灣自來水公司、內政部營建署	merged	home-water-leak-check
+B	HM24	P2	水錶空轉測漏法：確認自家管線有沒有漏水	台灣自來水公司	done	home-water-leak-check
+B	HM25	P1	樓上漏水的責任歸屬與溝通：鄰居、管委會與調解	內政部營建署、法務部	done	condo-neighbor-leak-common-areas
+B	HM26	P1	壁癌是什麼：結露、滲水、返潮的成因差別	內政部建築研究所	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	HM27	P2	壁癌處理費用與施工流程：怎麼避免白做	內政部建築研究所、消保會	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	HM28	P2	浴室發霉與矽利康更換：除霉與通風做法	環境部	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	HM29	P1	梅雨季衣物與居家防霉：除濕、收納與曬衣	中央氣象署	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	HM30	P2	搬家打包技巧：紙箱準備、分類標示與易碎品包裝	消保會	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	HM31	P1	搬家公司怎麼挑與估價：報價單要確認的項目	消保會	todo	
+B	HM32	P2	搬家當天流程與驗收：物品損壞理賠怎麼處理	消保會	todo	
+B	HM33	P2	租屋退租清潔與點交：押金怎麼順利拿回	內政部	merged	rental-deposit-termination
+B	HM34	P3	10 坪以下小空間收納：動線與家具配置	無單一官方來源（一般建議）	skipped	沒有單一官方依據（清單原註記），不編內容
+B	HM35	P3	衣櫃收納與換季整理：摺疊、吊掛與防潮	無單一官方來源（一般建議）	skipped	沒有單一官方依據（清單原註記），不編內容
+B	HM36	P3	廚房收納與動線：流理台、冰箱與櫥櫃分區	無單一官方來源（一般建議）	skipped	沒有單一官方依據（清單原註記），不編內容
+B	HM37	P3	斷捨離怎麼開始：一個月整理計畫	無單一官方來源（一般建議）	skipped	沒有單一官方依據（清單原註記），不編內容
+B	HM38	P3	二手家具與家電：轉售、捐贈與定價做法	消保會	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	HM39	P1	蟑螂防治：環境管理優先與用藥安全	環境部、衛福部疾管署	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	HM40	P2	螞蟻入侵：找出路徑與清除方法	環境部	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	HM41	P1	家中防蚊與登革熱：孳生源清除與積水容器檢查	衛福部疾管署	done	dengue-prevention-home
+B	HM42	P2	白蟻與木材蛀蟲：徵兆與求助對象	內政部建築研究所	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	HM43	P2	米蟲與食物蛾：乾貨儲存與清除	食藥署	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	HM44	P3	塵蟎與居家清潔：寢具清洗與除濕做法	衛福部	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	HM45	P2	家用殺蟲劑安全使用：寵物與小孩要避開什麼	環境部	todo	
+B	HM46	P1	住宅用火災警報器：怎麼挑、裝在哪、怎麼測試	內政部消防署	done	home-smoke-alarm
+B	HM47	P1	颱風前家中準備：門窗、陽台與排水孔	中央氣象署、內政部消防署	skipped	本批未找到可引用的官方準備清單
+B	HM48	P2	地震後居家檢查與家具固定	內政部消防署、中央氣象署	done	earthquake-home-preparedness
+B	HM49	P2	家庭備災包清單：放什麼、多久檢查一次	內政部消防署	merged	emergency-go-bag
+B	HM50	P2	廚房用火安全：油鍋起火與爐火怎麼處理	內政部消防署	merged	home-electrical-kitchen-fire-safety
+B	PT1	P1	第一次養狗要準備什麼：用品、空間與第一年費用	農業部	done	pet-owner-legal-duties
+B	PT2	P1	第一次養貓要準備什麼：用品與居家安全檢查	農業部	merged	pet-owner-legal-duties
+B	PT3	P2	養寵物前先問自己的 10 個問題：時間、費用與租屋限制	農業部	merged	pet-owner-legal-duties
+B	PT4	P1	領養代替購買：怎麼找合法收容所與認養流程	農業部動物保護資訊網	merged	pet-owner-legal-duties
+B	PT5	P1	寵物登記與晶片植入：流程、費用與換飼主怎麼辦	農業部	done	pet-registration-chip
+B	PT6	P2	寵物登記異動與死亡註銷：搬家與過世後要辦什麼	農業部	done	pet-registration-chip
+B	PT7	P1	犬貓絕育：一般流程、時機考量與術後照顧	農業部、獸醫師公會	merged	pet-owner-legal-duties
+B	PT8	P1	寵物疫苗與狂犬病：施打時程怎麼查、證明怎麼留	農業部、衛福部疾管署	todo	
+B	PT9	P2	預防性驅蟲：體內外寄生蟲的一般概念	農業部	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	PT10	P2	心絲蟲預防：為什麼台灣特別要做	獸醫師公會	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	PT11	P1	動物醫院怎麼挑：看診流程、費用透明與病歷申請	農業部、獸醫師公會	todo	
+B	PT12	P2	寵物醫療費用範圍：常見項目與怎麼預留預算	獸醫師公會（待查證）	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	PT13	P1	寵物保險怎麼看：保障項目、等待期與除外責任	金管會	todo	
+B	PT14	P1	寵物緊急狀況：哪些警訊要立刻送醫（一般警訊，不做診斷）	獸醫師公會	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	PT15	P1	寵物食物與居家危險品中毒：巧克力、洋蔥、清潔劑等	農業部、獸醫師公會	todo	
+B	PT16	P2	狗狗每日運動量：依年齡與體型安排放風	農業部	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	PT17	P1	遛狗禮儀與規定：牽繩、清便與公共場所	農業部	done	pet-registration-chip
+B	PT18	P2	狗吠聲與鄰居投訴：成因與處理順序	農業部、環境部	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	PT19	P2	狗狗基本服從訓練：坐下、等待、召回的正向訓練	無單一官方來源（一般建議）	skipped	沒有單一官方依據（清單原註記），不編內容
+B	PT20	P3	狗狗獨處練習：出門前後的生活調整	無單一官方來源（一般建議）	skipped	沒有單一官方依據（清單原註記），不編內容
+B	PT21	P1	貓咪亂尿與貓砂盆設置：環境檢查清單（異常先就醫排除）	獸醫師公會	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	PT22	P2	貓砂怎麼選：材質比較與清理頻率	無單一官方來源（一般建議）	skipped	沒有單一官方依據（清單原註記），不編內容
+B	PT23	P3	貓咪抓家具：貓抓板擺放與剪指甲	無單一官方來源（一般建議）	skipped	沒有單一官方依據（清單原註記），不編內容
+B	PT24	P3	新貓與舊貓、新狗與舊狗怎麼介紹	無單一官方來源（一般建議）	skipped	沒有單一官方依據（清單原註記），不編內容
+B	PT25	P3	室內貓的環境豐富化：跳台、窗景與遊戲	無單一官方來源（一般建議）	skipped	沒有單一官方依據（清單原註記），不編內容
+B	PT26	P2	貓咪外出籠訓練與看診前準備	獸醫師公會	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	PT27	P1	狗糧怎麼選：成分標示與年齡階段怎麼看	農業部（寵物飼料標示，待查證）	todo	
+B	PT28	P2	貓糧乾糧與濕食搭配：怎麼換糧不拉肚子	農業部	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	PT29	P3	寵物鮮食與自煮：營養均衡與衛生注意	獸醫師公會	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	PT30	P2	寵物過重：怎麼量體態與調整份量（一般概念）	獸醫師公會	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	PT31	P1	寵物夏天防中暑：高溫、柏油路與車內	農業部	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	PT32	P3	寵物冬天保暖與寒流注意	農業部	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	PT33	P2	颱風地震時寵物避難：備災包與收容規定	農業部、內政部消防署	merged	emergency-go-bag
+B	PT34	P3	鞭炮、煙火與雷雨：寵物怕聲音的居家安排	無單一官方來源（一般建議）	skipped	沒有單一官方依據（清單原註記），不編內容
+B	PT35	P2	寵物口腔保健：刷牙與潔牙零食怎麼選	獸醫師公會	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	PT36	P2	寵物洗澡與美容頻率：自己洗還是送美容	無單一官方來源（一般建議）	skipped	沒有單一官方依據（清單原註記），不編內容
+B	PT37	P3	寵物剪指甲、清耳朵與梳毛基本護理	無單一官方來源（一般建議）	skipped	沒有單一官方依據（清單原註記），不編內容
+B	PT38	P1	租屋養寵物：房東同意與租約怎麼寫	內政部、農業部	skipped	租約與寵物無專門法規條文可引
+B	PT39	P2	公寓大廈養寵物：規約與鄰居糾紛	內政部營建署	done	condo-neighbor-leak-common-areas
+B	PT40	P1	寵物走失：24 小時內找回步驟與通報	農業部動物保護資訊網	done	stray-lost-pet-rules
+B	PT41	P1	撿到流浪動物：先做什麼、通報誰、能不能收養	農業部、各縣市動物保護處	merged	stray-lost-pet-rules
+B	PT42	P2	TNR 與餵養街貓：規定與社區溝通	農業部	merged	stray-lost-pet-rules
+B	PT43	P1	寵物搭乘大眾運輸：高鐵、台鐵、捷運與計程車規定	交通部、各運輸業者	todo	
+B	PT44	P2	寵物友善旅宿與餐廳怎麼查	各縣市政府、農業部	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	PT45	P2	寵物搭飛機國內外運送：一般流程與籠具規格（返台檢疫見既有文章）	農業部動植物防疫檢疫署、航空公司	todo	
+B	PT46	P2	高齡犬貓照護：生活環境與日常調整（一般）	獸醫師公會	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	PT47	P1	寵物離世：遺體處理、合法安葬與火化	農業部、環境部	todo	
+B	PT48	P3	失去寵物的哀傷：生活上的調適方式	衛福部心理健康司	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	PT49	P2	出差旅遊時的寵物照顧：寄宿、保母與到府比較	農業部	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	PT50	P2	動物保護法基本責任：棄養、虐待與罰則	農業部	done	pet-registration-chip
+B	FN1	P1	薪水進帳後怎麼分配：50/30/20 與其他預算框架	無單一官方來源（一般建議）	skipped	沒有單一官方依據（清單原註記），不編內容
+B	FN2	P1	記帳怎麼開始：App、試算表與手寫怎麼選	無單一官方來源（一般建議）	skipped	沒有單一官方依據（清單原註記），不編內容
+B	FN3	P2	記帳分類怎麼設才不放棄：從 6 類開始	無單一官方來源（一般建議）	skipped	沒有單一官方依據（清單原註記），不編內容
+B	FN4	P2	固定與變動支出盤點：找出每月漏財的地方	無單一官方來源（一般建議）	skipped	沒有單一官方依據（清單原註記），不編內容
+B	FN5	P1	緊急預備金放哪裡：活存、定存與數位帳戶的取用差異	金管會、中央存款保險公司	merged	deposit-insurance-limit
+B	FN6	P1	存款保險保障額度：同一家銀行存超過會怎樣	中央存款保險公司	done	deposit-insurance-limit
+B	FN7	P1	活存、定存與外幣存款的基本概念	金管會	merged	deposit-insurance-limit
+B	FN8	P2	利息所得怎麼課稅與補充保費：定存與活存利息要不要報	財政部、健保署	merged	nhi-supplementary-premium
+B	FN9	P2	薪轉、生活、儲蓄三帳戶設計	無單一官方來源（一般建議）	skipped	沒有單一官方依據（清單原註記），不編內容
+B	FN10	P2	銀行手續費怎麼省：轉帳、跨行與 ATM	金管會、銀行公會	todo	
+B	FN11	P1	信用卡帳單怎麼看：結帳日、繳款日與最低應繳	金管會	merged	credit-card-statement-basics
+B	FN12	P2	信用卡循環、預借現金與分期的成本比較	金管會	merged	credit-card-statement-basics
+B	FN13	P3	信用卡額度與調額：核額考量與風險	金管會	todo	
+B	FN14	P2	信用卡回饋怎麼算：現金回饋率與哩程的真實價值	各銀行官網（需標查核日）	todo	
+B	FN15	P2	新鮮人第一張信用卡：條件與使用原則	金管會	merged	credit-card-statement-basics
+B	FN16	P3	繳款日漏繳怎麼辦：自動扣繳與現金流月曆	金管會	merged	credit-card-statement-basics
+B	FN17	P2	信用貸款年利率怎麼比：APR 與總費用年百分率	金管會	todo	
+B	FN18	P2	現金卡、當鋪與民間借款風險	金管會、警政署 165	done	loan-interest-legal-limit
+B	FN19	P2	分期零利率的真相：總費用怎麼算	金管會、消保會	merged	loan-interest-legal-limit
+B	FN20	P2	先買後付（BNPL）怎麼運作：逾期影響與注意	金管會	todo	
+B	FN21	P2	還債順序：雪球法與雪崩法比較	無單一官方來源（一般建議）	merged	debt-clearance-negotiation
+B	FN22	P2	學貸怎麼還：還款方式、寬限期與延期	教育部、承貸銀行	todo	
+B	FN23	P2	利率基本概念：名目利率、年利率與複利	央行	merged	loan-interest-legal-limit
+B	FN24	P2	通膨是什麼：為什麼存款購買力會變	主計總處、央行	todo	
+B	FN25	P3	匯率基本概念：即期與現金匯率為什麼不同	臺灣銀行、央行	todo	
+B	FN26	P1	ETF 是什麼：概念與股票、基金的差別（教育用，不推薦標的）	臺灣證券交易所、投信投顧公會	todo	
+B	FN27	P2	ETF 費用怎麼看：管理費、保管費與內扣費用	臺灣證券交易所、投信投顧公會	todo	
+B	FN28	P2	ETF 配息是什麼：配息來源與除息概念	臺灣證券交易所	todo	
+B	FN29	P1	股票交易基本單位：整股、零股、手續費與證交稅	臺灣證券交易所、財政部	done	securities-transaction-tax-basics
+B	FN30	P2	證券開戶流程：證券戶、銀行戶與交割戶概念	臺灣證券交易所	skipped	開戶流程依各券商規定，未取得可引用的官方說明
+B	FN31	P3	共同基金是什麼：類型與費用結構（概念）	投信投顧公會	todo	
+B	FN32	P2	投資風險是什麼：波動、虧損與風險承受度	金管會、投信投顧公會	todo	
+B	FN33	P3	資產配置的基本概念（不做建議）	金管會	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	FN34	P2	定期定額是什麼：概念與常見誤解	投信投顧公會	todo	
+B	FN35	P2	查證投資公司與業務員是否合法：金管會與證交所查詢方式	金管會、臺灣證券交易所	todo	
+B	FN36	P1	保險基本概念：壽險、醫療險、意外險差別	保險事業發展中心、金管會	done	insurance-types-policy-check
+B	FN37	P1	檢視保單：保費、保額與保障期間怎麼看	保險業公會	merged	insurance-types-policy-check
+B	FN38	P1	保單條款看哪裡：等待期、除外責任與既往症	金管會	done	insurance-contract-rights
+B	FN39	P2	保單停效、復效與減額繳清是什麼	保險業公會	done	insurance-contract-rights
+B	FN40	P2	保險業務員與經紀人差別：怎麼查登錄	保險業公會、保險事業發展中心	todo	
+B	FN41	P2	保險契約 10 日審閱期與解約怎麼辦	金管會	done	insurance-contract-rights
+B	FN42	P3	保費占收入多少合理：一般檢視方法	無單一官方來源（一般建議）	skipped	沒有單一官方依據（清單原註記），不編內容
+B	FN43	P3	理財年度檢視清單：每年一次要看的 8 件事	無單一官方來源（一般建議）	skipped	沒有單一官方依據（清單原註記），不編內容
+B	FN44	P3	第一個存錢目標：一年內小額目標設定法	無單一官方來源（一般建議）	skipped	沒有單一官方依據（清單原註記），不編內容
+B	FN45	P3	結婚、買車、買房前的資金規劃時間表	無單一官方來源（一般建議）	skipped	沒有單一官方依據（清單原註記），不編內容
+B	FN46	P3	雙薪家庭怎麼管錢：共同帳戶與個人帳戶分法	無單一官方來源（一般建議）	skipped	沒有單一官方依據（清單原註記），不編內容
+B	FN47	P3	外幣帳戶與外幣定存：匯差風險基本概念	金管會、央行	todo	
+B	FN48	P3	網銀約定轉帳與非約定轉帳限額	金管會、銀行公會	todo	
+B	FN49	P3	財務自由與 FIRE：一般概念與常見迷思	無單一官方來源（一般建議）	skipped	沒有單一官方依據（清單原註記），不編內容
+B	FN50	P3	財務金融詞彙小百科：新手聽到的 30 個詞	金管會	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	JB1	P1	履歷怎麼寫：台灣 HR 常看的結構與長度	勞動部台灣就業通	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	JB2	P1	無工作經驗的履歷：應屆畢業生怎麼寫	勞動部台灣就業通	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	JB3	P2	履歷自傳怎麼寫：分段與避免空泛	無單一官方來源（一般建議）	skipped	沒有單一官方依據（清單原註記），不編內容
+B	JB4	P3	履歷格式與檔案：PDF 或 Word、照片要不要放	無單一官方來源（一般建議）	skipped	沒有單一官方依據（清單原註記），不編內容
+B	JB5	P2	求職平台怎麼用：履歷填寫與隱私設定	各平台官網、勞動部台灣就業通	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	JB6	P2	履歷隱私：哪些個資不必寫	法務部個資法、勞動部	done	job-seeker-discrimination-rights
+B	JB7	P2	職缺描述怎麼看：必備條件、加分條件與常見暗語	勞動部台灣就業通	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	JB8	P1	求才廣告的薪資揭示：面議、月薪 3 萬以上是什麼意思	勞動部（法規細節待查證）	done	job-seeker-discrimination-rights
+B	JB9	P1	面試前準備：公司研究與常見題庫	無單一官方來源（一般建議）	skipped	沒有單一官方依據（清單原註記），不編內容
+B	JB10	P1	面試自我介紹怎麼說：1 分鐘版本	無單一官方來源（一般建議）	skipped	沒有單一官方依據（清單原註記），不編內容
+B	JB11	P1	面試被問離職原因怎麼回答	無單一官方來源（一般建議）	skipped	沒有單一官方依據（清單原註記），不編內容
+B	JB12	P2	面試反問環節：可以問的 10 個問題	無單一官方來源（一般建議）	skipped	沒有單一官方依據（清單原註記），不編內容
+B	JB13	P3	面試穿著與禮儀：不同產業怎麼拿捏	無單一官方來源（一般建議）	skipped	沒有單一官方依據（清單原註記），不編內容
+B	JB14	P2	視訊面試：設備、環境與常見失誤	無單一官方來源（一般建議）	skipped	沒有單一官方依據（清單原註記），不編內容
+B	JB15	P3	群體面試與主管面談的差異	無單一官方來源（一般建議）	skipped	沒有單一官方依據（清單原註記），不編內容
+B	JB16	P1	面試被問婚育與年齡：哪些不當、怎麼回應與申訴	勞動部、性別平等工作法	done	job-seeker-discrimination-rights
+B	JB17	P3	面試後跟進：感謝信與等待時間	無單一官方來源（一般建議）	skipped	沒有單一官方依據（清單原註記），不編內容
+B	JB18	P1	收到 offer 怎麼看：薪資結構、職稱與到職日	勞動部	todo	
+B	JB19	P1	薪資談判怎麼開口：數字怎麼報	無單一官方來源（一般建議）	skipped	沒有單一官方依據（清單原註記），不編內容
+B	JB20	P1	年薪、月薪與 13 薪、14 薪怎麼換算	勞動部	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	JB21	P1	薪資行情怎麼查：官方統計與民間平台怎麼用	勞動部、主計總處	todo	
+B	JB22	P1	簽勞動契約前的檢查表：條款逐項看	勞動部	done	employment-contract-checklist
+B	JB23	P2	新人報到文件與投保確認清單	勞動部、勞保局	todo	
+B	JB24	P3	新人 90 天怎麼過：建立信任與設定期待	無單一官方來源（一般建議）	skipped	沒有單一官方依據（清單原註記），不編內容
+B	JB25	P2	轉職時機判斷：何時該走、何時再等	無單一官方來源（一般建議）	skipped	沒有單一官方依據（清單原註記），不編內容
+B	JB26	P2	跨產業轉職：技能盤點與敘事方式	勞動部台灣就業通	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	JB27	P2	離職信範本與交接清單	勞動部	merged	resign-notice-period
+B	JB28	P2	空窗期怎麼寫履歷、面試怎麼回答	無單一官方來源（一般建議）	skipped	沒有單一官方依據（清單原註記），不編內容
+B	JB29	P2	中高齡求職策略：履歷、面試與政府資源	勞動部	todo	
+B	JB30	P3	公務員、國營事業與一般企業差異入門比較	考選部、人事行政總處	todo	
+B	JB31	P3	外商面試入門：英文面試與職場文化	無單一官方來源（一般建議）	skipped	沒有單一官方依據（清單原註記），不編內容
+B	JB32	P2	遠端工作與混合辦公：台灣常見規範與自我管理	勞動部	todo	
+B	JB33	P2	勞務派遣與委外：身分、勞保與權益	勞動部	done	dispatched-worker-rights
+B	JB34	P2	打工與兼職的權益：工時、休息與薪資給付（投保另見既有）	勞動部	done	part-time-youth-work-rights
+B	JB35	P1	副業怎麼開始：技能盤點與合規注意	財政部、勞動部	todo	
+B	JB36	P2	上班族做副業：公司規定與勞動契約的限制	勞動部	skipped	兼職限制依公司規定與個別契約，無單一法規可引
+B	JB37	P3	作品集與個人品牌：自由工作者的曝光管道	無單一官方來源（一般建議）	skipped	沒有單一官方依據（清單原註記），不編內容
+B	JB38	P3	知識變現與線上課程販售：稅務與平台規範	財政部	todo	
+B	JB39	P2	內容創作者收入怎麼報稅：影音、Podcast 與分潤	財政部	todo	
+B	JB40	P1	職訓課程怎麼找、怎麼報名	勞動部勞動力發展署	todo	
+B	JB41	P2	公立就業服務站：預約諮詢與徵才活動	勞動部勞動力發展署	todo	
+B	JB42	P3	職涯盤點：興趣、技能與價值觀怎麼整理	勞動部台灣就業通	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	JB43	P3	職場溝通：向主管回報與爭取資源	無單一官方來源（一般建議）	skipped	沒有單一官方依據（清單原註記），不編內容
+B	JB44	P1	職場霸凌：先做哪些紀錄、申訴管道	勞動部	done	workplace-bullying-complaint
+B	JB45	P1	職場性騷擾申訴流程與期限	勞動部、性別平等工作法	done	workplace-sexual-harassment-complaint
+B	JB46	P2	績效考核與 PIP：被列入績效改善計畫怎麼辦	勞動部	merged	dismissal-probation-rules
+B	JB47	P2	加薪與升遷談話：怎麼準備有證據的溝通	無單一官方來源（一般建議）	skipped	沒有單一官方依據（清單原註記），不編內容
+B	JB48	P2	證照值不值得考：怎麼評估投入與回報	勞動部技能檢定中心	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	JB49	P2	技能檢定報名流程與費用	勞動部勞動力發展署	merged	skills-certificate-levels
+B	JB50	P2	面試被問期望薪資：怎麼回答才不吃虧	勞動部（薪資統計）	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	ST1	P1	多益是什麼：題型、分數級距與企業常看的分數	多益官方（臺灣代表機構，待查證）	done	toeic-listening-reading-basics
+B	ST2	P1	多益報名、考場與考試當天流程	多益官方（臺灣代表機構，待查證）	merged	toeic-listening-reading-basics
+B	ST3	P2	多益聽力：各 Part 常見陷阱與解題順序	多益官方	merged	toeic-listening-reading-basics
+B	ST4	P2	多益閱讀：時間分配與長文策略	多益官方	merged	toeic-listening-reading-basics
+B	ST5	P1	多益 3 個月衝刺計畫：每週讀書表	無單一官方來源（一般建議）	skipped	沒有單一官方依據（清單原註記），不編內容
+B	ST6	P2	多益單字：高頻字怎麼背、背多少	無單一官方來源（一般建議）	skipped	沒有單一官方依據（清單原註記），不編內容
+B	ST7	P1	全民英檢各級別對照：初級到優級怎麼選	財團法人語言訓練測驗中心	done	gept-levels-and-rules
+B	ST8	P2	全民英檢報名流程與費用	財團法人語言訓練測驗中心	skipped	報名流程與費用依每次公告，未取得可引用的現行公告
+B	ST9	P2	全民英檢中級：聽說讀寫準備重點	財團法人語言訓練測驗中心	merged	gept-levels-and-rules
+B	ST10	P1	多益、英檢、雅思、托福怎麼選：依目的比較	各主辦單位官網	todo	
+B	ST11	P2	雅思報名與考試形式：紙筆與電腦版差異	British Council、IDP（待查證）	todo	
+B	ST12	P3	托福 iBT 考試流程與成績用途	ETS 官網	todo	
+B	ST13	P1	日檢 N5 到 N1 級別對照：怎麼選程度	財團法人交流協會（待查證）	todo	
+B	ST14	P1	日檢報名與考試當天流程	財團法人交流協會（待查證）	todo	
+B	ST15	P1	日檢 N5 自學：50 音到 N5 的 3 個月計畫	無單一官方來源（一般建議）	skipped	沒有單一官方依據（清單原註記），不編內容
+B	ST16	P2	日檢 N3 與 N2 的差距：文法與讀解重點	無單一官方來源（一般建議）	skipped	沒有單一官方依據（清單原註記），不編內容
+B	ST17	P2	日文自學資源：免費 App、影音與教材怎麼挑	NHK WORLD 等官方資源（待查證）	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	ST18	P2	韓檢 TOPIK 報名、級別與考試	韓國國立國際教育院（待查證）	todo	
+B	ST19	P3	德文、法文、西文常見檢定一覽	各國文化機構（待查證）	todo	
+B	ST20	P2	統測與技職升學路徑：和學測有什麼不同	教育部、技專校院入學測驗中心	todo	
+B	ST21	P1	繁星、申請入學、分發入學三管道差在哪	大學招生委員會	todo	
+B	ST22	P2	備審資料與學習歷程怎麼準備	大學招生委員會	todo	
+B	ST23	P2	研究所推甄與考試入學怎麼選	教育部	todo	
+B	ST24	P2	考研究所時間表：大三到大四每月該做什麼	無單一官方來源（一般建議）	skipped	沒有單一官方依據（清單原註記），不編內容
+B	ST25	P2	國考入門：高考、普考與地方特考怎麼分	考選部	done	civil-service-exam-basics
+B	ST26	P3	公職準備科目與讀書策略	考選部	merged	civil-service-exam-basics
+B	ST27	P2	金融證照一覽：銀行、證券、保險常見考照	金融研訓院、證券暨期貨市場發展基金會	todo	
+B	ST28	P2	丙級與乙級技術士：差在哪、怎麼準備	勞動部勞動力發展署	done	skills-certificate-levels
+B	ST29	P2	導遊與領隊考試入門	交通部觀光署、考選部	todo	
+B	ST30	P3	資訊證照怎麼選：雲端、資安與程式能力	各認證機構官網	todo	
+B	ST31	P1	線上課程怎麼選：平台與 YouTube 的差別	各平台官網	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	ST32	P3	線上課程完課率低：怎麼設定學習節奏	無單一官方來源（一般建議）	skipped	沒有單一官方依據（清單原註記），不編內容
+B	ST33	P2	學習補助與進修資源：職訓、數位學習與大專課程	勞動部勞動力發展署、教育部	todo	
+B	ST34	P2	免費政府線上課程：教育雲、均一與台灣就業通課程	教育部、勞動部	todo	
+B	ST35	P1	補習班怎麼挑：契約、退費與試聽	教育部、消保會	merged	subscription-prepaid-contracts
+B	ST36	P2	成人進修：夜間部、在職專班與空大比較	教育部	todo	
+B	ST37	P1	番茄鐘讀書法：怎麼用、怎麼調整	無單一官方來源（一般建議）	skipped	沒有單一官方依據（清單原註記），不編內容
+B	ST38	P2	筆記方法：康乃爾筆記法與心智圖	無單一官方來源（一般建議）	skipped	沒有單一官方依據（清單原註記），不編內容
+B	ST39	P1	間隔複習與主動回想：記憶方法怎麼用	無單一官方來源（一般建議）	skipped	沒有單一官方依據（清單原註記），不編內容
+B	ST40	P2	讀書時手機管理：專注環境怎麼設定	無單一官方來源（一般建議）	skipped	沒有單一官方依據（清單原註記），不編內容
+B	ST41	P1	讀書計畫表怎麼排：長期目標拆成週計畫	無單一官方來源（一般建議）	skipped	沒有單一官方依據（清單原註記），不編內容
+B	ST42	P2	考前一週複習與作息調整	無單一官方來源（一般建議）	skipped	沒有單一官方依據（清單原註記），不編內容
+B	ST43	P2	考試當天流程：證件、文具與遲到處理	各考試主辦單位	todo	
+B	ST44	P3	考試緊張的一般調整：考前考中做法（非診斷）	衛福部心理健康司	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	ST45	P2	錯題本怎麼做：從錯誤中找弱點	無單一官方來源（一般建議）	skipped	沒有單一官方依據（清單原註記），不編內容
+B	ST46	P3	模擬考怎麼安排與檢討	無單一官方來源（一般建議）	skipped	沒有單一官方依據（清單原註記），不編內容
+B	ST47	P3	家教與讀書會怎麼找、怎麼談費用	教育部	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	ST48	P3	自習空間比較：咖啡廳、圖書館與付費自習室	無單一官方來源（一般建議）	skipped	沒有單一官方依據（清單原註記），不編內容
+B	ST49	P3	成績單與證書遺失補發總整理：多益、英檢、日檢	各考試主辦單位	todo	
+B	ST50	P3	出國進修與留學：語言門檻與申請時程概覽	教育部、各國教育機構	todo	
+B	MH1	P1	睡眠時數多少才夠：不同年齡的一般建議	衛福部國民健康署	todo	
+B	MH2	P1	固定作息怎麼建立：起床時間比入睡時間更重要	衛福部國民健康署	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	MH3	P1	睡前 1 小時做什麼：睡前儀式清單	衛福部國民健康署	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	MH4	P2	臥室環境布置：光線、溫度、噪音與床墊	衛福部國民健康署	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	MH5	P2	睡前滑手機：光線與刺激內容怎麼管理	衛福部國民健康署	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	MH6	P2	咖啡因與睡眠：下午幾點後少喝	衛福部食藥署	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	MH7	P2	午睡怎麼睡才不影響晚上	衛福部國民健康署	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	MH8	P1	輪班與夜班族的睡眠安排（生活層面）	勞動部職安署	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	MH9	P3	出國時差調整：睡眠與作息做法	無單一官方來源（一般建議）	skipped	沒有單一官方依據（清單原註記），不編內容
+B	MH10	P1	睡不著時可以做什麼：起身離床與放鬆技巧（長期困擾請就醫）	衛福部國民健康署	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	MH11	P3	打呼與睡眠呼吸：何時該去睡眠中心（只寫求助時機）	衛福部、台灣睡眠醫學學會	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	MH12	P2	壓力是什麼：身體與情緒的一般反應	衛福部心理健康司	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	MH13	P1	工作壓力管理：5 個日常可行的調整	勞動部職安署	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	MH14	P1	呼吸放鬆與正念入門：5 分鐘練習	衛福部心理健康司	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	MH15	P2	情緒日記怎麼寫	無單一官方來源（一般建議）	skipped	沒有單一官方依據（清單原註記），不編內容
+B	MH16	P2	待辦清單與時間管理：減少心理負擔	無單一官方來源（一般建議）	skipped	沒有單一官方依據（清單原註記），不編內容
+B	MH17	P1	低潮時的自我照顧清單：最小可行行動	衛福部心理健康司	skipped	自我照顧清單無官方依據，求助資源見心理健康篇
+B	MH18	P1	心理諮商資源：1925 安心專線、社區心理衛生中心怎麼找	衛福部心理健康司	done	mental-health-help-resources
+B	MH19	P2	心理諮商費用與補助：怎麼評估與預約	衛福部、各縣市衛生局	merged	mental-health-help-resources
+B	MH20	P2	陪伴情緒低落的親友：說什麼、不說什麼	衛福部心理健康司	merged	mental-health-help-resources
+B	MH21	P3	成人怎麼交新朋友：低壓力的社交入口	無單一官方來源（一般建議）	skipped	沒有單一官方依據（清單原註記），不編內容
+B	MH22	P2	減少螢幕時間：每天可執行的做法	衛福部國民健康署	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	MH23	P3	社群媒體比較心態：使用習慣調整	衛福部心理健康司	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	MH24	P1	每週 150 分鐘運動是什麼意思：中等強度怎麼判斷	衛福部國民健康署（數字待查證）	done	exercise-150-minutes
+B	MH25	P1	沒運動習慣怎麼開始：從每天 10 分鐘	衛福部國民健康署、教育部體育署	merged	exercise-150-minutes
+B	MH26	P2	健走入門：步數目標與裝備	衛福部國民健康署	merged	exercise-150-minutes
+B	MH27	P1	慢跑入門：配速、鞋款與膝蓋保護的一般原則	教育部體育署	todo	
+B	MH28	P1	居家徒手訓練：不用器材的 15 分鐘	教育部體育署	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	MH29	P2	重量訓練入門：健身房第一次怎麼用器材	教育部體育署	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	MH30	P2	健身房合約與退費：簽約前要看什麼	消保會、教育部體育署	merged	subscription-prepaid-contracts
+B	MH31	P2	久坐族伸展與瑜伽：基礎動作	衛福部國民健康署	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	MH32	P1	辦公室久坐：姿勢調整與每小時動一動	勞動部職安署	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	MH33	P2	運動前暖身與運動後收操（一般預防概念）	教育部體育署	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	MH34	P3	運動後補水與飲食：一般原則	衛福部國民健康署	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	MH35	P3	游泳入門：換氣與場館規則	教育部體育署	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	MH36	P3	騎自行車通勤：裝備與安全	交通部、公路局	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	MH37	P2	銀髮族運動：安全為先的生活運動	衛福部國民健康署	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	MH38	P1	我的餐盤：6 口訣怎麼用在日常	衛福部國民健康署	skipped	我的餐盤六口訣官方頁面未能取得文字
+B	MH39	P1	外食族怎麼吃：便利商店與自助餐選擇	衛福部國民健康署	done	healthy-eating-basics
+B	MH40	P3	早餐搭配的基本原則	衛福部國民健康署	merged	healthy-eating-basics
+B	MH41	P2	喝水量與含糖飲料減量	衛福部國民健康署	merged	healthy-eating-basics
+B	MH42	P2	體重管理的生活基礎：飲食與運動（不談診斷與特殊療法）	衛福部國民健康署	merged	exercise-150-minutes
+B	MH43	P3	自己的健康紀錄：血壓、體重與睡眠簡易追蹤	衛福部國民健康署	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	MH44	P2	戒菸與減少飲酒：台灣戒菸服務與專線	衛福部國民健康署	done	quit-smoking-services-rules
+B	MH45	P3	週末怎麼真正休息：安排與心態	無單一官方來源（一般建議）	skipped	沒有單一官方依據（清單原註記），不編內容
+B	MH46	P3	培養新嗜好：怎麼開始、怎麼持續	無單一官方來源（一般建議）	skipped	沒有單一官方依據（清單原註記），不編內容
+B	MH47	P2	步道與森林浴入門：台灣步道分級與裝備	農業部林業及自然保育署	todo	
+B	MH48	P3	衝動購物的一般管理方式	消保會	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	MH49	P2	夏天熱傷害與冬天低溫：日常預防（一般生活）	衛福部疾管署、中央氣象署	done	heat-injury-prevention
+B	MH50	P1	空氣品質 AQI 怎麼看：外出與運動安排	環境部	done	air-quality-index-guide
+B	PE1	P1	幼兒園公立、私立與非營利怎麼比：費用與師生比	教育部、各縣市教育局	done	preschool-choosing-rules
+B	PE2	P1	準公共幼兒園是什麼：收費上限與家長補助	教育部	skipped	準公共收費上限未取得可引用的官方條文
+B	PE3	P1	參觀幼兒園要看什麼：10 項檢查清單	教育部	merged	preschool-choosing-rules
+B	PE4	P2	幼兒園適應期：新生入園前準備與家長心態	教育部	merged	preschool-choosing-rules
+B	PE5	P3	幼兒園接送與園內安全規定	教育部	merged	preschool-choosing-rules
+B	PE6	P2	幼兒園收費項目：學費、雜費與才藝課怎麼看	教育部、各縣市教育局	merged	preschool-choosing-rules
+B	PE7	P3	幼兒才藝班怎麼選：開始時間與避免過度	教育部	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	PE8	P1	國小新生報到流程與要備文件	各縣市教育局	merged	school-enrolment-special-education
+B	PE9	P1	小一新生準備清單：書包、文具與作息	教育部	done	elementary-school-entry-checklist
+B	PE10	P1	幼小銜接：識字與數學要不要先學	教育部	skipped	幼小銜接是否先學屬教育觀點，無官方依據
+B	PE11	P1	國小下課後怎麼安排：安親班、課後班與社區托育比較	教育部、各縣市教育局	done	after-school-care-options
+B	PE12	P1	安親班契約怎麼看：收費、接送與退費	教育部、消保會	merged	subscription-prepaid-contracts
+B	PE13	P2	學校課後照顧服務班：報名與收費	教育部、各縣市教育局	merged	after-school-care-options
+B	PE14	P2	孩子寫功課習慣：不吵架的陪讀方法	教育部	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	PE15	P3	國小中年級閱讀與作文培養	教育部	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	PE16	P2	兒童英語：何時開始學、怎麼學	教育部	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	PE17	P2	孩子零用錢與金錢教育：怎麼開始	金管會	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	PE18	P1	幼兒與兒童螢幕時間：不同年齡的參考	衛福部國民健康署	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	PE19	P1	青少年第一支手機：什麼時候給、怎麼約定	教育部	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	PE20	P1	手機家長監護功能：iPhone 與 Android 設定教學	蘋果、Google 官方說明	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	PE21	P2	青少年沉迷遊戲：溝通方式與求助資源（非診斷）	教育部、衛福部	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	PE22	P1	青少年社群帳號隱私與網路霸凌預防	教育部、iWIN 網路內容防護機構	todo	
+B	PE23	P2	iWIN 怎麼檢舉與申訴不當網路內容	iWIN 網路內容防護機構	done	report-harmful-online-content
+B	PE24	P1	校園霸凌：家長怎麼做、通報管道	教育部	done	school-bullying-report
+B	PE25	P1	青春期親子溝通：怎麼聊、怎麼傾聽	教育部	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	PE26	P2	青春期性教育：家長怎麼開口（一般層面）	教育部、衛福部	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	PE27	P1	國中會考與免試入學：基本概念	國中教育會考工作委員會	done	junior-high-exam-admission-basics
+B	PE28	P2	五專、高職、高中怎麼比：升學選擇	教育部	merged	junior-high-exam-admission-basics
+B	PE29	P3	國中階段要不要補習：怎麼評估	教育部	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	PE30	P3	孩子生病請假：學校請假與證明文件	教育部	merged	elementary-school-entry-checklist
+B	PE31	P2	學校傳染病停課與復學規定	衛福部疾管署、教育部	merged	elementary-school-entry-checklist
+B	PE32	P2	孩子自己上下學：幾歲可以、安全教育	教育部、警政署	todo	
+B	PE33	P1	兒童安全座椅法規：幾歲要用、怎麼選	交通部公路局	done	child-car-seat-rules
+B	PE34	P3	兒童騎腳踏車與滑板車：護具與場地	交通部	todo	
+B	PE35	P2	兒童水域安全：夏天家長提醒	教育部體育署、內政部消防署	todo	
+B	PE36	P1	幼兒居家安全：防跌、防燙、防噎的環境設置	衛福部、消保會	todo	
+B	PE37	P1	兒童預防接種時程：怎麼查、要帶什麼	衛福部疾管署	skipped	現行接種時程表為PDF且版本不一，未能核對最新劑次
+B	PE38	P2	兒童牙齒保健：塗氟與第一次看牙科	衛福部國民健康署	todo	
+B	PE39	P2	孩子挑食：生活層面的處理方式	衛福部國民健康署	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	PE40	P2	孩子作息與睡眠：不同年齡的規律建立	衛福部國民健康署	todo	
+B	PE41	P2	幼兒發脾氣：家長怎麼回應	衛福部	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	PE42	P3	手足吵架：家長介入的原則	無單一官方來源（一般建議）	skipped	沒有單一官方依據（清單原註記），不編內容
+B	PE43	P3	隔代教養：祖父母與父母的分工與界線	衛福部	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	PE44	P2	單親家庭資源：津貼、課輔與諮詢	衛福部、各縣市社會局	todo	
+B	PE45	P2	親子共讀與繪本：怎麼選、怎麼讀	教育部	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	PE46	P2	帶幼兒出國的行前準備清單	外交部領事事務局	todo	
+B	PE47	P1	暑假怎麼安排：營隊、托育與在家學習	教育部	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	PE48	P2	特殊教育鑑定與資源：流程與申請（制度層面，不做診斷）	教育部特教通報網	done	school-enrolment-special-education
+B	PE49	P2	親師溝通：怎麼聯絡老師、班親會怎麼參加	教育部	todo	
+B	PE50	P1	兒童自我保護：陌生人與身體界線教育	衛福部、警政署	todo	
+B	LC1	P1	垃圾分類總整理：一般垃圾、資源回收與廚餘怎麼分	環境部	done	waste-recycling-rules
+B	LC2	P1	資源回收怎麼分：紙類、塑膠、金屬、玻璃的清洗與標示	環境部	merged	waste-recycling-rules
+B	LC3	P1	廚餘回收：生廚餘與熟廚餘什麼能丟	環境部	merged	waste-recycling-rules
+B	LC4	P1	垃圾車時間與地點怎麼查：各縣市 App	環境部、各縣市環保局	todo	
+B	LC5	P2	垃圾不落地：各縣市做法差異	各縣市環保局	merged	waste-recycling-rules
+B	LC6	P2	專用垃圾袋：哪裡買、價格與能不能自己用袋子	各縣市環保局	merged	waste-recycling-rules
+B	LC7	P1	大型家具回收：預約流程與費用	各縣市環保局	merged	waste-recycling-rules
+B	LC8	P1	舊家電免費回收：到府回收怎麼約	環境部	merged	waste-recycling-rules
+B	LC9	P2	廢電池、燈管與手機回收：哪裡可以丟	環境部	todo	
+B	LC10	P3	廢食用油回收：家中廢油怎麼處理	環境部	todo	
+B	LC11	P2	外送餐盒與飲料杯怎麼回收	環境部	todo	
+B	LC12	P3	裝潢與搬家廢棄物清運方式與費用	環境部、各縣市環保局	merged	waste-recycling-rules
+B	LC13	P3	舊衣回收與捐贈：哪些可以投	各縣市環保局	todo	
+B	LC14	P2	亂丟垃圾與環境違規怎麼檢舉	環境部、各縣市環保局	merged	waste-recycling-rules
+B	LC15	P1	YouBike 2.0 註冊與租借：第一次怎麼用	YouBike 官方、各縣市交通局	done	youbike-rental-fees-guide
+B	LC16	P1	YouBike 費用與優惠：前 30 分鐘、悠遊卡與月票	YouBike 官方	merged	youbike-rental-fees-guide
+B	LC17	P2	YouBike 還車常見問題：找不到柱、鎖車與賠償	YouBike 官方	skipped	故障遺失賠償細節未取得官方說明
+B	LC18	P2	YouBike 各縣市通用與路線規劃	YouBike 官方、各縣市交通局	merged	youbike-rental-fees-guide
+B	LC19	P3	共享電動滑板車與電動輔助自行車：法規與停放	交通部公路局	done	bicycle-riding-rules
+B	LC20	P2	腳踏車騎乘規則：路權、夜間燈光與紅燈	交通部公路局、內政部警政署	done	bicycle-riding-rules
+B	LC21	P1	路邊停車格怎麼繳費：人工、智慧與 App	各縣市交通局	done	parking-towing-rules
+B	LC22	P1	未繳停車費：補繳期限、逾期與申訴	各縣市交通局、公路局	merged	parking-towing-rules
+B	LC23	P2	月租停車位與公有停車場：怎麼找、怎麼申請	各縣市交通局	todo	
+B	LC24	P2	騎樓與人行道停機車：能不能停、怎麼被檢舉	內政部、公路局	merged	parking-towing-rules
+B	LC25	P3	居民停車證與停車優惠：資格與申請	各縣市交通局	todo	
+B	LC26	P3	公寓大樓車位：購買、承租與規約	內政部營建署	todo	
+B	LC27	P1	圖書館借書證：怎麼辦、要什麼證件	國立公共資訊圖書館、各縣市圖書館	done	public-library-card-borrowing
+B	LC28	P1	圖書館電子書與線上借閱：怎麼用	國立公共資訊圖書館	skipped	電子書借閱方式未取得官方說明
+B	LC29	P2	圖書館逾期、遺失賠償與續借	各縣市圖書館	merged	public-library-card-borrowing
+B	LC30	P2	圖書館預約與跨館還書	各縣市圖書館	merged	public-library-card-borrowing
+B	LC31	P3	圖書館其他服務：自習座位、影印與資料庫	各縣市圖書館	skipped	各館服務差異大，未整理
+B	LC32	P1	運動中心入場證：年卡、次卡與月卡怎麼選	各縣市運動中心	skipped	各縣市場館規定不同，沒有全國一致依據，本次未寫
+B	LC33	P1	運動中心費用與優惠：游泳池、健身房與課程	各縣市運動中心	skipped	各縣市場館規定不同，沒有全國一致依據，本次未寫
+B	LC34	P2	運動中心泳池規則：泳帽、衛生與開放時段	教育部體育署、各縣市運動中心	skipped	各縣市場館規定不同，沒有全國一致依據，本次未寫
+B	LC35	P2	運動中心課程報名：抽籤、候補與退費	各縣市運動中心	skipped	各縣市場館規定不同，沒有全國一致依據，本次未寫
+B	LC36	P3	社區活動中心場地借用	各縣市政府	skipped	各縣市場館規定不同，沒有全國一致依據，本次未寫
+B	LC37	P1	戶政事務所線上申辦：哪些事不用排隊	內政部戶政司	todo	
+B	LC38	P3	里長與里辦公室：能幫什麼、怎麼聯絡	各縣市民政局	todo	
+B	LC39	P2	1999 市民熱線：能辦哪些事、怎麼用	各縣市政府	todo	
+B	LC40	P1	路燈故障與道路坑洞怎麼通報	各縣市工務局、公路局	todo	
+B	LC41	P1	鄰居噪音怎麼檢舉：警察與環保局差在哪	環境部	done	noise-complaint-police-or-epa
+B	LC42	P2	公寓大廈鄰居問題：頂樓、公共空間與占用	內政部營建署	done	condo-neighbor-leak-common-areas
+B	LC43	P2	鄉鎮市調解委員會：鄰里糾紛免費調解怎麼申請	法務部	done	township-mediation
+B	LC44	P2	超商取貨與包裹櫃：逾期、遺失與退件常見問題	消保會	todo	
+B	LC45	P3	傳統市場：營業時間與休市日怎麼查	各縣市市場處	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	LC46	P2	悠遊卡與一卡通：使用、餘額與退卡	悠遊卡公司、一卡通公司	todo	
+B	LC47	P2	公車動態 App：怎麼查、轉乘優惠怎麼算	交通部、各縣市交通局	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	LC48	P3	社區守望相助與防災：怎麼參加	內政部警政署	todo	
+B	LC49	P2	淹水潛勢與避難收容所：怎麼查	經濟部水利署、各縣市消防局	todo	
+B	LC50	P3	公園與運動場地：夜間開放與使用規則	各縣市政府	skipped	各縣市場館規定不同，沒有全國一致依據，本次未寫
+B	FC1	P1	農曆新年習俗總整理：除夕到初五怎麼過	內政部民政司（民俗）	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	FC2	P1	除夕團圓飯：菜色寓意與準備	無單一官方來源（民俗，標明因地區而異）	skipped	民俗做法沒有官方依據
+B	FC3	P2	春節大掃除與年前準備：時間與習俗	無單一官方來源（民俗）	skipped	民俗做法沒有官方依據
+B	FC4	P1	過年紅包怎麼包：金額、數字與新鈔	無單一官方來源（行情待查證）	skipped	金額行情沒有官方依據
+B	FC5	P1	給長輩、晚輩與員工的紅包：行情與禮數	無單一官方來源（行情待查證）	skipped	金額行情沒有官方依據
+B	FC6	P2	初二回娘家：伴手禮怎麼準備	無單一官方來源（民俗）	skipped	民俗做法沒有官方依據
+B	FC7	P2	初一到初五各天習俗：拜年到開工	無單一官方來源（民俗）	skipped	民俗做法沒有官方依據
+B	FC8	P2	開工紅包與開市：公司習俗與金額	無單一官方來源（行情待查證）	skipped	金額行情沒有官方依據
+B	FC9	P2	春聯與福字：貼法與寓意	無單一官方來源（民俗）	skipped	民俗做法沒有官方依據
+B	FC10	P2	年節禮盒與送禮禁忌：預算怎麼抓	無單一官方來源（行情待查證）	skipped	金額行情沒有官方依據
+B	FC11	P2	元宵節習俗：湯圓、燈會與猜燈謎	交通部觀光署	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	FC12	P1	清明節掃墓：流程、供品與注意事項	內政部民政司	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	FC13	P2	清明祭祖：家中祭祀與供品準備	無單一官方來源（民俗）	skipped	民俗做法沒有官方依據
+B	FC14	P2	端午節習俗：粽子、艾草與划龍舟	無單一官方來源（民俗）	skipped	民俗做法沒有官方依據
+B	FC15	P1	中元普渡：時間、供品與禁忌	內政部民政司	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	FC16	P2	農曆七月禁忌：習俗與安全層面怎麼看	無單一官方來源（民俗）	skipped	民俗做法沒有官方依據
+B	FC17	P2	中秋節習俗：月餅、烤肉與賞月	無單一官方來源（民俗）	skipped	民俗做法沒有官方依據
+B	FC18	P3	中秋送禮：月餅禮盒與公司送禮行情	無單一官方來源（行情待查證）	skipped	金額行情沒有官方依據
+B	FC19	P3	重陽節與敬老習俗	內政部、各縣市社會局	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	FC20	P3	冬至吃湯圓：習俗與祭祖	無單一官方來源（民俗）	skipped	民俗做法沒有官方依據
+B	FC21	P2	尾牙與春酒：公司活動禮儀與紅包	無單一官方來源（行情待查證）	skipped	金額行情沒有官方依據
+B	FC22	P1	拜拜入門：一般廟宇參拜流程與禮儀	內政部民政司	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	FC23	P1	拜拜要準備什麼：供品、金紙與香	內政部民政司	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	FC24	P2	拜拜的香：幾炷香與插香順序	內政部民政司	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	FC25	P2	金紙種類與燒法：環保局與廟宇規定	環境部	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	FC26	P2	拜天公與初九習俗：供品與時間	無單一官方來源（民俗）	skipped	民俗做法沒有官方依據
+B	FC27	P3	初一十五拜拜：頻率與供品	無單一官方來源（民俗）	skipped	民俗做法沒有官方依據
+B	FC28	P2	家中神明桌與祖先牌位：擺放與安置	無單一官方來源（民俗）	skipped	民俗做法沒有官方依據
+B	FC29	P1	新居入厝：安香與入厝儀式	無單一官方來源（民俗）	skipped	民俗做法沒有官方依據
+B	FC30	P3	搬家擇日與入宅日子怎麼看（民俗，待查證）	無單一官方來源（民俗）	skipped	民俗做法沒有官方依據
+B	FC31	P2	祭祖：祖先忌日與祭拜流程	無單一官方來源（民俗）	skipped	民俗做法沒有官方依據
+B	FC32	P2	祭祖供品與禮儀：葷素、順序與收拾	無單一官方來源（民俗）	skipped	民俗做法沒有官方依據
+B	FC33	P1	婚禮禮俗：提親、訂婚到結婚流程	內政部民政司	skipped	禮俗各地各家不同，無官方依據
+B	FC34	P1	訂婚禮俗：聘金、禮餅與雙方分工	無單一官方來源（行情待查證）	skipped	金額行情沒有官方依據
+B	FC35	P1	婚禮紅包行情：親疏與地區差異	無單一官方來源（行情待查證）	skipped	金額行情沒有官方依據
+B	FC36	P2	喜帖怎麼寫與發送：用詞、時間與電子喜帖	無單一官方來源（一般禮儀）	skipped	沒有單一官方依據（清單原註記），不編內容
+B	FC37	P2	婚宴座位安排與賓客禮儀	無單一官方來源（一般禮儀）	skipped	沒有單一官方依據（清單原註記），不編內容
+B	FC38	P3	婚禮致詞與敬酒：新人、家長與來賓	無單一官方來源（一般禮儀）	skipped	沒有單一官方依據（清單原註記），不編內容
+B	FC39	P1	參加婚禮穿著：顏色與禁忌	無單一官方來源（一般禮儀）	skipped	沒有單一官方依據（清單原註記），不編內容
+B	FC40	P2	禮金紅包袋怎麼寫：名字、金額與單雙數	無單一官方來源（一般禮儀）	skipped	沒有單一官方依據（清單原註記），不編內容
+B	FC41	P2	滿月與彌月：禮俗與回禮	無單一官方來源（民俗）	skipped	民俗做法沒有官方依據
+B	FC42	P3	週歲抓週與生日禮俗	無單一官方來源（民俗）	skipped	民俗做法沒有官方依據
+B	FC43	P1	喪禮流程：從告別式到安葬的順序（行政手續見既有文章）	內政部民政司	merged	after-a-death-checklist
+B	FC44	P1	參加喪禮的禮儀：穿著、行禮與致意	內政部民政司	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	FC45	P1	奠儀行情：親疏與金額	無單一官方來源（行情待查證）	skipped	金額行情沒有官方依據
+B	FC46	P3	訃聞怎麼寫與回禮：用詞與格式	無單一官方來源（一般禮儀）	skipped	沒有單一官方依據（清單原註記），不編內容
+B	FC47	P3	守喪與孝期：習俗與現代簡化做法	內政部民政司	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	FC48	P2	納骨塔、樹葬與海葬：殯葬選擇與費用比較	內政部民政司	done	funeral-contracts-preneed
+B	FC49	P2	生前契約怎麼看：注意事項與糾紛預防	內政部民政司、消保會	done	funeral-contracts-preneed
+B	FC50	P3	探病與送禮禮儀：什麼能送、什麼避免	無單一官方來源（一般禮儀）	skipped	沒有單一官方依據（清單原註記），不編內容
+B	GD1	P1	新手第一盆植物：好養耐陰的 10 種室內植物	農業部	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	GD2	P1	陽台種植前評估：日照、風向與承重	農業部	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	GD3	P1	盆栽缺水還是澆太多：看土、看葉判斷	農業部	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	GD4	P1	澆水頻率：不同季節與植物的一般原則	農業部	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	GD5	P2	盆栽用土怎麼選：培養土、泥炭土與介質比較	農業部	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	GD6	P2	盆器怎麼選：塑膠、陶盆、素燒與排水孔	農業部	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	GD7	P1	換盆時機與步驟：根系怎麼處理	農業部	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	GD8	P1	施肥基礎：氮磷鉀、有機肥與化肥	農業部	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	GD9	P2	廚餘堆肥與咖啡渣：家用有機肥怎麼做	環境部	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	GD10	P1	葉子發黃的常見原因：一般排查表	農業部	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	GD11	P2	葉尖枯焦與葉片捲曲：環境檢查	農業部	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	GD12	P1	盆栽長蟲：介殼蟲、紅蜘蛛與蚜蟲處理	農業部	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	GD13	P2	白粉病與黴菌：通風與用藥安全	農業部	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	GD14	P2	植物用藥安全：登記有案的資材怎麼查	農業部動植物防疫檢疫署	todo	
+B	GD15	P2	光線不足怎麼辦：植物燈怎麼選	農業部	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	GD16	P3	冷氣房植物照顧：風口與乾燥的保護	農業部	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	GD17	P1	夏天植物照顧：高溫、遮光與颱風前處理	中央氣象署、農業部	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	GD18	P2	冬天植物照顧：寒流與防寒	中央氣象署、農業部	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	GD19	P2	梅雨季盆栽爛根預防	農業部	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	GD20	P1	多肉植物新手：澆水、日照與徒長	農業部	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	GD21	P3	多肉繁殖：葉插與枝插步驟	農業部	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	GD22	P2	觀葉植物照顧：龜背芋、黃金葛與蔓綠絨	農業部	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	GD23	P3	開花植物基礎照顧：玫瑰、繡球與茶花	農業部	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	GD24	P1	蝴蝶蘭年後照顧：怎麼讓它再開花	農業部	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	GD25	P1	香草植物陽台種植：薄荷、羅勒與迷迭香	農業部	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	GD26	P1	陽台種菜入門：新手適合的葉菜	農業部	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	GD27	P1	種菜時程：台灣一年四季適合種什麼	農業部	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	GD28	P2	種子發芽失敗：浸種、溫度與覆土深度	農業部	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	GD29	P2	家用水耕蔬菜：設備與營養液	農業部	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	GD30	P3	自己發芽菜：室內栽培與衛生注意	衛福部食藥署	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	GD31	P2	果樹盆栽：檸檬、百香果與小番茄	農業部	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	GD32	P2	小番茄與瓜果類：搭架、授粉與病蟲害	農業部	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	GD33	P1	貓狗與植物：家中哪些植物要避開	農業部、獸醫師公會	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	GD34	P3	小孩與植物：家中不適合的植物	衛福部	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	GD35	P3	室內植物淨化空氣是真的嗎：實際效果	環境部	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	GD36	P2	陽台盆栽排水：積水、漏水與鄰居糾紛	內政部營建署	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	GD37	P2	頂樓菜園的承重與公寓管理規約	內政部營建署	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	GD38	P2	陽台盆栽墜落：責任與安全固定	內政部營建署	todo	
+B	GD39	P2	蚯蚓箱與家庭堆肥	環境部	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	GD40	P3	剪下的枝葉怎麼丟：垃圾分類與清運	環境部	merged	waste-recycling-rules
+B	GD41	P1	植物修剪基礎：何時剪、怎麼剪	農業部	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	GD42	P1	植物繁殖入門：扦插、分株與水培	農業部	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	GD43	P2	水培植物換水頻率與玻璃瓶栽培	農業部	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	GD44	P3	苔蘚球與生態瓶：製作與維持	無單一官方來源（一般建議）	skipped	沒有單一官方依據（清單原註記），不編內容
+B	GD45	P2	網購植物到貨急救與選購注意	消保會	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	GD46	P2	出遠門盆栽怎麼辦：自動澆水與短期託付	無單一官方來源（一般建議）	skipped	沒有單一官方依據（清單原註記），不編內容
+B	GD47	P2	園藝工具：新手必備 8 件	無單一官方來源（一般建議）	skipped	沒有單一官方依據（清單原註記），不編內容
+B	GD48	P2	市民農園與社區花圃：怎麼申請	各縣市農業局	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	GD49	P3	屋頂與立體綠化：基礎概念與補助（待查證）	各縣市政府、內政部營建署	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
+B	GD50	P3	外來入侵植物：台灣常見種類與不要隨意棄置	農業部、林業及自然保育署	todo	

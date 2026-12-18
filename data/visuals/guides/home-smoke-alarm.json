@@ -1,0 +1,50 @@
+{
+ "source": "e96a813658b5f2c1",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "裝住警器",
+    "items": [
+     [
+      "盤點房間",
+      "寢室廚房樓梯"
+     ],
+     [
+      "選種類",
+      "定溫或偵煙"
+     ],
+     [
+      "量距離",
+      "牆樑出風口"
+     ],
+     [
+      "定期測試",
+      "換電池"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Fit alarms",
+    "items": [
+     [
+      "List rooms",
+      "Beds, kitchen"
+     ],
+     [
+      "Pick type",
+      "Heat or smoke"
+     ],
+     [
+      "Measure",
+      "Walls, vents"
+     ],
+     [
+      "Test",
+      "Batteries"
+     ]
+    ]
+   }
+  }
+ ]
+}
