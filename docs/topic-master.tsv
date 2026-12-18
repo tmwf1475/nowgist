@@ -203,7 +203,7 @@ A	S7	P2	房屋稅自用住宅稅率與申請	地方稅務局	merged	house-land-t
 A	S8	P2	土地增值稅：自用住宅優惠怎麼申請	地方稅務局	done	land-value-increment-tax
 A	S9	P2	房貸月付金與利率試算：固定與機動利率比較	各銀行	todo	
 A	S10	P3	水電瓦斯、網路搬家過戶流程	各公司	merged	moving-household-checklist
-A	S11	P3	社區大樓管理費與爭議處理	內政部	todo	
+A	S11	P3	社區大樓管理費與爭議處理	內政部	done	condo-fee-arrears
 A	S12	P3	裝修與室內設計契約：規格、分期付款	消保處	todo	
 A	T1	P2	健保卡遺失補辦與健保 App	健保署	todo	
 A	T2	P2	健保欠費、停保與復保：分期與紓困	健保署	merged	health-insurance-arrears
@@ -245,7 +245,7 @@ A	V8	P3	營所稅暫繳：9 月申報的條件與怎麼算	財政部	merged	prof
 A	V9	P2	合法節稅：費用認列與常見不能扣的項目	財政部	merged	profit-enterprise-tax-books
 A	V10	P2	帳簿憑證保存：要留多久、發票怎麼整理	財政部	merged	profit-enterprise-tax-books
 A	V11	P1	接案報價與合約：必備條款、著作權與驗收	經濟部、消保處	todo	
-A	V12	P1	接案收款：款項沒收到怎麼催、存證信函、支付命令	司法院	todo	
+A	V12	P1	接案收款：款項沒收到怎麼催、存證信函、支付命令	司法院	done	payment-order-collect-debt
 A	V13	P2	勞務報酬單與扣繳憑單怎麼處理：個人接案怎麼報	財政部	merged	freelance-income-tax-withholding
 A	V14	P1	創業貸款與補助：青創貸款、微型創業鳳凰	經濟部、勞動部	todo	
 A	V15	P1	創業初期的勞健保與員工聘僱：第一個員工要辦什麼	勞保局、勞動部	todo	
