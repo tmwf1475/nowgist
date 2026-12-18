@@ -1,0 +1,50 @@
+{
+ "source": "e839ef4a7396e580",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "永久居留",
+    "items": [
+     [
+      "算居住天數",
+      "每年 183 日"
+     ],
+     [
+      "備良民證",
+      "自立證明"
+     ],
+     [
+      "向移民署申請",
+      "審查"
+     ],
+     [
+      "維持資格",
+      "注意出國"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Permanent residence",
+    "items": [
+     [
+      "Count days",
+      "183 a year"
+     ],
+     [
+      "Documents",
+      "Record, means"
+     ],
+     [
+      "Apply",
+      "Agency"
+     ],
+     [
+      "Keep",
+      "Watch absences"
+     ]
+    ]
+   }
+  }
+ ]
+}

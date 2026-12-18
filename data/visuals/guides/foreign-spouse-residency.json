@@ -1,0 +1,50 @@
+{
+ "source": "334dacff1cf6e2b1",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "配偶居留",
+    "items": [
+     [
+      "結婚登記",
+      "文件驗證"
+     ],
+     [
+      "申請居留",
+      "移民署"
+     ],
+     [
+      "領居留證",
+      "30 日內"
+     ],
+     [
+      "到期延期",
+      "最長 3 年"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Spouse residence",
+    "items": [
+     [
+      "Register",
+      "Authenticate"
+     ],
+     [
+      "Apply",
+      "Agency"
+     ],
+     [
+      "ARC",
+      "30 days"
+     ],
+     [
+      "Extend",
+      "Up to 3 years"
+     ]
+    ]
+   }
+  }
+ ]
+}

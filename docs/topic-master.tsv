@@ -253,11 +253,11 @@ A	V16	P1	網拍與電商賣家：何時要辦稅籍、何時要開發票	財政�
 A	V17	P2	跨境接案與海外收款：外幣所得與申報	財政部	todo	
 A	V18	P2	擺攤與市集創業：攤販登記、食品衛生、營業稅	地方政府、衛福部	todo	
 A	V19	P3	商標與品牌登記：怎麼查詢、申請與費用	智慧財產局	todo	
-A	W1	P1	外籍配偶入境與居留簽證：流程與所需文件	移民署、外交部	todo	
-A	W2	P1	外籍配偶居留證與外僑居留證換發	移民署	todo	
+A	W1	P1	外籍配偶入境與居留簽證：流程與所需文件	移民署、外交部	done	foreign-spouse-residency
+A	W2	P1	外籍配偶居留證與外僑居留證換發	移民署	merged	foreign-spouse-residency
 A	W3	P1	外籍配偶申請歸化：條件、流程與考試	移民署	merged	foreign-spouse-naturalization
-A	W4	P1	永久居留申請：資格、財力證明與申請方式	移民署	todo	
-A	W5	P1	外籍配偶在台工作：是否需要工作許可	勞動部、移民署	todo	
+A	W4	P1	永久居留申請：資格、財力證明與申請方式	移民署	done	permanent-residency-conditions
+A	W5	P1	外籍配偶在台工作：是否需要工作許可	勞動部、移民署	merged	foreign-spouse-residency
 A	W6	P1	新住民加入健保與全民健保欠費處理	健保署	merged	health-insurance-arrears
 A	W7	P2	新住民子女教育：入學、課輔與母語課	教育部	todo	
 A	W8	P2	外籍配偶生活適應輔導與家庭服務中心	移民署	todo	
