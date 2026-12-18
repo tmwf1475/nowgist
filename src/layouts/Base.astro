@@ -1,5 +1,7 @@
 ---
 import '../styles/tokens.css';
+import '../styles/fonts.css';
+import Brand from '../components/Brand.astro';
 import Nav from '../components/Nav.astro';
 import SearchBox from '../components/SearchBox.astro';
 import LangSwitch from '../components/LangSwitch.astro';
@@ -61,6 +63,9 @@ const root = loc === 'en' ? '/en' : '';
     <meta property="og:url" content={canonical} />
     <meta name="twitter:card" content="summary" />
     <link rel="icon" href="/favicon.svg" />
+    <link rel="preload" as="font" type="font/woff2" href="/fonts/playball-logo.woff2" crossorigin />
+    <link rel="preload" as="font" type="font/woff2" href="/fonts/zhimang-seal.woff2" crossorigin />
+    <link rel="preload" as="font" type="font/woff2" href="/fonts/wenkai-logo.woff2" crossorigin />
     {!noindex && <link rel="canonical" href={canonical} />}
     {alternates && <link rel="alternate" hreflang="zh-Hant-TW" href={abs(zhAlt)} />}
     {alternates && <link rel="alternate" hreflang="en" href={abs(enAlt)} />}
@@ -70,14 +75,11 @@ const root = loc === 'en' ? '/en' : '';
     <header class="site-header">
       <div class="header-top">
         {!bare && <button id="menu-btn" class="menu-btn" aria-expanded="false" aria-controls="main-nav"><span class="burger" aria-hidden="true"><i></i><i></i><i></i></span><span class="sr-only">{s.nav.menuButton}</span></button>}
-        <a class="brand" href={loc === 'en' ? '/en/' : '/'}>
-          <svg class="brand-plane" viewBox="-14 -30 90 60" aria-hidden="true"><path d="M0 -4 L22 -4 L13 -27 L22 -27 L43 -4 L62 -3 Q72 0 62 3 L43 4 L22 27 L13 27 L22 4 L0 4 L-7 14 L-12 14 L-8 0 L-12 -14 L-7 -14 Z" /></svg>
-          <span>Now<span class="gist">Gist</span></span>
-        </a>
+        <Brand locale={loc} />
         {!bare && <SearchBox locale={loc} />}
         {!bare && <LangSwitch locale={loc} noAlternate={noAlternate} />}
       </div>
-      {!bare && <Nav locale={loc} />}
+      {!bare && <Nav locale={loc} noAlternate={noAlternate} />}
     </header>
     <main class={wide ? 'wide' : undefined}>
       <slot />
@@ -106,28 +108,40 @@ const root = loc === 'en' ? '/en' : '';
   main :focus-visible, .panel :focus-visible, .site-footer :focus-visible { outline-color: var(--brand); }
   .suggest :focus-visible, .suggest a:focus-visible { outline-color: var(--brand); }
   .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
-  .site-header { background: var(--brand); color: var(--on-brand); position: relative; border-bottom: 3px solid var(--accent); }
-  .site-header a { color: var(--on-brand); text-decoration: none; }
+  .site-header { background: var(--wash); color: var(--ink); position: relative; border-bottom: 1px solid var(--hair); }
+  .site-header a { color: var(--ink); text-decoration: none; }
   .header-top { display: flex; flex-wrap: wrap; gap: 1rem; align-items: center; padding: 0.7rem 1rem; max-width: 70rem; margin: 0 auto; }
-  .brand { display: inline-flex; align-items: center; gap: 0.35rem; font-weight: 800; font-size: 2rem; line-height: 1.1; letter-spacing: 0.01em; }
-  .brand .gist { color: var(--accent); }
-  .brand-plane { width: 2.1rem; height: 1.4rem; fill: var(--accent); transform: rotate(-18deg); }
-  .menu-btn { align-items: center; justify-content: center; min-width: 44px; min-height: 44px; padding: 0; border: 1px solid var(--on-brand); border-radius: 4px; background: transparent; cursor: pointer; }
+  .brand { display: inline-flex; align-items: center; gap: 0.5rem; line-height: 1; }
+  .brand .wax { width: 3.4rem; height: 3.4rem; flex: none; filter: drop-shadow(1px 2px 1.5px rgba(60, 10, 5, 0.35)); }
+  .brand .seal-ch { font-family: "NG Seal", "Zhi Mang Xing", cursive; }
+  .brand .nm { font: 400 3rem/1 "NG Playball", Playball, cursive; white-space: nowrap; color: var(--ink); }
+  .brand .nm b { color: var(--red); font-weight: 400; }
+  .brand .zh { font: 700 1.15rem/1 "NG Kai Logo", "LXGW WenKai TC", "Noto Serif TC", serif; letter-spacing: 0.14em; -webkit-text-stroke: 0.6px var(--ink); border-left: 1px solid var(--hair); padding-left: 0.7rem; margin-left: 0.3rem; white-space: nowrap; }
+  .menu-btn { align-items: center; justify-content: center; min-width: 44px; min-height: 44px; padding: 0; border: 1px solid var(--ink); border-radius: 4px; background: transparent; cursor: pointer; }
   .burger { display: grid; gap: 5px; width: 20px; }
-  .burger i { display: block; height: 2px; background: var(--on-brand); border-radius: 1px; }
-  .lang-switch { display: inline-flex; align-items: center; min-height: 44px; min-width: 44px; justify-content: center; padding: 0 0.6rem; border: 1px solid var(--on-brand); border-radius: 4px; }
+  .burger i { display: block; height: 2px; background: var(--ink); border-radius: 1px; }
+  /* Language switch: a dark pill with a globe. It sits in the nav row on wide screens (nav-lang) and in the top row on phones. */
+  .lang-switch { display: inline-flex; align-items: center; gap: 0.4rem; min-height: 44px; min-width: 44px; justify-content: center; padding: 0 1rem 0 0.85rem; border-radius: 999px; background: var(--ink); color: var(--wash); font-weight: 700; font-size: 0.95rem; transition: background 0.2s; }
+  .site-header a.lang-switch { color: var(--wash); }
+  .lang-switch:hover { background: var(--red); }
+  .lang-switch svg { width: 1.05rem; height: 1.05rem; fill: none; stroke: currentColor; stroke-width: 1.6; }
+  .header-top .lang-switch { display: none; }
+  .nav-lang { flex: none; }
   .search { position: relative; flex: 1 1 18rem; display: flex; gap: 0.4rem; }
-  .search input { flex: 1; min-width: 0; padding: 0.5rem 0.7rem; border: 0; border-radius: 4px; font: inherit; }
-  .search button { padding: 0.5rem 0.9rem; border: 0; border-radius: 4px; background: var(--accent); color: var(--on-accent); font: inherit; cursor: pointer; }
+  .search { gap: 0; border-bottom: 2px solid var(--ink); }
+  .search input { flex: 1; min-width: 0; padding: 0.5rem 0.2rem; border: 0; background: transparent; color: var(--ink); font: inherit; }
+  .search button { padding: 0.5rem 1rem; border: 0; background: var(--ink); color: var(--wash); font: inherit; font-weight: 700; cursor: pointer; }
   .suggest { position: absolute; top: 100%; left: 0; right: 4rem; margin: 0.2rem 0 0; padding: 0; list-style: none; background: var(--paper); color: var(--ink); border: 1px solid var(--border); border-radius: 4px; z-index: 30; }
   .suggest[hidden] { display: none; }
   .suggest a { display: block; padding: 0.45rem 0.7rem; color: var(--ink); }
   .suggest a:hover, .suggest li[aria-selected='true'] a { background: var(--paper-alt); }
-  .main-nav { background: var(--brand-deep); position: relative; }
-  .menu { display: flex; list-style: none; margin: 0 auto; padding: 0; max-width: 70rem; }
+  .main-nav { background: var(--wash); position: relative; border-top: 3px solid var(--ink); }
+  .nav-in { display: flex; align-items: center; gap: 1rem; max-width: 70rem; margin: 0 auto; padding-right: 1rem; }
+  .menu { display: flex; list-style: none; margin: 0; padding: 0; flex: 1; min-width: 0; }
   .menu-item { position: static; display: flex; align-items: center; }
-  .menu-item > .top { padding: 0.7rem 0.9rem; display: inline-block; }
-  .menu-toggle { background: none; border: 0; color: var(--on-brand); cursor: pointer; padding: 0.4rem 0.5rem 0.4rem 0; }
+  .menu-item > .top { padding: 0.75rem 0.9rem; display: inline-block; font-size: 1.12rem; font-weight: 700; letter-spacing: 0.02em; }
+  .menu-item > .top:hover { color: var(--red); }
+  .menu-toggle { background: none; border: 0; color: var(--ink); cursor: pointer; padding: 0.4rem 0.5rem 0.4rem 0; }
   .panel { position: absolute; top: 100%; left: 0; right: 0; z-index: 20; display: flex; gap: 2rem; justify-content: flex-start; box-sizing: border-box; padding: 1rem max(1.4rem, calc((100% - 70rem) / 2)); background: var(--paper); color: var(--ink); border: 1px solid var(--border); box-shadow: 0 6px 18px rgba(0,0,0,.15); visibility: hidden; opacity: 0; transition: opacity .1s, visibility 0s .15s; }
   .menu-item:hover > .panel, .menu-item:focus-within > .panel, .menu-item.open > .panel { visibility: visible; opacity: 1; }
   .menu-item.closed > .panel { visibility: hidden; opacity: 0; transition: none; }
@@ -139,10 +153,17 @@ const root = loc === 'en' ? '/en' : '';
   .menu-btn { display: none; }
   @media (max-width: 767px) {
     .header-top { gap: 0.6rem; }
-    .brand { font-size: 1.5rem; gap: 0.25rem; }
-    .brand-plane { width: 1.6rem; height: 1.1rem; }
+    .header-top { flex-wrap: wrap; }
+    .brand { gap: 0.3rem; }
+    .brand .wax { width: 2.1rem; height: 2.1rem; }
+    .brand .nm { font-size: 1.6rem; }
+    .brand .zh { font-size: 0.68rem; padding-left: 0.35rem; margin-left: 0; letter-spacing: 0.04em; }
+    .lang-switch { padding: 0 0.75rem 0 0.6rem; font-size: 0.85rem; gap: 0.3rem; }
+    .header-top .lang-switch { display: inline-flex; }
+    .nav-lang { display: none; }
     .js .menu-btn { display: inline-flex; }
-    .lang-switch { margin-left: auto; }
+    .header-top .lang-switch { margin-left: auto; }
+    .nav-in { display: block; padding-right: 0; }
     .header-top .search { order: 5; flex: 1 1 100%; }
     .js .main-nav { display: none; }
     .js .main-nav.open { display: block; }

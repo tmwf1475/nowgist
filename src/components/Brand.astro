@@ -1,0 +1,22 @@
+---
+// The NowGist mark: a gold-on-red wax seal (要), "NowGist" in script, and the Chinese name 要點手札.
+import type { Locale } from '../lib/i18n';
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+---
+<a class="brand" href={locale === 'en' ? '/en/' : '/'} aria-label="NowGist 要點手札">
+  <svg class="wax" lang="zh-Hant-TW" viewBox="0 0 80 80" width="58" height="58" aria-hidden="true" focusable="false">
+    <defs>
+      <filter id="wax-edge" x="-10%" y="-10%" width="120%" height="120%"><feTurbulence type="fractalNoise" baseFrequency=".05" numOctaves="3" seed="7" result="n" /><feDisplacementMap in="SourceGraphic" in2="n" scale="7" /></filter>
+      <radialGradient id="wax-red" cx="38%" cy="32%" r="75%"><stop offset="0" stop-color="#d4402b" /><stop offset=".55" stop-color="#a7231a" /><stop offset="1" stop-color="#6f130d" /></radialGradient>
+      <linearGradient id="wax-gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff0b3" /><stop offset=".45" stop-color="#e3b84a" /><stop offset="1" stop-color="#a97c1c" /></linearGradient>
+    </defs>
+    <g filter="url(#wax-edge)"><circle cx="40" cy="41" r="33" fill="#5e100b" opacity=".35" /><path d="M40 6c9 0 13 4 21 8s11 12 12 22-3 17-9 24-15 12-24 12-17-5-23-12S4 47 6 37 12 20 20 13 31 6 40 6z" fill="url(#wax-red)" /></g>
+    <circle cx="40" cy="40" r="25" fill="none" stroke="#7d1810" stroke-width="2" opacity=".8" /><circle cx="40" cy="40" r="25" fill="none" stroke="#e2604a" stroke-width="1" opacity=".45" transform="translate(.8 .8)" />
+    <text class="seal-ch" x="40" y="56" text-anchor="middle" font-size="44" fill="#4a0b07" opacity=".9" transform="translate(-1.2 -1.2)">要</text>
+    <text class="seal-ch" x="40" y="56" text-anchor="middle" font-size="44" fill="#f3c9a0" opacity=".35" transform="translate(1 1)">要</text>
+    <text class="seal-ch" x="40" y="56" text-anchor="middle" font-size="44" fill="url(#wax-gold)">要</text>
+  </svg>
+  <span class="nm" aria-hidden="true">Now<b>Gist</b></span>
+  <span class="zh" aria-hidden="true" lang="zh-Hant-TW">要點手札</span>
+</a>
