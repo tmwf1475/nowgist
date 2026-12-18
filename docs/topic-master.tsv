@@ -1,12 +1,12 @@
 list	id	priority	title	source	status	slug_or_reason
 A	L1	P2	年終獎金與績效獎金：要不要併入月薪投保、勞保費怎麼變	勞保局、勞動部	todo	
 A	L2	P1	兼職或打工的勞健保怎麼加：職業工會、投保單位、第二份工作	勞保局、健保署	todo	
-A	L3	P2	雙薪上班族的健保補充保費：兼職薪資何時被扣 2.11%	健保署	todo	
+A	L3	P2	雙薪上班族的健保補充保費：兼職薪資何時被扣 2.11%	健保署	merged	nhi-supplementary-premium
 A	L4	P1	勞保投保級距調整：公司少報薪資怎麼查、怎麼申訴	勞保局、勞動部	done	labor-insurance-underreported-salary
 A	L5	P1	勞保 e 化服務：投保年資、勞保明細怎麼線上查	勞保局	done	labor-insurance-underreported-salary
 A	L6	P1	勞退個人專戶查詢與雇主提繳 6% 有沒有被少提	勞保局	done	labor-pension-account
 A	L7	P3	勞退基金收益與本金怎麼看：每年收益分配與試算	勞保局	todo	
-A	L8	P2	退休金請領條件：勞退新制 60 歲與提前、延後領	勞保局	todo	
+A	L8	P2	退休金請領條件：勞退新制 60 歲與提前、延後領	勞保局	merged	labor-pension-account
 A	L9	P2	特定行業與外送員、司機的勞保：職業工會與雇主投保差別	勞動部、勞保局	todo	
 A	L10	P1	自由工作者如何投保：職業工會、勞保、健保、國民年金怎麼選	勞保局	todo	
 A	L11	P2	接案與稿費的 9B、50 扣繳率與免扣繳門檻	財政部	todo	
@@ -38,7 +38,7 @@ A	M6	P2	婚前財產與夫妻財產制：法定財產制與約定	法務部	todo
 A	M7	P1	懷孕時要做的事：產檢、媽媽手冊、職場權益	國健署	todo	
 A	M8	P1	孕期職場保障：調職、不得解僱、產檢假規定	勞動部	done	pregnancy-work-rights
 A	M9	P2	哺乳室與哺乳時間：雇主要提供什麼	勞動部	done	pregnancy-work-rights
-A	M10	P1	新生兒報戶口與健保加保：時限與流程	戶政司、健保署	todo	
+A	M10	P1	新生兒報戶口與健保加保：時限與流程	戶政司、健保署	merged	newborn-checklist
 A	M11	P3	孩子姓名登記：改名、從母姓規定	戶政司	todo	
 A	M12	P1	家庭照顧假與請假規定：家人生病怎麼請	勞動部	done	taiwan-leave-days
 A	M13	P1	生理假與病假規定：薪資、年度計算、診斷證明	勞動部	done	taiwan-leave-days
@@ -57,7 +57,7 @@ A	M25	P2	勞保與國保死亡給付怎麼比：家屬能領哪一種	勞保局	
 A	M26	P1	父母年老照顧安排：長照 vs 外籍看護 vs 機構比較	勞動部、衛福部	todo	
 A	M27	P2	申請外籍看護工：資格、流程與費用	勞動部	todo	
 A	M28	P2	敬老福利整理：敬老卡、愛心卡、重陽禮金	各縣市	todo	
-A	M29	P2	身心障礙證明鑑定流程：怎麼申請、換證	衛福部	todo	
+A	M29	P2	身心障礙證明鑑定流程：怎麼申請、換證	衛福部	merged	long-term-care-apply
 A	N1	P1	Google 帳號被盜：怎麼找回與檢查登入裝置	Google 說明	todo	
 A	N2	P1	Facebook 帳號被盜與被盜用：找回與回報流程	Meta 說明	todo	
 A	N3	P1	Instagram 帳號被盜：找回與通知好友	Meta 說明	todo	
@@ -79,7 +79,7 @@ A	N18	P1	解除分期付款詐騙（假客服）：怎麼辨識	165 反詐騙	to
 A	N19	P1	網拍與二手交易詐騙：7-11 賣貨便等平台怎麼查	165、消保處	todo	
 A	N20	P1	假物流、包裹簡訊與釣魚連結怎麼辨	165 反詐騙	todo	
 A	N21	P1	銀行 App 與帳戶被盜刷：通報與申訴流程	金管會、銀行	todo	
-A	N22	P2	警示帳戶與帳戶被凍結：原因與解除	金管會、警政署	todo	
+A	N22	P2	警示帳戶與帳戶被凍結：原因與解除	金管會、警政署	merged	scammed-what-to-do
 A	N23	P2	出借人頭帳戶的法律風險：求職陷阱	警政署	todo	
 A	N24	P1	求職詐騙：高薪打字員、代操、海外工作警訊	勞動部、165	todo	
 A	N25	P2	租屋與買房詐騙：假房東、假仲介怎麼查	內政部、165	todo	
@@ -90,70 +90,70 @@ A	N29	P2	AI 使用個資風險：哪些資料不要貼	數發部	todo
 A	N30	P3	用 AI 整理文件與看懂扣繳憑單：正確用法與限制	—	todo	
 A	N31	P2	自然人憑證與行動自然人憑證申辦與用途	內政部	todo	
 A	N32	P3	TW FidO 與數位身分驗證怎麼用	數發部	todo	
-A	N33	P2	個資外洩後的處理清單	數發部	todo	
-A	O1	P1	日本機場退稅 Kiosk 流程：還需要排隊嗎	日本觀光廳、JNTO	todo	
-A	O2	P3	日本電車禮儀與搭乘規則：新手常犯錯	各鐵道公司	todo	
-A	O3	P2	日本計程車與 Go、Uber 叫車 App 怎麼用	各營運公司	todo	
+A	N33	P2	個資外洩後的處理清單	數發部	merged	scammed-what-to-do
+A	O1	P1	日本機場退稅 Kiosk 流程：還需要排隊嗎	日本觀光廳、JNTO	merged	japan-tax-free-refund
+A	O2	P3	日本電車禮儀與搭乘規則：新手常犯錯	各鐵道公司	merged	suica-card
+A	O3	P2	日本計程車與 Go、Uber 叫車 App 怎麼用	各營運公司	merged	suica-card
 A	O4	P1	日本新幹線訂票：智慧 EX、e5489 怎麼選	JR 各社	todo	
-A	O5	P2	日本 IC 卡行動版：Apple 錢包與 Suica 儲值	JR 東日本	todo	
+A	O5	P2	日本 IC 卡行動版：Apple 錢包與 Suica 儲值	JR 東日本	merged	suica-card
 A	O6	P2	日本投幣式置物櫃與行李寄送：黑貓與機場配送	各公司	todo	
-A	O7	P2	日本便利商店與藥妝購物：免稅商品與消耗品封袋	日本觀光廳	todo	
-A	O8	P1	日本入境攜帶藥品：處方藥與感冒藥限制	厚生勞動省、日本海關	todo	
-A	O9	P3	日本電子機器與行動電源搭機規定	各航空公司	todo	
+A	O7	P2	日本便利商店與藥妝購物：免稅商品與消耗品封袋	日本觀光廳	merged	japan-tax-free-refund
+A	O8	P1	日本入境攜帶藥品：處方藥與感冒藥限制	厚生勞動省、日本海關	merged	japan-customs-limits
+A	O9	P3	日本電子機器與行動電源搭機規定	各航空公司	merged	power-bank-on-planes
 A	O10	P1	日本 eSIM 與漫遊與網卡比較	各電信	todo	
 A	O11	P3	日本機場與入境所需時間：VJW 後可省多少	日本法務省	todo	
-A	O12	P3	日本飯店與民宿規定：民泊、押金、噪音	觀光廳	todo	
-A	O13	P3	日本溫泉與公共澡堂規則：禮儀與常見疑問	各設施	todo	
+A	O12	P3	日本飯店與民宿規定：民泊、押金、噪音	觀光廳	merged	japan-accommodation-tax
+A	O13	P3	日本溫泉與公共澡堂規則：禮儀與常見疑問	各設施	merged	japan-onsen-tattoo
 A	O14	P3	日本餐廳小費與服務費：不用給的原因與例外	JNTO	todo	
-A	O15	P2	日本生病與就醫：旅客怎麼看診、怎麼申請核退	JNTO、健保署	todo	
-A	O16	P2	日本地震與颱風：旅客應變與通報 App	氣象廳、JNTO	todo	
+A	O15	P2	日本生病與就醫：旅客怎麼看診、怎麼申請核退	JNTO、健保署	merged	japan-emergency
+A	O16	P2	日本地震與颱風：旅客應變與通報 App	氣象廳、JNTO	merged	japan-emergency
 A	O17	P3	日本和服、神社寺廟參拜禮儀	各神社	todo	
 A	O18	P2	日本打工度假簽證：台灣資格與申請	交流協會	todo	
 A	O19	P3	日本留學與長期簽證：台灣人怎麼申請	交流協會	todo	
 A	O20	P2	日本機票與行李重量規定：廉航常見加價	各航空	todo	
-A	O21	P2	日本楓葉預測與賞楓時間表	日本氣象協會	todo	
+A	O21	P2	日本楓葉預測與賞楓時間表	日本氣象協會	merged	japan-sakura-2027
 A	O22	P3	日本煙火大會與祭典日程：怎麼查、怎麼訂位	各主辦方	todo	
-A	P1	P1	韓國退稅：即時退稅與事後退稅怎麼選	韓國關稅廳、各退稅公司	todo	
-A	P2	P1	韓國 K-ETA 台灣免辦？現況與常見誤會	K-ETA 官網	todo	
+A	P1	P1	韓國退稅：即時退稅與事後退稅怎麼選	韓國關稅廳、各退稅公司	merged	korea-customs
+A	P2	P1	韓國 K-ETA 台灣免辦？現況與常見誤會	K-ETA 官網	merged	korea-e-arrival
 A	P3	P1	韓國 eSIM 與 Wi-Fi 蛋與漫遊比較	各電信	todo	
 A	P4	P2	韓國地鐵與 Naver Map、Kakao Map 使用教學	官方 App	todo	
 A	P5	P3	韓國叫車與 Kakao T 使用	Kakao	todo	
-A	P6	P1	韓國帶回台灣的禁帶與限量：泡菜、肉製品	防檢署、關務署	todo	
+A	P6	P1	韓國帶回台灣的禁帶與限量：泡菜、肉製品	防檢署、關務署	merged	korea-customs
 A	P7	P3	韓國醫美與藥局購藥旅客注意	食藥署	todo	
-A	P8	P1	泰國 TDAC 入境卡以外：落地簽、免簽天數	泰國外交部	todo	
+A	P8	P1	泰國 TDAC 入境卡以外：落地簽、免簽天數	泰國外交部	merged	thailand-arrival-card
 A	P9	P2	泰國 eSIM、GrabTaxi、Bolt 使用	官方	todo	
-A	P10	P2	泰國購物退稅 VAT Refund 流程	泰國稅務局	todo	
-A	P11	P1	越南電子簽證 E-visa 申請與台灣免簽現況	越南移民局	todo	
+A	P10	P2	泰國購物退稅 VAT Refund 流程	泰國稅務局	merged	thailand-arrival-card
+A	P11	P1	越南電子簽證 E-visa 申請與台灣免簽現況	越南移民局	merged	southeast-asia-visas
 A	P12	P3	越南 Grab 與支付：現金與 QR	官方	todo	
-A	P13	P1	新加坡入境 SG Arrival Card 填寫	ICA	todo	
+A	P13	P1	新加坡入境 SG Arrival Card 填寫	ICA	merged	southeast-asia-visas
 A	P14	P2	新加坡交通 EZ-Link、SimplyGo 與信用卡搭乘	LTA	todo	
-A	P15	P1	馬來西亞 MDAC 入境卡填寫	馬來西亞移民局	todo	
-A	P16	P2	菲律賓 eTravel 入境登記與免簽天數	官方	todo	
-A	P17	P3	印尼峇里島以外：落地簽與入境規定	印尼移民局	todo	
-A	P18	P2	香港入境：台灣旅客規定與八達通	港府	todo	
-A	P19	P3	澳門入境與交通：免簽、巴士、輕軌	澳門政府	todo	
-A	P20	P1	中國入境：台胞證電子版與落地簽	陸委會、國台辦	todo	
-A	P21	P2	中國大陸支付：支付寶、微信對台灣旅客	各平台	todo	
-A	P22	P1	歐洲申根 90/180 天規則怎麼算	歐盟	todo	
-A	P23	P2	歐洲火車 Eurail 與單程票怎麼買	各鐵路	todo	
+A	P15	P1	馬來西亞 MDAC 入境卡填寫	馬來西亞移民局	merged	southeast-asia-visas
+A	P16	P2	菲律賓 eTravel 入境登記與免簽天數	官方	merged	southeast-asia-visas
+A	P17	P3	印尼峇里島以外：落地簽與入境規定	印尼移民局	merged	southeast-asia-visas
+A	P18	P2	香港入境：台灣旅客規定與八達通	港府	merged	china-travel-permit
+A	P19	P3	澳門入境與交通：免簽、巴士、輕軌	澳門政府	merged	china-travel-permit
+A	P20	P1	中國入境：台胞證電子版與落地簽	陸委會、國台辦	merged	china-travel-permit
+A	P21	P2	中國大陸支付：支付寶、微信對台灣旅客	各平台	merged	china-mobile-pay
+A	P22	P1	歐洲申根 90/180 天規則怎麼算	歐盟	merged	europe-ees-etias
+A	P23	P2	歐洲火車 Eurail 與單程票怎麼買	各鐵路	merged	car-rental-abroad
 A	P24	P3	歐洲電源插座、時差與緊急電話	歐盟	todo	
-A	P25	P1	美國 ESTA 以外：入境審查與海關申報	CBP	todo	
+A	P25	P1	美國 ESTA 以外：入境審查與海關申報	CBP	merged	usa-esta
 A	P26	P2	美國租車與國際駕照：台灣駕照可否直接開	各州	todo	
 A	P27	P3	美國小費文化與稅外加：怎麼算	—	todo	
-A	P28	P2	加拿大與紐西蘭 NZeTA：台灣旅客入境	紐西蘭移民局	todo	
+A	P28	P2	加拿大與紐西蘭 NZeTA：台灣旅客入境	紐西蘭移民局	merged	canada-eta
 A	P29	P2	澳洲打工度假：台灣資格與申請	澳洲內政部	todo	
-A	P30	P3	杜拜與中東入境：電子簽與禁帶品	各國政府	todo	
+A	P30	P3	杜拜與中東入境：電子簽與禁帶品	各國政府	merged	turkey-evisa
 A	P31	P1	出國前 30 天檢查表：護照、保險、手機、金融	外交部	todo	
-A	P32	P1	海外刷卡手續費：Visa/Master/JCB 組成與 DCC	各銀行、金管會	todo	
+A	P32	P1	海外刷卡手續費：Visa/Master/JCB 組成與 DCC	各銀行、金管會	merged	atm-abroad-fees
 A	P33	P1	外幣換匯：銀行、機場、網路預約怎麼選	各銀行	todo	
-A	P34	P1	旅平險怎麼買：保額、不便險與信用卡附贈	金管會	todo	
-A	P35	P1	海外就醫與核退：收據與申請文件	健保署	todo	
+A	P34	P1	旅平險怎麼買：保額、不便險與信用卡附贈	金管會	merged	travel-insurance-types
+A	P35	P1	海外就醫與核退：收據與申請文件	健保署	merged	travel-insurance-types
 A	P36	P2	海外遺失信用卡與提款卡：緊急補發	各銀行	todo	
-A	P37	P2	海外手機漫遊費用爆表怎麼避免	各電信、NCC	todo	
-A	P38	P2	國外駕照翻譯與台灣駕照國際使用：免辦國際駕照的國家	公路局	todo	
-A	P39	P2	行李託運與手提規定：液體、電池、刀具	民航局	todo	
+A	P37	P2	海外手機漫遊費用爆表怎麼避免	各電信、NCC	merged	atm-abroad-fees
+A	P38	P2	國外駕照翻譯與台灣駕照國際使用：免辦國際駕照的國家	公路局	merged	japan-driving-license
+A	P39	P2	行李託運與手提規定：液體、電池、刀具	民航局	merged	power-bank-on-planes
 A	P40	P2	機票改期退票規定：航空公司與旅行社差在哪	民航局	todo	
-A	P41	P2	旅遊契約與旅行社糾紛：怎麼申訴	交通部觀光署	todo	
+A	P41	P2	旅遊契約與旅行社糾紛：怎麼申訴	交通部觀光署	merged	hotel-booking-cancel
 A	Q1	P1	電費級距與夏月電價怎麼算	台電	todo	
 A	Q2	P2	時間電價與三段式電價：誰適合、怎麼申請	台電	todo	
 A	Q3	P1	冷氣、冰箱用電量與每月電費估算	能源署	todo	
@@ -172,15 +172,15 @@ A	Q15	P1	聯徵與信用評分：怎麼查、怎麼改善	聯徵中心	todo
 A	Q16	P2	房貸提前還款與轉貸：違約金與試算	各銀行	todo	
 A	Q17	P3	定存、高利活存與數位帳戶利率怎麼比	各銀行	todo	
 A	Q18	P2	電子支付與行動支付：街口、LINE Pay、悠遊付怎麼選	金管會	todo	
-A	Q19	P2	電子發票載具與雲端發票：歸戶與中獎領取	財政部	todo	
-A	Q20	P1	網購退換貨規定：不適用七天鑑賞期的商品	消保處	todo	
-A	Q21	P1	消費爭議申訴：1950、消保官、調解怎麼走	消保處	todo	
+A	Q19	P2	電子發票載具與雲端發票：歸戶與中獎領取	財政部	merged	uniform-invoice-lottery
+A	Q20	P1	網購退換貨規定：不適用七天鑑賞期的商品	消保處	merged	seven-day-return-right
+A	Q21	P1	消費爭議申訴：1950、消保官、調解怎麼走	消保處	merged	consumer-dispute-complaint
 A	Q22	P2	訂閱制陷阱：怎麼取消、被扣款怎麼辦	消保處	todo	
 A	Q23	P3	二手車與中古屋交易糾紛：先查什麼	消保處	todo	
 A	Q24	P3	家電保固與延長保固：保固期怎麼算	經濟部	todo	
 A	Q25	P3	團購與預購退款：商家倒閉怎麼辦	消保處	todo	
-A	R1	P1	牌照稅與燃料費：繳費期限、減免與分期	監理、地方稅務局	todo	
-A	R2	P1	汽車強制險到期與投保：沒保被罰多少	保險發展中心	todo	
+A	R1	P1	牌照稅與燃料費：繳費期限、減免與分期	監理、地方稅務局	merged	house-land-tax-dates
+A	R2	P1	汽車強制險到期與投保：沒保被罰多少	保險發展中心	merged	compulsory-car-insurance-claim
 A	R3	P2	汽車第三人責任險與車體險怎麼選	金管會	todo	
 A	R4	P2	機車驗車與排氣檢驗：期限與費用	環境部、監理	todo	
 A	R5	P3	汽車定檢與換照：期限與流程	公路局	todo	
@@ -190,42 +190,42 @@ A	R8	P1	酒駕規定與罰則：測值、處分、補救	公路局	todo
 A	R9	P2	測速照相與罰單：被拍後的處理	公路局、警政署	todo	
 A	R10	P2	高速公路電子收費 eTag：計費與欠費補繳	遠通	todo	
 A	R11	P2	停車費與違停申訴：被拖吊怎麼領車	地方交通局	todo	
-A	R12	P3	機車與汽車保險理賠：怎麼準備	各保險公司	todo	
+A	R12	P3	機車與汽車保險理賠：怎麼準備	各保險公司	merged	insurance-claim-steps
 A	R13	P1	大眾運輸月票與通勤優惠：TPASS 範圍	交通部	todo	
 A	R14	P2	高鐵與台鐵訂票退票規則	高鐵、台鐵	todo	
-A	S1	P1	租屋契約注意事項：押金、提前解約、修繕	內政部	todo	
+A	S1	P1	租屋契約注意事項：押金、提前解約、修繕	內政部	merged	rental-deposit-termination
 A	S2	P2	租賃住宅專案：房東租稅優惠與租客權益	財政部、內政部	todo	
-A	S3	P1	買房稅費總整理：契稅、土增稅、代書費	財政部	todo	
+A	S3	P1	買房稅費總整理：契稅、土增稅、代書費	財政部	merged	house-land-tax-dates
 A	S4	P2	房屋買賣流程與履約保證	內政部	todo	
 A	S5	P1	青年安心成家貸款資格	內政部	todo	
 A	S6	P1	社會住宅申請資格與抽籤	內政部	todo	
-A	S7	P2	房屋稅自用住宅稅率與申請	地方稅務局	todo	
+A	S7	P2	房屋稅自用住宅稅率與申請	地方稅務局	merged	house-land-tax-dates
 A	S8	P2	土地增值稅：自用住宅優惠怎麼申請	地方稅務局	todo	
 A	S9	P2	房貸月付金與利率試算：固定與機動利率比較	各銀行	todo	
-A	S10	P3	水電瓦斯、網路搬家過戶流程	各公司	todo	
+A	S10	P3	水電瓦斯、網路搬家過戶流程	各公司	merged	moving-household-checklist
 A	S11	P3	社區大樓管理費與爭議處理	內政部	todo	
 A	S12	P3	裝修與室內設計契約：規格、分期付款	消保處	todo	
 A	T1	P2	健保卡遺失補辦與健保 App	健保署	todo	
-A	T2	P2	健保欠費、停保與復保：分期與紓困	健保署	todo	
-A	T3	P1	重大傷病卡申請資格與流程	健保署	todo	
-A	T4	P2	掛號費與部分負擔：哪些情況可免	健保署	todo	
+A	T2	P2	健保欠費、停保與復保：分期與紓困	健保署	merged	health-insurance-arrears
+A	T3	P1	重大傷病卡申請資格與流程	健保署	merged	nhi-copayment
+A	T4	P2	掛號費與部分負擔：哪些情況可免	健保署	merged	nhi-copayment
 A	T5	P3	自費醫材與健保給付：怎麼申請	健保署	todo	
-A	T6	P2	住院與出院準備：醫療險理賠文件怎麼備	各保險公司	todo	
+A	T6	P2	住院與出院準備：醫療險理賠文件怎麼備	各保險公司	merged	insurance-claim-steps
 A	T7	P2	實支實付與日額型醫療險差別	金管會	todo	
-A	T8	P1	長照 2.0 申請與補助	衛福部	todo	
-A	T9	P2	成人預防保健與癌症篩檢：資格與預約	國健署	todo	
+A	T8	P1	長照 2.0 申請與補助	衛福部	merged	long-term-care-apply
+A	T9	P2	成人預防保健與癌症篩檢：資格與預約	國健署	merged	adult-health-check
 A	T10	P3	病歷申請與影像複製：流程與費用	衛福部	todo	
 A	U1	P1	退休前 10 年準備清單：勞保、勞退、國保、健保怎麼銜接	勞保局、勞動部	todo	
-A	U2	P1	勞保老年年金 vs 一次領：請領前怎麼比較（試算以官方為準）	勞保局	todo	
-A	U3	P2	延後請領與提前請領老年年金：加減給規則	勞保局	todo	
-A	U4	P2	勞保年金與國民年金可否同時領：重複請領限制	勞保局	todo	
+A	U2	P1	勞保老年年金 vs 一次領：請領前怎麼比較（試算以官方為準）	勞保局	merged	labor-old-age-benefit
+A	U3	P2	延後請領與提前請領老年年金：加減給規則	勞保局	merged	labor-old-age-benefit
+A	U4	P2	勞保年金與國民年金可否同時領：重複請領限制	勞保局	merged	national-pension-premium
 A	U5	P1	退休後的健保：眷屬、投保身分與保費怎麼變	健保署	todo	
 A	U6	P2	退休後的收入與稅：年金、利息、股利要不要報稅	財政部	todo	
 A	U7	P3	年金與退休金試算題庫：常見 5 種組合怎麼算	勞保局	todo	
-A	U8	P1	長照 2.0 服務項目一覽：居家、日照、喘息、交通	衛福部	todo	
-A	U9	P1	長照失能等級（CMS）評估怎麼進行：照管專員到府評估	衛福部	todo	
+A	U8	P1	長照 2.0 服務項目一覽：居家、日照、喘息、交通	衛福部	merged	long-term-care-service-types
+A	U9	P1	長照失能等級（CMS）評估怎麼進行：照管專員到府評估	衛福部	merged	long-term-care-apply
 A	U10	P2	長照照顧費用與部分負擔：低收、中低收減免	衛福部	todo	
-A	U11	P2	喘息服務怎麼申請：居家與機構喘息比較	衛福部	todo	
+A	U11	P2	喘息服務怎麼申請：居家與機構喘息比較	衛福部	merged	long-term-care-service-types
 A	U12	P2	日間照顧中心與社區據點怎麼選：怎麼查、怎麼參觀	衛福部	todo	
 A	U13	P1	住宿式機構怎麼挑：護理之家、養護機構、長照機構差別	衛福部	todo	
 A	U14	P2	機構住宿費用與補助：如何查評鑑與收費	衛福部	todo	
@@ -255,22 +255,22 @@ A	V18	P2	擺攤與市集創業：攤販登記、食品衛生、營業稅	地方�
 A	V19	P3	商標與品牌登記：怎麼查詢、申請與費用	智慧財產局	todo	
 A	W1	P1	外籍配偶入境與居留簽證：流程與所需文件	移民署、外交部	todo	
 A	W2	P1	外籍配偶居留證與外僑居留證換發	移民署	todo	
-A	W3	P1	外籍配偶申請歸化：條件、流程與考試	移民署	todo	
+A	W3	P1	外籍配偶申請歸化：條件、流程與考試	移民署	merged	foreign-spouse-naturalization
 A	W4	P1	永久居留申請：資格、財力證明與申請方式	移民署	todo	
 A	W5	P1	外籍配偶在台工作：是否需要工作許可	勞動部、移民署	todo	
-A	W6	P1	新住民加入健保與全民健保欠費處理	健保署	todo	
+A	W6	P1	新住民加入健保與全民健保欠費處理	健保署	merged	health-insurance-arrears
 A	W7	P2	新住民子女教育：入學、課輔與母語課	教育部	todo	
 A	W8	P2	外籍配偶生活適應輔導與家庭服務中心	移民署	todo	
 A	W9	P2	新住民基金補助：語言與技能訓練	移民署	todo	
-A	W10	P1	外籍配偶遭遇家暴：保護令、庇護、通報管道	衛福部、移民署	todo	
-A	W11	P1	離婚後外籍配偶的居留與權益：能不能繼續留在台灣	移民署	todo	
+A	W10	P1	外籍配偶遭遇家暴：保護令、庇護、通報管道	衛福部、移民署	merged	domestic-violence-protection-order
+A	W11	P1	離婚後外籍配偶的居留與權益：能不能繼續留在台灣	移民署	merged	foreign-spouse-naturalization
 A	W12	P2	外籍配偶的所得稅：居住天數與申報	財政部	todo	
 A	W13	P3	新住民語言與翻譯資源：官方通譯與多語文件	移民署	todo	
 A	W14	P2	外籍配偶開戶與金融服務：銀行開戶文件	金管會、各銀行	todo	
 A	W15	P2	外籍配偶考駕照與換照：外國駕照可否換台灣	公路局	todo	
 A	W16	P2	外籍配偶與家人探親簽證：邀請函與申請	外交部、移民署	todo	
-A	W17	P2	新住民子女國籍與戶籍登記：出生在台灣怎麼辦	戶政司	todo	
-A	W18	P2	外籍配偶的勞保與職災：在台工作的社會保險	勞保局	todo	
+A	W17	P2	新住民子女國籍與戶籍登記：出生在台灣怎麼辦	戶政司	merged	newborn-checklist
+A	W18	P2	外籍配偶的勞保與職災：在台工作的社會保險	勞保局	merged	work-injury-compensation
 B	HM1	P1	冷氣不冷怎麼辦：叫修前先自己檢查的 7 件事	經濟部能源署、消保會	todo	
 B	HM2	P1	冷氣濾網怎麼清：頻率、步驟與常見清錯	經濟部能源署	todo	
 B	HM3	P1	冷氣滴水與室內機漏水：排水管堵塞的初步判斷	經濟部能源署、消保會	todo	
@@ -303,7 +303,7 @@ B	HM29	P1	梅雨季衣物與居家防霉：除濕、收納與曬衣	中央氣象
 B	HM30	P2	搬家打包技巧：紙箱準備、分類標示與易碎品包裝	消保會	todo	
 B	HM31	P1	搬家公司怎麼挑與估價：報價單要確認的項目	消保會	todo	
 B	HM32	P2	搬家當天流程與驗收：物品損壞理賠怎麼處理	消保會	todo	
-B	HM33	P2	租屋退租清潔與點交：押金怎麼順利拿回	內政部	todo	
+B	HM33	P2	租屋退租清潔與點交：押金怎麼順利拿回	內政部	merged	rental-deposit-termination
 B	HM34	P3	10 坪以下小空間收納：動線與家具配置	無單一官方來源（一般建議）	todo	
 B	HM35	P3	衣櫃收納與換季整理：摺疊、吊掛與防潮	無單一官方來源（一般建議）	todo	
 B	HM36	P3	廚房收納與動線：流理台、冰箱與櫥櫃分區	無單一官方來源（一般建議）	todo	
@@ -713,7 +713,7 @@ B	FC39	P1	參加婚禮穿著：顏色與禁忌	無單一官方來源（一般禮
 B	FC40	P2	禮金紅包袋怎麼寫：名字、金額與單雙數	無單一官方來源（一般禮儀）	todo	
 B	FC41	P2	滿月與彌月：禮俗與回禮	無單一官方來源（民俗）	todo	
 B	FC42	P3	週歲抓週與生日禮俗	無單一官方來源（民俗）	todo	
-B	FC43	P1	喪禮流程：從告別式到安葬的順序（行政手續見既有文章）	內政部民政司	todo	
+B	FC43	P1	喪禮流程：從告別式到安葬的順序（行政手續見既有文章）	內政部民政司	merged	after-a-death-checklist
 B	FC44	P1	參加喪禮的禮儀：穿著、行禮與致意	內政部民政司	todo	
 B	FC45	P1	奠儀行情：親疏與金額	無單一官方來源（行情待查證）	todo	
 B	FC46	P3	訃聞怎麼寫與回禮：用詞與格式	無單一官方來源（一般禮儀）	todo	
