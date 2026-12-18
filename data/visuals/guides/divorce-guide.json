@@ -1,0 +1,50 @@
+{
+ "source": "5a14131f092260e5",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "離婚流程",
+    "items": [
+     [
+      "協議內容",
+      "子女與財產"
+     ],
+     [
+      "書面與證人",
+      "兩位以上"
+     ],
+     [
+      "戶政登記",
+      "登記才生效"
+     ],
+     [
+      "財產分配",
+      "2 年內主張"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Divorce process",
+    "items": [
+     [
+      "Agree terms",
+      "Children and property"
+     ],
+     [
+      "Writing and witnesses",
+      "Two or more"
+     ],
+     [
+      "Register",
+      "Takes effect on registration"
+     ],
+     [
+      "Property claim",
+      "Within 2 years"
+     ]
+    ]
+   }
+  }
+ ]
+}
