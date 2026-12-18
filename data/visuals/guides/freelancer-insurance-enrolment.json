@@ -1,0 +1,50 @@
+{
+ "source": "c9c667a8d22fb5fe",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "加保流程",
+    "items": [
+     [
+      "確認身分",
+      "受僱或自營"
+     ],
+     [
+      "找投保單位",
+      "雇主或工會"
+     ],
+     [
+      "確認職災",
+      "上工前"
+     ],
+     [
+      "保留證明",
+      "收入紀錄"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Getting covered",
+    "items": [
+     [
+      "Status",
+      "Employee or own"
+     ],
+     [
+      "Unit",
+      "Employer or union"
+     ],
+     [
+      "Accident cover",
+      "Before work"
+     ],
+     [
+      "Proof",
+      "Income"
+     ]
+    ]
+   }
+  }
+ ]
+}

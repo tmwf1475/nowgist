@@ -1,15 +1,15 @@
 list	id	priority	title	source	status	slug_or_reason
 A	L1	P2	年終獎金與績效獎金：要不要併入月薪投保、勞保費怎麼變	勞保局、勞動部	todo	
-A	L2	P1	兼職或打工的勞健保怎麼加：職業工會、投保單位、第二份工作	勞保局、健保署	todo	
+A	L2	P1	兼職或打工的勞健保怎麼加：職業工會、投保單位、第二份工作	勞保局、健保署	done	freelancer-insurance-enrolment
 A	L3	P2	雙薪上班族的健保補充保費：兼職薪資何時被扣 2.11%	健保署	merged	nhi-supplementary-premium
 A	L4	P1	勞保投保級距調整：公司少報薪資怎麼查、怎麼申訴	勞保局、勞動部	done	labor-insurance-underreported-salary
 A	L5	P1	勞保 e 化服務：投保年資、勞保明細怎麼線上查	勞保局	done	labor-insurance-underreported-salary
 A	L6	P1	勞退個人專戶查詢與雇主提繳 6% 有沒有被少提	勞保局	done	labor-pension-account
 A	L7	P3	勞退基金收益與本金怎麼看：每年收益分配與試算	勞保局	todo	
 A	L8	P2	退休金請領條件：勞退新制 60 歲與提前、延後領	勞保局	merged	labor-pension-account
-A	L9	P2	特定行業與外送員、司機的勞保：職業工會與雇主投保差別	勞動部、勞保局	todo	
-A	L10	P1	自由工作者如何投保：職業工會、勞保、健保、國民年金怎麼選	勞保局	todo	
-A	L11	P2	接案與稿費的 9B、50 扣繳率與免扣繳門檻	財政部	todo	
+A	L9	P2	特定行業與外送員、司機的勞保：職業工會與雇主投保差別	勞動部、勞保局	merged	freelancer-insurance-enrolment
+A	L10	P1	自由工作者如何投保：職業工會、勞保、健保、國民年金怎麼選	勞保局	merged	freelancer-insurance-enrolment
+A	L11	P2	接案與稿費的 9B、50 扣繳率與免扣繳門檻	財政部	done	freelance-income-tax-withholding
 A	L12	P2	執行業務所得報稅：成本費用率與帳簿查核怎麼選	財政部	todo	
 A	L13	P1	綜所稅級距與累進稅率：自己會落在哪一級	財政部	done	income-tax-brackets-2027
 A	L14	P2	薪資特別扣除額與身心障礙特別扣除額誰適用	財政部	done	special-deductions-guide
@@ -246,7 +246,7 @@ A	V9	P2	合法節稅：費用認列與常見不能扣的項目	財政部	todo
 A	V10	P2	帳簿憑證保存：要留多久、發票怎麼整理	財政部	todo	
 A	V11	P1	接案報價與合約：必備條款、著作權與驗收	經濟部、消保處	todo	
 A	V12	P1	接案收款：款項沒收到怎麼催、存證信函、支付命令	司法院	todo	
-A	V13	P2	勞務報酬單與扣繳憑單怎麼處理：個人接案怎麼報	財政部	todo	
+A	V13	P2	勞務報酬單與扣繳憑單怎麼處理：個人接案怎麼報	財政部	merged	freelance-income-tax-withholding
 A	V14	P1	創業貸款與補助：青創貸款、微型創業鳳凰	經濟部、勞動部	todo	
 A	V15	P1	創業初期的勞健保與員工聘僱：第一個員工要辦什麼	勞保局、勞動部	todo	
 A	V16	P1	網拍與電商賣家：何時要辦稅籍、何時要開發票	財政部	merged	business-tax-invoice-basics
