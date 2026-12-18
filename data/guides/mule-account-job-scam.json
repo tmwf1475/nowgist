@@ -107,7 +107,8 @@
      ],
      "ordered": true,
      "sources": [
-      "aml"
+      "aml",
+      "npa165"
      ]
     },
     {
@@ -151,7 +152,8 @@
      "type": "p",
      "text": "有疑慮時先問家人，或撥 165 查證。",
      "sources": [
-      "aml"
+      "aml",
+      "npa165"
      ]
     }
    ]
@@ -253,6 +255,15 @@
    "quotes": [
     "任何人不得將自己或他人向金融機構申請開立之帳戶",
     "交付、提供之帳戶或帳號合計三個以上。"
+   ]
+  },
+  {
+   "id": "npa165",
+   "name": "內政部警政署保三總隊：防詐專區",
+   "url": "https://www.3spc.npa.gov.tw/ch/app/data/view?module=govinfo&id=18710&serno=e671597a-172b-4da1-b08a-bd0e77631fa9",
+   "official": true,
+   "quotes": [
+    "任何要求匯款💸、提供遊戲點數或身分🪪及金融證件💳的資訊，請先撥打165、110諮詢。"
    ]
   }
  ],

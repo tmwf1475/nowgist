@@ -150,7 +150,8 @@
      "ordered": true,
      "sources": [
       "emp",
-      "gender"
+      "gender",
+      "mol1955"
      ]
     },
     {
@@ -240,6 +241,15 @@
    "official": true,
    "quotes": [
     "雇主不得因受僱者提出本法之申訴或協助他人申訴，而予以解僱、調職或其他不利之處分。"
+   ]
+  },
+  {
+   "id": "mol1955",
+   "name": "勞動部全球資訊網",
+   "url": "https://www.mol.gov.tw/1607/28162/28166/90735/100097/post",
+   "official": true,
+   "quotes": [
+    "勞工諮詢申訴專線：1955"
    ]
   }
  ],

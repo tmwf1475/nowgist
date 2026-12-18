@@ -144,7 +144,9 @@
      "type": "p",
      "text": "即使只下車買東西幾分鐘、開著窗，也不要把 6 歲以下兒童單獨留在車內。車內溫度上升很快，也有誤觸排檔、車門鎖住的風險。看到別人車內有獨自的幼童且情況危急，撥 110 或 119。",
      "sources": [
-      "traffic"
+      "traffic",
+      "nfa119",
+      "npa165"
      ]
     }
    ]
@@ -268,6 +270,24 @@
    "official": true,
    "quotes": [
     "年滿十八歲駕駛人使用合格腳踏自行車或電動輔助自行車"
+   ]
+  },
+  {
+   "id": "nfa119",
+   "name": "內政部消防署：119、112 報案專線",
+   "url": "https://www.nfa.gov.tw/cht/index.php?code=list&flag=detail&ids=66&article_id=795",
+   "official": true,
+   "quotes": [
+    "119是我國消防機關提供民眾於火災、急難救助發生時的報案專線。"
+   ]
+  },
+  {
+   "id": "npa165",
+   "name": "內政部警政署保三總隊：防詐專區",
+   "url": "https://www.3spc.npa.gov.tw/ch/app/data/view?module=govinfo&id=18710&serno=e671597a-172b-4da1-b08a-bd0e77631fa9",
+   "official": true,
+   "quotes": [
+    "任何要求匯款💸、提供遊戲點數或身分🪪及金融證件💳的資訊，請先撥打165、110諮詢。"
    ]
   }
  ],

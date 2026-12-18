@@ -1,5 +1,5 @@
 {
- "source": "8f296ab93e50a015",
+ "source": "134e5032d0fd5cb3",
  "text": [
   "Noisy neighbours: police or environmental office, and the fines",
   "Which body handles which noise, the fines, how to gather evidence and what condos can do.",
@@ -20,7 +20,7 @@
   "The Social Order Maintenance Act fines up to NT$10,000 for noise or late-night clamour that disturbs the public despite being told to stop. The key is ignoring the warning.",
   "Police cannot act more than 2 months after the act, counted from its end if continuing, so report promptly.",
   "Environmental rules and fines",
-  "Target",
+  "Pet",
   "Fine if not fixed (NT$)",
   "Deadline to fix",
   "Factories",
@@ -42,9 +42,9 @@
   "Log date, time, length and effect over several days.",
   "Record from your own space without intruding.",
   "Tell the neighbour or ask the committee to help.",
-  "For noise happening late at night call 110; for businesses or works contact the environmental office or 1999.",
+  "For noise happening late at night call 110; for businesses or works contact the environmental office or the city hotline.",
   "Note when it was taken and any reference number.",
-  "Give the address, type of sound and hours so officers arrive at the right time. Whether 1999 takes it depends on the city.",
+  "Give the address, type of sound and hours so officers arrive at the right time. Whether the city hotline takes it depends on the city.",
   "If it keeps happening",
   "Apply for township mediation to agree quiet hours, fixes and what happens on breach, and pursue civil claims for harm. If sleep or health suffers, see a doctor and keep records.",
   "Keeping a noise log",
@@ -77,6 +77,7 @@
   "Laws and Regulations Database: Noise Control Act",
   "Laws and Regulations Database: Social Order Maintenance Act",
   "Laws and Regulations Database: Condominium Administration Act",
-  "Laws and Regulations Database: Township Mediation Act"
+  "Laws and Regulations Database: Township Mediation Act",
+  "Third Special Police Corps: anti-fraud page"
  ]
 }

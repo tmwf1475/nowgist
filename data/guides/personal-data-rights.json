@@ -197,7 +197,8 @@
      ],
      "ordered": false,
      "sources": [
-      "pdpa"
+      "pdpa",
+      "npa165"
      ]
     },
     {
@@ -238,6 +239,15 @@
     "應於三十日內，為准駁之決定",
     "以每人每一事件新臺幣五百元以上二萬元以下計算。",
     "應通知當事人。"
+   ]
+  },
+  {
+   "id": "npa165",
+   "name": "內政部警政署保三總隊：防詐專區",
+   "url": "https://www.3spc.npa.gov.tw/ch/app/data/view?module=govinfo&id=18710&serno=e671597a-172b-4da1-b08a-bd0e77631fa9",
+   "official": true,
+   "quotes": [
+    "任何要求匯款💸、提供遊戲點數或身分🪪及金融證件💳的資訊，請先撥打165、110諮詢。"
    ]
   }
  ],
