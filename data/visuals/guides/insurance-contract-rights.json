@@ -1,0 +1,50 @@
+{
+ "source": "15baf570c4378262",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "保單檢視",
+    "items": [
+     [
+      "列出保單",
+      "保額與日期"
+     ],
+     [
+      "核對告知",
+      "要保書"
+     ],
+     [
+      "看除外與時效",
+      "2 年"
+     ],
+     [
+      "保持效力",
+      "按時繳費"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Policy check",
+    "items": [
+     [
+      "List policies",
+      "Sums, dates"
+     ],
+     [
+      "Check disclosure",
+      "Application"
+     ],
+     [
+      "Exclusions, limits",
+      "2 years"
+     ],
+     [
+      "Keep in force",
+      "Pay on time"
+     ]
+    ]
+   }
+  }
+ ]
+}

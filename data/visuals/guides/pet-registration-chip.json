@@ -1,0 +1,50 @@
+{
+ "source": "899b06258fd37a87",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "寵物登記",
+    "items": [
+     [
+      "4 個月內登記",
+      "植入晶片"
+     ],
+     [
+      "異動 1 個月內",
+      "轉讓搬家"
+     ],
+     [
+      "走失 5 天內",
+      "申報遺失"
+     ],
+     [
+      "死亡 1 個月內",
+      "註銷登記"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Registering a pet",
+    "items": [
+     [
+      "Register by 4 months",
+      "Microchip"
+     ],
+     [
+      "Changes in 1 month",
+      "Transfer, move"
+     ],
+     [
+      "Lost: 5 days",
+      "Report it"
+     ],
+     [
+      "Death: 1 month",
+      "Cancel record"
+     ]
+    ]
+   }
+  }
+ ]
+}
