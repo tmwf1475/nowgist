@@ -581,9 +581,9 @@ B	PE7	P3	幼兒才藝班怎麼選：開始時間與避免過度	教育部	todo
 B	PE8	P1	國小新生報到流程與要備文件	各縣市教育局	merged	school-enrolment-special-education
 B	PE9	P1	小一新生準備清單：書包、文具與作息	教育部	todo	
 B	PE10	P1	幼小銜接：識字與數學要不要先學	教育部	todo	
-B	PE11	P1	國小下課後怎麼安排：安親班、課後班與社區托育比較	教育部、各縣市教育局	todo	
+B	PE11	P1	國小下課後怎麼安排：安親班、課後班與社區托育比較	教育部、各縣市教育局	done	after-school-care-options
 B	PE12	P1	安親班契約怎麼看：收費、接送與退費	教育部、消保會	merged	subscription-prepaid-contracts
-B	PE13	P2	學校課後照顧服務班：報名與收費	教育部、各縣市教育局	todo	
+B	PE13	P2	學校課後照顧服務班：報名與收費	教育部、各縣市教育局	merged	after-school-care-options
 B	PE14	P2	孩子寫功課習慣：不吵架的陪讀方法	教育部	todo	
 B	PE15	P3	國小中年級閱讀與作文培養	教育部	todo	
 B	PE16	P2	兒童英語：何時開始學、怎麼學	教育部	todo	
