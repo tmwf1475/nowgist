@@ -1,0 +1,50 @@
+{
+ "source": "3421c03ad04880b5",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "請求直接訂約",
+    "items": [
+     [
+      "確認被面試指定",
+      "保留訊息"
+     ],
+     [
+      "90 日內書面",
+      "寄給要派單位"
+     ],
+     [
+      "10 日內協商",
+      "要派單位"
+     ],
+     [
+      "未成即成立",
+      "翌日起"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Claiming a direct contract",
+    "items": [
+     [
+      "Confirm vetting",
+      "Keep messages"
+     ],
+     [
+      "Write within 90 days",
+      "To the client"
+     ],
+     [
+      "Talks in 10 days",
+      "Client's duty"
+     ],
+     [
+      "Deemed contract",
+      "From next day"
+     ]
+    ]
+   }
+  }
+ ]
+}
