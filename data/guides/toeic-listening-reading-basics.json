@@ -1,0 +1,362 @@
+{
+ "slug": "toeic-listening-reading-basics",
+ "title": "多益聽力與閱讀：題型、分數、時間與考場規定",
+ "description": "依多益台灣官網整理題數與時間、分數範圍、成績沒有及格與否、應試證件與電子用品規定、準備安排。",
+ "region": "台灣",
+ "topic": "education",
+ "checked": "2026-12-18",
+ "summary": [
+  "共 200 題單選題，聽力和閱讀各 100 題。",
+  "總分 10 到 990 分，沒有通過或不通過。",
+  "答錯不倒扣。",
+  "有效身分證件必帶。"
+ ],
+ "sections": [
+  {
+   "heading": "測驗架構",
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "部分",
+      "題數",
+      "時間"
+     ],
+     "rows": [
+      [
+       "聽力（4 大題）",
+       "100 題",
+       "約 45 分鐘"
+      ],
+      [
+       "閱讀（3 大題）",
+       "100 題",
+       "75 分鐘"
+      ]
+     ],
+     "sources": [
+      "toeic-c"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "整場約 2 小時 30 分鐘（含基本資料和問卷）。題型反映社交和職場的英語使用情境，聽力包含四種口音。",
+     "sources": [
+      "toeic-c"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "分數怎麼看",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "聽力和閱讀各 5 到 495 分，總分 10 到 990 分。依答對題數換算，答錯不倒扣。沒有「通過」或「不通過」，是呈現能力指標，可以自己設目標分數。",
+     "sources": [
+      "toeic",
+      "toeic-c"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "要作升學、求職用，先看學校或公司要求的分數。",
+     "sources": [
+      "toeic"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "成績有什麼用途",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "官網提到部分大學個人申請和四技二專甄選把英文能力證明列為審查資料或加分，超過百所大學用作英文課程免修門檻，也有企業招募時參考。各校、各公司規定不同，以簡章為準。",
+     "sources": [
+      "toeic"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "考試當天",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "測驗開始前 30 分鐘到教室，開始後不得入場。",
+      "帶有效身分證件、2B 鉛筆、橡皮擦。",
+      "手機、智慧手錶、藍牙耳機等關機放試場外。",
+      "不戴帽子、耳塞。",
+      "中間不休息，提前交卷視同放棄。"
+     ],
+     "ordered": true,
+     "sources": [
+      "toeic-n"
+     ]
+    },
+    {
+     "type": "warn",
+     "text": "違規可能不予計分且不能退費或延期。",
+     "sources": [
+      "toeic-n"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "取消報名",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "撤銷報名要在規定期限內辦理，會扣除行政費用。詳情看官網撤銷報名頁面的日期表。",
+     "sources": [
+      "toeic"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "準備安排建議",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "先做一次完整模擬，找出弱的部分。",
+      "聽力每天短時間練，習慣不同口音。",
+      "閱讀練時間分配，後面閱讀題留足時間。",
+      "錯題整理單字和句型。",
+      "考前一週模擬作息和時間。"
+     ],
+     "ordered": true,
+     "sources": [
+      "toeic-c"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "這些是一般讀書方法，效果因人而異。",
+     "sources": [
+      "toeic-c"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "四週準備範例",
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "週次",
+      "重點"
+     ],
+     "rows": [
+      [
+       "第 1 週",
+       "模擬一次，列弱項"
+      ],
+      [
+       "第 2 週",
+       "聽力每天練、記口音"
+      ],
+      [
+       "第 3 週",
+       "閱讀限時練習"
+      ],
+      [
+       "第 4 週",
+       "再模擬一次、調作息"
+      ]
+     ],
+     "sources": [
+      "toeic-c"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "只是示範，時間少的人拉長成八週。",
+     "sources": [
+      "toeic-c"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "考前一天檢查",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "身分證件和報名資料一致。",
+      "鉛筆、橡皮擦備好。",
+      "查考場位置和交通。",
+      "設好鬧鐘，早點睡。"
+     ],
+     "ordered": false,
+     "sources": [
+      "toeic-n"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "應考時的時間配置",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "閱讀 75 分鐘自己分配，先做熟悉題型，卡住的先跳過，最後幾分鐘把空格填完，因為答錯不倒扣。",
+     "sources": [
+      "toeic-c"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "常見誤解",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "一是以為有及格線；沒有，只有分數。二是以為遲到幾分鐘還能進場；開始後不得入場。三是以為可以把手機放口袋；電子設備要放試場外。",
+     "sources": [
+      "toeic",
+      "toeic-n"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "分數之後",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "拿到成績後看聽力和閱讀哪邊低，下次重點放在那邊；需要正式證明時依官網方式申請。",
+     "sources": [
+      "toeic",
+      "toeic-s"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "聽力怎麼練",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "先不看稿聽一次抓大意，再看稿核對沒聽懂的字，最後跟讀一遍。不同口音的材料輪流聽。",
+     "sources": [
+      "toeic-c"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "單字怎麼記",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "官網列出測驗常見情境，例如交通票務、時刻表、旅館預訂、班次取消等；按情境整理單字比零散背有效率。",
+     "sources": [
+      "toeic-c"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "成績不如預期",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "沒有及格線，代表可以把這次當起點。記下分項分數和當天狀況，訂下次目標，不必急著馬上重考。",
+     "sources": [
+      "toeic"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "要不要考",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "先確認目標單位是否真的需要這張成績、要幾分。沒有要求時，把時間放在實際使用英語的能力上也可以。",
+     "sources": [
+      "toeic"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "報名前確認",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "場次、費用、考場和身分證件規定以官網最新公告為準，不要依舊網頁或別人的經驗。",
+     "sources": [
+      "toeic",
+      "toeic-n"
+     ]
+    }
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "多益有效期限多久？",
+   "a": "官網提到證書測驗日起 2 年內都可申請；使用單位要求的期限以其規定為準。",
+   "sources": [
+    "toeic-s"
+   ]
+  },
+  {
+   "q": "猜答案會扣分嗎？",
+   "a": "不倒扣，不要留白。",
+   "sources": [
+    "toeic-c"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "toeic",
+   "name": "TOEIC 臺灣官網：多益聽力與閱讀測驗介紹",
+   "url": "https://www.toeic.com.tw/toeic/listening-reading/about/introduction/",
+   "official": true,
+   "quotes": [
+    "TOEIC®Listening and Reading Test本身並沒有所謂的「通過」或「不通過」"
+   ]
+  },
+  {
+   "id": "toeic-c",
+   "name": "TOEIC 臺灣官網：測驗內容",
+   "url": "https://www.toeic.com.tw/toeic/listening-reading/about/content/",
+   "official": true,
+   "quotes": [
+    "共200 題，皆為單選題，分為聽力及閱讀兩大部分",
+    "答錯不倒扣。"
+   ]
+  },
+  {
+   "id": "toeic-s",
+   "name": "TOEIC 臺灣官網：成績單與證書說明",
+   "url": "https://www.toeic.com.tw/toeic/listening-reading/about/score-certificate-description/",
+   "official": true,
+   "quotes": [
+    "測驗日起兩年內都可申請"
+   ]
+  },
+  {
+   "id": "toeic-n",
+   "name": "TOEIC 臺灣官網：應試須知",
+   "url": "https://www.toeic.com.tw/toeic/listening-reading/before-test/notice/",
+   "official": true,
+   "quotes": [
+    "請於測驗開始前30分鐘抵達應試教室"
+   ]
+  }
+ ],
+ "related": [
+  "gept-levels-and-rules"
+ ]
+}

@@ -471,15 +471,15 @@ B	JB47	P2	加薪與升遷談話：怎麼準備有證據的溝通	無單一官方
 B	JB48	P2	證照值不值得考：怎麼評估投入與回報	勞動部技能檢定中心	todo	
 B	JB49	P2	技能檢定報名流程與費用	勞動部勞動力發展署	todo	
 B	JB50	P2	面試被問期望薪資：怎麼回答才不吃虧	勞動部（薪資統計）	todo	
-B	ST1	P1	多益是什麼：題型、分數級距與企業常看的分數	多益官方（臺灣代表機構，待查證）	todo	
-B	ST2	P1	多益報名、考場與考試當天流程	多益官方（臺灣代表機構，待查證）	todo	
-B	ST3	P2	多益聽力：各 Part 常見陷阱與解題順序	多益官方	todo	
-B	ST4	P2	多益閱讀：時間分配與長文策略	多益官方	todo	
+B	ST1	P1	多益是什麼：題型、分數級距與企業常看的分數	多益官方（臺灣代表機構，待查證）	done	toeic-listening-reading-basics
+B	ST2	P1	多益報名、考場與考試當天流程	多益官方（臺灣代表機構，待查證）	merged	toeic-listening-reading-basics
+B	ST3	P2	多益聽力：各 Part 常見陷阱與解題順序	多益官方	merged	toeic-listening-reading-basics
+B	ST4	P2	多益閱讀：時間分配與長文策略	多益官方	merged	toeic-listening-reading-basics
 B	ST5	P1	多益 3 個月衝刺計畫：每週讀書表	無單一官方來源（一般建議）	skipped	沒有單一官方依據（清單原註記），不編內容
 B	ST6	P2	多益單字：高頻字怎麼背、背多少	無單一官方來源（一般建議）	skipped	沒有單一官方依據（清單原註記），不編內容
-B	ST7	P1	全民英檢各級別對照：初級到優級怎麼選	財團法人語言訓練測驗中心	todo	
-B	ST8	P2	全民英檢報名流程與費用	財團法人語言訓練測驗中心	todo	
-B	ST9	P2	全民英檢中級：聽說讀寫準備重點	財團法人語言訓練測驗中心	todo	
+B	ST7	P1	全民英檢各級別對照：初級到優級怎麼選	財團法人語言訓練測驗中心	done	gept-levels-and-rules
+B	ST8	P2	全民英檢報名流程與費用	財團法人語言訓練測驗中心	skipped	報名流程與費用依每次公告，未取得可引用的現行公告
+B	ST9	P2	全民英檢中級：聽說讀寫準備重點	財團法人語言訓練測驗中心	merged	gept-levels-and-rules
 B	ST10	P1	多益、英檢、雅思、托福怎麼選：依目的比較	各主辦單位官網	todo	
 B	ST11	P2	雅思報名與考試形式：紙筆與電腦版差異	British Council、IDP（待查證）	todo	
 B	ST12	P3	托福 iBT 考試流程與成績用途	ETS 官網	todo	

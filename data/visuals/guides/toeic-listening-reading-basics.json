@@ -1,0 +1,50 @@
+{
+ "source": "f74b9550688e2a95",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "多益流程",
+    "items": [
+     [
+      "模擬找弱點",
+      "完整一次"
+     ],
+     [
+      "每天練聽讀",
+      "短時間"
+     ],
+     [
+      "備證件文具",
+      "2B 鉛筆"
+     ],
+     [
+      "準時入場",
+      "提早 30 分"
+     ]
+    ]
+   },
+   "en": {
+    "title": "TOEIC plan",
+    "items": [
+     [
+      "Mock",
+      "Find gaps"
+     ],
+     [
+      "Daily practice",
+      "Short"
+     ],
+     [
+      "ID and pencil",
+      "2B"
+     ],
+     [
+      "Arrive",
+      "30 min early"
+     ]
+    ]
+   }
+  }
+ ]
+}
