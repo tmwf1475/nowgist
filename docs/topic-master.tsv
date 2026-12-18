@@ -570,7 +570,7 @@ B	MH46	P3	培養新嗜好：怎麼開始、怎麼持續	無單一官方來源（
 B	MH47	P2	步道與森林浴入門：台灣步道分級與裝備	農業部林業及自然保育署	todo	
 B	MH48	P3	衝動購物的一般管理方式	消保會	todo	
 B	MH49	P2	夏天熱傷害與冬天低溫：日常預防（一般生活）	衛福部疾管署、中央氣象署	todo	
-B	MH50	P1	空氣品質 AQI 怎麼看：外出與運動安排	環境部	todo	
+B	MH50	P1	空氣品質 AQI 怎麼看：外出與運動安排	環境部	done	air-quality-index-guide
 B	PE1	P1	幼兒園公立、私立與非營利怎麼比：費用與師生比	教育部、各縣市教育局	done	preschool-choosing-rules
 B	PE2	P1	準公共幼兒園是什麼：收費上限與家長補助	教育部	skipped	準公共收費上限未取得可引用的官方條文
 B	PE3	P1	參觀幼兒園要看什麼：10 項檢查清單	教育部	merged	preschool-choosing-rules

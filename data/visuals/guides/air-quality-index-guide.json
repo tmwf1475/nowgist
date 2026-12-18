@@ -1,0 +1,50 @@
+{
+ "source": "3fc295d9987090af",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "看 AQI",
+    "items": [
+     [
+      "查最近測站",
+      "即時值"
+     ],
+     [
+      "對照分級",
+      "顏色"
+     ],
+     [
+      "敏感族群",
+      "更保守"
+     ],
+     [
+      "調整活動",
+      "改室內"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Read AQI",
+    "items": [
+     [
+      "Nearest station",
+      "Real-time"
+     ],
+     [
+      "Match band",
+      "Colour"
+     ],
+     [
+      "Sensitive",
+      "More caution"
+     ],
+     [
+      "Adjust",
+      "Go indoors"
+     ]
+    ]
+   }
+  }
+ ]
+}
