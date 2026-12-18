@@ -1,0 +1,50 @@
+{
+ "source": "ce726c81a6422405",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "賣股流程",
+    "items": [
+     [
+      "下單成交",
+      "看成交價"
+     ],
+     [
+      "券商代徵",
+      "交割當日"
+     ],
+     [
+      "扣稅和手續費",
+      "賠也要"
+     ],
+     [
+      "款項入帳",
+      "交割戶"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Selling shares",
+    "items": [
+     [
+      "Order filled",
+      "Price"
+     ],
+     [
+      "Broker collects",
+      "Settlement"
+     ],
+     [
+      "Deductions",
+      "Even at loss"
+     ],
+     [
+      "Proceeds",
+      "Bank"
+     ]
+    ]
+   }
+  }
+ ]
+}

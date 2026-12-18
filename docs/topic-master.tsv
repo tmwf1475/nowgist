@@ -378,7 +378,7 @@ B	FN4	P2	固定與變動支出盤點：找出每月漏財的地方	無單一官�
 B	FN5	P1	緊急預備金放哪裡：活存、定存與數位帳戶的取用差異	金管會、中央存款保險公司	merged	deposit-insurance-limit
 B	FN6	P1	存款保險保障額度：同一家銀行存超過會怎樣	中央存款保險公司	done	deposit-insurance-limit
 B	FN7	P1	活存、定存與外幣存款的基本概念	金管會	merged	deposit-insurance-limit
-B	FN8	P2	利息所得怎麼課稅與補充保費：定存與活存利息要不要報	財政部、健保署	todo	
+B	FN8	P2	利息所得怎麼課稅與補充保費：定存與活存利息要不要報	財政部、健保署	merged	nhi-supplementary-premium
 B	FN9	P2	薪轉、生活、儲蓄三帳戶設計	無單一官方來源（一般建議）	skipped	沒有單一官方依據（清單原註記），不編內容
 B	FN10	P2	銀行手續費怎麼省：轉帳、跨行與 ATM	金管會、銀行公會	todo	
 B	FN11	P1	信用卡帳單怎麼看：結帳日、繳款日與最低應繳	金管會	merged	credit-card-statement-basics
@@ -388,26 +388,26 @@ B	FN14	P2	信用卡回饋怎麼算：現金回饋率與哩程的真實價值	各
 B	FN15	P2	新鮮人第一張信用卡：條件與使用原則	金管會	merged	credit-card-statement-basics
 B	FN16	P3	繳款日漏繳怎麼辦：自動扣繳與現金流月曆	金管會	merged	credit-card-statement-basics
 B	FN17	P2	信用貸款年利率怎麼比：APR 與總費用年百分率	金管會	todo	
-B	FN18	P2	現金卡、當鋪與民間借款風險	金管會、警政署 165	todo	
-B	FN19	P2	分期零利率的真相：總費用怎麼算	金管會、消保會	todo	
+B	FN18	P2	現金卡、當鋪與民間借款風險	金管會、警政署 165	done	loan-interest-legal-limit
+B	FN19	P2	分期零利率的真相：總費用怎麼算	金管會、消保會	merged	loan-interest-legal-limit
 B	FN20	P2	先買後付（BNPL）怎麼運作：逾期影響與注意	金管會	todo	
 B	FN21	P2	還債順序：雪球法與雪崩法比較	無單一官方來源（一般建議）	merged	debt-clearance-negotiation
 B	FN22	P2	學貸怎麼還：還款方式、寬限期與延期	教育部、承貸銀行	todo	
-B	FN23	P2	利率基本概念：名目利率、年利率與複利	央行	todo	
+B	FN23	P2	利率基本概念：名目利率、年利率與複利	央行	merged	loan-interest-legal-limit
 B	FN24	P2	通膨是什麼：為什麼存款購買力會變	主計總處、央行	todo	
 B	FN25	P3	匯率基本概念：即期與現金匯率為什麼不同	臺灣銀行、央行	todo	
 B	FN26	P1	ETF 是什麼：概念與股票、基金的差別（教育用，不推薦標的）	臺灣證券交易所、投信投顧公會	todo	
 B	FN27	P2	ETF 費用怎麼看：管理費、保管費與內扣費用	臺灣證券交易所、投信投顧公會	todo	
 B	FN28	P2	ETF 配息是什麼：配息來源與除息概念	臺灣證券交易所	todo	
-B	FN29	P1	股票交易基本單位：整股、零股、手續費與證交稅	臺灣證券交易所、財政部	todo	
-B	FN30	P2	證券開戶流程：證券戶、銀行戶與交割戶概念	臺灣證券交易所	todo	
+B	FN29	P1	股票交易基本單位：整股、零股、手續費與證交稅	臺灣證券交易所、財政部	done	securities-transaction-tax-basics
+B	FN30	P2	證券開戶流程：證券戶、銀行戶與交割戶概念	臺灣證券交易所	merged	securities-transaction-tax-basics
 B	FN31	P3	共同基金是什麼：類型與費用結構（概念）	投信投顧公會	todo	
 B	FN32	P2	投資風險是什麼：波動、虧損與風險承受度	金管會、投信投顧公會	todo	
 B	FN33	P3	資產配置的基本概念（不做建議）	金管會	todo	
 B	FN34	P2	定期定額是什麼：概念與常見誤解	投信投顧公會	todo	
 B	FN35	P2	查證投資公司與業務員是否合法：金管會與證交所查詢方式	金管會、臺灣證券交易所	todo	
-B	FN36	P1	保險基本概念：壽險、醫療險、意外險差別	保險事業發展中心、金管會	todo	
-B	FN37	P1	檢視保單：保費、保額與保障期間怎麼看	保險業公會	todo	
+B	FN36	P1	保險基本概念：壽險、醫療險、意外險差別	保險事業發展中心、金管會	done	insurance-types-policy-check
+B	FN37	P1	檢視保單：保費、保額與保障期間怎麼看	保險業公會	merged	insurance-types-policy-check
 B	FN38	P1	保單條款看哪裡：等待期、除外責任與既往症	金管會	done	insurance-contract-rights
 B	FN39	P2	保單停效、復效與減額繳清是什麼	保險業公會	done	insurance-contract-rights
 B	FN40	P2	保險業務員與經紀人差別：怎麼查登錄	保險業公會、保險事業發展中心	todo	
