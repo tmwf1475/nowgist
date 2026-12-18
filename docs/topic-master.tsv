@@ -647,11 +647,11 @@ B	LC23	P2	月租停車位與公有停車場：怎麼找、怎麼申請	各縣市
 B	LC24	P2	騎樓與人行道停機車：能不能停、怎麼被檢舉	內政部、公路局	merged	parking-towing-rules
 B	LC25	P3	居民停車證與停車優惠：資格與申請	各縣市交通局	todo	
 B	LC26	P3	公寓大樓車位：購買、承租與規約	內政部營建署	todo	
-B	LC27	P1	圖書館借書證：怎麼辦、要什麼證件	國立公共資訊圖書館、各縣市圖書館	todo	
-B	LC28	P1	圖書館電子書與線上借閱：怎麼用	國立公共資訊圖書館	todo	
-B	LC29	P2	圖書館逾期、遺失賠償與續借	各縣市圖書館	todo	
-B	LC30	P2	圖書館預約與跨館還書	各縣市圖書館	todo	
-B	LC31	P3	圖書館其他服務：自習座位、影印與資料庫	各縣市圖書館	todo	
+B	LC27	P1	圖書館借書證：怎麼辦、要什麼證件	國立公共資訊圖書館、各縣市圖書館	done	public-library-card-borrowing
+B	LC28	P1	圖書館電子書與線上借閱：怎麼用	國立公共資訊圖書館	skipped	電子書借閱方式未取得官方說明
+B	LC29	P2	圖書館逾期、遺失賠償與續借	各縣市圖書館	merged	public-library-card-borrowing
+B	LC30	P2	圖書館預約與跨館還書	各縣市圖書館	merged	public-library-card-borrowing
+B	LC31	P3	圖書館其他服務：自習座位、影印與資料庫	各縣市圖書館	skipped	各館服務差異大，未整理
 B	LC32	P1	運動中心入場證：年卡、次卡與月卡怎麼選	各縣市運動中心	todo	
 B	LC33	P1	運動中心費用與優惠：游泳池、健身房與課程	各縣市運動中心	todo	
 B	LC34	P2	運動中心泳池規則：泳帽、衛生與開放時段	教育部體育署、各縣市運動中心	todo	
