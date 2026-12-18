@@ -1,0 +1,50 @@
+{
+ "source": "b73d97a99b4e801e",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "考證流程",
+    "items": [
+     [
+      "確認資格",
+      "丙乙甲"
+     ],
+     [
+      "看當年簡章",
+      "記期限"
+     ],
+     [
+      "學科術科",
+      "兩者及格"
+     ],
+     [
+      "合格領證",
+      "術科可保留"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Certification",
+    "items": [
+     [
+      "Eligibility",
+      "C, B, A"
+     ],
+     [
+      "Brochure",
+      "Deadlines"
+     ],
+     [
+      "Written, practical",
+      "Both"
+     ],
+     [
+      "Certified",
+      "Practical kept"
+     ]
+    ]
+   }
+  }
+ ]
+}

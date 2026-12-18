@@ -1,0 +1,50 @@
+{
+ "source": "34bdf6bda190f36b",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "公職起步",
+    "items": [
+     [
+      "定等級類科",
+      "看資格"
+     ],
+     [
+      "看公告",
+      "考前 2 個月"
+     ],
+     [
+      "歷屆試題",
+      "排讀書表"
+     ],
+     [
+      "及格分發",
+      "3 年限制"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Civil service start",
+    "items": [
+     [
+      "Level, category",
+      "Eligibility"
+     ],
+     [
+      "Notice",
+      "2 months ahead"
+     ],
+     [
+      "Past papers",
+      "Plan"
+     ],
+     [
+      "Pass",
+      "3-year limit"
+     ]
+    ]
+   }
+  }
+ ]
+}
