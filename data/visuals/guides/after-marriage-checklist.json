@@ -1,0 +1,50 @@
+{
+ "source": "4803e9054cc3f8a3",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "婚後手續",
+    "items": [
+     [
+      "戶政登記",
+      "2 位證人"
+     ],
+     [
+      "換證更新",
+      "30 日內"
+     ],
+     [
+      "通知公司銀行",
+      "改受益人"
+     ],
+     [
+      "規劃報稅",
+      "合併申報"
+     ]
+    ]
+   },
+   "en": {
+    "title": "After marriage",
+    "items": [
+     [
+      "Register",
+      "2 witnesses"
+     ],
+     [
+      "Renew",
+      "30 days"
+     ],
+     [
+      "Notify",
+      "Beneficiaries"
+     ],
+     [
+      "Tax",
+      "Joint filing"
+     ]
+    ]
+   }
+  }
+ ]
+}

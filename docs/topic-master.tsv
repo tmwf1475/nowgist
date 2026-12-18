@@ -30,7 +30,7 @@ A	L28	P2	工資墊償基金與公司倒閉欠薪的求助順序	勞動部	done	u
 A	L29	P1	試用期的權利：能不能不給付、能不能隨時解僱	勞動部	done	dismissal-probation-rules
 A	L30	P2	競業禁止條款：什麼情況有效、離職後多久	勞動部	done	non-compete-clause
 A	M1	P1	結婚登記流程：需要文件、證人、登記日期	戶政司	done	marriage-registration
-A	M2	P2	結婚後要改的 12 件事：戶籍、保險、銀行、勞退	戶政司	todo	
+A	M2	P2	結婚後要改的 12 件事：戶籍、保險、銀行、勞退	戶政司	done	after-marriage-checklist
 A	M3	P3	跨國婚姻登記：外籍配偶文件與驗證	戶政司、外交部	todo	
 A	M4	P1	離婚怎麼辦：兩願離婚與裁判離婚流程	司法院、戶政司	done	divorce-guide
 A	M5	P2	離婚後子女監護權與扶養費怎麼定	司法院	done	divorce-guide
@@ -51,7 +51,7 @@ A	M19	P2	預立醫療決定與安寧緩和：怎麼簽、怎麼註記健保卡	�
 A	M20	P3	器官捐贈同意書與註記：流程與注意	衛福部	done	advance-decision-organ-donation
 A	M21	P2	遺囑怎麼寫才有效：自書、公證、密封	法務部	done	inheritance-shares-wills
 A	M22	P1	遺產分配與特留分：法定繼承人順位怎麼算	法務部	done	inheritance-shares-wills
-A	M23	P1	銀行存款繼承：領取流程與需要的文件	金管會、各銀行	todo	
+A	M23	P1	銀行存款繼承：領取流程與需要的文件	金管會、各銀行	done	bank-deposit-inheritance
 A	M24	P1	房屋與土地繼承登記：期限與罰款	地政司	done	inheritance-property-registration
 A	M25	P2	勞保與國保死亡給付怎麼比：家屬能領哪一種	勞保局	done	death-benefits-labor-national-pension
 A	M26	P1	父母年老照顧安排：長照 vs 外籍看護 vs 機構比較	勞動部、衛福部	merged	choosing-care-institution
@@ -703,7 +703,7 @@ B	FC29	P1	新居入厝：安香與入厝儀式	無單一官方來源（民俗）
 B	FC30	P3	搬家擇日與入宅日子怎麼看（民俗，待查證）	無單一官方來源（民俗）	skipped	民俗做法沒有官方依據
 B	FC31	P2	祭祖：祖先忌日與祭拜流程	無單一官方來源（民俗）	skipped	民俗做法沒有官方依據
 B	FC32	P2	祭祖供品與禮儀：葷素、順序與收拾	無單一官方來源（民俗）	skipped	民俗做法沒有官方依據
-B	FC33	P1	婚禮禮俗：提親、訂婚到結婚流程	內政部民政司	todo	
+B	FC33	P1	婚禮禮俗：提親、訂婚到結婚流程	內政部民政司	skipped	禮俗各地各家不同，無官方依據
 B	FC34	P1	訂婚禮俗：聘金、禮餅與雙方分工	無單一官方來源（行情待查證）	skipped	金額行情沒有官方依據
 B	FC35	P1	婚禮紅包行情：親疏與地區差異	無單一官方來源（行情待查證）	skipped	金額行情沒有官方依據
 B	FC36	P2	喜帖怎麼寫與發送：用詞、時間與電子喜帖	無單一官方來源（一般禮儀）	skipped	沒有單一官方依據（清單原註記），不編內容

@@ -1,0 +1,50 @@
+{
+ "source": "e6fbcf81502ee7b6",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "存款繼承",
+    "items": [
+     [
+      "查繼承人",
+      "及財產"
+     ],
+     [
+      "3 個月內",
+      "拋棄與否"
+     ],
+     [
+      "6 個月內",
+      "申報遺產稅"
+     ],
+     [
+      "持證明",
+      "到銀行辦"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Deposit inheritance",
+    "items": [
+     [
+      "Heirs",
+      "And assets"
+     ],
+     [
+      "3 months",
+      "Renounce?"
+     ],
+     [
+      "6 months",
+      "File tax"
+     ],
+     [
+      "Certificate",
+      "To bank"
+     ]
+    ]
+   }
+  }
+ ]
+}

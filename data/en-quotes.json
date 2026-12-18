@@ -1548,5 +1548,9 @@
  "保險對象取得換領之新卡時，原健保卡即予註銷，不得再行使用。": "The old card is cancelled once a new one is issued.",
  "保險對象得設定健保卡密碼": "You may set a card password",
  "保險對象得於經保險醫事服務機構之醫師認定有醫療上需要時，選用保險人定有給付上限之特殊材料，並自付其差額。": "Where a doctor finds medical need, you may choose a capped material and pay the difference.",
- "保險人對於由不可預料或不可抗力之事故所致之損害，負賠償責任。": "The insurer is liable for losses from unforeseeable events or force majeure."
+ "保險人對於由不可預料或不可抗力之事故所致之損害，負賠償責任。": "The insurer is liable for losses from unforeseeable events or force majeure.",
+ "有第十四條第一項各類所得者": "those with taxable income of any category",
+ "要保人得通知保險人，以保險金額之全部或一部，給付其所指定之受益人一人或數人。": "The policyholder may designate one or more beneficiaries by notifying the insurer.",
+ "遺產稅未繳清前，不得分割遺產、交付遺贈或辦理移轉登記。": "No division or transfer before estate tax is paid.",
+ "應於被繼承人死亡之次日起算六個月內": "within six months from the day after death"
 }
