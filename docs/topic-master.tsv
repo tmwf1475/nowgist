@@ -186,10 +186,10 @@ A	R4	P2	機車驗車與排氣檢驗：期限與費用	環境部、監理	todo
 A	R5	P3	汽車定檢與換照：期限與流程	公路局	todo	
 A	R6	P2	車輛過戶與報廢：怎麼辦、要什麼文件	公路局	todo	
 A	R7	P3	新手駕照考照：路考筆試流程與費用	公路局	todo	
-A	R8	P1	酒駕規定與罰則：測值、處分、補救	公路局	todo	
-A	R9	P2	測速照相與罰單：被拍後的處理	公路局、警政署	todo	
-A	R10	P2	高速公路電子收費 eTag：計費與欠費補繳	遠通	todo	
-A	R11	P2	停車費與違停申訴：被拖吊怎麼領車	地方交通局	todo	
+A	R8	P1	酒駕規定與罰則：測值、處分、補救	公路局	done	drunk-driving-penalties
+A	R9	P2	測速照相與罰單：被拍後的處理	公路局、警政署	merged	traffic-ticket-pay-appeal
+A	R10	P2	高速公路電子收費 eTag：計費與欠費補繳	遠通	done	highway-toll-etag
+A	R11	P2	停車費與違停申訴：被拖吊怎麼領車	地方交通局	done	parking-towing-rules
 A	R12	P3	機車與汽車保險理賠：怎麼準備	各保險公司	merged	insurance-claim-steps
 A	R13	P1	大眾運輸月票與通勤優惠：TPASS 範圍	交通部	todo	
 A	R14	P2	高鐵與台鐵訂票退票規則	高鐵、台鐵	todo	
@@ -641,10 +641,10 @@ B	LC17	P2	YouBike 還車常見問題：找不到柱、鎖車與賠償	YouBike �
 B	LC18	P2	YouBike 各縣市通用與路線規劃	YouBike 官方、各縣市交通局	todo	
 B	LC19	P3	共享電動滑板車與電動輔助自行車：法規與停放	交通部公路局	done	bicycle-riding-rules
 B	LC20	P2	腳踏車騎乘規則：路權、夜間燈光與紅燈	交通部公路局、內政部警政署	done	bicycle-riding-rules
-B	LC21	P1	路邊停車格怎麼繳費：人工、智慧與 App	各縣市交通局	todo	
-B	LC22	P1	未繳停車費：補繳期限、逾期與申訴	各縣市交通局、公路局	todo	
+B	LC21	P1	路邊停車格怎麼繳費：人工、智慧與 App	各縣市交通局	done	parking-towing-rules
+B	LC22	P1	未繳停車費：補繳期限、逾期與申訴	各縣市交通局、公路局	merged	parking-towing-rules
 B	LC23	P2	月租停車位與公有停車場：怎麼找、怎麼申請	各縣市交通局	todo	
-B	LC24	P2	騎樓與人行道停機車：能不能停、怎麼被檢舉	內政部、公路局	todo	
+B	LC24	P2	騎樓與人行道停機車：能不能停、怎麼被檢舉	內政部、公路局	merged	parking-towing-rules
 B	LC25	P3	居民停車證與停車優惠：資格與申請	各縣市交通局	todo	
 B	LC26	P3	公寓大樓車位：購買、承租與規約	內政部營建署	todo	
 B	LC27	P1	圖書館借書證：怎麼辦、要什麼證件	國立公共資訊圖書館、各縣市圖書館	todo	

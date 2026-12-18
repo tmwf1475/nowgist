@@ -1,0 +1,50 @@
+{
+ "source": "5a15a75f3829e888",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "國道通行費",
+    "items": [
+     [
+      "依車種里程",
+      "每日結算"
+     ],
+     [
+      "餘額不足",
+      "書面通知"
+     ],
+     [
+      "限期補繳",
+      "避免費用"
+     ],
+     [
+      "冒用撤銷",
+      "附證明"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Highway tolls",
+    "items": [
+     [
+      "Class, distance",
+      "Daily"
+     ],
+     [
+      "Low balance",
+      "Notice"
+     ],
+     [
+      "Pay in time",
+      "Fees"
+     ],
+     [
+      "Cancel misuse",
+      "Proof"
+     ]
+    ]
+   }
+  }
+ ]
+}
