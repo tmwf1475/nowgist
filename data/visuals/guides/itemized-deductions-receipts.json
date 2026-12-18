@@ -1,0 +1,50 @@
+{
+ "source": "8f7f2100c7cf24aa",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "列舉扣除",
+    "items": [
+     [
+      "整理收據",
+      "分類"
+     ],
+     [
+      "扣除理賠",
+      "實際支出"
+     ],
+     [
+      "套用上限",
+      "各項不同"
+     ],
+     [
+      "比標準額",
+      "擇優"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Itemising",
+    "items": [
+     [
+      "Sort receipts",
+      "By type"
+     ],
+     [
+      "Remove refunds",
+      "Net cost"
+     ],
+     [
+      "Apply caps",
+      "Per item"
+     ],
+     [
+      "Compare",
+      "Pick higher"
+     ]
+    ]
+   }
+  }
+ ]
+}
