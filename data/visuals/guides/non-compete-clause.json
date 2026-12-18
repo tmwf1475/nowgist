@@ -1,0 +1,50 @@
+{
+ "source": "fa9c0a788fa526b9",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "競業條款檢查",
+    "items": [
+     [
+      "營業利益",
+      "要正當"
+     ],
+     [
+      "接觸秘密",
+      "職務內容"
+     ],
+     [
+      "範圍合理",
+      "2 年上限"
+     ],
+     [
+      "合理補償",
+      "在職薪不算"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Checking a non-compete",
+    "items": [
+     [
+      "Business interest",
+      "Legitimate"
+     ],
+     [
+      "Secrets",
+      "Your role"
+     ],
+     [
+      "Reasonable",
+      "2-year cap"
+     ],
+     [
+      "Compensation",
+      "Not your salary"
+     ]
+    ]
+   }
+  }
+ ]
+}

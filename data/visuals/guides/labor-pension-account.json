@@ -1,0 +1,50 @@
+{
+ "source": "f872b8076f195940",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "專戶檢查",
+    "items": [
+     [
+      "查明細",
+      "逐月"
+     ],
+     [
+      "比薪資",
+      "工資與獎金"
+     ],
+     [
+      "反映申訴",
+      "保留書面"
+     ],
+     [
+      "60 歲請領",
+      "月領或一次"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Checking your account",
+    "items": [
+     [
+      "Get statement",
+      "Month by month"
+     ],
+     [
+      "Compare pay",
+      "Wages and bonuses"
+     ],
+     [
+      "Raise it",
+      "Keep records"
+     ],
+     [
+      "Claim at 60",
+      "Monthly or lump sum"
+     ]
+    ]
+   }
+  }
+ ]
+}
