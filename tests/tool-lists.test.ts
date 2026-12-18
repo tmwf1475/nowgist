@@ -29,8 +29,8 @@ describe('hand-written tool lists stay in step with the registry', () => {
   it('the English tools description does not mention the planner or subsidy comparison', () => {
     expect(t('en').tools.description).not.toMatch(/planner|timeline|subsid|compar/i);
   });
-  it('the home Hero (zh) mentions every group', () => {
-    const hero = readFileSync('src/components/home/Hero.astro', 'utf8');
-    for (const g of groups) expect(hero, `Hero lacks ${g}`).toMatch(GROUP_KEYWORDS[g].zh);
+  it('the home entry links (zh) mention every group', () => {
+    const hero = readFileSync('src/components/home/Entries.astro', 'utf8');
+    for (const g of groups) expect(hero, `Entries lacks ${g}`).toMatch(GROUP_KEYWORDS[g].zh);
   });
 });

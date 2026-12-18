@@ -9,8 +9,8 @@ import type { Locale } from '../../lib/i18n';
 interface Props { locale: Locale; guides: Guide[] }
 const { locale, guides } = Astro.props;
 const L = {
-  zh: { heading: '出國旅遊攻略', lead: '能不能入境、什麼不能帶、錢怎麼退，出發前先查清楚。', must: '出發前必看', fresh: '最近更新', checked: '查核', trip: '依時間順序看', all: `看全部 ${guides.length} 篇旅遊攻略` },
-  en: { heading: 'Travel guides', lead: 'Whether you can enter, what you cannot bring and how to get money back: check before you go.', must: 'Read before you go', fresh: 'Recently updated', checked: 'checked', trip: 'In order, start to finish', all: `See all ${guides.length} travel guides` },
+  zh: { heading: '出國旅遊攻略', lead: '能不能入境、什麼不能帶、錢怎麼退，出發前先查清楚。', must: '出發前必看', fresh: '最近更新', trip: '依時間順序看', all: `看全部 ${guides.length} 篇旅遊攻略` },
+  en: { heading: 'Travel guides', lead: 'Whether you can enter, what you cannot bring and how to get money back: check before you go.', must: 'Read before you go', fresh: 'Recently updated', trip: 'In order, start to finish', all: `See all ${guides.length} travel guides` },
 }[locale];
 const picked = featuredGuides(guides);
 const cards = (picked.length > 0 ? picked : guides).slice(0, 6);
@@ -31,6 +31,6 @@ const journeys = loadJourneys();
   <h3>{L.trip}</h3>
   <ul>{journeys.map((j) => <li><a href={`${sitePrefix(locale)}/journeys/${j.id}/`}>{j[locale].title}</a></li>)}</ul>
   <h3>{L.fresh}</h3>
-  <ul>{fresh.map((g) => <li><a href={guideHref(g.slug, locale)}>{g.title}</a> <span class="meta">{L.checked} {g.checked}</span></li>)}</ul>
+  <ul>{fresh.map((g) => <li><a href={guideHref(g.slug, locale)}>{g.title}</a></li>)}</ul>
   <p class="section-more"><a href={`${sitePrefix(locale)}/guides/`}>{L.all}</a></p>
 </section>

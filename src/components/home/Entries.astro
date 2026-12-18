@@ -1,6 +1,5 @@
 ---
-import SearchBox from '../SearchBox.astro';
-import Scene from './Scene.astro';
+// Entry links to the main areas of the site (life guides, travel guides, find subsidies, planner, tools).
 import Icon, { type IconName } from './Icon.astro';
 import type { NavLink } from '../../lib/nav';
 import { sitePrefix } from '../../lib/guides-href';
@@ -15,10 +14,7 @@ const L = {
     find: ['找補助', '回答幾個問題，看你可能符合哪些補助'],
     plan: '規劃時間軸', colon: '：',
     calc: ['試算', '勞工權益試算、六都生育補助比較，以及計算機、貸款、日期、換算、文字與圖片、QR Code、世界時鐘等工具'],
-    kicker: '官方原文與核對日期',
-    heading: hasGuides ? '生活大小事，一次查清楚' : '台灣補助與福利',
-    subtitle: hasGuides ? '報稅、勞健保、防詐、證件、補助到出國規定，都附官方來源與查核日期。' : '整理官方公開資訊，附上原文依據與核對日期。',
-    search: '搜尋生活指南、旅遊攻略與補助', start: '從這裡開始',
+    start: '從這裡開始',
   },
   en: {
     life: ['Life guides', 'Tax, insurance, work rights, scams, documents and health care'],
@@ -26,10 +22,7 @@ const L = {
     find: ['Find subsidies', 'Answer a few questions to see which subsidies may apply'],
     plan: 'Plan a timeline', colon: ': ',
     calc: ['Calculate', 'Labor rights calculators, a birth subsidy comparison, and tools for loans, dates, units, text, images, QR codes and world time'],
-    kicker: 'Official wording and check dates',
-    heading: hasGuides ? 'Everyday rules, checked in one place' : 'Taiwan subsidies and welfare',
-    subtitle: hasGuides ? 'Tax, insurance, scams, documents, subsidies and travel rules, each with official sources and check dates.' : 'Official public information with the original wording and check dates.',
-    search: 'Search life guides, travel guides and subsidies', start: 'Start here',
+    start: 'Start here',
   },
 }[locale];
 const base = sitePrefix(locale);
@@ -43,14 +36,8 @@ const entries: Entry[] = [
   { title: L.calc[0]!, desc: L.calc[1]!, href: `${base}/tools/`, icon: 'calculator' },
 ];
 ---
-<section class="home-hero" id="hero" aria-labelledby="hero-title">
-  <div class="hero-deco" aria-hidden="true"></div>
-  <Scene class="hero-scene" />
-  <p class="hero-kicker"><Icon name="source" size={16} />{L.kicker}</p>
-  <h1 id="hero-title">{L.heading}</h1>
-  <p class="subtitle">{L.subtitle}</p>
-  <SearchBox id="hero-search" locale={locale} label={L.search} />
-  <h2 class="sr-only">{L.start}</h2>
+<section class="band" id="entries" aria-labelledby="entries-title">
+  <h2 id="entries-title" class="sr-only">{L.start}</h2>
   <ul class="entry-grid">
     {entries.map((e) => (
       <li class="card entry">

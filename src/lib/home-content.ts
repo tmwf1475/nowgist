@@ -1,4 +1,6 @@
-// Content of the new homepage top. Every figure and date comes from an existing guide in data/ and the
+// Content of the new homepage top. When you change Chinese text here, regenerate public/fonts/wenkai-home.woff2
+// (headings font subset); a missing character just falls back to the system serif.
+// Every figure and date comes from an existing guide in data/ and the
 // official page linked next to it. Order in `slides` is the priority order. To change what the carousel
 // shows, edit this file only. Slugs must exist in the guides of that language (tests/home-content.test.ts).
 import type { Locale } from './i18n';
@@ -13,7 +15,7 @@ export interface FreshItem { slug: string; title: string; tone: Tone; img: strin
 export interface Category { tone: Tone; name: string; links: { slug: string; title: string }[] }
 export interface HomeContent {
   slides: Slide[]; numbers: Num[]; go: GoItem[]; countdown: CountItem[]; fresh: FreshItem[]; categories: Category[];
-  ui: Record<'goHeading' | 'countHeading' | 'countNote' | 'freshHeading' | 'freshNote' | 'catHeading' | 'days' | 'source' | 'prev' | 'next' | 'pause' | 'play' | 'carousel' | 'story' | 'numbers' | 'ad' | 'heroAlt' | 'unitSep', string>;
+  ui: Record<'goHeading' | 'countHeading' | 'countNote' | 'freshHeading' | 'freshNote' | 'catHeading' | 'days' | 'source' | 'prev' | 'next' | 'pause' | 'play' | 'carousel' | 'story' | 'numbers' | 'ad' | 'heroAlt' | 'unitSep' | 'h1' | 'join', string>;
 }
 
 /** The ad slot stays hidden until the AdSense review passes. */
@@ -89,7 +91,7 @@ const ZH: HomeContent = {
   ui: {
     goHeading: '出發前查', countHeading: '倒數日曆', countNote: '天數每天自動更新', freshHeading: '本週新增', freshNote: '生活與旅遊', catHeading: '遇到事情，先查這裡',
     days: '天後', source: '來源：', prev: '上一則', next: '下一則', pause: '暫停', play: '播放', carousel: '熱門文章', story: '第 {n} 則', numbers: '重要數字', ad: '廣告',
-    heroAlt: '原創水墨山水畫：積雪的玉山與雲海、天燈、台灣藍鵲、阿里山小火車和紅瓦三合院', unitSep: '',
+    heroAlt: '原創水墨山水畫：積雪的玉山與雲海、天燈、台灣藍鵲、阿里山小火車和紅瓦三合院', unitSep: '', h1: '生活大小事，一次查清楚', join: '、',
   },
 };
 
@@ -133,7 +135,7 @@ const EN: HomeContent = {
   ui: {
     goHeading: 'Travel and arrivals', countHeading: 'Coming up', countNote: 'Updates daily', freshHeading: 'New this week', freshNote: 'Life and travel', catHeading: 'When something happens, start here',
     days: 'days', source: 'Source: ', prev: 'Previous', next: 'Next', pause: 'Pause', play: 'Play', carousel: 'Featured', story: 'Story {n}', numbers: 'Key numbers', ad: 'Advertisement',
-    heroAlt: 'Original ink landscape of Taiwan: snowy Yushan above clouds, sky lanterns, blue magpies, the Alishan forest train and a red-brick courtyard house', unitSep: ' ',
+    heroAlt: 'Original ink landscape of Taiwan: snowy Yushan above clouds, sky lanterns, blue magpies, the Alishan forest train and a red-brick courtyard house', unitSep: ' ', h1: 'Everyday rules, checked in one place', join: ', ',
   },
 };
 

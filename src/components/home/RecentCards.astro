@@ -4,7 +4,7 @@ import { sitePrefix } from '../../lib/guides-href';
 import type { Locale } from '../../lib/i18n';
 interface Props { locale: Locale; items: SubsidyView[] }
 const { locale, items } = Astro.props;
-const L = { zh: { heading: '最近新增', checked: '核對日期' }, en: { heading: 'Recently added', checked: 'Checked' } }[locale];
+const L = { zh: { heading: '最近新增' }, en: { heading: 'Recently added' } }[locale];
 ---
 <section class="band" id="recent" aria-labelledby="recent-title">
   <h2 id="recent-title">{L.heading}</h2>
@@ -12,7 +12,6 @@ const L = { zh: { heading: '最近新增', checked: '核對日期' }, en: { head
     {items.map((s) => (
       <li class="card">
         <a class="card-link" href={`${sitePrefix(locale)}/subsidies/${s.id}/`}><span class="label">{s.name}</span><span class="go" aria-hidden="true">→</span></a>
-        <span class="meta">{L.checked} {s.lastVerified}</span>
       </li>
     ))}
   </ul>
