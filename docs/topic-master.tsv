@@ -44,7 +44,7 @@ A	M12	P1	家庭照顧假與請假規定：家人生病怎麼請	勞動部	done	t
 A	M13	P1	生理假與病假規定：薪資、年度計算、診斷證明	勞動部	done	taiwan-leave-days
 A	M14	P1	婚假、喪假、公傷病假天數整理	勞動部	done	taiwan-leave-days
 A	M15	P1	育兒津貼與托育補助怎麼選：公托、準公共、保母	衛福部	todo	
-A	M16	P2	幼兒園入學流程：報名、抽籤、公私立比較	教育部	merged	preschool-choosing-rules
+A	M16	P2	幼兒園入學流程：報名、抽籤、公私立比較	教育部	skipped	報名與抽籤流程依各縣市公告，未取得可引用的官方說明
 A	M17	P2	孩子入學戶籍與學區：遷戶口要注意什麼	教育局	done	school-enrolment-special-education
 A	M18	P2	監護宣告與輔助宣告：長輩失智後怎麼處理財產	司法院	done	adult-guardianship-assistance
 A	M19	P2	預立醫療決定與安寧緩和：怎麼簽、怎麼註記健保卡	衛福部	done	advance-decision-organ-donation
