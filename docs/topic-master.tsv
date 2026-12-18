@@ -537,10 +537,10 @@ B	MH13	P1	工作壓力管理：5 個日常可行的調整	勞動部職安署	tod
 B	MH14	P1	呼吸放鬆與正念入門：5 分鐘練習	衛福部心理健康司	todo	
 B	MH15	P2	情緒日記怎麼寫	無單一官方來源（一般建議）	skipped	沒有單一官方依據（清單原註記），不編內容
 B	MH16	P2	待辦清單與時間管理：減少心理負擔	無單一官方來源（一般建議）	skipped	沒有單一官方依據（清單原註記），不編內容
-B	MH17	P1	低潮時的自我照顧清單：最小可行行動	衛福部心理健康司	todo	
-B	MH18	P1	心理諮商資源：1925 安心專線、社區心理衛生中心怎麼找	衛福部心理健康司	todo	
-B	MH19	P2	心理諮商費用與補助：怎麼評估與預約	衛福部、各縣市衛生局	todo	
-B	MH20	P2	陪伴情緒低落的親友：說什麼、不說什麼	衛福部心理健康司	todo	
+B	MH17	P1	低潮時的自我照顧清單：最小可行行動	衛福部心理健康司	skipped	自我照顧清單無官方依據，求助資源見心理健康篇
+B	MH18	P1	心理諮商資源：1925 安心專線、社區心理衛生中心怎麼找	衛福部心理健康司	done	mental-health-help-resources
+B	MH19	P2	心理諮商費用與補助：怎麼評估與預約	衛福部、各縣市衛生局	merged	mental-health-help-resources
+B	MH20	P2	陪伴情緒低落的親友：說什麼、不說什麼	衛福部心理健康司	merged	mental-health-help-resources
 B	MH21	P3	成人怎麼交新朋友：低壓力的社交入口	無單一官方來源（一般建議）	skipped	沒有單一官方依據（清單原註記），不編內容
 B	MH22	P2	減少螢幕時間：每天可執行的做法	衛福部國民健康署	todo	
 B	MH23	P3	社群媒體比較心態：使用習慣調整	衛福部心理健康司	todo	
@@ -593,7 +593,7 @@ B	PE19	P1	青少年第一支手機：什麼時候給、怎麼約定	教育部	to
 B	PE20	P1	手機家長監護功能：iPhone 與 Android 設定教學	蘋果、Google 官方說明	todo	
 B	PE21	P2	青少年沉迷遊戲：溝通方式與求助資源（非診斷）	教育部、衛福部	todo	
 B	PE22	P1	青少年社群帳號隱私與網路霸凌預防	教育部、iWIN 網路內容防護機構	todo	
-B	PE23	P2	iWIN 怎麼檢舉與申訴不當網路內容	iWIN 網路內容防護機構	todo	
+B	PE23	P2	iWIN 怎麼檢舉與申訴不當網路內容	iWIN 網路內容防護機構	done	report-harmful-online-content
 B	PE24	P1	校園霸凌：家長怎麼做、通報管道	教育部	done	school-bullying-report
 B	PE25	P1	青春期親子溝通：怎麼聊、怎麼傾聽	教育部	todo	
 B	PE26	P2	青春期性教育：家長怎麼開口（一般層面）	教育部、衛福部	todo	
