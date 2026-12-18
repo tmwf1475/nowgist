@@ -1,0 +1,21 @@
+/* Self-hosted subsets of open-licence (OFL) fonts. No third-party font requests.
+   Playball / Zhi Mang Xing / LXGW WenKai (NG Kai Web) hold only the glyphs the logo and the homepage headings use;
+   a character that is not in the subset falls back to the next font in the stack.
+   The big fonts use font-display: optional: if they are not ready quickly the page keeps the fallback font, so
+   text never jumps (CLS). The tiny logo fonts are preloaded and use swap. */
+@font-face { font-family: "NG Playball"; src: url("/fonts/playball-logo.woff2") format("woff2"); font-display: swap; }
+@font-face { font-family: "NG Seal"; src: url("/fonts/zhimang-seal.woff2") format("woff2"); font-display: swap; }
+/* Chinese headings and the logo use the standard Kai script (標楷體) that ships with the computer: Windows "標楷體"
+   (DFKai-SB), macOS/iOS "標楷體-繁" (BiauKai) or Kaiti TC. Nothing is downloaded for it. It only covers CJK
+   characters (unicode-range), so Latin text keeps the site's Latin fonts. Where no Kai font is installed (e.g.
+   Android) the homepage headings use the small WenKai subset, and everything else the system font.
+   Body text is never set in Kai. */
+@font-face {
+  font-family: "NG Kai"; font-weight: 400; font-display: swap;
+  src: local("DFKai-SB"), local("標楷體"), local("BiauKai"), local("標楷體-繁"), local("Kaiti TC"), local("KaiTC-Regular"), local("STKaiti");
+  unicode-range: U+2E80-A4CF, U+F900-FAFF, U+FE30-FE4F, U+FF00-FFEF, U+3000-303F;
+}
+@font-face { font-family: "NG Kai Logo"; src: url("/fonts/wenkai-logo.woff2") format("woff2"); font-weight: 700; font-display: swap; }
+@font-face { font-family: "NG Kai Web"; src: url("/fonts/wenkai-home.woff2") format("woff2"); font-weight: 700; font-display: optional; }
+@font-face { font-family: "NG Fraunces"; src: url("/fonts/fraunces-latin.woff2") format("woff2"); font-weight: 600 900; font-display: optional; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "NG Sans"; src: url("/fonts/sourcesans-latin.woff2") format("woff2"); font-weight: 400 700; font-display: optional; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
