@@ -175,10 +175,10 @@ A	Q18	P2	電子支付與行動支付：街口、LINE Pay、悠遊付怎麼選	�
 A	Q19	P2	電子發票載具與雲端發票：歸戶與中獎領取	財政部	merged	uniform-invoice-lottery
 A	Q20	P1	網購退換貨規定：不適用七天鑑賞期的商品	消保處	merged	seven-day-return-right
 A	Q21	P1	消費爭議申訴：1950、消保官、調解怎麼走	消保處	merged	consumer-dispute-complaint
-A	Q22	P2	訂閱制陷阱：怎麼取消、被扣款怎麼辦	消保處	todo	
-A	Q23	P3	二手車與中古屋交易糾紛：先查什麼	消保處	todo	
-A	Q24	P3	家電保固與延長保固：保固期怎麼算	經濟部	todo	
-A	Q25	P3	團購與預購退款：商家倒閉怎麼辦	消保處	todo	
+A	Q22	P2	訂閱制陷阱：怎麼取消、被扣款怎麼辦	消保處	merged	subscription-prepaid-contracts
+A	Q23	P3	二手車與中古屋交易糾紛：先查什麼	消保處	merged	product-defect-warranty
+A	Q24	P3	家電保固與延長保固：保固期怎麼算	經濟部	done	product-defect-warranty
+A	Q25	P3	團購與預購退款：商家倒閉怎麼辦	消保處	done	subscription-prepaid-contracts
 A	R1	P1	牌照稅與燃料費：繳費期限、減免與分期	監理、地方稅務局	merged	house-land-tax-dates
 A	R2	P1	汽車強制險到期與投保：沒保被罰多少	保險發展中心	merged	compulsory-car-insurance-claim
 A	R3	P2	汽車第三人責任險與車體險怎麼選	金管會	todo	
@@ -505,7 +505,7 @@ B	ST31	P1	線上課程怎麼選：平台與 YouTube 的差別	各平台官網	to
 B	ST32	P3	線上課程完課率低：怎麼設定學習節奏	無單一官方來源（一般建議）	skipped	沒有單一官方依據（清單原註記），不編內容
 B	ST33	P2	學習補助與進修資源：職訓、數位學習與大專課程	勞動部勞動力發展署、教育部	todo	
 B	ST34	P2	免費政府線上課程：教育雲、均一與台灣就業通課程	教育部、勞動部	todo	
-B	ST35	P1	補習班怎麼挑：契約、退費與試聽	教育部、消保會	todo	
+B	ST35	P1	補習班怎麼挑：契約、退費與試聽	教育部、消保會	merged	subscription-prepaid-contracts
 B	ST36	P2	成人進修：夜間部、在職專班與空大比較	教育部	todo	
 B	ST37	P1	番茄鐘讀書法：怎麼用、怎麼調整	無單一官方來源（一般建議）	skipped	沒有單一官方依據（清單原註記），不編內容
 B	ST38	P2	筆記方法：康乃爾筆記法與心智圖	無單一官方來源（一般建議）	skipped	沒有單一官方依據（清單原註記），不編內容
@@ -550,7 +550,7 @@ B	MH26	P2	健走入門：步數目標與裝備	衛福部國民健康署	todo
 B	MH27	P1	慢跑入門：配速、鞋款與膝蓋保護的一般原則	教育部體育署	todo	
 B	MH28	P1	居家徒手訓練：不用器材的 15 分鐘	教育部體育署	todo	
 B	MH29	P2	重量訓練入門：健身房第一次怎麼用器材	教育部體育署	todo	
-B	MH30	P2	健身房合約與退費：簽約前要看什麼	消保會、教育部體育署	todo	
+B	MH30	P2	健身房合約與退費：簽約前要看什麼	消保會、教育部體育署	merged	subscription-prepaid-contracts
 B	MH31	P2	久坐族伸展與瑜伽：基礎動作	衛福部國民健康署	todo	
 B	MH32	P1	辦公室久坐：姿勢調整與每小時動一動	勞動部職安署	todo	
 B	MH33	P2	運動前暖身與運動後收操（一般預防概念）	教育部體育署	todo	
@@ -582,7 +582,7 @@ B	PE8	P1	國小新生報到流程與要備文件	各縣市教育局	merged	schoo
 B	PE9	P1	小一新生準備清單：書包、文具與作息	教育部	todo	
 B	PE10	P1	幼小銜接：識字與數學要不要先學	教育部	todo	
 B	PE11	P1	國小下課後怎麼安排：安親班、課後班與社區托育比較	教育部、各縣市教育局	todo	
-B	PE12	P1	安親班契約怎麼看：收費、接送與退費	教育部、消保會	todo	
+B	PE12	P1	安親班契約怎麼看：收費、接送與退費	教育部、消保會	merged	subscription-prepaid-contracts
 B	PE13	P2	學校課後照顧服務班：報名與收費	教育部、各縣市教育局	todo	
 B	PE14	P2	孩子寫功課習慣：不吵架的陪讀方法	教育部	todo	
 B	PE15	P3	國小中年級閱讀與作文培養	教育部	todo	
