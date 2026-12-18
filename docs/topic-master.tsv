@@ -45,7 +45,7 @@ A	M13	P1	生理假與病假規定：薪資、年度計算、診斷證明	勞動�
 A	M14	P1	婚假、喪假、公傷病假天數整理	勞動部	done	taiwan-leave-days
 A	M15	P1	育兒津貼與托育補助怎麼選：公托、準公共、保母	衛福部	todo	
 A	M16	P2	幼兒園入學流程：報名、抽籤、公私立比較	教育部	todo	
-A	M17	P2	孩子入學戶籍與學區：遷戶口要注意什麼	教育局	todo	
+A	M17	P2	孩子入學戶籍與學區：遷戶口要注意什麼	教育局	done	school-enrolment-special-education
 A	M18	P2	監護宣告與輔助宣告：長輩失智後怎麼處理財產	司法院	done	adult-guardianship-assistance
 A	M19	P2	預立醫療決定與安寧緩和：怎麼簽、怎麼註記健保卡	衛福部	done	advance-decision-organ-donation
 A	M20	P3	器官捐贈同意書與註記：流程與注意	衛福部	done	advance-decision-organ-donation
@@ -214,7 +214,7 @@ A	T6	P2	住院與出院準備：醫療險理賠文件怎麼備	各保險公司	m
 A	T7	P2	實支實付與日額型醫療險差別	金管會	todo	
 A	T8	P1	長照 2.0 申請與補助	衛福部	merged	long-term-care-apply
 A	T9	P2	成人預防保健與癌症篩檢：資格與預約	國健署	merged	adult-health-check
-A	T10	P3	病歷申請與影像複製：流程與費用	衛福部	todo	
+A	T10	P3	病歷申請與影像複製：流程與費用	衛福部	done	medical-records-request
 A	U1	P1	退休前 10 年準備清單：勞保、勞退、國保、健保怎麼銜接	勞保局、勞動部	todo	
 A	U2	P1	勞保老年年金 vs 一次領：請領前怎麼比較（試算以官方為準）	勞保局	merged	labor-old-age-benefit
 A	U3	P2	延後請領與提前請領老年年金：加減給規則	勞保局	merged	labor-old-age-benefit
@@ -252,7 +252,7 @@ A	V15	P1	創業初期的勞健保與員工聘僱：第一個員工要辦什麼	�
 A	V16	P1	網拍與電商賣家：何時要辦稅籍、何時要開發票	財政部	merged	business-tax-invoice-basics
 A	V17	P2	跨境接案與海外收款：外幣所得與申報	財政部	todo	
 A	V18	P2	擺攤與市集創業：攤販登記、食品衛生、營業稅	地方政府、衛福部	todo	
-A	V19	P3	商標與品牌登記：怎麼查詢、申請與費用	智慧財產局	todo	
+A	V19	P3	商標與品牌登記：怎麼查詢、申請與費用	智慧財產局	done	trademark-registration-basics
 A	W1	P1	外籍配偶入境與居留簽證：流程與所需文件	移民署、外交部	done	foreign-spouse-residency
 A	W2	P1	外籍配偶居留證與外僑居留證換發	移民署	merged	foreign-spouse-residency
 A	W3	P1	外籍配偶申請歸化：條件、流程與考試	移民署	merged	foreign-spouse-naturalization
@@ -578,7 +578,7 @@ B	PE4	P2	幼兒園適應期：新生入園前準備與家長心態	教育部	tod
 B	PE5	P3	幼兒園接送與園內安全規定	教育部	todo	
 B	PE6	P2	幼兒園收費項目：學費、雜費與才藝課怎麼看	教育部、各縣市教育局	todo	
 B	PE7	P3	幼兒才藝班怎麼選：開始時間與避免過度	教育部	todo	
-B	PE8	P1	國小新生報到流程與要備文件	各縣市教育局	todo	
+B	PE8	P1	國小新生報到流程與要備文件	各縣市教育局	merged	school-enrolment-special-education
 B	PE9	P1	小一新生準備清單：書包、文具與作息	教育部	todo	
 B	PE10	P1	幼小銜接：識字與數學要不要先學	教育部	todo	
 B	PE11	P1	國小下課後怎麼安排：安親班、課後班與社區托育比較	教育部、各縣市教育局	todo	
@@ -618,7 +618,7 @@ B	PE44	P2	單親家庭資源：津貼、課輔與諮詢	衛福部、各縣市社
 B	PE45	P2	親子共讀與繪本：怎麼選、怎麼讀	教育部	todo	
 B	PE46	P2	帶幼兒出國的行前準備清單	外交部領事事務局	todo	
 B	PE47	P1	暑假怎麼安排：營隊、托育與在家學習	教育部	todo	
-B	PE48	P2	特殊教育鑑定與資源：流程與申請（制度層面，不做診斷）	教育部特教通報網	todo	
+B	PE48	P2	特殊教育鑑定與資源：流程與申請（制度層面，不做診斷）	教育部特教通報網	done	school-enrolment-special-education
 B	PE49	P2	親師溝通：怎麼聯絡老師、班親會怎麼參加	教育部	todo	
 B	PE50	P1	兒童自我保護：陌生人與身體界線教育	衛福部、警政署	todo	
 B	LC1	P1	垃圾分類總整理：一般垃圾、資源回收與廚餘怎麼分	環境部	todo	
