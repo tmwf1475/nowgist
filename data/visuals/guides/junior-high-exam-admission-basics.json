@@ -1,0 +1,50 @@
+{
+ "source": "e4201b6e2920db61",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "升學流程",
+    "items": [
+     [
+      "會考",
+      "五科與寫作"
+     ],
+     [
+      "看簡章",
+      "各區不同"
+     ],
+     [
+      "選志願",
+      "看興趣"
+     ],
+     [
+      "放榜報到",
+      "依公告"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Admission",
+    "items": [
+     [
+      "Exam",
+      "Subjects, writing"
+     ],
+     [
+      "Brochure",
+      "By district"
+     ],
+     [
+      "Choose",
+      "Interests"
+     ],
+     [
+      "Results",
+      "Per notice"
+     ]
+    ]
+   }
+  }
+ ]
+}

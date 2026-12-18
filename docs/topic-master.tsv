@@ -597,8 +597,8 @@ B	PE23	P2	iWIN 怎麼檢舉與申訴不當網路內容	iWIN 網路內容防護�
 B	PE24	P1	校園霸凌：家長怎麼做、通報管道	教育部	done	school-bullying-report
 B	PE25	P1	青春期親子溝通：怎麼聊、怎麼傾聽	教育部	todo	
 B	PE26	P2	青春期性教育：家長怎麼開口（一般層面）	教育部、衛福部	todo	
-B	PE27	P1	國中會考與免試入學：基本概念	國中教育會考工作委員會	todo	
-B	PE28	P2	五專、高職、高中怎麼比：升學選擇	教育部	todo	
+B	PE27	P1	國中會考與免試入學：基本概念	國中教育會考工作委員會	done	junior-high-exam-admission-basics
+B	PE28	P2	五專、高職、高中怎麼比：升學選擇	教育部	merged	junior-high-exam-admission-basics
 B	PE29	P3	國中階段要不要補習：怎麼評估	教育部	todo	
 B	PE30	P3	孩子生病請假：學校請假與證明文件	教育部	todo	
 B	PE31	P2	學校傳染病停課與復學規定	衛福部疾管署、教育部	todo	
@@ -628,7 +628,7 @@ B	LC4	P1	垃圾車時間與地點怎麼查：各縣市 App	環境部、各縣市
 B	LC5	P2	垃圾不落地：各縣市做法差異	各縣市環保局	merged	waste-recycling-rules
 B	LC6	P2	專用垃圾袋：哪裡買、價格與能不能自己用袋子	各縣市環保局	merged	waste-recycling-rules
 B	LC7	P1	大型家具回收：預約流程與費用	各縣市環保局	merged	waste-recycling-rules
-B	LC8	P1	舊家電免費回收：到府回收怎麼約	環境部	todo	
+B	LC8	P1	舊家電免費回收：到府回收怎麼約	環境部	merged	waste-recycling-rules
 B	LC9	P2	廢電池、燈管與手機回收：哪裡可以丟	環境部	todo	
 B	LC10	P3	廢食用油回收：家中廢油怎麼處理	環境部	todo	
 B	LC11	P2	外送餐盒與飲料杯怎麼回收	環境部	todo	
