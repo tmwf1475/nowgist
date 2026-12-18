@@ -165,8 +165,8 @@ A	Q8	P3	水費計算與節水撇步	台水	todo
 A	Q9	P3	瓦斯費計算與天然氣、桶裝瓦斯比較	能源署	todo	
 A	Q10	P2	手機與網路資費怎麼選：吃到飽與月租比較	NCC、各電信	todo	
 A	Q11	P2	電信門號攜碼與解約金：流程與費用	NCC	todo	
-A	Q12	P3	信用卡繳費優惠與年費減免：怎麼看條件	各銀行	todo	
-A	Q13	P1	信用卡循環利息怎麼算：最低應繳的陷阱	金管會	todo	
+A	Q12	P3	信用卡繳費優惠與年費減免：怎麼看條件	各銀行	merged	credit-card-statement-basics
+A	Q13	P1	信用卡循環利息怎麼算：最低應繳的陷阱	金管會	done	credit-card-statement-basics
 A	Q14	P1	信用卡分期與卡債協商：前置協商流程	金融聯合徵信中心、金管會	done	debt-clearance-negotiation
 A	Q15	P1	聯徵與信用評分：怎麼查、怎麼改善	聯徵中心	todo	
 A	Q16	P2	房貸提前還款與轉貸：違約金與試算	各銀行	todo	
@@ -381,12 +381,12 @@ B	FN7	P1	活存、定存與外幣存款的基本概念	金管會	merged	deposit-
 B	FN8	P2	利息所得怎麼課稅與補充保費：定存與活存利息要不要報	財政部、健保署	todo	
 B	FN9	P2	薪轉、生活、儲蓄三帳戶設計	無單一官方來源（一般建議）	todo	
 B	FN10	P2	銀行手續費怎麼省：轉帳、跨行與 ATM	金管會、銀行公會	todo	
-B	FN11	P1	信用卡帳單怎麼看：結帳日、繳款日與最低應繳	金管會	todo	
-B	FN12	P2	信用卡循環、預借現金與分期的成本比較	金管會	todo	
+B	FN11	P1	信用卡帳單怎麼看：結帳日、繳款日與最低應繳	金管會	merged	credit-card-statement-basics
+B	FN12	P2	信用卡循環、預借現金與分期的成本比較	金管會	merged	credit-card-statement-basics
 B	FN13	P3	信用卡額度與調額：核額考量與風險	金管會	todo	
 B	FN14	P2	信用卡回饋怎麼算：現金回饋率與哩程的真實價值	各銀行官網（需標查核日）	todo	
-B	FN15	P2	新鮮人第一張信用卡：條件與使用原則	金管會	todo	
-B	FN16	P3	繳款日漏繳怎麼辦：自動扣繳與現金流月曆	金管會	todo	
+B	FN15	P2	新鮮人第一張信用卡：條件與使用原則	金管會	merged	credit-card-statement-basics
+B	FN16	P3	繳款日漏繳怎麼辦：自動扣繳與現金流月曆	金管會	merged	credit-card-statement-basics
 B	FN17	P2	信用貸款年利率怎麼比：APR 與總費用年百分率	金管會	todo	
 B	FN18	P2	現金卡、當鋪與民間借款風險	金管會、警政署 165	todo	
 B	FN19	P2	分期零利率的真相：總費用怎麼算	金管會、消保會	todo	
