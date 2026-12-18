@@ -360,9 +360,9 @@ B	PT36	P2	寵物洗澡與美容頻率：自己洗還是送美容	無單一官方
 B	PT37	P3	寵物剪指甲、清耳朵與梳毛基本護理	無單一官方來源（一般建議）	skipped	沒有單一官方依據（清單原註記），不編內容
 B	PT38	P1	租屋養寵物：房東同意與租約怎麼寫	內政部、農業部	todo	
 B	PT39	P2	公寓大廈養寵物：規約與鄰居糾紛	內政部營建署	done	condo-neighbor-leak-common-areas
-B	PT40	P1	寵物走失：24 小時內找回步驟與通報	農業部動物保護資訊網	todo	
-B	PT41	P1	撿到流浪動物：先做什麼、通報誰、能不能收養	農業部、各縣市動物保護處	todo	
-B	PT42	P2	TNR 與餵養街貓：規定與社區溝通	農業部	todo	
+B	PT40	P1	寵物走失：24 小時內找回步驟與通報	農業部動物保護資訊網	done	stray-lost-pet-rules
+B	PT41	P1	撿到流浪動物：先做什麼、通報誰、能不能收養	農業部、各縣市動物保護處	merged	stray-lost-pet-rules
+B	PT42	P2	TNR 與餵養街貓：規定與社區溝通	農業部	merged	stray-lost-pet-rules
 B	PT43	P1	寵物搭乘大眾運輸：高鐵、台鐵、捷運與計程車規定	交通部、各運輸業者	todo	
 B	PT44	P2	寵物友善旅宿與餐廳怎麼查	各縣市政府、農業部	todo	
 B	PT45	P2	寵物搭飛機國內外運送：一般流程與籠具規格（返台檢疫見既有文章）	農業部動植物防疫檢疫署、航空公司	todo	
@@ -621,20 +621,20 @@ B	PE47	P1	暑假怎麼安排：營隊、托育與在家學習	教育部	todo
 B	PE48	P2	特殊教育鑑定與資源：流程與申請（制度層面，不做診斷）	教育部特教通報網	done	school-enrolment-special-education
 B	PE49	P2	親師溝通：怎麼聯絡老師、班親會怎麼參加	教育部	todo	
 B	PE50	P1	兒童自我保護：陌生人與身體界線教育	衛福部、警政署	todo	
-B	LC1	P1	垃圾分類總整理：一般垃圾、資源回收與廚餘怎麼分	環境部	todo	
-B	LC2	P1	資源回收怎麼分：紙類、塑膠、金屬、玻璃的清洗與標示	環境部	todo	
-B	LC3	P1	廚餘回收：生廚餘與熟廚餘什麼能丟	環境部	todo	
+B	LC1	P1	垃圾分類總整理：一般垃圾、資源回收與廚餘怎麼分	環境部	done	waste-recycling-rules
+B	LC2	P1	資源回收怎麼分：紙類、塑膠、金屬、玻璃的清洗與標示	環境部	merged	waste-recycling-rules
+B	LC3	P1	廚餘回收：生廚餘與熟廚餘什麼能丟	環境部	merged	waste-recycling-rules
 B	LC4	P1	垃圾車時間與地點怎麼查：各縣市 App	環境部、各縣市環保局	todo	
-B	LC5	P2	垃圾不落地：各縣市做法差異	各縣市環保局	todo	
-B	LC6	P2	專用垃圾袋：哪裡買、價格與能不能自己用袋子	各縣市環保局	todo	
-B	LC7	P1	大型家具回收：預約流程與費用	各縣市環保局	todo	
+B	LC5	P2	垃圾不落地：各縣市做法差異	各縣市環保局	merged	waste-recycling-rules
+B	LC6	P2	專用垃圾袋：哪裡買、價格與能不能自己用袋子	各縣市環保局	merged	waste-recycling-rules
+B	LC7	P1	大型家具回收：預約流程與費用	各縣市環保局	merged	waste-recycling-rules
 B	LC8	P1	舊家電免費回收：到府回收怎麼約	環境部	todo	
 B	LC9	P2	廢電池、燈管與手機回收：哪裡可以丟	環境部	todo	
 B	LC10	P3	廢食用油回收：家中廢油怎麼處理	環境部	todo	
 B	LC11	P2	外送餐盒與飲料杯怎麼回收	環境部	todo	
-B	LC12	P3	裝潢與搬家廢棄物清運方式與費用	環境部、各縣市環保局	todo	
+B	LC12	P3	裝潢與搬家廢棄物清運方式與費用	環境部、各縣市環保局	merged	waste-recycling-rules
 B	LC13	P3	舊衣回收與捐贈：哪些可以投	各縣市環保局	todo	
-B	LC14	P2	亂丟垃圾與環境違規怎麼檢舉	環境部、各縣市環保局	todo	
+B	LC14	P2	亂丟垃圾與環境違規怎麼檢舉	環境部、各縣市環保局	merged	waste-recycling-rules
 B	LC15	P1	YouBike 2.0 註冊與租借：第一次怎麼用	YouBike 官方、各縣市交通局	todo	
 B	LC16	P1	YouBike 費用與優惠：前 30 分鐘、悠遊卡與月票	YouBike 官方	todo	
 B	LC17	P2	YouBike 還車常見問題：找不到柱、鎖車與賠償	YouBike 官方	todo	
@@ -760,7 +760,7 @@ B	GD36	P2	陽台盆栽排水：積水、漏水與鄰居糾紛	內政部營建署
 B	GD37	P2	頂樓菜園的承重與公寓管理規約	內政部營建署	todo	
 B	GD38	P2	陽台盆栽墜落：責任與安全固定	內政部營建署	todo	
 B	GD39	P2	蚯蚓箱與家庭堆肥	環境部	todo	
-B	GD40	P3	剪下的枝葉怎麼丟：垃圾分類與清運	環境部	todo	
+B	GD40	P3	剪下的枝葉怎麼丟：垃圾分類與清運	環境部	merged	waste-recycling-rules
 B	GD41	P1	植物修剪基礎：何時剪、怎麼剪	農業部	todo	
 B	GD42	P1	植物繁殖入門：扦插、分株與水培	農業部	todo	
 B	GD43	P2	水培植物換水頻率與玻璃瓶栽培	農業部	todo	
