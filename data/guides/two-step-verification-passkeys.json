@@ -1,0 +1,339 @@
+{
+ "slug": "two-step-verification-passkeys",
+ "title": "兩步驟驗證和密碼金鑰（Passkey）怎麼設？遺失手機怎麼辦",
+ "description": "依 Google 帳戶說明整理兩步驟驗證的方式、密碼金鑰的用法與限制、備用碼、電話號碼信任期。",
+ "region": "台灣",
+ "topic": "admin",
+ "checked": "2026-12-18",
+ "summary": [
+  "兩步驟驗證讓密碼外洩時多一層保護。",
+  "密碼金鑰用指紋、臉孔或螢幕鎖登入。",
+  "密碼金鑰只建在自己專屬的裝置。",
+  "先下載備用碼，手機不見時用。"
+ ],
+ "sections": [
+  {
+   "heading": "為什麼要開",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "兩步驟驗證又稱雙重驗證，密碼被偷時，對方還要過第二關。實際持有的裝置，例如手機、安全金鑰或印出的備用碼，是第二步的基礎。",
+     "sources": [
+      "g-2sv",
+      "g-hacked"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "可以用哪些第二步",
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "方式",
+      "說明"
+     ],
+     "rows": [
+      [
+       "Google 提示",
+       "在已登入的手機上點一下確認"
+      ],
+      [
+       "驗證器 App",
+       "離線也能產生一次性驗證碼"
+      ],
+      [
+       "簡訊或語音",
+       "6 位數驗證碼"
+      ],
+      [
+       "安全金鑰",
+       "實體小裝置"
+      ],
+      [
+       "備用碼",
+       "8 位數，列印或下載收好"
+      ]
+     ],
+     "sources": [
+      "g-2sv"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "開啟步驟",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "到 Google 帳戶的安全性頁面。",
+      "在「登入 Google 的方式」下方選啟用兩步驟驗證功能。",
+      "照畫面設定第二步。",
+      "下載備用碼，放在安全的地方。"
+     ],
+     "ordered": true,
+     "sources": [
+      "g-2sv"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "公司、學校帳戶的步驟可能不同，不能設定時找管理員。",
+     "sources": [
+      "g-2sv"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "密碼金鑰是什麼",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "密碼金鑰讓你用指紋、臉孔或裝置螢幕鎖（例如 PIN）登入，不需輸入密碼。它不能分享、複製或寫在紙上，因此較能防釣魚；生物辨識資料只存在裝置上，不會交給 Google。",
+     "sources": [
+      "g-passkey"
+     ]
+    },
+    {
+     "type": "warn",
+     "text": "建立後會優先用密碼金鑰登入，所以只建在自己專屬的裝置，不要在共用電腦建立。",
+     "sources": [
+      "g-passkey"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "多台裝置和電腦",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "要在多部裝置用，逐一在每台建立。用手機的密碼金鑰登入別台電腦，要開藍牙。iPhone、iPad、Mac 要開啟 iCloud 鑰匙圈。瀏覽器和系統保持最新版。",
+     "sources": [
+      "g-passkey"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "換電話號碼要注意",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "新增兩步驟驗證電話號碼後，Google 最多可能要 7 天才信任它，所以換號碼前先在舊號碼還能用時新增，並保留其他驗證方式。",
+     "sources": [
+      "g-2sv"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "手機不見時",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "用備用碼完成第二步。",
+      "用其他已登入的裝置或安全金鑰。",
+      "登入後移除遺失手機的登入和金鑰。",
+      "同時向電信業者停話。"
+     ],
+     "ordered": false,
+     "sources": [
+      "g-2sv",
+      "a-lost"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "備用碼、驗證碼都不要給任何人。",
+     "sources": [
+      "g-2sv"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "其他帳號也要做",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "銀行、社群、購物帳號的設定位置各不相同，在各服務的安全性設定找雙重驗證或通行密鑰；先從能重設其他密碼的信箱開始。",
+     "sources": [
+      "g-hacked"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "第一次設定的建議組合",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "主要第二步：Google 提示或驗證器 App。",
+      "備援：備用碼印出收在家裡。",
+      "有需要再加安全金鑰。",
+      "在常用的個人手機建立密碼金鑰。"
+     ],
+     "ordered": true,
+     "sources": [
+      "g-2sv",
+      "g-passkey"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "常見誤解",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "一是以為開了兩步驟就不會被騙；如果把驗證碼念給對方，一樣會被盜。二是以為指紋資料會傳給 Google；生物辨識資料只留在裝置上。三是在公用電腦建密碼金鑰求方便；不要這樣做。",
+     "sources": [
+      "g-2sv",
+      "g-passkey"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "檢查一下目前的設定",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "每隔一段時間到安全性頁面看看：第二步的手機號碼是不是現在在用的、舊手機的金鑰要不要移除、備用碼還在不在。",
+     "sources": [
+      "g-2sv",
+      "g-passkey"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "出國前檢查",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "出國可能收不到簡訊，先確認有驗證器 App 或備用碼可用；備用碼和手機分開放。",
+     "sources": [
+      "g-2sv"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "收到沒要求的驗證提示",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "沒有在登入卻跳出提示，按拒絕，並立刻改密碼、檢查裝置。",
+     "sources": [
+      "g-2sv",
+      "g-hacked"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "換手機的順序",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "舊手機還在時，先在新手機登入並設好第二步。",
+      "在新手機建立密碼金鑰。",
+      "確認能登入後，再清除舊手機。",
+      "從帳戶移除舊手機的金鑰。"
+     ],
+     "ordered": true,
+     "sources": [
+      "g-passkey",
+      "g-2sv"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "先清舊機再設新機，最容易把自己鎖在外面。",
+     "sources": [
+      "g-2sv"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "公司帳戶",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "工作信箱的驗證設定多半由管理員控管，遺失手機時先通知資訊人員，不要自己嘗試繞過。",
+     "sources": [
+      "g-2sv"
+     ]
+    }
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "開了還需要密碼嗎？",
+   "a": "密碼金鑰建立後會優先使用；帳戶仍保留其他驗證和救援方式。",
+   "sources": [
+    "g-passkey"
+   ]
+  },
+  {
+   "q": "可以不用手機嗎？",
+   "a": "可用安全金鑰或備用碼等方式。",
+   "sources": [
+    "g-2sv"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "g-2sv",
+   "name": "Google 帳戶說明：開啟兩步驟驗證功能",
+   "url": "https://support.google.com/accounts/answer/185839?hl=zh-Hant",
+   "official": true,
+   "quotes": [
+    "如果您遺失手機，可以使用備用碼進行第二個步驟。",
+    "Google 最多可能需要 7 天才能信任該號碼。"
+   ]
+  },
+  {
+   "id": "g-passkey",
+   "name": "Google 帳戶說明：以密碼金鑰登入",
+   "url": "https://support.google.com/accounts/answer/13548313?hl=zh-Hant",
+   "official": true,
+   "quotes": [
+    "請僅在您個人專屬的裝置上建立密碼金鑰。"
+   ]
+  },
+  {
+   "id": "g-hacked",
+   "name": "Google 帳戶說明：保護遭到入侵或盜用的 Google 帳戶",
+   "url": "https://support.google.com/accounts/answer/6294825?hl=zh-Hant",
+   "official": true,
+   "quotes": [
+    "兩步驟驗證可協助防範駭客入侵您的帳戶。"
+   ]
+  },
+  {
+   "id": "a-lost",
+   "name": "Apple 支援：如何尋找遺失的 iPhone 或 iPad",
+   "url": "https://support.apple.com/zh-tw/101593",
+   "official": true,
+   "quotes": [
+    "聯絡你的無線電信業者，以回報遺失 iPhone"
+   ]
+  }
+ ],
+ "related": [
+  "google-account-hacked",
+  "lost-phone-find-lock"
+ ]
+}

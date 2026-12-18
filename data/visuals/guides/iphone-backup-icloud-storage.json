@@ -1,0 +1,50 @@
+{
+ "source": "3a94b71a4ffff992",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "備份流程",
+    "items": [
+     [
+      "開備份",
+      "設定裡"
+     ],
+     [
+      "接電連網",
+      "自動執行"
+     ],
+     [
+      "查時間",
+      "換機前"
+     ],
+     [
+      "清空間",
+      "留副本"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Backup",
+    "items": [
+     [
+      "Turn on",
+      "In Settings"
+     ],
+     [
+      "Power, Wi-Fi",
+      "Automatic"
+     ],
+     [
+      "Check time",
+      "Before moving"
+     ],
+     [
+      "Free space",
+      "Keep copy"
+     ]
+    ]
+   }
+  }
+ ]
+}

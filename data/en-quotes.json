@@ -1515,5 +1515,22 @@
  "保險年資合計滿十五年者，請領老年年金給付。": "Fifteen years or more gives an old-age pension.",
  "保險年資合計每滿一年，按其平均月投保薪資之百分之一點五五計算。": "1.55% of average insured salary per year.",
  "於年滿六十五歲時，得請領老年年金給付。": "From sixty-five the old-age pension may be claimed.",
- "被保險人區分為下列六類": "Insured persons fall into six categories."
+ "被保險人區分為下列六類": "Insured persons fall into six categories.",
+ "如果發現不是您本人所進行的活動，請選取「否，不是我本人」，然後按照畫面上的步驟保護帳戶安全。": "If the activity wasn't yours, choose 'No, it wasn't me' and follow the on-screen steps.",
+ "Google 不會透過通話要求您提供驗證碼。": "Google won't call you to ask for a verification code.",
+ "與密碼不同，密碼金鑰無法分享、複製、寫在紙上，也不會意外洩露給他人": "Unlike passwords, passkeys cannot be shared, copied, written down or accidentally leaked.",
+ "如果您遺失手機，可以使用備用碼進行第二個步驟。": "If you lose your phone you can use backup codes for the second step.",
+ "Google 最多可能需要 7 天才能信任該號碼。": "Google may take up to 7 days to trust a new number.",
+ "請僅在您個人專屬的裝置上建立密碼金鑰。": "Create passkeys only on your own personal devices.",
+ "兩步驟驗證可協助防範駭客入侵您的帳戶。": "2-Step Verification helps keep hackers out.",
+ "聯絡你的無線電信業者，以回報遺失 iPhone": "Contact your wireless carrier to report the lost iPhone.",
+ "裝置會以你的密碼鎖定，且用於 Apple Pay 的付款卡和票卡會停卡。": "The device locks with your passcode and Apple Pay cards and passes are suspended.",
+ "您可以從遠端尋找或鎖定遺失的 Android 裝置或 Wear OS 手錶，也可以清除裝置資料。": "You can remotely find, lock or erase a lost Android device.",
+ "檢查是否有陌生裝置。": "Check for unfamiliar devices.",
+ "iCloud 會每天自動備份你的 iPhone。": "iCloud backs up your iPhone daily.",
+ "當 iPhone 連接電源、鎖定並連接 Wi-Fi 時，iCloud 會每天自動備份你的 iPhone。": "iCloud backs up daily when the iPhone is powered, locked and on Wi-Fi.",
+ "當你設定 iCloud 時，可自動獲得 5GB 的免費儲存空間。": "You automatically get 5GB of free storage.",
+ "如果 iCloud 儲存空間不足，你的裝置不會備份至 iCloud": "If iCloud is full, your device will not back up.",
+ "向當地執法機關回報。他們可能會要求提供 iPhone 或 iPad 的序號。": "Report it to local law enforcement; they may ask for the serial number.",
+ "行動服務供應商可使用 IMEI 號碼來停用裝置。": "Carriers can use the IMEI to disable the device."
 }

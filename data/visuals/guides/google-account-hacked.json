@@ -1,0 +1,50 @@
+{
+ "source": "5bc4e09d678d87be",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "帳戶被盜",
+    "items": [
+     [
+      "登入或救援",
+      "用熟裝置"
+     ],
+     [
+      "檢查活動",
+      "移除裝置"
+     ],
+     [
+      "改相同密碼",
+      "先改信箱"
+     ],
+     [
+      "開兩步驟",
+      "收備用碼"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Account hacked",
+    "items": [
+     [
+      "Sign in or recover",
+      "Familiar device"
+     ],
+     [
+      "Review",
+      "Remove devices"
+     ],
+     [
+      "Passwords",
+      "Mail first"
+     ],
+     [
+      "2-Step",
+      "Save codes"
+     ]
+    ]
+   }
+  }
+ ]
+}
