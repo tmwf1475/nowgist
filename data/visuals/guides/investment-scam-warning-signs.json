@@ -1,0 +1,50 @@
+{
+ "source": "bac199917d1c7f6e",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "假投資",
+    "items": [
+     [
+      "陌生邀約",
+      "提高警覺"
+     ],
+     [
+      "高報酬話術",
+      "穩賺不賠"
+     ],
+     [
+      "匯款前查證",
+      "165"
+     ],
+     [
+      "停損留證",
+      "報案"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Investment scam",
+    "items": [
+     [
+      "Invite",
+      "Be wary"
+     ],
+     [
+      "Big returns",
+      "No risk"
+     ],
+     [
+      "Check first",
+      "165"
+     ],
+     [
+      "Stop",
+      "Report"
+     ]
+    ]
+   }
+  }
+ ]
+}

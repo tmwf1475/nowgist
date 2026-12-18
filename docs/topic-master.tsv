@@ -72,22 +72,22 @@ A	N11	P1	手機遺失：立即停話、鎖定、找回、報案	電信業者、A
 A	N12	P1	手機被偷後的金融與帳號止損清單	警政署、銀行	merged	lost-phone-find-lock
 A	N13	P2	iPhone 容量不足：怎麼清、哪些可刪	Apple 支援	merged	iphone-backup-icloud-storage
 A	N14	P3	Android 容量不足：清理與雲端搬移	Google 支援	skipped	未取得可引用的官方說明
-A	N15	P2	公共 Wi-Fi 安全：什麼時候需要 VPN	—	todo	
-A	N16	P1	假檢警詐騙：流程、話術與官方不會做的事	165 反詐騙	todo	
-A	N17	P1	假投資與殺豬盤：特徵與求助流程	165 反詐騙	todo	
-A	N18	P1	解除分期付款詐騙（假客服）：怎麼辨識	165 反詐騙	todo	
-A	N19	P1	網拍與二手交易詐騙：7-11 賣貨便等平台怎麼查	165、消保處	todo	
-A	N20	P1	假物流、包裹簡訊與釣魚連結怎麼辨	165 反詐騙	todo	
-A	N21	P1	銀行 App 與帳戶被盜刷：通報與申訴流程	金管會、銀行	todo	
+A	N15	P2	公共 Wi-Fi 安全：什麼時候需要 VPN	—	skipped	未取得可引用的官方說明
+A	N16	P1	假檢警詐騙：流程、話術與官方不會做的事	165 反詐騙	done	fake-police-prosecutor-scam
+A	N17	P1	假投資與殺豬盤：特徵與求助流程	165 反詐騙	done	investment-scam-warning-signs
+A	N18	P1	解除分期付款詐騙（假客服）：怎麼辨識	165 反詐騙	done	online-shopping-installment-scam
+A	N19	P1	網拍與二手交易詐騙：7-11 賣貨便等平台怎麼查	165、消保處	merged	online-shopping-installment-scam
+A	N20	P1	假物流、包裹簡訊與釣魚連結怎麼辨	165 反詐騙	merged	suspicious-sms-check-165
+A	N21	P1	銀行 App 與帳戶被盜刷：通報與申訴流程	金管會、銀行	skipped	未取得可引用的官方申訴流程
 A	N22	P2	警示帳戶與帳戶被凍結：原因與解除	金管會、警政署	merged	scammed-what-to-do
 A	N23	P2	出借人頭帳戶的法律風險：求職陷阱	警政署	done	mule-account-job-scam
 A	N24	P1	求職詐騙：高薪打字員、代操、海外工作警訊	勞動部、165	merged	mule-account-job-scam
 A	N25	P2	租屋與買房詐騙：假房東、假仲介怎麼查	內政部、165	todo	
-A	N26	P1	長輩防詐：家人先設定的 5 件事	165 反詐騙	todo	
-A	N27	P3	兒童與青少年網路安全：家長設定與詐騙	教育部	todo	
-A	N28	P2	深偽 AI 換臉與語音詐騙：怎麼防	165 反詐騙	todo	
-A	N29	P2	AI 使用個資風險：哪些資料不要貼	數發部	todo	
-A	N30	P3	用 AI 整理文件與看懂扣繳憑單：正確用法與限制	—	todo	
+A	N26	P1	長輩防詐：家人先設定的 5 件事	165 反詐騙	merged	fake-police-prosecutor-scam
+A	N27	P3	兒童與青少年網路安全：家長設定與詐騙	教育部	skipped	未取得可引用的官方說明
+A	N28	P2	深偽 AI 換臉與語音詐騙：怎麼防	165 反詐騙	skipped	未取得可引用的官方說明
+A	N29	P2	AI 使用個資風險：哪些資料不要貼	數發部	skipped	未取得可引用的官方說明
+A	N30	P3	用 AI 整理文件與看懂扣繳憑單：正確用法與限制	—	skipped	未取得可引用的官方說明
 A	N31	P2	自然人憑證與行動自然人憑證申辦與用途	內政部	todo	
 A	N32	P3	TW FidO 與數位身分驗證怎麼用	數發部	todo	
 A	N33	P2	個資外洩後的處理清單	數發部	merged	scammed-what-to-do

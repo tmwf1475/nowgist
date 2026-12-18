@@ -1,0 +1,368 @@
+{
+ "slug": "online-shopping-installment-scam",
+ "title": "網購私下匯款、解除分期付款電話：兩種常見詐騙怎麼擋",
+ "description": "依警察機關宣導整理假網拍、假客服解除分期手法、ATM 話術、驗證碼風險與受騙處理。",
+ "region": "台灣",
+ "topic": "consumer",
+ "checked": "2026-12-18",
+ "summary": [
+  "低於市價又要私下交易，要小心。",
+  "要你到 ATM 解除分期，就是詐騙手法。",
+  "不要交出簡訊驗證碼。",
+  "有疑慮撥 165 查證。"
+ ],
+ "sections": [
+  {
+   "heading": "假網拍",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "賣家以低於市價的商品吸引下標，要求改用 LINE、臉書等私下聯絡和匯款，勸買家不要直接在平台下標，收款後人間蒸發。",
+     "sources": [
+      "f-ten",
+      "f-seven"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "假客服解除分期",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "歹徒取得消費者個資後來電，說工作人員操作錯誤、訂單變成多筆分期，要你去 ATM 操作「解除」，實際上是轉帳給對方。",
+     "sources": [
+      "f-ten"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "手法的變形",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "也可能改成：電商個資外洩導致訂單錯誤，請你提供銀行帳號、信用卡資料並回報簡訊驗證碼。交出後帳戶可能被綁定電子支付，被拿去轉帳或儲值。",
+     "sources": [
+      "f-ten"
+     ]
+    },
+    {
+     "type": "warn",
+     "text": "驗證碼等於同意的鑰匙，任何人索取都不要給。",
+     "sources": [
+      "f-ten",
+      "g-2sv"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "下單前檢查",
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "檢查",
+      "做法"
+     ],
+     "rows": [
+      [
+       "價格明顯低於市價",
+       "多比較、提高警覺"
+      ],
+      [
+       "要求私訊交易",
+       "留在平台流程"
+      ],
+      [
+       "要匯到個人帳戶",
+       "改用平台付款"
+      ],
+      [
+       "連結要你登入或填卡號",
+       "自己開官方網站"
+      ]
+     ],
+     "sources": [
+      "f-ten",
+      "f-seven"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "接到客服電話",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "掛斷。",
+      "自己查平台或銀行的客服電話回撥確認。",
+      "不照指示操作 ATM、網銀。",
+      "撥 165 查證。"
+     ],
+     "ordered": true,
+     "sources": [
+      "npa165",
+      "f-ten"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "已經操作了",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "立即聯絡銀行停用帳戶和信用卡。",
+      "撥 165、110。",
+      "檢查電子支付是否被綁定。",
+      "保留通話、訊息和匯款紀錄後報案。"
+     ],
+     "ordered": false,
+     "sources": [
+      "npa165",
+      "f-ten"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "賣家也要小心",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "賣東西時收到「無法下單、請點連結認證」之類訊息，不要點，也不要交出帳戶資料；回到平台官方客服查。",
+     "sources": [
+      "f-ten",
+      "npa165"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "一個例子",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "小美在社團看到很便宜的相機，賣家要求私下匯款並說很多人排隊。小美改要求走平台下單，對方立刻消失，這就是警訊。",
+     "sources": [
+      "f-ten",
+      "f-seven"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "付款方式怎麼選",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "盡量走有交易紀錄、平台保障的付款流程；直接匯款到個人帳戶，一旦對方消失就很難追。",
+     "sources": [
+      "f-ten",
+      "f-seven"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "保留哪些證據",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "商品頁面和賣家帳號截圖。",
+      "完整對話。",
+      "匯款帳號、時間、金額。",
+      "來電號碼和通話時間。"
+     ],
+     "ordered": false,
+     "sources": [
+      "npa165"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "帶著這些到警察局報案，也可以提供給平台客服。",
+     "sources": [
+      "npa165"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "個資外洩後要注意",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "收到電商通知個資可能外洩時，接下來的「客服」電話要特別小心：對方知道你買了什麼，不代表是真的客服。",
+     "sources": [
+      "f-ten"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "被扣款之後",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "信用卡盜刷或不明扣款，向發卡銀行提出爭議；電子支付有陌生綁定，向業者解除並改密碼。",
+     "sources": [
+      "f-ten"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "家人一起注意",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "長輩和學生接到「扣款錯誤」電話容易緊張，先約好：任何要操作提款機或提供驗證碼的要求，一律掛斷並告訴家人。",
+     "sources": [
+      "f-ten",
+      "npa165"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "常見誤解",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "一是以為對方知道訂單內容就是客服；二是以為 ATM 可以取消交易設定；三是以為小金額不會被盯上。三者都可能讓人掉進去。",
+     "sources": [
+      "f-ten"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "帳號安全一起做",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "電商、信箱、支付帳號用不同密碼並開兩步驟驗證，外洩時影響比較小。",
+     "sources": [
+      "g-2sv"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "下單當天的小習慣",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "截圖訂單和付款頁面，記下官方客服入口。之後接到任何自稱客服的電話，就從這個入口自己聯絡。",
+     "sources": [
+      "f-ten",
+      "npa165"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "超商取貨的提醒",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "沒訂的包裹不要付款取貨；收到不明簡訊通知有包裹，也不要點連結。",
+     "sources": [
+      "npa165"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "分享給常網購的人",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "把「要我操作提款機就是詐騙」這句話告訴常網購的家人朋友，一句話比長篇提醒好記。",
+     "sources": [
+      "f-ten"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "簡單記法",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "價格太好先懷疑、付款留在平台、客服自己打、提款機不照做。",
+     "sources": [
+      "f-ten"
+     ]
+    }
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "解除分期一定是詐騙嗎？",
+   "a": "要求你操作 ATM 或給驗證碼的，就停手查證，自行聯絡銀行。",
+   "sources": [
+    "f-ten"
+   ]
+  },
+  {
+   "q": "面交就安全嗎？",
+   "a": "仍要確認商品和對方，不要先匯訂金給不認識的人。",
+   "sources": [
+    "f-seven",
+    "npa165"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "npa165",
+   "name": "內政部警政署保三總隊：防詐專區",
+   "url": "https://www.3spc.npa.gov.tw/ch/app/data/view?module=govinfo&id=18710&serno=e671597a-172b-4da1-b08a-bd0e77631fa9",
+   "official": true,
+   "quotes": [
+    "任何要求匯款💸、提供遊戲點數或身分🪪及金融證件💳的資訊，請先撥打165、110諮詢。"
+   ]
+  },
+  {
+   "id": "f-ten",
+   "name": "屏東縣政府警察局：認識常見詐騙手法",
+   "url": "https://www.pthg.gov.tw/pcpb/News_Content.aspx?n=A58BECEB18B19997&sms=B37B36F2CFEB3E64&s=EB8B04E92EA063A5",
+   "official": true,
+   "quotes": [
+    "要求消費者前往操作ATM假借解除分期付款設定方式，詐取金錢。",
+    "賣家以各種理由請買家勿直接下標"
+   ]
+  },
+  {
+   "id": "f-seven",
+   "name": "新北市政府警察局金山分局：七種較常見的詐騙手法",
+   "url": "https://www.jinshan.police.ntpc.gov.tw/cp-715-44333-26.html",
+   "official": true,
+   "quotes": [
+    "匯款後賣家就從人間蒸發了。"
+   ]
+  },
+  {
+   "id": "g-2sv",
+   "name": "Google 帳戶說明：開啟兩步驟驗證功能",
+   "url": "https://support.google.com/accounts/answer/185839?hl=zh-Hant",
+   "official": true,
+   "quotes": [
+    "請勿將驗證碼提供給任何人，以免帳戶遭詐騙者盜用。"
+   ]
+  }
+ ],
+ "related": [
+  "scammed-what-to-do",
+  "suspicious-sms-check-165",
+  "subscription-prepaid-contracts"
+ ]
+}
