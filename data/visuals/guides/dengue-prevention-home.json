@@ -1,0 +1,50 @@
+{
+ "source": "0dd8569f627a00a6",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "防蚊四步",
+    "items": [
+     [
+      "巡",
+      "室內外"
+     ],
+     [
+      "倒",
+      "積水"
+     ],
+     [
+      "清",
+      "廢容器"
+     ],
+     [
+      "刷",
+      "蟲卵"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Four steps",
+    "items": [
+     [
+      "Patrol",
+      "In and out"
+     ],
+     [
+      "Empty",
+      "Water"
+     ],
+     [
+      "Clear",
+      "Containers"
+     ],
+     [
+      "Scrub",
+      "Eggs"
+     ]
+    ]
+   }
+  }
+ ]
+}
