@@ -1,0 +1,50 @@
+{
+ "source": "62f7d3a4ee8d1991",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "水費計算",
+    "items": [
+     [
+      "抄表",
+      "度數"
+     ],
+     [
+      "用水費",
+      "分段累進"
+     ],
+     [
+      "加項",
+      "基本費與稅"
+     ],
+     [
+      "代徵",
+      "各縣市費率"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Water bill",
+    "items": [
+     [
+      "Reading",
+      "Units"
+     ],
+     [
+      "Usage",
+      "Tiers"
+     ],
+     [
+      "Add",
+      "Base fee and tax"
+     ],
+     [
+      "Levies",
+      "Local rates"
+     ]
+    ]
+   }
+  }
+ ]
+}

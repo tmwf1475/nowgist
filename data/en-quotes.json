@@ -1748,5 +1748,10 @@
  "被保險人每月收入不固定者，以最近3個月收入之平均為準": "where monthly income varies, the average of the last 3 months applies",
  "前項提繳之勞工退休金運用收益，不得低於以當地銀行二年定期存款利率計算之收益；有不足者，由國庫補足之。": "returns on pension contributions may not be lower than the return from local banks' 2-year fixed deposit rate, and any shortfall is made up by the treasury",
  "如有不足由國庫補足之": "any shortfall is made up by the treasury",
- "每月第1個營業日牌告2年期小額定期存款的固定利率": "the fixed 2-year small deposit rate posted on the first business day of each month"
+ "每月第1個營業日牌告2年期小額定期存款的固定利率": "the fixed 2-year small deposit rate posted on the first business day of each month",
+ "本公司水費係採「分段累進計費」亦即用的愈少單價愈低，用的愈多單價愈高": "water is charged in rising tiers, so lower use costs less per unit and higher use more",
+ "營業稅＝(基本費+用水費) ÷（1＋5％）×5％": "business tax = (base fee + usage charge) ÷ (1 + 5%) × 5%",
+ "水源保育與回饋費＝「用水費（未稅價）」×當年度附徵百分比5%": "water source fee = the pre-tax usage charge × the year's 5% levy",
+ "(例：隔月抄表實用110度＝110×12.075–220.5＝1107.75)": "(example: 110 units on a bi-monthly reading = 110×12.075 − 220.5 = 1107.75)",
+ "備註：本表內含營業稅、1度水＝1立方公尺。": "note: prices include business tax, and 1 unit of water = 1 cubic metre"
 }
