@@ -204,7 +204,7 @@ A	S8	P2	土地增值稅：自用住宅優惠怎麼申請	地方稅務局	done	la
 A	S9	P2	房貸月付金與利率試算：固定與機動利率比較	各銀行	todo	
 A	S10	P3	水電瓦斯、網路搬家過戶流程	各公司	merged	moving-household-checklist
 A	S11	P3	社區大樓管理費與爭議處理	內政部	done	condo-fee-arrears
-A	S12	P3	裝修與室內設計契約：規格、分期付款	消保處	todo	
+A	S12	P3	裝修與室內設計契約：規格、分期付款	消保處	skipped	未找到裝修專屬的官方定型化契約公告
 A	T1	P2	健保卡遺失補辦與健保 App	健保署	done	nhi-card-lost-replace
 A	T2	P2	健保欠費、停保與復保：分期與紓困	健保署	merged	health-insurance-arrears
 A	T3	P1	重大傷病卡申請資格與流程	健保署	merged	nhi-copayment
@@ -224,12 +224,12 @@ A	U6	P2	退休後的收入與稅：年金、利息、股利要不要報稅	財�
 A	U7	P3	年金與退休金試算題庫：常見 5 種組合怎麼算	勞保局	merged	retirement-transition-checklist
 A	U8	P1	長照 2.0 服務項目一覽：居家、日照、喘息、交通	衛福部	merged	long-term-care-service-types
 A	U9	P1	長照失能等級（CMS）評估怎麼進行：照管專員到府評估	衛福部	merged	long-term-care-apply
-A	U10	P2	長照照顧費用與部分負擔：低收、中低收減免	衛福部	todo	
+A	U10	P2	長照照顧費用與部分負擔：低收、中低收減免	衛福部	merged	long-term-care-apply
 A	U11	P2	喘息服務怎麼申請：居家與機構喘息比較	衛福部	merged	long-term-care-service-types
 A	U12	P2	日間照顧中心與社區據點怎麼選：怎麼查、怎麼參觀	衛福部	done	choosing-care-institution
 A	U13	P1	住宿式機構怎麼挑：護理之家、養護機構、長照機構差別	衛福部	merged	choosing-care-institution
 A	U14	P2	機構住宿費用與補助：如何查評鑑與收費	衛福部	merged	choosing-care-institution
-A	U15	P2	輔具租借與居家無障礙改善補助	衛福部、地方政府	todo	
+A	U15	P2	輔具租借與居家無障礙改善補助	衛福部、地方政府	merged	long-term-care-service-types
 A	U16	P2	失智症照顧資源：確診後的福利與據點	衛福部	todo	
 A	U17	P2	照顧者的支持：家庭照顧者喘息與請假、留停	衛福部、勞動部	done	family-caregiver-support
 A	U18	P3	長照保險規劃與討論：現行制度與保險給付差別	金管會、衛福部	todo	
@@ -292,7 +292,7 @@ B	HM18	P3	氣炸鍋、微波爐與電鍋：清潔保養與安全使用	食藥署
 B	HM19	P1	跳電原因與復歸：無熔絲開關與漏電斷路器怎麼看	台電、經濟部能源署	skipped	跳電排查屬水電維修技術，無可引用的官方說明
 B	HM20	P1	延長線與插座負載：多大功率才安全	經濟部標準檢驗局、內政部消防署	done	home-electrical-kitchen-fire-safety
 B	HM21	P2	家電該修還是該換：用年限與維修費的判斷方式	消保會	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
-B	HM22	P3	家電維修報價糾紛：先問清楚的 5 件事	消保會	todo	
+B	HM22	P3	家電維修報價糾紛：先問清楚的 5 件事	消保會	skipped	未找到可引用的官方定型化契約公告
 B	HM23	P1	漏水怎麼找源頭：自家管線與樓上滲水的初步判斷	台灣自來水公司、內政部營建署	merged	home-water-leak-check
 B	HM24	P2	水錶空轉測漏法：確認自家管線有沒有漏水	台灣自來水公司	done	home-water-leak-check
 B	HM25	P1	樓上漏水的責任歸屬與溝通：鄰居、管委會與調解	內政部營建署、法務部	done	condo-neighbor-leak-common-areas
@@ -301,8 +301,8 @@ B	HM27	P2	壁癌處理費用與施工流程：怎麼避免白做	內政部建築
 B	HM28	P2	浴室發霉與矽利康更換：除霉與通風做法	環境部	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
 B	HM29	P1	梅雨季衣物與居家防霉：除濕、收納與曬衣	中央氣象署	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
 B	HM30	P2	搬家打包技巧：紙箱準備、分類標示與易碎品包裝	消保會	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
-B	HM31	P1	搬家公司怎麼挑與估價：報價單要確認的項目	消保會	todo	
-B	HM32	P2	搬家當天流程與驗收：物品損壞理賠怎麼處理	消保會	todo	
+B	HM31	P1	搬家公司怎麼挑與估價：報價單要確認的項目	消保會	skipped	未找到搬家專屬的官方定型化契約公告
+B	HM32	P2	搬家當天流程與驗收：物品損壞理賠怎麼處理	消保會	skipped	未找到搬家專屬的官方定型化契約公告
 B	HM33	P2	租屋退租清潔與點交：押金怎麼順利拿回	內政部	merged	rental-deposit-termination
 B	HM34	P3	10 坪以下小空間收納：動線與家具配置	無單一官方來源（一般建議）	skipped	沒有單一官方依據（清單原註記），不編內容
 B	HM35	P3	衣櫃收納與換季整理：摺疊、吊掛與防潮	無單一官方來源（一般建議）	skipped	沒有單一官方依據（清單原註記），不編內容
