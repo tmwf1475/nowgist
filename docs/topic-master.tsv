@@ -441,7 +441,7 @@ B	JB17	P3	面試後跟進：感謝信與等待時間	無單一官方來源（一
 B	JB18	P1	收到 offer 怎麼看：薪資結構、職稱與到職日	勞動部	skipped	求職與創業類；尚未逐題查官方來源，未撰寫
 B	JB19	P1	薪資談判怎麼開口：數字怎麼報	無單一官方來源（一般建議）	skipped	沒有單一官方依據（清單原註記），不編內容
 B	JB20	P1	年薪、月薪與 13 薪、14 薪怎麼換算	勞動部	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
-B	JB21	P1	薪資行情怎麼查：官方統計與民間平台怎麼用	勞動部、主計總處	skipped	求職與創業類；尚未逐題查官方來源，未撰寫
+B	JB21	P1	薪資行情怎麼查：官方統計與民間平台怎麼用	勞動部、主計總處	done	salary-benchmark-official-statistics
 B	JB22	P1	簽勞動契約前的檢查表：條款逐項看	勞動部	done	employment-contract-checklist
 B	JB23	P2	新人報到文件與投保確認清單	勞動部、勞保局	merged	new-employee-insurance-enrolment
 B	JB24	P3	新人 90 天怎麼過：建立信任與設定期待	無單一官方來源（一般建議）	skipped	沒有單一官方依據（清單原註記），不編內容
