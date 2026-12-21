@@ -138,7 +138,7 @@ A	P22	P1	歐洲申根 90/180 天規則怎麼算	歐盟	merged	europe-ees-etias
 A	P23	P2	歐洲火車 Eurail 與單程票怎麼買	各鐵路	merged	car-rental-abroad
 A	P24	P3	歐洲電源插座、時差與緊急電話	歐盟	merged	lost-passport-abroad
 A	P25	P1	美國 ESTA 以外：入境審查與海關申報	CBP	merged	usa-esta
-A	P26	P2	美國租車與國際駕照：台灣駕照可否直接開	各州	merged	car-rental-abroad
+A	P26	P2	美國租車與國際駕照：台灣駕照可否直接開	各州	skipped	美國租車與國際駕照；公路局網站擋住自動讀取，無法逐字查證
 A	P27	P3	美國小費文化與稅外加：怎麼算	—	skipped	小費為習慣，無官方來源可引用
 A	P28	P2	加拿大與紐西蘭 NZeTA：台灣旅客入境	紐西蘭移民局	merged	canada-eta
 A	P29	P2	澳洲打工度假：台灣資格與申請	澳洲內政部	merged	working-holiday-japan-australia
