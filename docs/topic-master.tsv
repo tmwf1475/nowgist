@@ -43,7 +43,7 @@ A	M11	P3	孩子姓名登記：改名、從母姓規定	戶政司	done	change-nam
 A	M12	P1	家庭照顧假與請假規定：家人生病怎麼請	勞動部	done	taiwan-leave-days
 A	M13	P1	生理假與病假規定：薪資、年度計算、診斷證明	勞動部	done	taiwan-leave-days
 A	M14	P1	婚假、喪假、公傷病假天數整理	勞動部	done	taiwan-leave-days
-A	M15	P1	育兒津貼與托育補助怎麼選：公托、準公共、保母	衛福部	skipped	育兒、新住民與福利類；尚未逐題查官方來源，未撰寫
+A	M15	P1	育兒津貼與托育補助怎麼選：公托、準公共、保母	衛福部	merged	newborn-checklist、parental-leave-allowance-2027 已涵蓋育兒津貼與生育給付
 A	M16	P2	幼兒園入學流程：報名、抽籤、公私立比較	教育部	skipped	報名與抽籤流程依各縣市公告，未取得可引用的官方說明
 A	M17	P2	孩子入學戶籍與學區：遷戶口要注意什麼	教育局	done	school-enrolment-special-education
 A	M18	P2	監護宣告與輔助宣告：長輩失智後怎麼處理財產	司法院	done	adult-guardianship-assistance
@@ -233,7 +233,7 @@ A	U15	P2	輔具租借與居家無障礙改善補助	衛福部、地方政府	mer
 A	U16	P2	失智症照顧資源：確診後的福利與據點	衛福部	done	dementia-care-resources-after-diagnosis
 A	U17	P2	照顧者的支持：家庭照顧者喘息與請假、留停	衛福部、勞動部	done	family-caregiver-support
 A	U18	P3	長照保險規劃與討論：現行制度與保險給付差別	金管會、衛福部	skipped	金融與保險商品類；尚未逐題查官方來源，未撰寫
-A	U19	P3	退休後的居家安全與防詐：長輩金融安排	金管會、165	skipped	育兒、新住民與福利類；尚未逐題查官方來源，未撰寫
+A	U19	P3	退休後的居家安全與防詐：長輩金融安排	金管會、165	merged	suspicious-sms-check-165、retirement-transition-checklist 已涵蓋防詐與退休前準備
 A	V1	P1	個人接案要不要成立公司或行號：登記方式比較	經濟部、財政部	done	sole-proprietorship-vs-company
 A	V2	P1	商業登記流程：獨資、合夥、公司差別與費用	經濟部商工登記	merged	sole-proprietorship-vs-company
 A	V3	P1	統一編號與稅籍登記：申請順序與時間	財政部	merged	business-tax-invoice-basics
@@ -333,7 +333,7 @@ B	PT9	P2	預防性驅蟲：體內外寄生蟲的一般概念	農業部	skipped	�
 B	PT10	P2	心絲蟲預防：為什麼台灣特別要做	獸醫師公會	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
 B	PT11	P1	動物醫院怎麼挑：看診流程、費用透明與病歷申請	農業部、獸醫師公會	done	veterinary-clinic-records-fees-rules
 B	PT12	P2	寵物醫療費用範圍：常見項目與怎麼預留預算	獸醫師公會（待查證）	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
-B	PT13	P1	寵物保險怎麼看：保障項目、等待期與除外責任	金管會	skipped	金融與保險商品類；尚未逐題查官方來源，未撰寫
+B	PT13	P1	寵物保險怎麼看：保障項目、等待期與除外責任	金管會	done	pet-insurance-points-to-check
 B	PT14	P1	寵物緊急狀況：哪些警訊要立刻送醫（一般警訊，不做診斷）	獸醫師公會	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
 B	PT15	P1	寵物食物與居家危險品中毒：巧克力、洋蔥、清潔劑等	農業部、獸醫師公會	skipped	生活與寵物、園藝類；尚未逐題查官方來源，未撰寫
 B	PT16	P2	狗狗每日運動量：依年齡與體型安排放風	農業部	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
@@ -390,7 +390,7 @@ B	FN16	P3	繳款日漏繳怎麼辦：自動扣繳與現金流月曆	金管會	me
 B	FN17	P2	信用貸款年利率怎麼比：APR 與總費用年百分率	金管會	merged	loan-interest-legal-limit
 B	FN18	P2	現金卡、當鋪與民間借款風險	金管會、警政署 165	done	loan-interest-legal-limit
 B	FN19	P2	分期零利率的真相：總費用怎麼算	金管會、消保會	merged	loan-interest-legal-limit
-B	FN20	P2	先買後付（BNPL）怎麼運作：逾期影響與注意	金管會	skipped	金融與保險商品類；尚未逐題查官方來源，未撰寫
+B	FN20	P2	先買後付（BNPL）怎麼運作：逾期影響與注意	金管會	done	buy-now-pay-later-bnpl-fsc-reminders
 B	FN21	P2	還債順序：雪球法與雪崩法比較	無單一官方來源（一般建議）	merged	debt-clearance-negotiation
 B	FN22	P2	學貸怎麼還：還款方式、寬限期與延期	教育部、承貸銀行	done	student-loan-repayment-relief
 B	FN23	P2	利率基本概念：名目利率、年利率與複利	央行	merged	loan-interest-legal-limit
@@ -438,7 +438,7 @@ B	JB14	P2	視訊面試：設備、環境與常見失誤	無單一官方來源（
 B	JB15	P3	群體面試與主管面談的差異	無單一官方來源（一般建議）	skipped	沒有單一官方依據（清單原註記），不編內容
 B	JB16	P1	面試被問婚育與年齡：哪些不當、怎麼回應與申訴	勞動部、性別平等工作法	done	job-seeker-discrimination-rights
 B	JB17	P3	面試後跟進：感謝信與等待時間	無單一官方來源（一般建議）	skipped	沒有單一官方依據（清單原註記），不編內容
-B	JB18	P1	收到 offer 怎麼看：薪資結構、職稱與到職日	勞動部	skipped	求職與創業類；尚未逐題查官方來源，未撰寫
+B	JB18	P1	收到 offer 怎麼看：薪資結構、職稱與到職日	勞動部	merged	employment-contract-checklist 已涵蓋簽約前要看的薪資、定期契約與違約金
 B	JB19	P1	薪資談判怎麼開口：數字怎麼報	無單一官方來源（一般建議）	skipped	沒有單一官方依據（清單原註記），不編內容
 B	JB20	P1	年薪、月薪與 13 薪、14 薪怎麼換算	勞動部	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
 B	JB21	P1	薪資行情怎麼查：官方統計與民間平台怎麼用	勞動部、主計總處	done	salary-benchmark-official-statistics

@@ -1,0 +1,50 @@
+{
+ "source": "bdb8f4766e179cf9",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "先買後付",
+    "items": [
+     [
+      "性質",
+      "債權轉讓的分期"
+     ],
+     [
+      "本質",
+      "借貸，有費用"
+     ],
+     [
+      "看契約",
+      "還款條件與費用"
+     ],
+     [
+      "量入為出",
+      "評估負擔"
+     ]
+    ]
+   },
+   "en": {
+    "title": "BNPL",
+    "items": [
+     [
+      "Nature",
+      "Assigned receivable"
+     ],
+     [
+      "Essence",
+      "Borrowing with fees"
+     ],
+     [
+      "Read",
+      "Terms and fees"
+     ],
+     [
+      "Afford",
+      "Assess burden"
+     ]
+    ]
+   }
+  }
+ ]
+}

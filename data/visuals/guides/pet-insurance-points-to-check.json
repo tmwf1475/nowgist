@@ -1,0 +1,50 @@
+{
+ "source": "89d40acee9aefae6",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "寵物保險",
+    "items": [
+     [
+      "問獸醫",
+      "品種常見疾病"
+     ],
+     [
+      "看條款",
+      "範圍與除外"
+     ],
+     [
+      "據實填",
+      "要保書告知"
+     ],
+     [
+      "注意年齡",
+      "高齡難投保"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Pet insurance",
+    "items": [
+     [
+      "Ask",
+      "Common diseases"
+     ],
+     [
+      "Read",
+      "Coverage and exclusions"
+     ],
+     [
+      "Disclose",
+      "Truthful answers"
+     ],
+     [
+      "Age",
+      "Older pets"
+     ]
+    ]
+   }
+  }
+ ]
+}
