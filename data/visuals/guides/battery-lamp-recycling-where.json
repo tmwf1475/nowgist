@@ -1,0 +1,50 @@
+{
+ "source": "ad7edd654ca1d797",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "廢電池燈管",
+    "items": [
+     [
+      "先整理",
+      "貼膠帶並存放"
+     ],
+     [
+      "電池",
+      "有賣電池的店或清潔隊車"
+     ],
+     [
+      "燈管",
+      "販賣業者回收設施"
+     ],
+     [
+      "問不清",
+      "資源回收專線"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Batteries and lamps",
+    "items": [
+     [
+      "Prepare",
+      "Tape and store"
+     ],
+     [
+      "Batteries",
+      "Shops or truck"
+     ],
+     [
+      "Lamps",
+      "Seller's facility"
+     ],
+     [
+      "Unsure",
+      "Hotline"
+     ]
+    ]
+   }
+  }
+ ]
+}

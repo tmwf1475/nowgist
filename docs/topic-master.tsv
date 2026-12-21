@@ -606,7 +606,7 @@ B	PE32	P2	孩子自己上下學：幾歲可以、安全教育	教育部、警政
 B	PE33	P1	兒童安全座椅法規：幾歲要用、怎麼選	交通部公路局	done	child-car-seat-rules
 B	PE34	P3	兒童騎腳踏車與滑板車：護具與場地	交通部	skipped	育兒、新住民與福利類；尚未逐題查官方來源，未撰寫
 B	PE35	P2	兒童水域安全：夏天家長提醒	教育部體育署、內政部消防署	skipped	育兒、新住民與福利類；尚未逐題查官方來源，未撰寫
-B	PE36	P1	幼兒居家安全：防跌、防燙、防噎的環境設置	衛福部、消保會	skipped	育兒、新住民與福利類；尚未逐題查官方來源，未撰寫
+B	PE36	P1	幼兒居家安全：防跌、防燙、防噎的環境設置	衛福部、消保會	done	toddler-home-safety-checklist
 B	PE37	P1	兒童預防接種時程：怎麼查、要帶什麼	衛福部疾管署	skipped	現行接種時程表為PDF且版本不一，未能核對最新劑次
 B	PE38	P2	兒童牙齒保健：塗氟與第一次看牙科	衛福部國民健康署	skipped	只查到103年舊新聞稿，現行補助金額和對象未能確認
 B	PE39	P2	孩子挑食：生活層面的處理方式	衛福部國民健康署	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
@@ -629,7 +629,7 @@ B	LC5	P2	垃圾不落地：各縣市做法差異	各縣市環保局	merged	waste
 B	LC6	P2	專用垃圾袋：哪裡買、價格與能不能自己用袋子	各縣市環保局	merged	waste-recycling-rules
 B	LC7	P1	大型家具回收：預約流程與費用	各縣市環保局	merged	waste-recycling-rules
 B	LC8	P1	舊家電免費回收：到府回收怎麼約	環境部	merged	waste-recycling-rules
-B	LC9	P2	廢電池、燈管與手機回收：哪裡可以丟	環境部	skipped	生活與寵物、園藝類；尚未逐題查官方來源，未撰寫
+B	LC9	P2	廢電池、燈管與手機回收：哪裡可以丟	環境部	done	battery-lamp-recycling-where
 B	LC10	P3	廢食用油回收：家中廢油怎麼處理	環境部	skipped	生活與寵物、園藝類；尚未逐題查官方來源，未撰寫
 B	LC11	P2	外送餐盒與飲料杯怎麼回收	環境部	skipped	生活與寵物、園藝類；尚未逐題查官方來源，未撰寫
 B	LC12	P3	裝潢與搬家廢棄物清運方式與費用	環境部、各縣市環保局	merged	waste-recycling-rules

@@ -1,0 +1,50 @@
+{
+ "source": "83472017379bf77e",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "幼兒居家",
+    "items": [
+     [
+      "蹲低",
+      "用孩子視線檢查"
+     ],
+     [
+      "跌落",
+      "軟墊欄杆柵欄"
+     ],
+     [
+      "燙傷梗塞",
+      "收好熱源和小物"
+     ],
+     [
+      "中毒",
+      "標示並上鎖"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Toddler safety",
+    "items": [
+     [
+      "Crouch",
+      "See what they reach"
+     ],
+     [
+      "Falls",
+      "Mats and gates"
+     ],
+     [
+      "Burns",
+      "Store hazards"
+     ],
+     [
+      "Poison",
+      "Label and lock"
+     ]
+    ]
+   }
+  }
+ ]
+}
