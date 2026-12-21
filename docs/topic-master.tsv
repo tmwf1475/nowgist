@@ -247,11 +247,11 @@ A	V10	P2	帳簿憑證保存：要留多久、發票怎麼整理	財政部	merged
 A	V11	P1	接案報價與合約：必備條款、著作權與驗收	經濟部、消保處	skipped	接案報價與合約無單一官方依據
 A	V12	P1	接案收款：款項沒收到怎麼催、存證信函、支付命令	司法院	done	payment-order-collect-debt
 A	V13	P2	勞務報酬單與扣繳憑單怎麼處理：個人接案怎麼報	財政部	merged	freelance-income-tax-withholding
-A	V14	P1	創業貸款與補助：青創貸款、微型創業鳳凰	經濟部、勞動部	skipped	金融與保險商品類；尚未逐題查官方來源，未撰寫
+A	V14	P1	創業貸款與補助：青創貸款、微型創業鳳凰	經濟部、勞動部	done	micro-startup-phoenix-loan
 A	V15	P1	創業初期的勞健保與員工聘僱：第一個員工要辦什麼	勞保局、勞動部	done	new-employee-insurance-enrolment
 A	V16	P1	網拍與電商賣家：何時要辦稅籍、何時要開發票	財政部	merged	business-tax-invoice-basics
 A	V17	P2	跨境接案與海外收款：外幣所得與申報	財政部	skipped	跨境所得申報規定未取得官方說明
-A	V18	P2	擺攤與市集創業：攤販登記、食品衛生、營業稅	地方政府、衛福部	skipped	求職與創業類；尚未逐題查官方來源，未撰寫
+A	V18	P2	擺攤與市集創業：攤販登記、食品衛生、營業稅	地方政府、衛福部	skipped	攤販登記與食安規定各縣市不同，且經濟部網站擋住自動讀取，未能逐字查證
 A	V19	P3	商標與品牌登記：怎麼查詢、申請與費用	智慧財產局	done	trademark-registration-basics
 A	W1	P1	外籍配偶入境與居留簽證：流程與所需文件	移民署、外交部	done	foreign-spouse-residency
 A	W2	P1	外籍配偶居留證與外僑居留證換發	移民署	merged	foreign-spouse-residency
