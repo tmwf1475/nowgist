@@ -1,0 +1,50 @@
+{
+ "source": "17f44a9e3df96777",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "兒童防溺",
+    "items": [
+     [
+      "看與聽",
+      "視線不離、留意安靜"
+     ],
+     [
+      "學與選",
+      "自救知識、合法水域"
+     ],
+     [
+      "陪",
+      "一手臂距離"
+     ],
+     [
+      "家中",
+      "大容器不蓄水"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Drowning prevention",
+    "items": [
+     [
+      "Watch, listen",
+      "Eyes on child"
+     ],
+     [
+      "Learn, choose",
+      "Lawful waters"
+     ],
+     [
+      "Stay close",
+      "Arm's length"
+     ],
+     [
+      "At home",
+      "Empty containers"
+     ]
+    ]
+   }
+  }
+ ]
+}
