@@ -1911,5 +1911,22 @@
  "可查詢合法證券商、期貨業、投信投顧業名單、非法態樣及投資警訊": "Lists of licensed securities, futures and fund and advisory firms, illegal patterns and investment warnings can be searched.",
  "依證券投資信託及顧問法第107條規定，未經主管機關許可，經營證券投資顧問、全權委託投資業務，處5年以下有期徒刑": "Under Article 107 of the Securities Investment Trust and Consulting Act, running an advisory or discretionary investment business without approval carries up to 5 years' imprisonment.",
  "金管會及中華民國證券投資信託暨顧問商業同業公會(以下稱投信投顧公會)網站已建置合法經營證券投資顧問或全權委託投資業務之業者名單": "The FSC and the association's websites list firms lawfully running advisory or discretionary investment businesses.",
- "金融機構或民眾若有發現遭冒名或遭詐騙情形，可檢證向法務部調查局或刑事警察局檢舉或告發，以維護自身權益。": "Institutions or members of the public who find they have been impersonated or defrauded can report with evidence to the Investigation Bureau or the Criminal Investigation Bureau."
+ "金融機構或民眾若有發現遭冒名或遭詐騙情形，可檢證向法務部調查局或刑事警察局檢舉或告發，以維護自身權益。": "Institutions or members of the public who find they have been impersonated or defrauded can report with evidence to the Investigation Bureau or the Criminal Investigation Bureau.",
+ "ETF英文原文為Exchange Traded Fund，中文稱為「指數股票型基金」，是由投信公司發行，在證券市場交易，追蹤指數報酬表現的基金。ETF兼具基金的分散性，及股票的交易彈性，上市後可於初級市場進行申購或買回，亦可於次級市場盤中交易時間隨時向證券商下單買賣。": "ETF stands for Exchange Traded Fund, an index stock fund issued by an investment trust company, traded on the market and tracking an index, combining the diversification of a fund with the trading flexibility of a stock.",
+ "相較於個股，ETF具有風險分散、入門容易、配置有效率、交易稅低等優勢；相較於共同基金，ETF亦具有管理費低、交易成本低、透明度高、買賣方便等優勢。": "Compared with stocks, ETFs are diversified, easy to start, efficient to allocate and have lower tax, and compared with mutual funds they have low management fees, low trading costs, high transparency and easy trading.",
+ "每張1,000受益權單位": "1,000 units per lot",
+ "未滿50元者為0.01元；50元以上為0.05元": "NT$0.01 below NT$50 and NT$0.05 from NT$50",
+ "同一般股票(10%)，但含海外股票之ETF價格無漲跌幅限制": "The same as ordinary shares (10%), but ETFs holding overseas stocks have no daily limit.",
+ "同一般股票(上午9時至下午1時30分)": "The same as ordinary shares (9:00 am to 1:30 pm).",
+ "證交稅：ETF賣方課徵0.1%": "Securities transaction tax: 0.1% on the seller of an ETF.",
+ "ETF非保本商品，一般來說會有市場風險、集中度風險、流動性風險、折溢價風險、追蹤誤差風險及終止上市風險等。": "ETFs do not guarantee capital and generally carry market, concentration, liquidity, premium-and-discount, tracking-error and delisting risks.",
+ "投資人可由證券代號第六碼（槓桿型為L、反向型為R、原型期貨為U）或證券簡稱（期貨ETF證券簡稱第一個字為「期」）分辨，其中有些沒有單日漲跌幅限制，有些甚至不適合長期持有，買賣之前務必要先看清楚商品資訊。": "You can tell them apart by the sixth character of the code (L leveraged, R inverse, U original futures) or the short name, and some have no daily limit or are unsuitable for long holding, so read the product information first.",
+ "定期定額就是每隔固定期間用一定的金額買進投資標的，透過有紀律性的投資，節省研究高低點入場的時間，並且長期持有，可降低平均成本、分散風險": "Regular investing buys a fixed amount at fixed intervals, saving the time of studying highs and lows, and holding long term can lower average cost and spread risk.",
+ "例如：每月固定買3000元的定期定額ETF。": "For example, buying NT$3,000 of an ETF every month.",
+ "定期定額不是獲利的保證，要選擇長期趨勢向上的投資標的，定期定額才會帶來效益。": "Regular investing is no guarantee of profit and only helps with assets whose long-term trend is upward.",
+ "投資人A要在5日15:00前，將3,000元存入銀行交割帳戶。": "Investor A must deposit NT$3,000 into the bank settlement account by 15:00 on the 5th.",
+ "預扣的3,000元會在8號扣款，剩餘款項會回到銀行交割帳戶。": "The reserved NT$3,000 is debited on the 8th and the balance returns to the settlement account.",
+ "若遇假日「申請」及「圈存(預扣)」皆須提前。": "If a holiday falls in between, both the request and the reservation must be earlier.",
+ "部分證券商有提供部分標的可以定期定額的功能": "Some brokers offer regular investing on some products.",
+ "投資人A與特定券商約定每月6日以3,000元買進臺灣50 ETF（須在4日前送出申請）。": "Investor A agrees with a broker to buy NT$3,000 of the Taiwan 50 ETF on the 6th of each month, with the request sent by the 4th."
 }
