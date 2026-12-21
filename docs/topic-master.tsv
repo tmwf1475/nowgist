@@ -459,7 +459,7 @@ B	JB35	P1	副業怎麼開始：技能盤點與合規注意	財政部、勞動部
 B	JB36	P2	上班族做副業：公司規定與勞動契約的限制	勞動部	skipped	兼職限制依公司規定與個別契約，無單一法規可引
 B	JB37	P3	作品集與個人品牌：自由工作者的曝光管道	無單一官方來源（一般建議）	skipped	沒有單一官方依據（清單原註記），不編內容
 B	JB38	P3	知識變現與線上課程販售：稅務與平台規範	財政部	skipped	求職與創業類；尚未逐題查官方來源，未撰寫
-B	JB39	P2	內容創作者收入怎麼報稅：影音、Podcast 與分潤	財政部	skipped	求職與創業類；尚未逐題查官方來源，未撰寫
+B	JB39	P2	內容創作者收入怎麼報稅：影音、Podcast 與分潤	財政部	done	content-creator-income-tax-vat
 B	JB40	P1	職訓課程怎麼找、怎麼報名	勞動部勞動力發展署	done	job-training-allowance-public-employment
 B	JB41	P2	公立就業服務站：預約諮詢與徵才活動	勞動部勞動力發展署	merged	job-training-allowance-public-employment
 B	JB42	P3	職涯盤點：興趣、技能與價值觀怎麼整理	勞動部台灣就業通	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
