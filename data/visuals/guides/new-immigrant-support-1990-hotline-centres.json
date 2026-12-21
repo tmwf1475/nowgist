@@ -1,0 +1,50 @@
+{
+ "source": "e176866c501d56cf",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "新住民求助",
+    "items": [
+     [
+      "打電話",
+      "1990 多語專線"
+     ],
+     [
+      "找中心",
+      "縣市家庭服務中心"
+     ],
+     [
+      "通譯",
+      "法律諮詢與通譯"
+     ],
+     [
+      "緊急",
+      "受暴救援"
+     ]
+    ]
+   },
+   "en": {
+    "title": "New immigrant help",
+    "items": [
+     [
+      "Call",
+      "1990 hotline"
+     ],
+     [
+      "Visit",
+      "Family service centre"
+     ],
+     [
+      "Interpret",
+      "Legal and interpreting"
+     ],
+     [
+      "Urgent",
+      "Abuse rescue"
+     ]
+    ]
+   }
+  }
+ ]
+}

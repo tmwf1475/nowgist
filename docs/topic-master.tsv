@@ -260,12 +260,12 @@ A	W4	P1	永久居留申請：資格、財力證明與申請方式	移民署	done
 A	W5	P1	外籍配偶在台工作：是否需要工作許可	勞動部、移民署	merged	foreign-spouse-residency
 A	W6	P1	新住民加入健保與全民健保欠費處理	健保署	merged	health-insurance-arrears
 A	W7	P2	新住民子女教育：入學、課輔與母語課	教育部	skipped	查到的資料多為統計報告和舊論文，沒有現行新住民子女入學與語文課程規定的官方頁面
-A	W8	P2	外籍配偶生活適應輔導與家庭服務中心	移民署	skipped	育兒、新住民與福利類；尚未逐題查官方來源，未撰寫
+A	W8	P2	外籍配偶生活適應輔導與家庭服務中心	移民署	done	new-immigrant-support-1990-hotline-centres
 A	W9	P2	新住民基金補助：語言與技能訓練	移民署	skipped	育兒、新住民與福利類；尚未逐題查官方來源，未撰寫
 A	W10	P1	外籍配偶遭遇家暴：保護令、庇護、通報管道	衛福部、移民署	merged	domestic-violence-protection-order
 A	W11	P1	離婚後外籍配偶的居留與權益：能不能繼續留在台灣	移民署	merged	foreign-spouse-naturalization
 A	W12	P2	外籍配偶的所得稅：居住天數與申報	財政部	done	foreign-spouse-income-tax-residency
-A	W13	P3	新住民語言與翻譯資源：官方通譯與多語文件	移民署	skipped	育兒、新住民與福利類；尚未逐題查官方來源，未撰寫
+A	W13	P3	新住民語言與翻譯資源：官方通譯與多語文件	移民署	merged	new-immigrant-support-1990-hotline-centres 已涵蓋通譯與多語資源
 A	W14	P2	外籍配偶開戶與金融服務：銀行開戶文件	金管會、各銀行	skipped	金融與保險商品類；尚未逐題查官方來源，未撰寫
 A	W15	P2	外籍配偶考駕照與換照：外國駕照可否換台灣	公路局	skipped	公路局網站擋住自動讀取，無法逐字查證換照條件
 A	W16	P2	外籍配偶與家人探親簽證：邀請函與申請	外交部、移民署	skipped	外交部簽證頁面讀取不到，無法逐字查證
