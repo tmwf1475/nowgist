@@ -1,0 +1,50 @@
+{
+ "source": "59cec98976c82bd0",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "電子支付額度",
+    "items": [
+     [
+      "分類",
+      "三類電子支付帳戶"
+     ],
+     [
+      "上限",
+      "儲值 10萬、5萬、1萬"
+     ],
+     [
+      "保障",
+      "信託或履約保證"
+     ],
+     [
+      "備援",
+      "清償基金"
+     ]
+    ]
+   },
+   "en": {
+    "title": "E-payment limits",
+    "items": [
+     [
+      "Class",
+      "Three account classes"
+     ],
+     [
+      "Cap",
+      "NT$100,000 / 50,000 / 10,000"
+     ],
+     [
+      "Protection",
+      "Trust or guarantee"
+     ],
+     [
+      "Backup",
+      "Settlement fund"
+     ]
+    ]
+   }
+  }
+ ]
+}

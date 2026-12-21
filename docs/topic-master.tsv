@@ -171,7 +171,7 @@ A	Q14	P1	信用卡分期與卡債協商：前置協商流程	金融聯合徵信�
 A	Q15	P1	聯徵與信用評分：怎麼查、怎麼改善	聯徵中心	done	credit-report-jcic
 A	Q16	P2	房貸提前還款與轉貸：違約金與試算	各銀行	merged	loan-interest-legal-limit
 A	Q17	P3	定存、高利活存與數位帳戶利率怎麼比	各銀行	skipped	金融與保險商品類；尚未逐題查官方來源，未撰寫
-A	Q18	P2	電子支付與行動支付：街口、LINE Pay、悠遊付怎麼選	金管會	skipped	金融與保險商品類；尚未逐題查官方來源，未撰寫
+A	Q18	P2	電子支付與行動支付：街口、LINE Pay、悠遊付怎麼選	金管會	done	e-payment-account-limits-fund-protection
 A	Q19	P2	電子發票載具與雲端發票：歸戶與中獎領取	財政部	merged	uniform-invoice-lottery
 A	Q20	P1	網購退換貨規定：不適用七天鑑賞期的商品	消保處	merged	seven-day-return-right
 A	Q21	P1	消費爭議申訴：1950、消保官、調解怎麼走	消保處	merged	consumer-dispute-complaint
