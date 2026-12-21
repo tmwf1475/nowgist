@@ -1,0 +1,50 @@
+{
+ "source": "fe798dce863acde6",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "獎金與工資",
+    "items": [
+     [
+      "看性質",
+      "因工作的報酬"
+     ],
+     [
+      "績效全勤",
+      "屬工資"
+     ],
+     [
+      "恩惠獎金",
+      "不列入"
+     ],
+     [
+      "申報",
+      "投保與勞退"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Bonuses and wages",
+    "items": [
+     [
+      "Substance",
+      "Pay for work"
+     ],
+     [
+      "Performance",
+      "A wage"
+     ],
+     [
+      "Gift",
+      "Excluded"
+     ],
+     [
+      "Report",
+      "Insurance and pension"
+     ]
+    ]
+   }
+  }
+ ]
+}

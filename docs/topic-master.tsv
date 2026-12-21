@@ -1,5 +1,5 @@
 list	id	priority	title	source	status	slug_or_reason
-A	L1	P2	年終獎金與績效獎金：要不要併入月薪投保、勞保費怎麼變	勞保局、勞動部	skipped	金融與保險商品類；尚未逐題查官方來源，未撰寫
+A	L1	P2	年終獎金與績效獎金：要不要併入月薪投保、勞保費怎麼變	勞保局、勞動部	done	bonus-wage-insurance-pension
 A	L2	P1	兼職或打工的勞健保怎麼加：職業工會、投保單位、第二份工作	勞保局、健保署	done	freelancer-insurance-enrolment
 A	L3	P2	雙薪上班族的健保補充保費：兼職薪資何時被扣 2.11%	健保署	merged	nhi-supplementary-premium
 A	L4	P1	勞保投保級距調整：公司少報薪資怎麼查、怎麼申訴	勞保局、勞動部	done	labor-insurance-underreported-salary

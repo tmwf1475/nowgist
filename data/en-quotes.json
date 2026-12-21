@@ -1737,5 +1737,13 @@
  "第十八條津貼每月按最低工資百分之六十發給，最長以六個月為限。申請人為身心障礙者，最長發給一年。": "the allowance is 60% of the minimum wage a month for up to 6 months, or up to 1 year for people with disabilities",
  "每月總訓練時數一百小時以上": "at least 100 training hours a month",
  "每年度以發給四次為限": "at most 4 times a year",
- "臨時工作津貼": "temporary work allowance"
+ "臨時工作津貼": "temporary work allowance",
+ "績效獎金：如係以勞工工作達成預定目標而發放，具有因工作而獲得之報酬之性質，應屬工資範疇。": "a performance bonus given for meeting set targets is pay for work and counts as wages",
+ "全勤獎金：如係以勞工出勤狀況而發給，具有因工作而獲得之報酬之性質，應屬工資範疇。": "an attendance bonus given by attendance is pay for work and counts as wages",
+ "雇主若將「輪班津貼」或「夜勤津貼」等具有工資性質之給付，以「夜點費」或「誤餐費」名義發放，仍屬工資。": "a shift or night allowance paid as a night snack or meal allowance is still wages",
+ "加班費是因工作而獲得的報酬，屬於工資，應列入月提繳工資申報。": "overtime pay is pay for work, so it is wages and must be included in the monthly contribution wage",
+ "但節金及年終獎金之給與應名實相符，如實際上係勞工因工作而獲得之報酬，則仍應列入月提繳工資申報。": "but festival money and year-end bonuses must match their label, and if in substance they are pay for work they must still be included",
+ "年終獎金及考核獎金如非屬勞務對價性質之工資，不應計入月薪資總額申報勞工保險投保薪資。": "year-end and appraisal bonuses that are not pay for work should not be included in the monthly salary total for labor insurance",
+ "另符合「勞務對價」性質之工資，不論其名稱為何，均計入月薪資總額申報勞工保險投保薪資。": "wages that are pay for work are included in the monthly salary total whatever their name",
+ "被保險人每月收入不固定者，以最近3個月收入之平均為準": "where monthly income varies, the average of the last 3 months applies"
 }
