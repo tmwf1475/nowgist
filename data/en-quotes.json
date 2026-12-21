@@ -1870,5 +1870,8 @@
  "勿用飲料罐裝清潔劑、農藥等": "Do not put cleaners or pesticides in drink containers.",
  "常見的有毒植物：黃金葛、聖誕紅、水仙、長春花（又名日日春）。": "Common poisonous plants are pothos, poinsettia, narcissus and periwinkle.",
  "抽屜、櫥櫃、門窗應加鎖或使用防護用品": "Fit locks or protectors on drawers, cupboards, doors and windows.",
- "刀子、開罐器等尖銳的器具應放置在加裝防範兒童的安全鎖之抽屜或櫥櫃中。": "Keep knives and can openers in cupboards with child locks."
+ "刀子、開罐器等尖銳的器具應放置在加裝防範兒童的安全鎖之抽屜或櫥櫃中。": "Keep knives and can openers in cupboards with child locks.",
+ "淹水潛勢圖可透過水利地理資訊平台GIS圖台，點選圖層套疊→防洪排水→淹水潛勢圖各降雨情境，進行查閱。": "Flood potential maps can be viewed on the Water Resources GIS platform by choosing the overlay layers, then flood control and drainage, then the rainfall scenarios.",
+ "可查看各類災害潛勢圖、民生資訊、行政界址及機關單位、警戒訊息、監測資訊以及家庭防災卡自行設定的避難收容處所、緊急集合點": "It shows hazard maps, daily-life information, administrative boundaries, warnings, monitoring data, and the shelters and assembly points set on the household disaster card.",
+ "可製作個人防災避難地圖，透過勾選相關的潛勢圖層，規劃前往避難收容處所的路徑，完成選取想要的圖層後，只要按下載按鈕，即可獲得個人的防災避難地圖。": "You can make a personal evacuation map by ticking hazard layers, planning a route to a shelter and pressing download."
 }
