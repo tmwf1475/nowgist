@@ -104,12 +104,12 @@ A	O10	P1	日本 eSIM 與漫遊與網卡比較	各電信	skipped	內容取決於�
 A	O11	P3	日本機場與入境所需時間：VJW 後可省多少	日本法務省	skipped	內容取決於民間業者服務、費率常變，沒有可逐字引用的政府依據，本次未寫
 A	O12	P3	日本飯店與民宿規定：民泊、押金、噪音	觀光廳	merged	japan-accommodation-tax
 A	O13	P3	日本溫泉與公共澡堂規則：禮儀與常見疑問	各設施	merged	japan-onsen-tattoo
-A	O14	P3	日本餐廳小費與服務費：不用給的原因與例外	JNTO	skipped	境外出國、簽證與旅遊類；尚未逐題查官方來源，未撰寫
+A	O14	P3	日本餐廳小費與服務費：不用給的原因與例外	JNTO	skipped	無官方來源可引用（小費為習慣，不是法規）
 A	O15	P2	日本生病與就醫：旅客怎麼看診、怎麼申請核退	JNTO、健保署	merged	japan-emergency
 A	O16	P2	日本地震與颱風：旅客應變與通報 App	氣象廳、JNTO	merged	japan-emergency
-A	O17	P3	日本和服、神社寺廟參拜禮儀	各神社	skipped	境外出國、簽證與旅遊類；尚未逐題查官方來源，未撰寫
+A	O17	P3	日本和服、神社寺廟參拜禮儀	各神社	skipped	禮儀類，無官方來源可引用
 A	O18	P2	日本打工度假簽證：台灣資格與申請	交流協會	done	working-holiday-japan-australia
-A	O19	P3	日本留學與長期簽證：台灣人怎麼申請	交流協會	skipped	境外出國、簽證與旅遊類；尚未逐題查官方來源，未撰寫
+A	O19	P3	日本留學與長期簽證：台灣人怎麼申請	交流協會	skipped	日本台灣交流協會官網擋住自動讀取，無法逐字查證簽證文件
 A	O20	P2	日本機票與行李重量規定：廉航常見加價	各航空	skipped	內容取決於民間業者服務、費率常變，沒有可逐字引用的政府依據，本次未寫
 A	O21	P2	日本楓葉預測與賞楓時間表	日本氣象協會	merged	japan-sakura-2027
 A	O22	P3	日本煙火大會與祭典日程：怎麼查、怎麼訂位	各主辦方	skipped	內容取決於民間業者服務、費率常變，沒有可逐字引用的政府依據，本次未寫
@@ -119,7 +119,7 @@ A	P3	P1	韓國 eSIM 與 Wi-Fi 蛋與漫遊比較	各電信	skipped	內容取決�
 A	P4	P2	韓國地鐵與 Naver Map、Kakao Map 使用教學	官方 App	skipped	內容取決於民間業者服務、費率常變，沒有可逐字引用的政府依據，本次未寫
 A	P5	P3	韓國叫車與 Kakao T 使用	Kakao	skipped	內容取決於民間業者服務、費率常變，沒有可逐字引用的政府依據，本次未寫
 A	P6	P1	韓國帶回台灣的禁帶與限量：泡菜、肉製品	防檢署、關務署	merged	korea-customs
-A	P7	P3	韓國醫美與藥局購藥旅客注意	食藥署	skipped	境外出國、簽證與旅遊類；尚未逐題查官方來源，未撰寫
+A	P7	P3	韓國醫美與藥局購藥旅客注意	食藥署	skipped	韓國醫美與藥品規定未查到可逐字引用的官方頁面
 A	P8	P1	泰國 TDAC 入境卡以外：落地簽、免簽天數	泰國外交部	merged	thailand-arrival-card
 A	P9	P2	泰國 eSIM、GrabTaxi、Bolt 使用	官方	skipped	內容取決於民間業者服務、費率常變，沒有可逐字引用的政府依據，本次未寫
 A	P10	P2	泰國購物退稅 VAT Refund 流程	泰國稅務局	merged	thailand-arrival-card
@@ -136,19 +136,19 @@ A	P20	P1	中國入境：台胞證電子版與落地簽	陸委會、國台辦	mer
 A	P21	P2	中國大陸支付：支付寶、微信對台灣旅客	各平台	merged	china-mobile-pay
 A	P22	P1	歐洲申根 90/180 天規則怎麼算	歐盟	merged	europe-ees-etias
 A	P23	P2	歐洲火車 Eurail 與單程票怎麼買	各鐵路	merged	car-rental-abroad
-A	P24	P3	歐洲電源插座、時差與緊急電話	歐盟	skipped	境外出國、簽證與旅遊類；尚未逐題查官方來源，未撰寫
+A	P24	P3	歐洲電源插座、時差與緊急電話	歐盟	merged	lost-passport-abroad
 A	P25	P1	美國 ESTA 以外：入境審查與海關申報	CBP	merged	usa-esta
-A	P26	P2	美國租車與國際駕照：台灣駕照可否直接開	各州	skipped	境外出國、簽證與旅遊類；尚未逐題查官方來源，未撰寫
-A	P27	P3	美國小費文化與稅外加：怎麼算	—	skipped	境外出國、簽證與旅遊類；尚未逐題查官方來源，未撰寫
+A	P26	P2	美國租車與國際駕照：台灣駕照可否直接開	各州	merged	car-rental-abroad
+A	P27	P3	美國小費文化與稅外加：怎麼算	—	skipped	小費為習慣，無官方來源可引用
 A	P28	P2	加拿大與紐西蘭 NZeTA：台灣旅客入境	紐西蘭移民局	merged	canada-eta
 A	P29	P2	澳洲打工度假：台灣資格與申請	澳洲內政部	merged	working-holiday-japan-australia
 A	P30	P3	杜拜與中東入境：電子簽與禁帶品	各國政府	merged	turkey-evisa
 A	P31	P1	出國前 30 天檢查表：護照、保險、手機、金融	外交部	merged	japan-pre-departure-checklist
 A	P32	P1	海外刷卡手續費：Visa/Master/JCB 組成與 DCC	各銀行、金管會	merged	atm-abroad-fees
-A	P33	P1	外幣換匯：銀行、機場、網路預約怎麼選	各銀行	skipped	境外出國、簽證與旅遊類；尚未逐題查官方來源，未撰寫
+A	P33	P1	外幣換匯：銀行、機場、網路預約怎麼選	各銀行	skipped	臺灣銀行牌告與收費頁擋住自動讀取，無法逐字查證
 A	P34	P1	旅平險怎麼買：保額、不便險與信用卡附贈	金管會	merged	travel-insurance-types
 A	P35	P1	海外就醫與核退：收據與申請文件	健保署	merged	travel-insurance-types
-A	P36	P2	海外遺失信用卡與提款卡：緊急補發	各銀行	skipped	境外出國、簽證與旅遊類；尚未逐題查官方來源，未撰寫
+A	P36	P2	海外遺失信用卡與提款卡：緊急補發	各銀行	merged	lost-passport-abroad
 A	P37	P2	海外手機漫遊費用爆表怎麼避免	各電信、NCC	merged	atm-abroad-fees
 A	P38	P2	國外駕照翻譯與台灣駕照國際使用：免辦國際駕照的國家	公路局	merged	japan-driving-license
 A	P39	P2	行李託運與手提規定：液體、電池、刀具	民航局	merged	power-bank-on-planes
@@ -267,8 +267,8 @@ A	W11	P1	離婚後外籍配偶的居留與權益：能不能繼續留在台灣	�
 A	W12	P2	外籍配偶的所得稅：居住天數與申報	財政部	skipped	金融與保險商品類；尚未逐題查官方來源，未撰寫
 A	W13	P3	新住民語言與翻譯資源：官方通譯與多語文件	移民署	skipped	育兒、新住民與福利類；尚未逐題查官方來源，未撰寫
 A	W14	P2	外籍配偶開戶與金融服務：銀行開戶文件	金管會、各銀行	skipped	金融與保險商品類；尚未逐題查官方來源，未撰寫
-A	W15	P2	外籍配偶考駕照與換照：外國駕照可否換台灣	公路局	skipped	境外出國、簽證與旅遊類；尚未逐題查官方來源，未撰寫
-A	W16	P2	外籍配偶與家人探親簽證：邀請函與申請	外交部、移民署	skipped	境外出國、簽證與旅遊類；尚未逐題查官方來源，未撰寫
+A	W15	P2	外籍配偶考駕照與換照：外國駕照可否換台灣	公路局	skipped	公路局網站擋住自動讀取，無法逐字查證換照條件
+A	W16	P2	外籍配偶與家人探親簽證：邀請函與申請	外交部、移民署	skipped	外交部簽證頁面讀取不到，無法逐字查證
 A	W17	P2	新住民子女國籍與戶籍登記：出生在台灣怎麼辦	戶政司	merged	newborn-checklist
 A	W18	P2	外籍配偶的勞保與職災：在台工作的社會保險	勞保局	merged	work-injury-compensation
 B	HM1	P1	冷氣不冷怎麼辦：叫修前先自己檢查的 7 件事	經濟部能源署、消保會	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
