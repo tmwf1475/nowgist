@@ -1,0 +1,50 @@
+{
+ "source": "5eebc9e1837bc6df",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "職訓津貼",
+    "items": [
+     [
+      "登記",
+      "公立就業服務機構"
+     ],
+     [
+      "推介",
+      "全日制職訓"
+     ],
+     [
+      "申請",
+      "開訓後 15 日內"
+     ],
+     [
+      "領取",
+      "最長 6 個月"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Training allowance",
+    "items": [
+     [
+      "Register",
+      "Public employment service"
+     ],
+     [
+      "Referral",
+      "Full-time course"
+     ],
+     [
+      "Apply",
+      "Within 15 days"
+     ],
+     [
+      "Receive",
+      "Up to 6 months"
+     ]
+    ]
+   }
+  }
+ ]
+}
