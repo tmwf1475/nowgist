@@ -1716,5 +1716,10 @@
  "簽證類別417號": "visa subclass 417",
  "婚姻狀況證明文件於原核發機關核發之日起6個月內有效。": "the marital status certificate is valid for 6 months from the date the issuing authority issued it",
  "外籍配偶取用中文姓名聲明書": "the statement on the Chinese name the foreign spouse will use",
- "經外交部公告之特定國家，國人與特定國家人士結婚須先於外籍配偶之原屬國完成結婚登記後，備齊結婚證明文件向駐外館處申請面談": "for countries listed by the foreign ministry, marry first in the spouse's home country and then apply for an interview at a mission"
+ "經外交部公告之特定國家，國人與特定國家人士結婚須先於外籍配偶之原屬國完成結婚登記後，備齊結婚證明文件向駐外館處申請面談": "for countries listed by the foreign ministry, marry first in the spouse's home country and then apply for an interview at a mission",
+ "No registration is required.": "No registration is required.",
+ "You will pay adult fares with contactless credit/debit cards.": "You will pay adult fares with contactless credit/debit cards.",
+ "Higher fares apply if you pay using Cash.": "Higher fares apply if you pay using Cash.",
+ "An administrative fee of $0.60 will be applicable per day of use": "An administrative fee of $0.60 will be applicable per day of use",
+ "Maestro/Cirrus branded debit cards": "Maestro/Cirrus branded debit cards"
 }

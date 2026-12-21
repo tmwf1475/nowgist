@@ -126,7 +126,7 @@ A	P10	P2	泰國購物退稅 VAT Refund 流程	泰國稅務局	merged	thailand-ar
 A	P11	P1	越南電子簽證 E-visa 申請與台灣免簽現況	越南移民局	merged	southeast-asia-visas
 A	P12	P3	越南 Grab 與支付：現金與 QR	官方	skipped	內容取決於民間業者服務、費率常變，沒有可逐字引用的政府依據，本次未寫
 A	P13	P1	新加坡入境 SG Arrival Card 填寫	ICA	merged	southeast-asia-visas
-A	P14	P2	新加坡交通 EZ-Link、SimplyGo 與信用卡搭乘	LTA	skipped	境外出國、簽證與旅遊類；尚未逐題查官方來源，未撰寫
+A	P14	P2	新加坡交通 EZ-Link、SimplyGo 與信用卡搭乘	LTA	done	singapore-transport-simplygo
 A	P15	P1	馬來西亞 MDAC 入境卡填寫	馬來西亞移民局	merged	southeast-asia-visas
 A	P16	P2	菲律賓 eTravel 入境登記與免簽天數	官方	merged	southeast-asia-visas
 A	P17	P3	印尼峇里島以外：落地簽與入境規定	印尼移民局	merged	southeast-asia-visas

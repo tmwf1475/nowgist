@@ -1,0 +1,216 @@
+{
+ "slug": "singapore-transport-simplygo",
+ "title": "新加坡搭地鐵公車怎麼付？SimplyGo 感應信用卡、旅遊卡和注意事項",
+ "description": "依新加坡陸路交通管理局和 SimplyGo 官方說明整理感應信用卡搭乘、外國卡手續費、不能用的卡和旅遊卡。",
+ "region": "台灣",
+ "topic": "consumer",
+ "checked": "2026-12-18",
+ "summary": [
+  "Mastercard、Visa 等感應卡和手機錢包不用註冊就能搭。",
+  "用感應卡付成人票價。",
+  "外國發行的卡每天加收 0.60 新幣行政費。",
+  "錢包有多張卡會「卡片衝突」，只拿要刷的那張。"
+ ],
+ "sections": [
+  {
+   "heading": "有哪些付款方式",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "搭公車和 MRT/LRT 可以用感應式銀行卡、手機錢包、儲值卡、優待卡或現金（現金限公車，要付較高票價，且不找零）。",
+     "sources": [
+      "sglta"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "用信用卡或手機直接搭",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "SimplyGo 讓乘客用感應式信用卡或金融卡付車資，不需要註冊或申請，付的是成人票價。",
+     "sources": [
+      "sglta",
+      "sgsg"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Mastercard、Visa 信用卡和金融卡。",
+      "NETS 感應 ATM 卡、American Express 卡。",
+      "Apple Pay、Google Pay、Samsung Pay 等手機支付。",
+      "卡片上要有感應付款標誌。"
+     ],
+     "ordered": false,
+     "sources": [
+      "sglta"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "外國卡的費用",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "使用外國發行的 Mastercard 或 Visa 感應卡，每天加收 0.60 新幣的行政費。發卡銀行也可能另外收費，請先問自己的銀行。",
+     "sources": [
+      "sgsg"
+     ]
+    },
+    {
+     "type": "warn",
+     "text": "費用可能調整，出發前到 SimplyGo 官網再確認。",
+     "sources": [
+      "sgsg"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "什麼卡不能用",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Maestro、Cirrus 品牌的金融卡，以及以前由澳新銀行發行的本地卡和 NETSPay，不能用來搭大眾運輸；部分 Visa 感應卡也要更新才相容。",
+     "sources": [
+      "sgsg"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "卡片同時有 EZ-Link 或 NETS FlashPay 功能時，要在地鐵站的一般售票機把付款方式切換為感應式付款。",
+     "sources": [
+      "sgsg"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "扣款什麼時候入帳",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Mastercard 的車資在 5 天後或累計 15 新幣時入帳，以先到者為準；American Express、Visa 和 NETS 感應卡的車資按日累計，3 天後入帳。要看行程明細需註冊 SimplyGo 帳號。",
+     "sources": [
+      "sglta"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "卡片衝突",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "錢包裡有多張感應卡時，在閘門或車上讀卡機感應，機器無法判斷你要用哪張，可能刷錯卡或扣錯費。感應時只拿出要用的那一張。",
+     "sources": [
+      "sgsg"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "旅遊卡",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "新加坡旅遊卡可在有效期間內，不限次數搭乘基本公車和火車。旅程多、不想付外國卡手續費時可以比較看看。",
+     "sources": [
+      "sglta"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "出發前清單",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "確認信用卡有感應標誌，且不是 Maestro 或 Cirrus。",
+      "問銀行境外手續費。",
+      "把要用的卡放在錢包最外層，其他卡拿開。",
+      "手機錢包先綁好 Mastercard 或 Visa。",
+      "預計搭很多次，就比較旅遊卡。"
+     ],
+     "ordered": true,
+     "sources": [
+      "sglta",
+      "sgsg"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "一個例子",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "小葳用台灣發行的 Visa 卡感應搭地鐵 3 天，行政費是每天 0.60 新幣，共 1.80 新幣，另加銀行可能收的境外費用；他下車前先把其他卡片拿開，避免卡片衝突。",
+     "sources": [
+      "sgsg"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "常見誤解",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "一是以為要先買交通卡；感應卡不用。二是以為外國卡免費；每天加收行政費。三是以為所有金融卡都能用；有幾種不行。",
+     "sources": [
+      "sglta",
+      "sgsg"
+     ]
+    }
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "一定要註冊嗎？",
+   "a": "搭乘不用註冊；要看行程明細才需要 SimplyGo 帳號。",
+   "sources": [
+    "sglta"
+   ]
+  },
+  {
+   "q": "小孩要付費嗎？",
+   "a": "身高未滿 0.9 公尺且有付費成人陪同的小孩，搭基本公車和火車免費。",
+   "sources": [
+    "sglta"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "sglta",
+   "name": "新加坡陸路交通管理局：搭乘大眾運輸付費方式",
+   "url": "https://www.lta.gov.sg/content/ltagov/en/getting_around/public_transport/plan_your_journey.html",
+   "official": true,
+   "quotes": [
+    "No registration is required.",
+    "You will pay adult fares with contactless credit/debit cards.",
+    "Higher fares apply if you pay using Cash."
+   ]
+  },
+  {
+   "id": "sgsg",
+   "name": "SimplyGo：感應式付款",
+   "url": "https://portal.simplygo.com.sg/mobile/",
+   "official": true,
+   "quotes": [
+    "An administrative fee of $0.60 will be applicable per day of use",
+    "Maestro/Cirrus branded debit cards"
+   ]
+  }
+ ],
+ "related": [
+  "korea-transport-card",
+  "suica-card"
+ ]
+}
