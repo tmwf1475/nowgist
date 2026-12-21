@@ -1759,5 +1759,17 @@
  "原學生負擔利率為1.775%，調降至0.775%": "the student's rate falls from 1.775% to 0.775%",
  "低收入戶、中低收入戶、前一年度每月月收入未達5萬元者，可申請緩繳本金，每次1年，最多可申請12次，緩繳期間免還本金，利息由政府負擔。": "low-income, lower-middle-income and those earning under NT$50,000 a month can defer principal for 1 year at a time up to 12 times, with the government paying interest",
  "並由政府補貼利率0.1%": "with a 0.1% rate subsidy from the government",
- "最長12年「只繳息期」": "an interest-only period of up to 12 years"
+ "最長12年「只繳息期」": "an interest-only period of up to 12 years",
+ "本法稱中華民國境內居住之個人，指左列兩種：": "The Act treats two kinds of individual as resident in Taiwan: those with a domicile who live here habitually, and those with no domicile who stay in total 183 days in a tax year.",
+ "在中華民國境內無住所，而於一課稅年度內在中華民國境內居留合計滿一百八十三天者。": "Those with no domicile in Taiwan who stay a total of 183 days in a tax year.",
+ "本法所稱課稅年度，於適用於有關個人綜合所得稅時，係指每年一月一日起至十二月三十一日止。": "For individuals the tax year runs from 1 January to 31 December.",
+ "在中華民國境內提供勞務之報酬。但非中華民國境內居住之個人，於一課稅年度內在中華民國境內居留合計不超過九十天者，其自中華民國境外僱主所取得之勞務報酬不在此限。": "Pay for services performed in Taiwan is Taiwan-source, except for a non-resident staying no more than 90 days who is paid by an overseas employer.",
+ "凡有中華民國來源所得之個人，應就其中華民國來源之所得，依本法規定，課徵綜合所得稅。": "Anyone with Taiwan-source income is taxed on it.",
+ "非中華民國境內居住之個人，而有中華民國來源所得者，除本法另有規定外，其應納稅額，分別就源扣繳。": "Non-residents with Taiwan-source income generally have tax withheld at source.",
+ "如有非屬第八十八條規定扣繳範圍之所得，並於該年度所得稅申報期限開始前離境者，應離境前向該管稽徵機關辦理申報，依規定稅率納稅": "Income outside the withholding rules must be declared before leaving if you leave before the filing period starts.",
+ "納稅義務人應於每年五月一日起至五月三十一日止，填具結算申報書，向該管稽徵機關，申報其上一年度內構成綜合所得總額或營利事業收入總額之項目及數額": "Taxpayers file between 1 May and 31 May for the previous year.",
+ "各類所得合併計算稅額": "Combine all categories of income.",
+ "薪資所得分開計算稅額，其餘各類所得合併計算稅額": "Separate salary income and combine the rest.",
+ "各類所得分開計算稅額": "Calculate each category separately.",
+ "於年度中廢止中華民國境內之住所或居所離境者，應於離境前就該年度之所得辦理結算申報納稅。但其配偶如為中華民國境內居住之個人，仍繼續居住中華民國境內者，應由其配偶依第七十一條規定，合併辦理結算申報納稅。": "Anyone leaving mid-year after giving up domicile or residence files before departure, unless a resident spouse remains and files jointly."
 }

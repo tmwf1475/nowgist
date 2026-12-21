@@ -264,7 +264,7 @@ A	W8	P2	外籍配偶生活適應輔導與家庭服務中心	移民署	skipped	�
 A	W9	P2	新住民基金補助：語言與技能訓練	移民署	skipped	育兒、新住民與福利類；尚未逐題查官方來源，未撰寫
 A	W10	P1	外籍配偶遭遇家暴：保護令、庇護、通報管道	衛福部、移民署	merged	domestic-violence-protection-order
 A	W11	P1	離婚後外籍配偶的居留與權益：能不能繼續留在台灣	移民署	merged	foreign-spouse-naturalization
-A	W12	P2	外籍配偶的所得稅：居住天數與申報	財政部	skipped	金融與保險商品類；尚未逐題查官方來源，未撰寫
+A	W12	P2	外籍配偶的所得稅：居住天數與申報	財政部	done	foreign-spouse-income-tax-residency
 A	W13	P3	新住民語言與翻譯資源：官方通譯與多語文件	移民署	skipped	育兒、新住民與福利類；尚未逐題查官方來源，未撰寫
 A	W14	P2	外籍配偶開戶與金融服務：銀行開戶文件	金管會、各銀行	skipped	金融與保險商品類；尚未逐題查官方來源，未撰寫
 A	W15	P2	外籍配偶考駕照與換照：外國駕照可否換台灣	公路局	skipped	公路局網站擋住自動讀取，無法逐字查證換照條件
