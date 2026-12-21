@@ -410,7 +410,7 @@ B	FN36	P1	保險基本概念：壽險、醫療險、意外險差別	保險事業
 B	FN37	P1	檢視保單：保費、保額與保障期間怎麼看	保險業公會	merged	insurance-types-policy-check
 B	FN38	P1	保單條款看哪裡：等待期、除外責任與既往症	金管會	done	insurance-contract-rights
 B	FN39	P2	保單停效、復效與減額繳清是什麼	保險業公會	done	insurance-contract-rights
-B	FN40	P2	保險業務員與經紀人差別：怎麼查登錄	保險業公會、保險事業發展中心	skipped	金融與保險商品類；尚未逐題查官方來源，未撰寫
+B	FN40	P2	保險業務員與經紀人差別：怎麼查登錄	保險業公會、保險事業發展中心	done	insurance-agent-broker-solicitor
 B	FN41	P2	保險契約 10 日審閱期與解約怎麼辦	金管會	done	insurance-contract-rights
 B	FN42	P3	保費占收入多少合理：一般檢視方法	無單一官方來源（一般建議）	skipped	沒有單一官方依據（清單原註記），不編內容
 B	FN43	P3	理財年度檢視清單：每年一次要看的 8 件事	無單一官方來源（一般建議）	skipped	沒有單一官方依據（清單原註記），不編內容

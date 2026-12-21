@@ -1,0 +1,50 @@
+{
+ "source": "1ace8b2cd61917a0",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "保險對象",
+    "items": [
+     [
+      "確認身分",
+      "業務員、代理人或經紀人"
+     ],
+     [
+      "要求出示",
+      "登錄證與授權範圍"
+     ],
+     [
+      "查詢",
+      "公會或所屬公司"
+     ],
+     [
+      "自己簽名",
+      "不讓別人代簽"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Insurance sellers",
+    "items": [
+     [
+      "Status",
+      "Solicitor, agent or broker"
+     ],
+     [
+      "Ask to see",
+      "Certificate"
+     ],
+     [
+      "Check",
+      "Association or company"
+     ],
+     [
+      "Sign",
+      "Never by proxy"
+     ]
+    ]
+   }
+  }
+ ]
+}
