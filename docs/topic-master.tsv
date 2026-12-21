@@ -162,7 +162,7 @@ A	Q5	P1	電動機車與電動車購車補助比較	環境部、地方環保局	s
 A	Q6	P2	電動車充電費用與家用充電樁申請	台電、能源署	skipped	住宅能源與補助類；補助金額常逐年變動，尚未逐題查官方來源，未撰寫
 A	Q7	P3	太陽能與住宅節電補助：資格與申請	能源署	skipped	住宅能源與補助類；補助金額常逐年變動，尚未逐題查官方來源，未撰寫
 A	Q8	P3	水費計算與節水撇步	台水	done	water-bill-calculation
-A	Q9	P3	瓦斯費計算與天然氣、桶裝瓦斯比較	能源署	skipped	住宅能源與補助類；補助金額常逐年變動，尚未逐題查官方來源，未撰寫
+A	Q9	P3	瓦斯費計算與天然氣、桶裝瓦斯比較	能源署	skipped	瓦斯費：能源署只提供桶裝瓦斯參考零售價查詢（抽樣平均、未與實際交易勾稽），天然氣基本費計算沒有官方公式可引用
 A	Q10	P2	手機與網路資費怎麼選：吃到飽與月租比較	NCC、各電信	skipped	金融與保險商品類；尚未逐題查官方來源，未撰寫
 A	Q11	P2	電信門號攜碼與解約金：流程與費用	NCC	skipped	電信解約違約金的現行官方規定未查到，不確定處不寫
 A	Q12	P3	信用卡繳費優惠與年費減免：怎麼看條件	各銀行	merged	credit-card-statement-basics
@@ -261,7 +261,7 @@ A	W5	P1	外籍配偶在台工作：是否需要工作許可	勞動部、移民�
 A	W6	P1	新住民加入健保與全民健保欠費處理	健保署	merged	health-insurance-arrears
 A	W7	P2	新住民子女教育：入學、課輔與母語課	教育部	skipped	查到的資料多為統計報告和舊論文，沒有現行新住民子女入學與語文課程規定的官方頁面
 A	W8	P2	外籍配偶生活適應輔導與家庭服務中心	移民署	done	new-immigrant-support-1990-hotline-centres
-A	W9	P2	新住民基金補助：語言與技能訓練	移民署	skipped	育兒、新住民與福利類；尚未逐題查官方來源，未撰寫
+A	W9	P2	新住民基金補助：語言與技能訓練	移民署	skipped	新住民發展基金：依移民署問答，補助對象是政府機關而非個人，個人無法直接申請，不適合寫成申請教學
 A	W10	P1	外籍配偶遭遇家暴：保護令、庇護、通報管道	衛福部、移民署	merged	domestic-violence-protection-order
 A	W11	P1	離婚後外籍配偶的居留與權益：能不能繼續留在台灣	移民署	merged	foreign-spouse-naturalization
 A	W12	P2	外籍配偶的所得稅：居住天數與申報	財政部	done	foreign-spouse-income-tax-residency
@@ -567,7 +567,7 @@ B	MH43	P3	自己的健康紀錄：血壓、體重與睡眠簡易追蹤	衛福部
 B	MH44	P2	戒菸與減少飲酒：台灣戒菸服務與專線	衛福部國民健康署	done	quit-smoking-services-rules
 B	MH45	P3	週末怎麼真正休息：安排與心態	無單一官方來源（一般建議）	skipped	沒有單一官方依據（清單原註記），不編內容
 B	MH46	P3	培養新嗜好：怎麼開始、怎麼持續	無單一官方來源（一般建議）	skipped	沒有單一官方依據（清單原註記），不編內容
-B	MH47	P2	步道與森林浴入門：台灣步道分級與裝備	農業部林業及自然保育署	skipped	生活與寵物、園藝類；尚未逐題查官方來源，未撰寫
+B	MH47	P2	步道與森林浴入門：台灣步道分級與裝備	農業部林業及自然保育署	done	nature-trail-grades-safety-notes
 B	MH48	P3	衝動購物的一般管理方式	消保會	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
 B	MH49	P2	夏天熱傷害與冬天低溫：日常預防（一般生活）	衛福部疾管署、中央氣象署	done	heat-injury-prevention
 B	MH50	P1	空氣品質 AQI 怎麼看：外出與運動安排	環境部	done	air-quality-index-guide
@@ -602,9 +602,9 @@ B	PE28	P2	五專、高職、高中怎麼比：升學選擇	教育部	merged	juni
 B	PE29	P3	國中階段要不要補習：怎麼評估	教育部	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
 B	PE30	P3	孩子生病請假：學校請假與證明文件	教育部	merged	elementary-school-entry-checklist
 B	PE31	P2	學校傳染病停課與復學規定	衛福部疾管署、教育部	merged	elementary-school-entry-checklist
-B	PE32	P2	孩子自己上下學：幾歲可以、安全教育	教育部、警政署	skipped	育兒、新住民與福利類；尚未逐題查官方來源，未撰寫
+B	PE32	P2	孩子自己上下學：幾歲可以、安全教育	教育部、警政署	skipped	孩子自己上下學：沒有法規或教育部頁面規定幾歲可以自行上下學，無可引用依據
 B	PE33	P1	兒童安全座椅法規：幾歲要用、怎麼選	交通部公路局	done	child-car-seat-rules
-B	PE34	P3	兒童騎腳踏車與滑板車：護具與場地	交通部	skipped	育兒、新住民與福利類；尚未逐題查官方來源，未撰寫
+B	PE34	P3	兒童騎腳踏車與滑板車：護具與場地	交通部	skipped	兒童騎腳踏車與滑板車：法規只規範腳踏車附載幼童（駕駛人須滿18歲、須用合格兒童座椅），護具與滑板車場地沒有可引用的官方條文
 B	PE35	P2	兒童水域安全：夏天家長提醒	教育部體育署、內政部消防署	done	child-drowning-prevention-five-steps
 B	PE36	P1	幼兒居家安全：防跌、防燙、防噎的環境設置	衛福部、消保會	done	toddler-home-safety-checklist
 B	PE37	P1	兒童預防接種時程：怎麼查、要帶什麼	衛福部疾管署	skipped	現行接種時程表為PDF且版本不一，未能核對最新劑次
@@ -646,7 +646,7 @@ B	LC22	P1	未繳停車費：補繳期限、逾期與申訴	各縣市交通局、
 B	LC23	P2	月租停車位與公有停車場：怎麼找、怎麼申請	各縣市交通局	skipped	住宅能源與補助類；補助金額常逐年變動，尚未逐題查官方來源，未撰寫
 B	LC24	P2	騎樓與人行道停機車：能不能停、怎麼被檢舉	內政部、公路局	merged	parking-towing-rules
 B	LC25	P3	居民停車證與停車優惠：資格與申請	各縣市交通局	skipped	住宅能源與補助類；補助金額常逐年變動，尚未逐題查官方來源，未撰寫
-B	LC26	P3	公寓大樓車位：購買、承租與規約	內政部營建署	skipped	住宅能源與補助類；補助金額常逐年變動，尚未逐題查官方來源，未撰寫
+B	LC26	P3	公寓大樓車位：購買、承租與規約	內政部營建署	skipped	公寓大樓車位：公寓大廈管理條例只在第16條、第58條涉及車位，購買與承租細節沒有官方來源
 B	LC27	P1	圖書館借書證：怎麼辦、要什麼證件	國立公共資訊圖書館、各縣市圖書館	done	public-library-card-borrowing
 B	LC28	P1	圖書館電子書與線上借閱：怎麼用	國立公共資訊圖書館	skipped	電子書借閱方式未取得官方說明
 B	LC29	P2	圖書館逾期、遺失賠償與續借	各縣市圖書館	merged	public-library-card-borrowing
