@@ -196,12 +196,12 @@ A	R14	P2	高鐵與台鐵訂票退票規則	高鐵、台鐵	done	thsr-booking-ref
 A	S1	P1	租屋契約注意事項：押金、提前解約、修繕	內政部	merged	rental-deposit-termination
 A	S2	P2	租賃住宅專案：房東租稅優惠與租客權益	財政部、內政部	done	rental-housing-act-tenant-landlord
 A	S3	P1	買房稅費總整理：契稅、土增稅、代書費	財政部	merged	house-land-tax-dates
-A	S4	P2	房屋買賣流程與履約保證	內政部	todo	
-A	S5	P1	青年安心成家貸款資格	內政部	todo	
+A	S4	P2	房屋買賣流程與履約保證	內政部	skipped	未取得房屋買賣履約保證的官方說明
+A	S5	P1	青年安心成家貸款資格	內政部	done	youth-home-loan-3-0
 A	S6	P1	社會住宅申請資格與抽籤	內政部	done	social-housing-basics
 A	S7	P2	房屋稅自用住宅稅率與申請	地方稅務局	merged	house-land-tax-dates
 A	S8	P2	土地增值稅：自用住宅優惠怎麼申請	地方稅務局	done	land-value-increment-tax
-A	S9	P2	房貸月付金與利率試算：固定與機動利率比較	各銀行	todo	
+A	S9	P2	房貸月付金與利率試算：固定與機動利率比較	各銀行	skipped	各銀行房貸利率依公告，未取得可引用的官方試算依據
 A	S10	P3	水電瓦斯、網路搬家過戶流程	各公司	merged	moving-household-checklist
 A	S11	P3	社區大樓管理費與爭議處理	內政部	done	condo-fee-arrears
 A	S12	P3	裝修與室內設計契約：規格、分期付款	消保處	skipped	未找到裝修專屬的官方定型化契約公告
