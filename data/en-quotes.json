@@ -1873,5 +1873,20 @@
  "刀子、開罐器等尖銳的器具應放置在加裝防範兒童的安全鎖之抽屜或櫥櫃中。": "Keep knives and can openers in cupboards with child locks.",
  "淹水潛勢圖可透過水利地理資訊平台GIS圖台，點選圖層套疊→防洪排水→淹水潛勢圖各降雨情境，進行查閱。": "Flood potential maps can be viewed on the Water Resources GIS platform by choosing the overlay layers, then flood control and drainage, then the rainfall scenarios.",
  "可查看各類災害潛勢圖、民生資訊、行政界址及機關單位、警戒訊息、監測資訊以及家庭防災卡自行設定的避難收容處所、緊急集合點": "It shows hazard maps, daily-life information, administrative boundaries, warnings, monitoring data, and the shelters and assembly points set on the household disaster card.",
- "可製作個人防災避難地圖，透過勾選相關的潛勢圖層，規劃前往避難收容處所的路徑，完成選取想要的圖層後，只要按下載按鈕，即可獲得個人的防災避難地圖。": "You can make a personal evacuation map by ticking hazard layers, planning a route to a shelter and pressing download."
+ "可製作個人防災避難地圖，透過勾選相關的潛勢圖層，規劃前往避難收容處所的路徑，完成選取想要的圖層後，只要按下載按鈕，即可獲得個人的防災避難地圖。": "You can make a personal evacuation map by ticking hazard layers, planning a route to a shelter and pressing download.",
+ "高鐵範圍內（車站及列車），原則上不得攜帶動物進入，旅客若有攜帶犬、貓、龜、兔、魚蝦類，或經本公司同意之其他不妨害公共安全、公共衛生與公共安寧，無異味之動物，且完固包裝於長、寬、高尺寸小於55公分、45公分、38公分之容器內，無糞便、液體漏出之虞者，且不得以手提(或揹)包／袋等無法固定形狀的容器攜帶搭乘。": "Animals are generally banned in stations and on trains, but dogs, cats, turtles, rabbits, fish and shrimp may travel in a secure container under 55, 45 and 38 cm with no risk of leaks, and not in a bag whose shape cannot be fixed.",
+ "旅行開始後旅客應全程不得將動物放出容器外，動物之頭、尾及四肢均不得露出，裝有動物的容器不得放置於座椅、餐桌、座位上方行李架或車廂內行李置放區，並需置放於本身座位前方自行照料，且每1位購票旅客僅限免費攜帶裝有動物的容器1件。": "The animal must stay in the container for the whole trip with head, tail and limbs not protruding, the container may not be on seats, tables or racks and must be in front of your own seat, with 1 container free per ticket holder.",
+ "旅客如欲攜帶2件寵物容器乘車時，得以占用座位方式加購相鄰座位1張全票，同時，該容器需置放於加購座位之座椅前方。每位購票旅客至多攜帶2件寵物容器乘車。": "To bring 2 containers, buy 1 adjoining full-fare seat and place the container in front of it, with a maximum of 2 per ticket holder.",
+ "執行任務之警犬、導盲犬、導聾犬、肢體輔助犬或由專業人員（訓練師）陪同之導盲幼犬不在此限": "Police dogs on duty and guide, hearing and assistance dogs or guide-dog puppies accompanied by trainers are exempt.",
+ "禁止攜帶危險物品、無煞車之手推車、氣球、鳥禽類動物": "Dangerous goods, strollers without brakes, balloons and birds or poultry are banned.",
+ "攜帶貓、狗、兔、魚蝦、龜、寵物鳥類、鼠類（不含家鼠、錢鼠）等動物裝入長五十五公分、寬四十五公分、高三十八公分以下之箱籠、袋內（不含輪子及推車桿），且包裝完固（動物之頭、尾及四肢均不得外露）、無糞便漏出之虞，放置於座位下得攜帶乘車（購票者亦同）。": "Cats, dogs, rabbits, fish and shrimp, turtles, pet birds and rodents other than house rats and shrews may travel in a box, cage or bag no larger than 55 × 45 × 38 cm excluding wheels and handle, securely packed with limbs not protruding and no risk of leaks, under the seat.",
+ "寵物推車車體經收納符合隨身行李尺寸者，始可攜帶乘車。": "A pet stroller may travel only if folded to carry-on size.",
+ "前款寵物不包括蛇類猛獸及有危害旅客或影響公共衛生之物種等。": "Pets exclude snakes, dangerous animals and species that endanger passengers or public hygiene.",
+ "寵物：強制於最近停靠站下車並重新辦理託運，如次一停靠站無法辦理託運時，本公司拒絕運送，原票按退票規定辦理。": "Pets: the passenger must alight at the nearest stop and re-book the animal as freight, and if the next stop cannot handle it carriage is refused and the ticket refunded under the refund rules.",
+ "應將動物裝於寵物箱(袋、籠)內，且包裝完固，無糞便、液體漏出之虞，動物之頭、尾及四肢均不得露出，每1位購票旅客以攜帶1件為限": "Animals must be in a pet box, bag or cage, securely packed with no leaks, with head, tail and limbs not protruding, 1 per ticket holder.",
+ "禁止旅客攜帶鳥禽（如經濟動物雞、鴨、鵝、鵪鶉及鴕鳥等），惟小型寵物鳥不在此限。": "Poultry such as chickens, ducks, geese, quail and ostriches is banned, but small pet birds are not.",
+ "中、小型寵物車（本體尺寸長、寬、高之和 175 公分以下）：平、假日營運時段，旅客得經由全系統各車站進出站及搭乘捷運": "Small and medium pet strollers (length, width and height totalling 175 cm or less) may use all stations at all operating hours on weekdays and holidays.",
+ "大型寵物車（本體尺寸長、寬、高之和介於 176 公分至 220 公分）：假日全日，以及平日10:00~16:00，22:00至營運結束": "Large pet strollers (176 to 220 cm) are allowed all day on holidays and on weekdays from 10:00 to 16:00 and from 22:00 until close.",
+ "進站時須至車站詢問處購買「攜帶寵物車單程票」（人車合一、不限里程，每張新臺幣 80 元），依服務人員引導經由公務門進出付費區。": "Buy a one-trip pet-stroller ticket at the enquiry desk for NT$80 and enter through the staff gate as directed.",
+ "除下列車站外，其他車站均開放大型寵物車進出及轉乘：文湖線各車站、台北車站、忠孝新生站、忠孝復興站、南京復興站、大安站": "Large strollers may use all stations except the Wenhu Line stations, Taipei Main, Zhongxiao Xinsheng, Zhongxiao Fuxing, Nanjing Fuxing and Daan."
 }
