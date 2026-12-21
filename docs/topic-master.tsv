@@ -10,7 +10,7 @@ A	L8	P2	退休金請領條件：勞退新制 60 歲與提前、延後領	勞保�
 A	L9	P2	特定行業與外送員、司機的勞保：職業工會與雇主投保差別	勞動部、勞保局	merged	freelancer-insurance-enrolment
 A	L10	P1	自由工作者如何投保：職業工會、勞保、健保、國民年金怎麼選	勞保局	merged	freelancer-insurance-enrolment
 A	L11	P2	接案與稿費的 9B、50 扣繳率與免扣繳門檻	財政部	done	freelance-income-tax-withholding
-A	L12	P2	執行業務所得報稅：成本費用率與帳簿查核怎麼選	財政部	todo	
+A	L12	P2	執行業務所得報稅：成本費用率與帳簿查核怎麼選	財政部	merged	freelance-income-tax-withholding
 A	L13	P1	綜所稅級距與累進稅率：自己會落在哪一級	財政部	done	income-tax-brackets-2027
 A	L14	P2	薪資特別扣除額與身心障礙特別扣除額誰適用	財政部	done	special-deductions-guide
 A	L15	P2	教育學費、幼兒學前特別扣除額申報條件	財政部	done	special-deductions-guide
@@ -21,7 +21,7 @@ A	L19	P2	捐贈列舉扣除：捐給誰可以扣、要什麼憑證	財政部	don
 A	L20	P2	購屋借款利息列舉扣除：條件與申報方式	財政部	done	itemized-deductions-receipts
 A	L21	P2	報稅常見錯誤整理：被補稅或被罰的 10 個原因	財政部	merged	tax-assessment-recheck
 A	L22	P2	報稅後被通知補件或補稅：回覆與申復步驟	財政部	done	tax-assessment-recheck
-A	L23	P3	結算申報電腦試算 vs 稅額試算：兩種申報方式差在哪	財政部	todo	
+A	L23	P3	結算申報電腦試算 vs 稅額試算：兩種申報方式差在哪	財政部	merged	tax-filing-2027
 A	L24	P2	夫妻分開報稅還是合併報稅：怎麼比較才划算	財政部	done	spouses-tax-filing-methods
 A	L25	P2	海外匯入款項與贈與稅：每年免稅額與申報時間	財政部	done	gift-tax-basics
 A	L26	P2	父母給的錢要報贈與稅嗎：購屋、結婚贈與的規定	財政部	done	gift-tax-basics
@@ -244,13 +244,13 @@ A	V7	P2	營所稅（營利事業所得稅）怎麼申報：暫繳與結算	財�
 A	V8	P3	營所稅暫繳：9 月申報的條件與怎麼算	財政部	merged	profit-enterprise-tax-books
 A	V9	P2	合法節稅：費用認列與常見不能扣的項目	財政部	merged	profit-enterprise-tax-books
 A	V10	P2	帳簿憑證保存：要留多久、發票怎麼整理	財政部	merged	profit-enterprise-tax-books
-A	V11	P1	接案報價與合約：必備條款、著作權與驗收	經濟部、消保處	todo	
+A	V11	P1	接案報價與合約：必備條款、著作權與驗收	經濟部、消保處	skipped	接案報價與合約無單一官方依據
 A	V12	P1	接案收款：款項沒收到怎麼催、存證信函、支付命令	司法院	done	payment-order-collect-debt
 A	V13	P2	勞務報酬單與扣繳憑單怎麼處理：個人接案怎麼報	財政部	merged	freelance-income-tax-withholding
 A	V14	P1	創業貸款與補助：青創貸款、微型創業鳳凰	經濟部、勞動部	todo	
 A	V15	P1	創業初期的勞健保與員工聘僱：第一個員工要辦什麼	勞保局、勞動部	todo	
 A	V16	P1	網拍與電商賣家：何時要辦稅籍、何時要開發票	財政部	merged	business-tax-invoice-basics
-A	V17	P2	跨境接案與海外收款：外幣所得與申報	財政部	todo	
+A	V17	P2	跨境接案與海外收款：外幣所得與申報	財政部	skipped	跨境所得申報規定未取得官方說明
 A	V18	P2	擺攤與市集創業：攤販登記、食品衛生、營業稅	地方政府、衛福部	todo	
 A	V19	P3	商標與品牌登記：怎麼查詢、申請與費用	智慧財產局	done	trademark-registration-basics
 A	W1	P1	外籍配偶入境與居留簽證：流程與所需文件	移民署、外交部	done	foreign-spouse-residency
