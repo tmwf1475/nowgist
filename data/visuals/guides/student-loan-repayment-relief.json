@@ -1,0 +1,50 @@
+{
+ "source": "edf1ad065e4e2b36",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "學貸還款",
+    "items": [
+     [
+      "確認畢業時間",
+      "適用寬限期"
+     ],
+     [
+      "不夠還",
+      "緩繳本金"
+     ],
+     [
+      "仍需還",
+      "只繳息期"
+     ],
+     [
+      "向銀行",
+      "提出申請"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Student loan",
+    "items": [
+     [
+      "Graduation",
+      "Grace period"
+     ],
+     [
+      "Hardship",
+      "Defer principal"
+     ],
+     [
+      "Still repaying",
+      "Interest only"
+     ],
+     [
+      "Bank",
+      "Apply"
+     ]
+    ]
+   }
+  }
+ ]
+}

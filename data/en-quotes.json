@@ -1753,5 +1753,11 @@
  "營業稅＝(基本費+用水費) ÷（1＋5％）×5％": "business tax = (base fee + usage charge) ÷ (1 + 5%) × 5%",
  "水源保育與回饋費＝「用水費（未稅價）」×當年度附徵百分比5%": "water source fee = the pre-tax usage charge × the year's 5% levy",
  "(例：隔月抄表實用110度＝110×12.075–220.5＝1107.75)": "(example: 110 units on a bi-monthly reading = 110×12.075 − 220.5 = 1107.75)",
- "備註：本表內含營業稅、1度水＝1立方公尺。": "note: prices include business tax, and 1 unit of water = 1 cubic metre"
+ "備註：本表內含營業稅、1度水＝1立方公尺。": "note: prices include business tax, and 1 unit of water = 1 cubic metre",
+ "符合申貸資格的學生，在學期間一律免利息，由政府負擔": "eligible students pay no interest while studying, borne by the government",
+ "原寬限期1年，延長至畢業(休退學、服義務役、教育實習)後2年再開始還款": "the 1-year grace period is extended so that repayment starts 2 years after graduation",
+ "原學生負擔利率為1.775%，調降至0.775%": "the student's rate falls from 1.775% to 0.775%",
+ "低收入戶、中低收入戶、前一年度每月月收入未達5萬元者，可申請緩繳本金，每次1年，最多可申請12次，緩繳期間免還本金，利息由政府負擔。": "low-income, lower-middle-income and those earning under NT$50,000 a month can defer principal for 1 year at a time up to 12 times, with the government paying interest",
+ "並由政府補貼利率0.1%": "with a 0.1% rate subsidy from the government",
+ "最長12年「只繳息期」": "an interest-only period of up to 12 years"
 }
