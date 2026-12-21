@@ -1,0 +1,50 @@
+{
+ "source": "59c1d4affaa520db",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "遠端工時",
+    "items": [
+     [
+      "寫清楚",
+      "書面約定工時"
+     ],
+     [
+      "工作時",
+      "日誌和線上登錄"
+     ],
+     [
+      "加班",
+      "事前申請或約定"
+     ],
+     [
+      "休息",
+      "仍依勞基法給"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Remote hours",
+    "items": [
+     [
+      "Agree",
+      "Hours in writing"
+     ],
+     [
+      "Working",
+      "Diary and log"
+     ],
+     [
+      "Overtime",
+      "Apply or agree"
+     ],
+     [
+      "Rest",
+      "Still required"
+     ]
+    ]
+   }
+  }
+ ]
+}

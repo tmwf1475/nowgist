@@ -1771,5 +1771,18 @@
  "各類所得合併計算稅額": "Combine all categories of income.",
  "薪資所得分開計算稅額，其餘各類所得合併計算稅額": "Separate salary income and combine the rest.",
  "各類所得分開計算稅額": "Calculate each category separately.",
- "於年度中廢止中華民國境內之住所或居所離境者，應於離境前就該年度之所得辦理結算申報納稅。但其配偶如為中華民國境內居住之個人，仍繼續居住中華民國境內者，應由其配偶依第七十一條規定，合併辦理結算申報納稅。": "Anyone leaving mid-year after giving up domicile or residence files before departure, unless a resident spouse remains and files jointly."
+ "於年度中廢止中華民國境內之住所或居所離境者，應於離境前就該年度之所得辦理結算申報納稅。但其配偶如為中華民國境內居住之個人，仍繼續居住中華民國境內者，應由其配偶依第七十一條規定，合併辦理結算申報納稅。": "Anyone leaving mid-year after giving up domicile or residence files before departure, unless a resident spouse remains and files jointly.",
+ "電傳勞動，指勞工於雇主指揮監督下，於事業場所外，藉由電腦資訊科技或電子通信設備履行勞動契約之型態。": "Telework means performing the employment contract outside the workplace, under the employer's direction, by computer or electronic communication equipment.",
+ "有關正常工作開始及終止之時間、延長工作時間（加班）之認定、休息時間及輪班制之換班等有關事項，勞資雙方應以書面勞動契約約定，並訂入工作規則。": "Start and end times, overtime recognition, breaks and shift swaps should be agreed in a written employment contract and included in the work rules.",
+ "電傳勞動工作者工作時間之分配，應由勞雇雙方約定並依約履行。": "Teleworkers' working time is divided as agreed between employer and employee.",
+ "工作時間（正常工作時間、延長工作時間），指勞工在雇主指揮監督下提供勞務或受指示等待提供勞務之時間。": "Working time is time providing work, or waiting as instructed, under the employer's direction.",
+ "休息時間，指勞工自雇主指揮、監督狀態下脫離，得自由利用之時間。": "Rest time is time free of the employer's direction that the worker may use freely.",
+ "雇主仍應依勞動基準法第三十五條規定給予勞工休息時間。除雇主要求勞工於休息時間繼續工作，或勞工舉證有依雇主要求在休息時間工作者外，該休息時間不視為工作時間。": "The employer must still give rest under Article 35, and rest is not working time unless the employer required work during it or the worker proves it.",
+ "有關延長工作時間，應採事前申請或約定等方式為之。": "Overtime should be applied for or agreed in advance.",
+ "勞工可自行記錄工作之起迄時間，並輔以對話、通訊紀錄或完成文件交付紀錄等送交雇主，雇主應即補登工作時間紀錄。": "Workers may record start and end times and send them with chat or delivery records, and the employer should add them to the record at once.",
+ "非僅以事業單位之簽到簿或出勤卡為限，可輔以電腦資訊或電子通信設備協助記載": "Records are not limited to sign-in books or time cards and may be supplemented by computer or electronic communication tools.",
+ "有關實際出勤情形及確切休息時間，應由勞工自我記載（如工作日誌等），並透過電子設備（如線上登錄系統等）記錄後電傳雇主記載。": "Workers record actual attendance and exact breaks themselves, for example in a work diary, and send them electronically for the employer to record.",
+ "於接受勞動檢查時，並應提出書面紀錄。": "Written records must be produced during a labor inspection.",
+ "民國 106 年 11 月 30 日修正": "Amended on 30 November 2017",
+ "勞雇雙方依本指導原則所約定之勞動條件，不得違反勞動基準法相關規定。": "Terms agreed under the guidelines may not breach the Labor Standards Act."
 }
