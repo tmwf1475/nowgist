@@ -1,0 +1,50 @@
+{
+ "source": "77c270ff29884375",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "中高齡求職",
+    "items": [
+     [
+      "登記",
+      "公立就業服務機構求職登記"
+     ],
+     [
+      "推介",
+      "職訓、工作或臨時工作"
+     ],
+     [
+      "補助",
+      "30 公里以上有跨域補助"
+     ],
+     [
+      "就業後",
+      "五五就業促進獎勵"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Older jobseekers",
+    "items": [
+     [
+      "Register",
+      "Public employment service"
+     ],
+     [
+      "Refer",
+      "Training or work"
+     ],
+     [
+      "Support",
+      "30 km or more"
+     ],
+     [
+      "After",
+      "55+ incentive"
+     ]
+    ]
+   }
+  }
+ ]
+}
