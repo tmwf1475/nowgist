@@ -1,0 +1,50 @@
+{
+ "source": "eaab89a902033aa0",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "身體界線",
+    "items": [
+     [
+      "認識",
+      "身體紅綠燈三種區域"
+     ],
+     [
+      "尊重",
+      "碰別人前先問"
+     ],
+     [
+      "拒絕",
+      "不舒服就說不、逃跑"
+     ],
+     [
+      "求助",
+      "告訴可信任的大人"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Body boundaries",
+    "items": [
+     [
+      "Learn",
+      "Three zones"
+     ],
+     [
+      "Respect",
+      "Ask first"
+     ],
+     [
+      "Refuse",
+      "Say no and run"
+     ],
+     [
+      "Tell",
+      "A trusted adult"
+     ]
+    ]
+   }
+  }
+ ]
+}
