@@ -5,7 +5,7 @@ A	L3	P2	雙薪上班族的健保補充保費：兼職薪資何時被扣 2.11%	�
 A	L4	P1	勞保投保級距調整：公司少報薪資怎麼查、怎麼申訴	勞保局、勞動部	done	labor-insurance-underreported-salary
 A	L5	P1	勞保 e 化服務：投保年資、勞保明細怎麼線上查	勞保局	done	labor-insurance-underreported-salary
 A	L6	P1	勞退個人專戶查詢與雇主提繳 6% 有沒有被少提	勞保局	done	labor-pension-account
-A	L7	P3	勞退基金收益與本金怎麼看：每年收益分配與試算	勞保局	skipped	金融與保險商品類；尚未逐題查官方來源，未撰寫
+A	L7	P3	勞退基金收益與本金怎麼看：每年收益分配與試算	勞保局	merged	labor-pension-account
 A	L8	P2	退休金請領條件：勞退新制 60 歲與提前、延後領	勞保局	merged	labor-pension-account
 A	L9	P2	特定行業與外送員、司機的勞保：職業工會與雇主投保差別	勞動部、勞保局	merged	freelancer-insurance-enrolment
 A	L10	P1	自由工作者如何投保：職業工會、勞保、健保、國民年金怎麼選	勞保局	merged	freelancer-insurance-enrolment
