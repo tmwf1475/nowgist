@@ -31,7 +31,7 @@ A	L29	P1	試用期的權利：能不能不給付、能不能隨時解僱	勞動�
 A	L30	P2	競業禁止條款：什麼情況有效、離職後多久	勞動部	done	non-compete-clause
 A	M1	P1	結婚登記流程：需要文件、證人、登記日期	戶政司	done	marriage-registration
 A	M2	P2	結婚後要改的 12 件事：戶籍、保險、銀行、勞退	戶政司	done	after-marriage-checklist
-A	M3	P3	跨國婚姻登記：外籍配偶文件與驗證	戶政司、外交部	skipped	境外出國、簽證與旅遊類；尚未逐題查官方來源，未撰寫
+A	M3	P3	跨國婚姻登記：外籍配偶文件與驗證	戶政司、外交部	merged	marriage-registration
 A	M4	P1	離婚怎麼辦：兩願離婚與裁判離婚流程	司法院、戶政司	done	divorce-guide
 A	M5	P2	離婚後子女監護權與扶養費怎麼定	司法院	done	divorce-guide
 A	M6	P2	婚前財產與夫妻財產制：法定財產制與約定	法務部	done	marital-property-regime
