@@ -1,0 +1,50 @@
+{
+ "source": "2c81b7e71ef143f5",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "買貓狗前的合法查核",
+    "items": [
+     [
+      "要字號",
+      "向業者要許可證字號"
+     ],
+     [
+      "查名單",
+      "合法寵物業者名單查詢"
+     ],
+     [
+      "看效期",
+      "核對業務項目與有效日期"
+     ],
+     [
+      "拿文件",
+      "交易時取得 4 種文件"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Checking a breeder before buying",
+    "items": [
+     [
+      "Ask",
+      "Ask for the permit number"
+     ],
+     [
+      "Search",
+      "Search the licensed business list"
+     ],
+     [
+      "Check",
+      "Activities and expiry date"
+     ],
+     [
+      "Documents",
+      "Get the 4 documents at the sale"
+     ]
+    ]
+   }
+  }
+ ]
+}

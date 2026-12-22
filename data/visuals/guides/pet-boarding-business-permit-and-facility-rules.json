@@ -1,0 +1,50 @@
+{
+ "source": "6583f24209be34a0",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "送寄養前的查核",
+    "items": [
+     [
+      "字號",
+      "向業者要許可證字號"
+     ],
+     [
+      "查詢",
+      "合法寵物業者名單篩選寄養"
+     ],
+     [
+      "現場",
+      "許可證懸掛、犬貓分開"
+     ],
+     [
+      "紀錄",
+      "每日照護紀錄保存 2 年"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Checks before boarding",
+    "items": [
+     [
+      "Permit",
+      "Ask for the permit number"
+     ],
+     [
+      "Search",
+      "Filter the list for boarding"
+     ],
+     [
+      "On site",
+      "Permit displayed, dogs and cats apart"
+     ],
+     [
+      "Records",
+      "Daily care records kept 2 years"
+     ]
+    ]
+   }
+  }
+ ]
+}
