@@ -6,8 +6,8 @@ import type { Locale } from '../../lib/i18n';
 interface Props { locale: Locale; guides: Guide[] }
 const { locale, guides } = Astro.props;
 const L = {
-  zh: { heading: '生活指南', lead: '連假、稅務、薪資與生活手續，依官方公告整理。', all: `看全部 ${guides.length} 篇生活指南` },
-  en: { heading: 'Life guides', lead: 'Holidays, tax, pay and paperwork in Taiwan, from official notices.', all: `See all ${guides.length} life guides` },
+  zh: { heading: '生活攻略', lead: '租屋、長照、交通、防災、稅務與生活手續，依官方公告整理。', all: `看全部 ${guides.length} 篇生活攻略` },
+  en: { heading: 'Life guides', lead: 'Renting, senior care, vehicles, disasters, tax and paperwork in Taiwan, from official notices.', all: `See all ${guides.length} life guides` },
 }[locale];
 // Holiday articles are the time-sensitive ones, so they lead.
 const cards = [...guides].sort((a, b) => Number(b.topic === 'holiday') - Number(a.topic === 'holiday') || b.checked.localeCompare(a.checked) || a.slug.localeCompare(b.slug)).slice(0, 6);

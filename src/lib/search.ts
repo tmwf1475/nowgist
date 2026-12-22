@@ -1,5 +1,5 @@
 import type { Guide } from './guide-schema';
-import { destinationLabel, destinationOf, topicLabel, topicOf } from './guide-taxonomy';
+import { destinationLabel, destinationOf, lifeGroupOf, topicLabel, topicOf } from './guide-taxonomy';
 import { guideHref, sitePrefix } from './guides-href';
 import type { Locale } from './i18n/format';
 import type { SubsidyView } from './load';
@@ -14,7 +14,7 @@ export interface SearchEntry {
   name: string;
   agency: string;
   summary: string;
-  category: Category | 'travel';
+  category: Category | 'travel' | 'life';
   counties: string[];
   keywords: string[];
   /** Shown under a guide result; not searched, so a topic name does not match every article in it. */
@@ -107,6 +107,23 @@ export function buildSearchIndex(items: SubsidyView[], guides: readonly Guide[] 
     };
   });
   const travel: SearchEntry[] = guides.map((g) => {
+    const group = lifeGroupOf(g);
+    if (group) {
+      const groupName = locale === 'en' ? group.en : group.label;
+      const topicName = topicLabel(topicOf(g), locale);
+      return {
+        type: 'guide',
+        url: guideHref(g.slug, locale),
+        id: g.slug,
+        name: g.title,
+        agency: '',
+        summary: `${g.description} ${g.summary.join(' ')}`,
+        category: 'life',
+        counties: [],
+        keywords: locale === 'en' ? ['life', groupName, topicName] : ['生活', groupName, topicName],
+        label: groupName === topicName ? groupName : `${groupName}${locale === 'en' ? ' · ' : '・'}${topicName}`,
+      };
+    }
     const dest = destinationLabel(destinationOf(g.region), locale);
     return {
       type: 'guide',

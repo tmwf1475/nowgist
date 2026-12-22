@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { loadGuides } from '../src/lib/guides';
-import { DESTINATIONS, FEATURED_SLUGS, LIFE_TOPICS, META_MAX_CHARS, destinationOf, isLife, travelOnly, usedDestinations, guideMetaDescription, hubPaths, moreLike, LIFE_GROUPS, usedLifeGroups } from '../src/lib/guide-taxonomy';
+import { DESTINATIONS, FEATURED_SLUGS, LIFE_TOPICS, META_MAX_CHARS, destinationOf, isLife, travelOnly, usedDestinations, lifeGroupOf, guideMetaDescription, hubPaths, moreLike, LIFE_GROUPS, usedLifeGroups } from '../src/lib/guide-taxonomy';
 import { buildSearchIndex, queryTerms, search } from '../src/lib/search';
 
 const guides = loadGuides('data/guides');
@@ -79,5 +79,13 @@ describe('life categories', () => {
   });
   it('drops categories and topics without articles', () => {
     expect(usedLifeGroups([{ topic: 'tax' }]).map((g) => [g.id, g.topics])).toEqual([['work-tax', ['tax']]]);
+  });
+  it('keeps the new domains in their own categories', () => {
+    expect(usedLifeGroups([{ topic: 'housing' }, { topic: 'senior' }, { topic: 'vehicle' }, { topic: 'disaster' }, { topic: 'pets' }]).map((g) => g.id))
+      .toEqual(['housing', 'family-admin', 'senior', 'vehicle', 'safety']);
+  });
+  it('names the category of a life guide', () => {
+    expect(lifeGroupOf({ topic: 'pets' })?.id).toBe('family-admin');
+    expect(lifeGroupOf({ topic: 'entry' })).toBeUndefined();
   });
 });

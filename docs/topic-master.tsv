@@ -781,7 +781,7 @@ C	SN2	P1	安寧緩和醫療條例與意願書	2026-12-22 新領域	done	hospice-
 C	SN3	P1	中低收入老人生活津貼	2026-12-22 新領域	done	low-middle-income-senior-living-allowance-rules
 C	SN4	P1	長照喘息服務	2026-12-22 新領域	done	long-term-care-benefit-limits-respite-copay-rules
 C	SN5	P1	輔具與居家無障礙改善	2026-12-22 新領域	done	elderly-farmer-welfare-allowance-eligibility
-C	SN6	P1	老人財產安全與信託	2026-12-22 新領域	todo	
+C	SN6	P1	老人財產安全與信託	2026-12-22 新領域	skipped	未找到可直接引用的官方條文，暫不撰寫
 C	VH1	P1	使用牌照稅	2026-12-22 新領域	done	vehicle-license-tax-april-payment-suspension-transfer
 C	VH2	P1	汽車燃料使用費	2026-12-22 新領域	skipped	未查到可直接引用的官方條文，暫不撰寫
 C	VH3	P1	超速與行車速限罰則	2026-12-22 新領域	done	traffic-fines-speeding-seatbelt-phone-helmet
