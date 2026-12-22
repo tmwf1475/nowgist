@@ -1,0 +1,50 @@
+{
+ "source": "5230cdd513fb1a3d",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "長照額度",
+    "items": [
+     [
+      "申請",
+      "65 歲以上等"
+     ],
+     [
+      "等級",
+      "第 2 到 8 級"
+     ],
+     [
+      "額度",
+      "喘息每年 1 次"
+     ],
+     [
+      "自付",
+      "三類身分"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Care limits",
+    "items": [
+     [
+      "Apply",
+      "65 and over etc."
+     ],
+     [
+      "Level",
+      "Levels 2 to 8"
+     ],
+     [
+      "Limit",
+      "Respite once a year"
+     ],
+     [
+      "Copay",
+      "Three classes"
+     ]
+    ]
+   }
+  }
+ ]
+}
