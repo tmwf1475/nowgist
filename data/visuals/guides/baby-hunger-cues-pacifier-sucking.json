@@ -1,0 +1,50 @@
+{
+ "source": "92375254a65dab47",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "看懂寶寶要什麼",
+    "items": [
+     [
+      "看餓的訊號",
+      "張嘴、吐舌、頭動來動去找"
+     ],
+     [
+      "口慾期",
+      "1 歲以下需要吸吮，可給安撫奶嘴"
+     ],
+     [
+      "看夠不夠",
+      "每天尿 6 次以上、體重增加"
+     ],
+     [
+      "戒奶嘴",
+      "2 歲前，從白天漸進減少"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Reading what a baby wants",
+    "items": [
+     [
+      "Hunger signs",
+      "Open mouth, tongue out, head searching"
+     ],
+     [
+      "Oral stage",
+      "Under 1 needs to suck; a pacifier is fine"
+     ],
+     [
+      "Enough milk?",
+      "6+ wet nappies, weight gain"
+     ],
+     [
+      "Wean",
+      "Before 2, cut down from the daytime"
+     ]
+    ]
+   }
+  }
+ ]
+}
