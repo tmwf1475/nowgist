@@ -25,12 +25,12 @@ interface Props { locale: Locale; canonicalPath?: string }
 const { locale, canonicalPath } = Astro.props;
 const L = {
   zh: {
-    title: 'NowGist｜生活規定、補助、出國攻略',
+    title: 'NowGist｜首頁',
     description: '報稅、勞健保、防詐、證件辦理等生活攻略，政府補助的資格與截止日，以及出國簽證、海關、退稅攻略。',
     preparing: '資料整理中，敬請期待。', noClosing: (d: number) => `${d} 天內沒有即將截止的補助。`, noRecent: '目前還沒有新增的補助資料。',
   },
   en: {
-    title: 'NowGist | Taiwan life, subsidies, travel',
+    title: 'NowGist | Home',
     description: 'Guides to tax, insurance, scams and documents in Taiwan, subsidy eligibility and deadlines, and travel rules on visas, customs and tax refunds.',
     preparing: 'Data is being prepared.', noClosing: (d: number) => `No subsidies close within ${d} days.`, noRecent: 'No newly added subsidies yet.',
   },

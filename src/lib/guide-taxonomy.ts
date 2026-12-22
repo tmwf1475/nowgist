@@ -164,15 +164,15 @@ const META = { zh: { enough: 60, max: META_MAX_CHARS }, en: { enough: 110, max: 
 const displayWidth = (s: string) => [...s].reduce((n, c) => n + (c.codePointAt(0)! > 0x2e80 ? 2 : 1), 0);
 
 /**
- * The text of the page <title>: the guide title, plus the year of its check date when the title names no year
- * and the whole title still fits a search result line (about 30 Chinese characters). The year is the check
- * date's own year, so it is never a claim the data does not make.
+ * The text of the page <title>, kept short so a browser tab does not cut the name off: the guide title up to its
+ * first colon, bar or question mark (a question mark stays), then the site name. A title without such a break,
+ * or with a very short lead, is used whole.
  */
-export function guideTabTitle(g: { title: string; checked: string }, locale: Locale = 'zh'): string {
+export function guideTabTitle(g: { title: string }, _locale: Locale = 'zh'): string {
   const brand = ' | NowGist';
-  const year = g.checked.slice(0, 4);
-  const withYear = locale === 'en' ? `${g.title} (${year})${brand}` : `${g.title}（${year}）${brand}`;
-  return !/20\d\d/.test(g.title) && displayWidth(withYear) <= 62 ? withYear : `${g.title}${brand}`;
+  const m = /^(.{4,}?)([：:｜|？?])/.exec(g.title);
+  const head = m ? (m[2] === '？' || m[2] === '?' ? m[1] + m[2] : m[1]).trim() : g.title;
+  return `${head}${brand}`;
 }
 
 /** A short description is extended with the article's own summary points; nothing new is written. */
