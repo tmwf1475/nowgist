@@ -1,0 +1,50 @@
+{
+ "source": "0b023c04fc08f05b",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "國外交易服務費怎麼判斷",
+    "items": [
+     [
+      "收單",
+      "看商家是否由境外收單"
+     ],
+     [
+      "確認",
+      "無法辨識先問商家"
+     ],
+     [
+      "上限",
+      "服務費不得逾 0.5%"
+     ],
+     [
+      "帳單",
+      "看交易國家和服務費明細"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Working out the foreign transaction fee",
+    "items": [
+     [
+      "Acquirer",
+      "Is the merchant acquired overseas"
+     ],
+     [
+      "Confirm",
+      "Ask the merchant if unsure"
+     ],
+     [
+      "Cap",
+      "Fee no more than 0.5%"
+     ],
+     [
+      "Statement",
+      "Check the country and fee lines"
+     ]
+    ]
+   }
+  }
+ ]
+}

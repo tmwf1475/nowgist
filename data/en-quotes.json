@@ -3233,5 +3233,19 @@
  "股巿每日最大跌幅限制由現行 7% 調降為 3.5% ， 但漲幅仍維持現行 7%": "the maximum daily fall cut from the current 7% to 3.5%, with the rise kept at 7%",
  "90 年 01 月 02 日": "2 January 2001 (ROC year 90)",
  "01 月 02 日 股票價格單日最大跌幅限制恢復為 7%": "2 January: the single-day downward limit returns to 7%",
- "09 月 24 日 即日起恢復證券及期貨市場每日跌幅限制為 7%": "24 September: the daily downward limit for securities and futures restored to 7% from that day"
+ "09 月 24 日 即日起恢復證券及期貨市場每日跌幅限制為 7%": "24 September: the daily downward limit for securities and futures restored to 7% from that day",
+ "持卡人透過網路在境外公司進行交易，因該境外公司係由境外收單機構提供信用卡刷卡服務，該交易屬「境外交易」，即持卡人於境外特約商店刷卡": "When a cardholder buys online from an overseas company whose card payments are handled by an overseas acquirer, the transaction is cross-border, meaning the card was used at an overseas merchant",
+ "故發卡機構會向持卡人收取國外交易服務費，以支付信用卡組織等機構之處理費用等": "so the issuer charges the cardholder a foreign transaction fee to pay the processing costs of the card networks and others",
+ "經查網頁以「tw」為網域名稱者，並不限為國內公司": "websites with a tw domain are not limited to domestic companies",
+ "如無法辨識，建議於交易前先向商家確認後，再進行交易，以保障自身權益。": "If you cannot tell, confirm with the merchant before paying, to protect yourself",
+ "2018-01-25": "2018-01-25",
+ "持卡人所有使用信用卡交易帳款均應以新臺幣或約定外幣結付，如交易（含辦理退款）之貨幣非為新臺幣時，應列載結匯所涉及匯率之計算方式及國外交易服務費。": "All card transactions are settled in NT dollars or an agreed foreign currency, and where the currency (including refunds) is not the NT dollar, the exchange rate calculation and the foreign transaction fee must be set out",
+ "持卡人在非美元之貨幣區域刷卡時，其消費金額應直接兌換為新臺幣或約定結付外幣。": "When a card is used in a non-US-dollar currency area, the amount must be converted directly into NT dollars or the agreed currency",
+ "發卡機構得不收取第一項國外交易服務費，如收取者，除各信用卡國際組織收取之費用外，每筆按消費金額百分之": "Issuers may choose not to charge the foreign transaction fee; if they do, apart from the card networks' own fees, each purchase is charged a percentage",
+ "不得逾百分之○‧五": "not more than 0.5 per cent",
+ "不得賺取任何差價。": "with no markup of any kind",
+ "契約中不得記載持卡人在非美元之貨幣區域刷卡消費時，刷卡額先轉換為美元再轉換為新臺幣或約定結付外幣。": "A contract may not provide that in a non-US-dollar area the amount is first converted to US dollars and then to NT dollars or the agreed currency",
+ "就同一消費金額，收取二次國外交易服務費。": "charging the foreign transaction fee twice on the same amount",
+ "四、每筆交易之交易日期、入帳日期、交易項目、交易金額、及國外交易之交易國家或地區、幣別、折算新臺幣或約定外幣金額及其折算日期。": "4. Each transaction's date, posting date, description and amount, and for foreign transactions the country or region, currency, amount converted into NT dollars or the agreed currency and the conversion date",
+ "各項費用之收取金額，並應逐筆分別列示。": "Each fee must also be listed separately"
 }
