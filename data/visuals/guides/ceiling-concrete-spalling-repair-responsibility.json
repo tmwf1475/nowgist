@@ -1,0 +1,50 @@
+{
+ "source": "983d7464b75a7215",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "天花板水泥掉落",
+    "items": [
+     [
+      "記錄",
+      "拍下位置和範圍"
+     ],
+     [
+      "判斷",
+      "自家樓地板或共用部分"
+     ],
+     [
+      "協調",
+      "樓上分攤或通知管委會"
+     ],
+     [
+      "鑑定",
+      "懷疑海砂屋就委託鑑定"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Concrete falling from the ceiling",
+    "items": [
+     [
+      "Record",
+      "Photograph where and how far"
+     ],
+     [
+      "Decide",
+      "Your slab or a common part"
+     ],
+     [
+      "Arrange",
+      "Share with upstairs or tell the committee"
+     ],
+     [
+      "Test",
+      "Suspect high chloride, hire a tester"
+     ]
+    ]
+   }
+  }
+ ]
+}
