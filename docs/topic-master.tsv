@@ -56,7 +56,7 @@ A	M24	P1	房屋與土地繼承登記：期限與罰款	地政司	done	inheritanc
 A	M25	P2	勞保與國保死亡給付怎麼比：家屬能領哪一種	勞保局	done	death-benefits-labor-national-pension
 A	M26	P1	父母年老照顧安排：長照 vs 外籍看護 vs 機構比較	勞動部、衛福部	merged	choosing-care-institution
 A	M27	P2	申請外籍看護工：資格、流程與費用	勞動部	done	foreign-caregiver-application
-A	M28	P2	敬老福利整理：敬老卡、愛心卡、重陽禮金	各縣市	skipped	育兒、新住民與福利類；尚未逐題查官方來源，未撰寫
+A	M28	P2	敬老福利整理：敬老卡、愛心卡、重陽禮金	各縣市	done	senior-citizens-welfare-act-65-benefits
 A	M29	P2	身心障礙證明鑑定流程：怎麼申請、換證	衛福部	merged	long-term-care-apply
 A	N1	P1	Google 帳號被盜：怎麼找回與檢查登入裝置	Google 說明	done	google-account-hacked
 A	N2	P1	Facebook 帳號被盜與被盜用：找回與回報流程	Meta 說明	skipped	臉書官方說明頁無法取得文字來源
