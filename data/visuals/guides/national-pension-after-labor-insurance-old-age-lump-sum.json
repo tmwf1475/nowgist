@@ -1,0 +1,50 @@
+{
+ "source": "f5999e32cf021005",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "領完勞保能不能加國保",
+    "items": [
+     [
+      "97 年底前領",
+      "都要加國保"
+     ],
+     [
+      "98 到 112 年 9 月領",
+      "未達 15 年或 50 萬元要加"
+     ],
+     [
+      "112 年 10 月起領",
+      "不得再加"
+     ],
+     [
+      "領年金",
+      "不能加"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Can you join the National Pension after Labor Insurance",
+    "items": [
+     [
+      "Paid by end of 2008 (year 97)",
+      "Must join"
+     ],
+     [
+      "Paid from year 98 to month 9 of year 112",
+      "Join if under 15 years or 500,000"
+     ],
+     [
+      "Paid from month 10 of year 112",
+      "Cannot join"
+     ],
+     [
+      "Annuity",
+      "Cannot join"
+     ]
+    ]
+   }
+  }
+ ]
+}
