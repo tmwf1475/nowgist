@@ -1,0 +1,50 @@
+{
+ "source": "00517f16ad89c56d",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "新北市寵物往生處理",
+    "items": [
+     [
+      "確認",
+      "新北市民、寵物已植晶片並登記"
+     ],
+     [
+      "申請",
+      "填免費委託焚化申請書，附身分證影本"
+     ],
+     [
+      "不符",
+      "自行委託民間業者或動物醫院"
+     ],
+     [
+      "註銷",
+      "1 個月內辦寵物註銷登記"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Handling a pet's death in New Taipei",
+    "items": [
+     [
+      "Check",
+      "New Taipei resident, pet chipped and registered"
+     ],
+     [
+      "Apply",
+      "Free cremation form plus an ID copy"
+     ],
+     [
+      "Not eligible",
+      "Private operator or veterinary hospital"
+     ],
+     [
+      "Cancel",
+      "Cancel the registration within 1 month"
+     ]
+    ]
+   }
+  }
+ ]
+}
