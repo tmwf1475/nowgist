@@ -1,0 +1,50 @@
+{
+ "source": "24d6cedc1b2730a2",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "水管堵住用過藥劑",
+    "items": [
+     [
+      "停手",
+      "不要再倒第二種藥劑"
+     ],
+     [
+      "通風",
+      "開窗、離開密閉空間"
+     ],
+     [
+      "記錄",
+      "留原包裝與倒的時間"
+     ],
+     [
+      "告知",
+      "請人處理時說清楚"
+     ]
+    ]
+   },
+   "en": {
+    "title": "After using chemicals on a blocked drain",
+    "items": [
+     [
+      "Stop",
+      "Do not pour a second chemical"
+     ],
+     [
+      "Ventilate",
+      "Open windows, leave the room"
+     ],
+     [
+      "Record",
+      "Keep containers, note the time"
+     ],
+     [
+      "Tell",
+      "Pass it on to whoever clears it"
+     ]
+    ]
+   }
+  }
+ ]
+}

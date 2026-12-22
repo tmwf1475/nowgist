@@ -1,0 +1,50 @@
+{
+ "source": "e8ad868cb862e5e4",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "排水管堵塞找誰",
+    "items": [
+     [
+      "分清位置",
+      "共用管、自家管或樓板內"
+     ],
+     [
+      "共用",
+      "管委會修，公共基金付"
+     ],
+     [
+      "自家",
+      "自己修、自己付"
+     ],
+     [
+      "談不攏",
+      "鑑定、調解或司法"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Who to call about a blocked drainpipe",
+    "items": [
+     [
+      "Locate",
+      "Shared, private or in the slab"
+     ],
+     [
+      "Shared",
+      "Committee repairs, common fund pays"
+     ],
+     [
+      "Private",
+      "You repair and pay"
+     ],
+     [
+      "No agreement",
+      "Assessment, mediation or court"
+     ]
+    ]
+   }
+  }
+ ]
+}
