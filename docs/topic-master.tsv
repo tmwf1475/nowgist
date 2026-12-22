@@ -793,3 +793,5 @@ C	DS3	P1	住宅地震保險	2026-12-22 新領域	todo
 C	DS4	P1	119 報案與消防法	2026-12-22 新領域	todo	
 C	DS5	P1	水災應變	2026-12-22 新領域	todo	
 C	DS6	P1	災防告警與細胞廣播	2026-12-22 新領域	todo	
+C	VH6	P1	機車行駛車道與兩段式左轉	2026-12-22 新領域	done	motorcycle-lane-two-stage-left-turn-rules
+C	VH7	P1	行人穿越道、平交道與緊急車輛讓行	2026-12-22 新領域	done	pedestrian-crossing-railway-crossing-emergency-vehicle-yield
