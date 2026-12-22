@@ -1,0 +1,1009 @@
+id	category	title(source topic, not our title)	decision	agent	status	slug_or_reason
+U0001	財經	期貨保證金追繳怎麼算？用公開範例看懂盤中風險指標	write	p-fin-1	pending	
+U0002	財經	下市股東怎麼查清算分配？先看公司債務與持股種類	write	p-fin-1	pending	
+U0003	財經	台南都市計畫土地容積率哪裡查？用地號找分區與計畫書	write	p-fin-1	pending	
+U0004	財經	台積電漲 1 元會怎麼影響 0050 的淨值？每單位試算	write	p-fin-1	pending	
+U0005	財經	台股歷史上的漲跌幅限制曾怎麼調整？從百分之五到十	write	p-fin-1	pending	
+U0006	財經	退出勞保後轉國保，已滿25年的勞保年資會保留嗎？先分清退保與請領	write	p-fin-1	pending	
+U0007	財經	已申請社宅包租代管，如何查房屋是否正式納入？	write	p-fin-1	pending	
+U0008	財經	信用卡溢繳會出現在聯徵紀錄嗎？先分清帳款與負面註記	write	p-fin-1	pending	
+U0009	財經	B2B 電子發票可以用開立平台一次處理多筆嗎？批次勾選這樣做	write	p-fin-1	pending	
+U0010	財經	哪些台灣廠商公開揭露與 AMD 合作？先分三組看	write	p-fin-1	pending	
+U0011	財經	軍公教調薪應該查哪些公開的行政與立法文件？分階段看懂	write	p-fin-1	pending	
+U0012	財經	國外刷台幣還有交易費嗎？結帳匯率與手續費分開算	write	p-fin-1	pending	
+U0013	財經	台銀ATM跨行轉帳有無小額手續費減免？每日首筆與費率	write	p-fin-1	pending	
+U0014	財經	CUBE卡海外費用看付款幣別或收單地區？台幣交易判斷	write	p-fin-1	pending	
+U0015	財經	AFTEE遭冒用買點數怎麼查？官方交易明細與通報步驟	write	p-fin-1	pending	
+U0016	財經	開獎當天為什麼App還沒跳雲端發票中獎通知？查獎與歸戶	write	p-fin-1	pending	
+U0017	財經	台灣Costco取消會員時剩餘年費如何退？有效期內全退	write	p-fin-1	pending	
+U0018	財經	捐款未列入報稅要去哪裡查電子收據？向受贈單位補發	write	p-fin-1	pending	
+U0019	財經	香港金飾標示的一兩和台灣的一台兩一樣重嗎？克數換算	write	p-fin-1	pending	
+U0020	財經	中信金融卡遺失怎麼辦？掛失電話、補卡證件與手續費	write	p-fin-1	pending	
+U0021	財經	勞退新制達請領年齡時如何查自己能否選月領？先看年資滿15年沒	write	p-fin-1	pending	
+U0022	財經	在日本買精品如何核對含稅價與實退金額？先問這5個數字	write	p-fin-1	pending	
+U0023	財經	個人交通罰單和銀行借款要分別去哪裡查？官方查詢入口	write	p-fin-1	pending	
+U0024	財經	忘記合庫網銀密碼可否從官方頁面重設？視訊核身與ATM驗證	write	p-fin-1	pending	
+U0025	財經	用行動支付轉帳和銀行跨轉有何差別？付款者欄位與對帳	write	p-fin-1	pending	
+U0026	財經	00919 的 2026 年除息日和發放日差在哪？四季日期對照	write	p-fin-2	pending	
+U0027	財經	農會目前公布哪些貸款利率？看懂房貸指標與基本放款利率	write	p-fin-2	pending	
+U0028	財經	台大經費餐費報帳有哪些正式限制？先確認核定項目	write	p-fin-2	pending	
+U0029	財經	正規券商信用交易和所謂丙種資金有何不同？先看合法性	write	p-fin-2	pending	
+U0030	財經	簽帳金融卡有可疑 DB 扣款，找銀行處理這樣做	write	p-fin-2	pending	
+U0031	財經	黃金漲價原因？實質利率、美元走勢與避險買盤如何影響金價	write	p-fin-2	pending	
+U0032	財經	mfn 稅率？依商品稅則號列與原產地查最惠國稅率	write	p-fin-2	pending	
+U0033	財經	勞退收益何時入帳？新制年度收益隔年3月底前分配到個人專戶	write	p-fin-2	pending	
+U0034	財經	警察退休金大概多少？看年資與平均俸額如何影響月退金試算	write	p-fin-2	pending	
+U0035	財經	如何檢舉房東逃漏稅？備妥租約與付款證明向國稅局檢舉	write	p-fin-2	pending	
+U0036	財經	繼承農地五年內出售須補稅多少？按取消農地扣除後的遺產稅差額計算	write	p-fin-2	pending	
+U0037	財經	健保費遲繳去哪繳？超商金額限制與補發繳費條碼	write	p-fin-2	pending	
+U0038	財經	小樹點買股票只能定期定額嗎？台股折抵與點數不足規則	write	p-fin-2	pending	
+U0039	財經	沒有健保卡看醫生多少錢？忘帶卡的押金與退費方式	write	p-fin-2	pending	
+U0040	財經	賣黃金為什麼要登記？銀樓進貨憑證與洗錢防制身分核對	write	p-fin-2	pending	
+U0041	財經	負責人退休後健保費如何繳？持續經營、眷屬與公所加保	write	p-fin-2	pending	
+U0042	財經	未滿65歲領完勞保老年給付能加國民年金嗎？依領取日判斷	write	p-fin-2	pending	
+U0043	財經	兒童證券戶缺點？開戶代理、家長出資與成年交接	write	p-fin-2	pending	
+U0044	財經	退稅幾月入帳？綜所稅分批撥付與銀行直撥時間	write	p-fin-2	pending	
+U0045	財經	贈與額度？同一贈與人全年合計與超額申報期限	write	p-fin-2	pending	
+U0046	財經	基金和股票有什麼差異？持有權利、分散程度與交易方式	write	p-fin-2	pending	
+U0047	財經	勞保轉農保划算嗎？比較老農津貼、年資與農民退休儲金	write	p-fin-2	pending	
+U0048	財經	合庫貸款怎麼試算？用本金、利率和還款期估月付	write	p-fin-2	pending	
+U0049	財經	勞工退休基金怎麼查？個人專戶收益與整體基金績效	write	p-fin-2	pending	
+U0050	財經	保誠人壽分紅保單好嗎？比較保證給付、分紅與解約金	write	p-fin-2	pending	
+U0051	健康	壽美降脂一號的健保給付規定是什麼？處方與領藥天數說明	write	p-health-1	pending	
+U0052	健康	健保對於肺癌治療有什麼給付？	write	p-health-1	pending	
+U0053	健康	請問如何在健保快易通設定眷屬管理？3個年齡這樣分最清楚	write	p-health-1	pending	
+U0054	健康	原始點療法真的有效嗎？按完肩頸鬆了，病卻沒好	write	p-health-1	pending	
+U0055	健康	榮民之家一般民眾費用要多少？安養養護失智收費整理	write	p-health-1	pending	
+U0056	健康	寶寶可以喝酪梨牛奶嗎？4到6個月開始喝的安心做法	write	p-health-1	pending	
+U0057	健康	身心障礙者照護機構怎麼找？先分需求再查簽約名單	write	p-health-1	pending	
+U0058	健康	彰化縣居家服務費用要多少？先看等級與自付比例	write	p-health-1	pending	
+U0059	健康	榮民之家入住費用要多少？公費自費一次看懂	write	p-health-1	pending	
+U0060	健康	優格結冰可以吃嗎？口感變了、營養還在的真相	write	p-health-1	pending	
+U0061	健康	台北榮民之家費用要多少？三種照顧收費一次分清	write	p-health-1	pending	
+U0062	健康	護理之家入住的條件是什麼？年齡、管路、費用一次說清楚	write	p-health-1	pending	
+U0063	健康	護理之家需要請看護嗎？先看這幾種情況再決定	write	p-health-1	pending	
+U0064	健康	榮民之家好嗎？費用、資格與照顧一次說清楚	write	p-health-1	pending	
+U0065	健康	台中市有哪些照顧關懷據點？住家附近先這樣查	write	p-health-1	pending	
+U0066	健康	木通有毒嗎？3種木通差很大，買錯真的會傷腎	write	p-health-1	pending	
+U0067	健康	台灣三大健身房是哪三家？連鎖規模與特色比給你看	write	p-health-1	pending	
+U0068	健康	什麼是社區健康營造？居民一起動手，健康才留得下來	write	p-health-1	pending	
+U0069	健康	為什麼麻油雞會苦苦的？多半是麻油和薑燒焦了	write	p-health-1	pending	
+U0070	健康	小孩氣喘看什麼科？先掛小兒科，半夜咳喘別再拖	write	p-health-1	pending	
+U0071	健康	電鍋不加水會壞嗎？空燒一次就知道的真相	write	p-health-1	pending	
+U0072	健康	煮熟的木耳可以放幾天？冷藏1天、冷凍1個月，關鍵在怎麼冰	write	p-health-1	pending	
+U0073	健康	牙橋式植牙多少錢？兩顆植體撐三顆牙，省錢關鍵在這裡	write	p-health-1	pending	
+U0074	健康	喝檸檬鹽水有什麼副作用？酸加鹹更傷胃和牙齒	write	p-health-1	pending	
+U0075	健康	做夢算睡覺嗎？醒來記得夢不代表沒睡好	write	p-health-1	pending	
+U0076	健康	日本人幾點睡？東京人過了11點還很清醒	write	p-health-2	pending	
+U0077	健康	兒童換牙時牙齦腫脹是正常的嗎？輕腫常見，紅痛要看醫生	write	p-health-2	pending	
+U0078	健康	胃食道逆流會導致血絲嗎？反覆火燒心又見血要分清來源	write	p-health-2	pending	
+U0079	健康	牙膏可以留在口腔裡嗎？刷完只吐泡少漱口更防蛀	write	p-health-2	pending	
+U0080	健康	Pampers 拉拉褲好用嗎？穿過才懂的挑法與省錢關鍵	write	p-health-2	pending	
+U0081	健康	卡介苗不良反應需要通報嗎？先看醫師怎麼判斷	write	p-health-2	pending	
+U0082	健康	流感通常在哪些月份流行？11月到3月最要小心	write	p-health-2	pending	
+U0083	健康	哪裡可以買到低糖蛋糕？蝦皮台北買法一次看	write	p-health-2	pending	
+U0084	健康	公費克流感的使用條件是什麼？一次看懂符合1項就能用	write	p-health-2	pending	
+U0085	健康	莊瑞萍先生的學歷是什麼？先看職務公告怎麼說	write	p-health-2	pending	
+U0086	健康	血管痛有哪些症狀？心腦腿三處警訊一次看懂	write	p-health-2	pending	
+U0087	健康	葉片式電暖器可以回收嗎？壞掉別急著丟，正確處理這樣做	write	p-health-2	pending	
+U0088	健康	為什麼中國人愛洗腳？年輕人把足浴店當聚會放鬆新去處	write	p-health-2	pending	
+U0089	健康	火氣大會導致口腔腫脹嗎？牙齦腫、嘴破要這樣看	write	p-health-2	pending	
+U0090	健康	國泰人壽牙周病有理賠嗎？先看手術和險種	write	p-health-2	pending	
+U0091	健康	熱痙攣是遺傳嗎？爸媽有病史孩子風險真的比較高	write	p-health-2	pending	
+U0092	健康	可可亞是什麼？從果實到熱飲，名字跟粉一次搞懂	write	p-health-2	pending	
+U0093	健康	什麼是無澱粉飲食？不吃飯改吃肉菜蛋的重點整理	write	p-health-2	pending	
+U0094	健康	九層塔煎蛋的熱量是多少？一盤吃下肚要算清楚	write	p-health-2	pending	
+U0095	健康	喝無糖拿鐵有什麼好處？少糖多飽足的早晨選擇	write	p-health-2	pending	
+U0096	健康	抹茶跟焙茶差在哪？一杯鮮綠一杯焙香這樣選	write	p-health-2	pending	
+U0097	健康	龍眼種子要泡水嗎？泡7天再種，發芽整齊又好看	write	p-health-2	pending	
+U0098	健康	一塊炸雞排的卡路里是多少？630大卡比兩碗白飯還多	write	p-health-2	pending	
+U0099	健康	深層洗牙後牙齦會萎縮嗎？先搞懂退縮真相再決定	write	p-health-2	pending	
+U0100	健康	濕疹和癌症有關係嗎？癢超過幾週、擦藥沒用就要留意	write	p-health-2	pending	
+U0101	職場	離職服務證明有哪些官方範本？一般求職與機關敘薪分開選	write	p-work-1	pending	
+U0102	職場	兼職同時受僱兩家雇主時誰幫忙投保？勞保、職災與健保	write	p-work-1	pending	
+U0103	職場	尾牙費用公司可以報帳嗎？餐費、抽獎、稅金一次搞懂	write	p-work-1	pending	
+U0104	職場	公務員年終獎金怎麼算？1.5個月算法、領取資格一次搞懂	write	p-work-1	pending	
+U0105	職場	尾牙抽獎中獎要繳稅嗎？2萬元以上先扣10%	write	p-work-1	pending	
+U0106	職場	尾牙餐廳怎麼挑？先抓預算、人數和交通再選	write	p-work-1	pending	
+U0107	職場	尾牙表演節目有哪些？樂團舞團抽獎這樣排	write	p-work-1	pending	
+U0108	職場	長期照護學系的薪水大概是多少？畢業起薪先看職位	write	p-work-1	pending	
+U0109	職場	中醫診所櫃檯的薪水是多少？月薪區間一次看懂	write	p-work-1	pending	
+U0110	職場	為什麼上班就感到不舒服？先看懂身體在提醒你什麼	write	p-work-1	pending	
+U0111	職場	女僕咖啡廳的薪水是多少？時薪、抽成與排班一次看懂	write	p-work-1	pending	
+U0112	職場	勞工最早幾歲可以退休？55歲先看年資夠不夠	write	p-work-1	pending	
+U0113	職場	義大醫院護理師的薪水是多少？獎金與調薪一次看懂	write	p-work-1	pending	
+U0114	職場	如果我的薪資是 32,000 元，勞健保會扣多少錢？先看投保級距	write	p-work-1	pending	
+U0115	職場	員工堅持不保勞保怎麼辦？切結書簽了也無效	write	p-work-1	pending	
+U0116	職場	台糖工員的年薪是多少？試用期月薪加年終這樣算	write	p-work-1	pending	
+U0117	職場	永悅健康股份有限公司有哪些評價？口碑與實力一次看	write	p-work-1	pending	
+U0118	職場	藥師的月薪11萬元是常態嗎？多數人領的比你想的少	write	p-work-1	pending	
+U0119	職場	開刀房護理師好嗎？作息固定但高壓的真實日常	write	p-work-1	pending	
+U0120	職場	兼職工作可以領雙倍薪資嗎？先看這天算哪種假	write	p-work-1	pending	
+U0121	職場	月薪不到4萬，面議是違法的嗎？先搞懂再投履歷	write	p-work-1	pending	
+U0122	職場	傷病留職停薪需要哪些證明？診斷書備齊一次就通過	write	p-work-1	pending	
+U0123	職場	生病了可以被資遣嗎？先看醫療期跟能不能勝任	write	p-work-1	pending	
+U0124	職場	居服員拆帳怎麼算？先看六四拆再比時薪	write	p-work-1	pending	
+U0125	職場	醫管局醫生的薪酬表是多少？先看醫院總額怎麼漲	write	p-work-1	pending	
+U0126	職場	眷屬加保怎麼填寫？轉職換公司一次辦好不漏保	write	p-work-2	pending	
+U0127	職場	Beard Papa's工作心得是什麼？現點現做泡芙的忙碌日常	write	p-work-2	pending	
+U0128	職場	長照工作好嗎？薪水、辛苦程度和適合的人都講清楚	write	p-work-2	pending	
+U0129	職場	如何檢舉老闆沒保勞保？搞懂門檻、證據和求償再行動	write	p-work-2	pending	
+U0130	職場	職災判傷需要多少時間？從通報到給付的時間一次看懂	write	p-work-2	pending	
+U0131	職場	勝昌製藥好嗎？老廠品質、認證與買法一次看懂	write	p-work-2	pending	
+U0132	職場	安養中心的薪水大概是多少？照服員行情一次看	write	p-work-2	pending	
+U0133	職場	職業等級 3 是指哪些職業？常跑外務開小車要注意	write	p-work-2	pending	
+U0134	職場	長期照護系畢業後有哪些出路？5條路先看懂再選	write	p-work-2	pending	
+U0135	職場	離職的原因是錢太少嗎？看懂薪水背後的真心話	write	p-work-2	pending	
+U0136	職場	為什麼公司要勞健保轉出單？沒這張先別急著慌	write	p-work-2	pending	
+U0137	職場	台大麻醉護理師的薪水是多少？月薪組成一次算給你	write	p-work-2	pending	
+U0138	職場	2027年最低時薪調到多少？205元打工族先看這篇	write	p-work-2	pending	
+U0139	職場	什麼人適合做長照？耐心體力兼具的人最吃香	write	p-work-2	pending	
+U0140	職場	2027基本工資多少？月薪30900元、時薪205元一次搞懂	write	p-work-2	pending	
+U0141	職場	台大物理治療師的薪水是多少？月薪年薪一次看懂	dup		dup	與同批另一題重複（合併寫成一篇）
+U0142	職場	北捷站務員的薪水是多少？月薪上限與年薪這樣看	write	p-work-2	pending	
+U0143	職場	職場憂鬱症會導致離職嗎？好工作留不住，先看身體訊號	write	p-work-2	pending	
+U0144	職場	身體不好可以做什麼工作？先養好身體再挑適合的路	write	p-work-2	pending	
+U0145	職場	做長照需要具備哪些資格？16歲起步的入行路一次看懂	write	p-work-2	pending	
+U0146	職場	上班受傷了，可以申請哪些保險給付？一次看懂	write	p-work-2	pending	
+U0147	職場	公司會幫忙付健保費嗎？一般員工公司出6成一次看懂	write	p-work-2	pending	
+U0148	職場	什麼職業最輕鬆？先看你怕累的是身體、心還是人際	write	p-work-2	pending	
+U0149	職場	中醫診所助理的月薪是多少？看年資和工作量差很多	write	p-work-2	pending	
+U0150	職場	失業三個月可以申請什麼？五種補助一次算給你看	write	p-work-2	pending	
+U0151	居家	平價吸塵器怎麼比總成本？濾網耗材與保固費用一起算	write	p-home-1	pending	
+U0152	居家	公寓天花板水泥掉落找誰修？屋主與管委會分工看部位	write	p-home-1	pending	
+U0153	居家	廚房水管堵塞時小蘇打是否適用所有材質？先分清這幾種	write	p-home-1	pending	
+U0154	居家	衛生紙堵住馬桶要先注意哪些狀況？先別再沖水	write	p-home-1	pending	
+U0155	居家	台灣平價微波爐有哪些？兩款三千元內機型比尺寸與火力	write	p-home-1	pending	
+U0156	居家	馬桶安裝多少錢？本體、安裝工資與拆舊清運分開估	write	p-home-1	pending	
+U0157	居家	洗冷氣推薦有哪些？比較分離式、窗型與吊隱式拆洗費	write	p-home-1	pending	
+U0158	居家	記憶枕推薦有哪些？按仰睡、側睡與透氣需求挑枕	write	p-home-1	pending	
+U0159	居家	木地板多少錢？實木、海島型與超耐磨的每坪報價	write	p-home-1	pending	
+U0160	居家	冷氣移機多少錢？窗型、分離式與吊隱式拆裝費	write	p-home-1	pending	
+U0161	居家	浴室暖風機推薦有哪些？台達與Panasonic機型比較	write	p-home-1	pending	
+U0162	居家	窗簾推薦有哪些？遮光簾、紗簾與調光簾依房間挑選	write	p-home-1	pending	
+U0163	居家	沙發推薦有哪些？直排、L型與模組沙發的挑選重點	write	p-home-1	pending	
+U0164	居家	微波爐推薦有哪些？轉盤式與平台式熱門機型比較	write	p-home-1	pending	
+U0165	居家	冷氣安裝推薦有哪些？機型和師傅怎麼選？	write	p-home-1	pending	
+U0166	居家	泥作打底多少錢？按坪比較牆面粗底、地面找平與加項	write	p-home-1	pending	
+U0167	居家	冷氣清洗推薦有哪些？比較分離式拆洗範圍與到府費用	dup		dup	與同批另一題重複（合併寫成一篇）
+U0168	居家	富及第 哪一國？美國品牌起源與台灣代理售後	write	p-home-1	pending	
+U0169	居家	油漆推薦有哪些？按牆面選水性乳膠漆或水性水泥漆	write	p-home-1	pending	
+U0170	居家	隆美窗簾多少錢？同尺寸比較遮光簾、調光簾與安裝費	write	p-home-1	pending	
+U0171	居家	HOLA是台灣的品牌嗎？特力集團旗下家居品牌	write	p-home-1	pending	
+U0172	居家	LG微波爐好用嗎？兩種容量的火力與日常清潔	write	p-home-1	pending	
+U0173	居家	德泰床墊的保固期限是多久？床面與彈簧結構分開算	write	p-home-1	pending	
+U0174	居家	特力屋冷氣安裝費用是多少？基本施工與追加費用	write	p-home-1	pending	
+U0175	居家	Sealy是什麼？美國席伊麗品牌與彈簧床系列	write	p-home-1	pending	
+U0176	居家	Sealy床墊好嗎？試躺比較支撐、睡感與保用條件	write	p-home-1	pending	
+U0177	居家	Lunio枕頭好用嗎？可調枕芯高度與記憶棉支撐	write	p-home-2	pending	
+U0178	居家	電子熱水器有哪些推薦？儲熱式容量、用水量與安裝	write	p-home-2	pending	
+U0179	居家	退租清潔多少錢？按人時或整戶報價，點交看租約	write	p-home-2	pending	
+U0180	居家	外牆防水施工多少錢？塗層與打除磁磚的每坪報價差異	write	p-home-2	pending	
+U0181	居家	Dreame 哪國品牌？中國追覓與台灣授權代理	write	p-home-2	pending	
+U0182	居家	油漆需要證照嗎？區分牆面粉刷、固定隔間與高處作業	write	p-home-2	pending	
+U0183	居家	想窩的床墊價格是多少？標準尺寸售價與配送加價	write	p-home-2	pending	
+U0184	居家	想窩床墊有什麼缺點？交期、搬運重量及試睡限制	write	p-home-2	pending	
+U0185	居家	如何清理 Dyson 吸塵機？	write	p-home-2	pending	
+U0186	居家	水電工到府的車馬費怎麼算？檢測費與施工折抵方式	write	p-home-2	pending	
+U0187	居家	洗衣機脫水不平衡原因有哪些？先查負載、機腳和安裝	write	p-home-2	pending	
+U0188	居家	員林垃圾車時間表怎麼查？先看里別與路線	write	p-home-2	pending	
+U0189	居家	屏東垃圾場開放時間先確認，機場北路自行載運這樣丟	write	p-home-2	pending	
+U0190	居家	瓦斯一個月幾度正常？先看人數與洗澡開伙習慣	write	p-home-2	pending	
+U0191	居家	直立洗衣機洗衣精倒哪？手動洗劑盒與自動投入怎麼分	write	p-home-2	pending	
+U0192	居家	滾筒洗衣機濾網在哪？從機身下方找排水蓋	write	p-home-2	pending	
+U0193	居家	石牌垃圾車時間怎麼查？住石牌路二段先看這幾站	write	p-home-2	pending	
+U0194	居家	中壢垃圾場開放時間？家戶垃圾定點怎麼去	write	p-home-2	pending	
+U0195	居家	嘉義縣垃圾車時間查詢：先看鄉鎮，別等錯車	write	p-home-2	pending	
+U0196	居家	高雄哪裡可以丟垃圾？先看清運點時間再出門倒	write	p-home-2	pending	
+U0197	居家	浴室防水工程多少錢？地面按坪、整間按施工範圍估價	write	p-home-2	pending	
+U0198	居家	杯子收納方法：杯子太多放不下？這樣分層收剛剛好	write	p-home-2	pending	
+U0199	居家	衣服曬多久會乾？看天氣厚度與通風這樣抓時間	write	p-home-2	pending	
+U0200	居家	冰箱一天幾度電？用年耗電標示換算每天用量	write	p-home-2	pending	
+U0201	居家與生活	如何更改家用 WiFi 密碼？路由器設定與裝置重連	write	p-life-1	pending	
+U0202	居家與生活	桃園污水下水道工程一定要做嗎？公告後六個月接管	write	p-life-1	pending	
+U0203	居家與生活	雲手機是什麼？遠端Android、使用情境與限制	write	p-life-1	pending	
+U0204	居家與生活	Vertu手機為什麼貴？特殊用料、手工工序與禮賓服務	write	p-life-1	pending	
+U0205	居家與生活	禮拜六有垃圾車嗎？台北、高雄與金門清運差異	write	p-life-1	pending	
+U0206	居家與生活	中性洗衣精有哪些？看懂商品標示與羊毛絲質的洗法	write	p-life-1	pending	
+U0207	居家與生活	護衣精是洗衣精嗎？柔軟護衣精的用途與洗衣槽放法	write	p-life-1	pending	
+U0208	居家與生活	屏東光南營業時間到幾點？永福店電話、地址與換貨須知	write	p-life-1	pending	
+U0209	居家與生活	優格機值得買嗎？常吃優格的人最能感受到差別	write	p-life-1	pending	
+U0210	居家與生活	好市多澳洲植物精油香皂好用嗎？清爽耐用但乾肌先想清楚	write	p-life-1	pending	
+U0211	居家與生活	淨淨洗衣精好用嗎？按壓省量又適合室內晾衣的人	write	p-life-1	pending	
+U0212	居家與生活	手持縫紉機好用嗎？小修補堪用但厚布與收尾是罩門	write	p-life-1	pending	
+U0213	居家與生活	蘋果筆記型電腦好用嗎？學生與上班族怎麼選才不後悔	write	p-life-1	pending	
+U0214	居家與生活	眠豆腐適合舊床架嗎？先量床框內徑再看底部支撐	write	p-life-1	pending	
+U0215	居家與生活	眠豆腐試睡取回和保固一樣嗎？百晚退貨與十年保固各有條件	write	p-life-1	pending	
+U0216	居家與生活	補發社區磁扣後怎麼確認舊的失效？請管理員核對停用紀錄	write	p-life-1	pending	
+U0217	居家與生活	塑膠塗層發黏怎麼處理？清完復黏或破損就考慮換件	write	p-life-1	pending	
+U0218	居家與生活	洗衣機換水管和修桶槽漏水差在哪？報價先對零件和工資	write	p-life-1	pending	
+U0219	居家與生活	掃拖機器人怎麼選才會避開地毯？找地毯迴避與禁區	write	p-life-1	pending	
+U0220	居家與生活	洗銀水能重複使用嗎？先看回倒、效期與更換標示	write	p-life-1	pending	
+U0221	居家與生活	3COINS袋搭台灣虎航怎麼查限重？看官網與袋款標示	write	p-life-1	pending	
+U0222	居家與生活	大金冷氣不能開怎麼報修？官網登記或打客服	write	p-life-1	pending	
+U0223	居家與生活	日立冷氣無法開機怎麼查故障碼？用型號洽原廠	write	p-life-1	pending	
+U0224	居家與生活	中華電信手機市話轉接差在哪？條件與收費不同	write	p-life-1	pending	
+U0225	居家與生活	錢鼠和老鼠叫聲差在哪？錢鼠較常有短促嘰聲	write	p-life-1	pending	
+U0226	居家與生活	修熱水器漏水怎麼報價？分清檢測費、零件與工資	write	p-life-2	pending	
+U0227	居家與生活	眼鏡行蔡司報價含什麼？先問鏡片單雙片、鏡框與驗光	write	p-life-2	pending	
+U0228	居家與生活	FSK 冰鑽有哪些型號與透光率？兩系列前擋候選款比較	write	p-life-2	pending	
+U0229	居家與生活	停水恢復後流黃水怎麼辦？先停飲、排水與通報	write	p-life-2	pending	
+U0230	居家與生活	停水時馬桶怎麼沖？桶水直倒先備約4到8公升	write	p-life-2	pending	
+U0231	居家與生活	冷藏室不夠冷怎麼查？先量溫度，再看門封與風口	write	p-life-2	pending	
+U0232	居家與生活	台北市衣架怎麼丟？純鐵和純塑膠回收，木製走一般垃圾	write	p-life-2	pending	
+U0233	居家與生活	白衣用含氯漂白水反而變黃？先查布料、濃度與水中鐵質	write	p-life-2	pending	
+U0234	居家與生活	不鏽鋼三合一浪板價差在哪？先看鋼種、板厚和夾層	write	p-life-2	pending	
+U0235	居家與生活	烤漆鋼板浪板按坪還是按長度？買料與施工算法不同	write	p-life-2	pending	
+U0236	居家與生活	排水堵塞要告知師傅用過什麼嗎？報品名、用量與時間	write	p-life-2	pending	
+U0237	居家與生活	彩色衣物怎麼分含氧漂白和清潔？對照洗標與用途	write	p-life-2	pending	
+U0238	居家與生活	馬桶和地排一起堵住報修哪條管？查共用排水管	write	p-life-2	pending	
+U0239	居家與生活	家用靜電消除器要接地嗎？導電式靠接地，離子式靠中和	write	p-life-2	pending	
+U0240	居家與生活	電視只有YouTube不能播？用同網路與手機熱點交叉測試	write	p-life-2	pending	
+U0241	居家與生活	好市多Shark吸塵器評價哪裡看？從台灣商品頁找同型號	write	p-life-2	pending	
+U0242	居家與生活	Shark CS150TWAE有實測嗎？先看同型號評價和拆裝	write	p-life-2	pending	
+U0243	居家與生活	國際牌免治馬桶座能預約原廠安裝嗎？看訂單與場勘條件	write	p-life-2	pending	
+U0244	居家與生活	國際牌免治馬桶不噴水怎麼辦？先查著座感應與進水	write	p-life-2	pending	
+U0245	居家與生活	Ogula小倉產品去哪修？聯絡客服安排土城送修	write	p-life-2	pending	
+U0246	居家與生活	Ogula小倉有旗艦店嗎？官網與電商都有	write	p-life-2	pending	
+U0247	居家與生活	連續印章補墨管怎麼認？核對印殼型號與接口	write	p-life-2	pending	
+U0248	居家與生活	無塗層不沾鍋怎麼挑？比較碳鋼、鑄鐵與不鏽鋼	write	p-life-2	pending	
+U0249	居家與生活	清潔隊免費抽水肥有何限制？先查化糞池地址與次數	write	p-life-2	pending	
+U0250	居家與生活	中信金融管理學院是大學嗎？辨認校名、學制與學位	write	p-life-2	pending	
+U0251	居家與生活	iPhone Air 是什麼？輕薄機身、相機與 eSIM 差別	write	p-life-3	pending	
+U0252	居家與生活	新莊戶政事務所幾點上班？本所與福營辦事處時間地址	write	p-life-3	pending	
+U0253	居家與生活	LINE 不見了如何恢復？找回圖示、帳號與聊天備份	write	p-life-3	pending	
+U0254	居家與生活	新北市清潔隊幾點上班？區隊聯絡與垃圾車時間怎麼查	write	p-life-3	pending	
+U0255	居家與生活	戶籍電話是什麼？銀行與學校表單怎麼填寫	write	p-life-3	pending	
+U0256	居家與生活	中壢戶政事務所營業時間到幾點？午休服務與假日結婚登記	write	p-life-3	pending	
+U0257	居家與生活	高雄有什麼大學？公私立大學、科大與校區查法	write	p-life-3	pending	
+U0258	居家與生活	戶政事務所營業時間到幾點？平日與午休窗口查法	dup		dup	與同批另一題重複（合併寫成一篇）
+U0259	居家與生活	LINE 告白方法怎麼用？說清心意並給對方時間	write	p-life-3	pending	
+U0260	居家與生活	英文May怎麼分辨月份和可能性？先看句中位置	write	p-life-3	pending	
+U0261	居家與生活	寶島與小林配鏡心得哪裡看？回讀兩篇Dcard紀錄	write	p-life-3	pending	
+U0262	居家與生活	三家眼鏡保固差在哪？寶島半年、得恩堂一年	write	p-life-3	pending	
+U0263	居家與生活	台中購物節App審核中是什麼？兌獎資料仍在核對	write	p-life-3	pending	
+U0264	居家與生活	車站關門後哪裡找公用電話？先查站外與醫院急診外	write	p-life-3	pending	
+U0265	居家與生活	超商補印瓦斯帳單要輸入什麼？備妥用戶號碼和核對資料	write	p-life-3	pending	
+U0266	居家與生活	公立殯儀館本市與外縣市費率會不同嗎？看亡者戶籍	write	p-life-3	pending	
+U0267	居家與生活	兵籍調查後去哪查入伍梯次？問戶籍地公所役政	write	p-life-3	pending	
+U0268	居家與生活	Q哥會員忘記登入資訊怎麼辦？官網重設或找客服	write	p-life-3	pending	
+U0269	居家與生活	懷愛館景行樓哪裡買飲食？看販賣機和館區超商	write	p-life-3	pending	
+U0270	居家與生活	東森購物客服全天都有專人嗎？官方列有全天客服專線	write	p-life-3	pending	
+U0271	居家與生活	中華電信Disney+續約誰適用？指定資費可綁舊帳戶	write	p-life-3	pending	
+U0272	居家與生活	7-ELEVEN中獎通知去哪查？官網或財政部兌獎App	write	p-life-3	pending	
+U0273	居家與生活	南港CITYLINK停車發票在哪登錄？繳費機先掃描再付款	write	p-life-3	pending	
+U0274	居家與生活	TPASS 實體卡遺失後能不能退剩餘月票費？記名掛失	write	p-life-3	pending	
+U0275	居家與生活	好市多線上優惠券為什麼無法使用？先查商品與會員資格	write	p-life-3	pending	
+U0276	居家與生活	水費有漲價嗎？怎麼用現行費率核對帳單	write	p-life-3	pending	
+U0277	居家與生活	郵局外勤好考嗎？筆試、體能和口試怎麼準備	write	p-life-4	pending	
+U0278	居家與生活	豐原定點垃圾車時間怎麼查？假日定點先這樣確認	write	p-life-4	pending	
+U0279	居家與生活	郵局週六營業時間怎麼查？哪些局有開、開到幾點	write	p-life-4	pending	
+U0280	居家與生活	郵局禮拜六有開嗎？寄件、領取與儲匯怎麼確認	write	p-life-4	pending	
+U0281	居家與生活	水費多少才合理？用水度數、水表口徑與計費差異	write	p-life-4	pending	
+U0282	居家與生活	水源保育與回饋費是什麼？水費裡這筆錢用在哪	write	p-life-4	pending	
+U0283	居家與生活	租屋網路推薦這樣選固定寬頻與行動網路怎麼挑	write	p-life-4	pending	
+U0284	居家與生活	淡水嘉廬婚禮費用怎麼算？桌菜、證婚與場地安排	write	p-life-4	pending	
+U0285	居家與生活	水舞生活會館單次費用多少？贈券面額與散客票價的差別	write	p-life-4	pending	
+U0286	居家與生活	中華電信光世代降速費用怎麼算？一次性異動費、補繳與新月租	write	p-life-4	pending	
+U0287	居家與生活	電吉他課程費用怎麼算？一對一、雙人班與教材費	write	p-life-4	pending	
+U0288	居家與生活	遠傳國際電話費用怎麼算？一般直撥與經濟型按時段計費	write	p-life-4	pending	
+U0289	居家與生活	中華電信 Wi-Fi 熱點費用怎麼算？計時與月繳比較	write	p-life-4	pending	
+U0290	居家與生活	中華電信一號多機的費用怎麼算？穿戴裝置月租與設定費	write	p-life-4	pending	
+U0291	居家與生活	收納師證照費用怎麼算？從學費到接案收入一次看懂	write	p-life-4	pending	
+U0292	居家與生活	一般家庭用水費用：兩個月帳單這樣看就懂	write	p-life-4	pending	
+U0293	居家與生活	清明連假放幾天？4天連休掃墓出遊都好排	write	p-life-4	pending	
+U0294	居家與生活	2027年連假有哪些？116年行事曆9個連假一次看	write	p-life-4	pending	
+U0295	居家與生活	228連假放幾天？3天連休這樣請假直接變9天	write	p-life-4	pending	
+U0296	居家與生活	北半球電競館費用怎麼算？包廂與低消一次看懂	write	p-life-4	pending	
+U0297	居家與生活	北都有線電視費用多少？月費、裝機費一次算給你看	write	p-life-4	pending	
+U0298	居家與生活	中華電信光纖費用這樣看，雙向500M千元有找	write	p-life-4	pending	
+U0299	居家與生活	搬家帶什麼？隨身包、打掃工具和打包材料一次備齊	write	p-life-4	pending	
+U0300	科學	暗光鳥的叫聲去哪找？聽夜鷺飛過頭頂的沙啞短音	write	x-sci-1	pending	
+U0301	科學	貿易文件PCE和PCS分別是什麼單位？發票與報關代碼	write	x-sci-1	pending	
+U0302	科學	樓上腳步聲造成噪音可以循哪些正式管道協調？順序這樣排	write	x-sci-1	pending	
+U0303	科學	帶孩子看恐龍展要怎麼安排？科博館骨架與百果山戶外模型	write	x-sci-1	pending	
+U0304	科學	林口貓村景觀公園怎麼去？機捷到林口站後轉搭計程車	write	x-sci-1	pending	
+U0305	科學	蟑螂一次生幾顆蛋？德國與美洲蟑螂的卵鞘差異	write	x-sci-1	pending	
+U0306	科學	蟑螂是完全變態嗎？從卵到若蟲與成蟲都沒有蛹期	write	x-sci-1	pending	
+U0307	科學	什麼動物吃蟑螂？壁虎、喇牙與蚰蜒的捕食習性	write	x-sci-1	pending	
+U0308	科學	蟑螂為什麼不會滅絕？藏身、卵鞘與隨貨物遷移	write	x-sci-1	pending	
+U0309	科學	蟑螂什麼時候滅絕？從化石年代看今天的居家蟑螂	write	x-sci-1	pending	
+U0310	科學	蟑螂多久生一次？卵鞘、孵化和若蟲長大是不同時間	write	x-sci-1	pending	
+U0311	科學	蟑螂為什麼會出現？食物、水分與藏身處怎麼查	write	x-sci-1	pending	
+U0312	科學	肉牛要養多久才出欄？乳公牛和安格斯黃牛的飼養期	write	x-sci-1	pending	
+U0313	科學	地下莖植物有哪些？從芽、節和切面區分根莖與塊莖	write	x-sci-1	pending	
+U0314	科學	台灣常見的豆科植物有哪些？常見食用豆類、綠肥與相思樹	write	x-sci-1	pending	
+U0315	科學	仙人掌和多肉植物差在哪裡？從刺座辨認仙人掌	write	x-sci-1	pending	
+U0316	科學	蚯蚓會吃植物的根嗎？多吃腐爛植物，通常不啃健康活根	write	x-sci-1	pending	
+U0317	科學	螞蟻為什麼怕肥皂水？擦掉工蟻留下的氣味路徑	write	x-sci-1	pending	
+U0318	科學	如何養螞蟻，避免牠們逃出蟻巢？	write	x-sci-1	pending	
+U0319	科學	蟑螂喜歡什麼顏色？夜間活動與陰暗藏身處更相關	write	x-sci-1	pending	
+U0320	科學	螞蟻怕橡皮筋嗎？糖罐換密封容器並擦掉糖漬	write	x-sci-1	pending	
+U0321	科學	螳螂會吃蟑螂嗎？能否捕食取決於體型和活動位置	write	x-sci-1	pending	
+U0322	科學	雙子葉植物有哪些？玫瑰與黃豆的葉脈和子葉特徵	write	x-sci-1	pending	
+U0323	科學	蟑螂是爬蟲類嗎？從觸角和三對腳辨認昆蟲	write	x-sci-1	pending	
+U0324	科學	馬達加斯加蟑螂價格怎麼看？買之前先分清個體與飼養成本	write	x-sci-1	pending	
+U0325	科學	2026 雙子座流星雨什麼時候看？極大期時間與方位一次懂	write	x-sci-1	pending	
+U0326	科學	蟑螂怕水嗎？真相是牠愛潮濕，肥皂水才有用	write	x-sci-1	pending	
+U0327	科學	杜比亞蟑螂哪裡買？守宮活餌通路與用品價格一次看懂	write	x-sci-1	pending	
+U0328	科學	寵物水獺價格有多高？台灣不能買的原因一次看懂	write	x-sci-1	pending	
+U0329	科學	蟑螂可以多久不吃東西？關鍵在有沒有水喝	write	x-sci-1	pending	
+U0330	科學	海蟑螂蟑螂差別在哪？腳的數量先露餡	write	x-sci-1	pending	
+U0331	科學	會飛的螞蟻怕什麼？關燈、關窗加水盆最有用	write	x-sci-1	pending	
+U0332	科學	歐洲有蟑螂嗎？德國蟑螂其實從亞洲搭便車過去	write	x-sci-1	pending	
+U0333	科學	苔蘚植物有維管束嗎？沒有，但它有自己的送水方法	write	x-sci-1	pending	
+U0334	科學	蟑螂睡覺時間在白天，晚上才是牠覓食的時候	write	x-sci-1	pending	
+U0335	科學	蟑螂奶是什麼？太平洋甲蟑體內晶體的真相	write	x-sci-1	pending	
+U0336	科學	蟑螂可以養嗎？當寵物和當飼料，價錢差很多	write	x-sci-1	pending	
+U0337	科學	CAM植物有哪些？仙人掌、鳳梨、蘭花都是，晚上呼吸省水又耐旱	write	x-sci-1	pending	
+U0338	科學	菇類是植物嗎？不會動卻自成一界的真菌親戚	write	x-sci-1	pending	
+U0339	科學	真菌是植物嗎？長得像植物，其實是自成一界的生命	write	x-sci-1	pending	
+U0340	科學	青蛙吃螞蟻嗎？小嘴蛙愛吃、紅螞蟻卻可能咬痛牠	write	x-sci-1	pending	
+U0341	科學	螞蟻會咬電線嗎？家裡插座冒出蟻群先做這幾件事	write	x-sci-1	pending	
+U0342	科學	糖廠為什麼沒有螞蟻？其實是環境讓牠們待不住	write	x-sci-1	pending	
+U0343	科學	桑科植物有哪些？桑樹跟榕樹一次認清楚	write	x-sci-1	pending	
+U0344	科學	大王具足蟲是蟑螂嗎？深海巨蟲身分一次說清楚	write	x-sci-1	pending	
+U0345	科學	蟑螂會吃植物嗎？盆栽葉子被啃與藏身原因一次看清	write	x-sci-1	pending	
+U0346	科學	薔薇科植物有哪些？從玫瑰蘋果到梅櫻一次認清	write	x-sci-1	pending	
+U0347	科學	蟑螂不吃什麼？幾乎什麼都吃，防堵要從斷水斷食下手	write	x-sci-1	pending	
+U0348	科學	植物有內分泌系統嗎？沒有腺體靠荷爾蒙傳訊號	write	x-sci-1	pending	
+U0349	科學	海草是植物嗎？會開花結果的海底草皮真相	write	x-sci-1	pending	
+U0350	科技	台灣使用者用NAVER Map 的基本功能需要註冊嗎？免登入功能	write	p-tech-1	pending	
+U0351	科技	Adobe取消後能退款嗎？從首購日期與合約類型查資格	write	p-tech-1	pending	
+U0352	科技	中華電信4G吃到飽怎麼續約？月租499元的限速與申辦期限	write	p-tech-1	pending	
+U0353	科技	PowerPoint範本和簡報差在哪？POTX與PPTX用法	write	p-tech-1	pending	
+U0354	科技	特力屋網購商品怎麼退貨？從會員訂單申請並查退款	write	p-tech-1	pending	
+U0355	科技	Azure OpenAI與ChatGPT差在哪？模型服務和對話	write	p-tech-1	pending	
+U0356	科技	如何讀取YouTube公開逐字稿並選擇字幕語言？手機與電腦	write	p-tech-1	pending	
+U0357	科技	PCIe5.0裝置插進4.0插槽會怎樣？連線速度與通道數	write	p-tech-1	pending	
+U0358	科技	私人影片的擁有者可如何用官方功能授權一位觀看者？指定帳戶	write	p-tech-1	pending	
+U0359	科技	除了晶圓製造，輝達產品還有哪些封裝與組裝環節？從晶片到系統	write	p-tech-1	pending	
+U0360	科技	中華電信已申告故障後在哪裡查處理進度？故障報修入口	write	p-tech-1	pending	
+U0361	科技	海外買的 Insta360 能否在台灣從序號查保固？查詢方式	write	p-tech-1	pending	
+U0362	科技	LINE台灣有客服電子信箱嗎？公開地址與帳號申訴入口	write	p-tech-1	pending	
+U0363	科技	Illustrator方向鍵移不動物件？先查鍵盤增量	write	p-tech-1	pending	
+U0364	科技	Excel 自己寫的巨集要儲存成什麼檔型才會留下？選 XLSM	write	p-tech-1	pending	
+U0365	科技	如何把 iPhone 主畫面的 App 分類整理？這樣排找起來最快	write	p-tech-1	pending	
+U0366	科技	泰國與台灣電源頻率不同，哪些家電不能直接帶去用？	write	p-tech-1	pending	
+U0367	科技	用 Apple Pay 搭捷運可搭配通勤月票嗎？北捷扣款方式	write	p-tech-1	pending	
+U0368	科技	iPhone 錄影選哪種格式？高效率與最相容的播放差異	write	p-tech-1	pending	
+U0369	科技	正淩法說會簡報去哪裡查？用公司代號找歷次檔案與影片	write	p-tech-1	pending	
+U0370	科技	iPad Pro 電池維修價格去哪查？蘋果官網估價步驟	write	p-tech-1	pending	
+U0371	科技	LINE用藍牙耳機通話時音量可到哪裡調整？先按手機音量鍵	write	p-tech-1	pending	
+U0372	科技	還能匯出舊的 LINE VOOM 貼文嗎？期限已過無法補申請	write	p-tech-1	pending	
+U0373	科技	玻纖布會用於哪些電子材料或其他產業？電路板與船體補強	write	p-tech-1	pending	
+U0374	科技	Facebook 要求登入怎麼查公告？兩個免登入的官方入口	write	p-tech-1	pending	
+U0375	科技	歐洲多國旅遊怎麼買網路？比較旅遊 eSIM 與原號漫遊計價	write	p-tech-2	pending	
+U0376	科技	台哥大續約優惠有哪些？月租流量、單門號與搭機比較	write	p-tech-2	pending	
+U0377	科技	遠傳門號怎麼查？網內外判定與名下門號帳務查法	write	p-tech-2	pending	
+U0378	科技	耳麥推薦有哪些？固定開會與走動通話的選擇	write	p-tech-2	pending	
+U0379	科技	台灣大哥大企業方案怎麼查？用公司統編查員工優惠	write	p-tech-2	pending	
+U0380	科技	中華電信方案怎麼查？查現有合約與比較新辦續約資費	write	p-tech-2	pending	
+U0381	科技	iphone14 多少錢？各容量中古機與福利品價格整理	write	p-tech-2	pending	
+U0382	科技	中華電信續約優惠有哪些？5G贈點方案與月租流量比較	write	p-tech-2	pending	
+U0383	科技	遠傳攜碼優惠有哪些？4G吃到飽與5G方案比較	write	p-tech-2	pending	
+U0384	科技	台灣大哥大攜碼優惠有哪些？4G低用量與吃到飽方案比較	dup		dup	與同批另一題重複（合併寫成一篇）
+U0385	科技	行充推薦有哪些？10,000mAh快充與磁吸款怎麼選	write	p-tech-2	pending	
+U0386	科技	google 雲端多少錢？免費15GB與Google One方案月費	write	p-tech-2	pending	
+U0387	科技	莫名收到信用卡驗證碼簡訊該怎麼辦？查銀行交易並通報	write	p-tech-2	pending	
+U0388	科技	Threads 誰創的？Meta旗下Instagram團隊	write	p-tech-2	pending	
+U0389	科技	Gmail 的大量寄信上限是多少？依帳號與收件人數判斷	write	p-tech-2	pending	
+U0390	科技	電腦可以用小尾巴嗎？核對USB接頭與耳機輸出設定	write	p-tech-2	pending	
+U0391	科技	記憶體需求為什麼會增加？AI伺服器的高頻寬與容量需求	write	p-tech-2	pending	
+U0392	科技	Switch OLED 差異在哪？和一般版、Lite 有什麼不同？	write	p-tech-2	pending	
+U0393	科技	中華電信企業優惠有哪些？員眷和公司怎麼申請？	write	p-tech-2	pending	
+U0394	科技	第四台網路多少錢？單辦網路與搭電視怎麼算？	write	p-tech-2	pending	
+U0395	科技	可以用 LINE Pay 的餐廳有哪些？麥當勞與地圖查店	write	p-tech-2	pending	
+U0396	科技	遠傳基地台怎麼查？通傳會設置資料與遠傳涵蓋地圖	write	p-tech-2	pending	
+U0397	科技	IG 貼文影片可以放多長？Reel 與輪播的片長規則	write	p-tech-2	pending	
+U0398	科技	筆電不充電可以撐多久？耗電量、使用情境與電池容量	write	p-tech-2	pending	
+U0399	科技	HyperX 麥克風推薦嗎？單人直播與雙人訪談的收音	write	p-tech-2	pending	
+U0400	命理	生命靈數手鍊如何分辨天然礦石、染色與玻璃？看孔口與裂紋	skip		skip	命理與民俗運勢說法，無官方依據可引用
+U0401	命理	食指、無名指長度的比例在研究中怎麼量？	skip		skip	命理與民俗運勢說法，無官方依據可引用
+U0402	命理	女生手上有痣代表什麼意思？掌心手指一次看懂	skip		skip	命理與民俗運勢說法，無官方依據可引用
+U0403	命理	捕蠅草在風水上代表什麼？守財擋煞的說法與擺放眉角一次看懂	skip		skip	命理與民俗運勢說法，無官方依據可引用
+U0404	命理	民國34年出生現在幾歲？週歲虛歲這樣算才不會搞錯	skip		skip	命理與民俗運勢說法，無官方依據可引用
+U0405	命理	月老可以下午拜嗎？下午去也靈驗的時段與拜法一次說清楚	skip		skip	命理與民俗運勢說法，無官方依據可引用
+U0406	命理	右下巴有痣的女生命運如何？領導運與不動產一次看懂	skip		skip	命理與民俗運勢說法，無官方依據可引用
+U0407	命理	發財水要放在哪？擺對角落，元宵後喝掉才有效	skip		skip	命理與民俗運勢說法，無官方依據可引用
+U0408	命理	平安符可以戴多久？一年到期前記得回廟充電	skip		skip	命理與民俗運勢說法，無官方依據可引用
+U0409	命理	有錢人的鼻子有什麼特徵？看鼻樑鼻頭就知道	skip		skip	命理與民俗運勢說法，無官方依據可引用
+U0410	命理	怎麼知道自己的太歲？3個步驟對出生年就知道	skip		skip	命理與民俗運勢說法，無官方依據可引用
+U0411	命理	掌紋不明顯代表什麼意思？先看這幾條線再對照生活	skip		skip	命理與民俗運勢說法，無官方依據可引用
+U0412	命理	眉毛太長在命理上代表什麼？長壽又重情的說法一次看懂	skip		skip	命理與民俗運勢說法，無官方依據可引用
+U0413	命理	多痣的女人有什麼特點？看位置比看數量更準	skip		skip	命理與民俗運勢說法，無官方依據可引用
+U0414	命理	福智點燈的費用是多少？傳燈寺月捐與刻名一次說清楚	skip		skip	命理與民俗運勢說法，無官方依據可引用
+U0415	命理	夢見和家人吃大餐是什麼意思？財運、貴人與關係一次看懂	skip		skip	命理與民俗運勢說法，無官方依據可引用
+U0416	命理	虎爺咬錢是什麼意思？虎爺幫你把財咬回來的說法	skip		skip	命理與民俗運勢說法，無官方依據可引用
+U0417	命理	女生眼睛的面相特點是什麼？看眼型懂個性與感情	skip		skip	命理與民俗運勢說法，無官方依據可引用
+U0418	命理	女生眼睛大是什麼意思？黑眼珠比例、個性說法一次看懂	skip		skip	命理與民俗運勢說法，無官方依據可引用
+U0419	命理	頭頂長痣代表什麼意思？位置不同，運勢說法也差很多	skip		skip	命理與民俗運勢說法，無官方依據可引用
+U0420	命理	哪個星座最情緒化？雙魚座最敏感，3種情緒反應一次看懂	skip		skip	命理與民俗運勢說法，無官方依據可引用
+U0421	命理	夢見親戚是什麼意思？人緣、貴人與家庭訊號一次看懂	skip		skip	命理與民俗運勢說法，無官方依據可引用
+U0422	命理	12星座誰最兇？牡羊奪冠天蠍獅子緊追在後	skip		skip	命理與民俗運勢說法，無官方依據可引用
+U0423	命理	藥師燈有哪些推薦的燈型？4種材質一次看懂怎麼挑	skip		skip	命理與民俗運勢說法，無官方依據可引用
+U0424	命理	拜文昌帝君要準備多少粽子？1顆就夠了嗎	skip		skip	命理與民俗運勢說法，無官方依據可引用
+U0425	命理	藏曆剪髮吉凶日是哪一天？7月、8月好日子一次看懂	skip		skip	命理與民俗運勢說法，無官方依據可引用
+U0426	命理	男人右嘴角上方有痣代表什麼意思？飛黃騰達還是口福好？	skip		skip	命理與民俗運勢說法，無官方依據可引用
+U0427	命理	王母娘娘可以求什麼？姻緣健康財運一次說清楚	skip		skip	命理與民俗運勢說法，無官方依據可引用
+U0428	命理	手粗糙的女生命理如何？操勞手其實很有福氣	skip		skip	命理與民俗運勢說法，無官方依據可引用
+U0429	命理	中壇元帥的供品應該準備什麼？甜食水果這樣挑	skip		skip	命理與民俗運勢說法，無官方依據可引用
+U0430	命理	冰箱擺放在哪些位置有禁忌？6個位置先看懂再擺	skip		skip	命理與民俗運勢說法，無官方依據可引用
+U0431	命理	女人右太陽穴有痣代表什麼？夫妻、財運一次說清楚	skip		skip	命理與民俗運勢說法，無官方依據可引用
+U0432	命理	「三年一閏，好歹照輪」是什麼意思？好運壞運都會輪到你	skip		skip	命理與民俗運勢說法，無官方依據可引用
+U0433	命理	拜拜時鳳梨有什麼好處？旺來寓意、挑選和擺法一次看懂	skip		skip	命理與民俗運勢說法，無官方依據可引用
+U0434	命理	神明燈有哪些禁忌？24小時長明最容易忽略的5件事	skip		skip	命理與民俗運勢說法，無官方依據可引用
+U0435	命理	耳垂大一定有錢嗎？面相說法與現實差在哪	skip		skip	命理與民俗運勢說法，無官方依據可引用
+U0436	命理	薑荷花在風水上代表什麼？謙和帶旺、火氣要剛剛好	skip		skip	命理與民俗運勢說法，無官方依據可引用
+U0437	命理	每個人都有元神嗎？答案跟你想的不一樣	skip		skip	命理與民俗運勢說法，無官方依據可引用
+U0438	命理	卡到陰不處理會怎樣？民俗說法會愈來愈不順	skip		skip	命理與民俗運勢說法，無官方依據可引用
+U0439	命理	人中不明顯的女人代表什麼？面相說子女緣與晚年這樣看	skip		skip	命理與民俗運勢說法，無官方依據可引用
+U0440	命理	撒鹽可以去霉運嗎？3分鐘鹽洗手，換個心情重新開始	skip		skip	命理與民俗運勢說法，無官方依據可引用
+U0441	命理	希臘腳是什麼命？第二根腳趾長的人天生帶藝術命	skip		skip	命理與民俗運勢說法，無官方依據可引用
+U0442	命理	海鹽可以招財嗎？擺對位置比擺得多更重要	skip		skip	命理與民俗運勢說法，無官方依據可引用
+U0443	命理	為什麼達摩不能放在臥室？關鍵在開眼與擺位	skip		skip	命理與民俗運勢說法，無官方依據可引用
+U0444	命理	發財水是什麼？過年討吉利的金庫水這樣用才順	skip		skip	命理與民俗運勢說法，無官方依據可引用
+U0445	命理	哪個 MBTI 測試最準確？免費和正式版這樣挑才不會白做	skip		skip	命理與民俗運勢說法，無官方依據可引用
+U0446	命理	廣藿香精油可以招財嗎？先搞懂香氣、用法跟期待	skip		skip	命理與民俗運勢說法，無官方依據可引用
+U0447	命理	女命幾兩重好？三兩八最剛好，六兩以上才是上等命	skip		skip	命理與民俗運勢說法，無官方依據可引用
+U0448	命理	如何知道自己的面相？對照5處特徵就看懂	skip		skip	命理與民俗運勢說法，無官方依據可引用
+U0449	命理	龜背芋有哪些風水禁忌？避開這些位置才聚氣又好養	skip		skip	命理與民俗運勢說法，無官方依據可引用
+U0450	商業	飯店為什麼總是那麼香？揭祕頂級飯店香氛的科學、技術與空間美學	skip		skip	品牌、企業與商場介紹，屬業配感題目，無官方依據可引用
+U0451	商業	福岡好市多有幾家？久山店、北九州店、小郡店交通與必買家電零食全解析	skip		skip	品牌、企業與商場介紹，屬業配感題目，無官方依據可引用
+U0452	商業	揭祕地產巨頭：九龍建業老闆的神祕面紗與商業帝國	skip		skip	品牌、企業與商場介紹，屬業配感題目，無官方依據可引用
+U0453	商業	經典零食大解密：湖池屋是台灣的嗎？揭開卡辣姆久背後的台日合作傳奇與歷史故事	skip		skip	品牌、企業與商場介紹，屬業配感題目，無官方依據可引用
+U0454	商業	台北東區SOGO忠孝與復興館大解密！捷運BR4、綠色與白色建築背後的定位差別與精品商戰	skip		skip	品牌、企業與商場介紹，屬業配感題目，無官方依據可引用
+U0455	商業	開車去東區吃飯必看！sogo復興有停車場嗎？周邊收費費率與折抵祕訣	skip		skip	品牌、企業與商場介紹，屬業配感題目，無官方依據可引用
+U0456	商業	網購族大解放！玉山 U Bear 信用卡神級回饋疊加，刷對通路直接躺賺 20%	skip		skip	品牌、企業與商場介紹，屬業配感題目，無官方依據可引用
+U0457	商業	想要入手日本必買好物？小林製藥哪裡買與熱門爆款清單一次搞定	skip		skip	品牌、企業與商場介紹，屬業配感題目，無官方依據可引用
+U0458	商業	日本居家藥妝必備：小林製藥有哪些產品？從日常保健到生活清潔的實用清單	skip		skip	品牌、企業與商場介紹，屬業配感題目，無官方依據可引用
+U0459	商業	打算入手Apple新機？STUDIO A門市可以分期嗎？各大銀行0利率與刷卡金回饋細節一次看	skip		skip	品牌、企業與商場介紹，屬業配感題目，無官方依據可引用
+U0460	商業	慢步古城商圈：小町通商店街幾點營業？探訪鐮倉必吃美食與手信指南	skip		skip	品牌、企業與商場介紹，屬業配感題目，無官方依據可引用
+U0461	商業	台北101什麼時候關門？掌握購物中心與觀景台營業時間，颱風天防空跑指南	skip		skip	品牌、企業與商場介紹，屬業配感題目，無官方依據可引用
+U0462	商業	代購一般賺多少？揭開跨境與零售代買的真實利潤與隱藏收入組成	skip		skip	品牌、企業與商場介紹，屬業配感題目，無官方依據可引用
+U0463	商業	必勝客是台灣品牌嗎？解密全球披薩巨頭的起源、賣身危機與台式創意	skip		skip	品牌、企業與商場介紹，屬業配感題目，無官方依據可引用
+U0464	商業	孫東寶牛排是哪個集團？從底層洗碗工到年收10億的台式平價牛排王國傳奇	skip		skip	品牌、企業與商場介紹，屬業配感題目，無官方依據可引用
+U0465	商業	挖寶控必看！基隆屈臣氏隱藏版清貨聖地與超狂省錢特搜	skip		skip	品牌、企業與商場介紹，屬業配感題目，無官方依據可引用
+U0466	商業	差旅與質感生活兼得！精選台中商務飯店與熱門商圈住宿全解析	skip		skip	品牌、企業與商場介紹，屬業配感題目，無官方依據可引用
+U0467	商業	揭祕台灣本土量販巨頭：愛買量販究竟隸屬哪一個實業集團？	skip		skip	品牌、企業與商場介紹，屬業配感題目，無官方依據可引用
+U0468	商業	為什麼企業不再砸錢換新客？拆解 Customer Retention 中文定義與留存策略	skip		skip	品牌、企業與商場介紹，屬業配感題目，無官方依據可引用
+U0469	商業	7-11有賣護脣膏嗎？超商爆紅急救護脣好物與隱藏版清單大公開	skip		skip	品牌、企業與商場介紹，屬業配感題目，無官方依據可引用
+U0470	商業	台場有Bic Camera嗎？科技迷必訪的超好逛免稅電器賣場大公開	skip		skip	品牌、企業與商場介紹，屬業配感題目，無官方依據可引用
+U0471	商業	揭祕韓國最大主題樂園：愛寶樂園是三星的嗎？核心園區、熱門設施與入園祕笈全解析	skip		skip	品牌、企業與商場介紹，屬業配感題目，無官方依據可引用
+U0472	商業	購物狂出國必看！日本冬季折扣什麼時候開始？超詳細全年度特賣時程與搶購祕訣	skip		skip	品牌、企業與商場介紹，屬業配感題目，無官方依據可引用
+U0473	商業	康是美有賣面膜嗎？隱藏版保濕抗老必買清單與高CP值私房面膜推薦	skip		skip	品牌、企業與商場介紹，屬業配感題目，無官方依據可引用
+U0474	商業	東台灣購物天堂！花蓮愛買結合遠百打造在地生活與美食新焦點	skip		skip	品牌、企業與商場介紹，屬業配感題目，無官方依據可引用
+U0475	商業	我的心機是台灣品牌嗎？揭開年銷破億片的面膜奇蹟與真實評價	skip		skip	品牌、企業與商場介紹，屬業配感題目，無官方依據可引用
+U0476	商業	航向海洋的隱形冠軍：台灣有哪些造船廠？從國防巨艦到超級遊艇的實力大點兵	skip		skip	品牌、企業與商場介紹，屬業配感題目，無官方依據可引用
+U0477	商業	點亮神隱少女的黃金山城：九份老街商店街幾點打烊？夜遊景點與下山交通全解析	skip		skip	品牌、企業與商場介紹，屬業配感題目，無官方依據可引用
+U0478	商業	傳奇輕檔時代眼淚！小阿魯還買得到嗎？從台鈴官網下架看GSX-R150庫存現況與入手建議	skip		skip	品牌、企業與商場介紹，屬業配感題目，無官方依據可引用
+U0479	商業	想要入手高CP值好物？韓國艾多美哪裡買？官方直營與全球海外網購渠道全解析	skip		skip	品牌、企業與商場介紹，屬業配感題目，無官方依據可引用
+U0480	商業	臨空城可以買什麼？從精品到運動品牌與寶藏超市的超完整血拚清單	skip		skip	品牌、企業與商場介紹，屬業配感題目，無官方依據可引用
+U0481	商業	臨空城Outlet買什麼？關西機場前最後血拚動線、折價券與行李寄放真實體驗指南	skip		skip	品牌、企業與商場介紹，屬業配感題目，無官方依據可引用
+U0482	商業	臨空城Outlet在哪裡？西日本最大購物天堂交通、品牌、美食全解析	skip		skip	品牌、企業與商場介紹，屬業配感題目，無官方依據可引用
+U0483	商業	買藥妝別再當冤大頭！東京大阪必逛熱門藥妝店真實價差與日本掃貨防坑指南	skip		skip	品牌、企業與商場介紹，屬業配感題目，無官方依據可引用
+U0484	商業	大國藥妝網站是真的嗎？跨境官方旗艦店真偽與網購避坑實測	skip		skip	品牌、企業與商場介紹，屬業配感題目，無官方依據可引用
+U0485	商業	大國藥妝哪個網站？官方全球旗艦店與線上跨境網購超完整解析	skip		skip	品牌、企業與商場介紹，屬業配感題目，無官方依據可引用
+U0486	商業	大國藥妝台灣官網是真的嗎？跨境網購避坑與實體消費權益完整解析	skip		skip	品牌、企業與商場介紹，屬業配感題目，無官方依據可引用
+U0487	商業	翻開衣服標籤的祕密：NET 是台灣製造嗎？從主婦商場到國民品牌的產地與公益傳奇	skip		skip	品牌、企業與商場介紹，屬業配感題目，無官方依據可引用
+U0488	商業	重名背後的真相：全台以Focus為名的三大熱門場所深度解析	skip		skip	品牌、企業與商場介紹，屬業配感題目，無官方依據可引用
+U0489	商業	舊物變黃金！跳蚤市場可以賣東西嗎？實體寄賣與創意攤位擺盤全解析	skip		skip	品牌、企業與商場介紹，屬業配感題目，無官方依據可引用
+U0490	商業	經典開架膚蕊哪裡買？停產後的替代乳霜與美妝通路最新選購指南	skip		skip	品牌、企業與商場介紹，屬業配感題目，無官方依據可引用
+U0491	商業	永豐棧現在誰經營？神祕智能旅館巨頭接手，揭開換手幕後的金主與經營策略	skip		skip	品牌、企業與商場介紹，屬業配感題目，無官方依據可引用
+U0492	商業	屈臣氏有賣小蜜蜂爺爺嗎？台灣代理結束後最新購買通路與清倉優惠特搜	skip		skip	品牌、企業與商場介紹，屬業配感題目，無官方依據可引用
+U0493	商業	寶雅有防水噴霧嗎？熱銷款式、實測評價與下雨天防髒防污選購指南	skip		skip	品牌、企業與商場介紹，屬業配感題目，無官方依據可引用
+U0494	商業	婕洛妮絲屈臣氏有在賣嗎？真實實體門市通路與熱銷美妝品購買指南	skip		skip	品牌、企業與商場介紹，屬業配感題目，無官方依據可引用
+U0495	商業	城堡商場與白雪鹽山：台南新開7-11超狂複合店，6大亮點與南北大店規格全解析	skip		skip	品牌、企業與商場介紹，屬業配感題目，無官方依據可引用
+U0496	商業	ASKO是哪個國家的品牌？深入解密頂級家電的北歐血統與跨國經營史	skip		skip	品牌、企業與商場介紹，屬業配感題目，無官方依據可引用
+U0497	商業	全台超商大解密：誰是神級7-11營業額最高門市？	skip		skip	品牌、企業與商場介紹，屬業配感題目，無官方依據可引用
+U0498	商業	蘇菲是哪個國家的品牌？深入解析經典衛生棉的發源地與全球佈局	skip		skip	品牌、企業與商場介紹，屬業配感題目，無官方依據可引用
+U0499	商業	阿布潘今天有營業嗎？台中最強海鮮超市營業時間、交通停車與必買熟食海鮮清單全解析	skip		skip	品牌、企業與商場介紹，屬業配感題目，無官方依據可引用
+U0500	寵物	小紅豆魚成年後如何從體型辨識公母？臀鰭與腹部	write	p-pet-1	pending	
+U0501	寵物	「絕對貓科時間」是什麼梗？果列奴與尼飛彼多的粉絲創作	write	p-pet-1	pending	
+U0502	寵物	寵物美容證照好考嗎？新手先看懂級別與準備重點	write	p-pet-1	pending	
+U0503	寵物	寵物樓梯斜坡哪個好：看跨步能力、坡度與防滑	write	p-pet-1	pending	
+U0504	寵物	幼貓關籠多久才放出來？看適應訊號逐步放風	write	p-pet-1	pending	
+U0505	寵物	驅貓劑有用嗎？陽台、庭院和車位怎麼防止貓再進來	write	p-pet-1	pending	
+U0506	寵物	寵物條款是什麼？租屋養毛孩前，先把這幾件事寫進租約	write	p-pet-1	pending	
+U0507	寵物	貓可以吃榴槤嗎？舔到果肉或吞到籽怎麼辦	write	p-pet-1	pending	
+U0508	寵物	貓舍是什麼？和繁殖場、自家繁殖差在哪裡	write	p-pet-1	pending	
+U0509	寵物	貓道是什麼？電視牆藏線和貓咪步道有何用途	write	p-pet-1	pending	
+U0510	寵物	貓發情會持續多久？母貓週期和需要就醫的情況	write	p-pet-1	pending	
+U0511	寵物	臺中寵物展什麼時候辦？展期、地點與逛展安排	write	p-pet-1	pending	
+U0512	寵物	貓飼料長螞蟻還能吃嗎？倒掉受影響飼料並清洗食碗	write	p-pet-1	pending	
+U0513	寵物	寵物公園有賣寵物嗎？活體販售與認養要問分店	write	p-pet-1	pending	
+U0514	寵物	貳樓的寵物可以落地嗎？西湖店與商場分店的入座規定	write	p-pet-1	pending	
+U0515	寵物	寵物盆葬好嗎？同盆安放或骨灰分開保存的考量	write	p-pet-1	pending	
+U0516	寵物	哪些公司可以帶寵物上班？	write	p-pet-1	pending	
+U0517	寵物	台茂可以帶寵物嗎？館內走道用推車或提籠	write	p-pet-1	pending	
+U0518	寵物	緬因貓好養嗎？體型大又親人，養前先算花費與時間	write	p-pet-1	pending	
+U0519	寵物	貓多久吃一次肉泥？當獎勵時的份量與注意事項	write	p-pet-1	pending	
+U0520	寵物	寵物公園有賣倉鼠嗎？先向門市確認活體販售與庫存	write	p-pet-1	pending	
+U0521	寵物	寵物美容師好做嗎？洗吹修剪、助理入門與薪資條件	write	p-pet-1	pending	
+U0522	寵物	貓谷營業時間與訂位方式	write	p-pet-1	pending	
+U0523	寵物	貓窩推薦怎麼挑？按睡姿、入口和休息位置選	write	p-pet-1	pending	
+U0524	寵物	寵物美容丙級考試時間是什麼時候？第三梯次報名與學術科安排	write	p-pet-1	pending	
+U0525	寵物	寵物火化要看日子嗎？接運冰存與火化預約的安排	write	p-pet-2	pending	
+U0526	寵物	臺北寵物火化怎麼辦？集體火化、個別火化與秘密花園灑葬	write	p-pet-2	pending	
+U0527	寵物	寵物保溫燈安全嗎？隔離熱源並測量冷區和熱區	write	p-pet-2	pending	
+U0528	寵物	好市多可以帶寵物嗎？推車提袋進場前先看	write	p-pet-2	pending	
+U0529	寵物	寵物骨灰鑽石的價格多少？克拉、顏色與鑲製預算	write	p-pet-2	pending	
+U0530	寵物	藍貓價格怎麼查？俄羅斯藍貓和英短藍貓怎麼分？	write	p-pet-2	pending	
+U0531	寵物	寵物險推薦，怎麼按年齡和醫療需求挑？	write	p-pet-2	pending	
+U0532	寵物	木薯貓砂推薦：先看耐不耐碎，再挑適合你家貓的款	write	p-pet-2	pending	
+U0533	寵物	貓的生活提案的價格：雙人體驗費用與住宿內容一次看懂	write	p-pet-2	pending	
+U0534	寵物	高雄寵物用品店推薦：想一次買齊先看這幾間	write	p-pet-2	pending	
+U0535	寵物	寵物胸背帶推薦：挑對款式散步輕鬆又安心	write	p-pet-2	pending	
+U0536	寵物	台東寵物寄宿推薦：先看誰照顧，再決定寄宿或同住	write	p-pet-2	pending	
+U0537	寵物	寵物羊奶粉推薦怎麼選？離乳犬貓補充品與幼寵代乳差異	write	p-pet-2	pending	
+U0538	寵物	寵物寄宿台中費用怎麼算？體型與服務差很多	write	p-pet-2	pending	
+U0539	寵物	高雄寵物寄宿費用怎麼抓才不超支	write	p-pet-2	pending	
+U0540	寵物	貓砂價格怎麼看？豆腐砂、混合砂與礦砂的單位價格	write	p-pet-2	pending	
+U0541	寵物	嘉義寵物住宿費用怎麼抓？寄宿與同住分開算	write	p-pet-2	pending	
+U0542	寵物	花蓮寵物寄宿推薦怎麼挑？先確認是代為照顧或同行住宿	write	p-pet-2	pending	
+U0543	寵物	彰化寵物寄宿價格怎麼看？依體型與加購服務先算清楚	write	p-pet-2	pending	
+U0544	寵物	員林有哪些寵物美容店可以預約？犬種造型與小型寵物洗護	write	p-pet-2	pending	
+U0545	寵物	花蓮寵物寄宿的費用怎麼算？單貓房價與多貓同房收費	write	p-pet-2	pending	
+U0546	寵物	高雄寵物美容推薦怎麼選？按犬貓體重、毛況與修剪範圍	write	p-pet-2	pending	
+U0547	寵物	寵物長期寄養費用怎麼算？平假日晚數、連住折扣與照護	write	p-pet-2	pending	
+U0548	寵物	新北市寵物火化費用怎麼算？市府免費集體與民間個別費用	write	p-pet-2	pending	
+U0549	寵物	如何挑選值得推薦的貓舍？查合法許可、健康紀錄與晶片	write	p-pet-2	pending	
+U0550	教育	誠摯邀請您英文怎麼寫？正式邀請函與商務電郵用語	write	p-edu-1	pending	
+U0551	教育	英文可用什麼說法表達「社畜」的自嘲語氣？職場例句	write	p-edu-1	pending	
+U0552	教育	空中大學學生可在哪個期間申請學雜費減免？選課前辦理	write	p-edu-1	pending	
+U0553	教育	育仁國小有哪些課後或社團安排？公開行事曆與公告查法	write	p-edu-1	pending	
+U0554	教育	閩南語語言認證考古題在哪裡下載？先到教育部官網找範例	write	p-edu-1	pending	
+U0555	教育	後備軍人可以志願參加教育召集嗎？退伍年限、體格與員額	write	p-edu-1	pending	
+U0556	教育	大學退場是什麼？在學學生怎麼辦？	write	p-edu-1	pending	
+U0557	教育	北投慈后宮的歷史是什麼？從田寮奉祀到前後殿興建	write	p-edu-1	pending	
+U0558	教育	國小寒假期間學校營隊還會上課嗎？先查成班、錄取與日期	write	p-edu-1	pending	
+U0559	教育	「tourist spots」的中文是什麼？旅遊景點及單複數用法	write	p-edu-1	pending	
+U0560	教育	勞動節學生和教師會放假嗎？比對政府日曆與學校行事曆	write	p-edu-1	pending	
+U0561	教育	公共托育家園有什麼缺點？名額、接送與照顧安排怎麼看	write	p-edu-1	pending	
+U0562	教育	中央大學宿舍費用要多少？學期收費與電費一次看懂	write	p-edu-1	pending	
+U0563	教育	北大宿舍費用要多少？臺北校區學期宿費和其他費用	write	p-edu-1	pending	
+U0564	教育	會考當天要提前多久到考場？按入場時間和交通抓緩衝	write	p-edu-1	pending	
+U0565	教育	士林科學教育館怎麼搭車前往？捷運加公車這樣走最順	write	p-edu-1	pending	
+U0566	教育	蘆葦和芒草的英文是什麼？河邊、山坡一次分清楚	write	p-edu-1	pending	
+U0567	教育	「parallels」的中文意思是？平行線與相似之處一次看懂	write	p-edu-1	pending	
+U0568	教育	LINE無人接聽是什麼意思？先分清這3種狀況	write	p-edu-1	pending	
+U0569	教育	公文中的追蹤通常代表什麼意思？不只是等回文	write	p-edu-1	pending	
+U0570	教育	「prompt reply」的中文翻譯是什麼？及時回覆和提示回覆差在哪	write	p-edu-1	pending	
+U0571	教育	退休英文怎麼說？3個核心字加口語說法一次搞懂	write	p-edu-1	pending	
+U0572	教育	如何用App自製單字卡並複習？從建卡到間隔複習這樣做	write	p-edu-1	pending	
+U0573	教育	學測可以帶哪些文具進考場？一次搞懂清單與地雷	write	p-edu-1	pending	
+U0574	教育	「chauffeurs」中文是什麼意思？幫人開豪華車的專職司機	write	p-edu-1	pending	
+U0575	教育	AI報告產生器怎麼用才能整理出可靠內容？先餵資料再核對	write	p-edu-2	pending	
+U0576	教育	LINE的盾牌顏色代表什麼意思？灰藍綠一次看懂差別	write	p-edu-2	pending	
+U0577	教育	建築怎麼唸才對？四聲加二聲，生活中這樣用就順了	write	p-edu-2	pending	
+U0578	教育	深偽的英文是什麼？一次搞懂 Deepfake 的意思和防騙方法	write	p-edu-2	pending	
+U0579	教育	tune 在音樂中是什麼意思？曲調、調音一次搞懂	write	p-edu-2	pending	
+U0580	教育	upscale中文是什麼意思？高檔用法與影像放大一次搞懂	write	p-edu-2	pending	
+U0581	教育	請問12節氣是什麼意思？先分清節氣和中氣	write	p-edu-2	pending	
+U0582	教育	高中生可以去哪裡累積服務時數？校內外管道一次整理	write	p-edu-2	pending	
+U0583	教育	「要確」是什麼意思？一句話戳破對方的誇大說法	write	p-edu-2	pending	
+U0584	教育	東海大學周邊怎麼安排半日遊：教堂文理大道這樣走	write	p-edu-2	pending	
+U0585	教育	頂級的英文是什麼？6種高檔說法一次搞懂怎麼用	write	p-edu-2	pending	
+U0586	教育	機械降神的英文名是什麼？一句話記住它的拉丁文原名	write	p-edu-2	pending	
+U0587	教育	全國中等學校運動會游泳怎麼看？項目、成績、規則一次說清楚	write	p-edu-2	pending	
+U0588	教育	迷惑人是什麼意思？用假道理帶人走偏的人	write	p-edu-2	pending	
+U0589	教育	「deus ex machina」是什麼意思？故事卡住時突然出現的救星	write	p-edu-2	pending	
+U0590	教育	創見的英文名稱是什麼？認 Transcend 就不會買錯牌子	write	p-edu-2	pending	
+U0591	教育	每小時降雨機率代表什麼意思？看懂數字，出門不再白帶傘	write	p-edu-2	pending	
+U0592	教育	羅技 MX Master 3S 和 4 差在哪？觸覺回饋、快捷環一次比清楚	write	p-edu-2	pending	
+U0593	教育	高雄哪裡可以24小時讀書？半夜自修、咖啡廳一次看懂	write	p-edu-2	pending	
+U0594	教育	「四不一沒有」是什麼意思？一次看懂五個承諾與前提	write	p-edu-2	pending	
+U0595	教育	慈善的英文是什麼？一個單字分清機構與善行	write	p-edu-2	pending	
+U0596	教育	智商低於100的人是什麼意思？分數對照一次看懂	write	p-edu-2	pending	
+U0597	教育	「unfriend」中文是什麼意思？解除朋友跟取消追蹤差在哪	write	p-edu-2	pending	
+U0598	教育	通訊的英文是什麼？一秒看懂 communication 怎麼用	write	p-edu-2	pending	
+U0599	教育	用 AI 做報告時如何避免內容錯誤？先查證再交稿	write	p-edu-2	pending	
+U0600	文化	有喪事的家庭收到婚禮請柬怎麼依雙方習俗回覆？私下確認	write	x-cult-1	pending	
+U0601	文化	媒人婆婚禮祝詞和收紅包時機各地相同嗎？文定與謝媒差異	write	x-cult-1	pending	
+U0602	文化	要查特定姓氏在台灣各縣市人口數該怎麼找？戶政統計表	write	x-cult-1	pending	
+U0603	文化	Dcard哪裡有「總是前途莫心勞」求職討論？看樂成宮解籤帖	write	x-cult-1	pending	
+U0604	文化	鳳山龍山寺主祀神明是誰？正殿奉祀觀世音菩薩	write	x-cult-1	pending	
+U0605	文化	喜喪告別式要穿什麼？先向家屬核對服裝與儀式	write	x-cult-1	pending	
+U0606	文化	有哪些有正版授權的網路小說 App？連載與電子書平台	write	x-cult-1	pending	
+U0607	文化	苗栗攻炮城是什麼？怎麼玩，丟進城門才算攻下	write	x-cult-1	pending	
+U0608	文化	台南哪裡有十八層地獄民俗展示？麻豆代天府參觀位置	write	x-cult-1	pending	
+U0609	文化	線上求籤結果可以當作職涯決策依據嗎？用薪資與工時查證	write	x-cult-1	pending	
+U0610	文化	台灣玻璃館和玻璃媽祖廟可以一起安排嗎？先逛館再到護聖宮	write	x-cult-1	pending	
+U0611	文化	初五可以洗衣服嗎？送窮、開工與家庭習俗	write	x-cult-1	pending	
+U0612	文化	夢見很多螞蟻是什麼意思？從夢境和醒來的感覺看	write	x-cult-1	pending	
+U0613	文化	寵物過世要燒金紙嗎？通常不用這樣紀念牠	write	x-cult-1	pending	
+U0614	文化	家裡突然出現螞蟻代表什麼？沿蟻路查食物、水與入口	write	x-cult-1	pending	
+U0615	文化	神明搬家要注意什麼？	write	x-cult-1	pending	
+U0616	文化	亡者的衣服可以穿嗎？日常衣物洗淨後可穿，污染衣物另處理	write	x-cult-1	pending	
+U0617	文化	租屋拜地基主，時間怎麼安排？	write	x-cult-1	pending	
+U0618	文化	鬼月可以搬家嗎？租約搬運與入厝儀式可分開	write	x-cult-1	pending	
+U0619	文化	避邪植物有哪些？端午插青常見艾草、菖蒲和抹草	write	x-cult-1	pending	
+U0620	文化	宮廟衣服哪裡買？現成進香服與團體背心訂做	write	x-cult-1	pending	
+U0621	文化	水陸法會費用怎麼算？先看壇位與牌位差別	write	x-cult-1	pending	
+U0622	文化	神明衣的價格怎麼算？單件袍、奉帽套裝與手工繡工	write	x-cult-1	pending	
+U0623	文化	紙紮衣服哪裡買？紙紮店、金香舖與線上套組	write	x-cult-1	pending	
+U0624	文化	寵物金紙哪裡買？實體香舖、線上套組與祭拜場合	write	x-cult-1	pending	
+U0625	文化	電子輓聯費用怎麼算？台南每則十元，台中市立場館可免費致贈	write	x-cult-1	pending	
+U0626	文化	端午節兒歌和手指謠怎麼帶孩子一起玩？比粽子與划龍舟	write	x-cult-1	pending	
+U0627	文化	初二祝福長輩和朋友的話怎麼寫？這樣寫最暖心	write	x-cult-1	pending	
+U0628	文化	春節物流休假時，包裹會延遲多久？	write	x-cult-1	pending	
+U0629	文化	基隆的鬼廟被拆除了嗎？淨因寺拆除時程一次看清	write	x-cult-1	pending	
+U0630	文化	移塔位費用要多少？先搞懂這幾筆錢再比價	write	x-cult-1	pending	
+U0631	文化	拜拜可以拜百香果嗎？圓圓一顆香氣足這樣放最安心	write	x-cult-1	pending	
+U0632	文化	草屯納骨塔費用要多少？先搞懂櫃位再問價	write	x-cult-1	pending	
+U0633	文化	請問發發發財神廟的主神是誰？花蓮壽豐參拜一次看懂	write	x-cult-1	pending	
+U0634	文化	宜蘭最靈驗的廟宇是哪一座？礁溪協天廟與在地口碑一次看懂	write	x-cult-1	pending	
+U0635	文化	淨土院水陸法會費用怎麼算？先看你選的項目	dup		dup	與同批另一題重複（合併寫成一篇）
+U0636	文化	台南東嶽殿祭改費用怎麼問先弄懂再去	write	x-cult-1	pending	
+U0637	文化	搬家安床步驟這樣做，床擺正才算真正入住	write	x-cult-1	pending	
+U0638	文化	農曆七月為什麼不能搬家？其實可以搬，關鍵在日子與做法	write	x-cult-1	pending	
+U0639	文化	搬家安床前可以睡嗎？先別正式躺床上	write	x-cult-1	pending	
+U0640	文化	入宅搬家注意事項先分清先後與禁忌	write	x-cult-1	pending	
+U0641	文化	鬼月搬家注意事項：白天搬、挑吉日，安心入住新家	write	x-cult-1	pending	
+U0642	文化	犯太歲可以搬家嗎？避開相沖日子再入宅更安心	write	x-cult-1	pending	
+U0643	文化	搬家安床注意事項：吉日、床位與入厝第一晚這樣安排	write	x-cult-1	pending	
+U0644	文化	可以先入宅再搬家嗎？分段搬入這樣做更安心	write	x-cult-1	pending	
+U0645	文化	搬家拜土地公時間這樣抓：住家店面日子不同別拜錯	write	x-cult-1	pending	
+U0646	文化	剛搬新家可以參加喪禮嗎？親人過世先看關係與長輩想法	write	x-cult-1	pending	
+U0647	文化	寵物法會有用嗎？先看這3個時間點再決定	write	x-cult-1	pending	
+U0648	文化	寵物骨灰有靈魂嗎？想念毛孩時先分清遺骸與意識	write	x-cult-1	pending	
+U0649	文化	殺蟑螂算殺生嗎？輕重差別與不殺的居家做法	write	x-cult-1	pending	
+U0650	歷史	索羅斯基金會和他的投資基金性質有何不同？公益與資產管理	write	x-hist-1	pending	
+U0651	歷史	台灣有哪些公開族譜典藏可按姓氏與地區查？先看國圖聯合目錄	write	x-hist-1	pending	
+U0652	歷史	祝賀五十歲說知天命是什麼語氣？卡片與口頭祝福示例	write	x-hist-1	pending	
+U0653	歷史	佳特洛夫事件是什麼？九人遇難經過與雪崩研究	write	x-hist-1	pending	
+U0654	歷史	諾貝爾獎的由來是什麼？從炸藥發明到和平獎的故事	write	x-hist-1	pending	
+U0655	歷史	古代人如何制冰？冬天先存冰，夏天才有冰吃	write	x-hist-1	pending	
+U0656	歷史	史萊姆是誰發明的？美泰玩具團隊做出的療癒軟泥	write	x-hist-1	pending	
+U0657	歷史	西瓜為何叫西瓜？從非洲到台灣的千年名字之旅	write	x-hist-1	pending	
+U0658	歷史	女巫的由來是什麼？從草藥幫手到獵巫犧牲者	write	x-hist-1	pending	
+U0659	歷史	擂茶的歷史是什麼？從鹹茶到北埔甜茶的百年變身	write	x-hist-1	pending	
+U0660	歷史	一日三餐是誰發明的？古人一餐到三餐的演變	write	x-hist-1	pending	
+U0661	歷史	醫生包的由來是什麼？英國老包型為何紅到現在	write	x-hist-1	pending	
+U0662	歷史	蔡阿信的故事是什麼？台灣第一位女醫師的傳奇一生	write	x-hist-1	pending	
+U0663	歷史	吃冰的歷史是什麼？從藏冰3000年到冰淇淋工廠的涼爽故事	write	x-hist-1	pending	
+U0664	歷史	施明德坐牢多久？一生三次入獄，累計近26年的鐵窗歲月	write	x-hist-1	pending	
+U0665	歷史	中正橋的歷史是什麼？從川端橋到新舊共存的老橋故事	write	x-hist-1	pending	
+U0666	歷史	台灣三大糖廠是哪三家？日治時期三大會社一次看懂	write	x-hist-1	pending	
+U0667	歷史	台灣什麼時候出口樟腦？從清代私賣到日治專賣看懂	write	x-hist-1	pending	
+U0668	歷史	世界上第一個皇帝是誰？探索古往今來統治者的權力起源與演變	write	x-hist-1	pending	
+U0669	歷史	穿越時空的江戶懷舊漫遊，川越為什麼叫小江戶？	write	x-hist-1	pending	
+U0670	歷史	揭開歷史傷疤：福島海嘯死了多少人？重溫311東日本大震災的無情浩劫	write	x-hist-1	pending	
+U0671	歷史	鐵道迷與文青的時光小探險：漫遊台中后里泰安舊火車站神隱少女祕境與花樑鋼橋	write	x-hist-1	pending	
+U0672	歷史	穿梭時空與信仰的圖騰：在傳統文化、風水脈絡與地名傳說中，九龍代表什麼？	write	x-hist-1	pending	
+U0673	歷史	揭開萬世一系的神祕面紗：日本天皇為什麼沒有姓氏？	write	x-hist-1	pending	
+U0674	歷史	日本天皇是誰的後代？揭開延續千年的神話與歷史血脈之謎	write	x-hist-1	pending	
+U0675	歷史	走入菊花王朝的千年迷霧：日本天皇怎麼來的？萬世一系的權力與神話真相	write	x-hist-1	pending	
+U0676	歷史	揭開大和王權的神祕面紗：日本第一個天皇是誰？傳說與歷史的交織	write	x-hist-1	pending	
+U0677	歷史	朝代更迭中的萬世一系：日本為什麼要有天皇？解密延續兩千年的精神象徵	write	x-hist-1	pending	
+U0678	歷史	台灣921大地震死亡人數？揭開歷史巨慟下的災情數據與浴火重生之路	write	x-hist-1	pending	
+U0679	歷史	名古屋太閣通口大和ROYNET酒店：全乾濕分離衛浴與獨立按摩椅的極致旅宿體驗	write	x-hist-1	pending	
+U0680	歷史	浪漫名號竟是美麗誤會？揭祕高雄愛河的由來與一場70年前的烏龍報導	write	x-hist-1	pending	
+U0681	歷史	九龍城寨真的存在嗎？揭開這座魔幻黑暗之城的歷史真相與生活日常	write	x-hist-1	pending	
+U0682	歷史	跨越世紀的繁華蛻變：揭開九龍酒店前身與尖沙咀傳奇宿命	write	x-hist-1	pending	
+U0683	歷史	從獨裁地標到民主焦點：中正紀念堂改為自由廣場的幕後角力與轉型正義	write	x-hist-1	pending	
+U0684	歷史	中正紀念堂還在嗎？台北地標最新開放時間、儀隊改制與旅遊細節全解析	write	x-hist-1	pending	
+U0685	歷史	自由廣場是中正紀念堂嗎？走入台北核心揭開空間與歷史折疊的時空謎團	write	x-hist-1	pending	
+U0686	歷史	揭祕餐桌上的介中王：九孔為什麼叫九孔？從名字由來到分辨鮑魚的終極海味課堂	write	x-hist-1	pending	
+U0687	歷史	探索台灣八景–東溟曉日出自哪裡？揭祕清代文人的日出祕境	write	x-hist-1	pending	
+U0688	歷史	馬祖新村跟馬祖有關嗎？揭祕桃園將軍村的歷史前世與文創今生	write	x-hist-1	pending	
+U0689	歷史	淘金熱過後，九份還有多少黃金？揭開東亞第一金都的神祕面紗與地底祕寶	write	x-hist-1	pending	
+U0690	歷史	桃園親子去處：馬祖新村要錢嗎？免門票玩味懷舊將軍村與文創街區	write	x-hist-1	pending	
+U0691	歷史	揭開山城歲月的淘金謎底：九份有黃金嗎？探索百年鑛山傳奇	write	x-hist-1	pending	
+U0692	歷史	探尋世界金融先聲：我國最先出現的紙幣是？交子的傳奇興衰與歷史密碼	write	x-hist-1	pending	
+U0693	歷史	古人常說的五湖四海究竟是哪四海？揭祕中國傳統地理觀的時空演變	write	x-hist-1	pending	
+U0694	歷史	翻轉方位的地名謎團：為什麼北港在南部，而南港在北部？	write	x-hist-1	pending	
+U0695	歷史	探尋黃金山城的歲月痕跡：九份建築特色與獨特坡地街道美學	write	x-hist-1	pending	
+U0696	歷史	穿梭時空尋找山城舊夢：九份以前盛產什麼？一窺金光閃耀與黑金交織的血淚史	write	x-hist-1	pending	
+U0697	歷史	農曆12月是幾月？揭開臘月神祕面紗與對照公曆的實用轉化密碼	write	x-hist-1	pending	
+U0698	歷史	7月4日是什麼節日？一文帶你探索美國獨立日的歷史由來與道地慶祝文化	write	x-hist-1	pending	
+U0699	歷史	7月4號是美國的什麼節日？揭祕美國獨立日的歷史由來與六大城市狂歡玩法	write	x-hist-1	pending	
+U0700	汽機車	小北百貨有單賣安全帽內襯嗎？門市庫存與原廠換襯	write	p-veh-1	pending	
+U0701	汽機車	機車筆試與路考要分別及格嗎？八十五分與七十分門檻	write	p-veh-1	pending	
+U0702	汽機車	城市車旅已付款卻無法離場？核對車牌、場站與付款明細	write	p-veh-1	pending	
+U0703	汽機車	汽車報停後牌照稅及燃料費退費可在哪裡查？稅務與監理入口	write	p-veh-1	pending	
+U0704	汽機車	Fiddle 125 ABS與CBS差在哪？配備與價差	write	p-veh-1	pending	
+U0705	汽機車	汽車輪胎多久該換？胎紋磨耗線與胎齡檢查時機	write	p-veh-1	pending	
+U0706	汽機車	volvo 休旅車多少錢？純電、輕油電與七人座售價	write	p-veh-1	pending	
+U0707	汽機車	luxgen n7 多少錢？中古入門版與長程版開價	write	p-veh-1	pending	
+U0708	汽機車	曼巴機車多少錢？電驅版新車掛價與中古車開價	write	p-veh-1	pending	
+U0709	汽機車	拖吊怎麼查？各縣市拖吊查詢電話與領車流程	write	p-veh-1	pending	
+U0710	汽機車	摩托車推薦有哪些？通勤速克達與檔車熱門車款比較	write	p-veh-1	pending	
+U0711	汽機車	Gogoro 維修多少錢？零件、工資和保固怎麼算？	write	p-veh-1	pending	
+U0712	汽機車	Jaguar 休旅車多少錢？F-PACE 和 SVR 怎麼比？	write	p-veh-1	pending	
+U0713	汽機車	二手 IVECO 露營車多少錢？台灣車源與海外開價怎麼比？	write	p-veh-1	pending	
+U0714	汽機車	二手特斯拉多少錢？各年式與車款怎麼比？	write	p-veh-1	pending	
+U0715	汽機車	特斯拉隔熱紙怎麼選？前擋、車窗和玻璃車頂需要一起貼嗎？	write	p-veh-1	pending	
+U0716	汽機車	身心障礙停車優惠有哪些？臺北減免與臺中愛心卡	write	p-veh-1	pending	
+U0717	汽機車	特斯拉超充多少錢？平日尖離峰、週末與擁堵費	write	p-veh-1	pending	
+U0718	汽機車	現代汽車休旅車多少錢？各車系建議售價與交車費用	write	p-veh-1	pending	
+U0719	汽機車	新名流 125 多少錢？中古碟煞、ABS 開價與整備費	write	p-veh-1	pending	
+U0720	汽機車	監理站停車費怎麼查？場內繳費機與路邊停車單查法	write	p-veh-1	pending	
+U0721	汽機車	停車格多少錢？依路段、車種與時段辨認收費牌	write	p-veh-1	pending	
+U0722	汽機車	電動汽車推薦有哪些？通勤、家庭用車與長途車款比較	write	p-veh-1	pending	
+U0723	汽機車	駕照需要換發嗎？普通駕照及高齡分齡換照規則	write	p-veh-1	pending	
+U0724	汽機車	東洋生物科技有哪些產品？自行研發抗黴菌藥與代理疫苗	write	p-veh-1	pending	
+U0725	汽機車	摩托車報廢流程怎麼辦理？車體回收、繳牌與獎勵申請	write	p-veh-2	pending	
+U0726	汽機車	驗車廠營業是什麼時候？平日、週六及夜間代檢時段	write	p-veh-2	pending	
+U0727	汽機車	光陽電動機車價格怎麼查？區分車價、補助與電池月費	write	p-veh-2	pending	
+U0728	汽機車	Gogoro 電動車補助怎麼查？	write	p-veh-2	pending	
+U0729	汽機車	家樂福停車多少錢？桂林店、中和店費率與消費折抵	write	p-veh-2	pending	
+U0730	汽機車	Picanto好嗎？市區通勤、轉彎半徑與後座空間	write	p-veh-2	pending	
+U0731	汽機車	如何報名機車駕照考試？體檢、危險感知測驗與預約	write	p-veh-2	pending	
+U0732	汽機車	YAMAHA 最便宜的機車是哪一款？JOG 125與售價	write	p-veh-2	pending	
+U0733	汽機車	錡明電動車好嗎？短程代步續航與電池保固	write	p-veh-2	pending	
+U0734	汽機車	Lexus NX 200 的評價如何？市區乘坐與兩種配備	write	p-veh-2	pending	
+U0735	汽機車	Gogoro 購車有哪些優惠？車款折扣與電池方案	write	p-veh-2	pending	
+U0736	汽機車	在 PTT 討論的洗車打蠟價格是多少？車型與清潔費	write	p-veh-2	pending	
+U0737	汽機車	捷運轉乘停車場有哪些優惠？北捷汽機車折抵規則比較	write	p-veh-2	pending	
+U0738	汽機車	可樂帽不好嗎？可掀式下巴護具的便利性與鎖定檢查	write	p-veh-2	pending	
+U0739	汽機車	高雄停車格幾點開始不收費？路邊計次與計時格的差別	write	p-veh-2	pending	
+U0740	汽機車	Xpark 有哪些優惠？市民票、團體折扣與停車折抵	write	p-veh-2	pending	
+U0741	汽機車	汽車報廢大概有多少錢？看車況、車籍及換車減稅	write	p-veh-2	pending	
+U0742	汽機車	勁戰七代值得買嗎？125與155的通勤雙載差別	write	p-veh-2	pending	
+U0743	汽機車	A19 機車停車場在哪裡？捷運轉乘和環球兩處可停	write	p-veh-2	pending	
+U0744	汽機車	普利司通失壓續跑胎的價格是多少？單條完工與整組價格	write	p-veh-2	pending	
+U0745	汽機車	台北停車場月票如何抽籤？線上登記與正備取付款	write	p-veh-2	pending	
+U0746	汽機車	國光牌機油好用嗎？依愛車手冊查黏度與認證	write	p-veh-2	pending	
+U0747	汽機車	橫濱輪胎提供哪些輪胎優惠？適用胎款與換胎贈品	write	p-veh-2	pending	
+U0748	汽機車	特斯拉供應商有哪些？和大齒輪與貿聯線束等案例	write	p-veh-2	pending	
+U0749	汽機車	ASTONE GTO6 的評價如何？通勤試戴與內襯清潔	write	p-veh-2	pending	
+U0750	時尚	福岡LaLaport買得到On跑鞋嗎？三樓門市先問庫存	skip		skip	品牌、價格與專櫃題目，屬業配感題目，無官方依據可引用
+U0751	時尚	HETRAS聖水洞門市怎麼查？地址營業時間與地鐵出口	skip		skip	品牌、價格與專櫃題目，屬業配感題目，無官方依據可引用
+U0752	時尚	機場免稅店有哪款 30 毫升香氛？看懂 Le Labo 香氛油	skip		skip	品牌、價格與專櫃題目，屬業配感題目，無官方依據可引用
+U0753	時尚	日本哪座機場買得到 LE LABO？成田三座航廈的免稅店位置	skip		skip	品牌、價格與專櫃題目，屬業配感題目，無官方依據可引用
+U0754	時尚	雅詩蘭黛粉持久氣墊是否和粉底液採相同色號？先拿舊色號試起	skip		skip	品牌、價格與專櫃題目，屬業配感題目，無官方依據可引用
+U0755	時尚	保濕化妝水推薦有哪些？清爽型、玻尿酸與敏弱肌選擇	skip		skip	品牌、價格與專櫃題目，屬業配感題目，無官方依據可引用
+U0756	時尚	lv 包包多少錢？Neverfull 標價與同款通路比價	skip		skip	品牌、價格與專櫃題目，屬業配感題目，無官方依據可引用
+U0757	時尚	機械錶推薦有哪些？精工、天梭與漢米爾頓的選擇	skip		skip	品牌、價格與專櫃題目，屬業配感題目，無官方依據可引用
+U0758	時尚	髮色推薦有哪些？免漂茶棕、霧色與耳圈挑染	skip		skip	品牌、價格與專櫃題目，屬業配感題目，無官方依據可引用
+U0759	時尚	ap 手錶多少錢？皇家橡樹與離岸型的中古開價	skip		skip	品牌、價格與專櫃題目，屬業配感題目，無官方依據可引用
+U0760	時尚	隔離霜推薦有哪些？三款防曬係數與妝感比較	skip		skip	品牌、價格與專櫃題目，屬業配感題目，無官方依據可引用
+U0761	時尚	涼感防曬外套推薦有哪些？比較頭頸遮蔽與長版剪裁	skip		skip	品牌、價格與專櫃題目，屬業配感題目，無官方依據可引用
+U0762	時尚	女用皮夾品牌推薦有哪些？比較短夾價位與卡片收納	skip		skip	品牌、價格與專櫃題目，屬業配感題目，無官方依據可引用
+U0763	時尚	UNIQLO 多少錢？上衣、牛仔褲與羽絨外套原價	skip		skip	品牌、價格與專櫃題目，屬業配感題目，無官方依據可引用
+U0764	時尚	PUMA 有籃球鞋嗎？台灣鞋款與室內外球場選擇	skip		skip	品牌、價格與專櫃題目，屬業配感題目，無官方依據可引用
+U0765	時尚	Pandora 是什麼樣的品牌？丹麥珠寶與串飾手鍊	skip		skip	品牌、價格與專櫃題目，屬業配感題目，無官方依據可引用
+U0766	時尚	哪裡可以買到平價的手鍊？台灣飾品通路與手圍挑選	skip		skip	品牌、價格與專櫃題目，屬業配感題目，無官方依據可引用
+U0767	時尚	agnès b. 是哪國的品牌？法國巴黎起家與品牌支線	skip		skip	品牌、價格與專櫃題目，屬業配感題目，無官方依據可引用
+U0768	時尚	Diptyque 爵夢適合男生嗎？雪松木質與柑橘試香	skip		skip	品牌、價格與專櫃題目，屬業配感題目，無官方依據可引用
+U0769	時尚	LOEWE 皮夾有災情嗎？內層脫落案例與送修方式	skip		skip	品牌、價格與專櫃題目，屬業配感題目，無官方依據可引用
+U0770	時尚	IWC 手錶好嗎？飛行員與葡萄牙系列、保養與保固	skip		skip	品牌、價格與專櫃題目，屬業配感題目，無官方依據可引用
+U0771	時尚	台北哪裡有 SUQQU 專櫃？東區、中山與天母等櫃點	skip		skip	品牌、價格與專櫃題目，屬業配感題目，無官方依據可引用
+U0772	時尚	Hamilton 手錶的價格是多少？爵士與卡其陸戰比較	skip		skip	品牌、價格與專櫃題目，屬業配感題目，無官方依據可引用
+U0773	時尚	解放橘郡有哪些推薦的香味？水感、茶香、白花與木質	skip		skip	品牌、價格與專櫃題目，屬業配感題目，無官方依據可引用
+U0774	時尚	有哪些推薦的防曬產品？通勤水凝乳與戶外防水型選擇	skip		skip	品牌、價格與專櫃題目，屬業配感題目，無官方依據可引用
+U0775	時尚	哪些粉底液的遮瑕力強？比較疊擦遮瑕、霧面與控油	skip		skip	品牌、價格與專櫃題目，屬業配感題目，無官方依據可引用
+U0776	時尚	伊媚兒內衣的價格是多少？無鋼圈款按罩杯與組合比較	skip		skip	品牌、價格與專櫃題目，屬業配感題目，無官方依據可引用
+U0777	時尚	Frédéric Malle 哪裡 買 便宜？貴婦肖像比價	skip		skip	品牌、價格與專櫃題目，屬業配感題目，無官方依據可引用
+U0778	時尚	半金藍水鬼保值嗎？新錶定價、二手開價與轉售估值	skip		skip	品牌、價格與專櫃題目，屬業配感題目，無官方依據可引用
+U0779	時尚	哪一款香水最好聞？果花香、麝香與白花調的試香選擇	skip		skip	品牌、價格與專櫃題目，屬業配感題目，無官方依據可引用
+U0780	時尚	Chanel 有哪些短款皮夾？比較經典與BOY口蓋款	skip		skip	品牌、價格與專櫃題目，屬業配感題目，無官方依據可引用
+U0781	時尚	VCA 哪一國買最便宜？台日定價、退稅及匯差比較	skip		skip	品牌、價格與專櫃題目，屬業配感題目，無官方依據可引用
+U0782	時尚	PSK是台灣品牌嗎？牧友實業經營的輕保養品牌	skip		skip	品牌、價格與專櫃題目，屬業配感題目，無官方依據可引用
+U0783	時尚	慵懶週末是什麼香調？從梨、鈴蘭到白麝香的變化	skip		skip	品牌、價格與專櫃題目，屬業配感題目，無官方依據可引用
+U0784	時尚	日本有哪些推薦的耳環品牌？日常耳針與夾式款比較	skip		skip	品牌、價格與專櫃題目，屬業配感題目，無官方依據可引用
+U0785	時尚	GS是什麼手錶？Grand Seiko及三種機芯	skip		skip	品牌、價格與專櫃題目，屬業配感題目，無官方依據可引用
+U0786	時尚	Rado是什麼錶？瑞士雷達錶與陶瓷腕錶款式	skip		skip	品牌、價格與專櫃題目，屬業配感題目，無官方依據可引用
+U0787	時尚	Chloé 香水哪一款比較好？經典玫瑰與清新款試香	skip		skip	品牌、價格與專櫃題目，屬業配感題目，無官方依據可引用
+U0788	時尚	ASICS 有哪些適合入門者的跑鞋？慢跑緩震與支撐	skip		skip	品牌、價格與專櫃題目，屬業配感題目，無官方依據可引用
+U0789	時尚	如何查詢 LV 購買紀錄？用 My LV 找訂單與發票	skip		skip	品牌、價格與專櫃題目，屬業配感題目，無官方依據可引用
+U0790	時尚	哪裡有 Timex 專櫃？台北西門鐘錶店與查詢方式	skip		skip	品牌、價格與專櫃題目，屬業配感題目，無官方依據可引用
+U0791	時尚	高雄哪裡有黛莉貝爾的門市？左營重信與鳳山門市	skip		skip	品牌、價格與專櫃題目，屬業配感題目，無官方依據可引用
+U0792	時尚	Bally 皮夾好嗎？卡槽、零錢隔層與皮料怎麼挑	skip		skip	品牌、價格與專櫃題目，屬業配感題目，無官方依據可引用
+U0793	時尚	寶詩龍戒指有災情嗎？戒圈分離案例與表面磨耗	skip		skip	品牌、價格與專櫃題目，屬業配感題目，無官方依據可引用
+U0794	時尚	青春露和亮采化妝水有什麼區別？保濕用途與使用順序	skip		skip	品牌、價格與專櫃題目，屬業配感題目，無官方依據可引用
+U0795	時尚	Hublot 的入門款有哪些？經典融合鈦金款與機芯比較	skip		skip	品牌、價格與專櫃題目，屬業配感題目，無官方依據可引用
+U0796	時尚	胸圍 94 公分是幾吋？約37吋與上下胸圍的量法	skip		skip	品牌、價格與專櫃題目，屬業配感題目，無官方依據可引用
+U0797	時尚	EDWIN 去日本買會比較便宜嗎？台日標價與退換貨成本比較	skip		skip	品牌、價格與專櫃題目，屬業配感題目，無官方依據可引用
+U0798	時尚	PEACH JOHN 要預約嗎？逛店與專屬試穿的差別	skip		skip	品牌、價格與專櫃題目，屬業配感題目，無官方依據可引用
+U0799	時尚	RM 手錶多少錢？鈦金屬與碳纖維錶款的轉售開價	skip		skip	品牌、價格與專櫃題目，屬業配感題目，無官方依據可引用
+U0800	美食	白腹魚煮湯買哪個部位？魚身切塊吃肉，頭尾熬湯	write	x-food-1	pending	
+U0801	美食	市場寫白腹魚是哪一種？先問白北、白腹仔和完整魚名	write	x-food-1	pending	
+U0802	美食	馬可先生有哪些蛋糕可買？整模圓蛋糕、長條與切片詢問方式	write	x-food-1	pending	
+U0803	美食	厚乳拿鐵咖啡因隨杯型變嗎？大杯與特大杯冰熱比較	write	x-food-1	pending	
+U0804	美食	馬可先生哪類門市可問當天庫存？直營店電話與預留方式	write	x-food-1	pending	
+U0805	美食	有波波配料的麻古飲品冷藏後口感會怎麼變？冰沙與脆度	write	x-food-1	pending	
+U0806	美食	林口夜市一般哪天有開，附近有哪些可現食的小吃？週三週日	write	x-food-1	pending	
+U0807	美食	饗食天堂春節期間是否改按限定價格收費？餐價與訂位	write	x-food-1	pending	
+U0808	美食	水煮蝦的蒜醬油、薑醋與檸檬鹽怎麼搭？三種沾法	write	x-food-1	pending	
+U0809	美食	麻古同款飲料杯裝瓶裝有差嗎？美口瓶較大先查規格	write	x-food-1	pending	
+U0810	美食	澳門蛋撻長途帶回怎麼保存？先查包裝溫度與食用期限	write	x-food-1	pending	
+U0811	美食	啟良花生酥餅整盒、單顆與宅配價怎麼分？十入與多件價	write	x-food-1	pending	
+U0812	美食	三燔本家的吃到飽餐券能在節日使用嗎？看票券折抵條款	write	x-food-1	pending	
+U0813	美食	長榮文苑晚餐自助餐有住房或餐券折價嗎？看餐期條件	write	x-food-1	pending	
+U0814	美食	金時代香頌麵包吃不完怎麼保存？分餐冷凍與回烤方法	write	x-food-1	pending	
+U0815	美食	天使雞排樂華店現價去哪查？外送雞排與小點價目比較	write	x-food-1	pending	
+U0816	美食	瑞豐夜市天使雞排能電話預訂嗎？訂餐號碼與取餐位置	write	x-food-1	pending	
+U0817	美食	華泰名品城餐廳用餐可否用發票折抵停車？結帳報車號	write	x-food-1	pending	
+U0818	美食	小南在台南有哪些店能預訂大量雞腿便當？洽詢門市	write	x-food-1	pending	
+U0819	美食	黑珍珠蓮霧何時成熟上市？高屏冬春產季與挑果方法	write	x-food-1	pending	
+U0820	美食	石二鍋打包後食物要怎麼冷藏和加熱？先分湯料再煮沸	write	x-food-1	pending	
+U0821	美食	食譜半茶匙的量匙容量怎麼換算？先看小匙刻度再下鍋	write	x-food-1	pending	
+U0822	美食	在家沖泡抹茶拿鐵怎麼選粉？純粉與預拌包看配方	write	x-food-1	pending	
+U0823	美食	阿華田、美祿、好立克主要原料差在哪？看麥芽與可可	write	x-food-1	pending	
+U0824	美食	CITY CAFE 寄杯兌換時按原價或活動價計算？購買當下就結清	write	x-food-1	pending	
+U0825	美食	屏東蓮霧在哪幾個月份是盛產期？冬果這樣抓	write	x-food-1	pending	
+U0826	美食	三多商圈附近晚餐時間哪些餐廳有正式線上訂位？2家先看	write	x-food-1	pending	
+U0827	美食	花蓮薯和花蓮芋是同一種點心嗎？地瓜餡與芋泥餡怎麼分	write	x-food-1	pending	
+U0828	美食	胡蘿蔔長芽後能改種到盆栽嗎？芽頭移盆與播種的差別	write	x-food-1	pending	
+U0829	美食	怎麼查捷運府中站附近現在有營業的店家？地圖時段與電話確認	write	x-food-1	pending	
+U0830	美食	目前還有品牌正式製售健素糖嗎？台糖復刻與黑金磚在售款	write	x-food-1	pending	
+U0831	美食	佳湘麵包哪裡買？台南高雄六家門市地址與市場攤位查法	write	x-food-1	pending	
+U0832	美食	同一種柑橘產地不同甜酸度可以去哪看農業資料？先查這裡	write	x-food-1	pending	
+U0833	美食	桃園無菜單料理有包廂嗎？多人聚餐先這樣挑	write	x-food-1	pending	
+U0834	美食	用熟白飯在電鍋煮粥應加多少水？內外鍋水量與稠度調整	write	x-food-1	pending	
+U0835	美食	抹茶山的海拔落差是多少？通天橋淨高差與五峰旗累積爬升	write	x-food-1	pending	
+U0836	美食	六福村可以自備午餐嗎？外食入園限制與再入園蓋章	write	x-food-1	pending	
+U0837	美食	五金行會賣酒精嗎？清潔用乙醇與異丙醇的用途差異	write	x-food-1	pending	
+U0838	美食	新埔站周邊美食怎麼安排？文化路下午茶與裕民夜市晚餐	write	x-food-1	pending	
+U0839	美食	到集集玩午餐可以怎麼安排？集集車站周邊麵食與香蕉冰	write	x-food-1	pending	
+U0840	美食	饒河夜市美食怎麼排成一條路線？慈祐宮進場吃胡椒餅	write	x-food-1	pending	
+U0841	美食	北港拜拜後可以去哪裡吃小吃？朝天宮周邊鴨肉飯與圓仔湯	write	x-food-1	pending	
+U0842	美食	赤鬼牛排逢甲店怎麼點餐？熟度、醬料、配菜與自助吧	write	x-food-1	pending	
+U0843	美食	熊本早餐和豬排餐廳可以怎麼安排？魚飯時訂位與勝烈亭午餐	write	x-food-1	pending	
+U0844	美食	如何確認台中酒吧的收費和服務內容？分開問每人與整桌低消	write	x-food-1	pending	
+U0845	美食	挑新竹早午餐店可以看哪些條件？總價、停車與候位	write	x-food-1	pending	
+U0846	美食	心鮮森林莊園餐廳歇業的原因是什麼？原店未公開原因	write	x-food-1	pending	
+U0847	美食	台中最高階的餐廳是什麼？米其林三星JL Studio	write	x-food-1	pending	
+U0848	美食	鹽埕酒吧街怎麼安排散步行程？新樂街晚餐與市場小店	write	x-food-1	pending	
+U0849	美食	在芭達雅找美食怎麼兼顧預算與交通？步行與雙條車	write	x-food-1	pending	
+U0850	親子	黃昏哭鬧不停，有什麼方法可以破解？3招先穩住再找原因	write	p-kid-1	pending	
+U0851	親子	寶寶一直吸奶嘴是肚子餓嗎？這樣分辨最準	write	p-kid-1	pending	
+U0852	親子	新生兒健保費有補助嗎？先看依附誰最省錢	write	p-kid-1	pending	
+U0853	親子	BB吃手指真的會變聰明嗎？好處、壞處一次看懂	write	p-kid-1	pending	
+U0854	親子	7 個月大的嬰兒應該吃什麼？稀飯、蛋、魚肉泥這樣搭	write	p-kid-1	pending	
+U0855	親子	整晚睡覺適合用什麼尿布？大一號夜用款挑法一次看懂	write	p-kid-1	pending	
+U0856	親子	虎爺對小孩有什麼影響？平安收驚、好帶長大一次看懂	write	p-kid-1	pending	
+U0857	親子	尿布可以賣嗎？寶寶長太快穿不下，未拆封轉手才安心	write	p-kid-1	pending	
+U0858	親子	小肌肉發展幾歲？0到6歲手部里程碑一次看懂	write	p-kid-1	pending	
+U0859	親子	尿布怎麼存放？放密封箱加乾燥劑才不怕潮	write	p-kid-1	pending	
+U0860	親子	開腿坐姿是什麼？孩子常這樣坐家長先看懂再引導	write	p-kid-1	pending	
+U0861	親子	高麗菜嬰兒副食品怎麼煮？4個月到1歲分階段做法一次看懂	write	p-kid-1	pending	
+U0862	親子	7個月的嬰兒一天應該喝多少奶？先抓600毫升再看副食品	write	p-kid-1	pending	
+U0863	親子	幾歲開始練習自己吃飯？6個月抓著吃，1歲半練湯匙剛剛好	write	p-kid-1	pending	
+U0864	親子	小班應該戒尿布嗎？3歲前後看準備度再決定	write	p-kid-1	pending	
+U0865	親子	咬手指代表什麼？孩子焦慮時最常見的求安心動作	write	p-kid-1	pending	
+U0866	親子	噴射式嘔奶是什麼意思？新手爸媽先分清3種狀況	write	p-kid-1	pending	
+U0867	親子	6個月大的寶寶應該吃什麼食物？先從泥和粥開始餵	write	p-kid-1	pending	
+U0868	親子	嬰兒磨蹭臉是什麼原因？想睡、臉癢還是身體不舒服	write	p-kid-1	pending	
+U0869	親子	寶寶多大可以自己吃東西？分齡練習這樣帶最順	write	p-kid-1	pending	
+U0870	親子	9個月大的嬰兒可以吃什麼？從手指食物到正餐這樣吃	write	p-kid-1	pending	
+U0871	親子	嬰兒小睡很短，正常嗎？30分鐘醒來先看總睡眠	write	p-kid-1	pending	
+U0872	親子	寶寶可以吃糙米嗎？先從軟爛米粥試，2歲再當主食	write	p-kid-1	pending	
+U0873	親子	嬰兒在睡覺可以洗澡嗎？睡著別洗，醒來等一下再洗	write	p-kid-1	pending	
+U0874	親子	桂格大燕麥片適合嬰兒食用嗎？先看年齡和吃法再決定	write	p-kid-1	pending	
+U0875	親子	寶寶副食品的蔬菜泥要怎麼做？新手爸媽照這樣做就順了	write	p-kid-2	pending	
+U0876	親子	怎麼訓練寶寶咀嚼？把握關鍵期這樣練就對了	write	p-kid-2	pending	
+U0877	親子	奶粉有糖嗎？乳糖跟加糖差很多，挑奶粉先看這幾點	write	p-kid-2	pending	
+U0878	親子	4~6歲幼兒適合吃哪些食譜？4道有味飯加點心這樣配最順	write	p-kid-2	pending	
+U0879	親子	12個月大的寶寶需要接種哪些疫苗？一次搞懂4針怎麼打	write	p-kid-2	pending	
+U0880	親子	滿月的寶寶可以打哪些疫苗？第二劑這樣打最安心	write	p-kid-2	pending	
+U0881	親子	拉拉褲多久換一次？2到4小時是關鍵，別等全濕才換	write	p-kid-2	pending	
+U0882	親子	育兒補助5000到幾歲？0到18歲新制和現行一次搞懂	write	p-kid-2	pending	
+U0883	親子	寶寶幾個月吃水果最好？滿6個月開始這樣餵最安心	write	p-kid-2	pending	
+U0884	親子	七個月大的寶寶副食品可以吃顆粒嗎？這樣餵最順又不怕噎到	write	p-kid-2	pending	
+U0885	親子	嬰兒一直嘟嘴是正常的嗎？先看餓了還是正在探索	write	p-kid-2	pending	
+U0886	親子	寶寶幾個月可以不用打成泥？7到9個月這樣慢慢換	write	p-kid-2	pending	
+U0887	親子	小朋友吃飽多久可以洗澡？等1小時最穩，爸媽這樣抓時間	write	p-kid-2	pending	
+U0888	親子	為什麼我總是忍不住吼小孩？先懂壓力反應再慢慢改	write	p-kid-2	pending	
+U0889	親子	寶寶太早走路不好嗎？自然邁步和硬練結果不一樣	write	p-kid-2	pending	
+U0890	親子	拜床母要怎麼講？報上名字住址這樣說最完整	write	p-kid-2	pending	
+U0891	親子	菠菜可以搭配哪些副食品？6個月後這樣配，鐵質更好吸收	write	p-kid-2	pending	
+U0892	親子	2歲小孩飲食有哪些禁忌？這幾類食物先別給	write	p-kid-2	pending	
+U0893	親子	高張力的寶寶有哪些特徵？抱起來硬梆梆、換尿布夾超緊	write	p-kid-2	pending	
+U0894	親子	寶寶輔食有哪些食譜？三階段做法和份量一次看懂	write	p-kid-2	pending	
+U0895	親子	苦瓜可以當副食品嗎？去膜蒸軟搭甜味更好入口	write	p-kid-2	pending	
+U0896	親子	9個月大的手指食物有哪些食譜？好抓好咬的家常清單	write	p-kid-2	pending	
+U0897	親子	「屘仔囝」是什麼意思？家裡最小的孩子這樣叫才對	write	p-kid-2	pending	
+U0898	親子	大黃瓜可以做哪些副食品？泥粥蒸條到湯品一次整理	write	p-kid-2	pending	
+U0899	親子	新生兒哭一定要哄嗎？抱起來反而哭更少，關鍵在前4個月	write	p-kid-2	pending	
+U0900	體育	新竹攻城獅怎麼聯絡？球迷意見、票務與合作窗口	write	x-sport-1	pending	
+U0901	體育	亞洲冬季棒球聯盟的門票怎麼買？指定售票場次與購票平台	write	x-sport-1	pending	
+U0902	體育	冬季聯盟是什麼？亞洲冬季聯盟賽程、轉播與進場一次看懂	write	x-sport-1	pending	
+U0903	體育	MLB封館是什麼？2027球季會延後嗎？關鍵在春訓前	write	x-sport-1	pending	
+U0904	體育	巴黎奧運會有哪些項目？32個大項跟新亮點一次看懂	write	x-sport-1	pending	
+U0905	體育	誰是最強的體操選手？拜爾絲與滿分傳奇對決	write	x-sport-1	pending	
+U0906	體育	揮汗有禮多少錢？50元加碼券、500元運動幣一次看懂	write	x-sport-1	pending	
+U0907	體育	體操有哪些？6大種類一次看懂，幫孩子選對課不踩雷	write	x-sport-1	pending	
+U0908	體育	運動券哪裡可以用？500元三種用法一次看懂	write	x-sport-1	pending	
+U0909	體育	迪卡儂的壺鈴評價如何？價格甜但手感有落差，買前先搞懂再下手	write	x-sport-1	pending	
+U0910	體育	李智凱幾歲？鞍馬王子從落馬到奪銀的年紀	write	x-sport-1	pending	
+U0911	體育	跑步時可以聽音樂的 App 有哪些？6 款實用比較一次看	write	x-sport-1	pending	
+U0912	體育	迪卡儂有哪些健身鞋款？200元入門到高階款怎麼挑	write	x-sport-1	pending	
+U0913	體育	女生跑半馬的平均時間是多久？多數人落在2到3小時之間	write	x-sport-1	pending	
+U0914	體育	為什麼李宗偉叫拿督？從奧運銀牌到三度受封的故事	write	x-sport-1	pending	
+U0915	體育	如何登記運動幣？500元資格、時間與抽籤流程一次看懂	write	x-sport-1	pending	
+U0916	體育	路跑衣服尺寸怎麼選？量對身形挑對版型跑得輕鬆不磨人	write	x-sport-1	pending	
+U0917	體育	運動小禮物有哪些推薦？這10樣最實用又不踩雷	write	x-sport-1	pending	
+U0918	體育	運動幣有多少？500元三大類抵用重點一次整理	write	x-sport-1	pending	
+U0919	體育	奧運射擊的規則是什麼？步槍手槍飛靶比法一次看懂	write	x-sport-1	pending	
+U0920	體育	如何訓練吊單槓？從掛著不動到拉起第一下的方法	write	x-sport-1	pending	
+U0921	體育	為什麼學不會游泳？大人卡關多半卡在這幾關	write	x-sport-1	pending	
+U0922	體育	最強的身體第一名獲得的獎金是多少？冠軍獨得3億韓元	write	x-sport-1	pending	
+U0923	體育	自由泳中，如何正確地踢腿？先把幅度跟腳踝練對	write	x-sport-1	pending	
+U0924	體育	太極拳的九字要訣是什麼？楊班侯九訣一次說清楚	write	x-sport-1	pending	
+U0925	體育	為什麼跳繩一直卡到腳？多半是繩長和手腕出問題	write	x-sport-1	pending	
+U0926	體育	棒球有哪些類型？球種、賽事一次看懂	write	x-sport-1	pending	
+U0927	體育	運動時手指關節貼布要怎麼貼？這樣貼打球抓握更穩又不卡	write	x-sport-1	pending	
+U0928	體育	腳踏車的重量限制是多少？比賽車不能低於6.8公斤	write	x-sport-1	pending	
+U0929	體育	怎麼樣才能讓跑步變快？用對方法練，配速自然往上走	write	x-sport-1	pending	
+U0930	體育	運動券的使用期限是多久？別等過期才發現	write	x-sport-1	pending	
+U0931	體育	游泳要先學什麼式？先練自由式最順，3個理由一次說清楚	write	x-sport-1	pending	
+U0932	體育	棒球訓練有哪些項目？從肌力到投打守一次看懂	write	x-sport-1	pending	
+U0933	體育	慢跑鞋和運動鞋有什麼差別？搞懂再買，跑起來才不吃虧	write	x-sport-1	pending	
+U0934	體育	省錢球迷必看！告訴你哪裡可以看MLB免費直播？多平台與管道詳細整理	write	x-sport-1	pending	
+U0935	體育	中原大學體育館可以吃東西嗎？觀賽與運動場館必知飲食規範與體驗解密	write	x-sport-1	pending	
+U0936	體育	穿梭時空體現大和魂：台中武道館演武場的歷史蛻變與多元文化體驗	write	x-sport-1	pending	
+U0937	體育	酷夏玩水大作戰！基隆游泳池室內與戶外海水消暑勝地全搜羅	write	x-sport-1	pending	
+U0938	體育	川湯春天旗艦館有健身房嗎？超完整休閒設施與運動空間大公開	write	x-sport-1	pending	
+U0939	體育	征服風浪的智慧博弈：全面拆解帆船賽規則與海上戰術核心	write	x-sport-1	pending	
+U0940	體育	居家健身神隊友：男生彈力帶怎麼選？從肌群菜單到磅數套組的挑選指南	write	x-sport-1	pending	
+U0941	體育	彈力帶要買幾磅的？從材質、長度到阻力挑選的居家健身指南	write	x-sport-1	pending	
+U0942	體育	彈力帶怎麼挑選？3大關鍵指標與肌力訓練原則，幫你找出居家健身的神隊友	write	x-sport-1	pending	
+U0943	體育	為什麼不能穿69號球衣？揭祕NBA唯一被全面封殺的背號與球星祕辛	write	x-sport-1	pending	
+U0944	體育	歐文受傷好了嗎？前十字韌帶撕裂傷勢最新復原進度與獨行俠戰力大盤點	write	x-sport-1	pending	
+U0945	體育	夏日消暑與健康運動首選！精選台中熱門游泳池、滑水道與水療SPA推薦	write	x-sport-1	pending	
+U0946	體育	體重失控還是高層內鬥？揭密Luka Doncic為什麼被交易？	write	x-sport-1	pending	
+U0947	體育	華麗運球與靈魂底蘊：頂尖控球大師 Kyrie Irving 是誰？	write	x-sport-1	pending	
+U0948	體育	青春不滅的熱血記憶：從經典漫畫到《灌籃高手 SLAM DUNK》手遊競技，與湘北一起稱霸全國！	write	x-sport-1	pending	
+U0949	體育	兒童室內運動有哪些？10款居家放電遊戲與體適能鍛鍊，不出門也能提升免疫力	write	x-sport-1	pending	
+U0950	法律	旅外戶籍遷出有何影響？健保退保仍可申請舊謄本	write	p-law-1	pending	
+U0951	法律	易科罰金繳不起能分期嗎？無力一次繳清可聲請	write	p-law-1	pending	
+U0952	法律	假日收到地檢署通知怎麼遞狀？先看文書，再查假日收狀窗口	write	p-law-1	pending	
+U0953	法律	農四和其他農業地能做什麼？按地號查分區與管制	write	p-law-1	pending	
+U0954	法律	搬到外縣市敬老卡要重辦嗎？依新戶籍地申請交通補助	write	p-law-1	pending	
+U0955	法律	職安卡訓練紀錄去哪查？先用勞工發卡查詢	write	p-law-1	pending	
+U0956	法律	主委請辭怎麼辦變更報備？委員互推新主委再送件	write	p-law-1	pending	
+U0957	法律	交通違規檢舉受理了嗎？回原平台查案件與認證信	write	p-law-1	pending	
+U0958	法律	逆向行駛向誰檢舉？找事發轄區並附日期時分與路段	write	p-law-1	pending	
+U0959	法律	私人土地管理者可申請拖吊嗎？須符道路或地方規定	write	p-law-1	pending	
+U0960	法律	車輛停在私人用地怎麼處理？先分道路通報與調解	write	p-law-1	pending	
+U0961	法律	違反噪音管制會罰多少？依行為、場所與車輛適用不同級距	write	p-law-1	pending	
+U0962	法律	環保罰單怎麼查繳費狀態？用自然人憑證查本人裁處紀錄	write	p-law-1	pending	
+U0963	法律	勞工申訴進度去哪裡查？用受理機關與案號追蹤	write	p-law-1	pending	
+U0964	法律	漏打一次卡可以扣全勤嗎？據實補登並核對獎金約定	write	p-law-1	pending	
+U0965	法律	忘記打卡可以直接扣薪嗎？確有出勤應補登並給薪	write	p-law-1	pending	
+U0966	法律	網銀盜轉通知是金管會發的嗎？查官網並直接向銀行核對	write	p-law-1	pending	
+U0967	法律	戶籍跨縣市遷移要重辦印鑑嗎？日後需要就到新戶籍地登記	write	p-law-1	pending	
+U0968	法律	公投連署資格和投票資格一樣嗎？年齡相同但計算日不同	write	p-law-1	pending	
+U0969	法律	未成年人辦護照怎麼申請戶籍謄本？到戶所請領近期正本	write	p-law-1	pending	
+U0970	法律	機車未禮讓行人罰哪一條？一般穿越情況適用第44條第2項	write	p-law-1	pending	
+U0971	法律	機車未禮讓行人講習哪天上？用通知單到監理系統查	write	p-law-1	pending	
+U0972	法律	曠職遭解僱有資遣費嗎？符合勞基法第12條就沒有	write	p-law-1	pending	
+U0973	法律	公然侮辱罰金與精神賠償怎麼分？刑責和慰撫金	write	p-law-1	pending	
+U0974	法律	法院下班期限到了怎麼遞狀？查夜間收狀或電子遞狀	write	p-law-1	pending	
+U0975	法律	桃園單親家庭生活扶助去哪辦？由戶籍地區公所受理	write	p-law-2	pending	
+U0976	法律	選舉公報候選人姓名怎麼刊載？依法以戶籍登記為準	write	p-law-2	pending	
+U0977	法律	行政訴訟可由代理人代收文書嗎？看委任與指定規則	write	p-law-2	pending	
+U0978	法律	農地繼承怎麼移轉登記？先辦遺產稅再向地政送件	write	p-law-2	pending	
+U0979	法律	桃園無套繪證明去哪申請？建築套繪洽建管處建照科	write	p-law-2	pending	
+U0980	法律	警方會打電話通知移車嗎？可能來電可向派出所核對	write	p-law-2	pending	
+U0981	法律	交通罰單簡訊怎麼辨真假？跳過連結到監理服務網查	write	p-law-2	pending	
+U0982	法律	交通罰單到案前怎麼查承辦機關？先看應到案處所	write	p-law-2	pending	
+U0983	法律	要補寄衣物給收容人去哪查？先看收容機關寄物規定	write	p-law-2	pending	
+U0984	法律	交通罰單逾期還能在超商繳嗎？先查案件能否補單	write	p-law-2	pending	
+U0985	法律	NDAA符合聲明要列哪些？核對採購型號與料號	write	p-law-2	pending	
+U0986	法律	違停白單怎麼對照罰鍰？看地點行為與正式舉發	write	p-law-2	pending	
+U0987	法律	交通紅單到期前能分期嗎？持通知向處罰機關申請	write	p-law-2	pending	
+U0988	法律	免費電話法律諮詢能問什麼？釐清權利、期限與程序	write	p-law-2	pending	
+U0989	法律	交通罰鍰移送執行後去哪繳？洽傳繳通知的承辦分署	write	p-law-2	pending	
+U0990	法律	跨實線罰單怎麼看適用法規？先找舉發法條的條項款	write	p-law-2	pending	
+U0991	法律	初領身分證需要回戶籍地嗎？已設籍可就近辦理	write	p-law-2	pending	
+U0992	法律	台灣大哥大有欠費能攜碼嗎？欠費停話可被拒絕	write	p-law-2	pending	
+U0993	法律	失業給付送件後去哪查進度？轉送後查勞保局系統	write	p-law-2	pending	
+U0994	法律	失業給付與再認定能線上辦嗎？可先填表再本人視訊	write	p-law-2	pending	
+U0995	法律	民事訴訟法第138條文書可代領嗎？家人可憑證件代領	write	p-law-2	pending	
+U0996	法律	社區車位雜物擋路找誰？先請管委會或管理負責人處理	write	p-law-2	pending	
+U0997	法律	申請戶籍謄本用授權書或委託書？寫清代理人與範圍	write	p-law-2	pending	
+U0998	法律	法院委託親子鑑定誰先繳費？依預納通知指定當事人	write	p-law-2	pending	
+U0999	法律	科技執法罰單查不到找誰？查舉發警察或應到案機關	write	p-law-2	pending	
+U1000	旅遊	高鐵團體分票後怎麼退？先查團體票種與取票狀態	write	t-travel	pending	
+U1001	旅遊	韓亞聯營航班怎麼核對座位與服務？舊訂位號查大韓	write	t-travel	pending	
+U1002	旅遊	台灣國內線兩件行李可合計嗎？同一人按重、旅客各自託運	write	t-travel	pending	
+U1003	旅遊	上海搭高鐵去烏鎮要留多久？桐鄉下車後抓兩小時	write	t-travel	pending	
+U1004	旅遊	板橋搭965到九份怎麼收費？按六段票計，全票90元	write	t-travel	pending	
+U1005	旅遊	韓國市場水果怎麼標價？看顆數、盒裝與重量	write	t-travel	pending	
+U1006	旅遊	沒填Visit Japan Web怎麼入境？可現場填紙本	dup		dup	與本站既有文章重疊
+U1007	旅遊	函館機場免稅酒轉機怎麼帶？先確認封袋和轉機安檢	write	t-travel	pending	
+U1008	旅遊	東京十二月河岸和郊山哪裡冷？河岸防風郊山更要防冷	write	t-travel	pending	
