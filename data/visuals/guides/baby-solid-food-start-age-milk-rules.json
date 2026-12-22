@@ -1,0 +1,50 @@
+{
+ "source": "16a594f3f69f16b7",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "副食品起步",
+    "items": [
+     [
+      "時機",
+      "滿 6 個月；經醫師評估可滿 4 個月後"
+     ],
+     [
+      "第一口",
+      "加鐵嬰兒米精，湯匙餵"
+     ],
+     [
+      "新食物",
+      "一次一種，觀察 3 到 5 天"
+     ],
+     [
+      "避開",
+      "1 歲前不喝鮮奶、不吃蜂蜜"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Starting solids",
+    "items": [
+     [
+      "When",
+      "At 6 months, or after 4 with a doctor's advice"
+     ],
+     [
+      "First food",
+      "Iron-fortified rice cereal by spoon"
+     ],
+     [
+      "New foods",
+      "One at a time, watch 3 to 5 days"
+     ],
+     [
+      "Avoid",
+      "No fresh milk or honey before age 1"
+     ]
+    ]
+   }
+  }
+ ]
+}
