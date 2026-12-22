@@ -1,0 +1,50 @@
+{
+ "source": "4213a5e14f09b243",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "下市股票與清算",
+    "items": [
+     [
+      "下市",
+      "不等於解散"
+     ],
+     [
+      "解散",
+      "合併、分割、破產以外要清算"
+     ],
+     [
+      "清算",
+      "三個月內申報債權並清償"
+     ],
+     [
+      "分派",
+      "賸餘財產按股份比例"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Delisted shares and liquidation",
+    "items": [
+     [
+      "Delisting",
+      "Not dissolution"
+     ],
+     [
+      "Dissolution",
+      "Liquidation unless merger, demerger or bankruptcy"
+     ],
+     [
+      "Liquidation",
+      "Claims in three months, debts paid"
+     ],
+     [
+      "Distribution",
+      "What is left, by shareholding"
+     ]
+    ]
+   }
+  }
+ ]
+}
