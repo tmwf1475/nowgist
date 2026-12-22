@@ -1,0 +1,50 @@
+{
+ "source": "470120097da76e87",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "週六去郵局前",
+    "items": [
+     [
+      "查清單",
+      "官網週六郵局 274 筆"
+     ],
+     [
+      "看時間",
+      "多數 09:00-12:00"
+     ],
+     [
+      "問業務",
+      "部份儲匯假日不辦"
+     ],
+     [
+      "領包裹",
+      "i郵箱 24 小時"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Before going to a post office on Saturday",
+    "items": [
+     [
+      "Check the list",
+      "274 Saturday offices on the website"
+     ],
+     [
+      "Check the hours",
+      "Mostly 09:00-12:00"
+     ],
+     [
+      "Ask about services",
+      "Some savings services closed on holidays"
+     ],
+     [
+      "Collect parcels",
+      "i-Mailbox 24 hours"
+     ]
+    ]
+   }
+  }
+ ]
+}

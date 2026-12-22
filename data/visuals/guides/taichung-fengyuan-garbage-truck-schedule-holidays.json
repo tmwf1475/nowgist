@@ -1,0 +1,50 @@
+{
+ "source": "aaf93c2db19d7da7",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "豐原垃圾車怎麼查",
+    "items": [
+     [
+      "平日",
+      "大車隊選豐原區和路線"
+     ],
+     [
+      "假日",
+      "看國定假日定點班表"
+     ],
+     [
+      "提醒",
+      "APP 3 或 5 分鐘推播"
+     ],
+     [
+      "洽詢",
+      "04-25236863 或 1999"
+     ]
+    ]
+   },
+   "en": {
+    "title": "How to check Fengyuan garbage trucks",
+    "items": [
+     [
+      "Normal days",
+      "Fleet system, Fengyuan, route"
+     ],
+     [
+      "Holidays",
+      "Holiday fixed-point schedule"
+     ],
+     [
+      "Alerts",
+      "App push 3 or 5 minutes ahead"
+     ],
+     [
+      "Ask",
+      "04-25236863 or 1999"
+     ]
+    ]
+   }
+  }
+ ]
+}
