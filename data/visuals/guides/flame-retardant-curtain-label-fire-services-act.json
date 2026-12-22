@@ -1,0 +1,50 @@
+{
+ "source": "f1b7913633493e50",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "窗簾防焰",
+    "items": [
+     [
+      "看樓層",
+      "地面 11 層以上或地下建築物"
+     ],
+     [
+      "看材質",
+      "布質窗簾、2 平方公尺以上地墊"
+     ],
+     [
+      "看標示",
+      "本體顯著處要有防焰標示"
+     ],
+     [
+      "罰則",
+      "未改善 2 萬到 30 萬元"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Flame retardant curtains",
+    "items": [
+     [
+      "Floors",
+      "11 or more above ground, or underground"
+     ],
+     [
+      "Material",
+      "Fabric curtains, mats of 2 square metres or more"
+     ],
+     [
+      "Label",
+      "Visible label on the item"
+     ],
+     [
+      "Fines",
+      "20,000 to 300,000 if not fixed"
+     ]
+    ]
+   }
+  }
+ ]
+}
