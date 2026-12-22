@@ -15,12 +15,12 @@ const groups = usedLifeGroups(guides).map((g) => ({
 }));
 const L = {
   zh: {
-    title: '生活攻略：租屋、銀髮長照、交通車輛、防災與稅務勞工 | NowGist',
+    title: '生活攻略 | NowGist',
     description: '台灣的租屋與居住、銀髮與長照、交通與車輛、防災、稅務、勞健保、防詐與生活手續重點整理，依官方公開資料撰寫，每篇附來源與查核日期。',
     heading: '生活攻略', intro: `租屋、長照、開車、防災、報稅、薪水，生活裡的事分門別類查。共 ${guides.length} 篇，每篇都附來源與查核日期。`, preparing: '文章整理中。', filter: '在生活攻略裡找', none: '沒有符合的文章。', more: (n: number) => `看其他 ${n} 篇`,
   },
   en: {
-    title: 'Life guides for Taiwan: housing, senior care, vehicles, disasters, tax and work | NowGist',
+    title: 'Life guides | NowGist',
     description: 'Taiwan housing and renting, senior and long-term care, vehicles, disaster safety, tax, pay and labour insurance, scams and everyday paperwork, with official sources and check dates.',
     heading: 'Life guides', intro: `Renting, care for seniors, driving, disasters, tax and pay in Taiwan, sorted by topic. ${guides.length} guides, each with sources and a check date.`, preparing: 'Guides are being prepared.', filter: 'Search the life guides', none: 'No matching guides.', more: (n: number) => `Show ${n} more`,
   },
