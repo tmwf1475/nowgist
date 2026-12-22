@@ -1,0 +1,50 @@
+{
+ "source": "278ae9fb4405fcdd",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "報停後退費",
+    "items": [
+     [
+      "報停",
+      "到監理機關繳存號牌與行照"
+     ],
+     [
+      "養管費",
+      "繳清到報停前一日"
+     ],
+     [
+      "牌照稅",
+      "按日計算，憑異動登記書退稅"
+     ],
+     [
+      "復駛",
+      "1 年內辦，3 個月以上先驗車"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Refunds after suspension",
+    "items": [
+     [
+      "Suspend",
+      "Hand in plates and licence at the office"
+     ],
+     [
+      "Fee",
+      "Pay up to the day before"
+     ],
+     [
+      "Tax",
+      "By the day, refund with the change form"
+     ],
+     [
+      "Resume",
+      "Within 1 year, inspect after 3 months"
+     ]
+    ]
+   }
+  }
+ ]
+}

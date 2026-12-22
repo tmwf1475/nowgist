@@ -1,0 +1,50 @@
+{
+ "source": "72d791fbbab2d818",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "換胎判斷",
+    "items": [
+     [
+      "找記號",
+      "胎邊「△」對應磨耗指示平臺"
+     ],
+     [
+      "量胎紋",
+      "磨到平臺就換"
+     ],
+     [
+      "看日期",
+      "4 碼：週別加年分"
+     ],
+     [
+      "驗車",
+      "胎面不得磨到指示點"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Deciding on new tyres",
+    "items": [
+     [
+      "Find the mark",
+      "Triangle points to the wear bar"
+     ],
+     [
+      "Tread",
+      "Replace at the bar"
+     ],
+     [
+      "Date",
+      "4 digits: week and year"
+     ],
+     [
+      "Inspection",
+      "Not worn to the indicator"
+     ]
+    ]
+   }
+  }
+ ]
+}
