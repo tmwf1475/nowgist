@@ -1,0 +1,50 @@
+{
+ "source": "e745e1ea02bc940e",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "賣黃金給銀樓",
+    "items": [
+     [
+      "帶證件",
+      "身分證、健保卡或護照"
+     ],
+     [
+      "收據",
+      "個人收據載身分證統一編號"
+     ],
+     [
+      "50 萬元以上現金",
+      "確認身分並 5 個營業日內申報"
+     ],
+     [
+      "保存",
+      "紀錄至少 5 年"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Selling gold to a jewellery shop",
+    "items": [
+     [
+      "Bring ID",
+      "Identity card, health card or passport"
+     ],
+     [
+      "Receipt",
+      "Shows your ID number"
+     ],
+     [
+      "Cash of 500,000 or more",
+      "ID check, report in 5 business days"
+     ],
+     [
+      "Records",
+      "Kept at least 5 years"
+     ]
+    ]
+   }
+  }
+ ]
+}
