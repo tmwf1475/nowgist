@@ -1,0 +1,50 @@
+{
+ "source": "ad02f0b5547c6973",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "東京十二月冷不冷",
+    "items": [
+     [
+      "市區",
+      "東京最低 3.8 度"
+     ],
+     [
+      "臨海",
+      "風速 3.3 公尺/秒"
+     ],
+     [
+      "西部",
+      "青梅最低 0.3 度"
+     ],
+     [
+      "山區",
+      "小河內最低 0.1 度"
+     ]
+    ]
+   },
+   "en": {
+    "title": "How cold Tokyo is in December",
+    "items": [
+     [
+      "City",
+      "Tokyo low 3.8"
+     ],
+     [
+      "Waterfront",
+      "Wind 3.3 m/s"
+     ],
+     [
+      "West",
+      "Ome low 0.3"
+     ],
+     [
+      "Hills",
+      "Ogouchi low 0.1"
+     ]
+    ]
+   }
+  }
+ ]
+}
