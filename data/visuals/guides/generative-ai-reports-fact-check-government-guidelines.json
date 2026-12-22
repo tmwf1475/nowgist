@@ -1,0 +1,50 @@
+{
+ "source": "56fbf208e80dda35",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "用AI寫報告",
+    "items": [
+     [
+      "備料",
+      "自己先找資料"
+     ],
+     [
+      "整理",
+      "讓 AI 改寫、整理"
+     ],
+     [
+      "核對",
+      "每個數字回原始來源查"
+     ],
+     [
+      "揭露",
+      "註明用了 AI，結論自己負責"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Writing a report with AI",
+    "items": [
+     [
+      "Gather",
+      "Find the material yourself"
+     ],
+     [
+      "Organise",
+      "Let AI rewrite and arrange it"
+     ],
+     [
+      "Check",
+      "Trace every number to its source"
+     ],
+     [
+      "Disclose",
+      "Note AI use and own the conclusions"
+     ]
+    ]
+   }
+  }
+ ]
+}

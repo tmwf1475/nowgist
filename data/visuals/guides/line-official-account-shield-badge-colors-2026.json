@@ -1,0 +1,50 @@
+{
+ "source": "f8de7726732df3b5",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "看懂 LINE 盾牌",
+    "items": [
+     [
+      "找標示",
+      "看名稱旁有沒有盾牌或勾勾"
+     ],
+     [
+      "有標示",
+      "通過 LINE 認證審核"
+     ],
+     [
+      "沒標示",
+      "未認證，不一定是詐騙"
+     ],
+     [
+      "要付錢前",
+      "用官網或原有電話確認"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Reading LINE shields",
+    "items": [
+     [
+      "Look",
+      "Check for a shield or tick by the name"
+     ],
+     [
+      "Badge",
+      "Passed LINE's verification"
+     ],
+     [
+      "No badge",
+      "Unverified, not necessarily a scam"
+     ],
+     [
+      "Before paying",
+      "Confirm via the website or a known number"
+     ]
+    ]
+   }
+  }
+ ]
+}

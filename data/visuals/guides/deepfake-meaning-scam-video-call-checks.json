@@ -1,0 +1,50 @@
+{
+ "source": "938fc0b649a83b0f",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "遇到疑似深偽",
+    "items": [
+     [
+      "先停",
+      "不要匯款、不照指示做"
+     ],
+     [
+      "測試",
+      "請對方轉頭、在臉前揮手"
+     ],
+     [
+      "密語",
+      "問家人約好的通關密語"
+     ],
+     [
+      "查證",
+      "另找管道聯繫本人或打 165"
+     ]
+    ]
+   },
+   "en": {
+    "title": "If you suspect a deepfake",
+    "items": [
+     [
+      "Stop",
+      "No transfers, no following instructions"
+     ],
+     [
+      "Test",
+      "Ask them to turn and wave a hand"
+     ],
+     [
+      "Passphrase",
+      "Ask for the family passphrase"
+     ],
+     [
+      "Verify",
+      "Reach the person another way or call 165"
+     ]
+    ]
+   }
+  }
+ ]
+}
