@@ -1,0 +1,50 @@
+{
+ "source": "45aa1b94a2ab09df",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "期限遇假日或下班",
+    "items": [
+     [
+      "起算",
+      "送達日不算，隔天第 1 天"
+     ],
+     [
+      "休息日",
+      "末日遇休息日以次日代之"
+     ],
+     [
+      "在途",
+      "住外地可扣在途期間"
+     ],
+     [
+      "電子",
+      "服務平台完成傳送即生效"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Deadlines, holidays and after hours",
+    "items": [
+     [
+      "Start",
+      "Service day not counted; day 1 is next day"
+     ],
+     [
+      "Rest day",
+      "Deadline moves to the next day"
+     ],
+     [
+      "Travel",
+      "Deduct travel time if living away"
+     ],
+     [
+      "Online",
+      "Platform filing counts on transmission"
+     ]
+    ]
+   }
+  }
+ ]
+}
