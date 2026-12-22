@@ -1,0 +1,50 @@
+{
+ "source": "d4c0ae6aebbccbb1",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "保安宮",
+    "items": [
+     [
+      "交通",
+      "圓山站 2 號出口步行 15 分鐘"
+     ],
+     [
+      "歷史",
+      "1742 年相傳創建，1805 年重建"
+     ],
+     [
+      "誕辰",
+      "農曆三月十五"
+     ],
+     [
+      "古蹟",
+      "國定古蹟"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Baoan Temple",
+    "items": [
+     [
+      "Getting there",
+      "15 minutes from Yuanshan exit 2"
+     ],
+     [
+      "History",
+      "Founded by tradition in 1742, rebuilt in 1805"
+     ],
+     [
+      "Birthday",
+      "15th day of the third lunar month"
+     ],
+     [
+      "Status",
+      "National historic site"
+     ]
+    ]
+   }
+  }
+ ]
+}

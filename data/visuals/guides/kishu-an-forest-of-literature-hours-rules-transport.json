@@ -1,0 +1,50 @@
+{
+ "source": "b24c29b58182bd81",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "紀州庵",
+    "items": [
+     [
+      "時間",
+      "週一休館，週五六到 21:00"
+     ],
+     [
+      "古蹟",
+      "免費參觀，要脫鞋"
+     ],
+     [
+      "導覽",
+      "週六、週日 13:30"
+     ],
+     [
+      "交通",
+      "古亭站 2 號出口"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Kishu An",
+    "items": [
+     [
+      "Hours",
+      "Closed Monday, Friday and Saturday until 21:00"
+     ],
+     [
+      "Historic building",
+      "Free, shoes off"
+     ],
+     [
+      "Tour",
+      "Saturday and Sunday 13:30"
+     ],
+     [
+      "Getting there",
+      "Guting station exit 2"
+     ]
+    ]
+   }
+  }
+ ]
+}
