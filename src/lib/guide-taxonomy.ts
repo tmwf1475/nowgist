@@ -76,7 +76,7 @@ export const LIFE_GROUPS: readonly { id: string; label: string; en: string; topi
   { id: 'calendar', label: '連假行事曆', en: 'Holidays', topics: ['holiday'] },
 ];
 /** Larger or popular life categories that also get their own place in the top menu. */
-export const FEATURED_LIFE_GROUPS: readonly string[] = ['work-tax', 'housing', 'senior', 'vehicle'];
+export const FEATURED_LIFE_GROUPS: readonly string[] = ['work-tax', 'housing', 'vehicle'];
 /** The life category a guide belongs to, if it is a life guide. */
 export const lifeGroupOf = (g: { topic?: Topic }) => LIFE_GROUPS.find((x) => x.topics.includes(topicOf(g)));
 /** Categories that have at least one article, each with only its used topics. */
