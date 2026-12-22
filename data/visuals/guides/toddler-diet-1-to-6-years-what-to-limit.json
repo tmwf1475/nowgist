@@ -1,0 +1,50 @@
+{
+ "source": "dcfbbe13d8b27136",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "幼兒一天怎麼吃",
+    "items": [
+     [
+      "三餐",
+      "六大類都要有，不能互相取代"
+     ],
+     [
+      "點心",
+      "正餐前2小時吃完"
+     ],
+     [
+      "飲料",
+      "白開水，避免含糖飲料"
+     ],
+     [
+      "少給",
+      "重口味、加工、油炸食物"
+     ]
+    ]
+   },
+   "en": {
+    "title": "A young child's day of eating",
+    "items": [
+     [
+      "Meals",
+      "All 6 groups, none replacing another"
+     ],
+     [
+      "Snacks",
+      "Finished 2 hours before meals"
+     ],
+     [
+      "Drinks",
+      "Water, no sugary drinks"
+     ],
+     [
+      "Limit",
+      "Strong, processed and fried food"
+     ]
+    ]
+   }
+  }
+ ]
+}

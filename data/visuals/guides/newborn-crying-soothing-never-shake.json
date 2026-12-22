@@ -1,0 +1,50 @@
+{
+ "source": "be2995e4bd7eadd0",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "寶寶哭了怎麼辦",
+    "items": [
+     [
+      "細心",
+      "看餓、濕、熱、發燒"
+     ],
+     [
+      "耐心",
+      "輕聲說話、抱著走、拍背"
+     ],
+     [
+      "安心",
+      "貼胸聽心跳、陪伴"
+     ],
+     [
+      "撐不住",
+      "放床上、換人、撥0800-870-870"
+     ]
+    ]
+   },
+   "en": {
+    "title": "When the baby cries",
+    "items": [
+     [
+      "Watch",
+      "Hunger, wetness, heat, fever"
+     ],
+     [
+      "Patience",
+      "Soft voice, walking, patting"
+     ],
+     [
+      "Comfort",
+      "Heartbeat against the chest"
+     ],
+     [
+      "At the limit",
+      "Cot, hand over, call 0800-870-870"
+     ]
+    ]
+   }
+  }
+ ]
+}
