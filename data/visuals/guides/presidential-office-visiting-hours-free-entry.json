@@ -1,0 +1,50 @@
+{
+ "source": "7bd12f0deb78ba48",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "總統府參觀",
+    "items": [
+     [
+      "平日",
+      "週一到週五 09:00 到 12:00"
+     ],
+     [
+      "未滿 15 人",
+      "現場排隊"
+     ],
+     [
+      "15 人以上",
+      "3 天前預約"
+     ],
+     [
+      "費用",
+      "完全免費"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Visiting the building",
+    "items": [
+     [
+      "Weekdays",
+      "Mon to Fri 09:00 to 12:00"
+     ],
+     [
+      "Under 15",
+      "Queue on site"
+     ],
+     [
+      "15 or more",
+      "Book 3 days ahead"
+     ],
+     [
+      "Cost",
+      "Entirely free"
+     ]
+    ]
+   }
+  }
+ ]
+}
