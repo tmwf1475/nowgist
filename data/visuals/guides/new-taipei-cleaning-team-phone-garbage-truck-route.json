@@ -1,0 +1,50 @@
+{
+ "source": "2367aa7c4a72a3d6",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "查新北垃圾車",
+    "items": [
+     [
+      "開查詢網",
+      "新北市垃圾清運資訊查詢網"
+     ],
+     [
+      "找清運點",
+      "地圖或列表查詢"
+     ],
+     [
+      "看即時",
+      "簡明查詢正在收運的車"
+     ],
+     [
+      "有疑問",
+      "0800-010-857 或區隊"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Finding the New Taipei rubbish truck",
+    "items": [
+     [
+      "Open the site",
+      "The waste collection information site"
+     ],
+     [
+      "Find a stop",
+      "Map or list search"
+     ],
+     [
+      "Check live",
+      "Simple search for trucks now collecting"
+     ],
+     [
+      "Questions",
+      "0800-010-857 or the district team"
+     ]
+    ]
+   }
+  }
+ ]
+}
