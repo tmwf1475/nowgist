@@ -1,0 +1,50 @@
+{
+ "source": "880d38f93ae0217f",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "天文館",
+    "items": [
+     [
+      "時間",
+      "週一休館，週六到 20:00"
+     ],
+     [
+      "展示場",
+      "普通票 40 元"
+     ],
+     [
+      "劇場",
+      "普通票 100 元"
+     ],
+     [
+      "交通",
+      "劍潭或士林站接駁公車"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Astronomical Museum",
+    "items": [
+     [
+      "Hours",
+      "Closed Monday, Saturday until 20:00"
+     ],
+     [
+      "Exhibition",
+      "NT$40 standard"
+     ],
+     [
+      "Theatre",
+      "NT$100 standard"
+     ],
+     [
+      "Getting there",
+      "Shuttle bus from Jiantan or Shilin"
+     ]
+    ]
+   }
+  }
+ ]
+}
