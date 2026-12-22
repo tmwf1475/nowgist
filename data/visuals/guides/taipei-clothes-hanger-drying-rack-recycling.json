@@ -1,0 +1,50 @@
+{
+ "source": "a1f1be57a0fd6cb1",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "台北市衣架怎麼丟",
+    "items": [
+     [
+      "看材質",
+      "塑膠、金屬、不鏽鋼或竹"
+     ],
+     [
+      "拆與折",
+      "金屬架拆非金屬，不鏽鋼架折疊"
+     ],
+     [
+      "回收車",
+      "週二、四、六交立體類"
+     ],
+     [
+      "一般垃圾",
+      "竹竿裁到 30 公分、衣夾裝專用袋"
+     ]
+    ]
+   },
+   "en": {
+    "title": "How to throw out hangers in Taipei",
+    "items": [
+     [
+      "Check the material",
+      "Plastic, metal, stainless steel or bamboo"
+     ],
+     [
+      "Remove and fold",
+      "Strip non-metal parts, fold steel racks"
+     ],
+     [
+      "Recycling truck",
+      "Solid items on Tuesday, Thursday, Saturday"
+     ],
+     [
+      "General trash",
+      "Cut bamboo to 30 cm, pegs in the official bag"
+     ]
+    ]
+   }
+  }
+ ]
+}
