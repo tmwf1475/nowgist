@@ -1,0 +1,50 @@
+{
+ "source": "0ab9b49f97e791bf",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "去新莊戶政辦事",
+    "items": [
+     [
+      "看時間",
+      "週一至五 8 時至 17 時 30 分"
+     ],
+     [
+      "選據點",
+      "本所中華路或福營四維路"
+     ],
+     [
+      "搭捷運",
+      "新莊站 1 號或丹鳳站 2 號出口"
+     ],
+     [
+      "先打電話",
+      "總機 (02)2991-2866 轉分機"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Going to the Xinzhuang office",
+    "items": [
+     [
+      "Check hours",
+      "Monday to Friday 8:00 to 17:30"
+     ],
+     [
+      "Pick an office",
+      "Zhonghua Road or Siwei Road"
+     ],
+     [
+      "Take the MRT",
+      "Xinzhuang exit 1 or Danfeng exit 2"
+     ],
+     [
+      "Call first",
+      "(02)2991-2866 and an extension"
+     ]
+    ]
+   }
+  }
+ ]
+}

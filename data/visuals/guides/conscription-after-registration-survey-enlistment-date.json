@@ -1,0 +1,50 @@
+{
+ "source": "9131915a3f7d53a5",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "兵籍調查到入營",
+    "items": [
+     [
+      "兵籍調查",
+      "18 歲之年 10 月起"
+     ],
+     [
+      "徵兵檢查",
+      "檢查 10 日前通知"
+     ],
+     [
+      "抽籤",
+      "決定軍種和順序"
+     ],
+     [
+      "徵集令",
+      "入營 10 日前送達"
+     ]
+    ]
+   },
+   "en": {
+    "title": "From survey to enlistment",
+    "items": [
+     [
+      "Survey",
+      "From October of the year you turn 18"
+     ],
+     [
+      "Medical check",
+      "Notice 10 days before"
+     ],
+     [
+      "Ballot",
+      "Decides branch and order"
+     ],
+     [
+      "Call-up notice",
+      "Delivered 10 days before"
+     ]
+    ]
+   }
+  }
+ ]
+}
