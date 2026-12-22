@@ -6,6 +6,7 @@ import type { Guide } from '../../lib/guide-schema';
 import { htmlLang, type Locale } from '../../lib/i18n';
 import Quote from '../Quote.astro';
 import Visuals from '../Visuals.astro';
+import Photos from '../Photos.astro';
 import { journeysOf } from '../../lib/journeys';
 
 interface Props { locale: Locale; guide: Guide; all: Guide[]; noAlternate?: boolean }
@@ -73,6 +74,7 @@ const jsonLd = JSON.stringify([
 
   {trips.length > 0 && <p class="meta">{L.trip}{trips.map((j, i) => <>{i > 0 && (locale === 'en' ? ', ' : '、')}<a href={`${base}/journeys/${j.id}/`}>{j[locale].title}</a></>)}</p>}
 
+  <Photos slug={g.slug} locale={locale} />
   <h2>{L.summary}</h2>
   <ul>{g.summary.map((s) => <li>{s}</li>)}</ul>
   <Visuals kind="guides" id={g.slug} locale={locale} />

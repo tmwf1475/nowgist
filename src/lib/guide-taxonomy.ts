@@ -106,6 +106,7 @@ export const DESTINATIONS: readonly Destination[] = [
   { id: 'north-america', label: '美國與加拿大', en: 'US and Canada', regions: ['美國', '美加', '加拿大'] },
   { id: 'oceania', label: '紐西蘭與澳洲', en: 'New Zealand and Australia', regions: ['紐澳', '大洋洲'] },
   { id: 'africa-latin-america', label: '非洲與中南美', en: 'Africa and Latin America', regions: ['非洲中南美'] },
+  { id: 'taipei', label: '台北景點', en: 'Taipei sights', regions: ['台北'] },
   { id: 'taiwan', label: '台灣出入境', en: 'Leaving and entering Taiwan', regions: ['台灣出入境'] },
   { id: 'general', label: '出國通用須知', en: 'General travel', regions: ['通用', '行李規定', '簽證總整理'] },
 ];
