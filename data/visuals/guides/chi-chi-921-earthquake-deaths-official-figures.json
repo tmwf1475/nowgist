@@ -1,0 +1,50 @@
+{
+ "source": "64d6181e42c881a1",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "921地震官方數字",
+    "items": [
+     [
+      "時間",
+      "1999年9月21日01:47"
+     ],
+     [
+      "規模",
+      "ML7.3、Mw7.6"
+     ],
+     [
+      "人員",
+      "2415人死亡、29人失蹤"
+     ],
+     [
+      "房屋",
+      "51711戶全倒"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Official figures for the 921 quake",
+    "items": [
+     [
+      "When",
+      "01:47 on 21 September 1999"
+     ],
+     [
+      "Magnitude",
+      "ML 7.3, Mw 7.6"
+     ],
+     [
+      "People",
+      "2415 dead, 29 missing"
+     ],
+     [
+      "Homes",
+      "51711 fully collapsed"
+     ]
+    ]
+   }
+  }
+ ]
+}

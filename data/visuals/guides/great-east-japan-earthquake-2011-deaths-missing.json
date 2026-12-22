@@ -1,0 +1,50 @@
+{
+ "source": "0b6096a9a1ba56ca",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "311東日本大震災數字",
+    "items": [
+     [
+      "發生",
+      "2011年3月11日14:46"
+     ],
+     [
+      "規模",
+      "9.0，最大震度7"
+     ],
+     [
+      "全國",
+      "死亡19,787人、行方不明2,549人"
+     ],
+     [
+      "宮城",
+      "死亡10,571人"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Figures for the 311 disaster of 2011",
+    "items": [
+     [
+      "When",
+      "14:46, 11 March 2011"
+     ],
+     [
+      "Size",
+      "Magnitude 9.0, intensity 7"
+     ],
+     [
+      "Nationwide",
+      "19,787 dead, 2,549 missing"
+     ],
+     [
+      "Miyagi",
+      "10,571 dead"
+     ]
+    ]
+   }
+  }
+ ]
+}
