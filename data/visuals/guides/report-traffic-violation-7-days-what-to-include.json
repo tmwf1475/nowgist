@@ -1,0 +1,50 @@
+{
+ "source": "18d7404ea552548a",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "民眾檢舉交通違規",
+    "items": [
+     [
+      "確認",
+      "屬於第 7-1 條所列項目"
+     ],
+     [
+      "期限",
+      "行為終了日起 7 日內"
+     ],
+     [
+      "內容",
+      "本人資料、時地、車牌、影像"
+     ],
+     [
+      "結果",
+      "機關回復處理情形"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Reporting a traffic violation",
+    "items": [
+     [
+      "Check",
+      "On the article 7-1 list"
+     ],
+     [
+      "Deadline",
+      "Within 7 days of the act"
+     ],
+     [
+      "Content",
+      "Your details, time, place, plate, images"
+     ],
+     [
+      "Outcome",
+      "Agency replies with the result"
+     ]
+    ]
+   }
+  }
+ ]
+}
