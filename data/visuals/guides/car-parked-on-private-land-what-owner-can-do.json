@@ -1,0 +1,50 @@
+{
+ "source": "d53248933c1286f3",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "車停在私人土地",
+    "items": [
+     [
+      "記錄",
+      "拍下車牌、位置、時間"
+     ],
+     [
+      "判斷",
+      "是否供公眾通行的道路"
+     ],
+     [
+      "道路",
+      "通報警察舉發與移置"
+     ],
+     [
+      "非道路",
+      "民法請求或調解"
+     ]
+    ]
+   },
+   "en": {
+    "title": "A car on private land",
+    "items": [
+     [
+      "Record",
+      "Photograph plate, position, time"
+     ],
+     [
+      "Decide",
+      "Is it a road open to the public"
+     ],
+     [
+      "Road",
+      "Police cite and move it"
+     ],
+     [
+      "Not a road",
+      "Civil claim or mediation"
+     ]
+    ]
+   }
+  }
+ ]
+}
