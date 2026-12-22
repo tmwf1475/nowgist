@@ -1,0 +1,50 @@
+{
+ "source": "c284e48eece7b92c",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "真菌和植物怎麼分",
+    "items": [
+     [
+      "看細胞壁",
+      "真菌是幾丁質"
+     ],
+     [
+      "看營養",
+      "真菌多為腐生"
+     ],
+     [
+      "看親緣",
+      "真菌近動物"
+     ],
+     [
+      "看部位",
+      "菇是子實體"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Telling fungi from plants",
+    "items": [
+     [
+      "Cell wall",
+      "Fungi use chitin"
+     ],
+     [
+      "Nutrition",
+      "Fungi live on dead matter"
+     ],
+     [
+      "Kinship",
+      "Fungi are nearer animals"
+     ],
+     [
+      "Part",
+      "A mushroom is a fruiting body"
+     ]
+    ]
+   }
+  }
+ ]
+}
