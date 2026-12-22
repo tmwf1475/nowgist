@@ -1,0 +1,50 @@
+{
+ "source": "0ff06cee69d7b97a",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "從泥到手指食物",
+    "items": [
+     [
+      "約6個月",
+      "液體到泥狀"
+     ],
+     [
+      "約8個月",
+      "叉子壓碎練咀嚼"
+     ],
+     [
+      "9到10個月",
+      "一口大小軟食、手抓"
+     ],
+     [
+      "1歲後",
+      "以固體食物為主"
+     ]
+    ]
+   },
+   "en": {
+    "title": "From purée to finger food",
+    "items": [
+     [
+      "About 6 months",
+      "Liquid to purée"
+     ],
+     [
+      "About 8 months",
+      "Fork-mashed for chewing"
+     ],
+     [
+      "9 to 10 months",
+      "Soft bite-sized pieces by hand"
+     ],
+     [
+      "After 1",
+      "Mainly solid food"
+     ]
+    ]
+   }
+  }
+ ]
+}
