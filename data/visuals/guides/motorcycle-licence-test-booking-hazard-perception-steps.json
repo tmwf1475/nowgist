@@ -1,0 +1,50 @@
+{
+ "source": "b115e02c2c05fab7",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "機車考照 4 步驟",
+    "items": [
+     [
+      "體檢拍照",
+      "體檢 1 年有效，照片 3 張"
+     ],
+     [
+      "危險感知體驗",
+      "過關並看完解析，成績 1 年有效"
+     ],
+     [
+      "線上預約",
+      "監理服務網選類別、日期、地點"
+     ],
+     [
+      "筆試路考",
+      "50 題 85 分及格，報名費 250 元"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Motorcycle licence in 4 steps",
+    "items": [
+     [
+      "Medical and photos",
+      "Medical valid 1 year, 3 photos"
+     ],
+     [
+      "Hazard perception",
+      "Pass and watch the explanations; valid 1 year"
+     ],
+     [
+      "Book online",
+      "Choose type, date and place on the website"
+     ],
+     [
+      "Written and road test",
+      "50 questions, pass 85, fee 250 dollars"
+     ]
+    ]
+   }
+  }
+ ]
+}

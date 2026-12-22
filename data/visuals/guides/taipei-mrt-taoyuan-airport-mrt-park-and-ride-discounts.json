@@ -1,0 +1,50 @@
+{
+ "source": "a9e3deaa5c4f4d19",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "捷運轉乘停車省錢步驟",
+    "items": [
+     [
+      "選停車場",
+      "北捷、停管處或機捷轉乘停車場"
+     ],
+     [
+      "刷同一張卡",
+      "悠遊卡停車，路邊用悠遊付"
+     ],
+     [
+      "1 小時內取車",
+      "出站後 1 小時內離場"
+     ],
+     [
+      "享優惠",
+      "每次或每小時折 5 元"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Saving on MRT park-and-ride",
+    "items": [
+     [
+      "Pick a car park",
+      "Taipei Metro, parking office or Airport MRT"
+     ],
+     [
+      "Use the same card",
+      "EasyCard to park; Easy Wallet on the street"
+     ],
+     [
+      "Leave within 1 hour",
+      "Leave within 1 hour of exiting"
+     ],
+     [
+      "Get the discount",
+      "5 dollars off per visit or hour"
+     ]
+    ]
+   }
+  }
+ ]
+}
