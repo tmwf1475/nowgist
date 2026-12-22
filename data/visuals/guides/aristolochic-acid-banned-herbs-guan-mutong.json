@@ -1,0 +1,50 @@
+{
+ "source": "16acec7538556e91",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "買中藥材前的確認",
+    "items": [
+     [
+      "看診",
+      "找合格中醫師"
+     ],
+     [
+      "認名稱",
+      "關木通等 5 種 2003 年起禁用"
+     ],
+     [
+      "買來源",
+      "合格中藥房或中藥商"
+     ],
+     [
+      "有疑慮",
+      "帶藥品就醫評估"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Checks before buying herbs",
+    "items": [
+     [
+      "See a doctor",
+      "A qualified Chinese medicine doctor"
+     ],
+     [
+      "Check the name",
+      "5 herbs banned since 2003"
+     ],
+     [
+      "Buy",
+      "Licensed herbal pharmacy or seller"
+     ],
+     [
+      "If worried",
+      "Take the medicine to a doctor"
+     ]
+    ]
+   }
+  }
+ ]
+}
