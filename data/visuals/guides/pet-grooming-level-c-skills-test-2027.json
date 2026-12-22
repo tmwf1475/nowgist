@@ -1,0 +1,50 @@
+{
+ "source": "fa901366a15185ff",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "寵物美容丙級報名",
+    "items": [
+     [
+      "查梯次",
+      "職類代號13900，第3梯次"
+     ],
+     [
+      "報名",
+      "8月27日到9月7日網路報名"
+     ],
+     [
+      "學科",
+      "11月7日上午10:00"
+     ],
+     [
+      "成績",
+      "12月3日網路公告"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Entering Level C pet grooming",
+    "items": [
+     [
+      "Check the round",
+      "Trade code 13900, round 3"
+     ],
+     [
+      "Enter",
+      "Online from 27 August to 7 September"
+     ],
+     [
+      "Written test",
+      "10:00 am on 7 November"
+     ],
+     [
+      "Results",
+      "Online on 3 December"
+     ]
+    ]
+   }
+  }
+ ]
+}
