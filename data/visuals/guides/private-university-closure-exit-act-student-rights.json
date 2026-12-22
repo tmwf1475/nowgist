@@ -1,0 +1,50 @@
+{
+ "source": "e6822624341f8ba4",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "私校退場流程",
+    "items": [
+     [
+      "預警",
+      "財務或師資出問題"
+     ],
+     [
+      "專案輔導",
+      "審議公告，2 年內改善"
+     ],
+     [
+      "停招停辦",
+      "下一學年度停招，學年結束停辦"
+     ],
+     [
+      "學生",
+      "分發其他學校，轉學補助"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Private school exit steps",
+    "items": [
+     [
+      "Warning",
+      "Finance or staffing problems"
+     ],
+     [
+      "Special guidance",
+      "Announced, 2 years to improve"
+     ],
+     [
+      "Closure",
+      "Admissions stop next year, close at its end"
+     ],
+     [
+      "Students",
+      "Placed elsewhere, transfer aid"
+     ]
+    ]
+   }
+  }
+ ]
+}

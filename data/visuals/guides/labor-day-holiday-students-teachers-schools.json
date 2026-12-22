@@ -1,0 +1,50 @@
+{
+ "source": "59de4dede0169810",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "勞動節放不放假",
+    "items": [
+     [
+      "法律",
+      "5 月 1 日放假一日"
+     ],
+     [
+      "補假",
+      "逢例假日要補假"
+     ],
+     [
+      "學校",
+      "依中央規定，可調移"
+     ],
+     [
+      "確認",
+      "看辦公日曆表與學校行事曆"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Is Labor Day a day off",
+    "items": [
+     [
+      "Law",
+      "1 May, 1 day off"
+     ],
+     [
+      "Make-up",
+      "Made up if on a rest day"
+     ],
+     [
+      "Schools",
+      "Follow central rules, may move"
+     ],
+     [
+      "Check",
+      "Office calendar and school calendar"
+     ]
+    ]
+   }
+  }
+ ]
+}
