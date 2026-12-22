@@ -1,0 +1,50 @@
+{
+ "source": "fca7b2722ad32847",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "報單數量欄怎麼填",
+    "items": [
+     [
+      "查代碼",
+      "Piece 是 PCE"
+     ],
+     [
+      "填計價欄",
+      "進口第 41 欄"
+     ],
+     [
+      "填統計欄",
+      "依稅則單位"
+     ],
+     [
+      "看退件碼",
+      "B08 或 C10"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Filling in the quantity columns",
+    "items": [
+     [
+      "Look up the code",
+      "Piece is PCE"
+     ],
+     [
+      "Priced column",
+      "Import column 41"
+     ],
+     [
+      "Statistical column",
+      "Tariff unit"
+     ],
+     [
+      "Check rejections",
+      "B08 or C10"
+     ]
+    ]
+   }
+  }
+ ]
+}

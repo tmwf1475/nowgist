@@ -1,0 +1,50 @@
+{
+ "source": "2770abd742fcff09",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "科博館看恐龍",
+    "items": [
+     [
+      "確認開館",
+      "週一休館、9:00 到 17:00"
+     ],
+     [
+      "買展示場票",
+      "一般 NT$120"
+     ],
+     [
+      "到生命科學廳 1F",
+      "機械暴龍 7 公尺"
+     ],
+     [
+      "例假日 11:00",
+      "入口集合導覽"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Seeing the dinosaurs",
+    "items": [
+     [
+      "Check it is open",
+      "Closed Mondays, 9:00 to 17:00"
+     ],
+     [
+      "Buy a hall ticket",
+      "NT$120 general"
+     ],
+     [
+      "Go to Life Science 1F",
+      "7 m robotic T. rex"
+     ],
+     [
+      "Weekends 11:00",
+      "Tour from the entrance"
+     ]
+    ]
+   }
+  }
+ ]
+}

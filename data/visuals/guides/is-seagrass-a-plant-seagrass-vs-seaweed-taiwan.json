@@ -1,0 +1,50 @@
+{
+ "source": "4361957acd4e6282",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "分辨海草和海藻",
+    "items": [
+     [
+      "看構造",
+      "有根莖葉是海草"
+     ],
+     [
+      "看繁殖",
+      "會開花結果"
+     ],
+     [
+      "看名字",
+      "2016 年後藻改草"
+     ],
+     [
+      "看分布",
+      "台灣記錄 12 種"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Telling seagrass from seaweed",
+    "items": [
+     [
+      "Structure",
+      "Roots, stems, leaves mean seagrass"
+     ],
+     [
+      "Reproduction",
+      "It flowers and fruits"
+     ],
+     [
+      "Names",
+      "Changed after 2016"
+     ],
+     [
+      "Range",
+      "12 recorded in Taiwan"
+     ]
+    ]
+   }
+  }
+ ]
+}
