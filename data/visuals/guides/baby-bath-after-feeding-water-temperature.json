@@ -1,0 +1,50 @@
+{
+ "source": "cd081e7561f52930",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "寶寶洗澡前後",
+    "items": [
+     [
+      "時機",
+      "不要太餓或太飽"
+     ],
+     [
+      "準備",
+      "室溫25到28℃，先冷水後熱水"
+     ],
+     [
+      "水溫",
+      "37到38℃，用溫度計"
+     ],
+     [
+      "全程",
+      "不可留寶寶獨自在澡盆"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Before and after the bath",
+    "items": [
+     [
+      "Timing",
+      "Not too hungry or too full"
+     ],
+     [
+      "Prepare",
+      "Room 25 to 28℃, cold water first"
+     ],
+     [
+      "Water",
+      "37 to 38℃ with a thermometer"
+     ],
+     [
+      "Throughout",
+      "Never leave the baby alone"
+     ]
+    ]
+   }
+  }
+ ]
+}

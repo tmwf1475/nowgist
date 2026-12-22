@@ -1,0 +1,50 @@
+{
+ "source": "5edf51e68a43bf7e",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "從爬到走",
+    "items": [
+     [
+      "8到10個月",
+      "開始練爬"
+     ],
+     [
+      "快11個月",
+      "扶著沙發站"
+     ],
+     [
+      "1歲以後",
+      "扶牆走、放手走"
+     ],
+     [
+      "1歲半",
+      "走得穩、小跑步"
+     ]
+    ]
+   },
+   "en": {
+    "title": "From crawling to walking",
+    "items": [
+     [
+      "8 to 10 months",
+      "Starts crawling"
+     ],
+     [
+      "Nearly 11 months",
+      "Pulls up on the sofa"
+     ],
+     [
+      "After 1",
+      "Walks holding on, then unaided"
+     ],
+     [
+      "1 and a half",
+      "Steady walking and trotting"
+     ]
+    ]
+   }
+  }
+ ]
+}
