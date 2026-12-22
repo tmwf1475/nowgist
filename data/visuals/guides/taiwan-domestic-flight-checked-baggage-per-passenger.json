@@ -1,0 +1,50 @@
+{
+ "source": "002eab4d41787382",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "國內線託運行李",
+    "items": [
+     [
+      "額度",
+      "經濟艙每人 10 公斤"
+     ],
+     [
+      "合計",
+      "須個別辦理託運"
+     ],
+     [
+      "單件",
+      "立榮 30 公斤、華信建議 32 公斤"
+     ],
+     [
+      "手提",
+      "1 件 7 公斤"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Domestic checked baggage",
+    "items": [
+     [
+      "Allowance",
+      "10 kg per economy passenger"
+     ],
+     [
+      "Pooling",
+      "Each passenger checks in individually"
+     ],
+     [
+      "Single piece",
+      "30 kg UNI Air, 32 kg advised by Mandarin"
+     ],
+     [
+      "Cabin",
+      "1 bag of 7 kg"
+     ]
+    ]
+   }
+  }
+ ]
+}

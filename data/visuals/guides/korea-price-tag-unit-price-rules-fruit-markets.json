@@ -1,0 +1,50 @@
+{
+ "source": "ac7a9cd3ca293335",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "韓國標價怎麼看",
+    "items": [
+     [
+      "店型",
+      "看是否大型店鋪或市場"
+     ],
+     [
+      "售價",
+      "33㎡ 以上要標"
+     ],
+     [
+      "單價",
+      "論重農產品每 100g"
+     ],
+     [
+      "市場",
+      "不清楚先問總價"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Reading Korean price tags",
+    "items": [
+     [
+      "Shop",
+      "Large store or market"
+     ],
+     [
+      "Price",
+      "Required at 33㎡ or more"
+     ],
+     [
+      "Unit price",
+      "Produce by weight per 100 g"
+     ],
+     [
+      "Market",
+      "Ask the total if unclear"
+     ]
+    ]
+   }
+  }
+ ]
+}
