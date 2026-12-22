@@ -1,0 +1,50 @@
+{
+ "source": "6d4d2883ad9e6929",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "台北植物園",
+    "items": [
+     [
+      "時間",
+      "5:30 起，兩頁寫法不同"
+     ],
+     [
+      "交通",
+      "小南門站 3、4 號出口"
+     ],
+     [
+      "導覽",
+      "週六、週日免費導覽"
+     ],
+     [
+      "古蹟",
+      "欽差行臺、腊葉館"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Botanical garden",
+    "items": [
+     [
+      "Hours",
+      "From 5:30, worded differently on two pages"
+     ],
+     [
+      "Getting there",
+      "Xiaonanmen exits 3 and 4"
+     ],
+     [
+      "Tours",
+      "Free tours on Saturdays and Sundays"
+     ],
+     [
+      "Sites",
+      "Qinchai Xingtai and the Herbarium"
+     ]
+    ]
+   }
+  }
+ ]
+}
