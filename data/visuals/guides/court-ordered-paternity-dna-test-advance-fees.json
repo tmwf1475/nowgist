@@ -1,0 +1,50 @@
+{
+ "source": "49171751b34721cf",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "親子鑑定費用",
+    "items": [
+     [
+      "裁定",
+      "法院命限期檢驗"
+     ],
+     [
+      "預納",
+      "依通知指定的當事人"
+     ],
+     [
+      "困難",
+      "公益調查可國庫墊付"
+     ],
+     [
+      "負擔",
+      "敗訴一方，剩餘退還"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Paternity test fees",
+    "items": [
+     [
+      "Order",
+      "Court sets a test date"
+     ],
+     [
+      "Advance",
+      "The party the notice names"
+     ],
+     [
+      "Hardship",
+      "State may advance"
+     ],
+     [
+      "Costs",
+      "Losing party; surplus refunded"
+     ]
+    ]
+   }
+  }
+ ]
+}
