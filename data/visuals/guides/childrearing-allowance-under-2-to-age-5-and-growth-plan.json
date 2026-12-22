@@ -1,0 +1,50 @@
+{
+ "source": "8ee96789b5e7ee20",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "育兒津貼怎麼接著領",
+    "items": [
+     [
+      "未滿2歲",
+      "衛福部，每月5,000元起"
+     ],
+     [
+      "2到未滿5歲",
+      "教育部，向公所或線上申請"
+     ],
+     [
+      "5歲到入國小",
+      "就學補助，已領者直接銜接"
+     ],
+     [
+      "0到18歲",
+      "成長津貼仍在規劃"
+     ]
+    ]
+   },
+   "en": {
+    "title": "How the allowance carries on",
+    "items": [
+     [
+      "Under 2",
+      "Health ministry, from 5,000 a month"
+     ],
+     [
+      "Ages 2 to under 5",
+      "Education ministry, apply at the district office or online"
+     ],
+     [
+      "From 5 to primary school",
+      "Schooling subsidy, carries on automatically"
+     ],
+     [
+      "Ages 0 to 18",
+      "Growth allowance still a plan"
+     ]
+    ]
+   }
+  }
+ ]
+}

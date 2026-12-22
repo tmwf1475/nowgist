@@ -1,0 +1,50 @@
+{
+ "source": "492e6c7aeab25c0c",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "寶寶第一年的公費疫苗",
+    "items": [
+     [
+      "出生",
+      "B肝第1劑，24小時內"
+     ],
+     [
+      "滿1個月",
+      "B肝第2劑"
+     ],
+     [
+      "2到6個月",
+      "五合一、PCV13、輪狀病毒、卡介苗"
+     ],
+     [
+      "滿12個月",
+      "水痘、MMR、PCV13"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Free vaccines in the first year",
+    "items": [
+     [
+      "Birth",
+      "Hepatitis B dose 1 within 24 hours"
+     ],
+     [
+      "1 month",
+      "Hepatitis B dose 2"
+     ],
+     [
+      "2 to 6 months",
+      "Five-in-one, PCV13, rotavirus, BCG"
+     ],
+     [
+      "12 months",
+      "Varicella, MMR, PCV13"
+     ]
+    ]
+   }
+  }
+ ]
+}
