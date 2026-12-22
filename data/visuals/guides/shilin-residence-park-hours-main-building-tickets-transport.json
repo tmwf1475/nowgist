@@ -1,0 +1,50 @@
+{
+ "source": "48d5f06267983f66",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "士林官邸參觀步驟",
+    "items": [
+     [
+      "交通",
+      "士林站 2 號出口"
+     ],
+     [
+      "時間",
+      "公園 08：00 到 18：00"
+     ],
+     [
+      "正館",
+      "全票 100 元"
+     ],
+     [
+      "導覽",
+      "7 天前電話預約"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Visiting Shilin Residence",
+    "items": [
+     [
+      "Getting there",
+      "Shilin station exit 2"
+     ],
+     [
+      "Hours",
+      "Park 08:00 to 18:00"
+     ],
+     [
+      "Main building",
+      "Full ticket 100 dollars"
+     ],
+     [
+      "Guide",
+      "Phone 7 days ahead"
+     ]
+    ]
+   }
+  }
+ ]
+}
