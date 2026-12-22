@@ -3338,5 +3338,20 @@
  "軍公教員工待遇調整已建立制度化運作機制，每年均就經濟成長率、平均每人國民所得、消費者物價指數變動情形、民間企業薪資水準及政府財政狀況等相關因素進行綜合評估後，提請軍公教員工待遇審議委員會審議並提出建議，供行政院作成政策決定之參考": "There is an established mechanism: each year growth, per capita income, consumer prices, private pay and government finances are weighed and put to the pay review committee, whose recommendation informs the Executive Yuan's decision",
  "行政院於88年間核准成立軍公教員工待遇審議委員會，成員有軍公教人員主管機關、地方政府代表及外部學者專家": "The Executive Yuan approved the committee in 1999 (ROC year 88), with ministries, local government representatives and outside experts as members",
  "111年起於研議軍公教員工年度調薪案提待遇審議委員會審議前，均邀請中華民國全國公務人員協會及包含全教總等相關教育團體代表召開座談會": "since 2022 (ROC year 111), before the annual proposal goes to the committee, a forum is held with the National Civil Servant Association and education groups",
- "公教人員團體如有相關建議可透過主管機關代為反映": "groups can raise suggestions through the ministry in charge"
+ "公教人員團體如有相關建議可透過主管機關代為反映": "groups can raise suggestions through the ministry in charge",
+ "發卡機構將信用卡帳戶資料歸戶後，每月定期報送該資料至聯徵中心，直到該債權結案為止。": "Issuers report each card account to the JCIC every month until the debt is closed",
+ "提供您尚在揭露期限內的最近12個月帳款資訊，金額皆以「元」為單位。": "Shows the last 12 months of account data still within the disclosure period, in NT dollars",
+ "指本期帳單的應付帳款金額，以新台幣「元」為單位。": "The amount due on this statement, in NT dollars",
+ "若為負值，代表該筆金額屬溢付款，如：- 948 元表示多繳了 948 元。": "A negative value means an overpayment; for example -948 means 948 was overpaid",
+ "負值代表該筆金額屬溢付款，如-948表示溢繳了948元。": "A negative value means an overpayment, for example -948 means 948 was overpaid",
+ "附卡人的帳款資料是歸在正卡持有人的信用卡戶帳款中，故附卡人並無該項資料。": "Supplementary cardholders' data is under the primary cardholder, so they have none",
+ "指發卡機構依您上期繳款的金額及時間報送您該月份的繳款狀況": "The issuer reports your payment status from the amount and timing of your last payment",
+ "繳款金額狀況共有不須繳款、全額繳清、繳足最低、未繳足最低及全額未繳等5種": "There are 5 amount categories: nothing due, paid in full, minimum paid, below minimum and nothing paid",
+ "繳款時間狀況共有無遲延、遲延未滿1個月、遲延未滿2個月、遲延未滿3個月、遲延未滿4個月、遲延未滿5個月、遲延未滿6個月及遲延6個月以上等。": "Timing categories run from not late and under 1, 2, 3, 4, 5 and 6 months late to 6 months or more late",
+ "指以分期方式償還的消費款、預借現金及帳單分期金額中，發卡機構已墊款但尚未向您入帳扣款的金額": "Instalment purchases, cash advances and statement instalments the issuer has advanced but not yet billed",
+ "顯示該筆債權是否已轉為呆帳或催收款。": "Shows whether the debt has become bad debt or in collection",
+ "3.信用卡戶帳款資料揭露期限，繳款資料自繳款截止日起揭露1年，催收及呆帳紀錄自清償之日起揭露6個月，但呆帳紀錄未清償者，自轉銷之日起揭露5年。": "3. Card account data: payment data 1 year from the due date; collection and bad debt 6 months from repayment, but unpaid bad debt 5 years from write-off",
+ "1.信用卡資料揭露期限，自停卡發生日起揭露5年。但款項未繳之強制停卡資料，未清償者，自停卡發生日起揭露7年；已清償者，自清償日起揭露6個月，但最長不超過自停卡發生日起7年。": "1. Card data: 5 years from closure; forced closures for unpaid amounts 7 years from closure if unpaid, or 6 months from repayment if repaid, up to 7 years from closure",
+ "聯合徵信中心以電腦程式控管並自動停止揭露利用各該資料，不再提供會員金融機構查詢，惟當事人對金融機構間之債權債務關係不因資料揭露期限屆滿而消滅。": "The JCIC stops disclosing automatically by computer, but the debt between the person and the bank does not end when the period does",
+ "三、帳款結帳日、繳款截止日、當期新增應付帳款、溢繳應付帳款及最低應繳金額。": "3. The closing date, due date, new amounts payable, overpaid amounts and minimum payment"
 }
