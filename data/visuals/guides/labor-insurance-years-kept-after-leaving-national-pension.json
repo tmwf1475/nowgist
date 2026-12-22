@@ -1,0 +1,50 @@
+{
+ "source": "c821f8d4e2402347",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "勞保年資退保後",
+    "items": [
+     [
+      "退保",
+      "年資保留在勞保局紀錄"
+     ],
+     [
+      "轉國保",
+      "國保年資另外累積"
+     ],
+     [
+      "併計",
+      "合計滿 15 年可領雙年金"
+     ],
+     [
+      "請領",
+      "領了就不能再參加勞保"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Labor insurance years after leaving",
+    "items": [
+     [
+      "Leave",
+      "Your years stay on record"
+     ],
+     [
+      "National pension",
+      "Builds its own years"
+     ],
+     [
+      "Combine",
+      "15 years in total earns two annuities"
+     ],
+     [
+      "Claim",
+      "Once claimed you cannot re-enrol"
+     ]
+    ]
+   }
+  }
+ ]
+}
