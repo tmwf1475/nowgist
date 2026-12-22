@@ -1,0 +1,50 @@
+{
+ "source": "f99e464819303aa5",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "看懂薪資單上的健保費",
+    "items": [
+     [
+      "身分",
+      "一般受僱者自付 30%"
+     ],
+     [
+      "公司",
+      "負擔 60%，政府 10%"
+     ],
+     [
+      "眷屬",
+      "本人繳，最多算 3 口"
+     ],
+     [
+      "繳費",
+      "公司次月底前一起繳"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Reading the health insurance line on your payslip",
+    "items": [
+     [
+      "Category",
+      "Ordinary employees pay 30%"
+     ],
+     [
+      "Employer",
+      "Pays 60%, government 10%"
+     ],
+     [
+      "Dependents",
+      "You pay, capped at 3"
+     ],
+     [
+      "Payment",
+      "Employer pays by end of next month"
+     ]
+    ]
+   }
+  }
+ ]
+}
