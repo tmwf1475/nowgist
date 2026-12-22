@@ -1,0 +1,50 @@
+{
+ "source": "a0b5ae0de6949eab",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "浴室電暖器安全",
+    "items": [
+     [
+      "選購",
+      "本體有商品檢驗標識"
+     ],
+     [
+      "位置",
+      "淋浴和浴缸碰不到"
+     ],
+     [
+      "距離",
+      "四周 50、上 60、下 100 公分"
+     ],
+     [
+      "用電",
+      "專用插座並完成接地"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Bathroom heater safety",
+    "items": [
+     [
+      "Buying",
+      "Inspection mark on the unit"
+     ],
+     [
+      "Position",
+      "Out of reach of shower and bath"
+     ],
+     [
+      "Clearance",
+      "50 around, 60 above, 100 below in cm"
+     ],
+     [
+      "Power",
+      "Dedicated socket and earthing"
+     ]
+    ]
+   }
+  }
+ ]
+}
