@@ -1,0 +1,50 @@
+{
+ "source": "c4ba61489140679a",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "軍公教調薪的程序",
+    "items": [
+     [
+      "評估",
+      "人事總處看 5 項指標"
+     ],
+     [
+      "建議",
+      "待遇審議委員會審議"
+     ],
+     [
+      "決定",
+      "行政院院會公布方案"
+     ],
+     [
+      "預算",
+      "立法院三讀後發放"
+     ]
+    ]
+   },
+   "en": {
+    "title": "How a public pay rise is settled",
+    "items": [
+     [
+      "Assess",
+      "The DGPA weighs 5 factors"
+     ],
+     [
+      "Recommend",
+      "Pay review committee"
+     ],
+     [
+      "Decide",
+      "Cabinet announces the plan"
+     ],
+     [
+      "Budget",
+      "Paid after the third reading"
+     ]
+    ]
+   }
+  }
+ ]
+}
