@@ -1,0 +1,50 @@
+{
+ "source": "d97159cff31910c4",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "餐盒杯回收",
+    "items": [
+     [
+      "去殘渣",
+      "倒掉湯水"
+     ],
+     [
+      "擦拭",
+      "衛生紙擦淨"
+     ],
+     [
+      "分類",
+      "紙容器或塑膠"
+     ],
+     [
+      "投放",
+      "回收桶或清潔隊"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Box and cup recycling",
+    "items": [
+     [
+      "Empty",
+      "Pour out liquid"
+     ],
+     [
+      "Wipe",
+      "Tissue"
+     ],
+     [
+      "Sort",
+      "Paper container or plastic"
+     ],
+     [
+      "Drop off",
+      "Bin or squad"
+     ]
+    ]
+   }
+  }
+ ]
+}
