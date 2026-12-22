@@ -1,0 +1,50 @@
+{
+ "source": "3b8091467b56eb2a",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "溢奶還是吐奶",
+    "items": [
+     [
+      "溢奶",
+      "少量從嘴角流出，通常不必擔心"
+     ],
+     [
+      "吐奶",
+      "調整奶量、頻率，餵完半直立"
+     ],
+     [
+      "嗆奶",
+      "暫停餵奶，清除口鼻奶水"
+     ],
+     [
+      "就醫",
+      "湧泉式、綠色、活動力下降"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Spit-up or vomiting",
+    "items": [
+     [
+      "Spit-up",
+      "A little from the mouth, usually fine"
+     ],
+     [
+      "Vomiting",
+      "Adjust amount and pace, keep upright"
+     ],
+     [
+      "Choking",
+      "Stop and clear mouth and nose"
+     ],
+     [
+      "See a doctor",
+      "Projectile, green, less active"
+     ]
+    ]
+   }
+  }
+ ]
+}

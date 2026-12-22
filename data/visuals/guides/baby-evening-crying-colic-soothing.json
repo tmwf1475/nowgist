@@ -1,0 +1,50 @@
+{
+ "source": "5069236987a2d42c",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "寶寶傍晚哭不停",
+    "items": [
+     [
+      "先排除",
+      "餓、尿布濕、想睡、脹氣"
+     ],
+     [
+      "再安撫",
+      "散步、規律聲音、包巾、5S"
+     ],
+     [
+      "不可搖晃",
+      "撐不住就換手、離開冷靜"
+     ],
+     [
+      "看醫師",
+      "排除疝氣，3 個月內發燒到醫院"
+     ]
+    ]
+   },
+   "en": {
+    "title": "When a baby cries every evening",
+    "items": [
+     [
+      "Rule out",
+      "Hunger, wet nappy, tiredness, wind"
+     ],
+     [
+      "Soothe",
+      "Walks, steady sound, swaddling, 5S"
+     ],
+     [
+      "Never shake",
+      "Hand over and step away"
+     ],
+     [
+      "See a doctor",
+      "Rule out hernia; fever under 3 months means hospital"
+     ]
+    ]
+   }
+  }
+ ]
+}

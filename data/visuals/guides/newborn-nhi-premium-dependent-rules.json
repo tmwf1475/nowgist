@@ -1,0 +1,50 @@
+{
+ "source": "0a2c09b83053c55a",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "新生兒加健保",
+    "items": [
+     [
+      "是保險對象",
+      "在台灣出生的新生嬰兒"
+     ],
+     [
+      "隨同投保",
+      "以眷屬身分跟著父或母"
+     ],
+     [
+      "保費",
+      "由被保險人繳，超過三口以三口計"
+     ],
+     [
+      "健保卡",
+      "首張免工本費，可無相片"
+     ]
+    ]
+   },
+   "en": {
+    "title": "A newborn joins health insurance",
+    "items": [
+     [
+      "Covered",
+      "Babies born in Taiwan"
+     ],
+     [
+      "Enrol together",
+      "As a dependant of a parent"
+     ],
+     [
+      "Premium",
+      "Paid by the parent, capped at three"
+     ],
+     [
+      "Card",
+      "First one free, photo optional"
+     ]
+    ]
+   }
+  }
+ ]
+}

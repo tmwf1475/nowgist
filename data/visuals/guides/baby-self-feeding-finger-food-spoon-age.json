@@ -1,0 +1,50 @@
+{
+ "source": "41d229c710106943",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "寶寶學自己吃",
+    "items": [
+     [
+      "6 到 8 個月",
+      "自己拿餅乾或烤土司"
+     ],
+     [
+      "9 到 10 個月",
+      "一口大小的軟食用手抓"
+     ],
+     [
+      "1 歲到 1 歲半",
+      "學用湯匙的黃金期"
+     ],
+     [
+      "滿 2 歲",
+      "通常能用湯匙吃飯"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Learning to self-feed",
+    "items": [
+     [
+      "6 to 8 months",
+      "Holding a biscuit or toast"
+     ],
+     [
+      "9 to 10 months",
+      "Soft bite-sized food by hand"
+     ],
+     [
+      "1 to 1 and a half",
+      "Prime time for the spoon"
+     ],
+     [
+      "By 2",
+      "Usually eats with a spoon"
+     ]
+    ]
+   }
+  }
+ ]
+}
