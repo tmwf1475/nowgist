@@ -1,0 +1,50 @@
+{
+ "source": "05368b6d720145dc",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "運動幣怎麼用",
+    "items": [
+     [
+      "中籤",
+      "2 月 12 日公開抽籤"
+     ],
+     [
+      "領幣",
+      "健保卡和簡訊驗證"
+     ],
+     [
+      "抵用",
+      "做運動看比賽 500 元，添裝備 200 元"
+     ],
+     [
+      "期限",
+      "12 月 31 日 24 時失效"
+     ]
+    ]
+   },
+   "en": {
+    "title": "How to use the sports coin",
+    "items": [
+     [
+      "Win",
+      "Public draw on 12 February"
+     ],
+     [
+      "Claim",
+      "Health card and text-message check"
+     ],
+     [
+      "Spend",
+      "500 for sport and games, 200 for equipment"
+     ],
+     [
+      "Deadline",
+      "Void after 24:00 on 31 December"
+     ]
+    ]
+   }
+  }
+ ]
+}
