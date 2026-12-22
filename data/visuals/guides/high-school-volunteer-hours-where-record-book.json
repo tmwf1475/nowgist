@@ -1,0 +1,50 @@
+{
+ "source": "40df94f4f83bcfe7",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "高中生找志工服務",
+    "items": [
+     [
+      "看校規",
+      "先確認學校服務學習規定"
+     ],
+     [
+      "找管道",
+      "青年志工網站與 12 個中心"
+     ],
+     [
+      "受訓",
+      "基礎訓練、特殊訓練與保險"
+     ],
+     [
+      "記錄",
+      "時數登錄紀錄冊，不含交通"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Finding volunteer work in high school",
+    "items": [
+     [
+      "School rules",
+      "Check your school's service-learning rules"
+     ],
+     [
+      "Find a route",
+      "Youth volunteer site and 12 centres"
+     ],
+     [
+      "Train",
+      "Basic and specialised training, insurance"
+     ],
+     [
+      "Record",
+      "Log hours in the book, excluding travel"
+     ]
+    ]
+   }
+  }
+ ]
+}
