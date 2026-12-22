@@ -497,7 +497,7 @@ B	ST23	P2	研究所推甄與考試入學怎麼選	教育部	skipped	各校簡章
 B	ST24	P2	考研究所時間表：大三到大四每月該做什麼	無單一官方來源（一般建議）	skipped	沒有單一官方依據（清單原註記），不編內容
 B	ST25	P2	國考入門：高考、普考與地方特考怎麼分	考選部	done	civil-service-exam-basics
 B	ST26	P3	公職準備科目與讀書策略	考選部	merged	civil-service-exam-basics
-B	ST27	P2	金融證照一覽：銀行、證券、保險常見考照	金融研訓院、證券暨期貨市場發展基金會	skipped	考試與升學類；簡章每年更新，尚未逐題查官方來源，未撰寫
+B	ST27	P2	金融證照一覽：銀行、證券、保險常見考照	金融研訓院、證券暨期貨市場發展基金會	done	finance-licence-exams-tabf-overview
 B	ST28	P2	丙級與乙級技術士：差在哪、怎麼準備	勞動部勞動力發展署	done	skills-certificate-levels
 B	ST29	P2	導遊與領隊考試入門	交通部觀光署、考選部	skipped	考選部只查到歷年舊簡章（PDF），現行資格和科目未能確認
 B	ST30	P3	資訊證照怎麼選：雲端、資安與程式能力	各認證機構官網	skipped	考試與升學類；簡章每年更新，尚未逐題查官方來源，未撰寫
