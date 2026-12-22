@@ -1,0 +1,50 @@
+{
+ "source": "fefa70526e79d565",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "卡介苗接種後",
+    "items": [
+     [
+      "1-2 週",
+      "小紅結節"
+     ],
+     [
+      "約 6 週",
+      "化膿，保持清潔乾燥"
+     ],
+     [
+      "約 4 個月",
+      "結痂留下小疤"
+     ],
+     [
+      "3 個月未癒合",
+      "回原院所評估"
+     ]
+    ]
+   },
+   "en": {
+    "title": "After the BCG vaccine",
+    "items": [
+     [
+      "1-2 weeks",
+      "Small red nodule"
+     ],
+     [
+      "About 6 weeks",
+      "Pus, keep clean and dry"
+     ],
+     [
+      "About 4 months",
+      "Scab and small scar"
+     ],
+     [
+      "Not healed at 3 months",
+      "Back to the clinic"
+     ]
+    ]
+   }
+  }
+ ]
+}

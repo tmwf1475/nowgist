@@ -1,0 +1,50 @@
+{
+ "source": "99fde472105c6ebf",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "吃雞排前想一想",
+    "items": [
+     [
+      "算需求",
+      "30 大卡 × 體重（輕度工作）"
+     ],
+     [
+      "看份量",
+      "範例 200 公克約 660 大卡"
+     ],
+     [
+      "飲料",
+      "改白開水或無糖"
+     ],
+     [
+      "少油",
+      "去外皮、多選清蒸川燙"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Before the fried chicken",
+    "items": [
+     [
+      "Work out needs",
+      "30 kcal times weight (light work)"
+     ],
+     [
+      "Check the portion",
+      "Example 200 g about 660 kcal"
+     ],
+     [
+      "Drink",
+      "Water or unsweetened"
+     ],
+     [
+      "Less oil",
+      "Remove coating, choose steamed or blanched"
+     ]
+    ]
+   }
+  }
+ ]
+}

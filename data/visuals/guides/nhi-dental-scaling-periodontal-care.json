@@ -1,0 +1,50 @@
+{
+ "source": "693e5010877be13f",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "健保洗牙怎麼用",
+    "items": [
+     [
+      "12 歲以上",
+      "每半年 1 次"
+     ],
+     [
+      "孕婦或高風險",
+      "每 3 個月 1 次"
+     ],
+     [
+      "牙周病",
+      "牙醫師評估統合照護"
+     ],
+     [
+      "被收自費",
+      "帶收據向健保署反映"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Using NHI scaling",
+    "items": [
+     [
+      "Age 12 and over",
+      "Once every half year"
+     ],
+     [
+      "Pregnant or high-risk",
+      "Once every 3 months"
+     ],
+     [
+      "Periodontal disease",
+      "Dentist assesses the programme"
+     ],
+     [
+      "Charged wrongly",
+      "Take the receipt to NHI"
+     ]
+    ]
+   }
+  }
+ ]
+}

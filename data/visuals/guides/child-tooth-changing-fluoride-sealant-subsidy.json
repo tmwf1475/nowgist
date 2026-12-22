@@ -1,0 +1,50 @@
+{
+ "source": "a6f411aeabec9943",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "換牙期的牙齒照顧",
+    "items": [
+     [
+      "上小學前",
+      "每半年免費塗氟"
+     ],
+     [
+      "6 至 12 歲",
+      "臼齒窩溝封填"
+     ],
+     [
+      "每天",
+      "含氟牙膏刷 2 次"
+     ],
+     [
+      "有疑問",
+      "給牙醫師檢查"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Teeth care while they change",
+    "items": [
+     [
+      "Before school",
+      "Free fluoride every half year"
+     ],
+     [
+      "Ages 6 to 12",
+      "Molar sealants"
+     ],
+     [
+      "Every day",
+      "Brush 2 times with fluoride"
+     ],
+     [
+      "Any doubt",
+      "See a dentist"
+     ]
+    ]
+   }
+  }
+ ]
+}

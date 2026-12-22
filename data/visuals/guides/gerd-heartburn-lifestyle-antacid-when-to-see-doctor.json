@@ -1,0 +1,50 @@
+{
+ "source": "d02878c1d761b59a",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "胃食道逆流的處理順序",
+    "items": [
+     [
+      "調整習慣",
+      "飯後不平躺、少刺激物"
+     ],
+     [
+      "短期用藥",
+      "先問藥師、看標示"
+     ],
+     [
+      "兩週沒改善",
+      "儘速就醫"
+     ],
+     [
+      "潰瘍或出血",
+      "立即就醫"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Steps for acid reflux",
+    "items": [
+     [
+      "Adjust habits",
+      "No lying down after meals, fewer irritants"
+     ],
+     [
+      "Short-term medicine",
+      "Ask a pharmacist, read the label"
+     ],
+     [
+      "No better in two weeks",
+      "See a doctor soon"
+     ],
+     [
+      "Ulcers or bleeding",
+      "See a doctor immediately"
+     ]
+    ]
+   }
+  }
+ ]
+}

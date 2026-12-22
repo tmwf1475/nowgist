@@ -1,0 +1,50 @@
+{
+ "source": "4f954e96dbdea09a",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "刷牙的順序",
+    "items": [
+     [
+      "擠牙膏",
+      "含氟 1000ppm 以上"
+     ],
+     [
+      "刷牙",
+      "刷毛 45 度，每 2 顆 10 次"
+     ],
+     [
+      "吐掉泡沫",
+      "減量漱口"
+     ],
+     [
+      "牙線",
+      "至少睡前 1 次"
+     ]
+    ]
+   },
+   "en": {
+    "title": "How to brush",
+    "items": [
+     [
+      "Toothpaste",
+      "1000 ppm fluoride or more"
+     ],
+     [
+      "Brush",
+      "45 degrees, 10 strokes per 2 teeth"
+     ],
+     [
+      "Spit",
+      "Rinse less"
+     ],
+     [
+      "Floss",
+      "At least once before bed"
+     ]
+    ]
+   }
+  }
+ ]
+}

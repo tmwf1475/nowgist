@@ -1,0 +1,50 @@
+{
+ "source": "91449977fce27207",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "點一杯拿鐵前",
+    "items": [
+     [
+      "選糖度",
+      "無糖就沒有添加糖"
+     ],
+     [
+      "看標示",
+      "總糖量、總熱量"
+     ],
+     [
+      "看顏色",
+      "紅 201 毫克以上一天一杯"
+     ],
+     [
+      "算一天",
+      "添加糖低於總熱量 10%"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Before ordering a latte",
+    "items": [
+     [
+      "Pick sugar level",
+      "No sugar means no added sugar"
+     ],
+     [
+      "Read the label",
+      "Total sugar and calories"
+     ],
+     [
+      "Check the colour",
+      "Red 201 mg or more, one a day"
+     ],
+     [
+      "Add up the day",
+      "Added sugar under 10% of calories"
+     ]
+    ]
+   }
+  }
+ ]
+}
