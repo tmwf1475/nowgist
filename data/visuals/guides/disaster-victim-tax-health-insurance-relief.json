@@ -1,0 +1,50 @@
+{
+ "source": "8058fd718e0c7107",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "災後減免",
+    "items": [
+     [
+      "救助金",
+      "免納所得稅"
+     ],
+     [
+      "健保",
+      "自付額政府支應"
+     ],
+     [
+      "保險費",
+      "中央政府支應"
+     ],
+     [
+      "訴訟",
+      "暫免裁判費"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Disaster relief",
+    "items": [
+     [
+      "Aid",
+      "Tax-free"
+     ],
+     [
+      "Health",
+      "Government pays"
+     ],
+     [
+      "Premiums",
+      "Central government"
+     ],
+     [
+      "Court",
+      "Fees deferred"
+     ]
+    ]
+   }
+  }
+ ]
+}
