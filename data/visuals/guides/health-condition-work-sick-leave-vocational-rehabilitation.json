@@ -1,0 +1,50 @@
+{
+ "source": "1925e2559f7c6da4",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "身體狀況影響工作時",
+    "items": [
+     [
+      "休養",
+      "普通傷病假或公傷病假"
+     ],
+     [
+      "保留",
+      "病假用完可留停 1 年"
+     ],
+     [
+      "重建",
+      "身障證明可申請職業重建"
+     ],
+     [
+      "復工",
+      "職災可擬復工計畫"
+     ]
+    ]
+   },
+   "en": {
+    "title": "When your health affects work",
+    "items": [
+     [
+      "Rest",
+      "Ordinary or occupational sick leave"
+     ],
+     [
+      "Keep the job",
+      "Unpaid leave up to 1 year"
+     ],
+     [
+      "Rehabilitation",
+      "With a disability certificate"
+     ],
+     [
+      "Return",
+      "Return-to-work plan after injury"
+     ]
+    ]
+   }
+  }
+ ]
+}
