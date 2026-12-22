@@ -1,0 +1,50 @@
+{
+ "source": "3a92406ebef3992c",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "氣喘兒日常照顧",
+    "items": [
+     [
+      "認因子",
+      "塵蟎、溫差、病毒最常見"
+     ],
+     [
+      "居家",
+      "每 1 到 2 週 55 度熱水洗寢具"
+     ],
+     [
+      "外出",
+      "口罩、外套，運動前暖身 15 到 30 分鐘"
+     ],
+     [
+      "回診",
+      "沒症狀也追蹤，不自行停藥"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Daily care for a child with asthma",
+    "items": [
+     [
+      "Know triggers",
+      "Mites, temperature swings, viruses"
+     ],
+     [
+      "At home",
+      "Wash bedding at 55 degrees every 1 to 2 weeks"
+     ],
+     [
+      "Out",
+      "Mask, jacket, warm up 15 to 30 minutes"
+     ],
+     [
+      "Check-ups",
+      "Even without symptoms; never stop medicine"
+     ]
+    ]
+   }
+  }
+ ]
+}
