@@ -1,0 +1,50 @@
+{
+ "source": "e43aab7ecfb60d8b",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "勞退收益分配",
+    "items": [
+     [
+      "基準日",
+      "每年 12 月 31 日"
+     ],
+     [
+      "分配",
+      "3 個月內，約隔年 3 月"
+     ],
+     [
+      "計算",
+      "依每日結餘累計數比例"
+     ],
+     [
+      "保障",
+      "不低於 2 年定存利率"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Labor pension return distribution",
+    "items": [
+     [
+      "Reference date",
+      "31 December each year"
+     ],
+     [
+      "Distribution",
+      "Within 3 months, around March"
+     ],
+     [
+      "Formula",
+      "By cumulative daily balance"
+     ],
+     [
+      "Guarantee",
+      "At least the 2-year deposit rate"
+     ]
+    ]
+   }
+  }
+ ]
+}
