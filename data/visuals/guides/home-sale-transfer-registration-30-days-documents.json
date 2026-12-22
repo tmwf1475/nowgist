@@ -1,0 +1,50 @@
+{
+ "source": "bd8cb9da787e56c7",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "房屋過戶",
+    "items": [
+     [
+      "訂約",
+      "計算 30 日"
+     ],
+     [
+      "備文件",
+      "契約、權狀、身分"
+     ],
+     [
+      "申請",
+      "共同向地政事務所"
+     ],
+     [
+      "申報",
+      "移轉現值"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Ownership transfer",
+    "items": [
+     [
+      "Contract",
+      "Count 30 days"
+     ],
+     [
+      "Papers",
+      "Contract, certificate, ID"
+     ],
+     [
+      "Apply",
+      "Jointly at land office"
+     ],
+     [
+      "Declare",
+      "Transfer value"
+     ]
+    ]
+   }
+  }
+ ]
+}

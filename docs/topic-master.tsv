@@ -774,8 +774,8 @@ B	GD50	P3	外來入侵植物：台灣常見種類與不要隨意棄置	農業部
 C	HS1	P1	預售屋買賣：定型化契約、紅單與轉售	2026-12-22 新領域	done	presale-home-purchase-rules-red-slip-resale
 C	HS2	P1	買房稅費：契稅與印花稅	2026-12-22 新領域	done	home-purchase-deed-tax-stamp-duty-costs
 C	HS3	P1	不動產經紀業與不動產說明書	2026-12-22 新領域	done	real-estate-broker-disclosure-fees-rules
-C	HS4	P1	包租代管與租金所得稅減徵	2026-12-22 新領域	todo	
-C	HS5	P1	房屋買賣過戶登記流程	2026-12-22 新領域	todo	
+C	HS4	P1	包租代管與租金所得稅減徵	2026-12-22 新領域	done	landlord-agency-subleasing-tax-relief-rental-act
+C	HS5	P1	房屋買賣過戶登記流程	2026-12-22 新領域	done	home-sale-transfer-registration-30-days-documents
 C	SN1	P1	國民年金老年年金給付	2026-12-22 新領域	todo	
 C	SN2	P1	安寧緩和醫療條例與意願書	2026-12-22 新領域	todo	
 C	SN3	P1	中低收入老人生活津貼	2026-12-22 新領域	todo	
