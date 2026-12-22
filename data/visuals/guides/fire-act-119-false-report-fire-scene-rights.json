@@ -1,0 +1,50 @@
+{
+ "source": "8dbf32c14a7cd1b8",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "消防法",
+    "items": [
+     [
+      "報案",
+      "不能無故或謊報"
+     ],
+     [
+      "警戒區",
+      "可強制疏散"
+     ],
+     [
+      "搶救",
+      "可進入損壞財物"
+     ],
+     [
+      "補償",
+      "請求特別犧牲損失"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Fire Services Act",
+    "items": [
+     [
+      "Report",
+      "No false calls"
+     ],
+     [
+      "Cordon",
+      "Forced evacuation"
+     ],
+     [
+      "Rescue",
+      "May enter or damage"
+     ],
+     [
+      "Claim",
+      "Special-sacrifice loss"
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -790,8 +790,9 @@ C	VH5	P1	中古車與汽車買賣契約	2026-12-22 新領域	skipped	主要依�
 C	DS1	P1	災害救助	2026-12-22 新領域	done	disaster-victim-tax-health-insurance-relief
 C	DS2	P1	避難收容與強制撤離	2026-12-22 新領域	done	disaster-evacuation-order-restricted-zone-compensation
 C	DS3	P1	住宅地震保險	2026-12-22 新領域	todo	
-C	DS4	P1	119 報案與消防法	2026-12-22 新領域	todo	
+C	DS4	P1	119 報案與消防法	2026-12-22 新領域	done	fire-act-119-false-report-fire-scene-rights
 C	DS5	P1	水災應變	2026-12-22 新領域	todo	
 C	DS6	P1	災防告警與細胞廣播	2026-12-22 新領域	todo	
 C	VH6	P1	機車行駛車道與兩段式左轉	2026-12-22 新領域	done	motorcycle-lane-two-stage-left-turn-rules
 C	VH7	P1	行人穿越道、平交道與緊急車輛讓行	2026-12-22 新領域	done	pedestrian-crossing-railway-crossing-emergency-vehicle-yield
+C	DS7	P1	大樓防火管理人與消防防護計畫	2026-12-22 新領域	done	building-fire-safety-manager-evacuation-plan-rules
