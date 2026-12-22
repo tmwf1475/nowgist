@@ -20,6 +20,10 @@ export const TOPICS = {
   health: '健保與醫療制度',
   education: '教育與考試',
   consumer: '消費與節費',
+  housing: '租屋與居住',
+  senior: '銀髮與長照',
+  vehicle: '交通與車輛',
+  disaster: '防災與緊急應變',
 } as const;
 export type Topic = keyof typeof TOPICS;
 const TOPICS_EN: Record<Topic, string> = {
@@ -40,12 +44,16 @@ const TOPICS_EN: Record<Topic, string> = {
   health: 'Health insurance and care system',
   education: 'Education and exams',
   consumer: 'Shopping and bills',
+  housing: 'Renting and housing',
+  senior: 'Seniors and long-term care',
+  vehicle: 'Vehicles and road rules',
+  disaster: 'Disaster and emergency',
 };
 export const topicLabel = (t: Topic, locale: Locale = 'zh'): string => (locale === 'en' ? TOPICS_EN[t] : TOPICS[t]);
 export const TOPIC_IDS = Object.keys(TOPICS) as [Topic, ...Topic[]];
 
 /** Topics of the life guides section (生活指南); every other topic is travel. */
-export const LIFE_TOPICS: readonly Topic[] = ['holiday', 'tax', 'labor', 'fraud', 'admin', 'finance', 'health', 'education', 'consumer'];
+export const LIFE_TOPICS: readonly Topic[] = ['holiday', 'tax', 'labor', 'fraud', 'admin', 'finance', 'health', 'education', 'consumer', 'housing', 'senior', 'vehicle', 'disaster'];
 export const isLife = (g: { topic?: Topic }): boolean => LIFE_TOPICS.includes(topicOf(g));
 export const travelOnly = <T extends { topic?: Topic }>(guides: readonly T[]) => guides.filter((g) => !isLife(g));
 export const lifeOnly = <T extends { topic?: Topic }>(guides: readonly T[]) => guides.filter(isLife);
@@ -56,6 +64,7 @@ export const LIFE_GROUPS: readonly { id: string; label: string; en: string; topi
   { id: 'money', label: '金錢與消費', en: 'Money and shopping', topics: ['finance', 'consumer'] },
   { id: 'health-education', label: '健康與教育', en: 'Health and education', topics: ['health', 'education'] },
   { id: 'safety', label: '防詐與安全', en: 'Scams and safety', topics: ['fraud'] },
+  { id: 'new-domains', label: '居住、銀髮與交通', en: 'Housing, seniors and vehicles', topics: ['housing', 'senior', 'vehicle', 'disaster'] },
   { id: 'calendar', label: '連假行事曆', en: 'Holidays', topics: ['holiday'] },
 ];
 /** Categories that have at least one article, each with only its used topics. */
