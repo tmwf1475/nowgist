@@ -1,0 +1,50 @@
+{
+ "source": "3b1528f891a53979",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "停水前後怎麼做",
+    "items": [
+     [
+      "停水前",
+      "六小時前儲水，另留沖馬桶水"
+     ],
+     [
+      "停水中",
+      "關抽水機，必要時關制水閥"
+     ],
+     [
+      "沖馬桶",
+      "省水馬桶每次 6 公升以下"
+     ],
+     [
+      "復水後",
+      "開水閥排氣，沒水打 1910"
+     ]
+    ]
+   },
+   "en": {
+    "title": "What to do around a water outage",
+    "items": [
+     [
+      "Before",
+      "Store water six hours ahead, plus toilet water"
+     ],
+     [
+      "During",
+      "Switch off the pump, close the valve if needed"
+     ],
+     [
+      "Flushing",
+      "Label toilets 6 litres or less per flush"
+     ],
+     [
+      "After",
+      "Open taps to vent, call 1910 if dry"
+     ]
+    ]
+   }
+  }
+ ]
+}

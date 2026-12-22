@@ -1,0 +1,50 @@
+{
+ "source": "90f906f5a7eec259",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "自來水顏色怪怎麼辦",
+    "items": [
+     [
+      "攪拌",
+      "透明杯裝水，用筷子快速攪"
+     ],
+     [
+      "白濁",
+      "很快消失是氣泡，可飲用"
+     ],
+     [
+      "黃褐",
+      "排放數分鐘，初排水拿去清潔"
+     ],
+     [
+      "泡沫或水濁",
+      "停飲、留樣，打 (02)8733-5678"
+     ]
+    ]
+   },
+   "en": {
+    "title": "What to do when tap water looks odd",
+    "items": [
+     [
+      "Stir",
+      "Clear glass, stir fast with chopsticks"
+     ],
+     [
+      "Milky",
+      "Clears fast: air, safe to drink"
+     ],
+     [
+      "Brown",
+      "Run a few minutes, use first water for cleaning"
+     ],
+     [
+      "Foam or cloudy",
+      "Stop, keep a sample, call (02)8733-5678"
+     ]
+    ]
+   }
+  }
+ ]
+}
