@@ -1,0 +1,50 @@
+{
+ "source": "034e7cc713da573e",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "林安泰古厝",
+    "items": [
+     [
+      "時間",
+      "週二到週日 9:00 到 17:00"
+     ],
+     [
+      "費用",
+      "免費入園"
+     ],
+     [
+      "導覽",
+      "7 日前預約"
+     ],
+     [
+      "交通",
+      "圓山站或中山國小站"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Lin An-tai",
+    "items": [
+     [
+      "Hours",
+      "Tue to Sun 9:00 to 17:00"
+     ],
+     [
+      "Cost",
+      "Free entry"
+     ],
+     [
+      "Tours",
+      "Book 7 days ahead"
+     ],
+     [
+      "Getting there",
+      "Yuanshan or Zhongshan Elementary School station"
+     ]
+    ]
+   }
+  }
+ ]
+}
