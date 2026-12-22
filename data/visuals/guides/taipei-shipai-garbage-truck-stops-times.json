@@ -1,0 +1,50 @@
+{
+ "source": "53566675adc083d7",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "石牌倒垃圾四步",
+    "items": [
+     [
+      "找站",
+      "查石牌分隊路線與站點"
+     ],
+     [
+      "看時間",
+      "324 巷口 17:50 或 22:07"
+     ],
+     [
+      "避開",
+      "週三、週日停收"
+     ],
+     [
+      "補救",
+      "限時收受點或 1999 預約"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Four steps for Shipai rubbish",
+    "items": [
+     [
+      "Find the stop",
+      "Check the Shipai squad route"
+     ],
+     [
+      "Check the time",
+      "Lane 324 at 17:50 or 22:07"
+     ],
+     [
+      "Avoid",
+      "No collection Wednesday and Sunday"
+     ],
+     [
+      "Back-up",
+      "Drop-off points or book via 1999"
+     ]
+    ]
+   }
+  }
+ ]
+}

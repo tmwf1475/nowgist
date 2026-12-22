@@ -1,0 +1,50 @@
+{
+ "source": "036e952011077269",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "高雄倒垃圾四步",
+    "items": [
+     [
+      "查詢",
+      "即時查詢系統或 APP"
+     ],
+     [
+      "避開",
+      "週三、週日不收"
+     ],
+     [
+      "分類",
+      "回收物照規定包好"
+     ],
+     [
+      "大型",
+      "傢俱打給轄區清潔隊"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Four steps for rubbish in Kaohsiung",
+    "items": [
+     [
+      "Search",
+      "Live system or app"
+     ],
+     [
+      "Avoid",
+      "No collection Wed and Sun"
+     ],
+     [
+      "Sort",
+      "Bundle recyclables properly"
+     ],
+     [
+      "Bulky",
+      "Call the squad for furniture"
+     ]
+    ]
+   }
+  }
+ ]
+}
