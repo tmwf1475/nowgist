@@ -1,0 +1,50 @@
+{
+ "source": "11c2617f3ef04da0",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "寶寶開始吃副食品",
+    "items": [
+     [
+      "看時機",
+      "4 個月內不加，純母乳滿 6 個月要加"
+     ],
+     [
+      "米精開始",
+      "強化鐵質的嬰兒米精，用湯匙餵"
+     ],
+     [
+      "一次一種",
+      "1 到 2 湯匙起，觀察 3 到 5 天"
+     ],
+     [
+      "避開危險",
+      "1 歲前不給蜂蜜和硬圓食物"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Starting a baby on solids",
+    "items": [
+     [
+      "Timing",
+      "None before 4 months, needed at 6 months of exclusive breastfeeding"
+     ],
+     [
+      "Rice cereal first",
+      "Iron-fortified infant cereal, by spoon"
+     ],
+     [
+      "One at a time",
+      "Start with 1 to 2 spoonfuls, watch 3 to 5 days"
+     ],
+     [
+      "Avoid risks",
+      "No honey or hard round foods before 1"
+     ]
+    ]
+   }
+  }
+ ]
+}

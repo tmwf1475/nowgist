@@ -1,0 +1,50 @@
+{
+ "source": "1637d0e411bbcf63",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "7 到 12 個月的副食品",
+    "items": [
+     [
+      "加蛋白質",
+      "7 個月起試魚、肉、豆腐"
+     ],
+     [
+      "增加次數",
+      "9 個月起一天 3 到 4 次"
+     ],
+     [
+      "奶看需求",
+      "沒有固定毫升數，隨副食品減少"
+     ],
+     [
+      "取代一餐",
+      "副食品達 1/2 碗可取代一餐奶"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Solids from 7 to 12 months",
+    "items": [
+     [
+      "Add protein",
+      "Fish, meat and tofu from 7 months"
+     ],
+     [
+      "More meals",
+      "3 to 4 a day from 9 months"
+     ],
+     [
+      "Milk on demand",
+      "No fixed figure; falls as solids rise"
+     ],
+     [
+      "Replace a feed",
+      "1/2 a bowl of solids replaces one milk feed"
+     ]
+    ]
+   }
+  }
+ ]
+}
