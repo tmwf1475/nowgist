@@ -1,0 +1,50 @@
+{
+ "source": "fa6a1372f35a20b5",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "分辨等足類和蟑螂",
+    "items": [
+     [
+      "數附肢",
+      "等足類 7 對相似附肢"
+     ],
+     [
+      "看分類",
+      "軟甲綱甲殼動物"
+     ],
+     [
+      "看棲地",
+      "海邊、深海、落葉下"
+     ],
+     [
+      "看名字",
+      "海蟑螂只是俗稱"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Telling isopods from cockroaches",
+    "items": [
+     [
+      "Count legs",
+      "Isopods have 7 similar pairs"
+     ],
+     [
+      "Classification",
+      "Malacostracan crustaceans"
+     ],
+     [
+      "Habitat",
+      "Shore, deep sea, leaf litter"
+     ],
+     [
+      "Names",
+      "Sea cockroach is a nickname"
+     ]
+    ]
+   }
+  }
+ ]
+}
