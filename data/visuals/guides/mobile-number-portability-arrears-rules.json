@@ -1,0 +1,50 @@
+{
+ "source": "a6da02150ab9cc8b",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "攜碼流程",
+    "items": [
+     [
+      "確認",
+      "先查欠費與補貼款"
+     ],
+     [
+      "申請",
+      "向新業者送攜碼申請書"
+     ],
+     [
+      "通報",
+      "至少 4 個完整工作日前"
+     ],
+     [
+      "改接",
+      "完成前舊門號照常使用"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Porting your number",
+    "items": [
+     [
+      "Check",
+      "Arrears and subsidy first"
+     ],
+     [
+      "Apply",
+      "Application to the new operator"
+     ],
+     [
+      "Notice",
+      "At least 4 full working days ahead"
+     ],
+     [
+      "Switch",
+      "Old service runs until then"
+     ]
+    ]
+   }
+  }
+ ]
+}
