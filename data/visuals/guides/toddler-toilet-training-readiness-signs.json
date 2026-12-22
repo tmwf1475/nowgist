@@ -1,0 +1,50 @@
+{
+ "source": "fedca03cbc45ef2a",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "戒尿布",
+    "items": [
+     [
+      "看時機",
+      "1 歲半到 2 歲開始，2 到 3 歲生理成熟"
+     ],
+     [
+      "看訊號",
+      "會表示尿濕、會拉褲子"
+     ],
+     [
+      "練習",
+      "飯後 20 到 30 分鐘坐小馬桶"
+     ],
+     [
+      "不責罵",
+      "有阻力就 1 到 2 週後再試"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Giving up nappies",
+    "items": [
+     [
+      "Timing",
+      "Start at 1 and a half to 2; control matures at 2 to 3"
+     ],
+     [
+      "Readiness",
+      "Says when wet, pulls trousers up"
+     ],
+     [
+      "Practise",
+      "Potty 20 to 30 minutes after meals"
+     ],
+     [
+      "No scolding",
+      "If resisted, retry in 1 to 2 weeks"
+     ]
+    ]
+   }
+  }
+ ]
+}

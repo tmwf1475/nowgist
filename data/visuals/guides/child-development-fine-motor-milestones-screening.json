@@ -1,0 +1,50 @@
+{
+ "source": "9908499ce8c1043b",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "看孩子的手部發展",
+    "items": [
+     [
+      "觀察",
+      "對照里程碑和兒童健康手冊"
+     ],
+     [
+      "陪玩",
+      "手指食物、積木、換手抓"
+     ],
+     [
+      "篩檢",
+      "未滿 7 歲 6 次，帶健保卡和手冊"
+     ],
+     [
+      "諮詢",
+      "超過 90% 警訊時程請問醫師"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Following a child's hand skills",
+    "items": [
+     [
+      "Watch",
+      "Compare milestones with the booklet"
+     ],
+     [
+      "Play",
+      "Finger foods, blocks, swapping hands"
+     ],
+     [
+      "Screen",
+      "6 times under 7, bring card and booklet"
+     ],
+     [
+      "Ask",
+      "Past the 90% warning age, see a doctor"
+     ]
+    ]
+   }
+  }
+ ]
+}
