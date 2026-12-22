@@ -1,0 +1,50 @@
+{
+ "source": "a470dbb147b77a8b",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "空大減免申請順序",
+    "items": [
+     [
+      "確認身分",
+      "全修生或 65 歲以上"
+     ],
+     [
+      "登錄",
+      "選課前在系統登錄減免"
+     ],
+     [
+      "送件",
+      "證件繳到所屬中心"
+     ],
+     [
+      "選課繳費",
+      "確認減免後金額"
+     ]
+    ]
+   },
+   "en": {
+    "title": "NOU fee reduction order",
+    "items": [
+     [
+      "Check eligibility",
+      "Full-time or 65 and over"
+     ],
+     [
+      "Register",
+      "Enter it before choosing courses"
+     ],
+     [
+      "Send",
+      "Documents to your centre"
+     ],
+     [
+      "Choose and pay",
+      "Check the reduced amount"
+     ]
+    ]
+   }
+  }
+ ]
+}
