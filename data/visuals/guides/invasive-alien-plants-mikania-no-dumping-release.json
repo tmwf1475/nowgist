@@ -1,0 +1,50 @@
+{
+ "source": "dc090cfb254a2480",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "外來入侵種",
+    "items": [
+     [
+      "認識",
+      "威脅生態才算入侵"
+     ],
+     [
+      "防治月",
+      "移除小花蔓澤蘭"
+     ],
+     [
+      "外來寵物",
+      "登記備查"
+     ],
+     [
+      "不亂放",
+      "不棄置不放生"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Invasive species",
+    "items": [
+     [
+      "Know",
+      "Only those threatening ecology"
+     ],
+     [
+      "Control month",
+      "Remove Mikania"
+     ],
+     [
+      "Pets",
+      "Register"
+     ],
+     [
+      "Never",
+      "No dumping or release"
+     ]
+    ]
+   }
+  }
+ ]
+}

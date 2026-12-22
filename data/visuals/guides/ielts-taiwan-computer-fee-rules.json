@@ -1,0 +1,50 @@
+{
+ "source": "78acac115454a120",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "雅思報考",
+    "items": [
+     [
+      "選類型",
+      "學術或一般"
+     ],
+     [
+      "報名",
+      "只收護照"
+     ],
+     [
+      "電腦考試",
+      "四科同天"
+     ],
+     [
+      "成績",
+      "兩年有效"
+     ]
+    ]
+   },
+   "en": {
+    "title": "IELTS",
+    "items": [
+     [
+      "Type",
+      "Academic or General"
+     ],
+     [
+      "Register",
+      "Passport only"
+     ],
+     [
+      "Test",
+      "Four parts same day"
+     ],
+     [
+      "Score",
+      "Valid two years"
+     ]
+    ]
+   }
+  }
+ ]
+}
