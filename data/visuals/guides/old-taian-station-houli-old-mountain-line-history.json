@@ -1,0 +1,50 @@
+{
+ "source": "908d8846d888dc43",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "舊泰安車站年表",
+    "items": [
+     [
+      "1910年",
+      "創設大安溪信號場"
+     ],
+     [
+      "1935年",
+      "地震震毀，停駛3年"
+     ],
+     [
+      "1937年",
+      "新站房落成"
+     ],
+     [
+      "2000年",
+      "指定縣定古蹟"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Old Tai'an Station timeline",
+    "items": [
+     [
+      "1910",
+      "Da'an River signal stop"
+     ],
+     [
+      "1935",
+      "Quake damage, 3 years without trains"
+     ],
+     [
+      "1937",
+      "New building finished"
+     ],
+     [
+      "2000",
+      "County monument"
+     ]
+    ]
+   }
+  }
+ ]
+}
