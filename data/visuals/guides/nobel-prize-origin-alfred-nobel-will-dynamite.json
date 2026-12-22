@@ -1,0 +1,50 @@
+{
+ "source": "722c531f80efb64d",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "諾貝爾獎的由來",
+    "items": [
+     [
+      "1866年",
+      "發明炸藥"
+     ],
+     [
+      "1895年",
+      "簽下最後遺囑"
+     ],
+     [
+      "1901年",
+      "首次頒獎"
+     ],
+     [
+      "1968年",
+      "經濟學獎另外設立"
+     ]
+    ]
+   },
+   "en": {
+    "title": "How the Nobel Prize began",
+    "items": [
+     [
+      "1866",
+      "Dynamite invented"
+     ],
+     [
+      "1895",
+      "Last will signed"
+     ],
+     [
+      "1901",
+      "First prizes"
+     ],
+     [
+      "1968",
+      "Economics prize added"
+     ]
+    ]
+   }
+  }
+ ]
+}

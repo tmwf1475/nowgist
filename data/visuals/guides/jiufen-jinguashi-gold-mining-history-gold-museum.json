@@ -1,0 +1,50 @@
+{
+ "source": "80de619cc45c838d",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "九份金礦年表",
+    "items": [
+     [
+      "1890年",
+      "基隆河發現沙金"
+     ],
+     [
+      "1893年",
+      "九份山發現小金瓜"
+     ],
+     [
+      "1914年",
+      "臺灣成為第一大產金區"
+     ],
+     [
+      "1971年",
+      "瑞芳金礦已竭"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Jiufen gold timeline",
+    "items": [
+     [
+      "1890",
+      "Gold dust in the Keelung River"
+     ],
+     [
+      "1893",
+      "Little Golden Melon found"
+     ],
+     [
+      "1914",
+      "Top gold region of the empire"
+     ],
+     [
+      "1971",
+      "Ruifang mine exhausted"
+     ]
+    ]
+   }
+  }
+ ]
+}

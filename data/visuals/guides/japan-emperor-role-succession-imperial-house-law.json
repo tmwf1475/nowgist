@@ -1,0 +1,50 @@
+{
+ "source": "eb6265f4d207b046",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "天皇制度的四個重點",
+    "items": [
+     [
+      "象徵",
+      "憲法第1條"
+     ],
+     [
+      "世襲",
+      "憲法第2條"
+     ],
+     [
+      "男系男子",
+      "皇室典範第1條"
+     ],
+     [
+      "皇統譜",
+      "皇室典範第26條"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Four points on the imperial system",
+    "items": [
+     [
+      "Symbol",
+      "Constitution Article 1"
+     ],
+     [
+      "Hereditary",
+      "Constitution Article 2"
+     ],
+     [
+      "Male line",
+      "Imperial House Law Article 1"
+     ],
+     [
+      "Register",
+      "Imperial House Law Article 26"
+     ]
+    ]
+   }
+  }
+ ]
+}
