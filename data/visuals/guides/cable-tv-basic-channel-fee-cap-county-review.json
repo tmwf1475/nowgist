@@ -1,0 +1,50 @@
+{
+ "source": "d98f94039677e9df",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "第四台收費",
+    "items": [
+     [
+      "上限",
+      "基本頻道每月 600 元"
+     ],
+     [
+      "審議",
+      "縣市政府核准費率"
+     ],
+     [
+      "裝機",
+      "主機 1,500 元上限"
+     ],
+     [
+      "復機",
+      "終止 3 個月內免費"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Cable TV fees",
+    "items": [
+     [
+      "Cap",
+      "600 dollars a month"
+     ],
+     [
+      "Review",
+      "County approves the fee"
+     ],
+     [
+      "Installation",
+      "1,500 dollars at most"
+     ],
+     [
+      "Reconnect",
+      "Free within 3 months"
+     ]
+    ]
+   }
+  }
+ ]
+}

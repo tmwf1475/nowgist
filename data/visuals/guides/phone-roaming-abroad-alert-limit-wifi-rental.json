@@ -1,0 +1,50 @@
+{
+ "source": "ceeb72c8b65d12d8",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "出國漫遊上網",
+    "items": [
+     [
+      "出國前",
+      "申請開通並問費率"
+     ],
+     [
+      "警示",
+      "預設 5,000 元可另約定"
+     ],
+     [
+      "國外",
+      "看優惠網、關同步"
+     ],
+     [
+      "返國",
+      "業者應自動關閉"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Roaming data abroad",
+    "items": [
+     [
+      "Before leaving",
+      "Turn it on and check rates"
+     ],
+     [
+      "Alert",
+      "5,000 dollars by default"
+     ],
+     [
+      "Abroad",
+      "Partner network, sync off"
+     ],
+     [
+      "Home",
+      "Carrier switches it off"
+     ]
+    ]
+   }
+  }
+ ]
+}
