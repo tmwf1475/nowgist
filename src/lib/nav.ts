@@ -81,7 +81,7 @@ function toolGroups(locale: Locale): NavGroup[] {
   });
 }
 
-export function buildNav(planIds: readonly string[], locale: Locale = 'zh', hasGuides = false, guideGroups: NavGroup[] = [], lifeGroups: NavGroup[] = []): NavItem[] {
+export function buildNav(planIds: readonly string[], locale: Locale = 'zh', hasGuides = false, guideGroups: NavGroup[] = [], lifeGroups: NavGroup[] = [], featured: NavItem[] = []): NavItem[] {
   const x = TEXT[locale];
   const base = sitePrefix(locale);
   const plans = planLinks(locale);
@@ -141,7 +141,7 @@ export function buildNav(planIds: readonly string[], locale: Locale = 'zh', hasG
       ],
     }],
   };
-  return [subsidies, tools, ...(hasGuides ? [guides] : []), ...(lifeGroups.length ? [life] : []), about];
+  return [subsidies, tools, ...(hasGuides ? [guides] : []), ...(lifeGroups.length ? [life] : []), ...featured, about];
 }
 
 // Full nav as shipped when every known plan exists (used by tests).

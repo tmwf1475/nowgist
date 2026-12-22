@@ -1,7 +1,7 @@
 ---
 import { buildNav } from '../lib/nav';
 import { guidesFor, plansFor } from '../lib/localized';
-import { destinationHref, destinationLabel, topicHref, topicLabel, usedDestinations, usedTopics, usedLifeGroups, lifeOnly, travelOnly } from '../lib/guide-taxonomy';
+import { destinationHref, destinationLabel, topicHref, topicLabel, usedDestinations, usedTopics, usedLifeGroups, FEATURED_LIFE_GROUPS, lifeHref, lifeOnly, travelOnly } from '../lib/guide-taxonomy';
 import { fmt, t, type Locale } from '../lib/i18n';
 
 interface Props { locale?: Locale }
@@ -16,6 +16,10 @@ const guideGroups = guides.length === 0 ? [] : [
 const NAV = buildNav(plansFor(locale).map((p) => p.id), locale, guides.length > 0, guideGroups, usedLifeGroups(lifeOnly(all)).map((g) => ({
   title: locale === 'en' ? g.en : g.label,
   links: g.topics.map((id) => ({ label: topicLabel(id, locale), href: topicHref(id, locale) })),
+})), usedLifeGroups(lifeOnly(all)).filter((g) => FEATURED_LIFE_GROUPS.includes(g.id)).map((g) => ({
+  label: locale === 'en' ? g.en : g.label,
+  href: `${lifeHref(locale)}#${g.id}`,
+  groups: [{ title: locale === 'en' ? g.en : g.label, links: g.topics.map((id) => ({ label: topicLabel(id, locale), href: topicHref(id, locale) })) }],
 })));
 ---
 <nav id="main-nav" class="main-nav" aria-label={s.nav.mainLabel}>

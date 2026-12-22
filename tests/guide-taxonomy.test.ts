@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { loadGuides } from '../src/lib/guides';
-import { DESTINATIONS, FEATURED_SLUGS, LIFE_TOPICS, META_MAX_CHARS, destinationOf, isLife, travelOnly, usedDestinations, lifeGroupOf, guideMetaDescription, hubPaths, moreLike, LIFE_GROUPS, usedLifeGroups } from '../src/lib/guide-taxonomy';
+import { DESTINATIONS, FEATURED_SLUGS, LIFE_TOPICS, META_MAX_CHARS, destinationOf, isLife, travelOnly, usedDestinations, lifeGroupOf, guideMetaDescription, hubPaths, moreLike, LIFE_GROUPS, usedLifeGroups, FEATURED_LIFE_GROUPS } from '../src/lib/guide-taxonomy';
 import { buildSearchIndex, queryTerms, search } from '../src/lib/search';
 
 const guides = loadGuides('data/guides');
@@ -87,5 +87,12 @@ describe('life categories', () => {
   it('names the category of a life guide', () => {
     expect(lifeGroupOf({ topic: 'pets' })?.id).toBe('family-admin');
     expect(lifeGroupOf({ topic: 'entry' })).toBeUndefined();
+  });
+});
+
+describe('featured life categories', () => {
+  it('only names categories that exist', () => {
+    const ids = LIFE_GROUPS.map((g) => g.id);
+    for (const id of FEATURED_LIFE_GROUPS) expect(ids).toContain(id);
   });
 });
