@@ -1,0 +1,50 @@
+{
+ "source": "8fdd39eb5a039f7f",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "國家鐵道博物館參觀步驟",
+    "items": [
+     [
+      "看日期",
+      "週一休館，連假另看公告"
+     ],
+     [
+      "交通",
+      "南京三民站約 10 分鐘"
+     ],
+     [
+      "買票",
+      "柴電工場全票 100 元"
+     ],
+     [
+      "乘車",
+      "週末搭 DR2203 或 DR2303"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Visiting the National Railway Museum",
+    "items": [
+     [
+      "Check the date",
+      "Closed Mondays; check holiday notices"
+     ],
+     [
+      "Getting there",
+      "About 10 minutes from Nanjing Sanmin"
+     ],
+     [
+      "Buy a ticket",
+      "Diesel workshop 100 dollars full"
+     ],
+     [
+      "Ride",
+      "DR2203 or DR2303 on weekends"
+     ]
+    ]
+   }
+  }
+ ]
+}

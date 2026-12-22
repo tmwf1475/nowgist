@@ -1,0 +1,50 @@
+{
+ "source": "c88cad1fea5a5ef8",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "自來水博物館參觀步驟",
+    "items": [
+     [
+      "看日期",
+      "週一休園，連假例外"
+     ],
+     [
+      "看季節",
+      "7、8 月開到 18 時"
+     ],
+     [
+      "買票",
+      "全票 80 或 50 元"
+     ],
+     [
+      "交通",
+      "公館站 4 號出口"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Visiting the water museum",
+    "items": [
+     [
+      "Check the date",
+      "Closed Mondays except long weekends"
+     ],
+     [
+      "Check the season",
+      "Open to 18:00 in months 7 and 8"
+     ],
+     [
+      "Buy a ticket",
+      "Full ticket 80 or 50 dollars"
+     ],
+     [
+      "Getting there",
+      "Gongguan exit 4"
+     ]
+    ]
+   }
+  }
+ ]
+}
