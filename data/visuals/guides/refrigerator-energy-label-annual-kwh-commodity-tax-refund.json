@@ -1,0 +1,50 @@
+{
+ "source": "166ba5461cf63176",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "冰箱用電與退稅",
+    "items": [
+     [
+      "看標示",
+      "找等級、E.F. 和年耗電量"
+     ],
+     [
+      "換算",
+      "年耗電量除以天數"
+     ],
+     [
+      "選購",
+      "1、2 級可退 500 到 2,000 元"
+     ],
+     [
+      "申請",
+      "發票日起 6 個月內"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Fridge power use and tax refund",
+    "items": [
+     [
+      "Read the label",
+      "Find the grade, E.F. and annual kWh"
+     ],
+     [
+      "Convert",
+      "Divide annual kWh by days"
+     ],
+     [
+      "Buy",
+      "Grades 1 and 2 refund 500 to 2,000"
+     ],
+     [
+      "Claim",
+      "Within 6 months of the invoice"
+     ]
+    ]
+   }
+  }
+ ]
+}

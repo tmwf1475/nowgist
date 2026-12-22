@@ -1,0 +1,50 @@
+{
+ "source": "6859fcf61d77748a",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "請水電師傅前",
+    "items": [
+     [
+      "電",
+      "找有登記的電器承裝業"
+     ],
+     [
+      "等級",
+      "住家看丙級以上與 5 年效期"
+     ],
+     [
+      "水",
+      "找自來水管承裝商"
+     ],
+     [
+      "費用",
+      "車馬費先談好寫估價單"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Before hiring a plumber or electrician",
+    "items": [
+     [
+      "Electrical",
+      "Use a registered contractor"
+     ],
+     [
+      "Grade",
+      "Grade C or above, within 5 years"
+     ],
+     [
+      "Water",
+      "Use a water pipe contractor"
+     ],
+     [
+      "Fees",
+      "Agree call-out fees in the quote"
+     ]
+    ]
+   }
+  }
+ ]
+}

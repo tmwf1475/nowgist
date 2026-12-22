@@ -1,0 +1,50 @@
+{
+ "source": "45500fe65e73af4f",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "員林查垃圾車",
+    "items": [
+     [
+      "找里別",
+      "在行經里別表找你家"
+     ],
+     [
+      "記車號",
+      "同一里可能有多台車"
+     ],
+     [
+      "下載",
+      "看該車次時刻表"
+     ],
+     [
+      "確認",
+      "打 04-8347171 問公所"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Finding Yuanlin's truck",
+    "items": [
+     [
+      "Find your village",
+      "Look it up in the table"
+     ],
+     [
+      "Note the trucks",
+      "A village may have several"
+     ],
+     [
+      "Download",
+      "Check each truck's timetable"
+     ],
+     [
+      "Confirm",
+      "Call the office on 04-8347171"
+     ]
+    ]
+   }
+  }
+ ]
+}
