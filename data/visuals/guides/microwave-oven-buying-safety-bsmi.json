@@ -1,0 +1,50 @@
+{
+ "source": "f11222ed08bbb21b",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "微波爐安全",
+    "items": [
+     [
+      "選購",
+      "看商品檢驗標識和中文說明書"
+     ],
+     [
+      "插座",
+      "專用插座，不共用"
+     ],
+     [
+      "容器",
+      "不放金屬、不用密封容器"
+     ],
+     [
+      "保養",
+      "爐門壞了就停用送修"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Microwave oven safety",
+    "items": [
+     [
+      "Buying",
+      "Inspection mark and Chinese manual"
+     ],
+     [
+      "Socket",
+      "Dedicated, not shared"
+     ],
+     [
+      "Containers",
+      "No metal, nothing sealed"
+     ],
+     [
+      "Upkeep",
+      "Stop and repair if the door is damaged"
+     ]
+    ]
+   }
+  }
+ ]
+}

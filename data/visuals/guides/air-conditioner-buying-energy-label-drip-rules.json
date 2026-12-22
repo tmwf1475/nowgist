@@ -1,0 +1,50 @@
+{
+ "source": "a4d104fe4107f15c",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "買冷氣到使用",
+    "items": [
+     [
+      "檢驗",
+      "本體有商品檢驗標識"
+     ],
+     [
+      "能效",
+      "第 1 到 5 級，愈小愈省"
+     ],
+     [
+      "使用",
+      "26 到 28 度加電扇"
+     ],
+     [
+      "排水",
+      "滴水 7 日未改善可罰"
+     ]
+    ]
+   },
+   "en": {
+    "title": "From buying to using an air conditioner",
+    "items": [
+     [
+      "Inspection",
+      "Mark on the unit"
+     ],
+     [
+      "Energy",
+      "Grades 1 to 5, smaller saves more"
+     ],
+     [
+      "Use",
+      "26 to 28 degrees with a fan"
+     ],
+     [
+      "Drainage",
+      "Fined if not fixed in 7 days"
+     ]
+    ]
+   }
+  }
+ ]
+}
