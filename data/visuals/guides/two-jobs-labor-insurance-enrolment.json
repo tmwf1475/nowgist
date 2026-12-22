@@ -1,0 +1,50 @@
+{
+ "source": "609d990a38705a94",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "兩份工作怎麼保",
+    "items": [
+     [
+      "勞保",
+      "兩家強制單位都要保"
+     ],
+     [
+      "就保",
+      "擇一或同時，書面說明"
+     ],
+     [
+      "職災",
+      "雇主全付，不看人數"
+     ],
+     [
+      "查核",
+      "查投保資料看兩筆"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Insurance with two jobs",
+    "items": [
+     [
+      "Labor Insurance",
+      "Both compulsory units enrol you"
+     ],
+     [
+      "Employment Insurance",
+      "One or both, in writing"
+     ],
+     [
+      "Accident cover",
+      "Employer pays, any size"
+     ],
+     [
+      "Check",
+      "Look for 2 entries in your record"
+     ]
+    ]
+   }
+  }
+ ]
+}

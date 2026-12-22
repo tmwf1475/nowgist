@@ -1,0 +1,50 @@
+{
+ "source": "e4f95d03735f7418",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "員工說不要保",
+    "items": [
+     [
+      "切結書",
+      "不能當不保的理由"
+     ],
+     [
+      "工會掛名",
+      "資格取消、年資不算"
+     ],
+     [
+      "罰則",
+      "勞保 4 倍、就保 10 倍"
+     ],
+     [
+      "職災",
+      "2 萬到 10 萬元"
+     ]
+    ]
+   },
+   "en": {
+    "title": "When an employee waives insurance",
+    "items": [
+     [
+      "Waiver",
+      "No reason not to enrol"
+     ],
+     [
+      "Union enrolment",
+      "Cancelled, no service counted"
+     ],
+     [
+      "Fines",
+      "4 times and 10 times"
+     ],
+     [
+      "Accident cover",
+      "NT$20,000 to NT$100,000"
+     ]
+    ]
+   }
+  }
+ ]
+}
