@@ -232,7 +232,7 @@ A	U14	P2	機構住宿費用與補助：如何查評鑑與收費	衛福部	merged
 A	U15	P2	輔具租借與居家無障礙改善補助	衛福部、地方政府	merged	long-term-care-service-types
 A	U16	P2	失智症照顧資源：確診後的福利與據點	衛福部	done	dementia-care-resources-after-diagnosis
 A	U17	P2	照顧者的支持：家庭照顧者喘息與請假、留停	衛福部、勞動部	done	family-caregiver-support
-A	U18	P3	長照保險規劃與討論：現行制度與保險給付差別	金管會、衛福部	skipped	金融與保險商品類；尚未逐題查官方來源，未撰寫
+A	U18	P3	長照保險規劃與討論：現行制度與保險給付差別	金管會、衛福部	done	long-term-care-3-0-plan-2026-changes
 A	U19	P3	退休後的居家安全與防詐：長輩金融安排	金管會、165	merged	suspicious-sms-check-165、retirement-transition-checklist 已涵蓋防詐與退休前準備
 A	V1	P1	個人接案要不要成立公司或行號：登記方式比較	經濟部、財政部	done	sole-proprietorship-vs-company
 A	V2	P1	商業登記流程：獨資、合夥、公司差別與費用	經濟部商工登記	merged	sole-proprietorship-vs-company
