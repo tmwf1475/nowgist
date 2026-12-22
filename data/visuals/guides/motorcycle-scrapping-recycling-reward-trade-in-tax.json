@@ -1,0 +1,50 @@
+{
+ "source": "3205b685ac34fdb3",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "機車報廢 4 步驟",
+    "items": [
+     [
+      "查欠費",
+      "先繳清罰鍰和公路養管費"
+     ],
+     [
+      "選回收商",
+      "一站通選車體回收或連同車籍報廢"
+     ],
+     [
+      "收車",
+      "在場交車，或申請免到場收車"
+     ],
+     [
+      "領錢",
+      "車齡 7 年以上申請 300 元獎勵金"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Scrapping a motorcycle in 4 steps",
+    "items": [
+     [
+      "Check what you owe",
+      "Pay off fines and road maintenance fees"
+     ],
+     [
+      "Choose a recycler",
+      "On the one-stop site, recycling only or with the registration"
+     ],
+     [
+      "Pickup",
+      "Hand it over, or apply for pickup without being there"
+     ],
+     [
+      "Claim",
+      "Aged 7 years or more, claim the 300 dollar reward"
+     ]
+    ]
+   }
+  }
+ ]
+}

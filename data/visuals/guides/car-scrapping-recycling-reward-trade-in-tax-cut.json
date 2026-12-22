@@ -1,0 +1,50 @@
+{
+ "source": "3d9e85580c51d6a0",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "汽車報廢換車 4 步驟",
+    "items": [
+     [
+      "算時間",
+      "新車領牌前後 6 個月內報廢舊車"
+     ],
+     [
+      "找回收商",
+      "一站通申請，填車況拿殘值報價"
+     ],
+     [
+      "辦車籍報廢",
+      "繳清欠費，異動登記書勾「報廢」"
+     ],
+     [
+      "領錢退稅",
+      "1,000 元獎勵金；單據交車商申請減稅"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Scrapping and replacing a car in 4 steps",
+    "items": [
+     [
+      "Plan the timing",
+      "Scrap within 6 months of the new car's registration"
+     ],
+     [
+      "Find a recycler",
+      "Apply on the one-stop site and get a residual value quote"
+     ],
+     [
+      "Cancel the registration",
+      "Pay what you owe; tick scrapping on the form"
+     ],
+     [
+      "Claim",
+      "The 1,000 dollar reward; give the papers to the dealer for the tax cut"
+     ]
+    ]
+   }
+  }
+ ]
+}
