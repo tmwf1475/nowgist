@@ -1,0 +1,50 @@
+{
+ "source": "30c194480c1bd6a6",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "寵物過世後的手續",
+    "items": [
+     [
+      "註銷登記",
+      "死亡日起1個月內"
+     ],
+     [
+      "遺體處理",
+      "依縣市規定，臺中市要火化"
+     ],
+     [
+      "簽約",
+      "審閱期1日，預付超過1萬元為3日"
+     ],
+     [
+      "骨灰",
+      "約定寄存位置和期間"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Steps after a pet dies",
+    "items": [
+     [
+      "Deregister",
+      "Within 1 month of death"
+     ],
+     [
+      "The body",
+      "Follow local rules; Taichung requires cremation"
+     ],
+     [
+      "Contract",
+      "1 day to review, 3 days if over NT$10,000 prepaid"
+     ],
+     [
+      "Ashes",
+      "Agree where and how long they are kept"
+     ]
+    ]
+   }
+  }
+ ]
+}

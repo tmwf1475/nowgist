@@ -1,0 +1,50 @@
+{
+ "source": "054726f0ba5d9504",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "貓闖入時合法的處理",
+    "items": [
+     [
+      "不傷害",
+      "任何人不得騷擾、虐待或傷害動物"
+     ],
+     [
+      "不用禁止方法",
+      "不得用毒物、電氣、獸鋏"
+     ],
+     [
+      "找飼主",
+      "飼主應防止動物侵害他人財產"
+     ],
+     [
+      "通報",
+      "撥1959接通當地動保機關"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Handling cats that come in, legally",
+    "items": [
+     [
+      "Do no harm",
+      "No one may harass, abuse or injure animals"
+     ],
+     [
+      "No banned methods",
+      "No poison, electricity or leg-hold traps"
+     ],
+     [
+      "Find the owner",
+      "Owners must stop animals damaging property"
+     ],
+     [
+      "Report",
+      "Call 1959 for the local office"
+     ]
+    ]
+   }
+  }
+ ]
+}
