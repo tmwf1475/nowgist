@@ -1,0 +1,50 @@
+{
+ "source": "de655d5cd71edf4e",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "比較沖泡粉",
+    "items": [
+     [
+      "看內容物",
+      "排第一的含量最多"
+     ],
+     [
+      "看營養標示",
+      "找每份糖量"
+     ],
+     [
+      "換算",
+      "每份乘上實際份數"
+     ],
+     [
+      "對照建議",
+      "游離糖低於總熱量 10%"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Comparing drink powders",
+    "items": [
+     [
+      "Read ingredients",
+      "The first is the largest"
+     ],
+     [
+      "Read nutrition label",
+      "Find sugar per serving"
+     ],
+     [
+      "Convert",
+      "Per serving times servings used"
+     ],
+     [
+      "Compare",
+      "Free sugars under 10% of energy"
+     ]
+    ]
+   }
+  }
+ ]
+}
