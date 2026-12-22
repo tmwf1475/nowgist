@@ -1,0 +1,50 @@
+{
+ "source": "227363f585225749",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "刷油漆前先問這四件事",
+    "items": [
+     [
+      "範圍",
+      "天花板、牆面、隔屏、分間牆"
+     ],
+     [
+      "審查",
+      "供公眾使用建築物要申請"
+     ],
+     [
+      "業者",
+      "找有內政部登記證的"
+     ],
+     [
+      "安全",
+      "2 公尺以上要防墜"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Four checks before painting",
+    "items": [
+     [
+      "Scope",
+      "Ceilings, walls, partitions, partition walls"
+     ],
+     [
+      "Approval",
+      "Public-use buildings must apply"
+     ],
+     [
+      "Firm",
+      "Use a registered firm"
+     ],
+     [
+      "Safety",
+      "Fall protection 2 metres up"
+     ]
+    ]
+   }
+  }
+ ]
+}
