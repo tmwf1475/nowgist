@@ -1,0 +1,50 @@
+{
+ "source": "ae47813ca48fd2bf",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "戶政證件怎麼辦",
+    "items": [
+     [
+      "14 歲",
+      "應申請初領身分證"
+     ],
+     [
+      "本人",
+      "初領、補領要親自"
+     ],
+     [
+      "謄本",
+      "任一戶政事務所"
+     ],
+     [
+      "委託",
+      "不能親自去就書面委託"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Household documents",
+    "items": [
+     [
+      "Age 14",
+      "Apply for a first ID card"
+     ],
+     [
+      "In person",
+      "First issue and replacement"
+     ],
+     [
+      "Transcripts",
+      "Any office"
+     ],
+     [
+      "Proxy",
+      "Written authorisation"
+     ]
+    ]
+   }
+  }
+ ]
+}

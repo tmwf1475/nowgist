@@ -1,0 +1,50 @@
+{
+ "source": "754af17d4071f913",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "法院文書送達",
+    "items": [
+     [
+      "本人",
+      "在住居所交給本人"
+     ],
+     [
+      "代收",
+      "同居人、受僱人或管理員"
+     ],
+     [
+      "寄存",
+      "派出所、公所或郵局"
+     ],
+     [
+      "生效",
+      "寄存日起經 10 日"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Service of court papers",
+    "items": [
+     [
+      "You",
+      "Handed to you at home"
+     ],
+     [
+      "Accepted",
+      "Household, employee or building staff"
+     ],
+     [
+      "Deposited",
+      "Police, district or post office"
+     ],
+     [
+      "Effective",
+      "10 days after deposit"
+     ]
+    ]
+   }
+  }
+ ]
+}
