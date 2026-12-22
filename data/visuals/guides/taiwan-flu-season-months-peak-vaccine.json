@@ -1,0 +1,50 @@
+{
+ "source": "3ad1578c2c197352",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "流感季怎麼準備",
+    "items": [
+     [
+      "11 月",
+      "病例開始增加"
+     ],
+     [
+      "打疫苗",
+      "約 14 天後才有保護力"
+     ],
+     [
+      "12 月至 3 月",
+      "流行高峰"
+     ],
+     [
+      "危險徵兆",
+      "儘速到大醫院"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Getting ready for flu season",
+    "items": [
+     [
+      "November",
+      "Cases start to rise"
+     ],
+     [
+      "Vaccinate",
+      "Protection after about 14 days"
+     ],
+     [
+      "December to March",
+      "Peak season"
+     ],
+     [
+      "Danger signs",
+      "Go to a large hospital quickly"
+     ]
+    ]
+   }
+  }
+ ]
+}

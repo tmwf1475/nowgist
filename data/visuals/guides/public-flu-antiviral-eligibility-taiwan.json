@@ -1,0 +1,50 @@
+{
+ "source": "574e9d6fd395c7c9",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "公費流感藥怎麼拿",
+    "items": [
+     [
+      "有類流感症狀",
+      "儘速就醫"
+     ],
+     [
+      "對照條件",
+      "10 項符合任一"
+     ],
+     [
+      "醫師判定",
+      "不需快篩可開藥"
+     ],
+     [
+      "合約院所",
+      "全國約 4 千家"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Getting government-funded flu medicine",
+    "items": [
+     [
+      "Flu-like symptoms",
+      "See a doctor promptly"
+     ],
+     [
+      "Check the conditions",
+      "Any 1 of 10"
+     ],
+     [
+      "Doctor decides",
+      "No rapid test needed"
+     ],
+     [
+      "Contracted clinic",
+      "About 4 thousand nationwide"
+     ]
+    ]
+   }
+  }
+ ]
+}
