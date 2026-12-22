@@ -1,0 +1,50 @@
+{
+ "source": "a24659247058b77f",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "家裡看到「老鼠」時",
+    "items": [
+     [
+      "看外觀",
+      "吻部尖長、耳殼裸露是臭鼩"
+     ],
+     [
+      "斷食物",
+      "廚餘和飼料收好"
+     ],
+     [
+      "做防護",
+      "口罩、手套、開窗"
+     ],
+     [
+      "消毒清理",
+      "稀釋漂白水後密封丟棄"
+     ]
+    ]
+   },
+   "en": {
+    "title": "When you see a rodent at home",
+    "items": [
+     [
+      "Look closely",
+      "Pointed snout and bare ears mean a shrew"
+     ],
+     [
+      "Remove food",
+      "Store food waste and pet food"
+     ],
+     [
+      "Protect yourself",
+      "Mask, gloves, open windows"
+     ],
+     [
+      "Disinfect",
+      "Diluted bleach, then seal and discard"
+     ]
+    ]
+   }
+  }
+ ]
+}
