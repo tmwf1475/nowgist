@@ -1,0 +1,50 @@
+{
+ "source": "2709f96b82329e40",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "服喪遇到喜事",
+    "items": [
+     [
+      "算喪期",
+      "五等，從逝世日起算"
+     ],
+     [
+      "看時間",
+      "初 3 個月或初 1 個月停宴會"
+     ],
+     [
+      "嫁娶",
+      "一年以上喪期初 6 個月宜停止"
+     ],
+     [
+      "溝通",
+      "私下告訴新人，依習俗"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Mourning and a wedding",
+    "items": [
+     [
+      "Grade",
+      "Five grades from the day of death"
+     ],
+     [
+      "Timing",
+      "No banquets for 3 months or 1 month"
+     ],
+     [
+      "Weddings",
+      "Not in the first 6 months"
+     ],
+     [
+      "Talk",
+      "Tell the couple privately, follow custom"
+     ]
+    ]
+   }
+  }
+ ]
+}
