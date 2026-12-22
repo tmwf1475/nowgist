@@ -1,0 +1,50 @@
+{
+ "source": "a40dd260bc0c5ad5",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "出境與戶籍遷出",
+    "items": [
+     [
+      "出境",
+      "滿 2 年以上應遷出"
+     ],
+     [
+      "辦理",
+      "本人、戶長線上或臨櫃；戶政所可逕行"
+     ],
+     [
+      "健保",
+      "不具戶籍資格應退保"
+     ],
+     [
+      "回國",
+      "入境 3 個月以上應遷入"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Leaving Taiwan and registration",
+    "items": [
+     [
+      "Abroad",
+      "Move out after 2 years or more"
+     ],
+     [
+      "Applying",
+      "Person or head online or at counter; office may act itself"
+     ],
+     [
+      "Insurance",
+      "Withdrawn without registration"
+     ],
+     [
+      "Return",
+      "Move back in after 3 months"
+     ]
+    ]
+   }
+  }
+ ]
+}

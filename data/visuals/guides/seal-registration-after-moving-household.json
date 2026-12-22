@@ -1,0 +1,50 @@
+{
+ "source": "2500d2b12fc99c98",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "搬家後的印鑑",
+    "items": [
+     [
+      "判斷",
+      "是否跨直轄市、縣（市）"
+     ],
+     [
+      "跨縣市",
+      "原印鑑當然廢止"
+     ],
+     [
+      "重辦",
+      "本人帶身分證與印鑑章"
+     ],
+     [
+      "規格",
+      "印面 1 到未逾 3 公分"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Your seal after moving",
+    "items": [
+     [
+      "Check",
+      "Did you move across a city or county"
+     ],
+     [
+      "Across counties",
+      "Old seal lapses"
+     ],
+     [
+      "Register again",
+      "In person with ID and seal"
+     ],
+     [
+      "Size",
+      "Face 1 cm to under 3 cm"
+     ]
+    ]
+   }
+  }
+ ]
+}

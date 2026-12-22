@@ -1,0 +1,50 @@
+{
+ "source": "0bf8078169cef952",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "公投資格與計算日",
+    "items": [
+     [
+      "年齡",
+      "年滿 18 歲、未受監護宣告"
+     ],
+     [
+      "居住",
+      "繼續居住 6 個月以上"
+     ],
+     [
+      "連署人",
+      "算到名冊提出日"
+     ],
+     [
+      "投票權人",
+      "算到投票日前一日"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Referendum eligibility dates",
+    "items": [
+     [
+      "Age",
+      "18 and not under guardianship"
+     ],
+     [
+      "Residence",
+      "6 months continuous"
+     ],
+     [
+      "Signatory",
+      "Counted to list filing date"
+     ],
+     [
+      "Voter",
+      "Counted to day before voting"
+     ]
+    ]
+   }
+  }
+ ]
+}
