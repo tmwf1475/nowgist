@@ -1,0 +1,50 @@
+{
+ "source": "596782c6a3f0e5c4",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "曠工與終止契約",
+    "items": [
+     [
+      "門檻",
+      "繼續 3 日或 1 個月 6 日"
+     ],
+     [
+      "期限",
+      "知悉起 30 日內"
+     ],
+     [
+      "資遣費",
+      "依第 18 條不得請求"
+     ],
+     [
+      "失業給付",
+      "非自願離職不含第 12 條"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Absence and termination",
+    "items": [
+     [
+      "Threshold",
+      "3 days in a row or 6 in a month"
+     ],
+     [
+      "Time limit",
+      "Within 30 days of learning"
+     ],
+     [
+      "Severance",
+      "Not claimable under article 18"
+     ],
+     [
+      "Benefit",
+      "Article 12 is not involuntary"
+     ]
+    ]
+   }
+  }
+ ]
+}
