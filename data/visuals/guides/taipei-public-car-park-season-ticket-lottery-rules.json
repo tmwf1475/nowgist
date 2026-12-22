@@ -1,0 +1,50 @@
+{
+ "source": "246da52012818d56",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "定期票抽籤流程",
+    "items": [
+     [
+      "登記",
+      "5 日 7 時到 20 日 14 時，最多 2 處"
+     ],
+     [
+      "抽籤",
+      "20 日 15 時，簡訊通知"
+     ],
+     [
+      "繳費",
+      "正取 23 日 24 時前"
+     ],
+     [
+      "備取",
+      "逾時放棄，依序通知"
+     ]
+    ]
+   },
+   "en": {
+    "title": "How the season ticket lottery runs",
+    "items": [
+     [
+      "Register",
+      "7:00 on the 5th to 14:00 on the 20th, up to 2 car parks"
+     ],
+     [
+      "Draw",
+      "15:00 on the 20th, text notice"
+     ],
+     [
+      "Pay",
+      "Winners by 24:00 on the 23rd"
+     ],
+     [
+      "Waiting list",
+      "Late payers lose out, next in line notified"
+     ]
+    ]
+   }
+  }
+ ]
+}
