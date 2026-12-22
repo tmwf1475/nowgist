@@ -1,0 +1,50 @@
+{
+ "source": "6c71598ae9a6961a",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "買預售屋",
+    "items": [
+     [
+      "銷售前",
+      "建商備查"
+     ],
+     [
+      "簽約",
+      "用定型化契約"
+     ],
+     [
+      "30 日內",
+      "申報登錄"
+     ],
+     [
+      "不轉售",
+      "紅單與契約"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Off-plan purchase",
+    "items": [
+     [
+      "Before sale",
+      "Developer files"
+     ],
+     [
+      "Sign",
+      "Standard contract"
+     ],
+     [
+      "30 days",
+      "Report"
+     ],
+     [
+      "No resale",
+      "Slip and contract"
+     ]
+    ]
+   }
+  }
+ ]
+}
