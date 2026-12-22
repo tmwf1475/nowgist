@@ -1,0 +1,50 @@
+{
+ "source": "c2e9ef8829d44e6a",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "選 CHT Wi-Fi 方案",
+    "items": [
+     [
+      "偶爾用",
+      "計時每分鐘 1 元"
+     ],
+     [
+      "上限",
+      "每月最多 450 元"
+     ],
+     [
+      "常用",
+      "月租 89 元"
+     ],
+     [
+      "短期",
+      "預付卡 24 到 744 小時"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Choosing a CHT Wi-Fi option",
+    "items": [
+     [
+      "Occasional",
+      "NT$1 a minute"
+     ],
+     [
+      "Cap",
+      "At most NT$450 a month"
+     ],
+     [
+      "Frequent",
+      "NT$89 a month"
+     ],
+     [
+      "Short stay",
+      "Prepaid 24 to 744 hours"
+     ]
+    ]
+   }
+  }
+ ]
+}

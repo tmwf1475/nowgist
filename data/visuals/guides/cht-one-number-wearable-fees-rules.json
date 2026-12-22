@@ -1,0 +1,50 @@
+{
+ "source": "d2e40c126dffcbb7",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "申辦 One Number 前",
+    "items": [
+     [
+      "查資格",
+      "4G/5G 月租型才可辦"
+     ],
+     [
+      "看費用",
+      "月租 199、設定 300"
+     ],
+     [
+      "換機",
+      "保留方案免設定費"
+     ],
+     [
+      "別重複",
+      "手錶專用門號會另計"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Before applying for One Number",
+    "items": [
+     [
+      "Check eligibility",
+      "4G/5G postpaid only"
+     ],
+     [
+      "Check fees",
+      "NT$199 monthly, NT$300 setup"
+     ],
+     [
+      "Changing phone",
+      "Keep the plan, no setup fee"
+     ],
+     [
+      "Avoid doubles",
+      "A watch-only number is billed separately"
+     ]
+    ]
+   }
+  }
+ ]
+}

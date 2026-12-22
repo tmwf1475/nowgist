@@ -1,0 +1,50 @@
+{
+ "source": "1bf236f0f59391ee",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "裝有線電視前",
+    "items": [
+     [
+      "查業者",
+      "確認地址的經營區"
+     ],
+     [
+      "看上限",
+      "北都 A 組 490 元"
+     ],
+     [
+      "問分組",
+      "38 里有 A1、C1"
+     ],
+     [
+      "算雜費",
+      "裝機 1,300 元"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Before signing up for cable TV",
+    "items": [
+     [
+      "Check the operator",
+      "Which area covers your address"
+     ],
+     [
+      "Check the caps",
+      "Beidu group A NT$490"
+     ],
+     [
+      "Ask about groups",
+      "A1 and C1 in 38 villages"
+     ],
+     [
+      "Count the extras",
+      "Installation NT$1,300"
+     ]
+    ]
+   }
+  }
+ ]
+}
