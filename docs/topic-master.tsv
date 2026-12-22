@@ -772,8 +772,8 @@ B	GD48	P2	市民農園與社區花圃：怎麼申請	各縣市農業局	skipped	
 B	GD49	P3	屋頂與立體綠化：基礎概念與補助（待查證）	各縣市政府、內政部營建署	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
 B	GD50	P3	外來入侵植物：台灣常見種類與不要隨意棄置	農業部、林業及自然保育署	done	invasive-alien-plants-mikania-no-dumping-release
 C	HS1	P1	預售屋買賣：定型化契約、紅單與轉售	2026-12-22 新領域	done	presale-home-purchase-rules-red-slip-resale
-C	HS2	P1	買房稅費：契稅與印花稅	2026-12-22 新領域	todo	
-C	HS3	P1	不動產經紀業與不動產說明書	2026-12-22 新領域	todo	
+C	HS2	P1	買房稅費：契稅與印花稅	2026-12-22 新領域	done	home-purchase-deed-tax-stamp-duty-costs
+C	HS3	P1	不動產經紀業與不動產說明書	2026-12-22 新領域	done	real-estate-broker-disclosure-fees-rules
 C	HS4	P1	包租代管與租金所得稅減徵	2026-12-22 新領域	todo	
 C	HS5	P1	房屋買賣過戶登記流程	2026-12-22 新領域	todo	
 C	SN1	P1	國民年金老年年金給付	2026-12-22 新領域	todo	
