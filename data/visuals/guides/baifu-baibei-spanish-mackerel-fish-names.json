@@ -1,0 +1,50 @@
+{
+ "source": "9e560024acaaae7e",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "確認魚名",
+    "items": [
+     [
+      "問全名",
+      "白腹仔還是白腹鯖"
+     ],
+     [
+      "問產地叫法",
+      "台東白北可能是日本馬加鰆"
+     ],
+     [
+      "對照資料庫",
+      "用學名或正式中文名查"
+     ],
+     [
+      "分裝冷凍",
+      "擦乾血水、放下層"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Checking the fish name",
+    "items": [
+     [
+      "Ask the full name",
+      "Baifu-a or baifu qing"
+     ],
+     [
+      "Ask the local usage",
+      "In Taitung baibei may be another fish"
+     ],
+     [
+      "Check the database",
+      "Use the scientific or official name"
+     ],
+     [
+      "Freeze in portions",
+      "Pat dry and keep on the lower shelf"
+     ]
+    ]
+   }
+  }
+ ]
+}
