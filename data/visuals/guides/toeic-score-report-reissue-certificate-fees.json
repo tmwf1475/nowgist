@@ -1,0 +1,50 @@
+{
+ "source": "f124a0fca7c4b3c9",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "多益成績單補發",
+    "items": [
+     [
+      "預寄成績單",
+      "12 個工作日"
+     ],
+     [
+      "遺失",
+      "兩年內申請"
+     ],
+     [
+      "補發",
+      "200 元或急件 500 元"
+     ],
+     [
+      "收件",
+      "7 或 3 個工作天"
+     ]
+    ]
+   },
+   "en": {
+    "title": "TOEIC reissue",
+    "items": [
+     [
+      "Mailed",
+      "12 working days"
+     ],
+     [
+      "Lost",
+      "Within 2 years"
+     ],
+     [
+      "Reissue",
+      "NT$200 or rush NT$500"
+     ],
+     [
+      "Receive",
+      "7 or 3 working days"
+     ]
+    ]
+   }
+  }
+ ]
+}
