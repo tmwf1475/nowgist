@@ -1,0 +1,50 @@
+{
+ "source": "27b979ec022a6d6b",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "訂婚到結婚",
+    "items": [
+     [
+      "訂婚",
+      "女家或約定地點，介紹人在場"
+     ],
+     [
+      "婚禮",
+      "24 項儀式，介紹人致祝詞"
+     ],
+     [
+      "致謝",
+      "新人向介紹人行一鞠躬禮"
+     ],
+     [
+      "登記",
+      "書面、2 位證人、戶政登記"
+     ]
+    ]
+   },
+   "en": {
+    "title": "From engagement to marriage",
+    "items": [
+     [
+      "Engagement",
+      "At the bride's home or an agreed place, with the introducer"
+     ],
+     [
+      "Wedding",
+      "24 steps, the introducer gives a blessing"
+     ],
+     [
+      "Thanks",
+      "The couple bow once to the introducer"
+     ],
+     [
+      "Register",
+      "Written, 2 witnesses, household office"
+     ]
+    ]
+   }
+  }
+ ]
+}

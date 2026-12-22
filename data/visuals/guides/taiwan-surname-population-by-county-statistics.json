@@ -1,0 +1,50 @@
+{
+ "source": "aca5b4f12fff0e84",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "查姓氏人口",
+    "items": [
+     [
+      "下載",
+      "戶政司出版品專區 PDF"
+     ],
+     [
+      "找表",
+      "表一到表二十五看縣市與鄉鎮"
+     ],
+     [
+      "看範圍",
+      "只列前二十大姓"
+     ],
+     [
+      "申請",
+      "書裡沒有再問戶政機關，每張 10 元"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Finding surname numbers",
+    "items": [
+     [
+      "Download",
+      "PDF from the publications page"
+     ],
+     [
+      "Find the table",
+      "Tables 1 to 25 by county and township"
+     ],
+     [
+      "Check the scope",
+      "Only the top 20 surnames"
+     ],
+     [
+      "Ask",
+      "If not in the book ask an office, 10 dollars a sheet"
+     ]
+    ]
+   }
+  }
+ ]
+}
