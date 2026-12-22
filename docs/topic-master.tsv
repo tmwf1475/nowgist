@@ -797,3 +797,5 @@ C	VH6	P1	機車行駛車道與兩段式左轉	2026-12-22 新領域	done	motorcyc
 C	VH7	P1	行人穿越道、平交道與緊急車輛讓行	2026-12-22 新領域	done	pedestrian-crossing-railway-crossing-emergency-vehicle-yield
 C	DS7	P1	大樓防火管理人與消防防護計畫	2026-12-22 新領域	done	building-fire-safety-manager-evacuation-plan-rules
 C	VH8	P1	車牌懸掛、遺失與異動登記	2026-12-22 新領域	done	licence-plate-display-lost-plate-registration-changes
+C	HS6	P1	公寓大廈住戶規定與罰則	2026-12-22 新領域	done	condo-resident-rules-exterior-pets-clutter-fines
+C	HS7	P1	區分所有權人會議與管委會	2026-12-22 新領域	done	condo-owners-meeting-committee-voting-rules
