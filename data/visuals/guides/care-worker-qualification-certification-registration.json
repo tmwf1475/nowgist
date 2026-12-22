@@ -1,0 +1,50 @@
+{
+ "source": "3a710f021726f8e2",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "成為照顧服務員的步驟",
+    "items": [
+     [
+      "資格",
+      "結業證明、技術士證或學歷"
+     ],
+     [
+      "認證",
+      "向縣市主管機關申請"
+     ],
+     [
+      "登錄",
+      "長照單位在到職前辦"
+     ],
+     [
+      "更新",
+      "6 年內 120 點繼續教育"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Steps to becoming a care worker",
+    "items": [
+     [
+      "Qualify",
+      "Certificate, licence or diploma"
+     ],
+     [
+      "Certify",
+      "Apply to the local authority"
+     ],
+     [
+      "Register",
+      "Provider registers you before you start"
+     ],
+     [
+      "Renew",
+      "120 points within 6 years"
+     ]
+    ]
+   }
+  }
+ ]
+}
