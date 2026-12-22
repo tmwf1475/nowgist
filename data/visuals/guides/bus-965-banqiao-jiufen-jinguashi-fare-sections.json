@@ -1,0 +1,50 @@
+{
+ "source": "21875d777c9f7694",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "965 九份金瓜石線",
+    "items": [
+     [
+      "上車",
+      "府中、板橋、西門、北門"
+     ],
+     [
+      "計費",
+      "跨瑞芳區六段票"
+     ],
+     [
+      "票價",
+      "全票 90、半票 48 元"
+     ],
+     [
+      "付款",
+      "刷卡或零錢，不找零"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Route 965 to Jiufen and Jinguashi",
+    "items": [
+     [
+      "Board",
+      "Fuzhong, Banqiao, Ximen, Beimen"
+     ],
+     [
+      "Fare rule",
+      "Six sections into Ruifang"
+     ],
+     [
+      "Fare",
+      "90 full, 48 half"
+     ],
+     [
+      "Pay",
+      "Card or exact cash, no change"
+     ]
+    ]
+   }
+  }
+ ]
+}

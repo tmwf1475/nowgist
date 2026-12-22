@@ -1,0 +1,50 @@
+{
+ "source": "3f849144600c6f92",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "高鐵團體票退票",
+    "items": [
+     [
+      "票種",
+      "一般團體可部分退票"
+     ],
+     [
+      "專案",
+      "指定車次等只能全團辦"
+     ],
+     [
+      "期限",
+      "出發前 2 小時、20 元一張"
+     ],
+     [
+      "取票",
+      "取票日後帶全數車票到站"
+     ]
+    ]
+   },
+   "en": {
+    "title": "THSR group ticket refunds",
+    "items": [
+     [
+      "Scheme",
+      "Ordinary groups may refund some tickets"
+     ],
+     [
+      "Discount schemes",
+      "Designated-train groups act as a whole"
+     ],
+     [
+      "Deadline",
+      "2 hours before departure, 20 per ticket"
+     ],
+     [
+      "Pick-up",
+      "After pick-up, take all tickets to a station"
+     ]
+    ]
+   }
+  }
+ ]
+}
