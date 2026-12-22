@@ -159,8 +159,8 @@ A	Q2	P2	時間電價與三段式電價：誰適合、怎麼申請	台電	skipped
 A	Q3	P1	冷氣、冰箱用電量與每月電費估算	能源署	skipped	用電量估算無單一官方依據
 A	Q4	P2	家電能源效率分級與補助	能源署	skipped	能源署官方資料只有「分 5 級、級數越低越節能」一句和能源管理法的標示規定，補助將於年底截止且各來源日期不一，不足一篇
 A	Q5	P1	電動機車與電動車購車補助比較	環境部、地方環保局	skipped	電動機車補助：中央補助期間至115.12.31、申請截止115/12/10已過、116年辦法未公告、各縣市金額另訂，無法確認現行數字
-A	Q6	P2	電動車充電費用與家用充電樁申請	台電、能源署	skipped	住宅能源與補助類；補助金額常逐年變動，尚未逐題查官方來源，未撰寫
-A	Q7	P3	太陽能與住宅節電補助：資格與申請	能源署	skipped	住宅能源與補助類；補助金額常逐年變動，尚未逐題查官方來源，未撰寫
+A	Q6	P2	電動車充電費用與家用充電樁申請	台電、能源署	skipped	搜尋只找到地方政府的計畫，沒有找到能源署或電業可讀的家用充電樁官方頁面
+A	Q7	P3	太陽能與住宅節電補助：資格與申請	能源署	skipped	經濟部法規頁會擋自動讀取，住宅太陽光電補助又是由各縣市自己辦，條件各地不同，沒有可引用的全國頁面
 A	Q8	P3	水費計算與節水撇步	台水	done	water-bill-calculation
 A	Q9	P3	瓦斯費計算與天然氣、桶裝瓦斯比較	能源署	skipped	瓦斯費：能源署只提供桶裝瓦斯參考零售價查詢（抽樣平均、未與實際交易勾稽），天然氣基本費計算沒有官方公式可引用
 A	Q10	P2	手機與網路資費怎麼選：吃到飽與月租比較	NCC、各電信	skipped	手機資費：NCC 的契約範本與申訴報告多為舊資料或 PDF，各電信業者方案另訂，無法確認現行數字
@@ -170,7 +170,7 @@ A	Q13	P1	信用卡循環利息怎麼算：最低應繳的陷阱	金管會	done	c
 A	Q14	P1	信用卡分期與卡債協商：前置協商流程	金融聯合徵信中心、金管會	done	debt-clearance-negotiation
 A	Q15	P1	聯徵與信用評分：怎麼查、怎麼改善	聯徵中心	done	credit-report-jcic
 A	Q16	P2	房貸提前還款與轉貸：違約金與試算	各銀行	merged	loan-interest-legal-limit
-A	Q17	P3	定存、高利活存與數位帳戶利率怎麼比	各銀行	skipped	金融與保險商品類；尚未逐題查官方來源，未撰寫
+A	Q17	P3	定存、高利活存與數位帳戶利率怎麼比	各銀行	skipped	各銀行利率每天不同，央行和金管會沒有比較頁，只有各行自己的牌告，無法引用
 A	Q18	P2	電子支付與行動支付：街口、LINE Pay、悠遊付怎麼選	金管會	done	e-payment-account-limits-fund-protection
 A	Q19	P2	電子發票載具與雲端發票：歸戶與中獎領取	財政部	merged	uniform-invoice-lottery
 A	Q20	P1	網購退換貨規定：不適用七天鑑賞期的商品	消保處	merged	seven-day-return-right
@@ -266,7 +266,7 @@ A	W10	P1	外籍配偶遭遇家暴：保護令、庇護、通報管道	衛福部�
 A	W11	P1	離婚後外籍配偶的居留與權益：能不能繼續留在台灣	移民署	merged	foreign-spouse-naturalization
 A	W12	P2	外籍配偶的所得稅：居住天數與申報	財政部	done	foreign-spouse-income-tax-residency
 A	W13	P3	新住民語言與翻譯資源：官方通譯與多語文件	移民署	merged	new-immigrant-support-1990-hotline-centres 已涵蓋通譯與多語資源
-A	W14	P2	外籍配偶開戶與金融服務：銀行開戶文件	金管會、各銀行	skipped	金融與保險商品類；尚未逐題查官方來源，未撰寫
+A	W14	P2	外籍配偶開戶與金融服務：銀行開戶文件	金管會、各銀行	skipped	銀行局的開戶問答集是讀不到的 PDF，無法取得原文
 A	W15	P2	外籍配偶考駕照與換照：外國駕照可否換台灣	公路局	skipped	公路局網站擋住自動讀取，無法逐字查證換照條件
 A	W16	P2	外籍配偶與家人探親簽證：邀請函與申請	外交部、移民署	skipped	外交部簽證頁面讀取不到，無法逐字查證
 A	W17	P2	新住民子女國籍與戶籍登記：出生在台灣怎麼辦	戶政司	merged	newborn-checklist
@@ -384,7 +384,7 @@ B	FN10	P2	銀行手續費怎麼省：轉帳、跨行與 ATM	金管會、銀行�
 B	FN11	P1	信用卡帳單怎麼看：結帳日、繳款日與最低應繳	金管會	merged	credit-card-statement-basics
 B	FN12	P2	信用卡循環、預借現金與分期的成本比較	金管會	merged	credit-card-statement-basics
 B	FN13	P3	信用卡額度與調額：核額考量與風險	金管會	merged	credit-card-statement-basics
-B	FN14	P2	信用卡回饋怎麼算：現金回饋率與哩程的真實價值	各銀行官網（需標查核日）	skipped	金融與保險商品類；尚未逐題查官方來源，未撰寫
+B	FN14	P2	信用卡回饋怎麼算：現金回饋率與哩程的真實價值	各銀行官網（需標查核日）	skipped	信用卡回饋率由各發卡行自訂，官方沒有統一資料可引用
 B	FN15	P2	新鮮人第一張信用卡：條件與使用原則	金管會	merged	credit-card-statement-basics
 B	FN16	P3	繳款日漏繳怎麼辦：自動扣繳與現金流月曆	金管會	merged	credit-card-statement-basics
 B	FN17	P2	信用貸款年利率怎麼比：APR 與總費用年百分率	金管會	merged	loan-interest-legal-limit
@@ -395,7 +395,7 @@ B	FN21	P2	還債順序：雪球法與雪崩法比較	無單一官方來源（一
 B	FN22	P2	學貸怎麼還：還款方式、寬限期與延期	教育部、承貸銀行	done	student-loan-repayment-relief
 B	FN23	P2	利率基本概念：名目利率、年利率與複利	央行	merged	loan-interest-legal-limit
 B	FN24	P2	通膨是什麼：為什麼存款購買力會變	主計總處、央行	skipped	通膨：主計總處物價說明多為 PDF 新聞稿，無法讀取原文逐項引用
-B	FN25	P3	匯率基本概念：即期與現金匯率為什麼不同	臺灣銀行、央行	skipped	金融與保險商品類；尚未逐題查官方來源，未撰寫
+B	FN25	P3	匯率基本概念：即期與現金匯率為什麼不同	臺灣銀行、央行	skipped	臺灣銀行和央行的匯率頁讀不到，沒有可引用的官方說明
 B	FN26	P1	ETF 是什麼：概念與股票、基金的差別（教育用，不推薦標的）	臺灣證券交易所、投信投顧公會	done	etf-basics-regular-investing-twse
 B	FN27	P2	ETF 費用怎麼看：管理費、保管費與內扣費用	臺灣證券交易所、投信投顧公會	skipped	ETF 費用：證交所教育網頁沒有管理費、保管費的具體說明，無法引用
 B	FN28	P2	ETF 配息是什麼：配息來源與除息概念	臺灣證券交易所	skipped	ETF 配息：證交所教育網頁沒有配息來源與除息的具體說明，無法引用
@@ -450,12 +450,12 @@ B	JB26	P2	跨產業轉職：技能盤點與敘事方式	勞動部台灣就業通
 B	JB27	P2	離職信範本與交接清單	勞動部	merged	resign-notice-period
 B	JB28	P2	空窗期怎麼寫履歷、面試怎麼回答	無單一官方來源（一般建議）	skipped	沒有單一官方依據（清單原註記），不編內容
 B	JB29	P2	中高齡求職策略：履歷、面試與政府資源	勞動部	done	midlife-older-jobseeker-support
-B	JB30	P3	公務員、國營事業與一般企業差異入門比較	考選部、人事行政總處	skipped	求職與創業類；尚未逐題查官方來源，未撰寫
+B	JB30	P3	公務員、國營事業與一般企業差異入門比較	考選部、人事行政總處	skipped	官方沒有公務員、國營事業和一般企業的比較資料；考試部分已有 civil-service-exam-basics
 B	JB31	P3	外商面試入門：英文面試與職場文化	無單一官方來源（一般建議）	skipped	沒有單一官方依據（清單原註記），不編內容
 B	JB32	P2	遠端工作與混合辦公：台灣常見規範與自我管理	勞動部	done	remote-work-hours-records
 B	JB33	P2	勞務派遣與委外：身分、勞保與權益	勞動部	done	dispatched-worker-rights
 B	JB34	P2	打工與兼職的權益：工時、休息與薪資給付（投保另見既有）	勞動部	done	part-time-youth-work-rights
-B	JB35	P1	副業怎麼開始：技能盤點與合規注意	財政部、勞動部	skipped	求職與創業類；尚未逐題查官方來源，未撰寫
+B	JB35	P1	副業怎麼開始：技能盤點與合規注意	財政部、勞動部	merged	副業的稅務已寫在 freelance-income-tax-withholding；技能盤點等沒有官方來源
 B	JB36	P2	上班族做副業：公司規定與勞動契約的限制	勞動部	skipped	兼職限制依公司規定與個別契約，無單一法規可引
 B	JB37	P3	作品集與個人品牌：自由工作者的曝光管道	無單一官方來源（一般建議）	skipped	沒有單一官方依據（清單原註記），不編內容
 B	JB38	P3	知識變現與線上課程販售：稅務與平台規範	財政部	skipped	知識變現：現有官方稅務來源未涵蓋，無法逐項引用
@@ -489,7 +489,7 @@ B	ST15	P1	日檢 N5 自學：50 音到 N5 的 3 個月計畫	無單一官方來�
 B	ST16	P2	日檢 N3 與 N2 的差距：文法與讀解重點	無單一官方來源（一般建議）	skipped	沒有單一官方依據（清單原註記），不編內容
 B	ST17	P2	日文自學資源：免費 App、影音與教材怎麼挑	NHK WORLD 等官方資源（待查證）	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
 B	ST18	P2	韓檢 TOPIK 報名、級別與考試	韓國國立國際教育院（待查證）	done	topik-korean-test-taiwan-levels-schedule
-B	ST19	P3	德文、法文、西文常見檢定一覽	各國文化機構（待查證）	skipped	考試與升學類；簡章每年更新，尚未逐題查官方來源，未撰寫
+B	ST19	P3	德文、法文、西文常見檢定一覽	各國文化機構（待查證）	skipped	歌德學院官網回 403，法文和西文檢定沒有可讀的臺灣官方頁面
 B	ST20	P2	統測與技職升學路徑：和學測有什麼不同	教育部、技專校院入學測驗中心	skipped	大學招生委員會網站為動態頁面，擷取不到內文
 B	ST21	P1	繁星、申請入學、分發入學三管道差在哪	大學招生委員會	skipped	大學招生委員會網站為動態頁面，擷取不到內文
 B	ST22	P2	備審資料與學習歷程怎麼準備	大學招生委員會	skipped	大學招生委員會網站為動態頁面，擷取不到內文
@@ -500,11 +500,11 @@ B	ST26	P3	公職準備科目與讀書策略	考選部	merged	civil-service-exam-
 B	ST27	P2	金融證照一覽：銀行、證券、保險常見考照	金融研訓院、證券暨期貨市場發展基金會	done	finance-licence-exams-tabf-overview
 B	ST28	P2	丙級與乙級技術士：差在哪、怎麼準備	勞動部勞動力發展署	done	skills-certificate-levels
 B	ST29	P2	導遊與領隊考試入門	交通部觀光署、考選部	skipped	考選部只查到歷年舊簡章（PDF），現行資格和科目未能確認
-B	ST30	P3	資訊證照怎麼選：雲端、資安與程式能力	各認證機構官網	skipped	考試與升學類；簡章每年更新，尚未逐題查官方來源，未撰寫
+B	ST30	P3	資訊證照怎麼選：雲端、資安與程式能力	各認證機構官網	skipped	雲端和資安證照由各廠商自訂，沒有政府統一資料，也沒有讀到官方頁面
 B	ST31	P1	線上課程怎麼選：平台與 YouTube 的差別	各平台官網	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
 B	ST32	P3	線上課程完課率低：怎麼設定學習節奏	無單一官方來源（一般建議）	skipped	沒有單一官方依據（清單原註記），不編內容
-B	ST33	P2	學習補助與進修資源：職訓、數位學習與大專課程	勞動部勞動力發展署、教育部	skipped	考試與升學類；簡章每年更新，尚未逐題查官方來源，未撰寫
-B	ST34	P2	免費政府線上課程：教育雲、均一與台灣就業通課程	教育部、勞動部	skipped	考試與升學類；簡章每年更新，尚未逐題查官方來源，未撰寫
+B	ST33	P2	學習補助與進修資源：職訓、數位學習與大專課程	勞動部勞動力發展署、教育部	merged	職訓補助已寫在 job-training-allowance-public-employment；台灣就業通網站連不上
+B	ST34	P2	免費政府線上課程：教育雲、均一與台灣就業通課程	教育部、勞動部	skipped	教育雲和磨課師頁面要 JavaScript 才顯示課程，讀不到內容
 B	ST35	P1	補習班怎麼挑：契約、退費與試聽	教育部、消保會	merged	subscription-prepaid-contracts
 B	ST36	P2	成人進修：夜間部、在職專班與空大比較	教育部	done	open-university-nou-enrollment-credits-fees
 B	ST37	P1	番茄鐘讀書法：怎麼用、怎麼調整	無單一官方來源（一般建議）	skipped	沒有單一官方依據（清單原註記），不編內容
@@ -643,9 +643,9 @@ B	LC19	P3	共享電動滑板車與電動輔助自行車：法規與停放	交通
 B	LC20	P2	腳踏車騎乘規則：路權、夜間燈光與紅燈	交通部公路局、內政部警政署	done	bicycle-riding-rules
 B	LC21	P1	路邊停車格怎麼繳費：人工、智慧與 App	各縣市交通局	done	parking-towing-rules
 B	LC22	P1	未繳停車費：補繳期限、逾期與申訴	各縣市交通局、公路局	merged	parking-towing-rules
-B	LC23	P2	月租停車位與公有停車場：怎麼找、怎麼申請	各縣市交通局	skipped	住宅能源與補助類；補助金額常逐年變動，尚未逐題查官方來源，未撰寫
+B	LC23	P2	月租停車位與公有停車場：怎麼找、怎麼申請	各縣市交通局	skipped	月租停車位由各縣市交通局或停管處辦理，沒有全國統一規定和可引用的單一官方頁面
 B	LC24	P2	騎樓與人行道停機車：能不能停、怎麼被檢舉	內政部、公路局	merged	parking-towing-rules
-B	LC25	P3	居民停車證與停車優惠：資格與申請	各縣市交通局	skipped	住宅能源與補助類；補助金額常逐年變動，尚未逐題查官方來源，未撰寫
+B	LC25	P3	居民停車證與停車優惠：資格與申請	各縣市交通局	skipped	居民停車證由各縣市自訂，沒有全國統一規定和可引用的官方頁面
 B	LC26	P3	公寓大樓車位：購買、承租與規約	內政部營建署	skipped	公寓大樓車位：公寓大廈管理條例只在第16條、第58條涉及車位，購買與承租細節沒有官方來源
 B	LC27	P1	圖書館借書證：怎麼辦、要什麼證件	國立公共資訊圖書館、各縣市圖書館	done	public-library-card-borrowing
 B	LC28	P1	圖書館電子書與線上借閱：怎麼用	國立公共資訊圖書館	skipped	電子書借閱方式未取得官方說明
@@ -664,7 +664,7 @@ B	LC40	P1	路燈故障與道路坑洞怎麼通報	各縣市工務局、公路局
 B	LC41	P1	鄰居噪音怎麼檢舉：警察與環保局差在哪	環境部	done	noise-complaint-police-or-epa
 B	LC42	P2	公寓大廈鄰居問題：頂樓、公共空間與占用	內政部營建署	done	condo-neighbor-leak-common-areas
 B	LC43	P2	鄉鎮市調解委員會：鄰里糾紛免費調解怎麼申請	法務部	done	township-mediation
-B	LC44	P2	超商取貨與包裹櫃：逾期、遺失與退件常見問題	消保會	skipped	生活與寵物、園藝類；尚未逐題查官方來源，未撰寫
+B	LC44	P2	超商取貨與包裹櫃：逾期、遺失與退件常見問題	消保會	skipped	超商取貨逾期和退件是各業者自己的條款，官方沒有統一規定可引用
 B	LC45	P3	傳統市場：營業時間與休市日怎麼查	各縣市市場處	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
 B	LC46	P2	悠遊卡與一卡通：使用、餘額與退卡	悠遊卡公司、一卡通公司	skipped	悠遊卡：官網只有 2016 年舊公告與無法讀取的 PDF，退卡金額和手續費無法確認現行數字
 B	LC47	P2	公車動態 App：怎麼查、轉乘優惠怎麼算	交通部、各縣市交通局	skipped	依類別判斷屬一般生活經驗或技巧類，沒有可作依據的單一官方法規或機關說明；本次未逐題查找、未寫
