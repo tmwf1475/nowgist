@@ -1,0 +1,50 @@
+{
+ "source": "781c526655396323",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "挑安全帽 4 步驟",
+    "items": [
+     [
+      "看標識",
+      "有商品檢驗標識才合格"
+     ],
+     [
+      "選類型",
+      "超過 125 cc 用加強型"
+     ],
+     [
+      "選外型",
+      "防護面積越大越好"
+     ],
+     [
+      "試戴繫緊",
+      "頤帶繫緊不晃，沒有顎杯"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Choosing a helmet in 4 steps",
+    "items": [
+     [
+      "Check the label",
+      "Approved only with the inspection label"
+     ],
+     [
+      "Pick the type",
+      "Reinforced for over 125 cc"
+     ],
+     [
+      "Pick the shape",
+      "Larger coverage protects more"
+     ],
+     [
+      "Try and fasten",
+      "Strap tight, no wobble, no chin cup"
+     ]
+    ]
+   }
+  }
+ ]
+}
