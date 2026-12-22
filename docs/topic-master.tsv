@@ -782,11 +782,11 @@ C	SN3	P1	中低收入老人生活津貼	2026-12-22 新領域	done	low-middle-inc
 C	SN4	P1	長照喘息服務	2026-12-22 新領域	done	long-term-care-benefit-limits-respite-copay-rules
 C	SN5	P1	輔具與居家無障礙改善	2026-12-22 新領域	done	elderly-farmer-welfare-allowance-eligibility
 C	SN6	P1	老人財產安全與信託	2026-12-22 新領域	todo	
-C	VH1	P1	使用牌照稅	2026-12-22 新領域	todo	
-C	VH2	P1	汽車燃料使用費	2026-12-22 新領域	todo	
-C	VH3	P1	超速與行車速限罰則	2026-12-22 新領域	todo	
-C	VH4	P1	機車與安全帽規定	2026-12-22 新領域	todo	
-C	VH5	P1	中古車與汽車買賣契約	2026-12-22 新領域	todo	
+C	VH1	P1	使用牌照稅	2026-12-22 新領域	done	vehicle-license-tax-april-payment-suspension-transfer
+C	VH2	P1	汽車燃料使用費	2026-12-22 新領域	skipped	未查到可直接引用的官方條文，暫不撰寫
+C	VH3	P1	超速與行車速限罰則	2026-12-22 新領域	done	traffic-fines-speeding-seatbelt-phone-helmet
+C	VH4	P1	機車與安全帽規定	2026-12-22 新領域	merged	安全帽罰則併入常見交通罰則一文
+C	VH5	P1	中古車與汽車買賣契約	2026-12-22 新領域	skipped	主要依據的汽車買賣定型化契約公告網站無法讀取，暫不撰寫
 C	DS1	P1	災害救助	2026-12-22 新領域	todo	
 C	DS2	P1	避難收容與強制撤離	2026-12-22 新領域	todo	
 C	DS3	P1	住宅地震保險	2026-12-22 新領域	todo	
