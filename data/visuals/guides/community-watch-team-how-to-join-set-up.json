@@ -1,0 +1,50 @@
+{
+ "source": "cbd000d7dc7cc938",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "守望相助隊",
+    "items": [
+     [
+      "說明會",
+      "召集居民"
+     ],
+     [
+      "編組",
+      "12 人含隊長"
+     ],
+     [
+      "報備",
+      "警察分局"
+     ],
+     [
+      "訓練",
+      "每半年一次"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Watch team",
+    "items": [
+     [
+      "Briefing",
+      "Gather residents"
+     ],
+     [
+      "Unit",
+      "12 incl. captain"
+     ],
+     [
+      "File",
+      "Police precinct"
+     ],
+     [
+      "Training",
+      "Every six months"
+     ]
+    ]
+   }
+  }
+ ]
+}
