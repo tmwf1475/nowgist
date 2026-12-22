@@ -1,0 +1,50 @@
+{
+ "source": "017f2dba99585a7f",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "車牌與登記",
+    "items": [
+     [
+      "掛牌",
+      "汽車 2 面、機車 1 面"
+     ],
+     [
+      "遺失",
+      "附警察遺失證明"
+     ],
+     [
+      "行照",
+      "隨車攜帶"
+     ],
+     [
+      "異動",
+      "過戶、報廢等"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Plates and registration",
+    "items": [
+     [
+      "Display",
+      "Cars 2, motorcycles 1"
+     ],
+     [
+      "Lost",
+      "Police certificate"
+     ],
+     [
+      "Licence",
+      "Carry it"
+     ],
+     [
+      "Change",
+      "Transfer, scrapping"
+     ]
+    ]
+   }
+  }
+ ]
+}
