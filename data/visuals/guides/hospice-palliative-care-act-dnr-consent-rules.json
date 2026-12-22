@@ -1,0 +1,50 @@
+{
+ "source": "492dcfb2f0a4a030",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "安寧意願書",
+    "items": [
+     [
+      "簽意願書",
+      "2 位見證"
+     ],
+     [
+      "註記",
+      "健保卡"
+     ],
+     [
+      "不施行",
+      "2 位醫師診斷"
+     ],
+     [
+      "無意願書",
+      "最近親屬同意"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Hospice directive",
+    "items": [
+     [
+      "Sign",
+      "2 witnesses"
+     ],
+     [
+      "Annotate",
+      "Health card"
+     ],
+     [
+      "Withhold",
+      "2 doctors"
+     ],
+     [
+      "No directive",
+      "Next of kin"
+     ]
+    ]
+   }
+  }
+ ]
+}

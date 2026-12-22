@@ -1,0 +1,50 @@
+{
+ "source": "c123ddc5922f87ba",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "住院醫療險",
+    "items": [
+     [
+      "選型",
+      "實支實付或日額"
+     ],
+     [
+      "等待期",
+      "常為30日"
+     ],
+     [
+      "限額",
+      "並非無上限"
+     ],
+     [
+      "條款",
+      "查保險資料庫"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Hospital cover",
+    "items": [
+     [
+      "Type",
+      "Reimbursement or daily"
+     ],
+     [
+      "Wait",
+      "Often 30 days"
+     ],
+     [
+      "Limit",
+      "Not unlimited"
+     ],
+     [
+      "Terms",
+      "Check the database"
+     ]
+    ]
+   }
+  }
+ ]
+}

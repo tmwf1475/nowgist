@@ -1,0 +1,50 @@
+{
+ "source": "a048e3b1e32fb222",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "行使個資權利",
+    "items": [
+     [
+      "找聯絡管道",
+      "隱私權政策"
+     ],
+     [
+      "書面提出",
+      "寫明請求"
+     ],
+     [
+      "等待回覆",
+      "15 或 30 日"
+     ],
+     [
+      "不服就申訴",
+      "主管機關"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Using your data rights",
+    "items": [
+     [
+      "Find contact",
+      "Privacy policy"
+     ],
+     [
+      "Ask in writing",
+      "State it"
+     ],
+     [
+      "Wait",
+      "15 or 30 days"
+     ],
+     [
+      "Escalate",
+      "Authority"
+     ]
+    ]
+   }
+  }
+ ]
+}

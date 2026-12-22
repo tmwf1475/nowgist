@@ -1,0 +1,50 @@
+{
+ "source": "ea058cae04b38282",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "農藥",
+    "items": [
+     [
+      "買",
+      "有執照的店、有標示"
+     ],
+     [
+      "登記",
+      "店家登記買家資料"
+     ],
+     [
+      "用",
+      "照核准方法使用"
+     ],
+     [
+      "檢舉",
+      "疑似禁用農藥"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Pesticides",
+    "items": [
+     [
+      "Buy",
+      "Licensed dealer"
+     ],
+     [
+      "Record",
+      "Dealer logs buyer"
+     ],
+     [
+      "Use",
+      "Approved use"
+     ],
+     [
+      "Report",
+      "Banned products"
+     ]
+    ]
+   }
+  }
+ ]
+}

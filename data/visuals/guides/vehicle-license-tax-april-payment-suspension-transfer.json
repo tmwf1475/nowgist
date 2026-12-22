@@ -1,0 +1,50 @@
+{
+ "source": "d9408044dd1d3754",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "牌照稅",
+    "items": [
+     [
+      "4 月 1 日",
+      "開徵 1 個月"
+     ],
+     [
+      "營業車",
+      "4 月與 10 月"
+     ],
+     [
+      "不開車",
+      "申報停用"
+     ],
+     [
+      "過戶",
+      "先繳清"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Licence tax",
+    "items": [
+     [
+      "1 April",
+      "1-month window"
+     ],
+     [
+      "Commercial",
+      "April and October"
+     ],
+     [
+      "Unused",
+      "Report suspension"
+     ],
+     [
+      "Transfer",
+      "Pay first"
+     ]
+    ]
+   }
+  }
+ ]
+}

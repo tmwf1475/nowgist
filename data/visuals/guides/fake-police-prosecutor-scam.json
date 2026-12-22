@@ -1,0 +1,50 @@
+{
+ "source": "fa0d73e2a3be4871",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "假檢警防範",
+    "items": [
+     [
+      "聽到涉案",
+      "先別慌"
+     ],
+     [
+      "掛斷電話",
+      "不回撥"
+     ],
+     [
+      "自行查證",
+      "165、110"
+     ],
+     [
+      "告訴家人",
+      "保留紀錄"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Fake police",
+    "items": [
+     [
+      "Accused",
+      "Stay calm"
+     ],
+     [
+      "Hang up",
+      "No callback"
+     ],
+     [
+      "Verify",
+      "165, 110"
+     ],
+     [
+      "Tell family",
+      "Keep proof"
+     ]
+    ]
+   }
+  }
+ ]
+}

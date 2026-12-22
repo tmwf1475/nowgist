@@ -1,0 +1,50 @@
+{
+ "source": "96a5ac4f11b899d1",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "兩步驟設定",
+    "items": [
+     [
+      "選第二步",
+      "提示或 App"
+     ],
+     [
+      "下載備用碼",
+      "收好"
+     ],
+     [
+      "建密碼金鑰",
+      "限個人裝置"
+     ],
+     [
+      "手機遺失",
+      "停話移除"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Set up 2-Step",
+    "items": [
+     [
+      "Pick method",
+      "Prompt or app"
+     ],
+     [
+      "Backup codes",
+      "Keep safe"
+     ],
+     [
+      "Passkey",
+      "Own devices"
+     ],
+     [
+      "Phone lost",
+      "Suspend"
+     ]
+    ]
+   }
+  }
+ ]
+}

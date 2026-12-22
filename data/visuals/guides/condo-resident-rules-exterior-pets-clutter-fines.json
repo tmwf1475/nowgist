@@ -1,0 +1,50 @@
+{
+ "source": "6cbf06a31dc0d907",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "住戶規定",
+    "items": [
+     [
+      "自己的房子",
+      "不得妨害共同利益"
+     ],
+     [
+      "外牆走廊",
+      "依規約不堆雜物"
+     ],
+     [
+      "養動物",
+      "不妨礙公共安寧"
+     ],
+     [
+      "違反",
+      "4 萬到 20 萬元"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Resident rules",
+    "items": [
+     [
+      "Your unit",
+      "No harm to others"
+     ],
+     [
+      "Exterior",
+      "Follow bylaws"
+     ],
+     [
+      "Pets",
+      "Keep the peace"
+     ],
+     [
+      "Breach",
+      "NT$40,000 to 200,000"
+     ]
+    ]
+   }
+  }
+ ]
+}

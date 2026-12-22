@@ -1,0 +1,50 @@
+{
+ "source": "f774dfe3effc5f87",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "讓行規定",
+    "items": [
+     [
+      "行人",
+      "暫停讓先走"
+     ],
+     [
+      "平交道",
+      "15 公里以下"
+     ],
+     [
+      "捷運",
+      "警鈴響就暫停"
+     ],
+     [
+      "警號",
+      "立即避讓"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Giving way",
+    "items": [
+     [
+      "Pedestrians",
+      "Stop and let pass"
+     ],
+     [
+      "Crossing",
+      "15 km/h or less"
+     ],
+     [
+      "MRT",
+      "Stop at bell"
+     ],
+     [
+      "Siren",
+      "Give way at once"
+     ]
+    ]
+   }
+  }
+ ]
+}

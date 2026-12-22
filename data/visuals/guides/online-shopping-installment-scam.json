@@ -1,0 +1,50 @@
+{
+ "source": "f68d55723be9395a",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "網購防詐",
+    "items": [
+     [
+      "看價格管道",
+      "不私下匯"
+     ],
+     [
+      "客服來電",
+      "先掛斷"
+     ],
+     [
+      "不操作ATM",
+      "不給驗證碼"
+     ],
+     [
+      "通報銀行",
+      "165"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Shopping scams",
+    "items": [
+     [
+      "Check",
+      "No private pay"
+     ],
+     [
+      "Support call",
+      "Hang up"
+     ],
+     [
+      "No ATM",
+      "No codes"
+     ],
+     [
+      "Tell bank",
+      "165"
+     ]
+    ]
+   }
+  }
+ ]
+}

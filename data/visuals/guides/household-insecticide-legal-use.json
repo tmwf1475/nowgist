@@ -1,0 +1,50 @@
+{
+ "source": "a042c8dcfbe261dd",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "家用殺蟲劑",
+    "items": [
+     [
+      "查證",
+      "許可證字號"
+     ],
+     [
+      "買",
+      "正常管道、有標示"
+     ],
+     [
+      "用",
+      "依標示操作"
+     ],
+     [
+      "丟",
+      "依環保局規定"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Home insecticide",
+    "items": [
+     [
+      "Check",
+      "Licence number"
+     ],
+     [
+      "Buy",
+      "Labelled, normal channel"
+     ],
+     [
+      "Use",
+      "Follow the label"
+     ],
+     [
+      "Dispose",
+      "Local rules"
+     ]
+    ]
+   }
+  }
+ ]
+}

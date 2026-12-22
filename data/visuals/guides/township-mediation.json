@@ -1,0 +1,50 @@
+{
+ "source": "148b52b37060b57a",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "調解流程",
+    "items": [
+     [
+      "準備證據",
+      "契約照片紀錄"
+     ],
+     [
+      "向公所聲請",
+      "書面或口頭"
+     ],
+     [
+      "出席調解",
+      "原則不公開"
+     ],
+     [
+      "法院核定",
+      "效力確定"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Mediation steps",
+    "items": [
+     [
+      "Gather evidence",
+      "Contracts, photos"
+     ],
+     [
+      "Apply",
+      "Written or oral"
+     ],
+     [
+      "Attend",
+      "In private"
+     ],
+     [
+      "Court approval",
+      "Becomes binding"
+     ]
+    ]
+   }
+  }
+ ]
+}

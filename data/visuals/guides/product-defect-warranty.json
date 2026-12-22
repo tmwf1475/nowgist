@@ -1,0 +1,50 @@
+{
+ "source": "85e20402ba840a02",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "瑕疵處理",
+    "items": [
+     [
+      "收貨檢查",
+      "拍照紀錄"
+     ],
+     [
+      "立即通知",
+      "書面留證"
+     ],
+     [
+      "解約減價換貨",
+      "看情形"
+     ],
+     [
+      "6 個月內行使",
+      "超過消滅"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Defects",
+    "items": [
+     [
+      "Inspect",
+      "Photos"
+     ],
+     [
+      "Notify",
+      "In writing"
+     ],
+     [
+      "Remedy",
+      "Cancel, cut, replace"
+     ],
+     [
+      "Act within 6 months",
+      "Then it lapses"
+     ]
+    ]
+   }
+  }
+ ]
+}

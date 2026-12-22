@@ -1,0 +1,50 @@
+{
+ "source": "53844bac1714b64d",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "防火管理",
+    "items": [
+     [
+      "選人",
+      "防火管理人"
+     ],
+     [
+      "訂計畫",
+      "消防防護計畫"
+     ],
+     [
+      "15 日內",
+      "報備"
+     ],
+     [
+      "違反",
+      "2 萬到 30 萬元"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Fire safety management",
+    "items": [
+     [
+      "Appoint",
+      "Fire safety manager"
+     ],
+     [
+      "Plan",
+      "Fire protection plan"
+     ],
+     [
+      "15 days",
+      "File"
+     ],
+     [
+      "Breach",
+      "NT$20,000 to 300,000"
+     ]
+    ]
+   }
+  }
+ ]
+}

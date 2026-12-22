@@ -1,0 +1,50 @@
+{
+ "source": "3bf658a5b16683b5",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "讀空大",
+    "items": [
+     [
+      "確認身分",
+      "全修生或選修生"
+     ],
+     [
+      "報名",
+      "網路通信現場"
+     ],
+     [
+      "繳費選課",
+      "每學分 940 元"
+     ],
+     [
+      "畢業",
+      "128 或 80 學分"
+     ]
+    ]
+   },
+   "en": {
+    "title": "NOU",
+    "items": [
+     [
+      "Status",
+      "Full or elective"
+     ],
+     [
+      "Register",
+      "Online post or in person"
+     ],
+     [
+      "Pay",
+      "NT$940 per credit"
+     ],
+     [
+      "Graduate",
+      "128 or 80 credits"
+     ]
+    ]
+   }
+  }
+ ]
+}

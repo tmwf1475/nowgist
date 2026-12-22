@@ -1,0 +1,355 @@
+{
+ "slug": "iphone-backup-icloud-storage",
+ "title": "iPhone 怎麼備份？iCloud 空間不足怎麼辦",
+ "description": "依 Apple 支援整理 iCloud 與電腦備份、自動備份條件、5GB 免費空間、清出空間與備份哪些 App。",
+ "region": "台灣",
+ "topic": "fraud",
+ "checked": "2026-12-18",
+ "summary": [
+  "可用 iCloud 或電腦備份。",
+  "接電、鎖定、連 Wi-Fi 時每天自動備份。",
+  "iCloud 免費空間是 5GB。",
+  "空間不足時備份和照片上傳會停。"
+ ],
+ "sections": [
+  {
+   "heading": "兩種備份方式",
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "方式",
+      "特點"
+     ],
+     "rows": [
+      [
+       "iCloud 備份",
+       "自動，需要網路和空間"
+      ],
+      [
+       "電腦備份",
+       "不佔雲端空間，需要接電腦操作"
+      ]
+     ],
+     "sources": [
+      "a-backup"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "iCloud 備份會保存通常不會定期同步到 iCloud 的資訊，例如裝置設定、主畫面配置和 App 整理方式。",
+     "sources": [
+      "a-backup"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "開啟 iCloud 備份",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "到設定，點你的名稱。",
+      "點 iCloud，再點 iCloud 備份。",
+      "打開備份。",
+      "接上電源、鎖定並連 Wi-Fi，讓它自動執行。"
+     ],
+     "ordered": true,
+     "sources": [
+      "a-backup"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "支援 5G 的機型，電信業者可能提供用行動網路備份的選項，注意流量。",
+     "sources": [
+      "a-backup"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "確認有沒有備份成功",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "在 iCloud 備份裡點「此 iPhone」可看上次備份時間、下次備份大小和包含哪些 App。換手機、維修前先確認時間是最近的。",
+     "sources": [
+      "a-storage"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "空間不足會怎樣",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "設定 iCloud 時自動有 5GB 免費空間，備份、照片、雲碟共用。不足時裝置不會備份，新照片影片不上傳，iCloud 雲碟等無法同步。",
+     "sources": [
+      "a-storage"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "清出空間",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "看「為你建議」刪照片、大型檔案或舊備份。",
+      "關掉不需要備份的 App。",
+      "刪不用的訊息附件和重複照片。",
+      "刪之前先另外存一份。"
+     ],
+     "ordered": false,
+     "sources": [
+      "a-storage"
+     ]
+    },
+    {
+     "type": "warn",
+     "text": "關掉某 App 的備份，它現有的備份資料也會從 iCloud 刪除。",
+     "sources": [
+      "a-storage"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "要不要升級",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "清完仍不夠，可升級 iCloud+；也可改用電腦備份保存整機。先分清楚手機本身容量和 iCloud 空間是兩回事。",
+     "sources": [
+      "a-storage",
+      "a-backup"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "換手機時",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "可以用備份把資料移到新 iPhone。換機當天舊手機接電連 Wi-Fi 先備份一次，再開始設定新機。",
+     "sources": [
+      "a-backup"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "多一層保險",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "重要照片和文件另外存到電腦或外接硬碟，雲端刪除或帳號問題時還有副本。定期打開檢查能不能讀。",
+     "sources": [
+      "a-backup",
+      "a-storage"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "每月檢查清單",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "看上次備份時間。",
+      "看剩餘 iCloud 空間。",
+      "清掉不用的大型檔案。",
+      "確認重要照片另有一份。"
+     ],
+     "ordered": false,
+     "sources": [
+      "a-storage",
+      "a-backup"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "備份失敗時",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "確認有接電、鎖定、連 Wi-Fi。",
+      "看 iCloud 空間夠不夠。",
+      "更新系統後再試。",
+      "查 Apple 支援文章「如果無法備份至 iCloud」。"
+     ],
+     "ordered": true,
+     "sources": [
+      "a-backup",
+      "a-storage"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "一個例子",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "阿玲看到備份失敗通知，打開設定發現 5GB 快滿了，多半是舊 iPad 的備份和影片。她先把影片存到電腦，刪掉不用的舊備份，再接電連 Wi-Fi 放過夜，隔天確認備份時間更新了。",
+     "sources": [
+      "a-storage",
+      "a-backup"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "修理或送回前",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "送修、換新或轉賣前先完成備份並確認時間；要清除手機時，確定備份讀得到再動手。",
+     "sources": [
+      "a-backup"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "家人一起用的情況",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "每個人用自己的帳號備份，不要共用一個。",
+      "長輩的手機每月幫忙看一次備份時間。",
+      "小孩手機的重要照片另存一份。"
+     ],
+     "ordered": false,
+     "sources": [
+      "a-backup",
+      "a-storage"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "為什麼容量總是不夠",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "照片和影片通常成長最快，其次是舊裝置的備份和訊息附件。定期整理這三類，比一直升級方案省事。",
+     "sources": [
+      "a-storage"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "備份不是同步",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "同步的照片或檔案，在一處刪除其他裝置也會跟著刪；備份是某個時間點的副本。要保存舊資料，就另外存一份，不要只靠同步。",
+     "sources": [
+      "a-storage",
+      "a-backup"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "第一次設定時",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "睡前接上充電器、連家裡 Wi-Fi，隔天早上到設定裡看上次備份時間有沒有出現。第一次資料多，可能要比較久。",
+     "sources": [
+      "a-backup"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "不要做的事",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "不要把 Apple 帳戶密碼給自稱客服的人，也不要點簡訊裡聲稱空間已滿的連結，自己到設定查看。",
+     "sources": [
+      "a-storage"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "隱私提醒",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "用電腦備份時，選自己的電腦，不要備份到公用或借來的電腦上。",
+     "sources": [
+      "a-backup"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "舊備份清理",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "換過幾支手機的人，雲端可能還留著舊裝置的備份；確認資料已在新機後再刪除。",
+     "sources": [
+      "a-storage"
+     ]
+    }
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "刪手機照片可以省 iCloud 嗎？",
+   "a": "若使用 iCloud 照片，刪除會同步刪除雲端照片，刪前先確認有備份。",
+   "sources": [
+    "a-storage"
+   ]
+  },
+  {
+   "q": "備份要多久一次？",
+   "a": "符合接電、鎖定、Wi-Fi 條件時 iCloud 每天自動備份。",
+   "sources": [
+    "a-backup"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "a-backup",
+   "name": "Apple 支援：備份 iPhone",
+   "url": "https://support.apple.com/zh-tw/guide/iphone/iph3ecf67d29/ios",
+   "official": true,
+   "quotes": [
+    "當 iPhone 連接電源、鎖定並連接 Wi-Fi 時，iCloud 會每天自動備份你的 iPhone。"
+   ]
+  },
+  {
+   "id": "a-storage",
+   "name": "Apple 支援：在 Apple 裝置上管理 iCloud 儲存空間",
+   "url": "https://support.apple.com/zh-tw/108922",
+   "official": true,
+   "quotes": [
+    "當你設定 iCloud 時，可自動獲得 5GB 的免費儲存空間。",
+    "如果 iCloud 儲存空間不足，你的裝置不會備份至 iCloud"
+   ]
+  }
+ ],
+ "related": [
+  "lost-phone-find-lock",
+  "two-step-verification-passkeys"
+ ]
+}

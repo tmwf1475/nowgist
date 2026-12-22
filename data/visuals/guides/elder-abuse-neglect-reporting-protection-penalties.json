@@ -1,0 +1,50 @@
+{
+ "source": "f224b032ec9e4039",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "老人保護",
+    "items": [
+     [
+      "通報",
+      "身分保密"
+     ],
+     [
+      "處理",
+      "立即處理"
+     ],
+     [
+      "安置",
+      "費用 60 日返還"
+     ],
+     [
+      "罰則",
+      "3 萬到 15 萬元"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Elder protection",
+    "items": [
+     [
+      "Report",
+      "Identity confidential"
+     ],
+     [
+      "Action",
+      "Act at once"
+     ],
+     [
+      "Placement",
+      "Repay in 60 days"
+     ],
+     [
+      "Penalty",
+      "NT$30,000 to 150,000"
+     ]
+    ]
+   }
+  }
+ ]
+}

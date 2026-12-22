@@ -1,0 +1,50 @@
+{
+ "source": "194c95ef1d1fb5d1",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "買房稅費",
+    "items": [
+     [
+      "簽約",
+      "契約成立"
+     ],
+     [
+      "30 日內",
+      "申報契稅"
+     ],
+     [
+      "契稅",
+      "契價 6%"
+     ],
+     [
+      "印花稅",
+      "千分之一"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Purchase taxes",
+    "items": [
+     [
+      "Sign",
+      "Contract formed"
+     ],
+     [
+      "30 days",
+      "File deed tax"
+     ],
+     [
+      "Deed tax",
+      "6% of price"
+     ],
+     [
+      "Stamp duty",
+      "One thousandth"
+     ]
+    ]
+   }
+  }
+ ]
+}

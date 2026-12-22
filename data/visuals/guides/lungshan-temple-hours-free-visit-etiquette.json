@@ -1,0 +1,50 @@
+{
+ "source": "d9537d6bdb0000ca",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "龍山寺參觀",
+    "items": [
+     [
+      "時間",
+      "每日 06:00 到 22:00"
+     ],
+     [
+      "費用",
+      "免費"
+     ],
+     [
+      "順序",
+      "觀世音菩薩先拜"
+     ],
+     [
+      "離開",
+      "從虎門出"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Visiting the temple",
+    "items": [
+     [
+      "Hours",
+      "Daily 06:00 to 22:00"
+     ],
+     [
+      "Cost",
+      "Free"
+     ],
+     [
+      "Order",
+      "Guanyin first"
+     ],
+     [
+      "Leave",
+      "By the Tiger Gate"
+     ]
+    ]
+   }
+  }
+ ]
+}

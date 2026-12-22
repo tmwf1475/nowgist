@@ -1,0 +1,50 @@
+{
+ "source": "e98f5444e22a79a2",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "度假打工",
+    "items": [
+     [
+      "資格",
+      "18 至 30 歲"
+     ],
+     [
+      "申請",
+      "日本 4 月 10 月"
+     ],
+     [
+      "準備",
+      "財力與保險"
+     ],
+     [
+      "出發",
+      "期限內入境"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Working holiday",
+    "items": [
+     [
+      "Eligibility",
+      "Ages 18 to 30"
+     ],
+     [
+      "Apply",
+      "Japan April and October"
+     ],
+     [
+      "Prepare",
+      "Funds and insurance"
+     ],
+     [
+      "Go",
+      "Enter in time"
+     ]
+    ]
+   }
+  }
+ ]
+}

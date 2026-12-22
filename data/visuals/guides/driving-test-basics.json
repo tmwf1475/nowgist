@@ -1,0 +1,50 @@
+{
+ "source": "ec3cf359642bb73d",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "考照流程",
+    "items": [
+     [
+      "年齡體檢",
+      "18 歲起"
+     ],
+     [
+      "筆試",
+      "7 天後可重考"
+     ],
+     [
+      "場考路考",
+      "免考 1 年"
+     ],
+     [
+      "領照",
+      "遵守持照條件"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Licence",
+    "items": [
+     [
+      "Age, check",
+      "From 18"
+     ],
+     [
+      "Written",
+      "Retake in 7 days"
+     ],
+     [
+      "Yard, road",
+      "1-year exemption"
+     ],
+     [
+      "Licence",
+      "Obey limits"
+     ]
+    ]
+   }
+  }
+ ]
+}

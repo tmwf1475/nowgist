@@ -1,0 +1,50 @@
+{
+ "source": "11496f8d39c8ada4",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "借閱流程",
+    "items": [
+     [
+      "辦證",
+      "證件任一"
+     ],
+     [
+      "借閱",
+      "25 冊 30 日"
+     ],
+     [
+      "續借或還",
+      "最多 3 次"
+     ],
+     [
+      "逾期",
+      "停借或違約金"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Borrowing",
+    "items": [
+     [
+      "Card",
+      "Any ID"
+     ],
+     [
+      "Borrow",
+      "25 for 30 days"
+     ],
+     [
+      "Renew or return",
+      "Up to 3"
+     ],
+     [
+      "Overdue",
+      "Ban or fine"
+     ]
+    ]
+   }
+  }
+ ]
+}

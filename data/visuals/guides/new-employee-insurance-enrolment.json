@@ -1,0 +1,50 @@
+{
+ "source": "0bf39ca530366951",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "到職加保",
+    "items": [
+     [
+      "到職當日",
+      "填表申報"
+     ],
+     [
+      "假日夜間",
+      "次一上班日"
+     ],
+     [
+      "逾期",
+      "罰鍰與賠償"
+     ],
+     [
+      "留存",
+      "回執與證明"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Enrol",
+    "items": [
+     [
+      "Day one",
+      "File"
+     ],
+     [
+      "Holiday",
+      "Next working day"
+     ],
+     [
+      "Late",
+      "Fines"
+     ],
+     [
+      "Keep",
+      "Receipts"
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,351 @@
+{
+ "slug": "lost-phone-find-lock",
+ "title": "手機遺失或被偷怎麼辦？定位、鎖定、停話與帳號止損",
+ "description": "依 Apple 支援與 Android 說明整理用尋找功能定位、標示遺失、清除資料，並停話、改密碼與報案。",
+ "region": "台灣",
+ "topic": "fraud",
+ "checked": "2026-12-18",
+ "summary": [
+  "馬上用「尋找」或「尋找中心」定位。",
+  "標示為遺失，鎖定手機並停用 Apple Pay。",
+  "聯絡電信業者停話。",
+  "清除資料是最後手段。"
+ ],
+ "sections": [
+  {
+   "heading": "第一時間",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "用另一台裝置或網頁定位。",
+      "看位置，安全時再去找，不要單獨找陌生人理論。",
+      "標示為遺失。",
+      "打電信業者停話。"
+     ],
+     "ordered": true,
+     "sources": [
+      "a-lost",
+      "g-find"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "iPhone",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "用另一台 Apple 裝置的「尋找」App，或到 icloud.com/find 查看裝置。標示遺失後進入遺失模式，以密碼鎖定，Apple Pay 的付款卡和票卡停卡，也可留聯絡電話和訊息。家人共享群組的成員裝置也能幫忙找。",
+     "sources": [
+      "a-lost"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "登入 icloud.com/find 不必輸入驗證碼，即使遺失的是受信任裝置也能標示。事先沒開「尋找」的話，裝置不會出現，無法標示或遠端清除。",
+     "sources": [
+      "a-lost"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Android",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "在其他 Android 手機或瀏覽器開「尋找中心」，選裝置。可以標示為遺失（以 PIN、圖案或密碼鎖定並留訊息），或清除裝置資料。系統可能要求輸入遺失手機的螢幕鎖 PIN。",
+     "sources": [
+      "g-find"
+     ]
+    },
+    {
+     "type": "warn",
+     "text": "清除資料後就很難再定位，且找回後要輸入 Google 帳戶密碼才能用。",
+     "sources": [
+      "g-find"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "停話和金融",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "電信業者停用門號，避免簡訊驗證碼被收走。",
+      "通知銀行停用行動支付、檢查交易。",
+      "信箱、社群、銀行改密碼。",
+      "從帳戶移除遺失裝置的登入。"
+     ],
+     "ordered": false,
+     "sources": [
+      "a-lost",
+      "g-hacked"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "向警方回報與序號",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "向當地執法機關回報，他們可能會要求提供序號；裝置不在身邊也能查到。Android 可在手機設定或「尋找中心」找到 IMEI，電信業者可用它停用裝置（部分裝置沒有 IMEI）。",
+     "sources": [
+      "a-lost",
+      "g-find"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "之後收到自稱撿到手機、要你點連結或提供密碼的訊息，先當詐騙處理，可撥 165 查證。",
+     "sources": [
+      "npa165"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "平時先做好",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "開啟「尋找」或「尋找中心」。",
+      "設定螢幕鎖。",
+      "備份資料。",
+      "記下手機序號和電信客服電話。"
+     ],
+     "ordered": true,
+     "sources": [
+      "a-lost",
+      "g-find",
+      "a-backup"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "一個情境",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "下計程車後發現手機不見：借朋友手機登入尋找服務看位置，標示遺失並留朋友的電話；打電信業者停話；晚上回家改信箱和銀行密碼；若確定被偷，向警方回報並提供序號。",
+     "sources": [
+      "a-lost",
+      "g-find"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "在鎖定畫面留什麼",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "留一支親友的電話和簡短訊息即可，不要放住址、證件號碼或提到手機裡有什麼重要資料。",
+     "sources": [
+      "a-lost",
+      "g-find"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "找回手機之後",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "解除遺失模式（開了遭竊裝置防護要用 Face ID 或 Touch ID）。",
+      "恢復門號和行動支付。",
+      "檢查有沒有被裝不認識的 App。",
+      "清除過資料的話，登入帳戶並從備份回復。"
+     ],
+     "ordered": false,
+     "sources": [
+      "a-lost",
+      "g-find",
+      "a-backup"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "孩子和長輩的手機",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "事先幫家人開啟尋找功能和螢幕鎖，iPhone 可加入家人共享互相協助定位；受 Family Link 監護的孩子裝置會出現在尋找中心的家庭分頁。",
+     "sources": [
+      "a-lost",
+      "g-find"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "清除前先想三件事",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "是否已確定找不回來。",
+      "是否有備份。",
+      "是否已停話並改密碼。"
+     ],
+     "ordered": true,
+     "sources": [
+      "g-find",
+      "a-backup"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "為什麼不要急著自己找",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "定位點可能有誤差，位置也可能是陌生住家。覺得是被偷，就把位置截圖交給警方，不要自己上門。",
+     "sources": [
+      "a-lost",
+      "g-find"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "一併檢查的帳號",
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "帳號",
+      "做什麼"
+     ],
+     "rows": [
+      [
+       "電子信箱",
+       "改密碼、移除裝置"
+      ],
+      [
+       "通訊軟體",
+       "確認未被他人登入"
+      ],
+      [
+       "行動支付",
+       "停用或解除綁定"
+      ],
+      [
+       "網路銀行",
+       "聯絡銀行、查交易"
+      ]
+     ],
+     "sources": [
+      "g-hacked",
+      "a-lost"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "記下的事項",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "遺失時間、地點、停話時間、報案單位和受理編號寫在一起，之後申請補卡或保險理賠時用得到。",
+     "sources": [
+      "a-lost"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "常見錯誤",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "太快清除資料、只停手機不改密碼、相信假客服的簡訊、沒開尋找功能。另外有 AppleCare+ 含遺失方案者，理賠核准前不要把手機從帳號移除。",
+     "sources": [
+      "a-lost",
+      "g-find"
+     ]
+    }
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "沒電了還找得到嗎？",
+   "a": "裝置要開機並連網才顯示在線；仍可先標示遺失。",
+   "sources": [
+    "a-lost"
+   ]
+  },
+  {
+   "q": "可以幫朋友找嗎？",
+   "a": "Android 尋找中心可用訪客身分讓朋友登入。",
+   "sources": [
+    "g-find"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "npa165",
+   "name": "內政部警政署保三總隊：防詐專區",
+   "url": "https://www.3spc.npa.gov.tw/ch/app/data/view?module=govinfo&id=18710&serno=e671597a-172b-4da1-b08a-bd0e77631fa9",
+   "official": true,
+   "quotes": [
+    "任何要求匯款💸、提供遊戲點數或身分🪪及金融證件💳的資訊，請先撥打165、110諮詢。"
+   ]
+  },
+  {
+   "id": "a-lost",
+   "name": "Apple 支援：如何尋找遺失的 iPhone 或 iPad",
+   "url": "https://support.apple.com/zh-tw/101593",
+   "official": true,
+   "quotes": [
+    "裝置會以你的密碼鎖定，且用於 Apple Pay 的付款卡和票卡會停卡。",
+    "向當地執法機關回報。他們可能會要求提供 iPhone 或 iPad 的序號。"
+   ]
+  },
+  {
+   "id": "g-find",
+   "name": "Android 說明：尋找、鎖定遺失的裝置或清除資料",
+   "url": "https://support.google.com/android/answer/6160491?hl=zh-Hant",
+   "official": true,
+   "quotes": [
+    "您可以從遠端尋找或鎖定遺失的 Android 裝置或 Wear OS 手錶，也可以清除裝置資料。",
+    "行動服務供應商可使用 IMEI 號碼來停用裝置。"
+   ]
+  },
+  {
+   "id": "g-hacked",
+   "name": "Google 帳戶說明：保護遭到入侵或盜用的 Google 帳戶",
+   "url": "https://support.google.com/accounts/answer/6294825?hl=zh-Hant",
+   "official": true,
+   "quotes": [
+    "檢查是否有陌生裝置。"
+   ]
+  },
+  {
+   "id": "a-backup",
+   "name": "Apple 支援：備份 iPhone",
+   "url": "https://support.apple.com/zh-tw/guide/iphone/iph3ecf67d29/ios",
+   "official": true,
+   "quotes": [
+    "iCloud 會每天自動備份你的 iPhone。"
+   ]
+  }
+ ],
+ "related": [
+  "two-step-verification-passkeys",
+  "iphone-backup-icloud-storage",
+  "scammed-what-to-do"
+ ]
+}

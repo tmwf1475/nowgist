@@ -1,0 +1,50 @@
+{
+ "source": "81d8f377e758b4cc",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "防火四件事",
+    "items": [
+     [
+      "延長線",
+      "不串接"
+     ],
+     [
+      "高耗電",
+      "分開插"
+     ],
+     [
+      "爐火",
+      "人離火熄"
+     ],
+     [
+      "油鍋起火",
+      "蓋蓋關火"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Fire safety",
+    "items": [
+     [
+      "Cords",
+      "No chaining"
+     ],
+     [
+      "Heavy loads",
+      "Separate"
+     ],
+     [
+      "Stove",
+      "Off when away"
+     ],
+     [
+      "Pan fire",
+      "Lid, off"
+     ]
+    ]
+   }
+  }
+ ]
+}

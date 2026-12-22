@@ -1,0 +1,50 @@
+{
+ "source": "cc8c1b8102c6d7d6",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "避難包",
+    "items": [
+     [
+      "列需求",
+      "每人一包"
+     ],
+     [
+      "裝糧水照明",
+      "寵物另算"
+     ],
+     [
+      "放玄關",
+      "隨手拿"
+     ],
+     [
+      "每半年檢查",
+      "更新日期"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Go-bag",
+    "items": [
+     [
+      "List needs",
+      "One each"
+     ],
+     [
+      "Pack",
+      "Food, light"
+     ],
+     [
+      "Keep by door",
+      "Grab"
+     ],
+     [
+      "Check",
+      "6 months"
+     ]
+    ]
+   }
+  }
+ ]
+}

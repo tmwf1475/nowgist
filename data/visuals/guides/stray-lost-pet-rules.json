@@ -1,0 +1,50 @@
+{
+ "source": "8729ef1e99ff469f",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "走失與撿到",
+    "items": [
+     [
+      "確保安全",
+      "不強追"
+     ],
+     [
+      "掃晶片",
+      "找飼主"
+     ],
+     [
+      "通報動保",
+      "拍照張貼"
+     ],
+     [
+      "依規認領",
+      "保留紀錄"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Lost and found pets",
+    "items": [
+     [
+      "Keep safe",
+      "No chasing"
+     ],
+     [
+      "Scan chip",
+      "Find owner"
+     ],
+     [
+      "Report",
+      "Photos"
+     ],
+     [
+      "Claim",
+      "Records"
+     ]
+    ]
+   }
+  }
+ ]
+}

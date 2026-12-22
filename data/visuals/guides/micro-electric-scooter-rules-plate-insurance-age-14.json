@@ -1,0 +1,50 @@
+{
+ "source": "57d10be8263ad263",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "電動二輪車",
+    "items": [
+     [
+      "資格",
+      "審驗合格、時速 25 公里"
+     ],
+     [
+      "上路",
+      "登記掛牌、強制險"
+     ],
+     [
+      "年齡",
+      "未滿 14 歲不能騎"
+     ],
+     [
+      "安全帽",
+      "300 元"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Micro electric two-wheelers",
+    "items": [
+     [
+      "Type",
+      "Approved, 25 km/h"
+     ],
+     [
+      "Road",
+      "Plates, insurance"
+     ],
+     [
+      "Age",
+      "Under 14 banned"
+     ],
+     [
+      "Helmet",
+      "NT$300"
+     ]
+    ]
+   }
+  }
+ ]
+}

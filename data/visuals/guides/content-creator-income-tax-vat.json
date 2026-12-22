@@ -1,0 +1,50 @@
+{
+ "source": "a1c0e24a48e26fab",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "創作者報稅",
+    "items": [
+     [
+      "分類",
+      "分潤、訂閱、打賞收入"
+     ],
+     [
+      "門檻",
+      "每月 50,000 元起徵點"
+     ],
+     [
+      "達標",
+      "辦稅籍、營業稅"
+     ],
+     [
+      "未達",
+      "綜合所得稅"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Creator tax",
+    "items": [
+     [
+      "Sort",
+      "Revenue types"
+     ],
+     [
+      "Threshold",
+      "NT$50,000 a month"
+     ],
+     [
+      "Over",
+      "Register, VAT"
+     ],
+     [
+      "Under",
+      "Income tax"
+     ]
+    ]
+   }
+  }
+ ]
+}

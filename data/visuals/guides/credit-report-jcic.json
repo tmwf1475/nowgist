@@ -1,0 +1,50 @@
+{
+ "source": "8ecfe0380eea99a0",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "查信用",
+    "items": [
+     [
+      "選管道",
+      "郵局或線上"
+     ],
+     [
+      "帶雙證件",
+      "本人"
+     ],
+     [
+      "看內容",
+      "有無異常"
+     ],
+     [
+      "有誤更正",
+      "找機構"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Checking",
+    "items": [
+     [
+      "Route",
+      "Post or online"
+     ],
+     [
+      "Two IDs",
+      "In person"
+     ],
+     [
+      "Review",
+      "Anything odd"
+     ],
+     [
+      "Fix",
+      "Ask lender"
+     ]
+    ]
+   }
+  }
+ ]
+}

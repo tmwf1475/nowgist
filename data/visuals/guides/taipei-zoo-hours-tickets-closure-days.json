@@ -1,0 +1,50 @@
+{
+ "source": "522e500b4dd2ae82",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "動物園",
+    "items": [
+     [
+      "時間",
+      "9:00 到 17:00"
+     ],
+     [
+      "入園",
+      "16:00 前"
+     ],
+     [
+      "門票",
+      "普通 100 元"
+     ],
+     [
+      "休園",
+      "除夕和 6 月 16 到 25 日"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Taipei Zoo",
+    "items": [
+     [
+      "Hours",
+      "9:00 to 17:00"
+     ],
+     [
+      "Entry",
+      "Before 16:00"
+     ],
+     [
+      "Ticket",
+      "NT$100 standard"
+     ],
+     [
+      "Closed",
+      "New Year's Eve and 16 to 25 June"
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "source": "2a9c0c90c663c943",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "公司稅務",
+    "items": [
+     [
+      "日常留憑證",
+      "分科目"
+     ],
+     [
+      "9 月暫繳",
+      "上年一半"
+     ],
+     [
+      "5 月結算",
+      "含未分配"
+     ],
+     [
+      "保存年限",
+      "10 年與 5 年"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Business taxes",
+    "items": [
+     [
+      "Keep vouchers",
+      "By account"
+     ],
+     [
+      "September",
+      "Half"
+     ],
+     [
+      "May",
+      "Annual"
+     ],
+     [
+      "Retain",
+      "10, 5 years"
+     ]
+    ]
+   }
+  }
+ ]
+}

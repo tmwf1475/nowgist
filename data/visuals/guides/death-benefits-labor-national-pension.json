@@ -1,0 +1,50 @@
+{
+ "source": "98f0a3e2c8ae952a",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "死亡給付",
+    "items": [
+     [
+      "查投保身分",
+      "勞保或國保"
+     ],
+     [
+      "備證明收據",
+      "支出者"
+     ],
+     [
+      "喪葬給付",
+      "5 個月"
+     ],
+     [
+      "遺屬年金",
+      "看條件"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Death benefits",
+    "items": [
+     [
+      "Find cover",
+      "Which scheme"
+     ],
+     [
+      "Documents",
+      "Payer"
+     ],
+     [
+      "Funeral",
+      "5 months"
+     ],
+     [
+      "Survivor",
+      "Conditions"
+     ]
+    ]
+   }
+  }
+ ]
+}

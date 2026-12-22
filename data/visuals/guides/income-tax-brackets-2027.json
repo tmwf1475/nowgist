@@ -1,0 +1,50 @@
+{
+ "source": "3d5134fbf4ff463c",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "算出自己的級距",
+    "items": [
+     [
+      "加總所得",
+      "薪資、利息等"
+     ],
+     [
+      "減免稅額與扣除額",
+      "得出淨額"
+     ],
+     [
+      "對照五級",
+      "乘稅率"
+     ],
+     [
+      "減累進差額",
+      "應納稅額"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Finding your band",
+    "items": [
+     [
+      "Total income",
+      "Salary, interest"
+     ],
+     [
+      "Subtract allowances",
+      "Net income"
+     ],
+     [
+      "Pick the band",
+      "Apply rate"
+     ],
+     [
+      "Subtract difference",
+      "Tax due"
+     ]
+    ]
+   }
+  }
+ ]
+}

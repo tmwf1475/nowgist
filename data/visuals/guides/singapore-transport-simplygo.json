@@ -1,0 +1,50 @@
+{
+ "source": "8eefa30b03c01f1f",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "新加坡搭乘",
+    "items": [
+     [
+      "確認卡",
+      "有感應標誌"
+     ],
+     [
+      "感應搭乘",
+      "成人票價"
+     ],
+     [
+      "注意費用",
+      "每天 0.60 新幣"
+     ],
+     [
+      "看明細",
+      "SimplyGo 帳號"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Singapore transit",
+    "items": [
+     [
+      "Check card",
+      "Contactless symbol"
+     ],
+     [
+      "Tap",
+      "Adult fare"
+     ],
+     [
+      "Fees",
+      "S$0.60 a day"
+     ],
+     [
+      "Details",
+      "SimplyGo account"
+     ]
+    ]
+   }
+  }
+ ]
+}

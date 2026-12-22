@@ -1,0 +1,50 @@
+{
+ "source": "928c766d61d99a6e",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "228 紀念館",
+    "items": [
+     [
+      "時間",
+      "週二到週日 10:00 到 17:00"
+     ],
+     [
+      "休館",
+      "週一和春節、選舉日"
+     ],
+     [
+      "人數",
+      "各展廳最多 100 人"
+     ],
+     [
+      "交通",
+      "中正紀念堂站步行約 10 分鐘"
+     ]
+    ]
+   },
+   "en": {
+    "title": "228 museum",
+    "items": [
+     [
+      "Hours",
+      "Tuesday to Sunday 10:00 to 17:00"
+     ],
+     [
+      "Closed",
+      "Mondays, Lunar New Year, election days"
+     ],
+     [
+      "Limit",
+      "At most 100 per hall"
+     ],
+     [
+      "Getting there",
+      "About 10 minutes from Chiang Kai-shek Memorial Hall station"
+     ]
+    ]
+   }
+  }
+ ]
+}

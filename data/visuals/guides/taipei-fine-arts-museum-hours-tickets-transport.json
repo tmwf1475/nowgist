@@ -1,0 +1,50 @@
+{
+ "source": "57cf4156f3a7e201",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "北美館",
+    "items": [
+     [
+      "時間",
+      "週二到週日開放，週一休館"
+     ],
+     [
+      "週六",
+      "開到 20:30"
+     ],
+     [
+      "門票",
+      "普通票 30 元"
+     ],
+     [
+      "交通",
+      "圓山站 1 號出口"
+     ]
+    ]
+   },
+   "en": {
+    "title": "TFAM",
+    "items": [
+     [
+      "Hours",
+      "Open Tuesday to Sunday, closed Monday"
+     ],
+     [
+      "Saturday",
+      "Open until 20:30"
+     ],
+     [
+      "Ticket",
+      "NT$30 standard"
+     ],
+     [
+      "Getting there",
+      "Yuanshan station exit 1"
+     ]
+    ]
+   }
+  }
+ ]
+}

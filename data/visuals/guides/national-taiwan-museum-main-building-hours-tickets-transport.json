@@ -1,0 +1,50 @@
+{
+ "source": "853b50c7c4e51023",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "臺博館本館",
+    "items": [
+     [
+      "時間",
+      "週二到週日 9:30 到 17:00"
+     ],
+     [
+      "票價",
+      "全票 30 元"
+     ],
+     [
+      "聯票",
+      "四館 130 元"
+     ],
+     [
+      "交通",
+      "臺大醫院站 4 號出口"
+     ]
+    ]
+   },
+   "en": {
+    "title": "NTM main building",
+    "items": [
+     [
+      "Hours",
+      "Tue to Sun 9:30 to 17:00"
+     ],
+     [
+      "Ticket",
+      "NT$30 full"
+     ],
+     [
+      "Pass",
+      "NT$130 for four venues"
+     ],
+     [
+      "Getting there",
+      "NTUH station exit 4"
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -189,7 +189,8 @@
      ],
      "ordered": false,
      "sources": [
-      "consumer"
+      "consumer",
+      "npa165"
      ]
     }
    ]
@@ -231,6 +232,15 @@
     "得於送達後十日之不變期間內，提出異議",
     "得於收受商品或接受服務後七日內，以退回商品或書面通知方式解除契約",
     "已逾四個月者，解除權消滅。"
+   ]
+  },
+  {
+   "id": "npa165",
+   "name": "內政部警政署保三總隊：防詐專區",
+   "url": "https://www.3spc.npa.gov.tw/ch/app/data/view?module=govinfo&id=18710&serno=e671597a-172b-4da1-b08a-bd0e77631fa9",
+   "official": true,
+   "quotes": [
+    "任何要求匯款💸、提供遊戲點數或身分🪪及金融證件💳的資訊，請先撥打165、110諮詢。"
    ]
   }
  ],

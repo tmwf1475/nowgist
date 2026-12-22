@@ -10,7 +10,7 @@ interface Props { locale: Locale; plan?: NavLink | null; hasGuides?: boolean; ha
 const { locale, plan = null, hasGuides = false, hasLife = false } = Astro.props;
 const L = {
   zh: {
-    life: ['查生活指南', '報稅、勞健保、勞動權益、防詐、證件與健保長照'],
+    life: ['查生活攻略', '租屋、長照、交通車輛、防災、報稅、勞健保、防詐與證件'],
     travel: ['查旅遊攻略', '簽證入境、海關行李、退稅與交通規定，依目的地找'],
     find: ['找補助', '回答幾個問題，看你可能符合哪些補助'],
     plan: '規劃時間軸', colon: '：',
@@ -18,10 +18,10 @@ const L = {
     kicker: '官方原文與核對日期',
     heading: hasGuides ? '生活大小事，一次查清楚' : '台灣補助與福利',
     subtitle: hasGuides ? '報稅、勞健保、防詐、證件、補助到出國規定，都附官方來源與查核日期。' : '整理官方公開資訊，附上原文依據與核對日期。',
-    search: '搜尋生活指南、旅遊攻略與補助', start: '從這裡開始',
+    search: '搜尋生活攻略、旅遊攻略與補助', start: '從這裡開始',
   },
   en: {
-    life: ['Life guides', 'Tax, insurance, work rights, scams, documents and health care'],
+    life: ['Life guides', 'Renting, senior care, vehicles, disasters, tax, work rights, scams and documents'],
     travel: ['Travel guides', 'Visas and entry, customs and baggage, tax refunds and transport rules, by destination'],
     find: ['Find subsidies', 'Answer a few questions to see which subsidies may apply'],
     plan: 'Plan a timeline', colon: ': ',

@@ -1,0 +1,50 @@
+{
+ "source": "87b7dd3eec9a8bc2",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "里長角色",
+    "items": [
+     [
+      "位置",
+      "受公所指揮監督"
+     ],
+     [
+      "產生",
+      "里民選舉4年"
+     ],
+     [
+      "經費",
+      "無給職、事務補助費"
+     ],
+     [
+      "開會",
+      "村里民大會"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Chief's role",
+    "items": [
+     [
+      "Place",
+      "Under district office"
+     ],
+     [
+      "Election",
+      "4-year term"
+     ],
+     [
+      "Pay",
+      "Unpaid, allowance"
+     ],
+     [
+      "Meetings",
+      "Residents' assembly"
+     ]
+    ]
+   }
+  }
+ ]
+}

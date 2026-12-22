@@ -1,0 +1,50 @@
+{
+ "source": "2ecc5f28b32a388d",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "申辦流程",
+    "items": [
+     [
+      "下載 APP",
+      "開生物辨識"
+     ],
+     [
+      "到戶政所",
+      "帶身分證"
+     ],
+     [
+      "綁定裝置",
+      "30 元"
+     ],
+     [
+      "每年產製",
+      "到期前 60 天"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Applying",
+    "items": [
+     [
+      "App",
+      "Biometrics"
+     ],
+     [
+      "Office",
+      "Bring ID"
+     ],
+     [
+      "Bind",
+      "NT$30"
+     ],
+     [
+      "Renew",
+      "Within 60 days"
+     ]
+    ]
+   }
+  }
+ ]
+}

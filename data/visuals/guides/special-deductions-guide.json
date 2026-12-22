@@ -1,0 +1,50 @@
+{
+ "source": "97829ac629246d0c",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "特別扣除額",
+    "items": [
+     [
+      "盤點全戶狀況",
+      "年齡與身分"
+     ],
+     [
+      "對照各項",
+      "金額與限制"
+     ],
+     [
+      "檢查排富",
+      "20% 以上不適用"
+     ],
+     [
+      "備妥證明",
+      "收據與證明"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Special deductions",
+    "items": [
+     [
+      "Review household",
+      "Ages, status"
+     ],
+     [
+      "Match items",
+      "Limits"
+     ],
+     [
+      "Check limits",
+      "Not at 20%+"
+     ],
+     [
+      "Keep proof",
+      "Receipts"
+     ]
+    ]
+   }
+  }
+ ]
+}
