@@ -1,0 +1,50 @@
+{
+ "source": "3ac394ce8a80df2c",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "九龍寨城年表",
+    "items": [
+     [
+      "1847年",
+      "寨城建成"
+     ],
+     [
+      "1899年",
+      "英軍趕走清廷官兵"
+     ],
+     [
+      "1994年",
+      "清拆完成"
+     ],
+     [
+      "1995年",
+      "公園開幕"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Kowloon Walled City timeline",
+    "items": [
+     [
+      "1847",
+      "Walled city finished"
+     ],
+     [
+      "1899",
+      "British troops expel Qing officials"
+     ],
+     [
+      "1994",
+      "Demolition finished"
+     ],
+     [
+      "1995",
+      "Park opens"
+     ]
+    ]
+   }
+  }
+ ]
+}
