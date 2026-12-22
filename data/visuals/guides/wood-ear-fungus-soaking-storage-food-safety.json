@@ -1,0 +1,50 @@
+{
+ "source": "5fe9032c19d8e23b",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "木耳從泡到存",
+    "items": [
+     [
+      "泡發",
+      "乾淨水，過夜就冷藏、定時換水"
+     ],
+     [
+      "烹煮",
+      "中心溫度達 70°C 以上"
+     ],
+     [
+      "吃完或冷藏",
+      "2 小時內，冰箱低於 7°C"
+     ],
+     [
+      "丟棄",
+      "變質、黏滑、發霉就不吃"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Wood ear from soaking to storage",
+    "items": [
+     [
+      "Soak",
+      "Clean water; chilled overnight, change it"
+     ],
+     [
+      "Cook",
+      "Centre at 70°C or more"
+     ],
+     [
+      "Eat or chill",
+      "Within 2 hours, fridge below 7°C"
+     ],
+     [
+      "Discard",
+      "Spoiled, slimy or mouldy"
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "source": "8a7942b11c4ecea8",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "榮家自費入住步驟",
+    "items": [
+     [
+      "確認資格",
+      "民眾年滿 65 歲、無固定職業"
+     ],
+     [
+      "選類別",
+      "安養 7,950、養護 17,950、失智 27,950 元"
+     ],
+     [
+      "申請",
+      "申請書與身分證影本"
+     ],
+     [
+      "簽約",
+      "通知後一個月內繳費入住"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Self-pay admission steps",
+    "items": [
+     [
+      "Check eligibility",
+      "Public aged 65 or over, no fixed occupation"
+     ],
+     [
+      "Choose type",
+      "NT$7,950, 17,950 or 27,950"
+     ],
+     [
+      "Apply",
+      "Application form and ID copy"
+     ],
+     [
+      "Sign",
+      "Pay and move in within one month"
+     ]
+    ]
+   }
+  }
+ ]
+}

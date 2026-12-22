@@ -1,0 +1,50 @@
+{
+ "source": "cd7db51563bebb64",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "找社區照顧關懷據點",
+    "items": [
+     [
+      "上網",
+      "社家署據點服務入口網站"
+     ],
+     [
+      "選地區",
+      "縣市與鄉鎮市區"
+     ],
+     [
+      "看服務",
+      "至少 3 項，打電話問時段"
+     ],
+     [
+      "需長照",
+      "撥 412-8080 或找長照中心"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Finding a community care point",
+    "items": [
+     [
+      "Go online",
+      "The social affairs administration portal"
+     ],
+     [
+      "Choose an area",
+      "City or county and district"
+     ],
+     [
+      "Check services",
+      "At least 3; phone about times"
+     ],
+     [
+      "Need care",
+      "Call 412-8080 or the care centre"
+     ]
+    ]
+   }
+  }
+ ]
+}
