@@ -1,0 +1,50 @@
+{
+ "source": "2ccd72086a307bd5",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "整理 iPhone 主畫面",
+    "items": [
+     [
+      "晃動",
+      "按住主畫面背景"
+     ],
+     [
+      "檔案夾",
+      "App 拖到另一個 App 上"
+     ],
+     [
+      "頁面",
+      "點圓點隱藏或排序"
+     ],
+     [
+      "新 App",
+      "設定只加入 App 資料庫"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Tidying the iPhone Home Screen",
+    "items": [
+     [
+      "Jiggle",
+      "Hold the background"
+     ],
+     [
+      "Folder",
+      "Drag one app onto another"
+     ],
+     [
+      "Pages",
+      "Tap the dots to hide or reorder"
+     ],
+     [
+      "New apps",
+      "Send to the App Library only"
+     ]
+    ]
+   }
+  }
+ ]
+}
