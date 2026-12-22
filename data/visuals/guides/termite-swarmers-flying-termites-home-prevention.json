@@ -1,0 +1,50 @@
+{
+ "source": "94d77f3157c4513e",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "看到白蟻分飛後",
+    "items": [
+     [
+      "換燈",
+      "戶外燈改黃光"
+     ],
+     [
+      "找裂縫",
+      "超過 0.5mm 就能鑽"
+     ],
+     [
+      "查木框",
+      "木門窗框最常受害"
+     ],
+     [
+      "先鑑定",
+      "再選防治方式"
+     ]
+    ]
+   },
+   "en": {
+    "title": "After a termite swarm",
+    "items": [
+     [
+      "Lights",
+      "Yellow outdoor lights"
+     ],
+     [
+      "Cracks",
+      "Over 0.5 mm is enough"
+     ],
+     [
+      "Wood frames",
+      "Most often damaged"
+     ],
+     [
+      "Identify",
+      "Then choose control"
+     ]
+    ]
+   }
+  }
+ ]
+}
