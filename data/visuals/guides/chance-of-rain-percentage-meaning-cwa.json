@@ -1,0 +1,50 @@
+{
+ "source": "0624487dbb515258",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "看懂降雨機率",
+    "items": [
+     [
+      "看地點",
+      "選你要去的鄉鎮"
+     ],
+     [
+      "看時段",
+      "每 3 小時一格"
+     ],
+     [
+      "看意思",
+      "60% 是 6 成機會下雨"
+     ],
+     [
+      "再確認",
+      "每天更新四次"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Reading the chance of rain",
+    "items": [
+     [
+      "Pick the place",
+      "Choose the township you are going to"
+     ],
+     [
+      "Pick the slot",
+      "One slot every 3 hours"
+     ],
+     [
+      "Read the number",
+      "60% is a 6 in 10 chance of rain"
+     ],
+     [
+      "Check again",
+      "Updated four times a day"
+     ]
+    ]
+   }
+  }
+ ]
+}
