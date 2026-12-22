@@ -1,0 +1,50 @@
+{
+ "source": "3ad01a37e67ea409",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "罰鍰繳不出來",
+    "items": [
+     [
+      "看單",
+      "應到案日期與處所"
+     ],
+     [
+      "分期",
+      "處罰機關最多 18 期"
+     ],
+     [
+      "逾期",
+      "代收機構原則不收"
+     ],
+     [
+      "執行",
+      "分署可核准 2 至 72 期"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Cannot pay a traffic fine",
+    "items": [
+     [
+      "Check",
+      "Deadline and office"
+     ],
+     [
+      "Instalments",
+      "Up to 18 from the authority"
+     ],
+     [
+      "Late",
+      "Agents generally cannot accept"
+     ],
+     [
+      "Enforcement",
+      "Branch may allow 2 to 72"
+     ]
+    ]
+   }
+  }
+ ]
+}
