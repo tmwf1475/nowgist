@@ -1,0 +1,50 @@
+{
+ "source": "d979687ddf10c162",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "做一個 PowerPoint 範本",
+    "items": [
+     [
+      "母片",
+      "檢視→投影片母片"
+     ],
+     [
+      "設計",
+      "主題、背景、版面配置區"
+     ],
+     [
+      "儲存",
+      "另存為 PowerPoint 範本"
+     ],
+     [
+      "套用",
+      "新增→個人→選範本"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Making a PowerPoint template",
+    "items": [
+     [
+      "Master",
+      "View, Slide Master"
+     ],
+     [
+      "Design",
+      "Theme, background, placeholders"
+     ],
+     [
+      "Save",
+      "Save as PowerPoint Template"
+     ],
+     [
+      "Use",
+      "New, Personal, pick it"
+     ]
+    ]
+   }
+  }
+ ]
+}
