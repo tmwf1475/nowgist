@@ -1,0 +1,50 @@
+{
+ "source": "fe5ca895caa0d86e",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "臺北車被拖吊",
+    "items": [
+     [
+      "查詢",
+      "地面書寫、1999、拖吊查詢系統"
+     ],
+     [
+      "前往",
+      "6 個民間保管場，0800 免費電話"
+     ],
+     [
+      "證件",
+      "行照、駕照或來源證明"
+     ],
+     [
+      "繳費",
+      "汽車 1,500 元起，機車 200 元起"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Towed in Taipei",
+    "items": [
+     [
+      "Find",
+      "Ground marking, 1999, towing lookup"
+     ],
+     [
+      "Go",
+      "6 private yards, 0800 numbers"
+     ],
+     [
+      "Documents",
+      "Vehicle and driving licences or proof"
+     ],
+     [
+      "Pay",
+      "From NT$1,500 for cars, NT$200 for motorcycles"
+     ]
+    ]
+   }
+  }
+ ]
+}
