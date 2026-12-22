@@ -1,0 +1,50 @@
+{
+ "source": "17d3e0ead48d7a51",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "聯絡 LINE 客服",
+    "items": [
+     [
+      "自查",
+      "先搜尋支援中心"
+     ],
+     [
+      "小幫手",
+      "問 LINE客服小幫手"
+     ],
+     [
+      "表單",
+      "與我們聯絡，限本人"
+     ],
+     [
+      "等待",
+      "數小時至數天"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Contacting LINE support",
+    "items": [
+     [
+      "Self-help",
+      "Search the Help Center"
+     ],
+     [
+      "Chatbot",
+      "Ask the support account"
+     ],
+     [
+      "Form",
+      "Contact form, holder only"
+     ],
+     [
+      "Wait",
+      "Hours to days"
+     ]
+    ]
+   }
+  }
+ ]
+}

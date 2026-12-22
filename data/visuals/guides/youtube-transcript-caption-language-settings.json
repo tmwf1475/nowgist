@@ -1,0 +1,50 @@
+{
+ "source": "1c00c423eae81fe1",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "看 YouTube 轉錄稿",
+    "items": [
+     [
+      "確認",
+      "右下方有字幕圖示"
+     ],
+     [
+      "打開",
+      "說明中點「顯示轉錄稿」"
+     ],
+     [
+      "語言",
+      "設定→字幕→選語言"
+     ],
+     [
+      "核對",
+      "自動字幕可能不準"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Viewing a YouTube transcript",
+    "items": [
+     [
+      "Check",
+      "Captions icon at bottom right"
+     ],
+     [
+      "Open",
+      "Show transcript in the description"
+     ],
+     [
+      "Language",
+      "Settings, Captions, language"
+     ],
+     [
+      "Verify",
+      "Automatic captions may be wrong"
+     ]
+    ]
+   }
+  }
+ ]
+}

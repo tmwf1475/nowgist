@@ -1,0 +1,237 @@
+{
+ "slug": "excel-macro-save-xlsm-personal-workbook",
+ "title": "Excel 錄的巨集存檔後不見？存成 .xlsm、範本 .xltm 或個人巨集活頁簿",
+ "description": "依 Microsoft 支援頁整理：預設的 .xlsx 無法儲存 VBA 巨集，要存成啟用巨集的 .xlsm；想讓巨集在每本活頁簿都能用，就存到 Personal.xlsb，另附開檔時的巨集安全性提醒。",
+ "region": "台灣",
+ "topic": "education",
+ "checked": "2026-12-22",
+ "summary": [
+  "Excel 預設的 .xlsx 活頁簿無法儲存 VBA 巨集程式碼或 Excel 4.0 巨集表。",
+  "要保留巨集，存成「Excel Macro-Enabled 活頁簿」.xlsm；範本則用 .xltm。",
+  "要讓巨集每次開 Excel 都能用，錄製時「將巨集儲存於」選「個人巨集活頁簿」，存在 Personal.xlsb。",
+  "Personal.xlsb 是隱藏活頁簿，Windows 上放在 XLSTART 資料夾，每次開 Excel 都在背景開啟。",
+  "除非確定巨集的用途，否則不要啟用；只看或編輯檔案不需要啟用巨集。"
+ ],
+ "sections": [
+  {
+   "heading": "為什麼存檔後巨集不見了",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Microsoft 的「Excel 支援的檔案格式」頁寫，Excel 活頁簿 .xlsx 是 Excel 2010 和 Excel 2007 的預設 XML 檔案格式，無法儲存 Microsoft Visual Basic for Applications（VBA）巨集程式碼或 Excel 4.0 巨集表（.xlm）。也就是說，如果你在一般活頁簿裡錄了巨集，卻照預設存成 .xlsx，巨集就不會留在檔案裡。能保存巨集的是「Excel Macro-Enabled 活頁簿」.xlsm，支援頁寫它是 XML 型和啟用巨集的檔案格式，可以儲存 VBA 巨集程式碼或 Excel 4.0 巨集表。範本也一樣：.xltx 無法儲存巨集，.xltm 才是啟用巨集的範本格式。同一頁也提醒，每當以另一種檔案格式儲存檔案時，部分格式設定、資料及功能可能會無法轉換。",
+     "sources": [
+      "xlfmt"
+     ]
+    },
+    {
+     "type": "table",
+     "head": [
+      "格式",
+      "副檔名",
+      "能存巨集嗎"
+     ],
+     "rows": [
+      [
+       "Excel 活頁簿",
+       ".xlsx",
+       "不能"
+      ],
+      [
+       "Excel Macro-Enabled 活頁簿",
+       ".xlsm",
+       "能"
+      ],
+      [
+       "Excel 二進位活頁簿",
+       ".xlsb",
+       "支援頁未特別註明"
+      ],
+      [
+       "範本",
+       ".xltx",
+       "不能"
+      ],
+      [
+       "範本（程式碼）",
+       ".xltm",
+       "能"
+      ],
+      [
+       "Excel 增益集",
+       ".xlam",
+       "支援 VBA 專案"
+      ]
+     ],
+     "sources": [
+      "xlfmt"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "怎麼存成 .xlsm",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "支援頁寫，可以按一下「檔案」>「另存新檔」，以其他檔案格式儲存 Excel 檔案；在存檔類型中選「Excel Macro-Enabled 活頁簿」，副檔名就是 .xlsm。錄巨集的步驟在「快速入門：建立巨集」：巨集與 VBA 工具在「開發人員」索引標籤，但預設是隱藏的，要先把它顯示出來；然後在「開發人員」索引標籤的「程式碼」群組選「錄製巨集」，輸入巨集名稱、快速鍵和描述後按「確定」開始錄製，做完要自動化的動作，再按「停止錄製」。",
+     "sources": [
+      "xlfmt",
+      "xlqs"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "顯示「開發人員」索引標籤。",
+      "「程式碼」群組 →「錄製巨集」，做完動作後「停止錄製」。",
+      "「檔案」>「另存新檔」，類型選「Excel Macro-Enabled 活頁簿」。",
+      "確認副檔名是 .xlsm 再儲存。"
+     ],
+     "ordered": true,
+     "sources": [
+      "xlqs",
+      "xlfmt"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "想讓每本活頁簿都能用：個人巨集活頁簿",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "支援頁寫，第一次在活頁簿中建立巨集時，它只能在該活頁簿中運作。若要讓巨集每次開啟 Excel 時都能使用，可以在名為 Personal.xlsb 的活頁簿中建立巨集；這是儲存在你電腦上的隱藏活頁簿，每次開啟 Excel 後都會在背景中開啟。做法是在「錄製巨集」對話方塊的「將巨集儲存於」方塊選「個人巨集活頁簿」再按確定，支援頁說這是最重要的步驟，若還沒有個人巨集活頁簿，Excel 會建立一個；停止錄製後關閉活頁簿時，系統會提示你儲存活頁簿和個人巨集活頁簿。要搬到另一部電腦，Windows 上的 Personal.xlsb 放在名為 XLSTART 的資料夾，可以複製到其他電腦的 XLSTART 資料夾；只要分享一兩個巨集，也可以直接把含巨集的活頁簿傳給對方。",
+     "sources": [
+      "xlpers"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "開啟含巨集檔案時的安全提醒",
+   "blocks": [
+    {
+     "type": "warn",
+     "text": "Microsoft 警告：永遠不要在 Microsoft 365 檔案中啟用巨集，除非你確定知道這些巨集的功能，並且需要它們提供的功能；檢視或編輯檔案不需要啟用巨集。某些巨集可能會把病毒或惡意軟體帶進電腦。",
+     "sources": [
+      "xlen"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "如果開啟文件時出現安全性警告，而你確定這份檔案可信，可以選「啟用內容」，再在「安全性警告」對話方塊選「是」把文件設為信任的文件。巨集設定在「檔案」>「選項」>「信任中心」>「信任中心設定」>「巨集設定」；在 Excel 中，選項包括「停用 VBA 巨集而不另行通知」、「停用具有通知的 VBA 巨集」、「停用數位簽章巨集以外的 VBA 巨集」和「啟用 VBA 巨集」（不建議）。支援頁也寫，如果裝置由公司或學校管理，系統管理員可能會阻止變更設定。本文只整理 2026 年 12 月 22 日讀到的 Microsoft 支援頁，部分頁面為機器翻譯。",
+     "sources": [
+      "xlen"
+     ]
+    }
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "存成 .xlsx 巨集會怎樣？",
+   "a": "不會被保存；支援頁寫 .xlsx 無法儲存 VBA 巨集程式碼或 Excel 4.0 巨集表。",
+   "sources": [
+    "xlfmt"
+   ]
+  },
+  {
+   "q": "要保留巨集該選哪種檔案類型？",
+   "a": "「Excel Macro-Enabled 活頁簿」.xlsm；範本用 .xltm。",
+   "sources": [
+    "xlfmt"
+   ]
+  },
+  {
+   "q": "巨集怎麼在每個 Excel 檔都能用？",
+   "a": "錄製時「將巨集儲存於」選「個人巨集活頁簿」，它會存在 Personal.xlsb。",
+   "sources": [
+    "xlpers"
+   ]
+  },
+  {
+   "q": "找不到「錄製巨集」按鈕？",
+   "a": "它在「開發人員」索引標籤，該索引標籤預設隱藏，要先顯示。",
+   "sources": [
+    "xlqs"
+   ]
+  },
+  {
+   "q": "Personal.xlsb 放在哪裡？",
+   "a": "Windows 上在名為 XLSTART 的資料夾，可以在檔案總管搜尋 XLSTART 找到。",
+   "sources": [
+    "xlpers"
+   ]
+  },
+  {
+   "q": "別人傳來的 .xlsm 可以直接啟用巨集嗎？",
+   "a": "Microsoft 建議除非確定巨集用途，否則不要啟用；只看或編輯檔案不需要啟用巨集。",
+   "sources": [
+    "xlen"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "xlfmt",
+   "name": "Microsoft 支援：Excel 支援的檔案格式",
+   "url": "https://support.microsoft.com/zh-tw/office/excel-%E6%94%AF%E6%8F%B4%E7%9A%84%E6%AA%94%E6%A1%88%E6%A0%BC%E5%BC%8F-0943ff2c-6014-4e8d-aaea-b83d51d46247",
+   "official": true,
+   "quotes": [
+    "Excel 2010 和 Excel 2007 的預設 XML 檔案格式。 無法儲存 Microsoft Visual Basic for Applications (VBA) 巨集程式碼或 Microsoft Office Excel 4.0 巨集表 (.xlm)。",
+    "Excel Macro-Enabled 活頁簿 (程式碼)",
+    "適用於 Excel 2016、Excel 2013、Excel 2010 和 Excel 2007 的 XML 型和啟用巨集的檔案格式。 儲存 VBA 巨集程式碼或 Excel 4.0 巨集表 (.xlm)。",
+    "Excel 2010 和 Excel 2007 的 Excel 範本預設檔案格式。 無法儲存 VBA 巨集程式碼或 Excel 4.0 巨集表 (.xlm)。",
+    "Excel 範本 Excel 2010 和 Excel 2007 的啟用巨集檔案格式。",
+    "支援使用 VBA 專案和 Excel 4.0 巨集表 (.xlm)。",
+    "每當您以另一種檔案格式儲存檔案時，其中的部分格式設定、資料及功能可能會無法轉換。",
+    "以其他檔案格式儲存 Excel 檔案。"
+   ]
+  },
+  {
+   "id": "xlqs",
+   "name": "Microsoft 支援：快速入門：建立巨集",
+   "url": "https://support.microsoft.com/zh-tw/office/741130ca-080d-49f5-9471-1e5fb3d581a8",
+   "official": true,
+   "quotes": [
+    "您可以在 [開發人員] 索引標籤中找到巨集與 VBA 工具，不過預設為隱藏，所以您必須先將它啟用。",
+    "錄製巨集在 [開發人員] 索引標籤的 [程式碼] 群組中，選取 [錄製巨集]。",
+    "在 [開發人員 ] 索引標籤上，選取 [停止錄製]。"
+   ]
+  },
+  {
+   "id": "xlpers",
+   "name": "Microsoft 支援：在單一活頁簿中建立及儲存所有巨集",
+   "url": "https://support.microsoft.com/zh-tw/office/66c97ab3-11c2-44db-b021-ae005a9bc790",
+   "official": true,
+   "quotes": [
+    "第一次在活頁簿中 建立巨集 時，它只能在該活頁簿中運作。",
+    "若要讓您的巨集每次開啟 Excel 時都能使用，您可以在名為 Personal.xlsb 的活頁簿中建立巨集。 這是儲存在您電腦上的隱藏活頁簿，每次開啟 Excel 後，它都會在背景中開啟。",
+    "在 [ 將巨集儲存於 ] 方塊中，選取 [ 個人巨集活頁簿>確定]。 這是最重要的步驟，因為如果您還沒有個人巨集活頁簿，Excel 會為您建立一個。",
+    "關閉活頁簿時，系統會提示您儲存活頁簿和個人巨集活頁簿。",
+    "您的 Personal.xlsb 檔案儲存在名為 XLSTART 的資料夾中。",
+    "您可以在 Windows 檔案總管 中搜尋 XLSTART 來找到它。",
+    "如果您有一個或只是幾個巨集想要與其他人共用，您可以將包含這些巨集的活頁簿傳送給他們。"
+   ]
+  },
+  {
+   "id": "xlen",
+   "name": "Microsoft 支援：啟用或停用 Microsoft 365 檔案中的巨集",
+   "url": "https://support.microsoft.com/zh-tw/office/12b036fd-d140-4e74-b45e-16fed1a7e5c6",
+   "official": true,
+   "quotes": [
+    "永遠不要在 Microsoft 365 檔案中啟用巨集，除非您確定您知道這些巨集的功能，並且您想要它們提供的功能。 您不需要啟用巨集來檢視或編輯檔案。",
+    "某些巨集可能會將病毒或惡意軟體引入您的電腦",
+    "在 [ 安全性警告 ] 對話方塊中，選取 [是 ] 以信任文件。",
+    "選取 [信任中心]，然後選擇 [信任中心設定]。",
+    "如果您的裝置是由公司或學校管理，系統管理員可能會阻止任何人變更設定。",
+    "在 Excel 中，此選項是 [ 停用 VBA 巨集而不另行通知 ]",
+    "在 Excel 中，此選項為 [啟用 VBA 巨集] (不建議使用，有潛在危險的程式碼可能會執行)"
+   ]
+  }
+ ],
+ "related": [
+  "iphone-backup-icloud-storage",
+  "two-step-verification-passkeys"
+ ]
+}

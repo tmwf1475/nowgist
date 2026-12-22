@@ -1,0 +1,50 @@
+{
+ "source": "c84836cc6f3249da",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "私下分享 YouTube 影片",
+    "items": [
+     [
+      "工作室",
+      "登入 YouTube 工作室"
+     ],
+     [
+      "內容",
+      "點要分享的影片"
+     ],
+     [
+      "權限",
+      "選「私下分享」"
+     ],
+     [
+      "郵件",
+      "輸入對方電子郵件並儲存"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Sharing a YouTube video privately",
+    "items": [
+     [
+      "Studio",
+      "Sign in to YouTube Studio"
+     ],
+     [
+      "Content",
+      "Click the video"
+     ],
+     [
+      "Visibility",
+      "Choose Share privately"
+     ],
+     [
+      "Email",
+      "Enter the email and save"
+     ]
+    ]
+   }
+  }
+ ]
+}

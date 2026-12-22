@@ -1,0 +1,50 @@
+{
+ "source": "5153cf49bb4de716",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "保留 Excel 巨集",
+    "items": [
+     [
+      "錄製",
+      "開發人員→錄製巨集"
+     ],
+     [
+      "格式",
+      "另存為 .xlsm"
+     ],
+     [
+      "共用",
+      "全部檔案用 Personal.xlsb"
+     ],
+     [
+      "安全",
+      "不確定就別啟用巨集"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Keeping an Excel macro",
+    "items": [
+     [
+      "Record",
+      "Developer, Record Macro"
+     ],
+     [
+      "Format",
+      "Save as .xlsm"
+     ],
+     [
+      "Everywhere",
+      "Use Personal.xlsb"
+     ],
+     [
+      "Safety",
+      "Do not enable unknown macros"
+     ]
+    ]
+   }
+  }
+ ]
+}
