@@ -1,0 +1,50 @@
+{
+ "source": "c4688b71b4887743",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "法扶法律諮詢",
+    "items": [
+     [
+      "整理",
+      "問題、時間點、文件"
+     ],
+     [
+      "電話",
+      "412-8518 轉 2"
+     ],
+     [
+      "預約",
+      "現場或視訊每次 20 分鐘"
+     ],
+     [
+      "申請",
+      "要律師代理再找分會"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Legal Aid Foundation advice",
+    "items": [
+     [
+      "Prepare",
+      "Question, dates, papers"
+     ],
+     [
+      "Phone",
+      "412-8518 option 2"
+     ],
+     [
+      "Book",
+      "In person or video, 20 minutes"
+     ],
+     [
+      "Apply",
+      "Branch for a lawyer to act"
+     ]
+    ]
+   }
+  }
+ ]
+}
