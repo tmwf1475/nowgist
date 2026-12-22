@@ -1,0 +1,50 @@
+{
+ "source": "823c97f2c0924844",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "週六倒垃圾前",
+    "items": [
+     [
+      "看縣市",
+      "台北高雄週三日停，金門週三六停"
+     ],
+     [
+      "查路線",
+      "用查詢系統或 APP"
+     ],
+     [
+      "看公告",
+      "連假颱風另行公告"
+     ],
+     [
+      "備好袋",
+      "台北用專用垃圾袋"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Before putting rubbish out on Saturday",
+    "items": [
+     [
+      "Check your area",
+      "Taipei and Kaohsiung stop Wed and Sun, Kinmen Wed and Sat"
+     ],
+     [
+      "Look up the route",
+      "Use the lookup system or app"
+     ],
+     [
+      "Read notices",
+      "Holidays and typhoons have their own notices"
+     ],
+     [
+      "Bag it",
+      "Official bags in Taipei"
+     ]
+    ]
+   }
+  }
+ ]
+}
