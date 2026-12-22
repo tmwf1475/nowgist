@@ -1,0 +1,50 @@
+{
+ "source": "658f4d34e682928a",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "臺北市寵物往生處理",
+    "items": [
+     [
+      "裝袋",
+      "黑色不透光塑膠袋裝好"
+     ],
+     [
+      "備證",
+      "身分證明、寵物登記證明"
+     ],
+     [
+      "送件",
+      "動物之家每日 10 時到 16 時"
+     ],
+     [
+      "註銷",
+      "1 個月內辦寵物註銷登記"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Handling a pet's death in Taipei",
+    "items": [
+     [
+      "Bag",
+      "Use a black opaque plastic bag"
+     ],
+     [
+      "Documents",
+      "ID and pet registration"
+     ],
+     [
+      "Hand over",
+      "Shelter, daily 10:00 to 16:00"
+     ],
+     [
+      "Cancel",
+      "Cancel the registration within 1 month"
+     ]
+    ]
+   }
+  }
+ ]
+}
