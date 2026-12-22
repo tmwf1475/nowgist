@@ -2543,5 +2543,20 @@
  "管理權人應於防火管理人或共同防火管理人遴用之次日起十五日內，報請建築物所在地主管機關備查；異動時，亦同。": "The person in charge must report the appointment of the fire safety manager or joint manager to the local authority within 15 days of the next day, and likewise on any change.",
  "處其管理權人新臺幣二萬元以上三十萬元以下罰鍰": "The person in charge is fined NT$20,000 to NT$300,000.",
  "處其管理權人新臺幣二萬元以上十萬元以下罰鍰": "The person in charge is fined NT$20,000 to NT$100,000.",
- "應設置並維護其消防安全設備": "Must install and maintain its fire safety equipment."
+ "應設置並維護其消防安全設備": "Must install and maintain its fire safety equipment.",
+ "採限額(重置成本逾新台幣150萬元者，保險金額為新台幣150萬元)、不考慮危險程度差異(單一費率)及平準保費(保費低於商業性地震險)方式承保": "Written with a cap (where replacement cost exceeds NT$1,500,000 the sum insured is NT$1,500,000), ignoring differences in risk (single rate) and levelled premiums (lower than commercial earthquake insurance).",
+ "住宅地震基本保險為一年期保險，故必須逐年辦理續保": "Basic residential earthquake insurance is a one-year policy and must be renewed each year.",
+ "本保險承保損失，係指住宅建築物直接因本保險契約承保之危險事故所致之全損": "Insured loss means total loss of the residential building directly caused by an event insured under the policy.",
+ "不包括土地改良之費用及其他任何性質之附帶損失": "Excluding land improvement costs and any other incidental losses.",
+ "經政府機關通知拆除、命令拆除、或逕予拆除。": "The government notifies, orders or itself carries out demolition.",
+ "非經修復不適居住且修復費用為危險發生時之重置成本百分之五十以上": "Not fit to live in without repair and repair costs of 50 percent or more of the replacement cost at the time of the event.",
+ "短時間內針對受損建築物之損害程度進行初步緊急判定紅黃單是不同的": "Is different from the preliminary emergency red and yellow tag assessments of the degree of damage made in a short time.",
+ "保險公司先行支付被保險人臨時住宿費用新台幣20萬元": "The insurer first pays the insured NT$200,000 temporary housing.",
+ "給付臨時住宿費用新臺幣10萬元標準者": "Temporary housing payment at the NT$100,000 standard.",
+ "僅優先給付給抵押權人60％的保險金，其餘40％保險金應給付受災保戶": "Only 60 percent of the benefit is paid first to the mortgagee and the remaining 40 percent is paid to the insured.",
+ "臨時住宿費用則全部給付予受災保戶": "Temporary housing is paid wholly to the insured.",
+ "臨時住宿費用應給付予被保險人（房屋所有權人）": "Temporary housing is paid to the insured (the owner of the building).",
+ "電洽本基金(電話：0800580921)": "Telephone the Fund at 0800580921.",
+ "保險公司應於住宅火災及地震基本保險條款第74條所列理賠文件備齊及賠償金額確認後十五日內給付理賠金額，若因可歸責於保險公司之事由而遲延者，應給付遲延利息年利一分": "The insurer must pay within 15 days of the claim documents listed in Article 74 being complete and the amount confirmed, and pays late-payment interest at one tenth a year if late for reasons attributable to it.",
+ "住宅地震基本險”是政策型保險": "Basic residential earthquake insurance is policy-type insurance."
 }

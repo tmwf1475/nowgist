@@ -1,0 +1,50 @@
+{
+ "source": "58cf43549cb3f480",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "地震保險",
+    "items": [
+     [
+      "投保",
+      "150 萬元上限"
+     ],
+     [
+      "受損",
+      "向保險公司報案"
+     ],
+     [
+      "全損",
+      "拆除或修復逾 50%"
+     ],
+     [
+      "給付",
+      "文件齊全 15 日內"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Earthquake insurance",
+    "items": [
+     [
+      "Buy",
+      "NT$1,500,000 cap"
+     ],
+     [
+      "Damage",
+      "Report"
+     ],
+     [
+      "Total loss",
+      "Demolition or 50%"
+     ],
+     [
+      "Pay",
+      "Within 15 days"
+     ]
+    ]
+   }
+  }
+ ]
+}
