@@ -1,0 +1,50 @@
+{
+ "source": "ec08442982b227e4",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "揮汗有禮 116 年怎麼參加",
+    "items": [
+     [
+      "登入",
+      "活動官網註冊或登入"
+     ],
+     [
+      "運動",
+      "每週擇一任務達標"
+     ],
+     [
+      "上傳",
+      "最晚次週一上傳截圖"
+     ],
+     [
+      "領獎",
+      "50 元運動幣，季限 200 萬份"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Taking part in the 2027 sweat rewards scheme",
+    "items": [
+     [
+      "Log in",
+      "Register or log in on the site"
+     ],
+     [
+      "Exercise",
+      "Meet one task each week"
+     ],
+     [
+      "Upload",
+      "Screenshot by the following Monday"
+     ],
+     [
+      "Reward",
+      "50 dollar coin, 2 million (200 ten-thousand) a season"
+     ]
+    ]
+   }
+  }
+ ]
+}
