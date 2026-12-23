@@ -1,47 +1,47 @@
 {
- "source": "054726f0ba5d9504",
+ "source": "c50423ee8f948368",
  "visuals": [
   {
    "type": "flow",
    "zh": {
-    "title": "貓闖入時合法的處理",
+    "title": "遇到街貓時的法律底線",
     "items": [
      [
-      "不傷害",
-      "任何人不得騷擾、虐待或傷害動物"
+      "第 6 條",
+      "不得騷擾、虐待或傷害動物"
      ],
      [
-      "不用禁止方法",
-      "不得用毒物、電氣、獸鋏"
+      "第 14 條之 1",
+      "捕捉不得用毒物、電氣、獸鋏等"
      ],
      [
-      "找飼主",
-      "飼主應防止動物侵害他人財產"
+      "第 30 條等",
+      "違反者罰鍰或有期徒刑"
      ],
      [
-      "通報",
-      "撥1959接通當地動保機關"
+      "撥 1959",
+      "接通當地動物保護機關"
      ]
     ]
    },
    "en": {
-    "title": "Handling cats that come in, legally",
+    "title": "Legal baseline with stray cats",
     "items": [
      [
-      "Do no harm",
-      "No one may harass, abuse or injure animals"
+      "Article 6",
+      "No harassing, abusing or injuring animals"
      ],
      [
-      "No banned methods",
-      "No poison, electricity or leg-hold traps"
+      "Article 14-1",
+      "No poison, electricity, leg-hold traps and so on"
      ],
      [
-      "Find the owner",
-      "Owners must stop animals damaging property"
+      "Article 30 and others",
+      "Fines or prison for breaches"
      ],
      [
-      "Report",
-      "Call 1959 for the local office"
+      "Dial 1959",
+      "Connects to the local animal protection agency"
      ]
     ]
    }
