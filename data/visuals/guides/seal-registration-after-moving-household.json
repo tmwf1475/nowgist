@@ -1,5 +1,5 @@
 {
- "source": "2500d2b12fc99c98",
+ "source": "11a2491457a1f689",
  "visuals": [
   {
    "type": "flow",
@@ -7,41 +7,41 @@
     "title": "搬家後的印鑑",
     "items": [
      [
-      "判斷",
-      "是否跨直轄市、縣（市）"
+      "遷出戶籍地",
+      "戶政司：原登記的印鑑當然廢止"
      ],
      [
-      "跨縣市",
-      "原印鑑當然廢止"
+      "例外",
+      "遷出國外，或同縣市內且已全面數位化"
      ],
      [
-      "重辦",
-      "本人帶身分證與印鑑章"
+      "重新登記",
+      "到戶籍地戶政事務所親自辦，帶身分證和印鑑章"
      ],
      [
-      "規格",
-      "印面 1 到未逾 3 公分"
+      "印鑑證明",
+      "依需要申請，工本費由縣市政府定"
      ]
     ]
    },
    "en": {
-    "title": "Your seal after moving",
+    "title": "Seals after a move",
     "items": [
      [
-      "Check",
-      "Did you move across a city or county"
+      "Moving out",
+      "Department: the registered seal is revoked"
      ],
      [
-      "Across counties",
-      "Old seal lapses"
+      "Exceptions",
+      "Moving abroad, or within a fully digitised county or city"
      ],
      [
       "Register again",
-      "In person with ID and seal"
+      "In person at the household registration office, with identity card and seal"
      ],
      [
-      "Size",
-      "Face 1 cm to under 3 cm"
+      "Certificate",
+      "Apply as needed, fee set by the local government"
      ]
     ]
    }

@@ -1,47 +1,47 @@
 {
- "source": "1925e2559f7c6da4",
+ "source": "06cfdf86ec2f1b8b",
  "visuals": [
   {
    "type": "flow",
    "zh": {
-    "title": "身體狀況影響工作時",
+    "title": "身體狀況影響工作",
     "items": [
      [
-      "休養",
-      "普通傷病假或公傷病假"
+      "請假",
+      "普通傷病假，未住院 1 年內合計 30 日"
      ],
      [
-      "保留",
-      "病假用完可留停 1 年"
+      "留職停薪",
+      "事假或特休抵充後仍未痊癒，最長 1 年"
      ],
      [
-      "重建",
-      "身障證明可申請職業重建"
+      "職業重建",
+      "領身心障礙證明者向勞工主管機關申請"
      ],
      [
-      "復工",
-      "職災可擬復工計畫"
+      "職災復工",
+      "職能復健機構協助擬訂復工計畫"
      ]
     ]
    },
    "en": {
-    "title": "When your health affects work",
+    "title": "When health affects work",
     "items": [
      [
-      "Rest",
-      "Ordinary or occupational sick leave"
+      "Take leave",
+      "Ordinary sick leave, 30 days in total within 1 year if not hospitalised"
      ],
      [
-      "Keep the job",
-      "Unpaid leave up to 1 year"
+      "Unpaid leave",
+      "Up to 1 year if still unwell after offsetting with personal or annual leave"
      ],
      [
-      "Rehabilitation",
-      "With a disability certificate"
+      "Vocational rehabilitation",
+      "People with a disability certificate apply to the labour authority"
      ],
      [
-      "Return",
-      "Return-to-work plan after injury"
+      "Return after injury",
+      "A functional rehabilitation body helps draw up a return-to-work plan"
      ]
     ]
    }
