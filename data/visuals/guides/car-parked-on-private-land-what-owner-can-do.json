@@ -1,47 +1,47 @@
 {
- "source": "d53248933c1286f3",
+ "source": "320fb10cd436d271",
  "visuals": [
   {
    "type": "flow",
    "zh": {
-    "title": "車停在私人土地",
+    "title": "私人土地被停車",
     "items": [
      [
-      "記錄",
-      "拍下車牌、位置、時間"
+      "看地點",
+      "是不是供公眾通行的道路"
      ],
      [
-      "判斷",
-      "是否供公眾通行的道路"
-     ],
-     [
-      "道路",
-      "通報警察舉發與移置"
+      "道路上",
+      "依第 56 條由警察或稽查人員處理"
      ],
      [
       "非道路",
-      "民法請求或調解"
+      "所有人依民法第 767 條、第 184 條主張"
+     ],
+     [
+      "協商不成",
+      "調解或法院"
      ]
     ]
    },
    "en": {
-    "title": "A car on private land",
+    "title": "Car on private land",
     "items": [
      [
-      "Record",
-      "Photograph plate, position, time"
+      "Location",
+      "Is it a road open to public passage"
      ],
      [
-      "Decide",
-      "Is it a road open to the public"
-     ],
-     [
-      "Road",
-      "Police cite and move it"
+      "On a road",
+      "Police or inspectors act under Article 56"
      ],
      [
       "Not a road",
-      "Civil claim or mediation"
+      "The owner relies on Civil Code Articles 767 and 184"
+     ],
+     [
+      "Talks fail",
+      "Mediation or court"
      ]
     ]
    }

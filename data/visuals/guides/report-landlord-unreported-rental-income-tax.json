@@ -1,47 +1,47 @@
 {
- "source": "dbb6e8cbd9736bc9",
+ "source": "f3cf21dd404b8edb",
  "visuals": [
   {
    "type": "flow",
    "zh": {
-    "title": "檢舉房東漏報租金",
+    "title": "向稅務機關檢舉房東",
     "items": [
      [
-      "分稅目",
-      "租金所得找國稅局"
+      "備證",
+      "房屋租賃契約書等官方列出的文件"
      ],
      [
-      "備證據",
-      "租約與付款證明"
+      "選機關",
+      "國稅局或地方稅稽徵機關"
      ],
      [
       "具名檢舉",
-      "網站、專線、書面或現場"
+      "寫清楚姓名地址與被檢舉人資料"
      ],
      [
-      "獎金",
-      "罰鍰 20%，最高 480 萬元"
+      "補件",
+      "收到通知在期限內補正"
      ]
     ]
    },
    "en": {
-    "title": "Reporting a landlord's unreported rent",
+    "title": "Reporting a landlord to the tax authorities",
     "items": [
      [
-      "Which tax",
-      "Rent income goes to the national bureau"
-     ],
-     [
       "Evidence",
-      "Lease and payment proof"
+      "The lease and other documents the official pages list"
      ],
      [
-      "Report by name",
-      "Website, line, letter or in person"
+      "Authority",
+      "National tax bureau or local tax authority"
      ],
      [
-      "Reward",
-      "20% of fine, up to 4,800,000"
+      "Report",
+      "Give names and addresses clearly"
+     ],
+     [
+      "Follow up",
+      "Supplement within the time limit if notified"
      ]
     ]
    }
