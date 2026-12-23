@@ -1,47 +1,47 @@
 {
- "source": "a40dd260bc0c5ad5",
+ "source": "ceb39a427dbf103a",
  "visuals": [
   {
    "type": "flow",
    "zh": {
-    "title": "出境與戶籍遷出",
+    "title": "戶籍遷出的流程",
     "items": [
      [
-      "出境",
-      "滿 2 年以上應遷出"
+      "算時間",
+      "出境滿 2 年要遷出，派駐與遠洋漁船除外"
      ],
      [
-      "辦理",
-      "本人、戶長線上或臨櫃；戶政所可逕行"
+      "申請",
+      "本人或戶長線上或臨櫃辦理"
      ],
      [
-      "健保",
-      "不具戶籍資格應退保"
+      "戶政所逕行",
+      "沒申請，戶政所得逕行遷出"
      ],
      [
-      "回國",
-      "入境 3 個月以上應遷入"
+      "回國遷入",
+      "入境滿 3 個月應遷入"
      ]
     ]
    },
    "en": {
-    "title": "Leaving Taiwan and registration",
+    "title": "Household move-out steps",
     "items": [
      [
-      "Abroad",
-      "Move out after 2 years or more"
+      "Count",
+      "2 years abroad needs a move-out, except postings and fishing vessels"
      ],
      [
-      "Applying",
-      "Person or head online or at counter; office may act itself"
+      "Apply",
+      "The person or head of household, online or at the office"
      ],
      [
-      "Insurance",
-      "Withdrawn without registration"
+      "Office acts",
+      "Without an application the office may move the person out"
      ],
      [
-      "Return",
-      "Move back in after 3 months"
+      "Move back in",
+      "3 months in Taiwan requires a move-in"
      ]
     ]
    }
