@@ -1,5 +1,5 @@
 {
- "source": "85004af8bab59a59",
+ "source": "bb8c10077e954485",
  "visuals": [
   {
    "type": "flow",
@@ -16,11 +16,11 @@
      ],
      [
       "年度",
-      "選民國年、輸入代號"
+      "輸入年度和公司代號"
      ],
      [
-      "下載",
-      "點中英文 PDF 檔名"
+      "結果",
+      "看中英文檔名和影音欄"
      ]
     ]
    },
@@ -29,7 +29,7 @@
     "items": [
      [
       "Page",
-      "The conference list"
+      "The investor conference list"
      ],
      [
       "Market",
@@ -37,11 +37,11 @@
      ],
      [
       "Year",
-      "ROC year and company code"
+      "Enter the year and company code"
      ],
      [
-      "Download",
-      "Click the PDF file names"
+      "Result",
+      "Read the file names and video column"
      ]
     ]
    }

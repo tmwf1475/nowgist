@@ -1,5 +1,5 @@
 {
- "source": "a6da02150ab9cc8b",
+ "source": "4a8b34a08d4d2941",
  "visuals": [
   {
    "type": "flow",
@@ -7,12 +7,12 @@
     "title": "攜碼流程",
     "items": [
      [
-      "確認",
-      "先查欠費與補貼款"
-     ],
-     [
       "申請",
       "向新業者送攜碼申請書"
+     ],
+     [
+      "約定",
+      "新業者和你訂改接日"
      ],
      [
       "通報",
@@ -20,28 +20,28 @@
      ],
      [
       "改接",
-      "完成前舊門號照常使用"
+      "完成前舊服務維持"
      ]
     ]
    },
    "en": {
-    "title": "Porting your number",
+    "title": "Number portability steps",
     "items": [
      [
-      "Check",
-      "Arrears and subsidy first"
-     ],
-     [
       "Apply",
-      "Application to the new operator"
+      "Submit the application to the new operator"
      ],
      [
-      "Notice",
-      "At least 4 full working days ahead"
+      "Date",
+      "The new operator agrees the switch-over date with you"
+     ],
+     [
+      "Notify",
+      "At least 4 full working days before"
      ],
      [
       "Switch",
-      "Old service runs until then"
+      "Old service kept until completion"
      ]
     ]
    }

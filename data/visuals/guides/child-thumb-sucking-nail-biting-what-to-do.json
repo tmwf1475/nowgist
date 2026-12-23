@@ -1,5 +1,5 @@
 {
- "source": "03cdc64c24770c40",
+ "source": "4ee30f10a92d5ea1",
  "visuals": [
   {
    "type": "flow",
@@ -7,20 +7,20 @@
     "title": "孩子吃手、咬指甲",
     "items": [
      [
-      "看年齡",
-      "吸手指 4 歲多半停，咬指甲 3 到 6 歲常見"
+      "年齡",
+      "吸手指 4 歲多半趨緩，咬手指 3 到 6 歲常見"
      ],
      [
-      "找原因",
-      "無聊、專心、緊張或模仿"
+      "原因",
+      "無聊、處理困難事、緊張或模仿"
      ],
      [
-      "溫和引導",
-      "提醒、轉移、增加活動"
+      "方法",
+      "2 歲以上試 7 個方法"
      ],
      [
-      "找醫師",
-      "牙齒或指甲已受影響時"
+      "影響",
+      "牙齒或指甲已受影響時請專業人員評估"
      ]
     ]
    },
@@ -28,20 +28,20 @@
     "title": "Thumb sucking and nail biting",
     "items": [
      [
-      "Check the age",
-      "Sucking mostly stops by 4; biting common at 3 to 6"
+      "Age",
+      "Thumb sucking mostly eases by 4; finger biting is common at 3 to 6"
      ],
      [
-      "Find the cause",
-      "Boredom, focus, tension or copying"
+      "Causes",
+      "Boredom, difficulty, tension or imitation"
      ],
      [
-      "Guide gently",
-      "Remind, distract, more activity"
+      "Methods",
+      "7 methods to try from age 2"
      ],
      [
-      "See a doctor",
-      "If teeth or nails are affected"
+      "Effects",
+      "Ask a professional if teeth or nails are affected"
      ]
     ]
    }
