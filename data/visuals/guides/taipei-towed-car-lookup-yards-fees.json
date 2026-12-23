@@ -1,47 +1,47 @@
 {
- "source": "fe5ca895caa0d86e",
+ "source": "7da689a91c5c4074",
  "visuals": [
   {
    "type": "flow",
    "zh": {
-    "title": "臺北車被拖吊",
+    "title": "臺北拖吊",
     "items": [
      [
       "查詢",
-      "地面書寫、1999、拖吊查詢系統"
+      "地面書寫、1999、查詢系統"
      ],
      [
-      "前往",
-      "6 個民間保管場，0800 免費電話"
+      "領車",
+      "行照、駕照，繳移置保管費"
      ],
      [
-      "證件",
-      "行照、駕照或來源證明"
+      "費用",
+      "汽車 1,500 元、機車 200 元起"
      ],
      [
-      "繳費",
-      "汽車 1,500 元起，機車 200 元起"
+      "逾期",
+      "公告一個月後拍賣"
      ]
     ]
    },
    "en": {
-    "title": "Towed in Taipei",
+    "title": "Taipei towing",
     "items": [
      [
-      "Find",
-      "Ground marking, 1999, towing lookup"
+      "Look up",
+      "Ground marking, 1999, lookup system"
      ],
      [
-      "Go",
-      "6 private yards, 0800 numbers"
+      "Collect",
+      "Licences and fees"
      ],
      [
-      "Documents",
-      "Vehicle and driving licences or proof"
+      "Fees",
+      "Car 1,500, scooter 200"
      ],
      [
-      "Pay",
-      "From NT$1,500 for cars, NT$200 for motorcycles"
+      "Overdue",
+      "Auction after one month's notice"
      ]
     ]
    }

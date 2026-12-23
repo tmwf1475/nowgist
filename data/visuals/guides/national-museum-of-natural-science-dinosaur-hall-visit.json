@@ -1,47 +1,47 @@
 {
- "source": "2770abd742fcff09",
+ "source": "389e7115c59422ca",
  "visuals": [
   {
    "type": "flow",
    "zh": {
-    "title": "科博館看恐龍",
+    "title": "科博館恐龍",
     "items": [
      [
-      "確認開館",
-      "週一休館、9:00 到 17:00"
+      "展區",
+      "生命科學廳 1 樓恐龍時代"
      ],
      [
-      "買展示場票",
-      "一般 NT$120"
+      "導覽",
+      "例假日 11:00"
      ],
      [
-      "到生命科學廳 1F",
-      "機械暴龍 7 公尺"
+      "票價",
+      "展示場 NT$120"
      ],
      [
-      "例假日 11:00",
-      "入口集合導覽"
+      "交通",
+      "高鐵台中站轉公車 159"
      ]
     ]
    },
    "en": {
-    "title": "Seeing the dinosaurs",
+    "title": "NMNS dinosaurs",
     "items": [
      [
-      "Check it is open",
-      "Closed Mondays, 9:00 to 17:00"
+      "Area",
+      "Life Science Hall level 1"
      ],
      [
-      "Buy a hall ticket",
-      "NT$120 general"
+      "Tour",
+      "11:00 on holidays"
      ],
      [
-      "Go to Life Science 1F",
-      "7 m robotic T. rex"
+      "Ticket",
+      "Exhibition halls NT$120"
      ],
      [
-      "Weekends 11:00",
-      "Tour from the entrance"
+      "Transport",
+      "HSR Taichung then bus 159"
      ]
     ]
    }
