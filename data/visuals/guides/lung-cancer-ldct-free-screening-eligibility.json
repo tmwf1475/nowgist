@@ -1,5 +1,5 @@
 {
- "source": "60f1cd3e87b34bfc",
+ "source": "9ae3d4572fd3ced1",
  "visuals": [
   {
    "type": "flow",
@@ -16,7 +16,7 @@
      ],
      [
       "預約",
-      "先打電話確認資格；吸菸者先戒菸服務"
+      "向合作醫院詢問並預約；吸菸者先接受戒菸服務"
      ],
      [
       "追蹤",
@@ -37,7 +37,7 @@
      ],
      [
       "Book",
-      "Phone to confirm; smokers use quit services first"
+      "Ask a partner hospital and book; smokers use quit services first"
      ],
      [
       "Follow up",
