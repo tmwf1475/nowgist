@@ -1,47 +1,47 @@
 {
- "source": "c284e48eece7b92c",
+ "source": "2b045c466d178d45",
  "visuals": [
   {
    "type": "flow",
    "zh": {
-    "title": "真菌和植物怎麼分",
+    "title": "菇類是植物嗎？",
     "items": [
      [
-      "看細胞壁",
-      "真菌是幾丁質"
+      "歷史",
+      "曾因固著、有細胞壁被歸為植物"
      ],
      [
-      "看營養",
-      "真菌多為腐生"
+      "細胞壁",
+      "真菌是幾丁質，植物是纖維素"
      ],
      [
-      "看親緣",
-      "真菌近動物"
+      "親緣",
+      "演化上較接近動物"
      ],
      [
-      "看部位",
-      "菇是子實體"
+      "結論",
+      "菇類是大型真菌的子實體"
      ]
     ]
    },
    "en": {
-    "title": "Telling fungi from plants",
+    "title": "Are mushrooms plants?",
     "items": [
      [
-      "Cell wall",
-      "Fungi use chitin"
+      "History",
+      "Once counted as plants for being fixed in place with cell walls"
      ],
      [
-      "Nutrition",
-      "Fungi live on dead matter"
+      "Cell wall",
+      "Chitin in fungi, cellulose in plants"
      ],
      [
       "Kinship",
-      "Fungi are nearer animals"
+      "Closer to animals in evolution"
      ],
      [
-      "Part",
-      "A mushroom is a fruiting body"
+      "Result",
+      "Mushrooms are fruiting bodies of macrofungi"
      ]
     ]
    }

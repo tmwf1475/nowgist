@@ -1,22 +1,22 @@
 {
- "source": "40df94f4f83bcfe7",
+ "source": "945ead0cebd491d8",
  "visuals": [
   {
    "type": "flow",
    "zh": {
-    "title": "高中生找志工服務",
+    "title": "志願服務怎麼登錄",
     "items": [
      [
-      "看校規",
-      "先確認學校服務學習規定"
-     ],
-     [
-      "找管道",
+      "管道",
       "青年志工網站與 12 個中心"
      ],
      [
       "受訓",
       "基礎訓練、特殊訓練與保險"
+     ],
+     [
+      "證件",
+      "完成訓練後發服務證和紀錄冊"
      ],
      [
       "記錄",
@@ -25,23 +25,23 @@
     ]
    },
    "en": {
-    "title": "Finding volunteer work in high school",
+    "title": "How volunteer service is recorded",
     "items": [
      [
-      "School rules",
-      "Check your school's service-learning rules"
-     ],
-     [
-      "Find a route",
+      "Find",
       "Youth volunteer site and 12 centres"
      ],
      [
       "Train",
-      "Basic and specialised training, insurance"
+      "Basic and special training, insurance"
+     ],
+     [
+      "Cards",
+      "Service card and record book after training"
      ],
      [
       "Record",
-      "Log hours in the book, excluding travel"
+      "Hours go in the record book, excluding travel"
      ]
     ]
    }

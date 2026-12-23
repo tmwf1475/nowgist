@@ -1,5 +1,5 @@
 {
- "source": "0a2c09b83053c55a",
+ "source": "7a6e348987d03fcc",
  "visuals": [
   {
    "type": "flow",
@@ -12,7 +12,7 @@
      ],
      [
       "隨同投保",
-      "以眷屬身分跟著父或母"
+      "符合眷屬資格者隨同被保險人"
      ],
      [
       "保費",
@@ -25,23 +25,23 @@
     ]
    },
    "en": {
-    "title": "A newborn joins health insurance",
+    "title": "Enrolling a newborn in NHI",
     "items": [
      [
-      "Covered",
-      "Babies born in Taiwan"
+      "Insured person",
+      "A newborn born in Taiwan"
      ],
      [
       "Enrol together",
-      "As a dependant of a parent"
+      "Dependants enrol with the insured person"
      ],
      [
       "Premium",
-      "Paid by the parent, capped at three"
+      "Paid by the insured person, more than three counted as three"
      ],
      [
-      "Card",
-      "First one free, photo optional"
+      "NHI card",
+      "First card free, photo-free allowed"
      ]
     ]
    }

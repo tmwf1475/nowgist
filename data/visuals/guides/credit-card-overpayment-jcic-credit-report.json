@@ -1,5 +1,5 @@
 {
- "source": "146da77b27e9faa2",
+ "source": "13e83926380e0d31",
  "visuals": [
   {
    "type": "flow",
@@ -15,8 +15,8 @@
       "應付帳款負值代表溢付"
      ],
      [
-      "狀況",
-      "5 種繳款金額狀況"
+      "附卡",
+      "帳款歸在正卡持有人"
      ],
      [
       "期限",
@@ -36,8 +36,8 @@
       "Negative payable means overpaid"
      ],
      [
-      "Status",
-      "5 payment amount categories"
+      "Supplementary card",
+      "Data goes under the main cardholder"
      ],
      [
       "Period",
