@@ -1,5 +1,5 @@
 {
- "source": "a470dbb147b77a8b",
+ "source": "efc46782f817651a",
  "visuals": [
   {
    "type": "flow",
@@ -8,10 +8,10 @@
     "items": [
      [
       "確認身分",
-      "全修生或 65 歲以上"
+      "全修生、專科生或 65 歲以上"
      ],
      [
-      "登錄",
+      "先登錄",
       "選課前在系統登錄減免"
      ],
      [
@@ -20,28 +20,28 @@
      ],
      [
       "選課繳費",
-      "確認減免後金額"
+      "確認減免後金額再繳費"
      ]
     ]
    },
    "en": {
-    "title": "NOU fee reduction order",
+    "title": "NOU reduction application order",
     "items": [
      [
-      "Check eligibility",
-      "Full-time or 65 and over"
+      "Check status",
+      "Full-time, junior-college or 65 and over"
      ],
      [
-      "Register",
-      "Enter it before choosing courses"
+      "Register first",
+      "Enter the reduction before choosing courses"
      ],
      [
-      "Send",
+      "Hand in",
       "Documents to your centre"
      ],
      [
       "Choose and pay",
-      "Check the reduced amount"
+      "Check the reduced amount before paying"
      ]
     ]
    }
