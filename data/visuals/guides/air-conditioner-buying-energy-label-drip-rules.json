@@ -1,47 +1,47 @@
 {
- "source": "a4d104fe4107f15c",
+ "source": "f1cc5a2de879373a",
  "visuals": [
   {
    "type": "flow",
    "zh": {
-    "title": "買冷氣到使用",
+    "title": "冷氣滴水到被罰",
     "items": [
      [
-      "檢驗",
-      "本體有商品檢驗標識"
+      "自主檢查",
+      "看排水管、濾網和排水盤"
      ],
      [
-      "能效",
-      "第 1 到 5 級，愈小愈省"
+      "被勸導",
+      "稽查人員勸導後給 7 日"
      ],
      [
-      "使用",
-      "26 到 28 度加電扇"
+      "未改善",
+      "可依廢棄物清理法處罰"
      ],
      [
-      "排水",
-      "滴水 7 日未改善可罰"
+      "通報",
+      "0800-066-666 或 1999"
      ]
     ]
    },
    "en": {
-    "title": "From buying to using an air conditioner",
+    "title": "From a dripping unit to a fine",
     "items": [
      [
-      "Inspection",
-      "Mark on the unit"
+      "Self-check",
+      "Drain pipe, filter and drip tray"
      ],
      [
-      "Energy",
-      "Grades 1 to 5, smaller saves more"
+      "Warning",
+      "7 days after an inspector's warning"
      ],
      [
-      "Use",
-      "26 to 28 degrees with a fan"
+      "Not fixed",
+      "A fine under the Waste Disposal Act"
      ],
      [
-      "Drainage",
-      "Fined if not fixed in 7 days"
+      "Report",
+      "0800-066-666 or 1999"
      ]
     ]
    }
