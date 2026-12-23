@@ -1,47 +1,47 @@
 {
- "source": "44b36b2b46151efd",
+ "source": "562d7e0f7a3cbacb",
  "visuals": [
   {
    "type": "flow",
    "zh": {
-    "title": "6個月後怎麼補鐵",
+    "title": "寶寶補鐵",
     "items": [
      [
       "為什麼",
-      "出生時存的鐵4到6個月用完"
+      "出生時存的鐵 4 到 6 個月用完"
      ],
      [
-      "先吃",
-      "強化鐵質的嬰兒米精"
+      "穀類",
+      "添加鐵質的嬰兒專用米精"
      ],
      [
-      "再加",
-      "蛋黃、紅肉、肝、深綠色蔬菜"
+      "含鐵食物",
+      "蛋黃、紅肉、肝、豆類、深色蔬菜"
      ],
      [
       "搭配",
-      "柳丁、芭樂等維生素C果泥"
+      "維生素 C 水果泥；一次加一種新食物"
      ]
     ]
    },
    "en": {
-    "title": "Iron after 6 months",
+    "title": "Iron for babies",
     "items": [
      [
       "Why",
-      "Birth iron store runs out at 4 to 6 months"
+      "The iron stored at birth runs out in 4 to 6 months"
      ],
      [
-      "First",
-      "Iron-fortified infant rice cereal"
+      "Cereal",
+      "Infant rice cereal with added iron"
      ],
      [
-      "Then",
-      "Egg yolk, red meat, liver, dark greens"
+      "Iron foods",
+      "Egg yolk, red meat, liver, beans, dark vegetables"
      ],
      [
       "Pair with",
-      "Vitamin C purées such as orange or guava"
+      "Vitamin C fruit purée; one new food at a time"
      ]
     ]
    }

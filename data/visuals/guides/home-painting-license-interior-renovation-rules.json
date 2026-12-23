@@ -1,47 +1,47 @@
 {
- "source": "227363f585225749",
+ "source": "f14274615f54fcdf",
  "visuals": [
   {
    "type": "flow",
    "zh": {
-    "title": "刷油漆前先問這四件事",
+    "title": "室內裝修",
     "items": [
      [
-      "範圍",
-      "天花板、牆面、隔屏、分間牆"
+      "定義",
+      "天花板、內部牆面、固定隔屏、分間牆"
      ],
      [
       "審查",
-      "供公眾使用建築物要申請"
+      "供公眾使用建築物要申請審查許可"
      ],
      [
       "業者",
-      "找有內政部登記證的"
+      "由內政部登記許可的室內裝修從業者辦理"
      ],
      [
-      "安全",
-      "2 公尺以上要防墜"
+      "高處",
+      "雇主對 2 公尺以上作業要設工作台"
      ]
     ]
    },
    "en": {
-    "title": "Four checks before painting",
+    "title": "Interior renovation",
     "items": [
      [
-      "Scope",
-      "Ceilings, walls, partitions, partition walls"
+      "Definition",
+      "Ceilings, interior walls, fixed screens, partition walls"
      ],
      [
-      "Approval",
-      "Public-use buildings must apply"
+      "Review",
+      "Buildings for public use need approval"
      ],
      [
       "Firm",
-      "Use a registered firm"
+      "Done by a practitioner registered with the Ministry of the Interior"
      ],
      [
-      "Safety",
-      "Fall protection 2 metres up"
+      "At height",
+      "Employers set up a platform for work 2 metres or more up"
      ]
     ]
    }
