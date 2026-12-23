@@ -1,5 +1,5 @@
 {
- "source": "0f10fcadbfd84a1c",
+ "source": "dfc8f1663fb5180d",
  "visuals": [
   {
    "type": "flow",
@@ -8,7 +8,7 @@
     "items": [
      [
       "聽",
-      "夜裡飛行時鳴叫，對照圖鑑錄音"
+      "圖鑑附鳥聲錄音，飛行時鳴叫"
      ],
      [
       "地點",
@@ -29,7 +29,7 @@
     "items": [
      [
       "Listen",
-      "Calls in flight at night; compare the recording"
+      "The guide has a recording; it calls in flight"
      ],
      [
       "Place",

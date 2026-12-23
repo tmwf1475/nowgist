@@ -1,10 +1,10 @@
 {
- "source": "80de619cc45c838d",
+ "source": "4249704b76f15aa5",
  "visuals": [
   {
    "type": "flow",
    "zh": {
-    "title": "九份金礦年表",
+    "title": "九份與金瓜石採金史",
     "items": [
      [
       "1890年",
@@ -15,17 +15,17 @@
       "九份山發現小金瓜"
      ],
      [
-      "1914年",
-      "臺灣成為第一大產金區"
+      "1971年",
+      "九份採金結束"
      ],
      [
-      "1971年",
-      "瑞芳金礦已竭"
+      "1987年",
+      "金瓜石採金結束"
      ]
     ]
    },
    "en": {
-    "title": "Jiufen gold timeline",
+    "title": "Gold mining at Jiufen and Jinguashi",
     "items": [
      [
       "1890",
@@ -36,12 +36,12 @@
       "Little Golden Melon found"
      ],
      [
-      "1914",
-      "Top gold region of the empire"
+      "1971",
+      "Mining ends at Jiufen"
      ],
      [
-      "1971",
-      "Ruifang mine exhausted"
+      "1987",
+      "Mining ends at Jinguashi"
      ]
     ]
    }
