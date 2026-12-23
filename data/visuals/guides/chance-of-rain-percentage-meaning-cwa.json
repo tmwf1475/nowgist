@@ -1,5 +1,5 @@
 {
- "source": "0624487dbb515258",
+ "source": "eb9dc96c1dc0140b",
  "visuals": [
   {
    "type": "flow",
@@ -7,20 +7,20 @@
     "title": "看懂降雨機率",
     "items": [
      [
-      "看地點",
-      "選你要去的鄉鎮"
-     ],
-     [
-      "看時段",
-      "每 3 小時一格"
-     ],
-     [
       "看意思",
       "60% 是 6 成機會下雨"
      ],
      [
+      "看門檻",
+      "0.1 毫米以上才算"
+     ],
+     [
+      "看時段",
+      "以預報頁標示為準"
+     ],
+     [
       "再確認",
-      "每天更新四次"
+      "鄉鎮預報每天更新四次"
      ]
     ]
    },
@@ -28,16 +28,16 @@
     "title": "Reading the chance of rain",
     "items": [
      [
-      "Pick the place",
-      "Choose the township you are going to"
-     ],
-     [
-      "Pick the slot",
-      "One slot every 3 hours"
-     ],
-     [
       "Read the number",
       "60% is a 6 in 10 chance of rain"
+     ],
+     [
+      "Check the threshold",
+      "0.1 mm or more counts"
+     ],
+     [
+      "Check the period",
+      "Follow the label on the forecast page"
      ],
      [
       "Check again",
