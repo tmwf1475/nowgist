@@ -1,5 +1,5 @@
 {
- "source": "8a7942b11c4ecea8",
+ "source": "358d48c0ed0ec92c",
  "visuals": [
   {
    "type": "flow",
@@ -25,15 +25,15 @@
     ]
    },
    "en": {
-    "title": "Self-pay admission steps",
+    "title": "Steps to self-paid admission",
     "items": [
      [
       "Check eligibility",
-      "Public aged 65 or over, no fixed occupation"
+      "Ordinary people 65 or over, no regular occupation"
      ],
      [
-      "Choose type",
-      "NT$7,950, 17,950 or 27,950"
+      "Pick a category",
+      "Residential 7,950, nursing 17,950, dementia 27,950"
      ],
      [
       "Apply",
@@ -41,7 +41,7 @@
      ],
      [
       "Sign",
-      "Pay and move in within one month"
+      "Pay and move in within one month of notice"
      ]
     ]
    }
