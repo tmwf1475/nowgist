@@ -1,5 +1,5 @@
 {
- "source": "30ac0b2549aafb07",
+ "source": "68f09c99467fca8c",
  "visuals": [
   {
    "type": "flow",
@@ -12,15 +12,15 @@
      ],
      [
       "起支年齡",
-      "115 年起一般為 65 歲"
+      "一般規定 115 年起為 65 歲"
      ],
      [
-      "計算",
-      "新制每年 2%，基數為平均俸額加一倍"
+      "每年給與",
+      "新制年資每年 2% 基數內涵"
      ],
      [
-      "上限",
-      "警察替代率 43.25% 起、最高 80%"
+      "替代率",
+      "警察另有專條，43.25% 到 80%"
      ]
     ]
    },
@@ -33,15 +33,15 @@
      ],
      [
       "Starting age",
-      "Generally 65 from 2026 (year 115)"
+      "65 from 2026 under the general rule"
      ],
      [
-      "Calculation",
-      "2% per post-reform year on the average salary doubled"
+      "Per year",
+      "2% of the base for post-reform years"
      ],
      [
-      "Cap",
-      "Police rate from 43.25% up to 80%"
+      "Replacement rate",
+      "Police clause, 43.25% to 80%"
      ]
     ]
    }
