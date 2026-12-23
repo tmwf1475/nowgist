@@ -1,5 +1,5 @@
 {
- "source": "c88cad1fea5a5ef8",
+ "source": "0ecc969e28a9bac5",
  "visuals": [
   {
    "type": "flow",
@@ -28,20 +28,20 @@
     "title": "Visiting the water museum",
     "items": [
      [
-      "Check the date",
-      "Closed Mondays except long weekends"
+      "Check the day",
+      "Closed Mondays except in long weekends"
      ],
      [
       "Check the season",
-      "Open to 18:00 in months 7 and 8"
+      "Open to 18:00 in July and August"
      ],
      [
       "Buy a ticket",
       "Full ticket 80 or 50 dollars"
      ],
      [
-      "Getting there",
-      "Gongguan exit 4"
+      "Transport",
+      "Gongguan station exit 4"
      ]
     ]
    }
