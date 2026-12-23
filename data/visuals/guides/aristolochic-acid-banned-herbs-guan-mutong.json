@@ -1,5 +1,5 @@
 {
- "source": "16acec7538556e91",
+ "source": "f198d240f08e9312",
  "visuals": [
   {
    "type": "flow",
@@ -7,41 +7,41 @@
     "title": "買中藥材前的確認",
     "items": [
      [
-      "看診",
-      "找合格中醫師"
+      "公告",
+      "2003 年公告禁用 5 種含馬兜鈴酸藥材"
      ],
      [
-      "認名稱",
-      "關木通等 5 種 2003 年起禁用"
+      "名稱",
+      "廣防己含、粉防己不含"
      ],
      [
-      "買來源",
-      "合格中藥房或中藥商"
+      "提醒",
+      "看病找醫師，向中藥販賣業者買"
      ],
      [
-      "有疑慮",
-      "帶藥品就醫評估"
+      "來源",
+      "不服用來源不明的藥品"
      ]
     ]
    },
    "en": {
-    "title": "Checks before buying herbs",
+    "title": "Before buying Chinese herbs",
     "items": [
      [
-      "See a doctor",
-      "A qualified Chinese medicine doctor"
+      "Ban",
+      "Five herbs with aristolochic acid banned in 2003"
      ],
      [
-      "Check the name",
-      "5 herbs banned since 2003"
+      "Names",
+      "Guang fangji contains it, fen fangji does not"
      ],
      [
-      "Buy",
-      "Licensed herbal pharmacy or seller"
+      "Reminder",
+      "See a doctor and buy from Chinese medicine sellers"
      ],
      [
-      "If worried",
-      "Take the medicine to a doctor"
+      "Source",
+      "Do not take medicines of unknown origin"
      ]
     ]
    }
