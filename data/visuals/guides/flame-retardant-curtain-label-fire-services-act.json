@@ -1,5 +1,5 @@
 {
- "source": "f1b7913633493e50",
+ "source": "355d0efa91cd9eee",
  "visuals": [
   {
    "type": "flow",
@@ -7,8 +7,8 @@
     "title": "窗簾防焰",
     "items": [
      [
-      "看樓層",
-      "地面 11 層以上或地下建築物"
+      "看建築",
+      "地面 11 層以上、地下建築或指定場所"
      ],
      [
       "看材質",
@@ -20,7 +20,7 @@
      ],
      [
       "罰則",
-      "未改善 2 萬到 30 萬元"
+      "營業場所 2 萬到 30 萬元；非營業場所限期未改善同額"
      ]
     ]
    },
@@ -28,20 +28,20 @@
     "title": "Flame retardant curtains",
     "items": [
      [
-      "Floors",
-      "11 or more above ground, or underground"
+      "Building",
+      "11 storeys or more above ground, underground or designated"
      ],
      [
       "Material",
-      "Fabric curtains, mats of 2 square metres or more"
+      "Cloth curtains, mats of 2 square metres or more"
      ],
      [
       "Label",
-      "Visible label on the item"
+      "A flame retardant label on a conspicuous part"
      ],
      [
       "Fines",
-      "20,000 to 300,000 if not fixed"
+      "Business premises 20,000 to 300,000; non-business the same if not improved"
      ]
     ]
    }

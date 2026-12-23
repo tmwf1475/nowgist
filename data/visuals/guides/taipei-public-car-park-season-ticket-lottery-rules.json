@@ -1,5 +1,5 @@
 {
- "source": "246da52012818d56",
+ "source": "c61fa116a737ba1b",
  "visuals": [
   {
    "type": "flow",
@@ -20,12 +20,12 @@
      ],
      [
       "備取",
-      "逾時放棄，依序通知"
+      "逾時放棄，依序通知，依簡訊期限付費"
      ]
     ]
    },
    "en": {
-    "title": "How the season ticket lottery runs",
+    "title": "Season ticket lottery steps",
     "items": [
      [
       "Register",
@@ -33,7 +33,7 @@
      ],
      [
       "Draw",
-      "15:00 on the 20th, text notice"
+      "15:00 on the 20th, text message notice"
      ],
      [
       "Pay",
@@ -41,7 +41,7 @@
      ],
      [
       "Waiting list",
-      "Late payers lose out, next in line notified"
+      "Late means given up, notified in turn, pay within the text deadline"
      ]
     ]
    }

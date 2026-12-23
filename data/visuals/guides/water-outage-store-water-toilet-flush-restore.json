@@ -1,5 +1,5 @@
 {
- "source": "3b1528f891a53979",
+ "source": "26e4608d441cea90",
  "visuals": [
   {
    "type": "flow",
@@ -8,7 +8,7 @@
     "items": [
      [
       "停水前",
-      "六小時前儲水，另留沖馬桶水"
+      "六小時前儲水，另留一桶回收水"
      ],
      [
       "停水中",
@@ -16,7 +16,7 @@
      ],
      [
       "沖馬桶",
-      "省水馬桶每次 6 公升以下"
+      "留桶水沖馬桶，官方沒寫用量"
      ],
      [
       "復水後",
@@ -29,7 +29,7 @@
     "items": [
      [
       "Before",
-      "Store water six hours ahead, plus toilet water"
+      "Store water six hours ahead, and keep a bucket of recycled water"
      ],
      [
       "During",
@@ -37,7 +37,7 @@
      ],
      [
       "Flushing",
-      "Label toilets 6 litres or less per flush"
+      "Keep bucket water for flushing; no official amount"
      ],
      [
       "After",
