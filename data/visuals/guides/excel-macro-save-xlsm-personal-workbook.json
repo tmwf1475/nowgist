@@ -1,5 +1,5 @@
 {
- "source": "5153cf49bb4de716",
+ "source": "dcbad6d3cca75ef5",
  "visuals": [
   {
    "type": "flow",
@@ -15,8 +15,8 @@
       "另存為 .xlsm"
      ],
      [
-      "共用",
-      "全部檔案用 Personal.xlsb"
+      "全部檔案",
+      "用 Personal.xlsb"
      ],
      [
       "安全",
@@ -36,7 +36,7 @@
       "Save as .xlsm"
      ],
      [
-      "Everywhere",
+      "Every workbook",
       "Use Personal.xlsb"
      ],
      [
