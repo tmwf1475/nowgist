@@ -1,5 +1,5 @@
 {
- "source": "5fe9032c19d8e23b",
+ "source": "50d922363c7778dc",
  "visuals": [
   {
    "type": "flow",
@@ -25,23 +25,23 @@
     ]
    },
    "en": {
-    "title": "Wood ear from soaking to storage",
+    "title": "From soaking to storing wood ear",
     "items": [
      [
-      "Soak",
-      "Clean water; chilled overnight, change it"
+      "Soaking",
+      "Clean water, fridge overnight, change water regularly"
      ],
      [
-      "Cook",
-      "Centre at 70°C or more"
+      "Cooking",
+      "Centre reaches 70 degrees C or above"
      ],
      [
       "Eat or chill",
-      "Within 2 hours, fridge below 7°C"
+      "Within 2 hours, fridge below 7 degrees C"
      ],
      [
       "Discard",
-      "Spoiled, slimy or mouldy"
+      "Do not eat if spoiled, slimy or mouldy"
      ]
     ]
    }
