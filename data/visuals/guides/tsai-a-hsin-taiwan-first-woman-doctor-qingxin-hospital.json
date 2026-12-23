@@ -1,0 +1,50 @@
+{
+ "source": "900a10a898e36ef7",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "蔡阿信的一生",
+    "items": [
+     [
+      "求學",
+      "1920 年東京女子醫專學成"
+     ],
+     [
+      "行醫",
+      "清信醫院（臺中）"
+     ],
+     [
+      "產婆",
+      "1928 年起培養約 500 名"
+     ],
+     [
+      "晚年",
+      "1953 年赴加拿大，1990 年逝世"
+     ]
+    ]
+   },
+   "en": {
+    "title": "The life of Tsai A-hsin",
+    "items": [
+     [
+      "Study",
+      "Qualified in Tokyo in 1920"
+     ],
+     [
+      "Practice",
+      "Qingxin Hospital (Taichung)"
+     ],
+     [
+      "Midwives",
+      "About 500 trained from 1928"
+     ],
+     [
+      "Later life",
+      "Canada from 1953, died 1990"
+     ]
+    ]
+   }
+  }
+ ]
+}

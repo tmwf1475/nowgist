@@ -1,0 +1,50 @@
+{
+ "source": "ca7ee6d68e7d7d96",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "擂一碗擂茶",
+    "items": [
+     [
+      "備料",
+      "茶葉、芝麻、花生等"
+     ],
+     [
+      "研磨",
+      "擂缽加擂棍，順時針擂"
+     ],
+     [
+      "沖泡",
+      "邊擂邊加開水成漿"
+     ],
+     [
+      "享用",
+      "加米香；北埔是甜的"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Making a bowl of lei cha",
+    "items": [
+     [
+      "Ingredients",
+      "Tea, sesame, peanuts and more"
+     ],
+     [
+      "Grind",
+      "Bowl and pestle, clockwise"
+     ],
+     [
+      "Mix",
+      "Add boiled water to a slurry"
+     ],
+     [
+      "Serve",
+      "Add puffed rice; Beipu's is sweet"
+     ]
+    ]
+   }
+  }
+ ]
+}
