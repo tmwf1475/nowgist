@@ -1,10 +1,10 @@
 {
- "source": "c821f8d4e2402347",
+ "source": "8533b13504178d00",
  "visuals": [
   {
    "type": "flow",
    "zh": {
-    "title": "勞保年資退保後",
+    "title": "勞保年資退保後|Labor insurance years after leaving",
     "items": [
      [
       "退保",
@@ -16,11 +16,11 @@
      ],
      [
       "併計",
-      "合計滿 15 年可領雙年金"
+      "合計滿 15 年可向任一保險人請領"
      ],
      [
       "請領",
-      "領了就不能再參加勞保"
+      "領了勞保老年給付就不能再參加勞保"
      ]
     ]
    },
@@ -29,19 +29,19 @@
     "items": [
      [
       "Leave",
-      "Your years stay on record"
+      "Years are kept in the Bureau's record"
      ],
      [
-      "National pension",
-      "Builds its own years"
+      "Move to national pension",
+      "National pension years accumulate separately"
      ],
      [
       "Combine",
-      "15 years in total earns two annuities"
+      "With 15 years in total, claim from either insurer"
      ],
      [
       "Claim",
-      "Once claimed you cannot re-enrol"
+      "Once the old-age benefit is received you cannot rejoin"
      ]
     ]
    }

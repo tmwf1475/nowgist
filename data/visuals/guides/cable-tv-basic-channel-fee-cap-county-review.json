@@ -1,5 +1,5 @@
 {
- "source": "d98f94039677e9df",
+ "source": "1992946a978e4f8b",
  "visuals": [
   {
    "type": "flow",
@@ -20,7 +20,7 @@
      ],
      [
       "復機",
-      "終止 3 個月內免費"
+      "終止 3 個月內免費，有例外"
      ]
     ]
    },
@@ -29,19 +29,19 @@
     "items": [
      [
       "Cap",
-      "600 dollars a month"
+      "Basic channels NT$600 a month"
      ],
      [
       "Review",
-      "County approves the fee"
+      "The county or city government approves rates"
      ],
      [
       "Installation",
-      "1,500 dollars at most"
+      "Main set capped at NT$1,500"
      ],
      [
-      "Reconnect",
-      "Free within 3 months"
+      "Reconnection",
+      "Free within 3 months of ending, with an exception"
      ]
     ]
    }
