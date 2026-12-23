@@ -1,10 +1,10 @@
 {
- "source": "2cb9470310f5dbc9",
+ "source": "23bdedde81d346c8",
  "visuals": [
   {
    "type": "flow",
    "zh": {
-    "title": "臺北路邊停車繳費",
+    "title": "臺北路邊停車繳費|Paying for Taipei street parking",
     "items": [
      [
       "看牌面",
@@ -20,7 +20,7 @@
      ],
      [
       "逾期",
-      "7 日內補繳，否則罰 300 元"
+      "進入催追繳程序"
      ]
     ]
    },
@@ -29,19 +29,19 @@
     "items": [
      [
       "Read the sign",
-      "Hours and rate"
+      "Charging times and rates"
      ],
      [
       "Get the slip",
-      "Smart slip QR code"
+      "The smart parking slip QR code"
      ],
      [
       "Pay",
-      "App at 95% (5% off), stores, car parks"
+      "App (pay 95% of the fee), convenience stores, car parks"
      ],
      [
       "Overdue",
-      "Pay within 7 days or NT$300 fine"
+      "Goes into reminder and recovery"
      ]
     ]
    }
