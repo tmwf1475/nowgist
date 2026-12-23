@@ -1,47 +1,47 @@
 {
- "source": "781c526655396323",
+ "source": "adef91bd52c9991d",
  "visuals": [
   {
    "type": "flow",
    "zh": {
-    "title": "挑安全帽 4 步驟",
+    "title": "機車安全帽",
     "items": [
      [
       "看標識",
-      "有商品檢驗標識才合格"
+      "貼有商品檢驗標識才能銷售"
      ],
      [
-      "選類型",
-      "超過 125 cc 用加強型"
+      "分型",
+      "125 cc 以下普通型，以上加強型"
      ],
      [
-      "選外型",
-      "防護面積越大越好"
+      "外型",
+      "半罩、半露臉、露臉、全面"
      ],
      [
-      "試戴繫緊",
-      "頤帶繫緊不晃，沒有顎杯"
+      "戴法",
+      "頤帶繫緊，不裝顎杯"
      ]
     ]
    },
    "en": {
-    "title": "Choosing a helmet in 4 steps",
+    "title": "Motorcycle helmet",
     "items": [
      [
-      "Check the label",
-      "Approved only with the inspection label"
+      "Mark",
+      "Inspection mark needed to sell"
      ],
      [
-      "Pick the type",
-      "Reinforced for over 125 cc"
+      "Type",
+      "Standard under 125 cc, reinforced over"
      ],
      [
-      "Pick the shape",
-      "Larger coverage protects more"
+      "Shape",
+      "Half, semi-jet, jet, full-face"
      ],
      [
-      "Try and fasten",
-      "Strap tight, no wobble, no chin cup"
+      "Wearing",
+      "Strap fastened, no chin cup"
      ]
     ]
    }
