@@ -1,5 +1,5 @@
 {
- "source": "6859fcf61d77748a",
+ "source": "604ece10e0b2447d",
  "visuals": [
   {
    "type": "flow",
@@ -8,19 +8,19 @@
     "items": [
      [
       "電",
-      "找有登記的電器承裝業"
+      "找有登記並加入公會的電器承裝業"
      ],
      [
       "等級",
-      "住家看丙級以上與 5 年效期"
+      "丙級承裝低壓單相受電，執照 5 年"
      ],
      [
       "水",
-      "找自來水管承裝商"
+      "量水器後到水栓找自來水管承裝商"
      ],
      [
       "費用",
-      "車馬費先談好寫估價單"
+      "車馬費法規沒有規定，先談好"
      ]
     ]
    },
@@ -28,20 +28,20 @@
     "title": "Before hiring a plumber or electrician",
     "items": [
      [
-      "Electrical",
-      "Use a registered contractor"
+      "Electricity",
+      "Use a registered electrical contractor in the trade association"
      ],
      [
-      "Grade",
-      "Grade C or above, within 5 years"
+      "Class",
+      "Class C covers low-voltage single-phase supply, licence 5 years"
      ],
      [
       "Water",
-      "Use a water pipe contractor"
+      "Between the meter and the tap, use a water pipe contractor"
      ],
      [
       "Fees",
-      "Agree call-out fees in the quote"
+      "No law sets call-out fees, agree beforehand"
      ]
     ]
    }

@@ -1,5 +1,5 @@
 {
- "source": "bb29d1f8fd8fb16f",
+ "source": "8557f969496cef4d",
  "visuals": [
   {
    "type": "flow",
@@ -25,22 +25,22 @@
     ]
    },
    "en": {
-    "title": "Finding the import duty rate",
+    "title": "Finding the import tariff rate",
     "items": [
      [
       "Code",
-      "Confirm the 8 digits"
+      "Confirm the 8-digit code"
      ],
      [
       "Origin",
-      "Decided by the port customs office"
+      "The local customs office determines it"
      ],
      [
       "Column",
-      "1 for WTO, 2 for agreements"
+      "Column 1 WTO, column 2 agreements"
      ],
      [
-      "Look up",
+      "Look-up",
       "Single window or (02)25505500"
      ]
     ]

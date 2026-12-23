@@ -1,10 +1,10 @@
 {
- "source": "ec08442982b227e4",
+ "source": "0c53e8a0e4711857",
  "visuals": [
   {
    "type": "flow",
    "zh": {
-    "title": "揮汗有禮 116 年怎麼參加",
+    "title": "揮汗有禮 116 年",
     "items": [
      [
       "登入",
@@ -16,16 +16,16 @@
      ],
      [
       "上傳",
-      "最晚次週一上傳截圖"
+      "最晚次週一上傳紀錄"
      ],
      [
       "領獎",
-      "50 元運動幣，季限 200 萬份"
+      "50 元運動幣，用到次季截止日"
      ]
     ]
    },
    "en": {
-    "title": "Taking part in the 2027 sweat rewards scheme",
+    "title": "Sweat rewards 2027",
     "items": [
      [
       "Log in",
@@ -37,11 +37,11 @@
      ],
      [
       "Upload",
-      "Screenshot by the following Monday"
+      "Upload by the following Monday"
      ],
      [
       "Reward",
-      "50 dollar coin, 2 million (200 ten-thousand) a season"
+      "50 dollar coin, usable until the next season ends"
      ]
     ]
    }
