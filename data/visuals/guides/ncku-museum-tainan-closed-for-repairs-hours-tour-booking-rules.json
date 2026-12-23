@@ -1,0 +1,50 @@
+{
+ "source": "701314c7ad7d5fb0",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "成大博物館",
+    "items": [
+     [
+      "現況",
+      "官網標示修繕中暫不開放"
+     ],
+     [
+      "原定",
+      "週二到週日 10 時到 17 時"
+     ],
+     [
+      "導覽",
+      "2 週前申請、每組 25 人"
+     ],
+     [
+      "規定",
+      "禁閃光燈、飲食、吸煙"
+     ]
+    ]
+   },
+   "en": {
+    "title": "NCKU Museum",
+    "items": [
+     [
+      "Status",
+      "Website says closed for repairs"
+     ],
+     [
+      "Usual hours",
+      "Tuesday to Sunday 10:00 to 17:00"
+     ],
+     [
+      "Tours",
+      "Apply 2 weeks ahead, 25 per group"
+     ],
+     [
+      "Rules",
+      "No flash, eating or smoking"
+     ]
+    ]
+   }
+  }
+ ]
+}
