@@ -1,5 +1,5 @@
 {
- "source": "17d3e0ead48d7a51",
+ "source": "bf91ba05b2813dbf",
  "visuals": [
   {
    "type": "flow",
@@ -28,16 +28,16 @@
     "title": "Contacting LINE support",
     "items": [
      [
-      "Self-help",
-      "Search the Help Center"
+      "Self-check",
+      "Search the Help Center first"
      ],
      [
-      "Chatbot",
-      "Ask the support account"
+      "Helper",
+      "Ask the LINE support helper"
      ],
      [
       "Form",
-      "Contact form, holder only"
+      "Contact form, user in person only"
      ],
      [
       "Wait",
