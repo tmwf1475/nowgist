@@ -1,5 +1,5 @@
 {
- "source": "de655d5cd71edf4e",
+ "source": "6ebec9dcaab581ed",
  "visuals": [
   {
    "type": "flow",
@@ -28,20 +28,20 @@
     "title": "Comparing drink powders",
     "items": [
      [
-      "Read ingredients",
-      "The first is the largest"
+      "Contents",
+      "The first listed is the largest"
      ],
      [
-      "Read nutrition label",
-      "Find sugar per serving"
+      "Nutrition label",
+      "Find the sugar per serving"
      ],
      [
       "Convert",
-      "Per serving times servings used"
+      "Multiply per serving by servings used"
      ],
      [
       "Compare",
-      "Free sugars under 10% of energy"
+      "Free sugar under 10 percent of energy"
      ]
     ]
    }

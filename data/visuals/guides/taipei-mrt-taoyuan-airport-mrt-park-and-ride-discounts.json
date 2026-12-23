@@ -1,5 +1,5 @@
 {
- "source": "a9e3deaa5c4f4d19",
+ "source": "e24e77156ea4676e",
  "visuals": [
   {
    "type": "flow",
@@ -25,23 +25,23 @@
     ]
    },
    "en": {
-    "title": "Saving on MRT park-and-ride",
+    "title": "Steps to save on park-and-ride",
     "items": [
      [
       "Pick a car park",
-      "Taipei Metro, parking office or Airport MRT"
+      "Taipei Metro, the parking administration or Airport MRT"
      ],
      [
       "Use the same card",
-      "EasyCard to park; Easy Wallet on the street"
+      "Pay with EasyCard, or EasyPay at the roadside"
      ],
      [
-      "Leave within 1 hour",
+      "Collect within 1 hour",
       "Leave within 1 hour of exiting"
      ],
      [
       "Get the discount",
-      "5 dollars off per visit or hour"
+      "NT$5 off a time or an hour"
      ]
     ]
    }

@@ -1,5 +1,5 @@
 {
- "source": "d8f4fe140357d4f2",
+ "source": "fb1e5f28c58b6c2f",
  "visuals": [
   {
    "type": "flow",
@@ -8,40 +8,40 @@
     "items": [
      [
       "下載",
-      "4 月 28 日起查扣除額資料"
+      "4 月 28 日起查所得及扣除額資料"
      ],
      [
       "核對",
       "看哪筆捐款沒帶出"
      ],
      [
-      "詢問",
-      "問單位是否參與電子化"
+      "沒帶出的",
+      "要檢附收據正本"
      ],
      [
       "申報",
-      "檢附收據正本列舉扣除"
+      "列舉扣除"
      ]
     ]
    },
    "en": {
-    "title": "Donation missing from tax data",
+    "title": "A donation missing from the tax data",
     "items": [
      [
       "Download",
-      "Look up data from 28 April"
+      "From 28 April, look up income and deduction data"
      ],
      [
       "Check",
-      "See which donation is missing"
+      "See which donation is not shown"
      ],
      [
-      "Ask",
-      "Is the organisation in the scheme"
+      "Not shown",
+      "Attach the original receipt"
      ],
      [
       "File",
-      "Attach the original receipt"
+      "Itemize the deduction"
      ]
     ]
    }
