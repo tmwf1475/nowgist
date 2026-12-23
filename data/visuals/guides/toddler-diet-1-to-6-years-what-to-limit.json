@@ -1,47 +1,47 @@
 {
- "source": "dcfbbe13d8b27136",
+ "source": "deaf806570dd35b1",
  "visuals": [
   {
    "type": "flow",
    "zh": {
-    "title": "幼兒一天怎麼吃",
+    "title": "幼兒飲食重點",
     "items": [
      [
-      "三餐",
-      "六大類都要有，不能互相取代"
+      "固體食物",
+      "1歲後以固體食物為主"
+     ],
+     [
+      "六大類",
+      "每類都要吃到，不能互相取代"
      ],
      [
       "點心",
-      "正餐前2小時吃完"
-     ],
-     [
-      "飲料",
-      "白開水，避免含糖飲料"
+      "正餐前 2 小時吃完，量少"
      ],
      [
       "少給",
-      "重口味、加工、油炸食物"
+      "含糖飲料、重口味、太多零食"
      ]
     ]
    },
    "en": {
-    "title": "A young child's day of eating",
+    "title": "Key points on young children's diet",
     "items": [
      [
-      "Meals",
-      "All 6 groups, none replacing another"
+      "Solid food",
+      "Mainly solid food after age 1"
+     ],
+     [
+      "Six groups",
+      "Every group, none replacing another"
      ],
      [
       "Snacks",
-      "Finished 2 hours before meals"
-     ],
-     [
-      "Drinks",
-      "Water, no sugary drinks"
+      "Finish 2 hours before meals, small amounts"
      ],
      [
       "Limit",
-      "Strong, processed and fried food"
+      "Sugary drinks, strong flavours, too many snacks"
      ]
     ]
    }
