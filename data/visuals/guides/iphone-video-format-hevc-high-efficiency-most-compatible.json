@@ -1,10 +1,10 @@
 {
- "source": "c69efb51f1bce685",
+ "source": "0f5b61964306caaf",
  "visuals": [
   {
    "type": "flow",
    "zh": {
-    "title": "選 iPhone 錄影格式",
+    "title": "選 iPhone 相機格式",
     "items": [
      [
       "設定",
@@ -25,7 +25,7 @@
     ]
    },
    "en": {
-    "title": "Choosing the iPhone video format",
+    "title": "Choosing the iPhone camera format",
     "items": [
      [
       "Settings",

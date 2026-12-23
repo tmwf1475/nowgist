@@ -1,5 +1,5 @@
 {
- "source": "64d6181e42c881a1",
+ "source": "fa651d27b08c0b30",
  "visuals": [
   {
    "type": "flow",
@@ -16,11 +16,11 @@
      ],
      [
       "人員",
-      "2415人死亡、29人失蹤"
+      "2,415人死亡、29人失蹤"
      ],
      [
       "房屋",
-      "51711戶全倒"
+      "51,711戶全倒"
      ]
     ]
    },
@@ -37,11 +37,11 @@
      ],
      [
       "People",
-      "2415 dead, 29 missing"
+      "2,415 dead, 29 missing"
      ],
      [
       "Homes",
-      "51711 fully collapsed"
+      "51,711 fully collapsed"
      ]
     ]
    }
