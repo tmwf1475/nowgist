@@ -3,7 +3,7 @@
  "title": "Excel 錄的巨集存檔後不見？存成 .xlsm、範本 .xltm 或個人巨集活頁簿",
  "description": "依 Microsoft 支援頁整理：預設的 .xlsx 無法儲存 VBA 巨集，要存成啟用巨集的 .xlsm；想讓巨集在每本活頁簿都能用，就存到 Personal.xlsb，另附開檔時的巨集安全性提醒。",
  "region": "台灣",
- "topic": "education",
+ "topic": "tech",
  "checked": "2026-12-22",
  "summary": [
   "Excel 預設的 .xlsx 活頁簿無法儲存 VBA 巨集程式碼或 Excel 4.0 巨集表。",

@@ -3,7 +3,7 @@
  "title": "iPhone 錄影選「高效率」還是「最相容」？HEVC 與 H.264 的差別和轉檔方式",
  "description": "依 Apple 支援頁整理：「高效率」用 HEVC（H.265）較省空間，「最相容」用 H.264 方便其他裝置播放；在「設定」→「相機」→「格式」切換，分享和用 USB 匯入時系統可能自動轉檔，也可在 Mac 轉成 H.264。",
  "region": "台灣",
- "topic": "education",
+ "topic": "tech",
  "checked": "2026-12-22",
  "summary": [
   "「高效率」：影片用 HEVC（又稱 H.265），照片用 HEIF；壓縮率比 H.264、JPEG 高，同畫質更省空間。",

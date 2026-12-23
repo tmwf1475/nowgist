@@ -3,7 +3,7 @@
  "title": "Gmail一天能寄幾封信？個人帳戶500封、Workspace上限和大量寄件規定",
  "description": "依Google官方說明整理：個人Gmail單封500位收件者或一天500封的上限、Workspace帳戶2,000封與外部收件者限制、達上限後要等多久，以及每天寄給Gmail超過5,000封要符合的SPF、DKIM、DMARC和一鍵取消訂閱。",
  "region": "台灣",
- "topic": "fraud",
+ "topic": "tech",
  "checked": "2026-12-22",
  "summary": [
   "個人 Gmail：單一郵件收件者超過 500 人，或一天寄出超過 500 封，就會出現已達傳送上限的訊息。",
