@@ -1,0 +1,50 @@
+{
+ "source": "5d1169c63e5a0398",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "冰箱不夠冷怎麼查",
+    "items": [
+     [
+      "量溫度",
+      "冷藏 7°C 以下，冷凍 -18°C 以下"
+     ],
+     [
+      "減量",
+      "八分滿以下，別擋出風口"
+     ],
+     [
+      "測門封",
+      "夾紙能輕易抽出就是漏氣"
+     ],
+     [
+      "散熱",
+      "背面 10 公分、頂部 30 公分"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Checking a fridge that is not cold enough",
+    "items": [
+     [
+      "Measure",
+      "Fridge 7°C or below, freezer -18°C or below"
+     ],
+     [
+      "Unload",
+      "80 percent or less, clear the vents"
+     ],
+     [
+      "Seal test",
+      "Paper slipping out means a leak"
+     ],
+     [
+      "Clearance",
+      "10 cm behind, 30 cm above"
+     ]
+    ]
+   }
+  }
+ ]
+}

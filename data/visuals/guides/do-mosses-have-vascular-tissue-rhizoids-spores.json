@@ -1,0 +1,50 @@
+{
+ "source": "77ebc2a550254742",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "地錢的有性繁殖過程",
+    "items": [
+     [
+      "雨水",
+      "雨水把精子沖流到薄水層"
+     ],
+     [
+      "受精",
+      "精子游向藏卵器與卵結合"
+     ],
+     [
+      "孢子體",
+      "長出孢蒴，內有成千上萬孢子"
+     ],
+     [
+      "散播",
+      "孢子溢出，落在適合的環境長成新個體"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Sexual reproduction of Marchantia",
+    "items": [
+     [
+      "Rain",
+      "Rain washes sperm into a thin film of water"
+     ],
+     [
+      "Fertilisation",
+      "Sperm swim to the egg organ and fertilise the egg"
+     ],
+     [
+      "Sporophyte",
+      "Grows a capsule holding thousands of spores"
+     ],
+     [
+      "Dispersal",
+      "Spores spill out and grow where conditions suit"
+     ]
+    ]
+   }
+  }
+ ]
+}

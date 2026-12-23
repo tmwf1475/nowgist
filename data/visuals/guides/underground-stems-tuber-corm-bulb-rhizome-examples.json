@@ -1,0 +1,50 @@
+{
+ "source": "46c7f1db103854bd",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "看官方怎麼寫",
+    "items": [
+     [
+      "清單",
+      "繁殖方式清單列出四類例子"
+     ],
+     [
+      "馬鈴薯",
+      "塊莖，與莖構成相同、有節與芽"
+     ],
+     [
+      "芋頭與大蒜",
+      "芋是球莖，大蒜是鱗莖"
+     ],
+     [
+      "蓮藕與薑",
+      "同一頁塊莖、根莖並用，照原文"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Reading the official pages",
+    "items": [
+     [
+      "List",
+      "A propagation list gives examples of four kinds"
+     ],
+     [
+      "Potato",
+      "A tuber, built like a stem with nodes and buds"
+     ],
+     [
+      "Taro and garlic",
+      "Taro is a corm, garlic a bulb"
+     ],
+     [
+      "Lotus root and ginger",
+      "Tuber and rhizome both used, quote as written"
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "source": "c30866b7e040107b",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "虎頭埤風景區",
+    "items": [
+     [
+      "時間",
+      "6:30 到 19:00，售票到 18:00"
+     ],
+     [
+      "票價",
+      "全票 100 元，半票 50 元"
+     ],
+     [
+      "步道",
+      "環湖一圈約 4.5 公里"
+     ],
+     [
+      "交通",
+      "新市站轉台灣好行 168"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Hutoupei Scenic Area",
+    "items": [
+     [
+      "Hours",
+      "6:30 to 19:00, tickets until 18:00"
+     ],
+     [
+      "Tickets",
+      "Adult 100 yuan, half price 50 yuan"
+     ],
+     [
+      "Trail",
+      "About 4.5 km round the lake"
+     ],
+     [
+      "Transport",
+      "Xinshi station then Shuttle 168"
+     ]
+    ]
+   }
+  }
+ ]
+}

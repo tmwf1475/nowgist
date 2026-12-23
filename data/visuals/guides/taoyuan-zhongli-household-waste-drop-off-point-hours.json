@@ -1,0 +1,50 @@
+{
+ "source": "84e6b88051658e4e",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "桃園定點收受流程",
+    "items": [
+     [
+      "確認區別",
+      "公告列 12 個行政區"
+     ],
+     [
+      "看日子時間",
+      "中壢是週一到週六 07:00 到 22:00"
+     ],
+     [
+      "先問品項",
+      "官網沒寫收哪些東西"
+     ],
+     [
+      "到場",
+      "聽現場工作人員指揮"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Using a Taoyuan drop-off point",
+    "items": [
+     [
+      "Pick the district",
+      "The notice lists 12 districts"
+     ],
+     [
+      "Check days and hours",
+      "Zhongli is Monday to Saturday 07:00 to 22:00"
+     ],
+     [
+      "Ask what is accepted",
+      "The website does not say"
+     ],
+     [
+      "Arrive",
+      "Follow the on-site staff"
+     ]
+    ]
+   }
+  }
+ ]
+}

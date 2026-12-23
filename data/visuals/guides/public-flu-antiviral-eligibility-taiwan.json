@@ -1,0 +1,50 @@
+{
+ "source": "a2d9294c581cb40a",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "公費流感藥劑",
+    "items": [
+     [
+      "醫師判定",
+      "符合任一項條件"
+     ],
+     [
+      "不需快篩",
+      "可開立公費藥劑"
+     ],
+     [
+      "年齡 BMI",
+      "依問答頁的算法"
+     ],
+     [
+      "合約院所",
+      "約 4 千家，或洽 1922"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Public flu antivirals",
+    "items": [
+     [
+      "Physician",
+      "Any one condition met"
+     ],
+     [
+      "No rapid test",
+      "Drug can be issued"
+     ],
+     [
+      "Age and BMI",
+      "Counted as the FAQ says"
+     ],
+     [
+      "Contracted sites",
+      "About 4,000, or call 1922"
+     ]
+    ]
+   }
+  }
+ ]
+}

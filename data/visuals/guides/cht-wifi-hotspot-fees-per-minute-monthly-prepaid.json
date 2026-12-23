@@ -1,0 +1,50 @@
+{
+ "source": "9a33f5ca2dd7f45a",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "CHT Wi-Fi 收費",
+    "items": [
+     [
+      "計時制",
+      "每分鐘 1 元，每月上限 450 元。"
+     ],
+     [
+      "月租型",
+      "無限通與行動包月，月租都是 89 元。"
+     ],
+     [
+      "預付卡",
+      "依面額計費，24 至 744 小時內不限次數。"
+     ],
+     [
+      "斷線減收",
+      "網路中斷 6 小時以上，月租型減收。"
+     ]
+    ]
+   },
+   "en": {
+    "title": "CHT Wi-Fi charges",
+    "items": [
+     [
+      "Pay-per-minute",
+      "NT$1 a minute, NT$450 monthly cap."
+     ],
+     [
+      "Monthly plans",
+      "Unlimited and mobile monthly, both NT$89 a month."
+     ],
+     [
+      "Prepaid cards",
+      "Charged by face value, unlimited within 24 to 744 hours."
+     ],
+     [
+      "Outage reduction",
+      "Monthly plans are reduced after 6 hours or more of outage."
+     ]
+    ]
+   }
+  }
+ ]
+}

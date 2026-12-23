@@ -1,0 +1,50 @@
+{
+ "source": "53d8b208bdf65552",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "罰單訊息查證",
+    "items": [
+     [
+      "別點",
+      "不點訊息裡的連結"
+     ],
+     [
+      "自查",
+      "mvdis.gov.tw 或 APP"
+     ],
+     [
+      "看單",
+      "違反條款與應到案處所"
+     ],
+     [
+      "求證",
+      "0800-231-035"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Checking a fine message",
+    "items": [
+     [
+      "Don't click",
+      "No links in messages"
+     ],
+     [
+      "Check",
+      "mvdis.gov.tw or the app"
+     ],
+     [
+      "Ticket",
+      "Provision and office named"
+     ],
+     [
+      "Ask",
+      "0800-231-035"
+     ]
+    ]
+   }
+  }
+ ]
+}

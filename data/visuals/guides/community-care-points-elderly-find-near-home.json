@@ -1,0 +1,50 @@
+{
+ "source": "905ac04f0600d8b5",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "找社區照顧關懷據點",
+    "items": [
+     [
+      "了解服務",
+      "關懷訪視、電話問安、餐飲或健康促進，3 項以上"
+     ],
+     [
+      "上網查",
+      "社家署據點服務入口網站"
+     ],
+     [
+      "看公告",
+      "時段與費用以據點公告為準"
+     ],
+     [
+      "需長照",
+      "撥 412-8080 或洽長期照顧管理中心"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Finding a community care point",
+    "items": [
+     [
+      "What it offers",
+      "Visits, phone check-ins, meals or health activities, 3 or more"
+     ],
+     [
+      "Search online",
+      "The social affairs administration portal"
+     ],
+     [
+      "Check notices",
+      "Hours and costs are in the point's notices"
+     ],
+     [
+      "Need care",
+      "Call 412-8080 or the care management centre"
+     ]
+    ]
+   }
+  }
+ ]
+}

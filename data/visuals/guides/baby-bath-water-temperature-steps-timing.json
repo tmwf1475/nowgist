@@ -1,0 +1,50 @@
+{
+ "source": "53e0bb128aa5e229",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "幫寶寶洗澡",
+    "items": [
+     [
+      "準備",
+      "先冷水後熱水，東西放手邊"
+     ],
+     [
+      "試水溫",
+      "37 到 38℃，洗完發紅就調低"
+     ],
+     [
+      "洗",
+      "眼、臉、頭、身體皺褶、屁屁"
+     ],
+     [
+      "不離開",
+      "水再淺也不留寶寶獨處"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Bathing a baby",
+    "items": [
+     [
+      "Prepare",
+      "Cold then hot, everything in reach"
+     ],
+     [
+      "Check",
+      "37 to 38°C, lower if red"
+     ],
+     [
+      "Wash",
+      "Eyes, face, hair, folds, bottom"
+     ],
+     [
+      "Stay",
+      "Never leave the baby alone"
+     ]
+    ]
+   }
+  }
+ ]
+}

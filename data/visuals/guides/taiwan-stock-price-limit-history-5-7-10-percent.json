@@ -1,0 +1,50 @@
+{
+ "source": "440ede4b3375494c",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "台股漲跌幅的變化",
+    "items": [
+     [
+      "1970 年代",
+      "在 5%、3%、2.5% 間調整"
+     ],
+     [
+      "1989 年",
+      "放寬為 7%"
+     ],
+     [
+      "1999 到 2001 年",
+      "曾暫時把跌幅降為 3.5%"
+     ],
+     [
+      "2015 年",
+      "放寬為 10%"
+     ]
+    ]
+   },
+   "en": {
+    "title": "How the price limit changed",
+    "items": [
+     [
+      "1970s",
+      "Moved between 5%, 3% and 2.5%"
+     ],
+     [
+      "1989",
+      "Widened to 7%"
+     ],
+     [
+      "1999 to 2001",
+      "Fall limit cut to 3.5% for a time"
+     ],
+     [
+      "2015",
+      "Widened to 10%"
+     ]
+    ]
+   }
+  }
+ ]
+}

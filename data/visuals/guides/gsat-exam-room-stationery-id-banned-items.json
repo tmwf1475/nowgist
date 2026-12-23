@@ -1,0 +1,50 @@
+{
+ "source": "66f2d5d412b08f9b",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "學測進場前檢查",
+    "items": [
+     [
+      "前一天",
+      "下午 2 到 4 時看試場"
+     ],
+     [
+      "出門前",
+      "證件正本和素面文具盒"
+     ],
+     [
+      "進場前",
+      "手機完全關機放置物區"
+     ],
+     [
+      "開考後",
+      "20 分鐘後不得入場"
+     ]
+    ]
+   },
+   "en": {
+    "title": "GSAT pre-entry checklist",
+    "items": [
+     [
+      "Day before",
+      "View the room 2 to 4 pm"
+     ],
+     [
+      "Before leaving",
+      "Original ID and plain pencil case"
+     ],
+     [
+      "Before entering",
+      "Phone fully off in storage"
+     ],
+     [
+      "After the start",
+      "No entry after 20 minutes"
+     ]
+    ]
+   }
+  }
+ ]
+}

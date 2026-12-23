@@ -1,0 +1,50 @@
+{
+ "source": "915e8439ed175353",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "中央大學宿舍費怎麼看",
+    "items": [
+     [
+      "大學部",
+      "每學期收 5 個月"
+     ],
+     [
+      "研究所",
+      "下學期 6 個月又 3 周"
+     ],
+     [
+      "暑假",
+      "大學部收兩個月"
+     ],
+     [
+      "退宿",
+      "逾期收 1/7"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Reading the NCU dorm fees",
+    "items": [
+     [
+      "Undergraduate",
+      "5 months a semester"
+     ],
+     [
+      "Graduate",
+      "Second semester 6 months and 3 weeks"
+     ],
+     [
+      "Summer",
+      "Two months for undergraduates"
+     ],
+     [
+      "Withdrawal",
+      "1/7 if late"
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "source": "376f66e4147aa3cb",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "忘帶健保卡就醫",
+    "items": [
+     [
+      "當天",
+      "先付保險醫療費用、拿收據"
+     ],
+     [
+      "10 日內",
+      "不含例假日，補送健保卡"
+     ],
+     [
+      "退費",
+      "扣除部分負擔後退還"
+     ],
+     [
+      "逾期",
+      "不可歸責時 6 個月內向健保署申請"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Seeing a doctor without your card",
+    "items": [
+     [
+      "On the day",
+      "Pay the insured fee, get a receipt"
+     ],
+     [
+      "Within 10 days",
+      "Excluding holidays, bring the card"
+     ],
+     [
+      "Refund",
+      "Minus your co-payment"
+     ],
+     [
+      "Late",
+      "If not your fault, claim within 6 months"
+     ]
+    ]
+   }
+  }
+ ]
+}

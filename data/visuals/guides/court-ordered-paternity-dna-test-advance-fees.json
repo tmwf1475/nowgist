@@ -1,0 +1,50 @@
+{
+ "source": "029c0177e0e0610c",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "親子鑑定費用",
+    "items": [
+     [
+      "裁定",
+      "法院命限期檢驗"
+     ],
+     [
+      "預納",
+      "依法院通知，法條沒指定哪一方"
+     ],
+     [
+      "國庫墊付",
+      "限公益依職權調查證據的費用"
+     ],
+     [
+      "負擔",
+      "敗訴一方，剩餘退還"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Paternity test costs",
+    "items": [
+     [
+      "Order",
+      "The court orders a test by a deadline"
+     ],
+     [
+      "Advance",
+      "As the court's notice says; the statute names no side"
+     ],
+     [
+      "Treasury advance",
+      "Only for costs of evidence investigated in the public interest"
+     ],
+     [
+      "Final burden",
+      "The losing party; surplus refunded"
+     ]
+    ]
+   }
+  }
+ ]
+}

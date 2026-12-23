@@ -1,0 +1,50 @@
+{
+ "source": "6c47b3dfef445294",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "住宿式補助申請",
+    "items": [
+     [
+      "資格",
+      "長照需要等級 4 級以上，或持中度以上身心障礙證明"
+     ],
+     [
+      "入住",
+      "當月入住達日曆天數二分之一以上認列 1 個月"
+     ],
+     [
+      "申請",
+      "2026 年 9 月 14 日起受理，申請書見長照專區"
+     ],
+     [
+      "撥付",
+      "地方政府上、下半年分 2 次檢核撥付"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Applying for the residential subsidy",
+    "items": [
+     [
+      "Eligibility",
+      "Long-term care need level 4 or above, or a moderate or higher disability certificate"
+     ],
+     [
+      "Stay",
+      "Half or more of the calendar days of a month counts as 1 month"
+     ],
+     [
+      "Apply",
+      "Open from 14 September 2026, form on the long-term care portal"
+     ],
+     [
+      "Payment",
+      "Local governments check and pay in 2 instalments, first and second half of the year"
+     ]
+    ]
+   }
+  }
+ ]
+}

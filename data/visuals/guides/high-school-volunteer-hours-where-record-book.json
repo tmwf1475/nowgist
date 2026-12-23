@@ -1,0 +1,50 @@
+{
+ "source": "945ead0cebd491d8",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "志願服務怎麼登錄",
+    "items": [
+     [
+      "管道",
+      "青年志工網站與 12 個中心"
+     ],
+     [
+      "受訓",
+      "基礎訓練、特殊訓練與保險"
+     ],
+     [
+      "證件",
+      "完成訓練後發服務證和紀錄冊"
+     ],
+     [
+      "記錄",
+      "時數登錄紀錄冊，不含交通"
+     ]
+    ]
+   },
+   "en": {
+    "title": "How volunteer service is recorded",
+    "items": [
+     [
+      "Find",
+      "Youth volunteer site and 12 centres"
+     ],
+     [
+      "Train",
+      "Basic and special training, insurance"
+     ],
+     [
+      "Cards",
+      "Service card and record book after training"
+     ],
+     [
+      "Record",
+      "Hours go in the record book, excluding travel"
+     ]
+    ]
+   }
+  }
+ ]
+}

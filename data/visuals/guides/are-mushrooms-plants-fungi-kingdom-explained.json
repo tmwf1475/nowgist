@@ -1,0 +1,50 @@
+{
+ "source": "2b045c466d178d45",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "菇類是植物嗎？",
+    "items": [
+     [
+      "歷史",
+      "曾因固著、有細胞壁被歸為植物"
+     ],
+     [
+      "細胞壁",
+      "真菌是幾丁質，植物是纖維素"
+     ],
+     [
+      "親緣",
+      "演化上較接近動物"
+     ],
+     [
+      "結論",
+      "菇類是大型真菌的子實體"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Are mushrooms plants?",
+    "items": [
+     [
+      "History",
+      "Once counted as plants for being fixed in place with cell walls"
+     ],
+     [
+      "Cell wall",
+      "Chitin in fungi, cellulose in plants"
+     ],
+     [
+      "Kinship",
+      "Closer to animals in evolution"
+     ],
+     [
+      "Result",
+      "Mushrooms are fruiting bodies of macrofungi"
+     ]
+    ]
+   }
+  }
+ ]
+}

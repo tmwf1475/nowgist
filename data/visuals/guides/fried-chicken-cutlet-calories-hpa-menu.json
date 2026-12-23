@@ -1,0 +1,50 @@
+{
+ "source": "57d386d4be7ed2f1",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "看炸雞排熱量的順序",
+    "items": [
+     [
+      "範例數字",
+      "範例中 200 公克約 660 大卡"
+     ],
+     [
+      "看整天",
+      "範例一天 3667 大卡，建議 1800 大卡"
+     ],
+     [
+      "算需求",
+      "30 大卡 × 體重（體重正常的輕度工作）"
+     ],
+     [
+      "少油",
+      "去除外皮，多選清蒸、川燙"
+     ]
+    ]
+   },
+   "en": {
+    "title": "How to read the cutlet's calories",
+    "items": [
+     [
+      "The example figure",
+      "About 660 kcal for 200 g in the example"
+     ],
+     [
+      "The whole day",
+      "The example day was 3667 kcal against 1800 advised"
+     ],
+     [
+      "Daily needs",
+      "30 kcal times weight (normal weight, light work)"
+     ],
+     [
+      "Less oil",
+      "Remove the coating, choose steamed or blanched"
+     ]
+    ]
+   }
+  }
+ ]
+}

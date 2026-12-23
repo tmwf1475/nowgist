@@ -1,0 +1,50 @@
+{
+ "source": "bb356b77d4eff479",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "電動機車補助申請步驟",
+    "items": [
+     [
+      "查車款",
+      "確認是經濟部認可電動機車"
+     ],
+     [
+      "看金額",
+      "7,000 或 5,100 元，國產電池加 3,000 元"
+     ],
+     [
+      "備文件",
+      "身分證明、發票、行照、本人帳戶"
+     ],
+     [
+      "經銷商代辦",
+      "2026 年購車的申請期限 12 月 10 日已過"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Steps to claim the electric scooter subsidy",
+    "items": [
+     [
+      "Check the model",
+      "Make sure it is ministry-approved"
+     ],
+     [
+      "Check the amount",
+      "7,000 or 5,100 dollars, plus 3,000 for domestic batteries"
+     ],
+     [
+      "Prepare papers",
+      "ID, invoice, registration, own account"
+     ],
+     [
+      "Dealer files",
+      "The 10 December deadline for 2026 purchases has passed"
+     ]
+    ]
+   }
+  }
+ ]
+}

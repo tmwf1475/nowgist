@@ -1,0 +1,50 @@
+{
+ "source": "e05305247e2c4ee3",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "居家螞蟻與電器",
+    "items": [
+     [
+      "特性",
+      "沒有固定蟻巢，環境變化就遷巢"
+     ],
+     [
+      "入侵",
+      "進入電器設備內聚集"
+     ],
+     [
+      "後果",
+      "影響操作，嚴重時短路走火"
+     ],
+     [
+      "防治",
+      "官方說多採餌劑，由工蟻帶回蟻巢"
+     ]
+    ]
+   },
+   "en": {
+    "title": "House ants and appliances",
+    "items": [
+     [
+      "Trait",
+      "No fixed nest, moves when conditions change"
+     ],
+     [
+      "Invasion",
+      "Gather inside electrical equipment"
+     ],
+     [
+      "Result",
+      "Affects operation, serious cases short circuit and fire"
+     ],
+     [
+      "Control",
+      "Mostly bait, carried back to the nest by workers"
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "source": "f1cc5a2de879373a",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "冷氣滴水到被罰",
+    "items": [
+     [
+      "自主檢查",
+      "看排水管、濾網和排水盤"
+     ],
+     [
+      "被勸導",
+      "稽查人員勸導後給 7 日"
+     ],
+     [
+      "未改善",
+      "可依廢棄物清理法處罰"
+     ],
+     [
+      "通報",
+      "0800-066-666 或 1999"
+     ]
+    ]
+   },
+   "en": {
+    "title": "From a dripping unit to a fine",
+    "items": [
+     [
+      "Self-check",
+      "Drain pipe, filter and drip tray"
+     ],
+     [
+      "Warning",
+      "7 days after an inspector's warning"
+     ],
+     [
+      "Not fixed",
+      "A fine under the Waste Disposal Act"
+     ],
+     [
+      "Report",
+      "0800-066-666 or 1999"
+     ]
+    ]
+   }
+  }
+ ]
+}

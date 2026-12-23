@@ -1,0 +1,50 @@
+{
+ "source": "46d47d8b82675fde",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "白北名稱對照",
+    "items": [
+     [
+      "白北、白腹仔",
+      "臺灣馬加鰆，最大體長 76 cm"
+     ],
+     [
+      "白腹鯖",
+      "Scomber japonicus，花飛、青輝，另一種魚"
+     ],
+     [
+      "白北(臺東)",
+      "也列為日本馬加鰆的俗名"
+     ],
+     [
+      "土魠、破北",
+      "康氏馬加鰆、高麗馬加鰆"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Names behind baibei",
+    "items": [
+     [
+      "Baibei, baifuzai",
+      "Taiwan Spanish mackerel, maximum length 76 cm"
+     ],
+     [
+      "Baifuxiu",
+      "Scomber japonicus, huafei and qinghui, a different fish"
+     ],
+     [
+      "Baibei (Taitung)",
+      "Also listed as a name of the Japanese Spanish mackerel"
+     ],
+     [
+      "Tuotuo, pobei",
+      "Narrow-barred Spanish mackerel, Korean seerfish"
+     ]
+    ]
+   }
+  }
+ ]
+}

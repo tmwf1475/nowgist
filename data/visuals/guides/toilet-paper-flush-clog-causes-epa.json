@@ -1,0 +1,50 @@
+{
+ "source": "4fc88cf69e968880",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "衛生紙和馬桶",
+    "items": [
+     [
+      "衛生紙",
+      "短纖維，約 0.4 公分以下"
+     ],
+     [
+      "不能丟",
+      "面紙、濕紙巾、棉花棒"
+     ],
+     [
+      "真的塞了",
+      "看管線配置、老化和結垢"
+     ],
+     [
+      "家用",
+      "不強制，重點是公廁"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Toilet paper and the toilet",
+    "items": [
+     [
+      "Toilet paper",
+      "Short fibres, about 0.4 cm or less"
+     ],
+     [
+      "Do not flush",
+      "Tissues, wet wipes, cotton buds"
+     ],
+     [
+      "Really blocked",
+      "Check pipe layout, age and scale"
+     ],
+     [
+      "At home",
+      "Not compulsory, public toilets are the focus"
+     ]
+    ]
+   }
+  }
+ ]
+}

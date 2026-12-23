@@ -1,0 +1,50 @@
+{
+ "source": "21d0025add4943f5",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "職災保險申請的時間線",
+    "items": [
+     [
+      "就醫",
+      "請公司填職災門診單"
+     ],
+     [
+      "請假",
+      "未認定前先請普通傷病假"
+     ],
+     [
+      "給付",
+      "第 4 日起申請傷病給付"
+     ],
+     [
+      "核付",
+      "核定後 15 日內入帳"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Timeline of an occupational accident claim",
+    "items": [
+     [
+      "Treatment",
+      "Ask for the occupational injury form"
+     ],
+     [
+      "Leave",
+      "Ordinary sick leave until recognised"
+     ],
+     [
+      "Benefit",
+      "Sickness benefit from day 4"
+     ],
+     [
+      "Payment",
+      "Within 15 days of approval"
+     ]
+    ]
+   }
+  }
+ ]
+}

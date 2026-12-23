@@ -1,0 +1,50 @@
+{
+ "source": "6cf75401679f8d94",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "機車報廢 4 步驟",
+    "items": [
+     [
+      "查欠費",
+      "有欠費先繳清，或先只辦車體回收"
+     ],
+     [
+      "選項目",
+      "車體回收，或加上車籍報廢"
+     ],
+     [
+      "收車",
+      "在場交車，或申請免到場收車"
+     ],
+     [
+      "領錢",
+      "車齡 7 年以上申請 300 元獎勵金"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Scrapping a motorcycle in 4 steps",
+    "items": [
+     [
+      "Check arrears",
+      "Pay them first, or do body recycling only first"
+     ],
+     [
+      "Choose an option",
+      "Body recycling, or with registration scrapping"
+     ],
+     [
+      "Pickup",
+      "Hand it over, or apply for pickup without being there"
+     ],
+     [
+      "Reward",
+      "Apply for NT$300 if 7 years or older"
+     ]
+    ]
+   }
+  }
+ ]
+}

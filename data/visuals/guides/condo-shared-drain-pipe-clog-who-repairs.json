@@ -1,0 +1,50 @@
+{
+ "source": "26ba7f93cc387829",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "排水管堵塞",
+    "items": [
+     [
+      "確認",
+      "問管委會是專有還是共用"
+     ],
+     [
+      "分費用",
+      "共用走公共基金，樓板內上下分擔"
+     ],
+     [
+      "進屋修",
+      "必要時住戶不得拒絕"
+     ],
+     [
+      "有爭議",
+      "鑑定、調解或法院"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Blocked drain",
+    "items": [
+     [
+      "Identify",
+      "Ask whether the pipe is private or shared"
+     ],
+     [
+      "Split cost",
+      "Shared uses the fund; slab pipes are split above and below"
+     ],
+     [
+      "Entry",
+      "Residents may not refuse when needed"
+     ],
+     [
+      "Dispute",
+      "Assessment, mediation or court"
+     ]
+    ]
+   }
+  }
+ ]
+}

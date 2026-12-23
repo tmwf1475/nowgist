@@ -1,0 +1,50 @@
+{
+ "source": "d7247c6f6b5d04bb",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "機車考照",
+    "items": [
+     [
+      "準備",
+      "18 歲、體檢 1 年有效、照片 3 張"
+     ],
+     [
+      "體驗",
+      "危險感知平台體驗並登錄成績"
+     ],
+     [
+      "預約",
+      "監理服務網選場次報名"
+     ],
+     [
+      "考試",
+      "筆試 50 題 85 分及格，再路考"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Motorcycle test",
+    "items": [
+     [
+      "Prepare",
+      "18 or over, medical check valid 1 year, 3 photos"
+     ],
+     [
+      "Experience",
+      "Hazard perception platform, log the result"
+     ],
+     [
+      "Book",
+      "Choose a session on the Motor Vehicles Service Network"
+     ],
+     [
+      "Test",
+      "Written test of 50 questions, 85 to pass, then road test"
+     ]
+    ]
+   }
+  }
+ ]
+}

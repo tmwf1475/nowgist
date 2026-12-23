@@ -1,0 +1,50 @@
+{
+ "source": "f3cf21dd404b8edb",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "向稅務機關檢舉房東",
+    "items": [
+     [
+      "備證",
+      "房屋租賃契約書等官方列出的文件"
+     ],
+     [
+      "選機關",
+      "國稅局或地方稅稽徵機關"
+     ],
+     [
+      "具名檢舉",
+      "寫清楚姓名地址與被檢舉人資料"
+     ],
+     [
+      "補件",
+      "收到通知在期限內補正"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Reporting a landlord to the tax authorities",
+    "items": [
+     [
+      "Evidence",
+      "The lease and other documents the official pages list"
+     ],
+     [
+      "Authority",
+      "National tax bureau or local tax authority"
+     ],
+     [
+      "Report",
+      "Give names and addresses clearly"
+     ],
+     [
+      "Follow up",
+      "Supplement within the time limit if notified"
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "source": "69ede4c283f2896b",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "台南土地分區怎麼查",
+    "items": [
+     [
+      "確認",
+      "是否為都市計畫土地"
+     ],
+     [
+      "申請",
+      "分區證明 1 筆地號 20 元"
+     ],
+     [
+      "領件",
+      "現場、跨區、郵寄或線上"
+     ],
+     [
+      "細看",
+      "容積率看都市計畫說明書"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Checking zoning in Tainan",
+    "items": [
+     [
+      "Confirm",
+      "Is it urban planning land"
+     ],
+     [
+      "Apply",
+      "Certificate at 20 per parcel"
+     ],
+     [
+      "Collect",
+      "Counter, other office, post or online"
+     ],
+     [
+      "Details",
+      "Floor area ratio in the plan statement"
+     ]
+    ]
+   }
+  }
+ ]
+}

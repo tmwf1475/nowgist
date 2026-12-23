@@ -1,0 +1,50 @@
+{
+ "source": "adef91bd52c9991d",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "機車安全帽",
+    "items": [
+     [
+      "看標識",
+      "貼有商品檢驗標識才能銷售"
+     ],
+     [
+      "分型",
+      "125 cc 以下普通型，以上加強型"
+     ],
+     [
+      "外型",
+      "半罩、半露臉、露臉、全面"
+     ],
+     [
+      "戴法",
+      "頤帶繫緊，不裝顎杯"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Motorcycle helmet",
+    "items": [
+     [
+      "Mark",
+      "Inspection mark needed to sell"
+     ],
+     [
+      "Type",
+      "Standard under 125 cc, reinforced over"
+     ],
+     [
+      "Shape",
+      "Half, semi-jet, jet, full-face"
+     ],
+     [
+      "Wearing",
+      "Strap fastened, no chin cup"
+     ]
+    ]
+   }
+  }
+ ]
+}

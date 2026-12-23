@@ -1,0 +1,50 @@
+{
+ "source": "e06af1b5b182e5b7",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "西門紅樓參觀步驟",
+    "items": [
+     [
+      "日期",
+      "週一休館"
+     ],
+     [
+      "交通",
+      "西門站 1 號出口約 1 分鐘"
+     ],
+     [
+      "時間",
+      "11:00 到 21:30，週五六到 22:00"
+     ],
+     [
+      "導覽",
+      "10 到 20 人，10 日前預約"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Visiting the Red House",
+    "items": [
+     [
+      "Date",
+      "Closed Mondays"
+     ],
+     [
+      "Getting there",
+      "About 1 minute from Ximen exit 1"
+     ],
+     [
+      "Hours",
+      "11:00 to 21:30, to 22:00 Fri and Sat"
+     ],
+     [
+      "Tour",
+      "10 to 20 people, book 10 days ahead"
+     ]
+    ]
+   }
+  }
+ ]
+}

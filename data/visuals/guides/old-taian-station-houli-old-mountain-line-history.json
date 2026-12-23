@@ -1,0 +1,50 @@
+{
+ "source": "9edadcde07f0f32f",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "泰安車站的時間線",
+    "items": [
+     [
+      "1910 年創設",
+      "原稱大安溪信號場"
+     ],
+     [
+      "1935 年地震",
+      "橋樑隧道震毀、舊站房傾倒"
+     ],
+     [
+      "1937 年落成",
+      "現存站房完成"
+     ],
+     [
+      "1998 年停用",
+      "舊山線停駛，2000 年指定古蹟"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Taian Station timeline",
+    "items": [
+     [
+      "Set up in 1910",
+      "Originally the Daanxi Signal Station"
+     ],
+     [
+      "1935 earthquake",
+      "Bridges and tunnels destroyed, old building toppled"
+     ],
+     [
+      "Finished in 1937",
+      "The present building completed"
+     ],
+     [
+      "Out of use in 1998",
+      "Old line stopped; designated a monument in 2000"
+     ]
+    ]
+   }
+  }
+ ]
+}

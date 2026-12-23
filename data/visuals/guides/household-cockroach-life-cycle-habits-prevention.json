@@ -1,0 +1,50 @@
+{
+ "source": "a96e9da6e3fe6fed",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "蟑螂防治順序",
+    "items": [
+     [
+      "認種類",
+      "台灣常見 7 種"
+     ],
+     [
+      "找藏身處",
+      "牆縫、櫥櫃、排水管"
+     ],
+     [
+      "三不",
+      "不給來、住、吃喝"
+     ],
+     [
+      "再用藥",
+      "噴 10 公分帶狀或餌劑"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Order of cockroach control",
+    "items": [
+     [
+      "Identify",
+      "7 common in Taiwan"
+     ],
+     [
+      "Find hiding places",
+      "Cracks, cupboards, drains"
+     ],
+     [
+      "Three rules",
+      "No way in, shelter, food"
+     ],
+     [
+      "Then insecticide",
+      "10 cm band or bait"
+     ]
+    ]
+   }
+  }
+ ]
+}

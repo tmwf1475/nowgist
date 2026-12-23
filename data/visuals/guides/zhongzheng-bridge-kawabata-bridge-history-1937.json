@@ -1,0 +1,50 @@
+{
+ "source": "daf880109f75d37a",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "川端橋",
+    "items": [
+     [
+      "名稱",
+      "日治時期通往川端町"
+     ],
+     [
+      "通車",
+      "1935 年開工、1937 年通車"
+     ],
+     [
+      "新橋",
+      "新中正橋 2024 年 11 月通車"
+     ],
+     [
+      "老橋",
+      "2026 年 9 月 21 日啟用"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Kawabata Bridge",
+    "items": [
+     [
+      "Name",
+      "Led to Kawabata-cho"
+     ],
+     [
+      "Opening",
+      "Begun 1935, opened 1937"
+     ],
+     [
+      "New bridge",
+      "Opened November 2024"
+     ],
+     [
+      "Old bridge",
+      "Opened 21 September 2026"
+     ]
+    ]
+   }
+  }
+ ]
+}

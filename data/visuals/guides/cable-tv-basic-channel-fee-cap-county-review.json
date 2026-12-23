@@ -1,0 +1,50 @@
+{
+ "source": "1992946a978e4f8b",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "第四台收費",
+    "items": [
+     [
+      "上限",
+      "基本頻道每月 600 元"
+     ],
+     [
+      "審議",
+      "縣市政府核准費率"
+     ],
+     [
+      "裝機",
+      "主機 1,500 元上限"
+     ],
+     [
+      "復機",
+      "終止 3 個月內免費，有例外"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Cable TV fees",
+    "items": [
+     [
+      "Cap",
+      "Basic channels NT$600 a month"
+     ],
+     [
+      "Review",
+      "The county or city government approves rates"
+     ],
+     [
+      "Installation",
+      "Main set capped at NT$1,500"
+     ],
+     [
+      "Reconnection",
+      "Free within 3 months of ending, with an exception"
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "source": "bb25452f24bea53d",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "健保洗牙與牙周治療",
+    "items": [
+     [
+      "12 歲以上",
+      "每半年 1 次全口牙結石清除。"
+     ],
+     [
+      "孕婦與高風險",
+      "每 3 個月 1 次，孕婦另寫每 90 天。"
+     ],
+     [
+      "牙周治療",
+      "看 2013 年說明列的給付與不給付項目。"
+     ],
+     [
+      "被亂收費",
+      "帶收據向健保署分區業務組反映。"
+     ]
+    ]
+   },
+   "en": {
+    "title": "NHI scaling and periodontal care",
+    "items": [
+     [
+      "Aged 12 and over",
+      "One full-mouth scaling every 6 months."
+     ],
+     [
+      "Pregnant or high-risk",
+      "Every 3 months, with pregnancy also given as every 90 days."
+     ],
+     [
+      "Periodontal care",
+      "See the covered and uncovered items in the 2013 statement."
+     ],
+     [
+      "Wrongly charged",
+      "Take the receipt to the NHI regional office."
+     ]
+    ]
+   }
+  }
+ ]
+}

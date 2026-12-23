@@ -1,0 +1,50 @@
+{
+ "source": "32f4bb04ac2795e0",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "用聯合目錄找族譜",
+    "items": [
+     [
+      "查詢",
+      "不限欄位輸入姓氏和地名"
+     ],
+     [
+      "篩選",
+      "進階查詢勾選是否有影像"
+     ],
+     [
+      "記錄",
+      "看原書館藏地"
+     ],
+     [
+      "借閱",
+      "向收藏單位申請"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Finding a genealogy in the union catalogue",
+    "items": [
+     [
+      "Search",
+      "Surname and place in all fields"
+     ],
+     [
+      "Filter",
+      "Tick with images"
+     ],
+     [
+      "Note",
+      "Check the holding library"
+     ],
+     [
+      "Borrow",
+      "Ask the holding institution"
+     ]
+    ]
+   }
+  }
+ ]
+}

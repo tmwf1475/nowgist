@@ -1,0 +1,50 @@
+{
+ "source": "257f32a357a1f28e",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "換牙期補助",
+    "items": [
+     [
+      "對象",
+      "確認孩子的年齡與身分"
+     ],
+     [
+      "塗氟",
+      "帶健保卡和兒童健康手冊"
+     ],
+     [
+      "窩溝封填",
+      "6 至 12 歲，細節向衛生局確認"
+     ],
+     [
+      "個別狀況",
+      "請牙醫師檢查"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Subsidies while teeth change",
+    "items": [
+     [
+      "Group",
+      "Check the child's age and status"
+     ],
+     [
+      "Fluoride",
+      "Bring the insurance card and child health booklet"
+     ],
+     [
+      "Sealants",
+      "Ages 6 to 12, check details with the health bureau"
+     ],
+     [
+      "Individual issues",
+      "Ask a dentist"
+     ]
+    ]
+   }
+  }
+ ]
+}

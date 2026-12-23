@@ -1,0 +1,50 @@
+{
+ "source": "930834b9b7fe97fd",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "剩菜保存四步",
+    "items": [
+     [
+      "分裝",
+      "分成小份量、密封"
+     ],
+     [
+      "冷藏",
+      "2 小時內收進 0 到 7℃"
+     ],
+     [
+      "擺放",
+      "熟食上層、生食下層"
+     ],
+     [
+      "復熱",
+      "熱透，湯要滾，少重複"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Four steps for leftovers",
+    "items": [
+     [
+      "Portion",
+      "Small portions, sealed"
+     ],
+     [
+      "Chill",
+      "Into the fridge at 0 to 7°C within 2 hours"
+     ],
+     [
+      "Arrange",
+      "Cooked above, raw below"
+     ],
+     [
+      "Reheat",
+      "Right through, soup boiled, not repeatedly"
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "source": "3a512b4f7392ba45",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "參加告別式",
+    "items": [
+     [
+      "服裝",
+      "素色或深色，黑紗或素花"
+     ],
+     [
+      "致意",
+      "向遺像行禮，向家屬致唁"
+     ],
+     [
+      "安靜",
+      "肅穆靜默，不製造噪音"
+     ],
+     [
+      "以家屬為準",
+      "習俗與遺囑可以優先"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Attending a funeral",
+    "items": [
+     [
+      "Dress",
+      "Plain or dark, black band or plain flower"
+     ],
+     [
+      "Respects",
+      "Bow to the portrait, console the family"
+     ],
+     [
+      "Quiet",
+      "Solemn, no noise"
+     ],
+     [
+      "Family first",
+      "Custom and the will may prevail"
+     ]
+    ]
+   }
+  }
+ ]
+}

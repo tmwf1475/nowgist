@@ -1,0 +1,50 @@
+{
+ "source": "e8ade73c678d5897",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "雲端發票中獎後",
+    "items": [
+     [
+      "看載具",
+      "手機條碼、卡片或會員載具"
+     ],
+     [
+      "等通知",
+      "平台郵件或商家簡訊"
+     ],
+     [
+      "選管道",
+      "自動匯款、App 或實體據點"
+     ],
+     [
+      "注意期限",
+      "App 開獎次月 6 日起 3 個月"
+     ]
+    ]
+   },
+   "en": {
+    "title": "After a cloud invoice wins",
+    "items": [
+     [
+      "Check the carrier",
+      "Barcode, card or member carrier"
+     ],
+     [
+      "Watch for notices",
+      "Platform email or store text"
+     ],
+     [
+      "Pick a channel",
+      "Transfer, app or outlet"
+     ],
+     [
+      "Mind the window",
+      "App: 3 months from the 6th"
+     ]
+    ]
+   }
+  }
+ ]
+}

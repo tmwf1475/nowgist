@@ -1,0 +1,50 @@
+{
+ "source": "a5ee7441fa4da61f",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "施明德的兩個案件",
+    "items": [
+     [
+      "第一案",
+      "1962 年 6 月 16 日被捕"
+     ],
+     [
+      "出獄",
+      "1977 年 6 月 15 日刑滿"
+     ],
+     [
+      "第二案",
+      "1980 年 1 月 8 日被捕"
+     ],
+     [
+      "特赦",
+      "1990 年 5 月 21 日出獄"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Shih Ming-teh's two cases",
+    "items": [
+     [
+      "First case",
+      "Arrested 16 June 1962"
+     ],
+     [
+      "Released",
+      "15 June 1977"
+     ],
+     [
+      "Second case",
+      "Arrested 8 January 1980"
+     ],
+     [
+      "Pardon",
+      "Released 21 May 1990"
+     ]
+    ]
+   }
+  }
+ ]
+}

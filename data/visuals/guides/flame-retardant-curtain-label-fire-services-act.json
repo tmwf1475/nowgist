@@ -1,0 +1,50 @@
+{
+ "source": "355d0efa91cd9eee",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "窗簾防焰",
+    "items": [
+     [
+      "看建築",
+      "地面 11 層以上、地下建築或指定場所"
+     ],
+     [
+      "看材質",
+      "布質窗簾、2 平方公尺以上地墊"
+     ],
+     [
+      "看標示",
+      "本體顯著處要有防焰標示"
+     ],
+     [
+      "罰則",
+      "營業場所 2 萬到 30 萬元；非營業場所限期未改善同額"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Flame retardant curtains",
+    "items": [
+     [
+      "Building",
+      "11 storeys or more above ground, underground or designated"
+     ],
+     [
+      "Material",
+      "Cloth curtains, mats of 2 square metres or more"
+     ],
+     [
+      "Label",
+      "A flame retardant label on a conspicuous part"
+     ],
+     [
+      "Fines",
+      "Business premises 20,000 to 300,000; non-business the same if not improved"
+     ]
+    ]
+   }
+  }
+ ]
+}

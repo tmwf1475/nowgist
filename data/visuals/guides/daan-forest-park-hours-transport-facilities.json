@@ -1,0 +1,50 @@
+{
+ "source": "580a225704c29484",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "大安森林公園怎麼去",
+    "items": [
+     [
+      "捷運",
+      "淡水信義線大安森林公園站"
+     ],
+     [
+      "出口",
+      "2、3、4、5 號出口"
+     ],
+     [
+      "開車",
+      "地下停車場 1,452 部"
+     ],
+     [
+      "時間",
+      "全天開放"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Getting to Daan Forest Park",
+    "items": [
+     [
+      "MRT",
+      "Tamsui-Xinyi line, Daan Park station"
+     ],
+     [
+      "Exit",
+      "Exits 2, 3, 4 and 5"
+     ],
+     [
+      "By car",
+      "Underground car park, 1,452 cars"
+     ],
+     [
+      "Hours",
+      "Open all day"
+     ]
+    ]
+   }
+  }
+ ]
+}

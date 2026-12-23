@@ -81,11 +81,12 @@ describe('life categories', () => {
     expect(usedLifeGroups([{ topic: 'tax' }]).map((g) => [g.id, g.topics])).toEqual([['work-tax', ['tax']]]);
   });
   it('keeps the new domains in their own categories', () => {
-    expect(usedLifeGroups([{ topic: 'housing' }, { topic: 'senior' }, { topic: 'vehicle' }, { topic: 'disaster' }, { topic: 'pets' }]).map((g) => g.id))
-      .toEqual(['housing', 'family-admin', 'senior', 'vehicle', 'safety']);
+    expect(usedLifeGroups([{ topic: 'housing' }, { topic: 'parenting' }, { topic: 'pets' }, { topic: 'senior' }, { topic: 'vehicle' }, { topic: 'tech' }, { topic: 'disaster' }, { topic: 'culture' }]).map((g) => g.id))
+      .toEqual(['housing', 'parenting', 'family-pets', 'senior', 'vehicle', 'digital', 'safety', 'knowledge']);
   });
   it('names the category of a life guide', () => {
-    expect(lifeGroupOf({ topic: 'pets' })?.id).toBe('family-admin');
+    expect(lifeGroupOf({ topic: 'pets' })?.id).toBe('family-pets');
+    expect(lifeGroupOf({ topic: 'tech' })?.id).toBe('digital');
     expect(lifeGroupOf({ topic: 'entry' })).toBeUndefined();
   });
 });

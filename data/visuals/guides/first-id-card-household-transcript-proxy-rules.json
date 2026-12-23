@@ -1,0 +1,50 @@
+{
+ "source": "998694093b443f73",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "初領身分證",
+    "items": [
+     [
+      "滿 14 歲",
+      "有戶籍國民應申請初領"
+     ],
+     [
+      "本人親自",
+      "初領、補領不能委託"
+     ],
+     [
+      "戶籍地",
+      "第 61 條；公告例外"
+     ],
+     [
+      "戶籍謄本",
+      "任一戶政事務所，可書面委託"
+     ]
+    ]
+   },
+   "en": {
+    "title": "First ID card",
+    "items": [
+     [
+      "Age 14",
+      "Registered citizens must apply"
+     ],
+     [
+      "In person",
+      "No proxy for first or replacement"
+     ],
+     [
+      "Registered address",
+      "Article 61; announced exception"
+     ],
+     [
+      "Transcript",
+      "Any office, written proxy allowed"
+     ]
+    ]
+   }
+  }
+ ]
+}

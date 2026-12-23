@@ -1,0 +1,50 @@
+{
+ "source": "287550e5b9a9c32a",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "汽車報廢",
+    "items": [
+     [
+      "獎勵金",
+      "車齡 10 年以上 1,000 元"
+     ],
+     [
+      "殘值",
+      "回收商依車況報價"
+     ],
+     [
+      "新購減稅",
+      "2,000cc 以下非電動小客車"
+     ],
+     [
+      "舊換新減稅",
+      "10 年舊車、二親等、6 個月"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Scrapping a car",
+    "items": [
+     [
+      "Reward",
+      "NT$1,000 for 10 years or older"
+     ],
+     [
+      "Scrap value",
+      "Quoted from condition"
+     ],
+     [
+      "New purchase",
+      "Passenger car of 2,000cc or less, non-electric"
+     ],
+     [
+      "Trade-in",
+      "10-year-old car, second degree, 6 months"
+     ]
+    ]
+   }
+  }
+ ]
+}

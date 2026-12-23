@@ -1,0 +1,50 @@
+{
+ "source": "e39c700eff7247da",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "看流星雨的步驟",
+    "items": [
+     [
+      "查預報",
+      "天文館當年天象預報"
+     ],
+     [
+      "看月相",
+      "避開滿月前後"
+     ],
+     [
+      "選地點",
+      "無光害、視野遼闊"
+     ],
+     [
+      "躺下看",
+      "輻射點升起到黎明"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Steps for watching a meteor shower",
+    "items": [
+     [
+      "Check the forecast",
+      "The museum's yearly forecast"
+     ],
+     [
+      "Check the moon",
+      "Avoid full moon"
+     ],
+     [
+      "Pick a place",
+      "Dark with a wide view"
+     ],
+     [
+      "Lie back",
+      "From radiant rise to dawn"
+     ]
+    ]
+   }
+  }
+ ]
+}

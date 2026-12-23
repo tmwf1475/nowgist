@@ -1,0 +1,50 @@
+{
+ "source": "320fb10cd436d271",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "私人土地被停車",
+    "items": [
+     [
+      "看地點",
+      "是不是供公眾通行的道路"
+     ],
+     [
+      "道路上",
+      "依第 56 條由警察或稽查人員處理"
+     ],
+     [
+      "非道路",
+      "所有人依民法第 767 條、第 184 條主張"
+     ],
+     [
+      "協商不成",
+      "調解或法院"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Car on private land",
+    "items": [
+     [
+      "Location",
+      "Is it a road open to public passage"
+     ],
+     [
+      "On a road",
+      "Police or inspectors act under Article 56"
+     ],
+     [
+      "Not a road",
+      "The owner relies on Civil Code Articles 767 and 184"
+     ],
+     [
+      "Talks fail",
+      "Mediation or court"
+     ]
+    ]
+   }
+  }
+ ]
+}

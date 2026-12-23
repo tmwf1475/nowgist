@@ -1,0 +1,50 @@
+{
+ "source": "06cfdf86ec2f1b8b",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "身體狀況影響工作",
+    "items": [
+     [
+      "請假",
+      "普通傷病假，未住院 1 年內合計 30 日"
+     ],
+     [
+      "留職停薪",
+      "事假或特休抵充後仍未痊癒，最長 1 年"
+     ],
+     [
+      "職業重建",
+      "領身心障礙證明者向勞工主管機關申請"
+     ],
+     [
+      "職災復工",
+      "職能復健機構協助擬訂復工計畫"
+     ]
+    ]
+   },
+   "en": {
+    "title": "When health affects work",
+    "items": [
+     [
+      "Take leave",
+      "Ordinary sick leave, 30 days in total within 1 year if not hospitalised"
+     ],
+     [
+      "Unpaid leave",
+      "Up to 1 year if still unwell after offsetting with personal or annual leave"
+     ],
+     [
+      "Vocational rehabilitation",
+      "People with a disability certificate apply to the labour authority"
+     ],
+     [
+      "Return after injury",
+      "A functional rehabilitation body helps draw up a return-to-work plan"
+     ]
+    ]
+   }
+  }
+ ]
+}

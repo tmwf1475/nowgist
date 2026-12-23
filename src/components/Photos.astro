@@ -10,7 +10,7 @@ const credit = locale === 'en' ? 'Photo' : '照片';
   <figure class="photo">
     <img src={p.file} width={p.width} height={p.height} alt={p.alt[locale]} loading="lazy" decoding="async" />
     <figcaption>
-      {credit}: {p.creator}, <a href={p.licenseUrl} rel="noopener">{p.license}</a>, <a href={p.sourceUrl} rel="noopener">{locale === 'en' ? 'source' : '來源'}</a>
+      {credit}: {/[\u4e00-\u9fff]/.test(p.creator) ? <span lang="zh-Hant-TW">{p.creator}</span> : p.creator}, <a href={p.licenseUrl} rel="noopener">{p.license}</a>, <a href={p.sourceUrl} rel="noopener">{locale === 'en' ? 'source' : '來源'}</a>
     </figcaption>
   </figure>
 ))}

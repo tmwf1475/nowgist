@@ -1,0 +1,50 @@
+{
+ "source": "35829fcb5c48f18e",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "參觀九龍寨城公園",
+    "items": [
+     [
+      "到達",
+      "港鐵宋皇臺站 B3 出口"
+     ],
+     [
+      "進園",
+      "每日 6:30 到 23:00，免費"
+     ],
+     [
+      "領籌號",
+      "衙門前詢問處，8:45 或 13:45 起"
+     ],
+     [
+      "看展",
+      "按籌號時間入場"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Visiting Kowloon Walled City Park",
+    "items": [
+     [
+      "Arrive",
+      "MRT Sung Wong Toi exit B3"
+     ],
+     [
+      "Enter",
+      "Daily 6:30 to 23:00, free"
+     ],
+     [
+      "Get a ticket",
+      "Counter by the yamen from 8:45 or 13:45"
+     ],
+     [
+      "See the show",
+      "Enter at the ticket time"
+     ]
+    ]
+   }
+  }
+ ]
+}

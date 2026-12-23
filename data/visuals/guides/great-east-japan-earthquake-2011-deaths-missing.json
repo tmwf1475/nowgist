@@ -1,0 +1,50 @@
+{
+ "source": "c6b7c3f9aea40823",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "東日本大震災的數字",
+    "items": [
+     [
+      "地震",
+      "2011年3月11日，規模9.0"
+     ],
+     [
+      "海嘯",
+      "約30分鐘後第一波到達"
+     ],
+     [
+      "全國",
+      "死亡19,787人、行方不明2,549人"
+     ],
+     [
+      "宮城縣",
+      "死亡10,571人、行方不明1,215人"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Figures for the Great East Japan Earthquake",
+    "items": [
+     [
+      "Earthquake",
+      "11 March 2011, magnitude 9.0"
+     ],
+     [
+      "Tsunami",
+      "First wave about 30 minutes later"
+     ],
+     [
+      "Nationwide",
+      "19,787 dead and 2,549 missing"
+     ],
+     [
+      "Miyagi",
+      "10,571 dead and 1,215 missing"
+     ]
+    ]
+   }
+  }
+ ]
+}

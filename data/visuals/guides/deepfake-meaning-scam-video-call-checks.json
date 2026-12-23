@@ -1,0 +1,50 @@
+{
+ "source": "601321f9c6dd5ccd",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "遇到疑似深偽",
+    "items": [
+     [
+      "測試",
+      "請對方轉頭、在臉前揮手"
+     ],
+     [
+      "密語",
+      "問家人約好的通關密語"
+     ],
+     [
+      "聯繫",
+      "用其他方式聯繫當事親友"
+     ],
+     [
+      "查證",
+      "撥打 165 反詐騙諮詢專線"
+     ]
+    ]
+   },
+   "en": {
+    "title": "When you suspect a deepfake",
+    "items": [
+     [
+      "Test",
+      "Ask them to turn their head or wave a hand in front of the face"
+     ],
+     [
+      "Code phrase",
+      "Ask the code phrase agreed with family"
+     ],
+     [
+      "Contact",
+      "Contact the relative by another means"
+     ],
+     [
+      "Verify",
+      "Call the 165 anti-fraud hotline"
+     ]
+    ]
+   }
+  }
+ ]
+}

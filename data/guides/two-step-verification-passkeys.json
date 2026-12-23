@@ -3,7 +3,7 @@
  "title": "兩步驟驗證和密碼金鑰（Passkey）怎麼設？遺失手機怎麼辦",
  "description": "依 Google 帳戶說明整理兩步驟驗證的方式、密碼金鑰的用法與限制、備用碼、電話號碼信任期。",
  "region": "台灣",
- "topic": "fraud",
+ "topic": "tech",
  "checked": "2026-12-18",
  "summary": [
   "兩步驟驗證讓密碼外洩時多一層保護。",

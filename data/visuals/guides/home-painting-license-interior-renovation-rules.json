@@ -1,0 +1,50 @@
+{
+ "source": "f14274615f54fcdf",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "室內裝修",
+    "items": [
+     [
+      "定義",
+      "天花板、內部牆面、固定隔屏、分間牆"
+     ],
+     [
+      "審查",
+      "供公眾使用建築物要申請審查許可"
+     ],
+     [
+      "業者",
+      "由內政部登記許可的室內裝修從業者辦理"
+     ],
+     [
+      "高處",
+      "雇主對 2 公尺以上作業要設工作台"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Interior renovation",
+    "items": [
+     [
+      "Definition",
+      "Ceilings, interior walls, fixed screens, partition walls"
+     ],
+     [
+      "Review",
+      "Buildings for public use need approval"
+     ],
+     [
+      "Firm",
+      "Done by a practitioner registered with the Ministry of the Interior"
+     ],
+     [
+      "At height",
+      "Employers set up a platform for work 2 metres or more up"
+     ]
+    ]
+   }
+  }
+ ]
+}

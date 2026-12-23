@@ -1,0 +1,50 @@
+{
+ "source": "16af90e4cff061bd",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "新莊戶政事務所",
+    "items": [
+     [
+      "時間",
+      "星期一至五，8 時至 17 時 30 分。"
+     ],
+     [
+      "據點",
+      "本所在中華路，福營辦事處在四維路。"
+     ],
+     [
+      "捷運",
+      "本所新莊站 1 號出口，福營丹鳳站 2 號出口。"
+     ],
+     [
+      "分機",
+      "各課分機看官網業務職掌頁。"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Xinzhuang Household Registration Office",
+    "items": [
+     [
+      "Hours",
+      "Monday to Friday, 8:00 to 17:30."
+     ],
+     [
+      "Offices",
+      "Main office on Zhonghua Rd., Fuying branch on Siwei Rd."
+     ],
+     [
+      "MRT",
+      "Main office Xinzhuang exit 1, Fuying branch Danfeng exit 2."
+     ],
+     [
+      "Extensions",
+      "See the duties page for each section."
+     ]
+    ]
+   }
+  }
+ ]
+}

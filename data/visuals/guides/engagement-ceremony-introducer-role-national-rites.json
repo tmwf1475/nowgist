@@ -1,0 +1,50 @@
+{
+ "source": "6a0202e87a0d3582",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "訂婚到結婚",
+    "items": [
+     [
+      "訂婚禮",
+      "雙方家長、訂婚人、介紹人及親友代表"
+     ],
+     [
+      "婚禮儀式",
+      "共 24 項，介紹人就位、用印、致祝詞"
+     ],
+     [
+      "法律婚約",
+      "民法第 972 條，未滿 17 歲不得訂婚約"
+     ],
+     [
+      "結婚登記",
+      "書面、2 人以上證人，向戶政機關登記"
+     ]
+    ]
+   },
+   "en": {
+    "title": "From engagement to marriage",
+    "items": [
+     [
+      "Engagement ceremony",
+      "Parents, couple, introducer and representatives"
+     ],
+     [
+      "Wedding ceremony",
+      "24 steps; the introducer takes a place, signs and speaks"
+     ],
+     [
+      "Betrothal in law",
+      "Civil Code Article 972; no betrothal under 17"
+     ],
+     [
+      "Registration",
+      "In writing, 2 or more witnesses, registered at the office"
+     ]
+    ]
+   }
+  }
+ ]
+}

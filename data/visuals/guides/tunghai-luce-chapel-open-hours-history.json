@@ -1,0 +1,50 @@
+{
+ "source": "d837f0c7460d925f",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "路思義教堂",
+    "items": [
+     [
+      "慕光時刻",
+      "平日 4 到 6 點、週日 2:30 到 6 點"
+     ],
+     [
+      "暫停",
+      "12/18、12/24、1/1 與停班停課日"
+     ],
+     [
+      "崇拜",
+      "週日 9:00 與 11:00"
+     ],
+     [
+      "設計",
+      "貝聿銘與陳其寬"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Luce Chapel",
+    "items": [
+     [
+      "Twilight Hour",
+      "4 to 6 pm weekdays, 2:30 to 6 pm Sunday"
+     ],
+     [
+      "Closures",
+      "12/18, 12/24, 1/1 and suspension days"
+     ],
+     [
+      "Worship",
+      "Sunday 9:00 and 11:00"
+     ],
+     [
+      "Design",
+      "I. M. Pei and Chen Chi-kwan"
+     ]
+    ]
+   }
+  }
+ ]
+}

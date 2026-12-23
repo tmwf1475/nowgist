@@ -1,0 +1,50 @@
+{
+ "source": "adacfa6ddaf13e0c",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "中壢戶政辦結婚登記",
+    "items": [
+     [
+      "定日期",
+      "想生效的那一天"
+     ],
+     [
+      "假日的話",
+      "前 3 個辦公日內先辦"
+     ],
+     [
+      "平日預約",
+      "分機 130 或網路預約"
+     ],
+     [
+      "備文件",
+      "書約、身分證、戶口名簿、相片"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Marriage registration at Zhongli",
+    "items": [
+     [
+      "Pick the date",
+      "The day you want it to take effect"
+     ],
+     [
+      "If a weekend",
+      "Register within 3 working days before"
+     ],
+     [
+      "Weekday booking",
+      "Extension 130 or online"
+     ],
+     [
+      "Documents",
+      "Agreement, ID cards, certificates, photos"
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "source": "37c274a4232c0d12",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "看懂飲料標示",
+    "items": [
+     [
+      "找標示",
+      "菜單、杯身或店內告示"
+     ],
+     [
+      "看杯型",
+      "每個杯型各自標總量"
+     ],
+     [
+      "看顏色",
+      "紅 201、黃 101 到 200、綠 100"
+     ],
+     [
+      "算全天",
+      "衛福部引用每日 300 毫克以下"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Reading drink labels",
+    "items": [
+     [
+      "Find the label",
+      "Menu, cup or shop notice"
+     ],
+     [
+      "Check the size",
+      "Each size has its own total"
+     ],
+     [
+      "Read the colour",
+      "Red 201, yellow 101 to 200, green 100"
+     ],
+     [
+      "Add up the day",
+      "Ministry cites 300 milligrams or less a day"
+     ]
+    ]
+   }
+  }
+ ]
+}

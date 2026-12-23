@@ -1,0 +1,50 @@
+{
+ "source": "0a3cc7686d95c58d",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "用信用卡搭北捷",
+    "items": [
+     [
+      "選方式",
+      "要優惠就用悠遊卡"
+     ],
+     [
+      "設定",
+      "iPhone 可設快速模式"
+     ],
+     [
+      "感應",
+      "刷「信用卡感應區」"
+     ],
+     [
+      "出站",
+      "同一張卡、同一支手機"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Riding Taipei Metro with a credit card",
+    "items": [
+     [
+      "Choose",
+      "Use an EasyCard if you want discounts"
+     ],
+     [
+      "Set up",
+      "An iPhone can use express mode"
+     ],
+     [
+      "Tap",
+      "Tap the credit card reader"
+     ],
+     [
+      "Exit",
+      "Use the same card and the same phone"
+     ]
+    ]
+   }
+  }
+ ]
+}

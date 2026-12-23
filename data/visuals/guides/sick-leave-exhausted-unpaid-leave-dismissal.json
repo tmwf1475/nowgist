@@ -1,0 +1,50 @@
+{
+ "source": "930257eede24c2ea",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "病假用完之後",
+    "items": [
+     [
+      "病假",
+      "未住院 30 日、住院 1 年"
+     ],
+     [
+      "抵充",
+      "用事假或特休"
+     ],
+     [
+      "留停",
+      "最長 1 年，可續保勞保"
+     ],
+     [
+      "資遣",
+      "第 11 條事由沒有「生病」"
+     ]
+    ]
+   },
+   "en": {
+    "title": "After sick leave runs out",
+    "items": [
+     [
+      "Sick leave",
+      "30 days, or 1 year with hospital"
+     ],
+     [
+      "Top up",
+      "Personal or annual leave"
+     ],
+     [
+      "Unpaid leave",
+      "Up to 1 year, insurance can continue"
+     ],
+     [
+      "Dismissal",
+      "Article 11 does not list illness"
+     ]
+    ]
+   }
+  }
+ ]
+}

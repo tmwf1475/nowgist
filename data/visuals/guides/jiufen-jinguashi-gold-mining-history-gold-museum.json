@@ -1,0 +1,50 @@
+{
+ "source": "4249704b76f15aa5",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "九份與金瓜石採金史",
+    "items": [
+     [
+      "1890年",
+      "基隆河發現沙金"
+     ],
+     [
+      "1893年",
+      "九份山發現小金瓜"
+     ],
+     [
+      "1971年",
+      "九份採金結束"
+     ],
+     [
+      "1987年",
+      "金瓜石採金結束"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Gold mining at Jiufen and Jinguashi",
+    "items": [
+     [
+      "1890",
+      "Gold dust in the Keelung River"
+     ],
+     [
+      "1893",
+      "Little Golden Melon found"
+     ],
+     [
+      "1971",
+      "Mining ends at Jiufen"
+     ],
+     [
+      "1987",
+      "Mining ends at Jinguashi"
+     ]
+    ]
+   }
+  }
+ ]
+}

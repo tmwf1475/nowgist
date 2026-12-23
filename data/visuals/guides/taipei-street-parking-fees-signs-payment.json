@@ -1,0 +1,50 @@
+{
+ "source": "23bdedde81d346c8",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "臺北路邊停車繳費|Paying for Taipei street parking",
+    "items": [
+     [
+      "看牌面",
+      "收費時間與費率"
+     ],
+     [
+      "拿單",
+      "智慧停車單 QR Code"
+     ],
+     [
+      "繳費",
+      "App 95 折、超商、停車場"
+     ],
+     [
+      "逾期",
+      "進入催追繳程序"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Paying for Taipei street parking",
+    "items": [
+     [
+      "Read the sign",
+      "Charging times and rates"
+     ],
+     [
+      "Get the slip",
+      "The smart parking slip QR code"
+     ],
+     [
+      "Pay",
+      "App (pay 95% of the fee), convenience stores, car parks"
+     ],
+     [
+      "Overdue",
+      "Goes into reminder and recovery"
+     ]
+    ]
+   }
+  }
+ ]
+}

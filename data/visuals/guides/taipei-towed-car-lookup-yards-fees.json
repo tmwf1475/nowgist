@@ -1,0 +1,50 @@
+{
+ "source": "7da689a91c5c4074",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "臺北拖吊",
+    "items": [
+     [
+      "查詢",
+      "地面書寫、1999、查詢系統"
+     ],
+     [
+      "領車",
+      "行照、駕照，繳移置保管費"
+     ],
+     [
+      "費用",
+      "汽車 1,500 元、機車 200 元起"
+     ],
+     [
+      "逾期",
+      "公告一個月後拍賣"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Taipei towing",
+    "items": [
+     [
+      "Look up",
+      "Ground marking, 1999, lookup system"
+     ],
+     [
+      "Collect",
+      "Licences and fees"
+     ],
+     [
+      "Fees",
+      "Car 1,500, scooter 200"
+     ],
+     [
+      "Overdue",
+      "Auction after one month's notice"
+     ]
+    ]
+   }
+  }
+ ]
+}

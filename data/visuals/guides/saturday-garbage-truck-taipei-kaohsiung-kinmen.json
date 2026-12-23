@@ -1,0 +1,50 @@
+{
+ "source": "d40e331225ad66f5",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "週六倒垃圾前",
+    "items": [
+     [
+      "看縣市",
+      "台北週三日停，金門週三六停"
+     ],
+     [
+      "查路線",
+      "用查詢系統或 APP"
+     ],
+     [
+      "看公告",
+      "連假颱風另行公告"
+     ],
+     [
+      "備好袋",
+      "台北用專用垃圾袋"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Before putting out garbage on Saturday",
+    "items": [
+     [
+      "Check the area",
+      "Taipei skips Wed and Sun, Kinmen skips Wed and Sat"
+     ],
+     [
+      "Look up the route",
+      "Use the look-up system or app"
+     ],
+     [
+      "Check notices",
+      "Holidays and typhoons get separate notices"
+     ],
+     [
+      "Prepare bags",
+      "Taipei uses the special bags"
+     ]
+    ]
+   }
+  }
+ ]
+}

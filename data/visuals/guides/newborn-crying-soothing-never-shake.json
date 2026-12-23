@@ -1,0 +1,50 @@
+{
+ "source": "c08602012a15acd4",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "寶寶哭了怎麼辦",
+    "items": [
+     [
+      "細心",
+      "看餓、濕、熱、發燒"
+     ],
+     [
+      "耐心",
+      "輕聲說話、抱著走、拍背"
+     ],
+     [
+      "安心",
+      "貼左胸聽心跳、陪伴"
+     ],
+     [
+      "不搖晃",
+      "不用力搖晃、旋轉、拋接"
+     ]
+    ]
+   },
+   "en": {
+    "title": "What to do when a baby cries",
+    "items": [
+     [
+      "Observe",
+      "Check hunger, wetness, heat, fever"
+     ],
+     [
+      "Soothe",
+      "Speak softly, walk while holding, pat the back"
+     ],
+     [
+      "Reassure",
+      "Hold to the left chest, stay close"
+     ],
+     [
+      "Never shake",
+      "No hard shaking, spinning or tossing"
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "source": "800d888d95638208",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "攜碼流程",
+    "items": [
+     [
+      "申請",
+      "向新業者遞申請書"
+     ],
+     [
+      "約定",
+      "約改接日期時間"
+     ],
+     [
+      "通報",
+      "至遲 4 個完整工作日前"
+     ],
+     [
+      "完成",
+      "改接前原服務不中斷"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Porting your number",
+    "items": [
+     [
+      "Apply",
+      "Submit to the new carrier"
+     ],
+     [
+      "Agree",
+      "Set the switch date and time"
+     ],
+     [
+      "Notify",
+      "At least 4 full working days before"
+     ],
+     [
+      "Done",
+      "Old service runs until the switch"
+     ]
+    ]
+   }
+  }
+ ]
+}

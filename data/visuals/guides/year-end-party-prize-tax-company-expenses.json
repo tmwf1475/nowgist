@@ -1,0 +1,50 @@
+{
+ "source": "61953afa36907ed6",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "尾牙中獎的稅",
+    "items": [
+     [
+      "分類",
+      "機會中獎所得"
+     ],
+     [
+      "扣繳",
+      "居住者 10%、非居住者 20%"
+     ],
+     [
+      "免扣",
+      "稅額不超過 2,000 元"
+     ],
+     [
+      "申報",
+      "2 月 10 日前給憑單，5 月併入報稅"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Tax on year-end party prizes",
+    "items": [
+     [
+      "Class",
+      "Games of chance"
+     ],
+     [
+      "Withholding",
+      "10% resident, 20% non-resident"
+     ],
+     [
+      "No withholding",
+      "Tax of NT$2,000 or less"
+     ],
+     [
+      "Filing",
+      "Slip by 10 February, include in the May return"
+     ]
+    ]
+   }
+  }
+ ]
+}

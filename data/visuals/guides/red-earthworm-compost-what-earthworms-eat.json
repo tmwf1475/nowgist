@@ -1,0 +1,50 @@
+{
+ "source": "8408e5530d676f4d",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "紅蚯蚓堆肥",
+    "items": [
+     [
+      "鋪底",
+      "基本材料 10 到 15 公分、水分約 40%"
+     ],
+     [
+      "放蚯蚓",
+      "約 1 公斤，蓋紙板遮光"
+     ],
+     [
+      "餵廚餘",
+      "一星期後開始，蓋薄層材料"
+     ],
+     [
+      "收成",
+      "3 到 4 個月後挖下層蚓糞土"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Red worm compost",
+    "items": [
+     [
+      "Base",
+      "10 to 15 cm of material at about 40% moisture"
+     ],
+     [
+      "Worms",
+      "About 1 kg, covered against light"
+     ],
+     [
+      "Scraps",
+      "Start after a week, cover thinly"
+     ],
+     [
+      "Harvest",
+      "Dig castings after 3 to 4 months"
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "source": "8a4599f9533c89b6",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "分辨雙子葉與單子葉",
+    "items": [
+     [
+      "子葉",
+      "雙子葉二枚、單子葉一枚"
+     ],
+     [
+      "葉脈",
+      "網狀脈對平行脈"
+     ],
+     [
+      "維管束",
+      "環狀排列對散生"
+     ],
+     [
+      "根",
+      "軸根對鬚根"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Telling dicots from monocots",
+    "items": [
+     [
+      "Cotyledons",
+      "Dicots two, monocots one"
+     ],
+     [
+      "Veins",
+      "Net versus parallel"
+     ],
+     [
+      "Bundles",
+      "Ring versus scattered"
+     ],
+     [
+      "Roots",
+      "Taproot versus fibrous"
+     ]
+    ]
+   }
+  }
+ ]
+}

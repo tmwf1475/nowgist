@@ -1,0 +1,50 @@
+{
+ "source": "0d03e63624571813",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "副食品的順序與份量",
+    "items": [
+     [
+      "準備",
+      "滿6個月，脖子挺、能扶坐"
+     ],
+     [
+      "開始",
+      "米精米粉，一次一種"
+     ],
+     [
+      "6到9個月",
+      "一天2到3次，泥狀"
+     ],
+     [
+      "9到12個月",
+      "一天3到4次，剁碎"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Solid food: order and portions",
+    "items": [
+     [
+      "Ready",
+      "6 months, steady neck, sits with support"
+     ],
+     [
+      "Start",
+      "Rice cereal, one food at a time"
+     ],
+     [
+      "6 to 9 months",
+      "2 to 3 times a day, purées"
+     ],
+     [
+      "9 to 12 months",
+      "3 to 4 times a day, chopped"
+     ]
+    ]
+   }
+  }
+ ]
+}

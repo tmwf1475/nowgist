@@ -1,0 +1,50 @@
+{
+ "source": "b6487c3edd7eebba",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "失業期間的就保給付",
+    "items": [
+     [
+      "離職",
+      "拿離職證明、確認原因"
+     ],
+     [
+      "登記",
+      "2 年內到就業服務站"
+     ],
+     [
+      "給付",
+      "失業給付或職訓津貼 60%"
+     ],
+     [
+      "健保",
+      "領給付期間補助自付保費"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Employment insurance while unemployed",
+    "items": [
+     [
+      "Leave",
+      "Get proof and check the reason"
+     ],
+     [
+      "Register",
+      "At a job centre within 2 years"
+     ],
+     [
+      "Benefit",
+      "60% unemployment or training pay"
+     ],
+     [
+      "Health",
+      "Own premium covered while paid"
+     ]
+    ]
+   }
+  }
+ ]
+}

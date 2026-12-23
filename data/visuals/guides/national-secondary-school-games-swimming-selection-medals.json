@@ -1,0 +1,50 @@
+{
+ "source": "387b4cebd25cc649",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "全中運游泳之路",
+    "items": [
+     [
+      "縣市選拔",
+      "地方政府指定一次選拔賽"
+     ],
+     [
+      "達標",
+      "成績依游泳技術手冊"
+     ],
+     [
+      "報名",
+      "第二梯次，每項最多 6 人"
+     ],
+     [
+      "計分",
+      "金銀銅換算 4、2、1 分"
+     ]
+    ]
+   },
+   "en": {
+    "title": "The road to Games swimming",
+    "items": [
+     [
+      "Local trials",
+      "One designated local meet"
+     ],
+     [
+      "Qualify",
+      "Times per the swimming manual"
+     ],
+     [
+      "Enter",
+      "Second round, up to 6 per event"
+     ],
+     [
+      "Score",
+      "Gold, silver, bronze = 4, 2, 1 points"
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "source": "4fa388fb225819dd",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "臺北大學臺北校區住宿",
+    "items": [
+     [
+      "申請",
+      "線上申請加親簽紙本"
+     ],
+     [
+      "分配",
+      "資格順序和抽籤"
+     ],
+     [
+      "繳費",
+      "住宿費和 2,000 元保證金"
+     ],
+     [
+      "電費",
+      "每學期另計"
+     ]
+    ]
+   },
+   "en": {
+    "title": "NTPU Taipei campus dormitory",
+    "items": [
+     [
+      "Apply",
+      "Online application plus a signed paper form"
+     ],
+     [
+      "Allocation",
+      "Eligibility order and a draw"
+     ],
+     [
+      "Pay",
+      "Dorm fee and the NT$2,000 deposit"
+     ],
+     [
+      "Electricity",
+      "Charged separately each semester"
+     ]
+    ]
+   }
+  }
+ ]
+}

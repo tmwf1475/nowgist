@@ -1,0 +1,50 @@
+{
+ "source": "8144207ee79eba49",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "價格標示制",
+    "items": [
+     [
+      "看店型",
+      "大型、準大型店鋪，或傳統市場"
+     ],
+     [
+      "售價",
+      "33㎡、17㎡ 門檻與大型店鋪"
+     ],
+     [
+      "單位價格",
+      "論重量的農產品每 100g"
+     ],
+     [
+      "例外",
+      "30g 以下、500 원以下可不標"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Price indication",
+    "items": [
+     [
+      "Shop type",
+      "Large, quasi-large or traditional market"
+     ],
+     [
+      "Selling price",
+      "33 and 17 square metre thresholds and large stores"
+     ],
+     [
+      "Unit price",
+      "Farm produce by weight per 100 g"
+     ],
+     [
+      "Exceptions",
+      "30 g or less, 500 won or less may be exempt"
+     ]
+    ]
+   }
+  }
+ ]
+}

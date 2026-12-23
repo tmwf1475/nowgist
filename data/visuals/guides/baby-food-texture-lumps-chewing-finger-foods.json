@@ -1,0 +1,50 @@
+{
+ "source": "551b3dbdbd21e4cf",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "從泥到手指食物",
+    "items": [
+     [
+      "質地",
+      "由稀到稠，先液體再泥狀"
+     ],
+     [
+      "第 34 週",
+      "有顆粒但不太硬，叉子壓碎"
+     ],
+     [
+      "9 到 10 個月",
+      "一口大小軟食，手抓"
+     ],
+     [
+      "1 歲後",
+      "以固體食物為主"
+     ]
+    ]
+   },
+   "en": {
+    "title": "From purée to finger foods",
+    "items": [
+     [
+      "Texture",
+      "Thin to thick, liquids then purée"
+     ],
+     [
+      "Week 34",
+      "Lumps not too hard, mashed with a fork"
+     ],
+     [
+      "9 to 10 months",
+      "Soft bite-sized food held in the hand"
+     ],
+     [
+      "After 1 year",
+      "Solid food comes first"
+     ]
+    ]
+   }
+  }
+ ]
+}

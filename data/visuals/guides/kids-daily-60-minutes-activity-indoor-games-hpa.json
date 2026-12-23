@@ -1,0 +1,50 @@
+{
+ "source": "5112d6bb1105c903",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "孩子每天動 60 分鐘",
+    "items": [
+     [
+      "目標",
+      "每天 60 分鐘、每週 420 分鐘"
+     ],
+     [
+      "拆段",
+      "每次 20 分鐘分 3 次"
+     ],
+     [
+      "搭配",
+      "有氧、加強度、強化骨骼"
+     ],
+     [
+      "在家",
+      "呼拉圈、踢毽子、家事"
+     ]
+    ]
+   },
+   "en": {
+    "title": "60 minutes of activity a day for children",
+    "items": [
+     [
+      "Goal",
+      "60 minutes a day, 420 a week"
+     ],
+     [
+      "Split",
+      "3 sessions of 20 minutes"
+     ],
+     [
+      "Mix",
+      "Aerobic, intensity, bone strength"
+     ],
+     [
+      "At home",
+      "Hula hoop, shuttlecock, chores"
+     ]
+    ]
+   }
+  }
+ ]
+}

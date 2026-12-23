@@ -1,0 +1,50 @@
+{
+ "source": "665c0c4ac2bc2162",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "兩份工作的保險",
+    "items": [
+     [
+      "看單位",
+      "兩家各是不是勞保強制投保單位。"
+     ],
+     [
+      "勞保",
+      "兩家都是強制單位就分別加保。"
+     ],
+     [
+      "就保",
+      "可擇一或同時參加，擇一以書面說明。"
+     ],
+     [
+      "職災",
+      "有登記或稅籍的雇主就要投保，保費由投保單位負擔。"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Insurance for two jobs",
+    "items": [
+     [
+      "Check each employer",
+      "Is each employer a compulsory labor insurance unit?"
+     ],
+     [
+      "Labor insurance",
+      "If both are compulsory units, each enrols you."
+     ],
+     [
+      "Employment insurance",
+      "One or both; if one, state it in writing."
+     ],
+     [
+      "Occupational accident",
+      "A registered or tax-registered employer enrols you, and the insuring unit pays."
+     ]
+    ]
+   }
+  }
+ ]
+}
