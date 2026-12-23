@@ -1,5 +1,5 @@
 {
- "source": "054cab7608b0fea8",
+ "source": "61953afa36907ed6",
  "visuals": [
   {
    "type": "flow",
@@ -20,7 +20,7 @@
      ],
      [
       "申報",
-      "1 月底前列單，2 月 10 日前給憑單"
+      "2 月 10 日前給憑單，5 月併入報稅"
      ]
     ]
    },
@@ -40,8 +40,8 @@
       "Tax of NT$2,000 or less"
      ],
      [
-      "Reporting",
-      "By end of January, slip by 10 February"
+      "Filing",
+      "Slip by 10 February, include in the May return"
      ]
     ]
    }
