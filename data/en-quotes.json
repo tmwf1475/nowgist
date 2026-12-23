@@ -9886,5 +9886,11 @@
  "查無資料": "No data found",
  "6～9個月寶寶吃副食物的重點及原則": "Key points and principles for a baby eating complementary food at 6 to 9 months",
  "9～12個月寶寶吃副食物的重點及原則": "Key points and principles for a baby eating complementary food at 9 to 12 months",
- "當媽咪在餵寶寶吃副食品時，他卻伸出小手來想要抓住湯匙？還想自己用手抓食物？提醒媽咪，這代表是時候給他「手指食物」了": "When a baby reaches out for the spoon during feeding or tries to grab food by hand, it is time for finger foods"
+ "當媽咪在餵寶寶吃副食品時，他卻伸出小手來想要抓住湯匙？還想自己用手抓食物？提醒媽咪，這代表是時候給他「手指食物」了": "When a baby reaches out for the spoon during feeding or tries to grab food by hand, it is time for finger foods",
+ "一、用戶得要求提供號碼可攜服務。": "1. The user may request number portability.",
+ "二、移入經營者應與攜碼用戶協調訂定預定移轉改接日期及時間。": "2. The incoming operator must agree the planned switch-over date and time with the porting user.",
+ "四、移出經營者於收到前款資料後，應向移入經營者確認移轉改接之日期及時間": "4. After receiving the data in the previous item, the outgoing operator must confirm the switch-over date and time with the incoming operator",
+ "六、移轉改接作業完成後，移入經營者應通報集中式資料庫管理者及通訊監察執行機關。": "6. After the switch-over is completed the incoming operator must notify the centralised database administrator and the communications surveillance authority.",
+ "七、有欠費、違反法令或違反服務契約之情事遭停止通信之用戶，移出經營者得拒絕提供號碼可攜服務。": "7. For a user whose service has been stopped for arrears, breaking the law or breaching the service contract, the outgoing operator may refuse to provide number portability.",
+ "移出經營者得於該用戶履行返還提前退租或終止契約之約定補貼款後，提供號碼可攜服務。": "The outgoing operator may provide number portability after the user repays the subsidy agreed for early lease termination or contract termination."
 }
