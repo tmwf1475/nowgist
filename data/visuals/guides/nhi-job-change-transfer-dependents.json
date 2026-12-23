@@ -1,5 +1,5 @@
 {
- "source": "45e25c65f3c897a6",
+ "source": "7334c52b68003ec8",
  "visuals": [
   {
    "type": "flow",
@@ -25,23 +25,23 @@
     ]
    },
    "en": {
-    "title": "Keeping health cover when changing jobs",
+    "title": "Health insurance when changing jobs",
     "items": [
      [
-      "Leave",
-      "Old employer withdraws you within 3 days"
+      "Leaving",
+      "Old employer files withdrawal within 3 days"
      ],
      [
       "Gap",
-      "Join family or the district office"
+      "Depend on family or enrol at the district office"
      ],
      [
-      "Start",
-      "New employer enrols you within 3 days"
+      "Starting",
+      "New employer files enrolment within 3 days"
      ],
      [
-      "Dependents",
-      "Give their list to the new employer"
+      "Dependants",
+      "Give the new employer the list"
      ]
     ]
    }
