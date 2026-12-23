@@ -1,5 +1,5 @@
 {
- "source": "04e07a6662e25dcb",
+ "source": "6c47b3dfef445294",
  "visuals": [
   {
    "type": "flow",
@@ -7,20 +7,20 @@
     "title": "住宿式補助申請",
     "items": [
      [
-      "評估",
-      "長照需要等級 4 級以上或中度身障證明"
+      "資格",
+      "長照需要等級 4 級以上，或持中度以上身心障礙證明"
      ],
      [
       "入住",
-      "當月住滿日曆天數二分之一算 1 個月"
+      "當月入住達日曆天數二分之一以上認列 1 個月"
      ],
      [
       "申請",
-      "9 月 14 日起向縣市政府"
+      "2026 年 9 月 14 日起受理，申請書見長照專區"
      ],
      [
-      "撥款",
-      "每月最高 1 萬 5,000 元，分 2 次撥"
+      "撥付",
+      "地方政府上、下半年分 2 次檢核撥付"
      ]
     ]
    },
@@ -28,20 +28,20 @@
     "title": "Applying for the residential subsidy",
     "items": [
      [
-      "Assess",
-      "Care level 4 or above, or a moderate disability certificate"
+      "Eligibility",
+      "Long-term care need level 4 or above, or a moderate or higher disability certificate"
      ],
      [
-      "Live there",
-      "Half the days of a month counts as 1 month"
+      "Stay",
+      "Half or more of the calendar days of a month counts as 1 month"
      ],
      [
       "Apply",
-      "To the local government from 14 September"
+      "Open from 14 September 2026, form on the long-term care portal"
      ],
      [
-      "Paid",
-      "Up to NT$15,000 a month, in 2 instalments"
+      "Payment",
+      "Local governments check and pay in 2 instalments, first and second half of the year"
      ]
     ]
    }
