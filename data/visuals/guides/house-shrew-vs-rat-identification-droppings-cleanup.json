@@ -1,5 +1,5 @@
 {
- "source": "a24659247058b77f",
+ "source": "410002c733af1af4",
  "visuals": [
   {
    "type": "flow",
@@ -7,8 +7,8 @@
     "title": "家裡看到「老鼠」時",
     "items": [
      [
-      "看外觀",
-      "吻部尖長、耳殼裸露是臭鼩"
+      "確認動物",
+      "錢鼠是臭鼩，屬食蟲目不是囓齒目"
      ],
      [
       "斷食物",
@@ -25,22 +25,22 @@
     ]
    },
    "en": {
-    "title": "When you see a rodent at home",
+    "title": "When you see a rat at home",
     "items": [
      [
-      "Look closely",
-      "Pointed snout and bare ears mean a shrew"
+      "Know the animal",
+      "The money rat is the house shrew, an insectivore not a rodent"
      ],
      [
-      "Remove food",
-      "Store food waste and pet food"
+      "Cut off food",
+      "Store kitchen waste and feed"
      ],
      [
       "Protect yourself",
       "Mask, gloves, open windows"
      ],
      [
-      "Disinfect",
+      "Disinfect and clean",
       "Diluted bleach, then seal and discard"
      ]
     ]

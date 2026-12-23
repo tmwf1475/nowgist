@@ -1,5 +1,5 @@
 {
- "source": "ceeb72c8b65d12d8",
+ "source": "9ed566df260b10b6",
  "text": [
   "Using mobile data abroad without bill shock: the 5,000 dollar alert, automatic switch-off on return and renting a Wi-Fi router",
   "From the Consumer Protection Committee's Q and A: carriers' roaming alert limit, automatic switch-off on your return and locking to partner networks, what to check before you go, and what to watch when renting a pocket Wi-Fi router.",
@@ -23,21 +23,18 @@
   "Check the roaming rates with your carrier, as rates differ between carriers.",
   "Check that your phone supports the network frequencies of carriers in the destination country, and ask the carrier to help with settings or give instructions if needed.",
   "If you want a different alert amount, ask the carrier to agree one with you.",
-  "The Q and A does not compare carriers or plans on price and neither does this guide. Travel eSIMs and other ways to get online are not mentioned in it; if you use one, read the provider's terms for the countries covered, the data allowance and refunds.",
+  "The Q&A does not compare the prices of operators or plans, and neither does this guide; ask your telecom operator for the actual rates and alert-limit setting.",
   "While abroad",
   "Watch for the carrier's roaming reminders and usage alert texts.",
   "Check that your phone shows the partner network of your home carrier; if not, turn roaming data off first and contact your carrier.",
   "Turn off syncing so that automatic app or software updates do not use up data and add roaming charges.",
-  "Another committee Q and A on smartphone security says to install updates as soon as they are released, consider anti-virus software, avoid apps of unknown origin, avoid links from unknown sources and turn off services you do not need. Updating at home on Wi-Fi before the trip also keeps updates off your roaming data.",
   "Renting a pocket Wi-Fi router",
   "The committee says a Wi-Fi router can be shared by several devices and is usually charged at a fixed daily rate, which makes spending easier to control. It advises doing homework first: gather rental information from Taiwanese providers and look at charges, service quality and offers; apply with plenty of time to avoid rush fees or stock running out; read the provider's notes on coverage, data caps, fair use terms, connection speed and technical support; and follow the pick-up and return method and deadlines, checking the device for damage when it arrives.",
   "If the device is damaged or lost during the rental, you may have to pay heavy compensation.",
-  "Scope",
-  "This guide is based on three Q and A pages from the Consumer Protection Committee's communications section, read on 22 December 2026. They give no carrier's roaming rates, plan details or prices, so neither does this guide; ask your carrier for actual rates and alert settings.",
   "Could roaming data cost me tens of thousands by accident?",
-  "Carriers set a maximum alert amount for each roaming trip, 5,000 dollars by default, which can be changed on request.",
+  "Operators set a maximum alert limit for each international data roaming session, 5,000 by default.",
   "What if I forget to turn roaming off when I get home?",
-  "The carrier should switch it off automatically; if it does not and a dispute arises, the carrier absorbs the charge.",
+  "Operators should turn it off automatically on your return; if it was not and a dispute arises, the operator bears the cost.",
   "I have never roamed. Will it just work abroad?",
   "Not necessarily. Data roaming is off by default and must be turned on with your carrier before you leave.",
   "What if my phone joins a non-partner network?",
@@ -47,7 +44,6 @@
   "What should I watch when renting a Wi-Fi router?",
   "Check coverage, data caps, fair use terms and return deadlines; damage or loss may cost heavy compensation.",
   "Consumer Protection Committee, Executive Yuan: using mobile data roaming abroad",
-  "Consumer Protection Committee, Executive Yuan: renting a pocket Wi-Fi router for travel",
-  "Consumer Protection Committee, Executive Yuan: smartphone security basics"
+  "Consumer Protection Committee, Executive Yuan: renting a pocket Wi-Fi router for travel"
  ]
 }
