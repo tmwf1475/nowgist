@@ -9896,5 +9896,10 @@
  "量的制限規制：100mlを超える液体物を航空機内へ持ち込むことを制限する国際的なルール": "Quantity limit: the international rule restricting liquids over 100 ml on board aircraft",
  "STEBs(SecurityTamperEvidentBags)：液体物に対して不正な行為が行われていないことが確認できる、国際的に仕様が定められた特殊な袋です。": "STEBs (Security Tamper Evident Bags): special bags with internationally set specifications that let security confirm no tampering with the liquid",
  "出発の保安検査後にある空港内の免税店、市街地の空港型免税店": "Duty free shops in the airport after departure security, and airport-type duty free shops in the city",
- "空港の免税品店の液体物が放棄される問題を打開するために考案され": "Devised to solve the problem of liquids from airport duty free shops being abandoned"
+ "空港の免税品店の液体物が放棄される問題を打開するために考案され": "Devised to solve the problem of liquids from airport duty free shops being abandoned",
+ "將其部分或全部巨集複製到其他電腦上的 Personal.xlsb 檔案": "Copy some or all of its macros into the Personal.xlsb file on another computer",
+ "您也可以在共用網路磁碟機或 SharePoint Services 文件庫中提供活頁簿。": "You can also make the workbook available on a shared network drive or in a SharePoint Services library",
+ "我們將記錄一個不執行任何動作的巨集，但會建立個人巨集活頁簿。": "We will record a macro that does nothing, but it will create the Personal Macro Workbook",
+ "您可以接受 Excel 提供的名稱，例如 Macro1，因為這只是暫時性的巨集。": "You can accept the name Excel gives, such as Macro1, because it is only a temporary macro",
+ "您可以在左側的 [專案總管] 窗格中找到您的個人巨集活頁簿。": "You can find your Personal Macro Workbook in the Project Explorer pane on the left"
 }
