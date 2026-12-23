@@ -1,47 +1,47 @@
 {
- "source": "a1c732d04746cf2d",
+ "source": "13572e553165b940",
  "visuals": [
   {
    "type": "flow",
    "zh": {
-    "title": "分辨桑科植物",
+    "title": "桑科植物怎麼認",
     "items": [
      [
-      "乳汁",
-      "折痕處有白色乳汁"
+      "看乳汁和托葉",
+      "白乳狀液汁、具托葉"
      ],
      [
-      "果實",
-      "桑椹圓柱狀、榕果球狀"
+      "看果實",
+      "桑椹是聚合果，榕果包著小花"
      ],
      [
-      "花",
-      "桑樹葇荑花序、榕屬看不到花"
+      "看托葉環",
+      "榕屬枝條有托葉環"
      ],
      [
-      "授粉",
-      "榕屬靠專屬榕果小蜂"
+      "看授粉",
+      "榕樹靠專屬榕果小蜂"
      ]
     ]
    },
    "en": {
-    "title": "Telling members of the mulberry family apart",
+    "title": "How to recognise the mulberry family",
     "items": [
      [
-      "Latex",
-      "White milky sap where damaged"
+      "Check latex and stipules",
+      "White latex and stipules"
      ],
      [
-      "Fruit",
-      "Mulberry cylindrical, fig ball-shaped"
+      "Check the fruit",
+      "Mulberry is an aggregate fruit; a syconium encloses flowers"
      ],
      [
-      "Flowers",
-      "Mulberry catkins, fig flowers hidden"
+      "Check stipule rings",
+      "Fig-genus twigs have them"
      ],
      [
-      "Pollination",
-      "Figs rely on their own fig wasps"
+      "Check pollination",
+      "Banyans rely on their own fig wasps"
      ]
     ]
    }
