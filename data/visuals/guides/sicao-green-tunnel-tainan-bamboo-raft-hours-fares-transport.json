@@ -1,0 +1,50 @@
+{
+ "source": "7d391893f470dbc7",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "四草綠色隧道",
+    "items": [
+     [
+      "時間",
+      "每天 08:00 到 16:00"
+     ],
+     [
+      "票價",
+      "全票 200 元，優惠票 100 元"
+     ],
+     [
+      "航程",
+      "竹筏約 30 分鐘"
+     ],
+     [
+      "團體",
+      "30 人以上須預約"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Sicao Green Tunnel",
+    "items": [
+     [
+      "Hours",
+      "Every day 08:00 to 16:00"
+     ],
+     [
+      "Fares",
+      "Adult 200 yuan, concession 100 yuan"
+     ],
+     [
+      "Trip",
+      "About 30 minutes by raft"
+     ],
+     [
+      "Groups",
+      "30 or more must book"
+     ]
+    ]
+   }
+  }
+ ]
+}
