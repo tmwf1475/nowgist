@@ -1,47 +1,47 @@
 {
- "source": "a6f411aeabec9943",
+ "source": "257f32a357a1f28e",
  "visuals": [
   {
    "type": "flow",
    "zh": {
-    "title": "換牙期的牙齒照顧",
+    "title": "換牙期補助",
     "items": [
      [
-      "上小學前",
-      "每半年免費塗氟"
+      "對象",
+      "確認孩子的年齡與身分"
      ],
      [
-      "6 至 12 歲",
-      "臼齒窩溝封填"
+      "塗氟",
+      "帶健保卡和兒童健康手冊"
      ],
      [
-      "每天",
-      "含氟牙膏刷 2 次"
+      "窩溝封填",
+      "6 至 12 歲，細節向衛生局確認"
      ],
      [
-      "有疑問",
-      "給牙醫師檢查"
+      "個別狀況",
+      "請牙醫師檢查"
      ]
     ]
    },
    "en": {
-    "title": "Teeth care while they change",
+    "title": "Subsidies while teeth change",
     "items": [
      [
-      "Before school",
-      "Free fluoride every half year"
+      "Group",
+      "Check the child's age and status"
      ],
      [
-      "Ages 6 to 12",
-      "Molar sealants"
+      "Fluoride",
+      "Bring the insurance card and child health booklet"
      ],
      [
-      "Every day",
-      "Brush 2 times with fluoride"
+      "Sealants",
+      "Ages 6 to 12, check details with the health bureau"
      ],
      [
-      "Any doubt",
-      "See a dentist"
+      "Individual issues",
+      "Ask a dentist"
      ]
     ]
    }

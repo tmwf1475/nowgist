@@ -1,47 +1,47 @@
 {
- "source": "2c81b7e71ef143f5",
+ "source": "1c4b9353486a6e99",
  "visuals": [
   {
    "type": "flow",
    "zh": {
-    "title": "買貓狗前的合法查核",
+    "title": "買貓狗前查業者",
     "items": [
      [
-      "要字號",
-      "向業者要許可證字號"
+      "查許可",
+      "用許可證號在名單查詢"
      ],
      [
-      "查名單",
-      "合法寵物業者名單查詢"
+      "看文件",
+      "四項文件和晶片號碼"
      ],
      [
-      "看效期",
-      "核對業務項目與有效日期"
+      "看廣告",
+      "廣告要標許可證字號"
      ],
      [
-      "拿文件",
-      "交易時取得 4 種文件"
+      "有疑問",
+      "向縣市主管機關詢問"
      ]
     ]
    },
    "en": {
-    "title": "Checking a breeder before buying",
+    "title": "Checking a seller before buying",
     "items": [
      [
-      "Ask",
-      "Ask for the permit number"
+      "Permit",
+      "Search the list by permit number"
      ],
      [
-      "Search",
-      "Search the licensed business list"
+      "Papers",
+      "The four papers and microchip number"
      ],
      [
-      "Check",
-      "Activities and expiry date"
+      "Adverts",
+      "Adverts must show the permit number"
      ],
      [
-      "Documents",
-      "Get the 4 documents at the sale"
+      "Doubts",
+      "Ask the county or city authority"
      ]
     ]
    }
