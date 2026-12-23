@@ -9894,5 +9894,13 @@
  "22063 新北市板橋區四川路一段157巷2號": "22063 No. 2, Alley 157, Sec. 1, Sichuan Rd., Banqiao District, New Taipei City",
  "電話：02-29596353": "Telephone: 02-29596353",
  "服務電話：0800-669769": "Service line: 0800-669769",
- "上班時間:星期一~星期五、8:00~12:00,13:30~17:30": "Working hours: Monday to Friday, 8:00 to 12:00 and 13:30 to 17:30"
+ "上班時間:星期一~星期五、8:00~12:00,13:30~17:30": "Working hours: Monday to Friday, 8:00 to 12:00 and 13:30 to 17:30",
+ "直接死とは：津波や家屋倒壊などが原因で死亡したと被災市町村で確認された方の合計となっています。": "Direct deaths are the total of people confirmed by the affected municipalities as having died of causes such as the tsunami or collapsed houses.",
+ "関連死とは：直接死以外で、この震災が原因で死亡したと災害弔慰金支給審査会等で認定された方の合計となっています。": "Related deaths are the total of people other than direct deaths recognised by a disaster condolence payment review board and similar bodies as having died because of this disaster.",
+ "石巻市 160,826 3,277 276 3,553 417": "Ishinomaki City: population 160,826, direct deaths 3,277, related deaths 276, total dead 3,553, missing 417",
+ "気仙沼市 73,489 1,109 111 1,220 214": "Kesennuma City: population 73,489, direct deaths 1,109, related deaths 111, total dead 1,220, missing 214",
+ "東松島市 42,903 1,067 66 1,133 22": "Higashimatsushima City: population 42,903, direct deaths 1,067, related deaths 66, total dead 1,133, missing 22",
+ "名取市 73,134 912 42 954 38": "Natori City: population 73,134, direct deaths 912, related deaths 42, total dead 954, missing 38",
+ "仙台市 1,045,986 658 266 924 27": "Sendai City: population 1,045,986, direct deaths 658, related deaths 266, total dead 924, missing 27",
+ "計 2,348,165 9,639 932 10,571 1,215 83,005 155,131": "Total: population 2,348,165, direct deaths 9,639, related deaths 932, total dead 10,571, missing 1,215, houses destroyed 83,005, half destroyed 155,131"
 }
