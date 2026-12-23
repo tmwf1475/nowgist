@@ -1,5 +1,5 @@
 {
- "source": "24a3c972701f606b",
+ "source": "2dd4764cca7480a5",
  "visuals": [
   {
    "type": "flow",
@@ -11,16 +11,16 @@
       "醫師開慢箋，同一慢性病 1 張"
      ],
      [
-      "第一次",
+      "每次調劑",
       "每次最多 30 日份"
      ],
      [
-      "第二次",
+      "再次領藥",
       "屆滿前 10 日內才能領"
      ],
      [
-      "第三次",
-      "總量至多 90 日，吃完前回診"
+      "總量",
+      "整張至多 90 日"
      ]
     ]
    },
@@ -32,16 +32,16 @@
       "The doctor writes 1 refill prescription per illness"
      ],
      [
-      "First",
+      "Each dispensing",
       "At most 30 days each time"
      ],
      [
-      "Second",
+      "Next collection",
       "Only within 10 days before running out"
      ],
      [
-      "Third",
-      "At most 90 days in all, see the doctor before it ends"
+      "Total",
+      "At most 90 days in all"
      ]
     ]
    }

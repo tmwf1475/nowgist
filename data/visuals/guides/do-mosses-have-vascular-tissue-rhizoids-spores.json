@@ -1,18 +1,18 @@
 {
- "source": "6cd83ec3ea749ef0",
+ "source": "77ebc2a550254742",
  "visuals": [
   {
    "type": "flow",
    "zh": {
-    "title": "苔蘚的一生",
+    "title": "地錢的有性繁殖過程",
     "items": [
      [
-      "配子體",
-      "綠色莖葉部分，只有假根"
+      "雨水",
+      "雨水把精子沖流到薄水層"
      ],
      [
       "受精",
-      "精子靠雨水薄水層游到卵"
+      "精子游向藏卵器與卵結合"
      ],
      [
       "孢子體",
@@ -20,28 +20,28 @@
      ],
      [
       "散播",
-      "孢子隨風隨水飄散再長大"
+      "孢子溢出，落在適合的環境長成新個體"
      ]
     ]
    },
    "en": {
-    "title": "The life of a moss",
+    "title": "Sexual reproduction of Marchantia",
     "items": [
      [
-      "Gametophyte",
-      "The green leafy part, with only rhizoids"
+      "Rain",
+      "Rain washes sperm into a thin film of water"
      ],
      [
       "Fertilisation",
-      "Sperm swim to the egg in a film of rainwater"
+      "Sperm swim to the egg organ and fertilise the egg"
      ],
      [
       "Sporophyte",
-      "Grows a capsule with thousands of spores"
+      "Grows a capsule holding thousands of spores"
      ],
      [
       "Dispersal",
-      "Spores drift on wind and water and grow"
+      "Spores spill out and grow where conditions suit"
      ]
     ]
    }

@@ -1,5 +1,5 @@
 {
- "source": "0bf8078169cef952",
+ "source": "3386dd5af5f5ac52",
  "visuals": [
   {
    "type": "flow",
@@ -16,7 +16,7 @@
      ],
      [
       "連署人",
-      "算到名冊提出日"
+      "算到連署人名冊提出日"
      ],
      [
       "投票權人",
@@ -25,7 +25,7 @@
     ]
    },
    "en": {
-    "title": "Referendum eligibility dates",
+    "title": "Referendum eligibility and counting dates",
     "items": [
      [
       "Age",
@@ -33,15 +33,15 @@
      ],
      [
       "Residence",
-      "6 months continuous"
+      "6 months' continuous residence"
      ],
      [
       "Signatory",
-      "Counted to list filing date"
+      "Counted to the list filing date"
      ],
      [
       "Voter",
-      "Counted to day before voting"
+      "Counted to the day before voting"
      ]
     ]
    }
