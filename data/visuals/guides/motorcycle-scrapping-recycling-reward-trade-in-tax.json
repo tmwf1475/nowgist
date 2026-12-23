@@ -1,5 +1,5 @@
 {
- "source": "3205b685ac34fdb3",
+ "source": "6cf75401679f8d94",
  "visuals": [
   {
    "type": "flow",
@@ -8,11 +8,11 @@
     "items": [
      [
       "查欠費",
-      "先繳清罰鍰和公路養管費"
+      "有欠費先繳清，或先只辦車體回收"
      ],
      [
-      "選回收商",
-      "一站通選車體回收或連同車籍報廢"
+      "選項目",
+      "車體回收，或加上車籍報廢"
      ],
      [
       "收車",
@@ -28,20 +28,20 @@
     "title": "Scrapping a motorcycle in 4 steps",
     "items": [
      [
-      "Check what you owe",
-      "Pay off fines and road maintenance fees"
+      "Check arrears",
+      "Pay them first, or do body recycling only first"
      ],
      [
-      "Choose a recycler",
-      "On the one-stop site, recycling only or with the registration"
+      "Choose an option",
+      "Body recycling, or with registration scrapping"
      ],
      [
       "Pickup",
       "Hand it over, or apply for pickup without being there"
      ],
      [
-      "Claim",
-      "Aged 7 years or more, claim the 300 dollar reward"
+      "Reward",
+      "Apply for NT$300 if 7 years or older"
      ]
     ]
    }

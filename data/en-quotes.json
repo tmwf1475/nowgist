@@ -9886,5 +9886,13 @@
  "未滿5歲幼兒計算方式為「給藥年」-「出生年」<6": "for children under 5 the calculation is dosing year minus birth year less than 6",
  "65歲以上長者之計算方式為「給藥年」-「出生年」≧65": "for people aged 65 or over the calculation is dosing year minus birth year of 65 or more",
  "對應 14.5 歲之 BMI 第 95 百分位為 25.2，若該病患之 BMI 超過 25.2 即可依醫師研判給藥": "the matching 14.5-year BMI 95th percentile is 25.2, and if the patient's BMI exceeds 25.2 the drug can be given on a physician's judgment",
- "包括口服式oseltamivir (如克流感膠囊Tamiflu®及易剋冒膠囊Eraflu®)及吸入式zanamivir (瑞樂沙旋達碟Relenza®)": "including oral oseltamivir (such as Tamiflu capsules and Eraflu capsules) and inhaled zanamivir (Relenza Diskhaler)"
+ "包括口服式oseltamivir (如克流感膠囊Tamiflu®及易剋冒膠囊Eraflu®)及吸入式zanamivir (瑞樂沙旋達碟Relenza®)": "including oral oseltamivir (such as Tamiflu capsules and Eraflu capsules) and inhaled zanamivir (Relenza Diskhaler)",
+ "務必將全部車牌交由回收商繳回監理站": "be sure to give all the plates to the recycler to return to the motor vehicles office",
+ "車體回收後，請於2週內於本系統完成線上公路養管費繳費，或完成監理車籍報廢(未申請線上報廢者)，將啟動獎勵金撥款流程，並於3週內匯入帳戶。": "After the body is recycled, within 2 weeks pay the online road maintenance fee in this system or complete the registration scrapping (for those who did not apply to scrap online), which starts the payout process, and the money is paid into the account within 3 weeks.",
+ "您已同時申請環保署淘汰老舊機車補助2,000元": "you have also applied for the EPA's old-motorcycle subsidy of 2,000 dollars",
+ "機車新舊車主無此限制": "there is no such limit for motorcycles",
+ "機車舊車主無此限制": "there is no such limit for the old owner of a motorcycle",
+ "舊車行照影本": "a copy of the old vehicle licence",
+ "汽車運輸業靠行、公司無帳戶、公司歇業等": "a car registered under a transport company, a company with no account or a closed company",
+ "汽車新舊車車主戶口名簿(若汽車新舊車車主非同一人)": "household registers of the old and new car owners (if they are different people)"
 }

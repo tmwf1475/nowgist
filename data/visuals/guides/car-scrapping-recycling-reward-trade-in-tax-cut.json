@@ -1,47 +1,47 @@
 {
- "source": "3d9e85580c51d6a0",
+ "source": "287550e5b9a9c32a",
  "visuals": [
   {
    "type": "flow",
    "zh": {
-    "title": "汽車報廢換車 4 步驟",
+    "title": "汽車報廢",
     "items": [
      [
-      "算時間",
-      "新車領牌前後 6 個月內報廢舊車"
+      "獎勵金",
+      "車齡 10 年以上 1,000 元"
      ],
      [
-      "找回收商",
-      "一站通申請，填車況拿殘值報價"
+      "殘值",
+      "回收商依車況報價"
      ],
      [
-      "辦車籍報廢",
-      "繳清欠費，異動登記書勾「報廢」"
+      "新購減稅",
+      "2,000cc 以下非電動小客車"
      ],
      [
-      "領錢退稅",
-      "1,000 元獎勵金；單據交車商申請減稅"
+      "舊換新減稅",
+      "10 年舊車、二親等、6 個月"
      ]
     ]
    },
    "en": {
-    "title": "Scrapping and replacing a car in 4 steps",
+    "title": "Scrapping a car",
     "items": [
      [
-      "Plan the timing",
-      "Scrap within 6 months of the new car's registration"
+      "Reward",
+      "NT$1,000 for 10 years or older"
      ],
      [
-      "Find a recycler",
-      "Apply on the one-stop site and get a residual value quote"
+      "Scrap value",
+      "Quoted from condition"
      ],
      [
-      "Cancel the registration",
-      "Pay what you owe; tick scrapping on the form"
+      "New purchase",
+      "Passenger car of 2,000cc or less, non-electric"
      ],
      [
-      "Claim",
-      "The 1,000 dollar reward; give the papers to the dealer for the tax cut"
+      "Trade-in",
+      "10-year-old car, second degree, 6 months"
      ]
     ]
    }
