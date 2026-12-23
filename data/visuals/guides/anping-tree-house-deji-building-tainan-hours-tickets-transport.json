@@ -1,0 +1,50 @@
+{
+ "source": "ab55313ca10229ed",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "安平樹屋",
+    "items": [
+     [
+      "開放",
+      "每天 8:30 到 17:30"
+     ],
+     [
+      "票價",
+      "全票 70、半票 35 元"
+     ],
+     [
+      "收票",
+      "德記洋行同處收票"
+     ],
+     [
+      "交通",
+      "安平古堡站"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Anping Tree House",
+    "items": [
+     [
+      "Hours",
+      "Daily 8:30 to 17:30"
+     ],
+     [
+      "Tickets",
+      "Full 70, half 35 dollars"
+     ],
+     [
+      "Ticketing",
+      "Deji building ticketed in the same place"
+     ],
+     [
+      "Transport",
+      "Anping Old Fort stop"
+     ]
+    ]
+   }
+  }
+ ]
+}
