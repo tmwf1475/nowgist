@@ -1,0 +1,50 @@
+{
+ "source": "b1595da976720905",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "川端橋到中正橋",
+    "items": [
+     [
+      "倡議",
+      "1933 年地方提出"
+     ],
+     [
+      "通車",
+      "1935 年開工、1937 年完工"
+     ],
+     [
+      "新橋",
+      "2024 年 11 月全線通車"
+     ],
+     [
+      "老橋",
+      "2026 年 9 月 21 日修復啟用"
+     ]
+    ]
+   },
+   "en": {
+    "title": "From Kawabata Bridge to Zhongzheng Bridge",
+    "items": [
+     [
+      "Proposal",
+      "Raised locally in 1933"
+     ],
+     [
+      "Opening",
+      "Work from 1935, finished 1937"
+     ],
+     [
+      "New bridge",
+      "Fully open November 2024"
+     ],
+     [
+      "Old bridge",
+      "Restored and opened 21 September 2026"
+     ]
+    ]
+   }
+  }
+ ]
+}
