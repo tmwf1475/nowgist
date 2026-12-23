@@ -1,5 +1,5 @@
 {
- "source": "754af17d4071f913",
+ "source": "7219b110bfb0f3b0",
  "visuals": [
   {
    "type": "flow",
@@ -7,41 +7,41 @@
     "title": "法院文書送達",
     "items": [
      [
-      "本人",
-      "在住居所交給本人"
+      "先看通知",
+      "先看門口或信箱的送達通知書，確認文書寄存在哪裡。"
      ],
      [
-      "代收",
-      "同居人、受僱人或管理員"
+      "記下日期",
+      "記下通知書上的寄存日期。"
      ],
      [
-      "寄存",
-      "派出所、公所或郵局"
+      "10 日生效",
+      "寄存送達自寄存日起經 10 日發生效力。"
      ],
      [
-      "生效",
-      "寄存日起經 10 日"
+      "2 個月保存",
+      "寄存機關保存文書 2 個月，期滿逕行處理。"
      ]
     ]
    },
    "en": {
-    "title": "Service of court papers",
+    "title": "Court papers",
     "items": [
      [
-      "You",
-      "Handed to you at home"
+      "Read the notice",
+      "Read the notice on the door or in the mailbox to see where the papers are held."
      ],
      [
-      "Accepted",
-      "Household, employee or building staff"
+      "Note the date",
+      "Note the deposit date on the notice."
      ],
      [
-      "Deposited",
-      "Police, district or post office"
+      "Effective in 10 days",
+      "Deposit service takes effect 10 days after the deposit date."
      ],
      [
-      "Effective",
-      "10 days after deposit"
+      "Kept 2 months",
+      "The holding office keeps the papers for 2 months, then disposes of them."
      ]
     ]
    }

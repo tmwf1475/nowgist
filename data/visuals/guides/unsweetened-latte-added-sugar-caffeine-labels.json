@@ -1,47 +1,47 @@
 {
- "source": "91449977fce27207",
+ "source": "131fe14d8b5589e2",
  "visuals": [
   {
    "type": "flow",
    "zh": {
-    "title": "點一杯拿鐵前",
+    "title": "拿鐵的糖與咖啡因",
     "items": [
      [
-      "選糖度",
-      "無糖就沒有添加糖"
+      "看定義",
+      "添加糖是製備時額外加入的糖或糖漿。"
+     ],
+     [
+      "原味乳",
+      "原味乳的糖不算添加糖。"
+     ],
+     [
+      "抓上限",
+      "添加糖不宜超過總熱量 10%，2000 大卡約 50 公克。"
      ],
      [
       "看標示",
-      "總糖量、總熱量"
-     ],
-     [
-      "看顏色",
-      "紅 201 毫克以上一天一杯"
-     ],
-     [
-      "算一天",
-      "添加糖低於總熱量 10%"
+      "連鎖店咖啡看紅黃綠標示，紅色 201 毫克以上。"
      ]
     ]
    },
    "en": {
-    "title": "Before ordering a latte",
+    "title": "Latte sugar and caffeine",
     "items": [
      [
-      "Pick sugar level",
-      "No sugar means no added sugar"
+      "Check the definition",
+      "Added sugar is sugar or syrup added during preparation."
+     ],
+     [
+      "Plain milk",
+      "The sugar in plain milk is not added sugar."
+     ],
+     [
+      "Know the limit",
+      "Added sugar should stay under 10% of calories, about 50 grams on 2000 kcal."
      ],
      [
       "Read the label",
-      "Total sugar and calories"
-     ],
-     [
-      "Check the colour",
-      "Red 201 mg or more, one a day"
-     ],
-     [
-      "Add up the day",
-      "Added sugar under 10% of calories"
+      "At chain shops read the red, yellow or green label, red being 201 mg or more."
      ]
     ]
    }
