@@ -1,0 +1,50 @@
+{
+ "source": "c47a7d31426eccb0",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "認識植物荷爾蒙",
+    "items": [
+     [
+      "經典五類",
+      "生長素、激勃素、乙烯、細胞分裂素、脫落酸"
+     ],
+     [
+      "根的訊號",
+      "獨腳金內酯防止過度分枝"
+     ],
+     [
+      "催熟",
+      "益收生長素分解成乙烯"
+     ],
+     [
+      "管理",
+      "合成調節劑屬農藥，違規罰 1.5 萬到 15 萬元"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Getting to know plant hormones",
+    "items": [
+     [
+      "Classic five",
+      "Auxin, gibberellin, ethylene, cytokinin, abscisic acid"
+     ],
+     [
+      "Root signal",
+      "Strigolactone stops excess branching"
+     ],
+     [
+      "Ripening",
+      "Ethephon breaks down into ethylene"
+     ],
+     [
+      "Rules",
+      "Synthetic regulators are pesticides, fines of NT$15,000 to NT$150,000 (1.5 to 15 ten-thousands)"
+     ]
+    ]
+   }
+  }
+ ]
+}

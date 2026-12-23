@@ -1,0 +1,50 @@
+{
+ "source": "a1c732d04746cf2d",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "分辨桑科植物",
+    "items": [
+     [
+      "乳汁",
+      "折痕處有白色乳汁"
+     ],
+     [
+      "果實",
+      "桑椹圓柱狀、榕果球狀"
+     ],
+     [
+      "花",
+      "桑樹葇荑花序、榕屬看不到花"
+     ],
+     [
+      "授粉",
+      "榕屬靠專屬榕果小蜂"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Telling members of the mulberry family apart",
+    "items": [
+     [
+      "Latex",
+      "White milky sap where damaged"
+     ],
+     [
+      "Fruit",
+      "Mulberry cylindrical, fig ball-shaped"
+     ],
+     [
+      "Flowers",
+      "Mulberry catkins, fig flowers hidden"
+     ],
+     [
+      "Pollination",
+      "Figs rely on their own fig wasps"
+     ]
+    ]
+   }
+  }
+ ]
+}

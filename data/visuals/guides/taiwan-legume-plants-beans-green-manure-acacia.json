@@ -1,0 +1,50 @@
+{
+ "source": "91a97827cd91f071",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "認識豆科植物",
+    "items": [
+     [
+      "看根",
+      "豆科根部有根瘤，可固氮"
+     ],
+     [
+      "看田",
+      "休耕田的田菁、紫雲英多是綠肥"
+     ],
+     [
+      "看餐桌",
+      "大豆、花生、紅豆、綠豆都是豆科"
+     ],
+     [
+      "看樹",
+      "相思樹的葉子其實是假葉"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Getting to know legumes",
+    "items": [
+     [
+      "Roots",
+      "Legume roots have nodules that fix nitrogen"
+     ],
+     [
+      "Fields",
+      "Sesbania and milk vetch on fallow land are usually green manure"
+     ],
+     [
+      "Table",
+      "Soybean, peanut, adzuki and mung bean are legumes"
+     ],
+     [
+      "Trees",
+      "Taiwan acacia leaves are really phyllodes"
+     ]
+    ]
+   }
+  }
+ ]
+}

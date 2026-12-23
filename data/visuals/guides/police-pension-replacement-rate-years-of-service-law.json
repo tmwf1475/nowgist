@@ -1,0 +1,50 @@
+{
+ "source": "30ac0b2549aafb07",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "警察月退休金的四個關卡",
+    "items": [
+     [
+      "年資",
+      "滿 15 年才有月退選項"
+     ],
+     [
+      "起支年齡",
+      "115 年起一般為 65 歲"
+     ],
+     [
+      "計算",
+      "新制每年 2%，基數為平均俸額加一倍"
+     ],
+     [
+      "上限",
+      "警察替代率 43.25% 起、最高 80%"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Four checks for a police monthly pension",
+    "items": [
+     [
+      "Service",
+      "15 years needed for a monthly option"
+     ],
+     [
+      "Starting age",
+      "Generally 65 from 2026 (year 115)"
+     ],
+     [
+      "Calculation",
+      "2% per post-reform year on the average salary doubled"
+     ],
+     [
+      "Cap",
+      "Police rate from 43.25% up to 80%"
+     ]
+    ]
+   }
+  }
+ ]
+}

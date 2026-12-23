@@ -1,0 +1,50 @@
+{
+ "source": "0f10fcadbfd84a1c",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "認出夜鷺",
+    "items": [
+     [
+      "聽",
+      "夜裡飛行時鳴叫，對照圖鑑錄音"
+     ],
+     [
+      "地點",
+      "海拔 1,500 公尺以下水邊"
+     ],
+     [
+      "姿勢",
+      "白天縮頸單足棲立"
+     ],
+     [
+      "羽色",
+      "黑藍頭背、後枕 2 到 3 條白飾羽"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Recognising a night heron",
+    "items": [
+     [
+      "Listen",
+      "Calls in flight at night; compare the recording"
+     ],
+     [
+      "Place",
+      "Waterside below 1,500 m"
+     ],
+     [
+      "Posture",
+      "Neck tucked, on one leg by day"
+     ],
+     [
+      "Plumage",
+      "Blue-black crown and back, 2 to 3 white nape plumes"
+     ]
+    ]
+   }
+  }
+ ]
+}
