@@ -1,5 +1,5 @@
 {
- "source": "f8de7726732df3b5",
+ "source": "072a31bb0a4e87d9",
  "visuals": [
   {
    "type": "flow",
@@ -7,41 +7,41 @@
     "title": "看懂 LINE 盾牌",
     "items": [
      [
-      "找標示",
-      "看名稱旁有沒有盾牌或勾勾"
+      "看盾牌",
+      "名稱旁有沒有盾牌或勾勾"
      ],
      [
-      "有標示",
+      "有盾牌",
       "通過 LINE 認證審核"
      ],
      [
-      "沒標示",
-      "未認證，不一定是詐騙"
+      "沒盾牌",
+      "未認證，不代表被處分"
      ],
      [
-      "要付錢前",
-      "用官網或原有電話確認"
+      "更新 App",
+      "26.4.0 版才看得到新圖示"
      ]
     ]
    },
    "en": {
-    "title": "Reading LINE shields",
+    "title": "Reading the LINE shields",
     "items": [
      [
-      "Look",
-      "Check for a shield or tick by the name"
+      "Look for a shield",
+      "Next to the account name"
      ],
      [
-      "Badge",
+      "Shield shown",
       "Passed LINE's verification"
      ],
      [
-      "No badge",
-      "Unverified, not necessarily a scam"
+      "No shield",
+      "Not verified, not penalised"
      ],
      [
-      "Before paying",
-      "Confirm via the website or a known number"
+      "Update the app",
+      "New icons need 26.4.0"
      ]
     ]
    }

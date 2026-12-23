@@ -1,5 +1,5 @@
 {
- "source": "72d791fbbab2d818",
+ "source": "1a04308e9870576a",
  "visuals": [
   {
    "type": "flow",
@@ -11,8 +11,8 @@
       "胎邊「△」對應磨耗指示平臺"
      ],
      [
-      "量胎紋",
-      "磨到平臺就換"
+      "對照平臺",
+      "胎紋磨到平臺就換"
      ],
      [
       "看日期",
@@ -29,19 +29,19 @@
     "items": [
      [
       "Find the mark",
-      "Triangle points to the wear bar"
+      "The triangle points to the wear bar"
      ],
      [
-      "Tread",
-      "Replace at the bar"
+      "Compare with the bar",
+      "Replace once the tread reaches the bar"
      ],
      [
-      "Date",
+      "Check the date",
       "4 digits: week and year"
      ],
      [
       "Inspection",
-      "Not worn to the indicator"
+      "The tread may not be worn to the indicator"
      ]
     ]
    }

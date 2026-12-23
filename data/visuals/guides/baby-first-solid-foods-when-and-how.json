@@ -1,5 +1,5 @@
 {
- "source": "11c2617f3ef04da0",
+ "source": "d815522f5b487f35",
  "visuals": [
   {
    "type": "flow",
@@ -25,23 +25,23 @@
     ]
    },
    "en": {
-    "title": "Starting a baby on solids",
+    "title": "Starting solid foods",
     "items": [
      [
       "Timing",
-      "None before 4 months, needed at 6 months of exclusive breastfeeding"
+      "Not within 4 months, and needed once exclusively breastfed for 6 months"
      ],
      [
-      "Rice cereal first",
-      "Iron-fortified infant cereal, by spoon"
+      "Start with rice cereal",
+      "Iron-fortified infant rice cereal, fed by spoon"
      ],
      [
-      "One at a time",
-      "Start with 1 to 2 spoonfuls, watch 3 to 5 days"
+      "One new food at a time",
+      "From 1 to 2 tablespoons, watched for 3 to 5 days"
      ],
      [
       "Avoid risks",
-      "No honey or hard round foods before 1"
+      "No honey or hard round foods before age 1"
      ]
     ]
    }

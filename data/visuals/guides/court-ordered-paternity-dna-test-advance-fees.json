@@ -1,5 +1,5 @@
 {
- "source": "49171751b34721cf",
+ "source": "029c0177e0e0610c",
  "visuals": [
   {
    "type": "flow",
@@ -12,11 +12,11 @@
      ],
      [
       "預納",
-      "依通知指定的當事人"
+      "依法院通知，法條沒指定哪一方"
      ],
      [
-      "困難",
-      "公益調查可國庫墊付"
+      "國庫墊付",
+      "限公益依職權調查證據的費用"
      ],
      [
       "負擔",
@@ -25,23 +25,23 @@
     ]
    },
    "en": {
-    "title": "Paternity test fees",
+    "title": "Paternity test costs",
     "items": [
      [
       "Order",
-      "Court sets a test date"
+      "The court orders a test by a deadline"
      ],
      [
       "Advance",
-      "The party the notice names"
+      "As the court's notice says; the statute names no side"
      ],
      [
-      "Hardship",
-      "State may advance"
+      "Treasury advance",
+      "Only for costs of evidence investigated in the public interest"
      ],
      [
-      "Costs",
-      "Losing party; surplus refunded"
+      "Final burden",
+      "The losing party; surplus refunded"
      ]
     ]
    }
