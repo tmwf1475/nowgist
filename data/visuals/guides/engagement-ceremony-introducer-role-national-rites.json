@@ -1,5 +1,5 @@
 {
- "source": "27b979ec022a6d6b",
+ "source": "6a0202e87a0d3582",
  "visuals": [
   {
    "type": "flow",
@@ -7,20 +7,20 @@
     "title": "訂婚到結婚",
     "items": [
      [
-      "訂婚",
-      "女家或約定地點，介紹人在場"
+      "訂婚禮",
+      "雙方家長、訂婚人、介紹人及親友代表"
      ],
      [
-      "婚禮",
-      "24 項儀式，介紹人致祝詞"
+      "婚禮儀式",
+      "共 24 項，介紹人就位、用印、致祝詞"
      ],
      [
-      "致謝",
-      "新人向介紹人行一鞠躬禮"
+      "法律婚約",
+      "民法第 972 條，未滿 17 歲不得訂婚約"
      ],
      [
-      "登記",
-      "書面、2 位證人、戶政登記"
+      "結婚登記",
+      "書面、2 人以上證人，向戶政機關登記"
      ]
     ]
    },
@@ -28,20 +28,20 @@
     "title": "From engagement to marriage",
     "items": [
      [
-      "Engagement",
-      "At the bride's home or an agreed place, with the introducer"
+      "Engagement ceremony",
+      "Parents, couple, introducer and representatives"
      ],
      [
-      "Wedding",
-      "24 steps, the introducer gives a blessing"
+      "Wedding ceremony",
+      "24 steps; the introducer takes a place, signs and speaks"
      ],
      [
-      "Thanks",
-      "The couple bow once to the introducer"
+      "Betrothal in law",
+      "Civil Code Article 972; no betrothal under 17"
      ],
      [
-      "Register",
-      "Written, 2 witnesses, household office"
+      "Registration",
+      "In writing, 2 or more witnesses, registered at the office"
      ]
     ]
    }
