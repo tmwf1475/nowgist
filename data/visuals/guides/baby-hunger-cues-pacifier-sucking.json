@@ -1,5 +1,5 @@
 {
- "source": "92375254a65dab47",
+ "source": "3546cacd537b71f6",
  "visuals": [
   {
    "type": "flow",
@@ -7,16 +7,16 @@
     "title": "看懂寶寶要什麼",
     "items": [
      [
-      "看餓的訊號",
+      "看想喝奶的訊號",
       "張嘴、吐舌、頭動來動去找"
      ],
      [
-      "口慾期",
-      "1 歲以下需要吸吮，可給安撫奶嘴"
+      "1 歲以下吸吮",
+      "先餵母奶，仍不滿足或哭鬧可給安撫奶嘴"
      ],
      [
-      "看夠不夠",
-      "每天尿 6 次以上、體重增加"
+      "親餵初期",
+      "出生沒有奶嘴奶瓶的干擾，能讓親餵更快成功"
      ],
      [
       "戒奶嘴",
@@ -28,20 +28,20 @@
     "title": "Reading what a baby wants",
     "items": [
      [
-      "Hunger signs",
+      "Signs of wanting milk",
       "Open mouth, tongue out, head searching"
      ],
      [
-      "Oral stage",
-      "Under 1 needs to suck; a pacifier is fine"
+      "Under 1 sucking",
+      "Breastfeed first; a pacifier if still unsatisfied or crying"
      ],
      [
-      "Enough milk?",
-      "6+ wet nappies, weight gain"
+      "Early breastfeeding",
+      "No pacifier or bottle interference helps it succeed sooner"
      ],
      [
-      "Wean",
-      "Before 2, cut down from the daytime"
+      "Give it up",
+      "Before 2, cutting down from the daytime"
      ]
     ]
    }
