@@ -10384,5 +10384,15 @@
  "因發生大地震以來，各上市公司受災影響資訊尚未明確，為維持證券市場之穩定，證交所集中 交易市場股票及受益憑證每日市價升降幅度，自 88 年 09 月 27 日至 10 月 08 日止為期 2 星期，跌幅調 為以前 1 營業日收盤價格 3.5% 為限；漲幅仍維持目前之 7% 不予變動。": "Because of the major earthquake, for 2 weeks from 27 September to 8 October year 88 (1999) the daily fall limit was set at 3.5% of the previous close (1 business day earlier) while the rise stayed at 7%",
  "自 10 月 20 日起至 11 月 07 日止 15 個營業日，股巿每日最大跌幅限制由現行 7% 調降為 3.5% ， 但漲幅仍維持現行 7%": "From 20 October to 7 November, 15 trading days, the maximum daily fall cut from 7% to 3.5% with the rise kept at 7%",
  "自 11 月 21 日起至當年年底止，股市每日最大跌幅限制由現行 7% ， 調降為 3.5% ，但漲幅維持不變": "From 21 November to the end of the year the maximum daily fall cut from 7% to 3.5%, rise unchanged",
- "09 月 18 日 財政部宣布即日起至 09 月底（ 09 月 28 日），證券集中市場、櫃買中心及期貨市場之單日跌幅限制 調整為 3.5%": "18 September: the Ministry of Finance announces that from that day to the end of September (28 September) the single-day fall limit for the centralised market, OTC and futures markets is set at 3.5%"
+ "09 月 18 日 財政部宣布即日起至 09 月底（ 09 月 28 日），證券集中市場、櫃買中心及期貨市場之單日跌幅限制 調整為 3.5%": "18 September: the Ministry of Finance announces that from that day to the end of September (28 September) the single-day fall limit for the centralised market, OTC and futures markets is set at 3.5%",
+ "更新日期：2024-01-31": "Updated 2024-01-31",
+ "為使行政院及所屬機關（構）（以下簡稱各機關）使用生成式 AI 提升行政效率，並避免其可能帶來之國家安全、資訊安全、人權、 隱私、倫理及法律等風險": "So that the Executive Yuan and its agencies can use generative AI to raise administrative efficiency while avoiding risks to national security, information security, human rights, privacy, ethics and the law",
+ "應秉持負責任及可信賴之態度，掌握自主權與控制權，並秉持安全性、隱私性與資料治理、問責等原則，不得恣意揭露未經公開之公務資訊、不得分享個人隱私資訊及不可完全信任生成資訊": "should act responsibly and in a trustworthy way, keep autonomy and control, follow the principles of security, privacy and data governance, and accountability, not carelessly disclose unpublished official information, not share personal private information and not fully trust generated information",
+ "指行政院「文書處理手冊」所定之國 家機密文書及一般公務機密文書": "means the state secret documents and general official confidential documents set out in the Executive Yuan's document handling manual",
+ "亦不得向生成式 AI 詢問可能涉及 機密業務或個人資料之問題": "and must not ask generative AI questions that may involve confidential business or personal data",
+ "封閉式地端部署之生成式 AI 模 型，於確認系統環境安全性後，得依文書或資訊機密等級分級使用": "A closed generative AI model deployed on the agency's own premises may be used by grade of document or information confidentiality once the security of the system environment has been confirmed",
+ "各 機關得依使用生成式 AI 之設備及業務性質，訂定使用生成式 AI 之規範或內控管理措施": "Agencies may set rules or internal control measures for the use of generative AI according to the equipment they use and the nature of their work",
+ "第44條至第65條之合理使用情形外，應取得著作財產權人之同意或授權，否則即可能會涉及著作權侵害而有相關之民、刑事責任": "apart from the fair use cases in Articles 44 to 65, the consent or licence of the copyright owner must be obtained, otherwise copyright infringement and the related civil and criminal liability may be involved",
+ "而該著作之著作權歸屬，原則上由實際創作之人享有": "and the copyright in that work in principle belongs to the person who actually created it",
+ "由自然人所為的創作，方可能受到著作權的保護": "only a creation made by a natural person can be protected by copyright"
 }

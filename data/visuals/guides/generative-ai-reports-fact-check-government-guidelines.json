@@ -1,47 +1,47 @@
 {
- "source": "56fbf208e80dda35",
+ "source": "e43dc07beadd5b59",
  "visuals": [
   {
    "type": "flow",
    "zh": {
-    "title": "用AI寫報告",
+    "title": "指引適用與重點",
     "items": [
      [
-      "備料",
-      "自己先找資料"
+      "範圍",
+      "行政院及所屬機關（構）"
      ],
      [
-      "整理",
-      "讓 AI 改寫、整理"
+      "準用",
+      "公營事業、公立學校等得準用（第九點）"
      ],
      [
-      "核對",
-      "每個數字回原始來源查"
+      "參照",
+      "其他機關得參照訂定規範（第十點）"
      ],
      [
-      "揭露",
-      "註明用了 AI，結論自己負責"
+      "重點",
+      "最終判斷、機密個資、適當揭露"
      ]
     ]
    },
    "en": {
-    "title": "Writing a report with AI",
+    "title": "Scope and key points",
     "items": [
      [
-      "Gather",
-      "Find the material yourself"
+      "Scope",
+      "The Executive Yuan and its agencies"
      ],
      [
-      "Organise",
-      "Let AI rewrite and arrange it"
+      "Analogy",
+      "State-run enterprises and public schools may apply it (point 9)"
      ],
      [
-      "Check",
-      "Trace every number to its source"
+      "Reference",
+      "Other agencies may refer to it (point 10)"
      ],
      [
-      "Disclose",
-      "Note AI use and own the conclusions"
+      "Key points",
+      "Final judgement, confidential and personal data, disclosure"
      ]
     ]
    }
