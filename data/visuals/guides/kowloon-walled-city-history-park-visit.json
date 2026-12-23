@@ -1,47 +1,47 @@
 {
- "source": "3ac394ce8a80df2c",
+ "source": "35829fcb5c48f18e",
  "visuals": [
   {
    "type": "flow",
    "zh": {
-    "title": "九龍寨城年表",
+    "title": "參觀九龍寨城公園",
     "items": [
      [
-      "1847年",
-      "寨城建成"
+      "到達",
+      "港鐵宋皇臺站 B3 出口"
      ],
      [
-      "1899年",
-      "英軍趕走清廷官兵"
+      "進園",
+      "每日 6:30 到 23:00，免費"
      ],
      [
-      "1994年",
-      "清拆完成"
+      "領籌號",
+      "衙門前詢問處，8:45 或 13:45 起"
      ],
      [
-      "1995年",
-      "公園開幕"
+      "看展",
+      "按籌號時間入場"
      ]
     ]
    },
    "en": {
-    "title": "Kowloon Walled City timeline",
+    "title": "Visiting Kowloon Walled City Park",
     "items": [
      [
-      "1847",
-      "Walled city finished"
+      "Arrive",
+      "MRT Sung Wong Toi exit B3"
      ],
      [
-      "1899",
-      "British troops expel Qing officials"
+      "Enter",
+      "Daily 6:30 to 23:00, free"
      ],
      [
-      "1994",
-      "Demolition finished"
+      "Get a ticket",
+      "Counter by the yamen from 8:45 or 13:45"
      ],
      [
-      "1995",
-      "Park opens"
+      "See the show",
+      "Enter at the ticket time"
      ]
     ]
    }

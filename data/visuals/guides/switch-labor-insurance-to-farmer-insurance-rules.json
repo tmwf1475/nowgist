@@ -1,5 +1,5 @@
 {
- "source": "08e35a904c8f045b",
+ "source": "9332561307c06291",
  "visuals": [
   {
    "type": "flow",
@@ -7,20 +7,20 @@
     "title": "勞保轉農保",
     "items": [
      [
-      "檢查",
-      "沒領過勞保老年給付"
+      "看老年給付",
+      "有沒有領過相關老年給付"
      ],
      [
-      "資格",
+      "看資格",
       "15 歲、居留 90 日、無專任職業"
      ],
      [
-      "退勞保",
-      "向基層農會申請農保"
+      "不同時加保",
+      "已加農保再加勞保要退農保"
      ],
      [
-      "規劃",
-      "農保 15 年才有老農津貼"
+      "申請",
+      "親自向戶籍地基層農會申請"
      ]
     ]
    },
@@ -28,20 +28,20 @@
     "title": "Switching from labor to farmer insurance",
     "items": [
      [
-      "Check",
-      "No labor old-age payout taken"
+      "Old-age benefit",
+      "Whether one has been taken"
      ],
      [
       "Eligibility",
       "15, 90 days, no full-time job"
      ],
      [
-      "Leave labor insurance",
-      "Apply at the farmers' association"
+      "No dual cover",
+      "Joining labor insurance means leaving farmer insurance"
      ],
      [
-      "Plan",
-      "15 farmer years for the allowance"
+      "Apply",
+      "In person at the local farmers' association"
      ]
     ]
    }
