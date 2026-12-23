@@ -1,47 +1,47 @@
 {
- "source": "a29bc1e46eb9e3c7",
+ "source": "46c7f1db103854bd",
  "visuals": [
   {
    "type": "flow",
    "zh": {
-    "title": "分辨地下莖",
+    "title": "看官方怎麼寫",
     "items": [
      [
-      "找節",
-      "表面有節或芽眼多是莖"
+      "清單",
+      "繁殖方式清單列出四類例子"
      ],
      [
-      "看鱗片",
-      "層層鱗片包芽是鱗莖"
+      "馬鈴薯",
+      "塊莖，與莖構成相同、有節與芽"
      ],
      [
-      "看形狀",
-      "芋頭球莖、馬鈴薯塊莖"
+      "芋頭與大蒜",
+      "芋是球莖，大蒜是鱗莖"
      ],
      [
-      "排除根",
-      "番薯是塊根不是莖"
+      "蓮藕與薑",
+      "同一頁塊莖、根莖並用，照原文"
      ]
     ]
    },
    "en": {
-    "title": "Telling underground stems apart",
+    "title": "Reading the official pages",
     "items": [
      [
-      "Nodes",
-      "Nodes or eyes usually mean a stem"
+      "List",
+      "A propagation list gives examples of four kinds"
      ],
      [
-      "Scales",
-      "Layers of scales around a bud mean a bulb"
+      "Potato",
+      "A tuber, built like a stem with nodes and buds"
      ],
      [
-      "Shape",
-      "Taro is a corm, potato a tuber"
+      "Taro and garlic",
+      "Taro is a corm, garlic a bulb"
      ],
      [
-      "Rule out roots",
-      "Sweet potato is a tuberous root"
+      "Lotus root and ginger",
+      "Tuber and rhizome both used, quote as written"
      ]
     ]
    }
