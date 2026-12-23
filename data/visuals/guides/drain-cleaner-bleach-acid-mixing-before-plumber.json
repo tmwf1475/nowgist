@@ -1,47 +1,47 @@
 {
- "source": "24d6cedc1b2730a2",
+ "source": "b76dead4f9eabe5e",
  "visuals": [
   {
    "type": "flow",
    "zh": {
-    "title": "水管堵住用過藥劑",
+    "title": "水管堵住時用清潔藥劑",
     "items": [
      [
-      "停手",
-      "不要再倒第二種藥劑"
+      "看標示",
+      "使用前詳閱包裝標示"
      ],
      [
-      "通風",
-      "開窗、離開密閉空間"
+      "一次一種",
+      "不混用不同藥劑"
      ],
      [
-      "記錄",
-      "留原包裝與倒的時間"
+      "通風防護",
+      "開窗、手套口罩護目鏡"
      ],
      [
-      "告知",
-      "請人處理時說清楚"
+      "誤觸",
+      "大量清水沖洗並就醫"
      ]
     ]
    },
    "en": {
-    "title": "After using chemicals on a blocked drain",
+    "title": "Using chemicals on a blocked drain",
     "items": [
      [
-      "Stop",
-      "Do not pour a second chemical"
+      "Read",
+      "Read the label before use"
      ],
      [
-      "Ventilate",
-      "Open windows, leave the room"
+      "One at a time",
+      "Do not mix products"
      ],
      [
-      "Record",
-      "Keep containers, note the time"
+      "Protect",
+      "Ventilate, gloves, mask, goggles"
      ],
      [
-      "Tell",
-      "Pass it on to whoever clears it"
+      "Contact",
+      "Rinse with water and see a doctor"
      ]
     ]
    }
