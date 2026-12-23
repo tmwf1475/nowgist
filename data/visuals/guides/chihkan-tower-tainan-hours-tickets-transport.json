@@ -1,0 +1,50 @@
+{
+ "source": "593396f3dc6d4818",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "赤崁樓",
+    "items": [
+     [
+      "開放",
+      "每天 8:30 到 21:30"
+     ],
+     [
+      "票價",
+      "全票 70、半票 35 元"
+     ],
+     [
+      "交通",
+      "98 府城台江線赤崁樓站"
+     ],
+     [
+      "歷史",
+      "1652 或 1653 年荷蘭人建造"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Chihkan Tower",
+    "items": [
+     [
+      "Hours",
+      "Daily 8:30 to 21:30"
+     ],
+     [
+      "Tickets",
+      "Full 70, half 35 dollars"
+     ],
+     [
+      "Transport",
+      "Line 98, Chihkan Tower stop"
+     ],
+     [
+      "History",
+      "Built by the Dutch in 1652 or 1653"
+     ]
+    ]
+   }
+  }
+ ]
+}
