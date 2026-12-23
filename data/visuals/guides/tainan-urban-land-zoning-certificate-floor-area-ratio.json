@@ -1,5 +1,5 @@
 {
- "source": "f36510e087f909b7",
+ "source": "69ede4c283f2896b",
  "visuals": [
   {
    "type": "flow",
@@ -11,16 +11,16 @@
       "是否為都市計畫土地"
      ],
      [
-      "初查",
-      "分區（書圖）查詢系統"
+      "申請",
+      "分區證明 1 筆地號 20 元"
      ],
      [
-      "申請",
-      "分區證明 1 筆 20 元"
+      "領件",
+      "現場、跨區、郵寄或線上"
      ],
      [
       "細看",
-      "都市計畫說明書的容積率"
+      "容積率看都市計畫說明書"
      ]
     ]
    },
@@ -32,12 +32,12 @@
       "Is it urban planning land"
      ],
      [
-      "First look",
-      "Zoning map system"
-     ],
-     [
       "Apply",
       "Certificate at 20 per parcel"
+     ],
+     [
+      "Collect",
+      "Counter, other office, post or online"
      ],
      [
       "Details",
