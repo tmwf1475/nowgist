@@ -1,47 +1,47 @@
 {
- "source": "983d7464b75a7215",
+ "source": "c4f94cd5fad71d71",
  "visuals": [
   {
    "type": "flow",
    "zh": {
-    "title": "天花板水泥掉落",
+    "title": "天花板掉水泥",
     "items": [
      [
-      "記錄",
-      "拍下位置和範圍"
+      "看位置",
+      "自家天花板、共用空間或屋頂"
      ],
      [
-      "判斷",
-      "自家樓地板或共用部分"
+      "找條文",
+      "第 12 條、第 10 條、第 7 條"
      ],
      [
-      "協調",
-      "樓上分攤或通知管委會"
+      "進屋修",
+      "必要時依第 6 條協調"
      ],
      [
-      "鑑定",
-      "懷疑海砂屋就委託鑑定"
+      "查海砂屋",
+      "新北市可查詢或委託鑑定"
      ]
     ]
    },
    "en": {
-    "title": "Concrete falling from the ceiling",
+    "title": "Ceiling concrete falls",
     "items": [
      [
-      "Record",
-      "Photograph where and how far"
+      "Location",
+      "Your ceiling, a shared space or the roof"
      ],
      [
-      "Decide",
-      "Your slab or a common part"
+      "Articles",
+      "Articles 12, 10 and 7"
      ],
      [
-      "Arrange",
-      "Share with upstairs or tell the committee"
+      "Entry",
+      "Coordinate under Article 6 if needed"
      ],
      [
-      "Test",
-      "Suspect high chloride, hire a tester"
+      "Seawater sand",
+      "New Taipei City offers lookup and assessment"
      ]
     ]
    }
