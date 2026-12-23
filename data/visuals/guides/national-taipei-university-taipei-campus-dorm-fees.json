@@ -1,5 +1,5 @@
 {
- "source": "1887b7a417a26a13",
+ "source": "4fa388fb225819dd",
  "visuals": [
   {
    "type": "flow",
@@ -25,23 +25,23 @@
     ]
    },
    "en": {
-    "title": "NTPU Taipei campus housing",
+    "title": "NTPU Taipei campus dormitory",
     "items": [
      [
       "Apply",
-      "Online plus signed form"
+      "Online application plus a signed paper form"
      ],
      [
       "Allocation",
-      "Priority and lottery"
+      "Eligibility order and a draw"
      ],
      [
       "Pay",
-      "Fee and NT$2,000 deposit"
+      "Dorm fee and the NT$2,000 deposit"
      ],
      [
       "Electricity",
-      "Extra each semester"
+      "Charged separately each semester"
      ]
     ]
    }

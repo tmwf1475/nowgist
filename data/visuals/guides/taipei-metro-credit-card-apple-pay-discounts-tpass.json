@@ -1,5 +1,5 @@
 {
- "source": "667205ae40a1130c",
+ "source": "0a3cc7686d95c58d",
  "visuals": [
   {
    "type": "flow",
@@ -29,19 +29,19 @@
     "items": [
      [
       "Choose",
-      "Use an EasyCard for discounts"
+      "Use an EasyCard if you want discounts"
      ],
      [
       "Set up",
-      "Express Mode on iPhone"
+      "An iPhone can use express mode"
      ],
      [
       "Tap",
-      "Use the credit card reader"
+      "Tap the credit card reader"
      ],
      [
       "Exit",
-      "Same card and phone"
+      "Use the same card and the same phone"
      ]
     ]
    }

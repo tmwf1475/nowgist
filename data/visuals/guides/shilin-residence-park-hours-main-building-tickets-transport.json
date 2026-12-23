@@ -1,5 +1,5 @@
 {
- "source": "48d5f06267983f66",
+ "source": "9db1655d42993226",
  "visuals": [
   {
    "type": "flow",
@@ -28,8 +28,8 @@
     "title": "Visiting Shilin Residence",
     "items": [
      [
-      "Getting there",
-      "Shilin station exit 2"
+      "Transport",
+      "Shilin station, exit 2"
      ],
      [
       "Hours",
@@ -37,11 +37,11 @@
      ],
      [
       "Main building",
-      "Full ticket 100 dollars"
+      "Full ticket NT$100"
      ],
      [
-      "Guide",
-      "Phone 7 days ahead"
+      "Tours",
+      "Book by phone 7 days ahead"
      ]
     ]
    }

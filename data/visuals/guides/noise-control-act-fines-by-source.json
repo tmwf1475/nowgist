@@ -1,5 +1,5 @@
 {
- "source": "f7409fe38ffe624b",
+ "source": "0b7501c90b783954",
  "visuals": [
   {
    "type": "flow",
@@ -8,7 +8,7 @@
     "items": [
      [
       "行為",
-      "公告時段 3,000 到 3 萬元"
+      "公告時段 3,000 元到 3 萬元"
      ],
      [
       "場所",
@@ -16,7 +16,7 @@
      ],
      [
       "車輛",
-      "3,600 到 3 萬 6 千元"
+      "3,600 元到 3 萬 6 千元"
      ],
      [
       "警察",
@@ -28,12 +28,12 @@
     "title": "How noise fines are split",
     "items": [
      [
-      "Activities",
-      "NT$3,000 to NT$30,000 at announced times"
+      "Acts",
+      "NT$3,000 to NT$30,000 in announced periods"
      ],
      [
-      "Premises",
-      "Fined by type after a deadline"
+      "Places",
+      "Fined by category after the deadline to improve"
      ],
      [
       "Vehicles",
