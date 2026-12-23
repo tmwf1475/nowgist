@@ -1,5 +1,5 @@
 {
- "source": "e6822624341f8ba4",
+ "source": "dd2615e511b93b69",
  "visuals": [
   {
    "type": "flow",
@@ -8,7 +8,7 @@
     "items": [
      [
       "預警",
-      "財務或師資出問題"
+      "財務或師資出問題，書面通知"
      ],
      [
       "專案輔導",
@@ -25,23 +25,23 @@
     ]
    },
    "en": {
-    "title": "Private school exit steps",
+    "title": "How a private school exits",
     "items": [
      [
       "Warning",
-      "Finance or staffing problems"
+      "Finance or staffing problems, written notice"
      ],
      [
       "Special guidance",
-      "Announced, 2 years to improve"
+      "Reviewed and announced, 2 years to improve"
      ],
      [
-      "Closure",
-      "Admissions stop next year, close at its end"
+      "Stop and close",
+      "Admissions stop next academic year, closure when it ends"
      ],
      [
       "Students",
-      "Placed elsewhere, transfer aid"
+      "Placed in other schools, transfer subsidy"
      ]
     ]
    }
