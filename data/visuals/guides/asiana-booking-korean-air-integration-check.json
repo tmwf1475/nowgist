@@ -1,10 +1,10 @@
 {
- "source": "16c271ded35984c8",
+ "source": "9e5c975f5c413a53",
  "visuals": [
   {
    "type": "flow",
    "zh": {
-    "title": "韓亞訂位怎麼查",
+    "title": "韓亞訂位併入大韓航空",
     "items": [
      [
       "航班",
@@ -25,7 +25,7 @@
     ]
    },
    "en": {
-    "title": "Checking an Asiana booking",
+    "title": "Asiana bookings under Korean Air",
     "items": [
      [
       "Flights",
