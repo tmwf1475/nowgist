@@ -1,5 +1,5 @@
 {
- "source": "53566675adc083d7",
+ "source": "4f7db1c74cb181b5",
  "visuals": [
   {
    "type": "flow",
@@ -20,7 +20,7 @@
      ],
      [
       "補救",
-      "限時收受點或 1999 預約"
+      "去限時收受點"
      ]
     ]
    },
@@ -29,7 +29,7 @@
     "items": [
      [
       "Find the stop",
-      "Check the Shipai squad route"
+      "Check the Shipai squad's routes and stops"
      ],
      [
       "Check the time",
@@ -40,8 +40,8 @@
       "No collection Wednesday and Sunday"
      ],
      [
-      "Back-up",
-      "Drop-off points or book via 1999"
+      "Fallback",
+      "Go to a timed drop-off point"
      ]
     ]
    }
