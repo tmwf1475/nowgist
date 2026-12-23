@@ -1,5 +1,5 @@
 {
- "source": "95d346c930d45761",
+ "source": "d2083460eb1c8d00",
  "visuals": [
   {
    "type": "flow",
@@ -11,7 +11,7 @@
       "死亡日起 1 個月內"
      ],
      [
-      "比價",
+      "審閱",
       "審閱期 1 日，逾 1 萬元 3 日"
      ],
      [
@@ -32,8 +32,8 @@
       "Within 1 month of death"
      ],
      [
-      "Compare",
-      "Review 1 day, 3 days over 10,000"
+      "Review",
+      "Review period of 1 day, 3 days over 10,000"
      ],
      [
       "Cancel",
