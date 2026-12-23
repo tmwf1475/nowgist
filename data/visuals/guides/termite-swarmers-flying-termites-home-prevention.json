@@ -1,47 +1,47 @@
 {
- "source": "94d77f3157c4513e",
+ "source": "2963244e8ce6aab7",
  "visuals": [
   {
    "type": "flow",
    "zh": {
-    "title": "看到白蟻分飛後",
+    "title": "白蟻防範",
     "items": [
      [
-      "換燈",
-      "戶外燈改黃光"
+      "進屋",
+      "裂縫超過 0.5mm 可穿過"
      ],
      [
-      "找裂縫",
-      "超過 0.5mm 就能鑽"
+      "躲藏",
+      "木窗框、木門框危害最頻繁"
      ],
      [
-      "查木框",
-      "木門窗框最常受害"
+      "預防",
+      "官方列 8 項要點"
      ],
      [
-      "先鑑定",
-      "再選防治方式"
+      "發現後",
+      "先鑑定白蟻物種"
      ]
     ]
    },
    "en": {
-    "title": "After a termite swarm",
+    "title": "Termite prevention",
     "items": [
      [
-      "Lights",
-      "Yellow outdoor lights"
+      "Entry",
+      "Cracks over 0.5 mm let them through"
      ],
      [
-      "Cracks",
-      "Over 0.5 mm is enough"
+      "Hiding",
+      "Window and door frames hit most"
      ],
      [
-      "Wood frames",
-      "Most often damaged"
+      "Prevention",
+      "8 points on the page"
      ],
      [
-      "Identify",
-      "Then choose control"
+      "If found",
+      "Identify the species first"
      ]
     ]
    }
