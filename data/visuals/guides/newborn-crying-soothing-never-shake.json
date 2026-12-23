@@ -1,5 +1,5 @@
 {
- "source": "be2995e4bd7eadd0",
+ "source": "c08602012a15acd4",
  "visuals": [
   {
    "type": "flow",
@@ -16,32 +16,32 @@
      ],
      [
       "安心",
-      "貼胸聽心跳、陪伴"
+      "貼左胸聽心跳、陪伴"
      ],
      [
-      "撐不住",
-      "放床上、換人、撥0800-870-870"
+      "不搖晃",
+      "不用力搖晃、旋轉、拋接"
      ]
     ]
    },
    "en": {
-    "title": "When the baby cries",
+    "title": "What to do when a baby cries",
     "items": [
      [
-      "Watch",
-      "Hunger, wetness, heat, fever"
+      "Observe",
+      "Check hunger, wetness, heat, fever"
      ],
      [
-      "Patience",
-      "Soft voice, walking, patting"
+      "Soothe",
+      "Speak softly, walk while holding, pat the back"
      ],
      [
-      "Comfort",
-      "Heartbeat against the chest"
+      "Reassure",
+      "Hold to the left chest, stay close"
      ],
      [
-      "At the limit",
-      "Cot, hand over, call 0800-870-870"
+      "Never shake",
+      "No hard shaking, spinning or tossing"
      ]
     ]
    }
