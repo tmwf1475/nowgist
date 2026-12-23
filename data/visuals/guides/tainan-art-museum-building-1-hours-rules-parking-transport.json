@@ -1,0 +1,50 @@
+{
+ "source": "876603f1ef97bf49",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "南美館 1 館",
+    "items": [
+     [
+      "開放",
+      "週二到週日 10:00 到 18:00"
+     ],
+     [
+      "週六",
+      "延長到 21:00"
+     ],
+     [
+      "規定",
+      "展場不可帶水、閃光燈"
+     ],
+     [
+      "停車",
+      "假日每小時 40 元"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Tainan Art Museum Building 1",
+    "items": [
+     [
+      "Hours",
+      "Tuesday to Sunday 10:00 to 18:00"
+     ],
+     [
+      "Saturday",
+      "Until 21:00"
+     ],
+     [
+      "Rules",
+      "No water or flash in the galleries"
+     ],
+     [
+      "Parking",
+      "NT$40 an hour on holidays"
+     ]
+    ]
+   }
+  }
+ ]
+}
