@@ -1,47 +1,47 @@
 {
- "source": "058e3438f83f5b08",
+ "source": "e05305247e2c4ee3",
  "visuals": [
   {
    "type": "flow",
    "zh": {
-    "title": "居家螞蟻處理順序",
+    "title": "居家螞蟻與電器",
     "items": [
      [
-      "找來源",
-      "廚房、餐廳的食物和水"
+      "特性",
+      "沒有固定蟻巢，環境變化就遷巢"
      ],
      [
-      "看電器",
-      "插座、開關縫隙"
+      "入侵",
+      "進入電器設備內聚集"
      ],
      [
-      "用餌劑",
-      "工蟻帶回蟻巢"
+      "後果",
+      "影響操作，嚴重時短路走火"
      ],
      [
-      "別只殺工蟻",
-      "覓食工蟻只占 10 到 30%"
+      "防治",
+      "官方說多採餌劑，由工蟻帶回蟻巢"
      ]
     ]
    },
    "en": {
-    "title": "Dealing with house ants",
+    "title": "House ants and appliances",
     "items": [
      [
-      "Find the source",
-      "Food and water in kitchen"
+      "Trait",
+      "No fixed nest, moves when conditions change"
      ],
      [
-      "Check appliances",
-      "Socket and switch gaps"
+      "Invasion",
+      "Gather inside electrical equipment"
      ],
      [
-      "Use bait",
-      "Workers carry it home"
+      "Result",
+      "Affects operation, serious cases short circuit and fire"
      ],
      [
-      "Do not just kill workers",
-      "Foragers are 10 to 30%"
+      "Control",
+      "Mostly bait, carried back to the nest by workers"
      ]
     ]
    }
