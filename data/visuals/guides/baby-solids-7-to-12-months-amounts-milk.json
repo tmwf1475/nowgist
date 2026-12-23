@@ -1,47 +1,47 @@
 {
- "source": "1637d0e411bbcf63",
+ "source": "9dce2025af8872e4",
  "visuals": [
   {
    "type": "flow",
    "zh": {
-    "title": "7 到 12 個月的副食品",
+    "title": "副食品",
     "items": [
      [
-      "加蛋白質",
-      "7 個月起試魚、肉、豆腐"
+      "次數",
+      "6 到 8 個月 2 到 3 次"
      ],
      [
-      "增加次數",
-      "9 個月起一天 3 到 4 次"
+      "蛋",
+      "先蛋黃，蛋白 1 歲後"
      ],
      [
-      "奶看需求",
-      "沒有固定毫升數，隨副食品減少"
+      "份量",
+      "依月齡列每日建議量"
      ],
      [
-      "取代一餐",
-      "副食品達 1/2 碗可取代一餐奶"
+      "奶",
+      "看需求，隨副食品減少"
      ]
     ]
    },
    "en": {
-    "title": "Solids from 7 to 12 months",
+    "title": "Baby solids",
     "items": [
      [
-      "Add protein",
-      "Fish, meat and tofu from 7 months"
+      "Meals",
+      "2 to 3 a day at 6 to 8 months"
      ],
      [
-      "More meals",
-      "3 to 4 a day from 9 months"
+      "Eggs",
+      "Yolk first, white after age 1"
      ],
      [
-      "Milk on demand",
-      "No fixed figure; falls as solids rise"
+      "Portions",
+      "Daily amounts by age"
      ],
      [
-      "Replace a feed",
-      "1/2 a bowl of solids replaces one milk feed"
+      "Milk",
+      "Follows need, falls with solids"
      ]
     ]
    }
