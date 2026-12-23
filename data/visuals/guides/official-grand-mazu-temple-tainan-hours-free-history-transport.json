@@ -1,0 +1,50 @@
+{
+ "source": "e737b7ceb41d4189",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "祀典大天后宮",
+    "items": [
+     [
+      "開放",
+      "每天 6:00 到 21:00"
+     ],
+     [
+      "門票",
+      "免門票"
+     ],
+     [
+      "交通",
+      "赤崁樓站"
+     ],
+     [
+      "停車",
+      "廟埕先打電話確認"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Official Grand Mazu Temple",
+    "items": [
+     [
+      "Hours",
+      "Daily 6:00 to 21:00"
+     ],
+     [
+      "Admission",
+      "Free"
+     ],
+     [
+      "Transport",
+      "Chihkan Tower stop"
+     ],
+     [
+      "Parking",
+      "Telephone first for forecourt spaces"
+     ]
+    ]
+   }
+  }
+ ]
+}

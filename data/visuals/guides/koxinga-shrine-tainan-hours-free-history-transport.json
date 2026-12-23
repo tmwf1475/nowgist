@@ -1,0 +1,50 @@
+{
+ "source": "ce4fe0ad8dd2595e",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "延平郡王祠",
+    "items": [
+     [
+      "開放",
+      "每天 8:30 到 17:30"
+     ],
+     [
+      "門票",
+      "免門票"
+     ],
+     [
+      "交通",
+      "府前路站 230 公尺"
+     ],
+     [
+      "文物",
+      "鄭成功文物館 1、2 樓"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Koxinga Shrine",
+    "items": [
+     [
+      "Hours",
+      "Daily 8:30 to 17:30"
+     ],
+     [
+      "Admission",
+      "Free"
+     ],
+     [
+      "Transport",
+      "Fuqian Road stop, 230 m"
+     ],
+     [
+      "Museum",
+      "Koxinga Museum, 1st and 2nd floors"
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "source": "e6d4c91756b89f11",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "臺南孔廟",
+    "items": [
+     [
+      "開放",
+      "週五六開到 21:00"
+     ],
+     [
+      "票價",
+      "全票 70 元"
+     ],
+     [
+      "交通",
+      "臺南站轉 H31 或 88 線"
+     ],
+     [
+      "導覽",
+      "週六、日定時導覽"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Tainan Confucius Temple",
+    "items": [
+     [
+      "Hours",
+      "Open to 21:00 Fri and Sat"
+     ],
+     [
+      "Tickets",
+      "Full ticket 70 dollars"
+     ],
+     [
+      "Transport",
+      "From Tainan station take H31 or the 88"
+     ],
+     [
+      "Tours",
+      "Scheduled tours Sat and Sun"
+     ]
+    ]
+   }
+  }
+ ]
+}
