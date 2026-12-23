@@ -1,47 +1,47 @@
 {
- "source": "574e9d6fd395c7c9",
+ "source": "a2d9294c581cb40a",
  "visuals": [
   {
    "type": "flow",
    "zh": {
-    "title": "公費流感藥怎麼拿",
+    "title": "公費流感藥劑",
     "items": [
      [
-      "有類流感症狀",
-      "儘速就醫"
-     ],
-     [
-      "對照條件",
-      "10 項符合任一"
-     ],
-     [
       "醫師判定",
-      "不需快篩可開藥"
+      "符合任一項條件"
+     ],
+     [
+      "不需快篩",
+      "可開立公費藥劑"
+     ],
+     [
+      "年齡 BMI",
+      "依問答頁的算法"
      ],
      [
       "合約院所",
-      "全國約 4 千家"
+      "約 4 千家，或洽 1922"
      ]
     ]
    },
    "en": {
-    "title": "Getting government-funded flu medicine",
+    "title": "Public flu antivirals",
     "items": [
      [
-      "Flu-like symptoms",
-      "See a doctor promptly"
+      "Physician",
+      "Any one condition met"
      ],
      [
-      "Check the conditions",
-      "Any 1 of 10"
+      "No rapid test",
+      "Drug can be issued"
      ],
      [
-      "Doctor decides",
-      "No rapid test needed"
+      "Age and BMI",
+      "Counted as the FAQ says"
      ],
      [
-      "Contracted clinic",
-      "About 4 thousand nationwide"
+      "Contracted sites",
+      "About 4,000, or call 1922"
      ]
     ]
    }
