@@ -1,47 +1,47 @@
 {
- "source": "2771e309b5b27ef8",
+ "source": "7357d73e435e5215",
  "visuals": [
   {
    "type": "flow",
    "zh": {
-    "title": "查住家附近收訊",
+    "title": "基地臺與涵蓋資訊",
     "items": [
      [
-      "問業者",
-      "打門號所屬業者客服"
+      "查涵蓋",
+      "問業者客服或看 NCC 網站"
      ],
      [
-      "查網站",
-      "NCC 涵蓋資訊查詢"
+      "看數量",
+      "開放資料是執照數，不是訊號"
      ],
      [
-      "看數據",
-      "開放資料是執照數"
+      "看規定",
+      "設置要有架設許可和電臺執照"
      ],
      [
-      "了解規定",
-      "許可、執照、電磁波上限"
+      "看上限",
+      "57dBm 和各頻段功率密度"
      ]
     ]
    },
    "en": {
-    "title": "Checking coverage near home",
+    "title": "Base stations and coverage",
     "items": [
      [
-      "Ask",
-      "Call your carrier"
+      "Check coverage",
+      "Ask the operator or use the NCC website"
      ],
      [
-      "Look up",
-      "NCC coverage information"
+      "Check numbers",
+      "Open data counts licences, not signal"
      ],
      [
-      "Data",
-      "Open data counts licences"
+      "Check rules",
+      "Setting up needs an erection permit and a station licence"
      ],
      [
-      "Rules",
-      "Permits, licences, emission limits"
+      "Check limits",
+      "57dBm and power density by band"
      ]
     ]
    }
