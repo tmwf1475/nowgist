@@ -1,5 +1,5 @@
 {
- "source": "1c00c423eae81fe1",
+ "source": "0cd28c8cf20bef9c",
  "visuals": [
   {
    "type": "flow",
@@ -15,8 +15,8 @@
       "說明中點「顯示轉錄稿」"
      ],
      [
-      "語言",
-      "設定→字幕→選語言"
+      "手機語言",
+      "Android：設定→字幕→選語言"
      ],
      [
       "核對",
@@ -36,8 +36,8 @@
       "Show transcript in the description"
      ],
      [
-      "Language",
-      "Settings, Captions, language"
+      "Phone language",
+      "Android: Settings, Captions, language"
      ],
      [
       "Verify",

@@ -1,31 +1,31 @@
 {
- "source": "fa6a1372f35a20b5",
+ "source": "70c6db5326bc7d48",
  "visuals": [
   {
    "type": "flow",
    "zh": {
-    "title": "分辨等足類和蟑螂",
+    "title": "等足類和蟑螂",
     "items": [
      [
       "數附肢",
-      "等足類 7 對相似附肢"
+      "等足類有 7 對相似附肢"
      ],
      [
       "看分類",
-      "軟甲綱甲殼動物"
-     ],
-     [
-      "看棲地",
-      "海邊、深海、落葉下"
+      "屬於軟甲綱的甲殼動物"
      ],
      [
       "看名字",
       "海蟑螂只是俗稱"
+     ],
+     [
+      "看拉麵主角",
+      "詹姆士巨深水虱，最大 45 公分"
      ]
     ]
    },
    "en": {
-    "title": "Telling isopods from cockroaches",
+    "title": "Isopods and cockroaches",
     "items": [
      [
       "Count legs",
@@ -36,12 +36,12 @@
       "Malacostracan crustaceans"
      ],
      [
-      "Habitat",
-      "Shore, deep sea, leaf litter"
-     ],
-     [
       "Names",
       "Sea cockroach is a nickname"
+     ],
+     [
+      "The ramen star",
+      "Bathynomus jamesi, up to 45 cm"
      ]
     ]
    }
