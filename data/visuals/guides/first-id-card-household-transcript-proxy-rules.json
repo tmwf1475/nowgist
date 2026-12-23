@@ -1,47 +1,47 @@
 {
- "source": "ae47813ca48fd2bf",
+ "source": "998694093b443f73",
  "visuals": [
   {
    "type": "flow",
    "zh": {
-    "title": "戶政證件怎麼辦",
+    "title": "初領身分證",
     "items": [
      [
-      "14 歲",
-      "應申請初領身分證"
+      "滿 14 歲",
+      "有戶籍國民應申請初領"
      ],
      [
-      "本人",
-      "初領、補領要親自"
+      "本人親自",
+      "初領、補領不能委託"
      ],
      [
-      "謄本",
-      "任一戶政事務所"
+      "戶籍地",
+      "第 61 條；公告例外"
      ],
      [
-      "委託",
-      "不能親自去就書面委託"
+      "戶籍謄本",
+      "任一戶政事務所，可書面委託"
      ]
     ]
    },
    "en": {
-    "title": "Household documents",
+    "title": "First ID card",
     "items": [
      [
       "Age 14",
-      "Apply for a first ID card"
+      "Registered citizens must apply"
      ],
      [
       "In person",
-      "First issue and replacement"
+      "No proxy for first or replacement"
      ],
      [
-      "Transcripts",
-      "Any office"
+      "Registered address",
+      "Article 61; announced exception"
      ],
      [
-      "Proxy",
-      "Written authorisation"
+      "Transcript",
+      "Any office, written proxy allowed"
      ]
     ]
    }
