@@ -1,0 +1,50 @@
+{
+ "source": "00d411fe56612a50",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "認識薔薇科",
+    "items": [
+     [
+      "花瓣",
+      "共同特徵是花瓣五瓣"
+     ],
+     [
+      "水果",
+      "蘋果、梨、梅、枇杷、草莓"
+     ],
+     [
+      "觀賞花",
+      "玫瑰、櫻花、梅花"
+     ],
+     [
+      "授粉",
+      "部份品種要混種 10 到 15% 授粉樹"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Getting to know the rose family",
+    "items": [
+     [
+      "Petals",
+      "Five petals are shared"
+     ],
+     [
+      "Fruit",
+      "Apple, pear, plum, loquat, strawberry"
+     ],
+     [
+      "Flowers",
+      "Rose, cherry, plum blossom"
+     ],
+     [
+      "Pollination",
+      "Some need 10 to 15% pollinator trees"
+     ]
+    ]
+   }
+  }
+ ]
+}

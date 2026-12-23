@@ -1,0 +1,50 @@
+{
+ "source": "6cd83ec3ea749ef0",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "苔蘚的一生",
+    "items": [
+     [
+      "配子體",
+      "綠色莖葉部分，只有假根"
+     ],
+     [
+      "受精",
+      "精子靠雨水薄水層游到卵"
+     ],
+     [
+      "孢子體",
+      "長出孢蒴，內有成千上萬孢子"
+     ],
+     [
+      "散播",
+      "孢子隨風隨水飄散再長大"
+     ]
+    ]
+   },
+   "en": {
+    "title": "The life of a moss",
+    "items": [
+     [
+      "Gametophyte",
+      "The green leafy part, with only rhizoids"
+     ],
+     [
+      "Fertilisation",
+      "Sperm swim to the egg in a film of rainwater"
+     ],
+     [
+      "Sporophyte",
+      "Grows a capsule with thousands of spores"
+     ],
+     [
+      "Dispersal",
+      "Spores drift on wind and water and grow"
+     ]
+    ]
+   }
+  }
+ ]
+}

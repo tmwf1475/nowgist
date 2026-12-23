@@ -1,0 +1,50 @@
+{
+ "source": "a29bc1e46eb9e3c7",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "分辨地下莖",
+    "items": [
+     [
+      "找節",
+      "表面有節或芽眼多是莖"
+     ],
+     [
+      "看鱗片",
+      "層層鱗片包芽是鱗莖"
+     ],
+     [
+      "看形狀",
+      "芋頭球莖、馬鈴薯塊莖"
+     ],
+     [
+      "排除根",
+      "番薯是塊根不是莖"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Telling underground stems apart",
+    "items": [
+     [
+      "Nodes",
+      "Nodes or eyes usually mean a stem"
+     ],
+     [
+      "Scales",
+      "Layers of scales around a bud mean a bulb"
+     ],
+     [
+      "Shape",
+      "Taro is a corm, potato a tuber"
+     ],
+     [
+      "Rule out roots",
+      "Sweet potato is a tuberous root"
+     ]
+    ]
+   }
+  }
+ ]
+}
