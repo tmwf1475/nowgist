@@ -1,5 +1,5 @@
 {
- "source": "430d893eb5e2a95a",
+ "source": "580a225704c29484",
  "visuals": [
   {
    "type": "flow",
@@ -8,7 +8,7 @@
     "items": [
      [
       "捷運",
-      "淡水信義線"
+      "淡水信義線大安森林公園站"
      ],
      [
       "出口",
@@ -16,7 +16,7 @@
      ],
      [
       "開車",
-      "地下停車場 1,452 格"
+      "地下停車場 1,452 部"
      ],
      [
       "時間",
@@ -29,15 +29,15 @@
     "items": [
      [
       "MRT",
-      "Tamsui-Xinyi line"
+      "Tamsui-Xinyi line, Daan Park station"
      ],
      [
-      "Exits",
-      "Exits 2, 3, 4, 5"
+      "Exit",
+      "Exits 2, 3, 4 and 5"
      ],
      [
-      "Driving",
-      "Underground car park, 1,452 spaces"
+      "By car",
+      "Underground car park, 1,452 cars"
      ],
      [
       "Hours",

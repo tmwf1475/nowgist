@@ -1,5 +1,5 @@
 {
- "source": "2b7f7f45bc326fdb",
+ "source": "27c3db7651eb5851",
  "visuals": [
   {
    "type": "flow",
@@ -16,7 +16,7 @@
      ],
      [
       "聯繫",
-      "打給發卡機構"
+      "通知發卡機構協助瞭解"
      ],
      [
       "查證",
@@ -25,23 +25,23 @@
     ]
    },
    "en": {
-    "title": "An OTP text you did not expect",
+    "title": "Getting an unexpected OTP text",
     "items": [
      [
       "Check",
-      "Currency, amount and purpose"
+      "Look at currency, amount, purpose"
      ],
      [
       "Do not enter",
-      "Stop if anything differs"
+      "Do not enter it if it does not match"
      ],
      [
       "Contact",
-      "Call the card issuer"
+      "Notify the card issuer"
      ],
      [
       "Verify",
-      "Call 165 if unsure"
+      "Call 165 if in doubt"
      ]
     ]
    }

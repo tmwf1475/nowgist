@@ -1,5 +1,5 @@
 {
- "source": "a54a8a14457df60a",
+ "source": "dbdc400d8e5c956f",
  "visuals": [
   {
    "type": "flow",
@@ -15,33 +15,33 @@
       "原本是不是你的班"
      ],
      [
-      "是排班日",
+      "是約定出勤日",
       "放假照給，上班加發一日"
      ],
      [
-      "非排班日",
+      "非約定出勤日",
       "上班給平日兩倍"
      ]
     ]
    },
    "en": {
-    "title": "Holiday pay for hourly workers",
+    "title": "How hourly pay works on a national holiday",
     "items": [
      [
       "Check",
-      "Is it a national holiday"
+      "Is the day a national holiday"
      ],
      [
       "Roster",
-      "Was it your scheduled day"
+      "Was it one of your agreed days"
      ],
      [
-      "Scheduled",
-      "Paid off, or one extra day"
+      "Agreed day",
+      "Paid off, working adds one day"
      ],
      [
-      "Not scheduled",
-      "Twice the ordinary wage"
+      "Not agreed",
+      "Working pays twice"
      ]
     ]
    }
