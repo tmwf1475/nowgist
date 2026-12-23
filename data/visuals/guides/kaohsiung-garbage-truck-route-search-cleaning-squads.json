@@ -1,47 +1,47 @@
 {
- "source": "036e952011077269",
+ "source": "f1aebd2e0e68d258",
  "visuals": [
   {
    "type": "flow",
    "zh": {
-    "title": "高雄倒垃圾四步",
+    "title": "高雄倒垃圾要點",
     "items": [
      [
       "查詢",
       "即時查詢系統或 APP"
      ],
      [
-      "避開",
-      "週三、週日不收"
+      "不收",
+      "週三、週日不收垃圾和資源回收"
      ],
      [
-      "分類",
-      "回收物照規定包好"
+      "大型物件",
+      "打電話給轄區清潔隊"
      ],
      [
-      "大型",
-      "傢俱打給轄區清潔隊"
+      "大樓",
+      "專車專運每噸 2,050 元"
      ]
     ]
    },
    "en": {
-    "title": "Four steps for rubbish in Kaohsiung",
+    "title": "Taking out garbage in Kaohsiung",
     "items": [
      [
-      "Search",
-      "Live system or app"
+      "Look up",
+      "Real-time system or app"
      ],
      [
-      "Avoid",
-      "No collection Wed and Sun"
+      "No collection",
+      "No garbage or recycling on Wednesdays and Sundays"
      ],
      [
-      "Sort",
-      "Bundle recyclables properly"
+      "Bulky items",
+      "Phone your district cleaning squad"
      ],
      [
-      "Bulky",
-      "Call the squad for furniture"
+      "Apartment buildings",
+      "Dedicated truck at NT$2,050 per tonne"
      ]
     ]
    }
