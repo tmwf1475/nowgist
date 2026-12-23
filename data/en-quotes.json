@@ -9946,5 +9946,10 @@
  "移入經營者應與攜碼用戶協調訂定預定移轉改接日期及時間。": "The incoming operator must agree the planned switch date and time with the porting user",
  "移出經營者於收到前款資料後，應向移入經營者確認移轉改接之日期及時間，並通報集中式資料庫管理者及通訊監察執行機關。": "After receiving the data in the preceding item, the outgoing operator must confirm the switch date and time with the incoming operator and notify the central database administrator and the communications surveillance enforcement agency",
  "移入經營者應協調移出經營者，於確認之移轉日期及時間前，完成用戶迴路及相關設備之測試。": "The incoming operator must arrange with the outgoing operator to finish testing the subscriber loop and related equipment before the confirmed transfer date and time",
- "移轉改接作業完成後，移入經營者應通報集中式資料庫管理者及通訊監察執行機關。": "After the switch is completed, the incoming operator must notify the central database administrator and the communications surveillance enforcement agency"
+ "移轉改接作業完成後，移入經營者應通報集中式資料庫管理者及通訊監察執行機關。": "After the switch is completed, the incoming operator must notify the central database administrator and the communications surveillance enforcement agency",
+ "日期：110-03-24": "Date: 110-03-24 (2021)",
+ "臨櫃申請：臺中市各區公所。": "In person at any Taichung district office",
+ "臨櫃申請：臺中市政府聯合服務中心。": "In person at the city government's joint service centre",
+ "線上申請：服務e櫃台網站。": "Online through the e-service counter website",
+ "資料來源：華人育兒百科(104年版)": "Source: a Chinese child-care encyclopedia, 2015 (year 104) edition"
 }
