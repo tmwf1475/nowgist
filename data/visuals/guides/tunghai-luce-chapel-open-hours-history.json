@@ -1,47 +1,47 @@
 {
- "source": "c8c2375038ebc511",
+ "source": "d837f0c7460d925f",
  "visuals": [
   {
    "type": "flow",
    "zh": {
-    "title": "參觀路思義教堂",
+    "title": "路思義教堂",
     "items": [
      [
-      "查暫停",
-      "先看慕光時刻暫停公告"
+      "慕光時刻",
+      "平日 4 到 6 點、週日 2:30 到 6 點"
      ],
      [
-      "選時段",
-      "平日 4:00 到 6:00，週日 2:30 到 6:00"
+      "暫停",
+      "12/18、12/24、1/1 與停班停課日"
      ],
      [
       "崇拜",
-      "週日 9:00、11:00，提前 15 分鐘開門"
+      "週日 9:00 與 11:00"
      ],
      [
-      "細看",
-      "四片拋物線雙曲面與一線天"
+      "設計",
+      "貝聿銘與陳其寬"
      ]
     ]
    },
    "en": {
-    "title": "Visiting Luce Chapel",
+    "title": "Luce Chapel",
     "items": [
      [
-      "Check",
-      "See the suspension notice first"
+      "Twilight Hour",
+      "4 to 6 pm weekdays, 2:30 to 6 pm Sunday"
      ],
      [
-      "Pick a slot",
-      "Weekdays 4:00 to 6:00, Sunday 2:30 to 6:00"
+      "Closures",
+      "12/18, 12/24, 1/1 and suspension days"
      ],
      [
-      "Services",
-      "Sunday 9:00 and 11:00, doors open 15 minutes early"
+      "Worship",
+      "Sunday 9:00 and 11:00"
      ],
      [
-      "Look",
-      "Four curved walls and the strip of sky"
+      "Design",
+      "I. M. Pei and Chen Chi-kwan"
      ]
     ]
    }

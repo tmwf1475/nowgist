@@ -1,47 +1,47 @@
 {
- "source": "63a2484550b3511e",
+ "source": "06c4e22152b030b0",
  "visuals": [
   {
    "type": "flow",
    "zh": {
-    "title": "蓮霧產季",
+    "title": "蓮霧產期",
     "items": [
      [
-      "11 月起",
-      "催花蓮霧開始生產"
+      "催花",
+      "11 月至翌年 2 到 3 月生產"
      ],
      [
-      "12 到 2 月",
-      "低於 13℃ 有寒害風險"
+      "高屏",
+      "到 4 月接近後期"
      ],
      [
-      "4 月",
-      "高屏產期接近後期"
+      "宜蘭",
+      "6 到 7 月，提早催花 5 月上旬"
      ],
      [
-      "5 到 7 月",
-      "宜蘭產季"
+      "寒害",
+      "低於 13℃ 可能發生"
      ]
     ]
    },
    "en": {
-    "title": "The wax apple season",
+    "title": "Wax apple season",
     "items": [
      [
-      "From November",
-      "Forced trees start fruiting"
+      "Induced",
+      "Produced from November to February or March"
      ],
      [
-      "December to February",
-      "Cold risk below 13°C"
+      "Kaohsiung and Pingtung",
+      "Near the end by April"
      ],
      [
-      "April",
-      "Kaohsiung and Pingtung season ending"
+      "Yilan",
+      "June to July, early May if induced early"
      ],
      [
-      "May to July",
-      "Yilan season"
+      "Cold damage",
+      "Possible below 13 degrees"
      ]
     ]
    }

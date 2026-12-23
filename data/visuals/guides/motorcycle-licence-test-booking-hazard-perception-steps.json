@@ -1,47 +1,47 @@
 {
- "source": "b115e02c2c05fab7",
+ "source": "d7247c6f6b5d04bb",
  "visuals": [
   {
    "type": "flow",
    "zh": {
-    "title": "機車考照 4 步驟",
+    "title": "機車考照",
     "items": [
      [
-      "體檢拍照",
-      "體檢 1 年有效，照片 3 張"
+      "準備",
+      "18 歲、體檢 1 年有效、照片 3 張"
      ],
      [
-      "危險感知體驗",
-      "過關並看完解析，成績 1 年有效"
+      "體驗",
+      "危險感知平台體驗並登錄成績"
      ],
      [
-      "線上預約",
-      "監理服務網選類別、日期、地點"
+      "預約",
+      "監理服務網選場次報名"
      ],
      [
-      "筆試路考",
-      "50 題 85 分及格，報名費 250 元"
+      "考試",
+      "筆試 50 題 85 分及格，再路考"
      ]
     ]
    },
    "en": {
-    "title": "Motorcycle licence in 4 steps",
+    "title": "Motorcycle test",
     "items": [
      [
-      "Medical and photos",
-      "Medical valid 1 year, 3 photos"
+      "Prepare",
+      "18 or over, medical check valid 1 year, 3 photos"
      ],
      [
-      "Hazard perception",
-      "Pass and watch the explanations; valid 1 year"
+      "Experience",
+      "Hazard perception platform, log the result"
      ],
      [
-      "Book online",
-      "Choose type, date and place on the website"
+      "Book",
+      "Choose a session on the Motor Vehicles Service Network"
      ],
      [
-      "Written and road test",
-      "50 questions, pass 85, fee 250 dollars"
+      "Test",
+      "Written test of 50 questions, 85 to pass, then road test"
      ]
     ]
    }

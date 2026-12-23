@@ -1,47 +1,47 @@
 {
- "source": "ac7a9cd3ca293335",
+ "source": "8144207ee79eba49",
  "visuals": [
   {
    "type": "flow",
    "zh": {
-    "title": "韓國標價怎麼看",
+    "title": "價格標示制",
     "items": [
      [
-      "店型",
-      "看是否大型店鋪或市場"
+      "看店型",
+      "大型、準大型店鋪，或傳統市場"
      ],
      [
       "售價",
-      "33㎡ 以上要標"
+      "33㎡、17㎡ 門檻與大型店鋪"
      ],
      [
-      "單價",
-      "論重農產品每 100g"
+      "單位價格",
+      "論重量的農產品每 100g"
      ],
      [
-      "市場",
-      "不清楚先問總價"
+      "例外",
+      "30g 以下、500 원以下可不標"
      ]
     ]
    },
    "en": {
-    "title": "Reading Korean price tags",
+    "title": "Price indication",
     "items": [
      [
-      "Shop",
-      "Large store or market"
+      "Shop type",
+      "Large, quasi-large or traditional market"
      ],
      [
-      "Price",
-      "Required at 33㎡ or more"
+      "Selling price",
+      "33 and 17 square metre thresholds and large stores"
      ],
      [
       "Unit price",
-      "Produce by weight per 100 g"
+      "Farm produce by weight per 100 g"
      ],
      [
-      "Market",
-      "Ask the total if unclear"
+      "Exceptions",
+      "30 g or less, 500 won or less may be exempt"
      ]
     ]
    }
