@@ -1,0 +1,50 @@
+{
+ "source": "5398b5d7431d8900",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "高雄市立歷史博物館",
+    "items": [
+     [
+      "開放",
+      "週二至週日 09:00 到 17:00"
+     ],
+     [
+      "門票",
+      "免費參觀"
+     ],
+     [
+      "交通",
+      "捷運前金站或鹽埕埔站步行約 10 分鐘"
+     ],
+     [
+      "停車",
+      "每半小時 20 元，最高 320 元"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Kaohsiung Museum of History",
+    "items": [
+     [
+      "Hours",
+      "Tuesday to Sunday 09:00 to 17:00"
+     ],
+     [
+      "Admission",
+      "Free"
+     ],
+     [
+      "Transport",
+      "About 10 minutes on foot from the metro"
+     ],
+     [
+      "Parking",
+      "20 yuan per half hour, capped at 320 yuan"
+     ]
+    ]
+   }
+  }
+ ]
+}
