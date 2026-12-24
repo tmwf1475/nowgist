@@ -4,9 +4,9 @@
 
 ## 現況（2026-12-24）
 - 分支 `draft/2026-12-23-taichung-tc`，工作樹 `/home/chieh/work/projects/uw/tc`，從 `draft/2026-12-22-uptogo-topics`（PR #78）分出。
-- 已寫 2 篇：`nmns-taichung-hours-tickets-transport-rules`（自然科學博物館，無照片）、`ntmofa-taichung-hours-free-admission-transport-rules`（國立臺灣美術館，有照片）。
+- 已寫 4 篇（都已 commit）：`nmns-taichung-hours-tickets-transport-rules`（自然科學博物館，無照片）、`ntmofa-taichung-hours-free-admission-transport-rules`（國立臺灣美術館，有照片）、`national-taichung-theater-hours-parking-transport-tours`（歌劇院，有照片，批次檔 `arts/tc2a.py`）、`taichung-literature-museum-hours-transport-rules-history`（台中文學館，有照片，`arts/tc2b.py`，來源 tlm.taichung.gov.tw）。
 - 已加旅遊目的地 `taichung`（台中景點）在 `src/lib/guide-taxonomy.ts`。
-- 還沒 push、沒開 PR。台中建議寫到 6～8 篇再開 PR。候選：臺中國家歌劇院、高美濕地、大坑、台中放送局、台中文學館、彩虹眷村（要有官方網站可讀才寫）。
+- 還沒 push、沒開 PR。台中建議寫到 6～8 篇再開 PR。候選：高美濕地、大坑、台中放送局、彩虹眷村。2026-12-24 試過：放送局、彩虹眷村搜尋只找到部落格，沒有官方頁；高美濕地只找到 links.taichung.gov.tw 的進入須知 PDF；921emt、tchac 等網址連不上（000）。要找新景點，優先從 taichung.gov.tw 底下各局處網站（文化局、觀旅局）往下找。
 
 ## 工具包（已複製到不會被清掉的位置）
 `/home/chieh/work/projects/uw/kit-tc/`（全部指令都在這個目錄下用絕對路徑執行）
