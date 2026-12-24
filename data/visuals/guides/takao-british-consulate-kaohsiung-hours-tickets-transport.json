@@ -1,0 +1,50 @@
+{
+ "source": "f726c798e32b39e5",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "打狗英國領事館文化園區",
+    "items": [
+     [
+      "開放",
+      "週三休館，其他日 18:30 停止售票"
+     ],
+     [
+      "票價",
+      "全票 99 元"
+     ],
+     [
+      "交通",
+      "捷運哈瑪星站 2 號出口"
+     ],
+     [
+      "停車",
+      "周邊多處收費停車場"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Takao British Consulate Cultural Park",
+    "items": [
+     [
+      "Hours",
+      "Closed Wednesdays, ticket sales stop at 18:30"
+     ],
+     [
+      "Tickets",
+      "Full price 99 yuan"
+     ],
+     [
+      "Transport",
+      "Hamasen metro station exit 2"
+     ],
+     [
+      "Parking",
+      "Several paid car parks nearby"
+     ]
+    ]
+   }
+  }
+ ]
+}
