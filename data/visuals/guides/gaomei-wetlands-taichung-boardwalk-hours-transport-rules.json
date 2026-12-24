@@ -1,0 +1,50 @@
+{
+ "source": "04d77193f291850e",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "高美濕地",
+    "items": [
+     [
+      "木棧道",
+      "依潮汐預報開放"
+     ],
+     [
+      "交通",
+      "309 號公車從臺中火車站"
+     ],
+     [
+      "分區",
+      "核心區與緩衝區不得進入"
+     ],
+     [
+      "罰則",
+      "最高罰 25 萬元"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Gaomei Wetlands",
+    "items": [
+     [
+      "Boardwalk",
+      "Opens by tide forecast"
+     ],
+     [
+      "Transport",
+      "Bus 309 from Taichung railway station"
+     ],
+     [
+      "Zones",
+      "Core and buffer zones closed"
+     ],
+     [
+      "Penalty",
+      "Fines up to 250,000 yuan"
+     ]
+    ]
+   }
+  }
+ ]
+}
