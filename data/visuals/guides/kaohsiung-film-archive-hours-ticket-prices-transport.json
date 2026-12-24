@@ -1,0 +1,50 @@
+{
+ "source": "34b58e1711d2defb",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "高雄市電影館",
+    "items": [
+     [
+      "開放",
+      "週二至週日 13:30 到 21:30"
+     ],
+     [
+      "票價",
+      "全票 260 元"
+     ],
+     [
+      "交通",
+      "捷運鹽埕埔站步行約 5 分鐘"
+     ],
+     [
+      "退票",
+      "開演前 30 分鐘辦理"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Kaohsiung Film Archive",
+    "items": [
+     [
+      "Hours",
+      "Tuesday to Sunday 13:30 to 21:30"
+     ],
+     [
+      "Tickets",
+      "Full price 260 yuan"
+     ],
+     [
+      "Transport",
+      "About 5 minutes from the metro"
+     ],
+     [
+      "Refunds",
+      "Up to 30 minutes before the show"
+     ]
+    ]
+   }
+  }
+ ]
+}
