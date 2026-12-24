@@ -1,0 +1,50 @@
+{
+ "source": "ea64e373cc8e0cd2",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "見城館與左營舊城",
+    "items": [
+     [
+      "開放",
+      "週二至週五 11:00 起，週末 10:00 起"
+     ],
+     [
+      "票價",
+      "特展 49 元"
+     ],
+     [
+      "入口",
+      "東門約 3 分鐘，海光停車場約 2 分鐘"
+     ],
+     [
+      "古蹟",
+      "國定古蹟"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Chengcheng Hall and the Zuoying Old City",
+    "items": [
+     [
+      "Hours",
+      "From 11:00 Tuesday to Friday, 10:00 at weekends"
+     ],
+     [
+      "Tickets",
+      "Special exhibition 49 yuan"
+     ],
+     [
+      "Entrances",
+      "About 3 minutes from the east gate, 2 from the car park"
+     ],
+     [
+      "Heritage",
+      "National heritage site"
+     ]
+    ]
+   }
+  }
+ ]
+}
