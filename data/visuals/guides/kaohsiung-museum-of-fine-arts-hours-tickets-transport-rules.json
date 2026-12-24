@@ -1,0 +1,50 @@
+{
+ "source": "8ffb221df1e3991e",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "高雄市立美術館",
+    "items": [
+     [
+      "開館",
+      "週二至週日 09:30 到 5:30 pm"
+     ],
+     [
+      "票價",
+      "全票 90 元"
+     ],
+     [
+      "交通",
+      "臺鐵美術館站或輕軌 C21"
+     ],
+     [
+      "須知",
+      "只能用鉛筆記事"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Kaohsiung Museum of Fine Arts",
+    "items": [
+     [
+      "Hours",
+      "Tuesday to Sunday 09:30 to 5:30 pm"
+     ],
+     [
+      "Tickets",
+      "Full price 90 yuan"
+     ],
+     [
+      "Transport",
+      "Museum of Fine Arts station or light rail C21"
+     ],
+     [
+      "Rules",
+      "Pencils only for notes"
+     ]
+    ]
+   }
+  }
+ ]
+}
