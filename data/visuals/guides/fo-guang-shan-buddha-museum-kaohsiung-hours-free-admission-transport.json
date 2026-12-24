@@ -1,0 +1,50 @@
+{
+ "source": "9c2cb512312b3faa",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "佛光山佛陀紀念館",
+    "items": [
+     [
+      "開放",
+      "週二休館，其他日 09:00 起"
+     ],
+     [
+      "門票",
+      "入園免費"
+     ],
+     [
+      "交通",
+      "哈佛快線從高鐵左營站約 30 分鐘"
+     ],
+     [
+      "須知",
+      "殿堂禁止拍照"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Fo Guang Shan Buddha Museum",
+    "items": [
+     [
+      "Hours",
+      "Closed Tuesdays, open from 09:00 on other days"
+     ],
+     [
+      "Admission",
+      "Free"
+     ],
+     [
+      "Transport",
+      "Harvard Express about 30 minutes from Zuoying"
+     ],
+     [
+      "Rules",
+      "No photography in the halls of worship"
+     ]
+    ]
+   }
+  }
+ ]
+}
