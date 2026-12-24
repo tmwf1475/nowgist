@@ -4,9 +4,10 @@
 
 ## 現況（2026-12-24）
 - 分支 `draft/2026-12-23-taichung-tc`，工作樹 `/home/chieh/work/projects/uw/tc`，從 `draft/2026-12-22-uptogo-topics`（PR #78）分出。
-- 已寫 4 篇（都已 commit）：`nmns-taichung-hours-tickets-transport-rules`（自然科學博物館，無照片）、`ntmofa-taichung-hours-free-admission-transport-rules`（國立臺灣美術館，有照片）、`national-taichung-theater-hours-parking-transport-tours`（歌劇院，有照片，批次檔 `arts/tc2a.py`）、`taichung-literature-museum-hours-transport-rules-history`（台中文學館，有照片，`arts/tc2b.py`，來源 tlm.taichung.gov.tw）。
-- 已加旅遊目的地 `taichung`（台中景點）在 `src/lib/guide-taxonomy.ts`。
-- 還沒 push、沒開 PR。台中建議寫到 6～8 篇再開 PR。候選：高美濕地、大坑、台中放送局、彩虹眷村。2026-12-24 試過：放送局、彩虹眷村搜尋只找到部落格，沒有官方頁；高美濕地只找到 links.taichung.gov.tw 的進入須知 PDF；921emt、tchac 等網址連不上（000）。要找新景點，優先從 taichung.gov.tw 底下各局處網站（文化局、觀旅局）往下找。
+- 已寫 19 篇（都已 commit）。台中 10 篇：自然科學博物館、國美館、國家歌劇院、文學館、高美濕地、放送局、漫畫博物館、文化資產園區（五酒廠）、鰲峰山營區與清水寺遺址、省府廳（鰲峰與省府廳還沒有照片）。高雄 9 篇：科工館、美術館、打狗英國領事館、歷史博物館、佛光山佛陀紀念館、左營舊城與見城館、電影館、市立圖書館總館、旗津渡輪與海上巴士（slug 見 `data/guides/`）。
+- 已加旅遊目的地 `taichung`（台中景點）與 `kaohsiung`（高雄景點）在 `src/lib/guide-taxonomy.ts`（這個檔案不在 `ship.sh` 的 commit 範圍，要手動 commit）。
+- 還沒 push、沒開 PR。台中與高雄可拆成兩個 PR。台中剩下的候選很薄（臺中公園湖心亭、積善樓、泰安車站、樂成宮、路思義教堂，只有 tchac 歷史建築小頁）。失敗過的：彩虹眷村（只有部落格）、大坑（JS 網站）。官網是 JS 渲染、抓不到內容的有：travel.taichung.gov.tw、ntmc.gov.tw、npac-weiwuying.org、trimt-nsa.gov.tw。
+- Commons 搜尋常被限流（回空）：改用 `cm.py "Category 名"`（列出分類內的檔案，也可用搜尋詞當分類名試），或等 30 秒再試 `cs.py`。
 
 ## 工具包（已複製到不會被清掉的位置）
 `/home/chieh/work/projects/uw/kit-tc/`（全部指令都在這個目錄下用絕對路徑執行）
