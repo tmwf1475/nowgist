@@ -1,0 +1,50 @@
+{
+ "source": "f6b70bfd16514c46",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "臺中文學館",
+    "items": [
+     [
+      "開放",
+      "週二至週日 10:00 到 17:00"
+     ],
+     [
+      "休館",
+      "星期一和國定假日"
+     ],
+     [
+      "交通",
+      "火車站搭 324 號到臺中醫院站"
+     ],
+     [
+      "規定",
+      "禁止吸菸、車輛、腳踏車"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Taichung Literature Museum",
+    "items": [
+     [
+      "Hours",
+      "Tuesday to Sunday 10:00 to 17:00"
+     ],
+     [
+      "Closed",
+      "Mondays and national holidays"
+     ],
+     [
+      "Transport",
+      "Bus 324 to Taichung Hospital stop"
+     ],
+     [
+      "Rules",
+      "No smoking, vehicles or bicycles"
+     ]
+    ]
+   }
+  }
+ ]
+}
