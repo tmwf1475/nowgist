@@ -1,0 +1,50 @@
+{
+ "source": "8f743192b9a2534c",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "國立臺灣美術館",
+    "items": [
+     [
+      "開放",
+      "週二到週日，週末到 18:00"
+     ],
+     [
+      "票價",
+      "官網寫免費"
+     ],
+     [
+      "交通",
+      "火車站搭公車約 15 分鐘"
+     ],
+     [
+      "須知",
+      "不可用閃光燈、不可飲食"
+     ]
+    ]
+   },
+   "en": {
+    "title": "National Taiwan Museum of Fine Arts",
+    "items": [
+     [
+      "Hours",
+      "Tuesday to Sunday, weekends to 18:00"
+     ],
+     [
+      "Tickets",
+      "The website says free"
+     ],
+     [
+      "Transport",
+      "About 15 minutes by bus from the railway station"
+     ],
+     [
+      "Rules",
+      "No flash, no eating or drinking"
+     ]
+    ]
+   }
+  }
+ ]
+}
