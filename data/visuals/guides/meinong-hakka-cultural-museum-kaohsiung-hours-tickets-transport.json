@@ -1,0 +1,50 @@
+{
+ "source": "a16a5484f9e4d5d4",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "美濃客家文物館",
+    "items": [
+     [
+      "開放",
+      "週二至週日 09:00 到 17:00"
+     ],
+     [
+      "票價",
+      "全票 40 元"
+     ],
+     [
+      "交通",
+      "客運到美濃車站，再走約 40 到 50 分鐘"
+     ],
+     [
+      "導覽",
+      "20 人以上，二週前預約"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Meinong Hakka Cultural Museum",
+    "items": [
+     [
+      "Hours",
+      "Tuesday to Sunday 09:00 to 17:00"
+     ],
+     [
+      "Tickets",
+      "Full ticket 40 yuan"
+     ],
+     [
+      "Transport",
+      "Coach to Meinong station, then about 40 to 50 minutes on foot"
+     ],
+     [
+      "Tours",
+      "20 or more people, book two weeks ahead"
+     ]
+    ]
+   }
+  }
+ ]
+}
