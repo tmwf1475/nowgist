@@ -1,0 +1,50 @@
+{
+ "source": "3225cd7ee67eb964",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "國立自然科學博物館",
+    "items": [
+     [
+      "開放",
+      "週二到週日 9:00 到 17:00"
+     ],
+     [
+      "票價",
+      "展示場 120 元"
+     ],
+     [
+      "交通",
+      "台中站 159 號快捷公車"
+     ],
+     [
+      "須知",
+      "禁菸、禁飲食、禁寵物"
+     ]
+    ]
+   },
+   "en": {
+    "title": "National Museum of Natural Science",
+    "items": [
+     [
+      "Hours",
+      "Tuesday to Sunday, 9:00 to 17:00"
+     ],
+     [
+      "Tickets",
+      "Exhibition halls 120 dollars"
+     ],
+     [
+      "Transport",
+      "Express bus 159 from Taichung station"
+     ],
+     [
+      "Rules",
+      "No smoking, food or pets"
+     ]
+    ]
+   }
+  }
+ ]
+}
