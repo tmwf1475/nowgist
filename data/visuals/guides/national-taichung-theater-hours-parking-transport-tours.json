@@ -1,0 +1,50 @@
+{
+ "source": "1df6a20a9b985a15",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "臺中國家歌劇院",
+    "items": [
+     [
+      "開館",
+      "週二至週日 11:30 到 21:00"
+     ],
+     [
+      "停車",
+      "平日第一小時 30 元"
+     ],
+     [
+      "交通",
+      "高鐵搭 161 號公車"
+     ],
+     [
+      "導覽",
+      "夜間導覽週三、五 19:00"
+     ]
+    ]
+   },
+   "en": {
+    "title": "National Taichung Theater",
+    "items": [
+     [
+      "Hours",
+      "Tuesday to Sunday 11:30 to 21:00"
+     ],
+     [
+      "Parking",
+      "30 yuan first hour on weekdays"
+     ],
+     [
+      "Transport",
+      "Bus 161 from HSR"
+     ],
+     [
+      "Tours",
+      "Night tour Wed and Fri 19:00"
+     ]
+    ]
+   }
+  }
+ ]
+}
