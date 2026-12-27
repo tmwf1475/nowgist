@@ -123,6 +123,8 @@ export const DESTINATIONS: readonly Destination[] = [
   { id: 'africa-latin-america', label: '非洲與中南美', en: 'Africa and Latin America', regions: ['非洲中南美'] },
   { id: 'taipei', label: '台北景點', en: 'Taipei sights', regions: ['台北'] },
   { id: 'tainan', label: '台南景點', en: 'Tainan sights', regions: ['台南'] },
+  { id: 'taichung', label: '台中景點', en: 'Taichung sights', regions: ['台中'] },
+  { id: 'kaohsiung', label: '高雄景點', en: 'Kaohsiung sights', regions: ['高雄'] },
   { id: 'taiwan-sights', label: '台灣其他景點', en: 'Other sights in Taiwan', regions: ['台灣景點'] },
   { id: 'taiwan', label: '台灣出入境', en: 'Leaving and entering Taiwan', regions: ['台灣出入境'] },
   { id: 'general', label: '出國通用須知', en: 'General travel', regions: ['通用', '行李規定', '簽證總整理'] },

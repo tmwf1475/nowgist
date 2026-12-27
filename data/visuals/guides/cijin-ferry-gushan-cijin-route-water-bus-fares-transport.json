@@ -1,0 +1,50 @@
+{
+ "source": "1b4710046c88f57c",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "旗津渡輪",
+    "items": [
+     [
+      "班距",
+      "每 4 到 6 分鐘一班"
+     ],
+     [
+      "票價",
+      "全票 30 元"
+     ],
+     [
+      "海上巴士",
+      "棧貳庫出發，平日 12:30 起"
+     ],
+     [
+      "開車",
+      "過港隧道"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Cijin ferry",
+    "items": [
+     [
+      "Frequency",
+      "Every 4 to 6 minutes"
+     ],
+     [
+      "Fare",
+      "Full fare 30 yuan"
+     ],
+     [
+      "Water Bus",
+      "From Warehouse 2, weekdays from 12:30"
+     ],
+     [
+      "Driving",
+      "Via the harbour tunnel"
+     ]
+    ]
+   }
+  }
+ ]
+}

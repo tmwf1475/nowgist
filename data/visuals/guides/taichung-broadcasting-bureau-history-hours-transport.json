@@ -1,0 +1,50 @@
+{
+ "source": "9f875f7411091604",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "臺中放送局",
+    "items": [
+     [
+      "歷史",
+      "1935 年創立，呼號 JFCK"
+     ],
+     [
+      "登錄",
+      "2002 年登錄為歷史建築"
+     ],
+     [
+      "開放",
+      "週二至週日 11:00 到 17:00"
+     ],
+     [
+      "交通",
+      "公車站步行約 500 公尺"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Taichung Broadcasting Bureau",
+    "items": [
+     [
+      "History",
+      "Founded in 1935, call sign JFCK"
+     ],
+     [
+      "Registered",
+      "Historic building since 2002"
+     ],
+     [
+      "Hours",
+      "Tuesday to Sunday 11:00 to 17:00"
+     ],
+     [
+      "Transport",
+      "About 500 metres from the bus stop"
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "source": "a611af08487d32c7",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "高雄市立圖書館總館",
+    "items": [
+     [
+      "開放",
+      "每天 10:00 到 22:00，週一休館"
+     ],
+     [
+      "借閱",
+      "個人證 30 冊，28 天"
+     ],
+     [
+      "交通",
+      "輕軌 C8 站步行約 3 分鐘"
+     ],
+     [
+      "停車",
+      "折扣券每小時折 5 元"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Kaohsiung Main Public Library",
+    "items": [
+     [
+      "Hours",
+      "10:00 to 22:00, closed Mondays"
+     ],
+     [
+      "Borrowing",
+      "Individual card 30 books, 28 days"
+     ],
+     [
+      "Transport",
+      "About 3 minutes from light rail C8"
+     ],
+     [
+      "Parking",
+      "Coupon takes 5 yuan an hour off"
+     ]
+    ]
+   }
+  }
+ ]
+}

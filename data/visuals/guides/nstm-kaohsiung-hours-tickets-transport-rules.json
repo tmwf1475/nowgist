@@ -1,0 +1,50 @@
+{
+ "source": "d59ef535ebf4857f",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "國立科學工藝博物館",
+    "items": [
+     [
+      "開放",
+      "週一休館，9 時到 17 時"
+     ],
+     [
+      "票價",
+      "展示廳全票 120 元"
+     ],
+     [
+      "交通",
+      "台鐵到科工館車站步行約 10 分鐘"
+     ],
+     [
+      "停車",
+      "小客車每日最高 250 元"
+     ]
+    ]
+   },
+   "en": {
+    "title": "National Science and Technology Museum",
+    "items": [
+     [
+      "Hours",
+      "Closed Mondays, 9 am to 5 pm"
+     ],
+     [
+      "Tickets",
+      "Exhibition halls 120 yuan"
+     ],
+     [
+      "Transport",
+      "About 10 minutes on foot from the railway station"
+     ],
+     [
+      "Parking",
+      "Cars capped at 250 yuan a day"
+     ]
+    ]
+   }
+  }
+ ]
+}

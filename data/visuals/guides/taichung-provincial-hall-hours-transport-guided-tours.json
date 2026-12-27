@@ -1,0 +1,50 @@
+{
+ "source": "8919e92bfb188122",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "臺中州廳文化園區",
+    "items": [
+     [
+      "開放",
+      "週二至週日 9:00 到 17:00"
+     ],
+     [
+      "導覽",
+      "週三、週日預約導覽"
+     ],
+     [
+      "交通",
+      "臺中火車站步行約 10 到 15 分鐘"
+     ],
+     [
+      "歷史",
+      "2019 年指定為國定古蹟"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Taichung Provincial Hall Cultural Park",
+    "items": [
+     [
+      "Hours",
+      "Tuesday to Sunday 9:00 to 17:00"
+     ],
+     [
+      "Tours",
+      "Booked tours on Wednesdays and Sundays"
+     ],
+     [
+      "Transport",
+      "About 10 to 15 minutes on foot from the station"
+     ],
+     [
+      "History",
+      "National monument since 2019"
+     ]
+    ]
+   }
+  }
+ ]
+}

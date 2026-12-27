@@ -1,0 +1,50 @@
+{
+ "source": "0c1c21b8457c0d59",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "文化部文化資產園區（臺中）",
+    "items": [
+     [
+      "開放",
+      "園區每天 6:00 到 22:00"
+     ],
+     [
+      "交通",
+      "臺中火車站後站步行約 12 分鐘"
+     ],
+     [
+      "停車",
+      "周邊路邊停車每小時 20 元"
+     ],
+     [
+      "歷史",
+      "1916 年大正製酒工場"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Ministry of Culture Cultural Heritage Park (Taichung)",
+    "items": [
+     [
+      "Hours",
+      "Park open daily 6:00 to 22:00"
+     ],
+     [
+      "Transport",
+      "About 12 minutes on foot from the back of Taichung station"
+     ],
+     [
+      "Parking",
+      "20 yuan an hour at roadside"
+     ],
+     [
+      "History",
+      "Taisho brewery of 1916"
+     ]
+    ]
+   }
+  }
+ ]
+}
