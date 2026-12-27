@@ -1,0 +1,50 @@
+{
+ "source": "94d12163deec8c98",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "結婚登記流程",
+    "items": [
+     [
+      "確認條件",
+      "滿 18 歲"
+     ],
+     [
+      "寫結婚書約",
+      "兩位證人"
+     ],
+     [
+      "戶政登記",
+      "30 日內"
+     ],
+     [
+      "更新資料",
+      "姓氏與財產制"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Marriage registration",
+    "items": [
+     [
+      "Check eligibility",
+      "18 or over"
+     ],
+     [
+      "Written agreement",
+      "Two witnesses"
+     ],
+     [
+      "Register",
+      "Within 30 days"
+     ],
+     [
+      "Update records",
+      "Surname and property"
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { loadGuides } from '../src/lib/guides';
-import { DESTINATIONS, FEATURED_SLUGS, LIFE_TOPICS, META_MAX_CHARS, destinationOf, isLife, travelOnly, usedDestinations, guideMetaDescription, hubPaths, moreLike } from '../src/lib/guide-taxonomy';
+import { DESTINATIONS, FEATURED_SLUGS, LIFE_TOPICS, META_MAX_CHARS, destinationOf, isLife, travelOnly, usedDestinations, guideMetaDescription, hubPaths, moreLike, LIFE_GROUPS, usedLifeGroups } from '../src/lib/guide-taxonomy';
 import { buildSearchIndex, queryTerms, search } from '../src/lib/search';
 
 const guides = loadGuides('data/guides');
@@ -69,5 +69,15 @@ describe('life guides', () => {
   it('suggests life articles by topic only', () => {
     const general = { slug: 'd', region: '通用', topic: 'money' as const, related: [] };
     expect(moreLike(life, [life, other, general])).toEqual([other]);
+  });
+});
+
+describe('life categories', () => {
+  it('puts every life topic in exactly one category', () => {
+    const listed = LIFE_GROUPS.flatMap((g) => g.topics);
+    expect([...listed].sort()).toEqual([...LIFE_TOPICS].sort());
+  });
+  it('drops categories and topics without articles', () => {
+    expect(usedLifeGroups([{ topic: 'tax' }]).map((g) => [g.id, g.topics])).toEqual([['work-tax', ['tax']]]);
   });
 });

@@ -1,0 +1,50 @@
+{
+ "source": "377bd83ee51de18c",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "欠費處理",
+    "items": [
+     [
+      "寬限 15 日",
+      "先繳清"
+     ],
+     [
+      "滯納金",
+      "個人上限 5%"
+     ],
+     [
+      "分期或紓困",
+      "向健保署"
+     ],
+     [
+      "避免停給付",
+      "按期繳納"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Premium arrears",
+    "items": [
+     [
+      "15-day grace",
+      "Pay up"
+     ],
+     [
+      "Late fee",
+      "Cap 5%"
+     ],
+     [
+      "Instalments",
+      "Ask the NHIA"
+     ],
+     [
+      "Avoid suspension",
+      "Pay on time"
+     ]
+    ]
+   }
+  }
+ ]
+}

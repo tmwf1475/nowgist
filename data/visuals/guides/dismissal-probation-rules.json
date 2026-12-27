@@ -1,0 +1,50 @@
+{
+ "source": "e523daaad8056ab7",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "資遣流程",
+    "items": [
+     [
+      "問事由",
+      "要書面"
+     ],
+     [
+      "看預告",
+      "10／20／30 日"
+     ],
+     [
+      "算資遣費",
+      "30 日內發"
+     ],
+     [
+      "爭議時",
+      "調解"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Layoff steps",
+    "items": [
+     [
+      "Ask why",
+      "In writing"
+     ],
+     [
+      "Check notice",
+      "10/20/30 days"
+     ],
+     [
+      "Work out severance",
+      "Paid within 30 days"
+     ],
+     [
+      "If disputed",
+      "Mediation"
+     ]
+    ]
+   }
+  }
+ ]
+}

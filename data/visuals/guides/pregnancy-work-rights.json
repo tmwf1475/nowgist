@@ -1,0 +1,50 @@
+{
+ "source": "b70fec74d823aabd",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "孕期到育兒",
+    "items": [
+     [
+      "產檢假",
+      "7 日有薪"
+     ],
+     [
+      "產假",
+      "14 星期"
+     ],
+     [
+      "哺乳時間",
+      "未滿 2 歲"
+     ],
+     [
+      "復職",
+      "不得任意拒絕"
+     ]
+    ]
+   },
+   "en": {
+    "title": "From pregnancy to childcare",
+    "items": [
+     [
+      "Check-ups",
+      "7 paid days"
+     ],
+     [
+      "Maternity",
+      "14 weeks"
+     ],
+     [
+      "Nursing",
+      "Child under 2"
+     ],
+     [
+      "Return",
+      "Refusal limited"
+     ]
+    ]
+   }
+  }
+ ]
+}

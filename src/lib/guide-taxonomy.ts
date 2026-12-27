@@ -49,6 +49,20 @@ export const LIFE_TOPICS: readonly Topic[] = ['holiday', 'tax', 'labor', 'fraud'
 export const isLife = (g: { topic?: Topic }): boolean => LIFE_TOPICS.includes(topicOf(g));
 export const travelOnly = <T extends { topic?: Topic }>(guides: readonly T[]) => guides.filter((g) => !isLife(g));
 export const lifeOnly = <T extends { topic?: Topic }>(guides: readonly T[]) => guides.filter(isLife);
+/** The life section is grouped into a few categories so the menu and hub stay readable as articles grow. */
+export const LIFE_GROUPS: readonly { id: string; label: string; en: string; topics: readonly Topic[] }[] = [
+  { id: 'work-tax', label: '工作與稅', en: 'Work and tax', topics: ['labor', 'tax'] },
+  { id: 'family-home', label: '家庭與生活手續', en: 'Family and paperwork', topics: ['admin'] },
+  { id: 'money', label: '金錢與消費', en: 'Money and shopping', topics: ['finance', 'consumer'] },
+  { id: 'health-education', label: '健康與教育', en: 'Health and education', topics: ['health', 'education'] },
+  { id: 'safety', label: '防詐與安全', en: 'Scams and safety', topics: ['fraud'] },
+  { id: 'calendar', label: '連假行事曆', en: 'Holidays', topics: ['holiday'] },
+];
+/** Categories that have at least one article, each with only its used topics. */
+export const usedLifeGroups = (guides: readonly { topic?: Topic }[]) => {
+  const used = new Set(guides.map(topicOf));
+  return LIFE_GROUPS.map((g) => ({ ...g, topics: g.topics.filter((t) => used.has(t)) })).filter((g) => g.topics.length > 0);
+};
 export const lifeHref = (locale: Locale = 'zh') => `${sitePrefix(locale)}/life/`;
 
 export interface Destination {

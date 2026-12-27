@@ -1,0 +1,50 @@
+{
+ "source": "5c1a3ea47e7f3b6d",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "選長照服務",
+    "items": [
+     [
+      "申請評估",
+      "照管中心"
+     ],
+     [
+      "確認需求",
+      "白天與晚上"
+     ],
+     [
+      "挑服務",
+      "居家社區機構"
+     ],
+     [
+      "照顧者喘息",
+      "支持服務"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Choosing care",
+    "items": [
+     [
+      "Assessment",
+      "Care centre"
+     ],
+     [
+      "Needs",
+      "Day and night"
+     ],
+     [
+      "Services",
+      "Home, centre, facility"
+     ],
+     [
+      "Respite",
+      "Carer support"
+     ]
+    ]
+   }
+  }
+ ]
+}
