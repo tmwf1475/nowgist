@@ -1,0 +1,50 @@
+{
+ "source": "72f64750c5896f82",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "高雄燈塔與旗後砲台",
+    "items": [
+     [
+      "開放",
+      "燈塔 10 時至 21 時，全年無休"
+     ],
+     [
+      "地址",
+      "旗津區旗下巷 34 號"
+     ],
+     [
+      "預約",
+      "行動不便者前 3 天電話預約"
+     ],
+     [
+      "交通",
+      "鼓山渡輪每 4 到 6 分鐘一班"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Kaohsiung Lighthouse and Qihou Fort",
+    "items": [
+     [
+      "Hours",
+      "Lighthouse 10:00 to 21:00, every day"
+     ],
+     [
+      "Address",
+      "34 Qixia Lane, Cijin District"
+     ],
+     [
+      "Booking",
+      "Visitors with limited mobility phone 3 days ahead"
+     ],
+     [
+      "Transport",
+      "Gushan ferry every 4 to 6 minutes"
+     ]
+    ]
+   }
+  }
+ ]
+}
