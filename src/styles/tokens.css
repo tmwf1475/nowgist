@@ -14,6 +14,18 @@
   --danger: #a4001c;
   --on-danger: #ffffff;
   --border: #7b8794;       /* UI borders, >= 3:1 on paper */
+  /* ink-landscape look (homepage and header) */
+  --wash: #f7f7f4;         /* page paper */
+  --soft: #50555c;         /* secondary text on wash and bands */
+  --red: #b92d19;          /* seal red, "Gist", hover */
+  --hair: #c9cbc6;         /* hairlines */
+  --band-warm: #f5eede;
+  --band-cool: #e9efee;
+  --band-apricot: #faece0;
+  --t-travel: #1f6577;
+  --t-work: #806200;
+  --t-family: #5a6429;
+  --t-fraud: #a14a0c;
 }
 /* pair: body --ink --paper 4.5 */
 /* pair: secondary --ink-soft --paper 4.5 */
@@ -35,3 +47,32 @@
 /* pair: focus-ring-alt --brand --paper-alt 3 */
 /* pair: focus-ring-on-brand --accent --brand 3 */
 /* pair: focus-ring-on-brand-deep --accent --brand-deep 3 */
+/* pair: tone-travel-wash --t-travel --wash 4.5 */
+/* pair: tone-travel-band-warm --t-travel --band-warm 4.5 */
+/* pair: tone-travel-band-cool --t-travel --band-cool 4.5 */
+/* pair: tone-travel-band-apricot --t-travel --band-apricot 4.5 */
+/* pair: tone-work-wash --t-work --wash 4.5 */
+/* pair: tone-work-band-warm --t-work --band-warm 4.5 */
+/* pair: tone-work-band-cool --t-work --band-cool 4.5 */
+/* pair: tone-work-band-apricot --t-work --band-apricot 4.5 */
+/* pair: tone-family-wash --t-family --wash 4.5 */
+/* pair: tone-family-band-warm --t-family --band-warm 4.5 */
+/* pair: tone-family-band-cool --t-family --band-cool 4.5 */
+/* pair: tone-family-band-apricot --t-family --band-apricot 4.5 */
+/* pair: tone-fraud-wash --t-fraud --wash 4.5 */
+/* pair: tone-fraud-band-warm --t-fraud --band-warm 4.5 */
+/* pair: tone-fraud-band-cool --t-fraud --band-cool 4.5 */
+/* pair: tone-fraud-band-apricot --t-fraud --band-apricot 4.5 */
+/* pair: soft-wash --soft --wash 4.5 */
+/* pair: ink-wash --ink --wash 4.5 */
+/* pair: red-wash --red --wash 4.5 */
+/* pair: soft-band-warm --soft --band-warm 4.5 */
+/* pair: ink-band-warm --ink --band-warm 4.5 */
+/* pair: red-band-warm --red --band-warm 4.5 */
+/* pair: soft-band-cool --soft --band-cool 4.5 */
+/* pair: ink-band-cool --ink --band-cool 4.5 */
+/* pair: red-band-cool --red --band-cool 4.5 */
+/* pair: soft-band-apricot --soft --band-apricot 4.5 */
+/* pair: ink-band-apricot --ink --band-apricot 4.5 */
+/* pair: red-band-apricot --red --band-apricot 4.5 */
+/* pair: pill --wash --ink 4.5 */
