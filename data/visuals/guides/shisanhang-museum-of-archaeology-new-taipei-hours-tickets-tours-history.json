@@ -1,0 +1,50 @@
+{
+ "source": "90419d86c5137b03",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "十三行博物館",
+    "items": [
+     [
+      "開放",
+      "週一至週五上午 9:30 到下午 5 點"
+     ],
+     [
+      "門票",
+      "全票 80 元，九類對象免費"
+     ],
+     [
+      "導覽",
+      "每天 10:10 起定時導覽"
+     ],
+     [
+      "休館",
+      "每月第一個星期一"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Shisanhang Museum of Archaeology",
+    "items": [
+     [
+      "Hours",
+      "9:30 am to 5 pm Monday to Friday"
+     ],
+     [
+      "Tickets",
+      "Full ticket 80 yuan, nine groups free"
+     ],
+     [
+      "Tours",
+      "Scheduled tours from 10:10 daily"
+     ],
+     [
+      "Closed",
+      "First Monday of each month"
+     ]
+    ]
+   }
+  }
+ ]
+}
