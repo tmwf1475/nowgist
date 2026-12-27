@@ -1,0 +1,66 @@
+---
+// Coloured bands under the top: countdown calendar, new this week, category columns, with faded ridge dividers.
+import { HOME_AD_ENABLED, homeContent } from '../../lib/home-content';
+import { daysBetween, today } from '../../lib/dates';
+import { guideHref } from '../../lib/guides-href';
+import type { Locale } from '../../lib/i18n';
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const c = homeContent(locale);
+const u = c.ui;
+const href = (slug: string) => guideHref(slug, locale);
+const now = today();
+const upcoming = c.countdown.filter((x) => daysBetween(now, x.date) >= 0);
+---
+<div class="ink-rule r1" aria-hidden="true">
+  <img src="/img/home/ridge.webp" width="1400" height="233" alt="" loading="lazy" decoding="async" />
+  <svg class="ink-deco lan" viewBox="0 0 40 52"><path d="M4 16Q4 2 20 2T36 16L30 46H10z" /><path d="M10 47h20v4H10z" /></svg>
+</div>
+{upcoming.length > 0 && (
+  <section class="ink-band b1" aria-labelledby="ink-count-title">
+    <div class="ink-sec"><h2 id="ink-count-title">{u.countHeading}</h2><span>{u.countNote}</span></div>
+    <ul class="ink-cal">
+      {upcoming.map((x) => (
+        <li class={`tone-${x.tone}`} data-d={x.date}>
+          <div class="left"><b>{daysBetween(now, x.date)}</b><small>{u.days}</small></div>
+          <time datetime={x.date}>{x.label}</time>
+          <a href={href(x.slug)}>{x.title}</a>
+          <span class="src">{u.source}<a href={x.source.url} rel="noopener">{x.source.name}</a></span>
+        </li>
+      ))}
+    </ul>
+  </section>
+)}
+{HOME_AD_ENABLED && <div class="ink-ad"><span>{u.ad}</span></div>}
+<section class="ink-band b2" aria-labelledby="ink-fresh-title">
+  <div class="ink-sec"><h2 id="ink-fresh-title">{u.freshHeading}</h2><span>{u.freshNote}</span></div>
+  <ul class="ink-news">
+    {c.fresh.map((x) => (
+      <li class={`tone-${x.tone}`}>
+        <img src={`/img/home/${x.img}.webp`} width="400" height="230" alt="" loading="lazy" decoding="async" />
+        <a href={href(x.slug)}>{x.title}</a>
+        <span>{x.tag}</span>
+      </li>
+    ))}
+  </ul>
+</section>
+<div class="ink-rule r2" aria-hidden="true">
+  <img src="/img/home/ridge.webp" width="1400" height="233" alt="" loading="lazy" decoding="async" />
+  <svg class="ink-deco fea" viewBox="0 0 120 40"><path d="M2 30Q40 2 116 6Q92 30 40 32Q22 33 2 30z" /></svg>
+</div>
+<section class="ink-band b3" aria-labelledby="ink-cat-title">
+  <div class="ink-sec"><h2 id="ink-cat-title">{u.catHeading}</h2></div>
+  <div class="ink-cols">
+    {c.categories.map((k) => (
+      <div class={`tone-${k.tone}`}>
+        <img class="ban" src={`/img/home/t-${k.tone}.webp`} width="620" height="240" alt="" loading="lazy" decoding="async" />
+        <h3>{k.name}</h3>
+        <ul>{k.links.map((l) => <li><a href={href(l.slug)}>{l.title}</a></li>)}</ul>
+      </div>
+    ))}
+  </div>
+</section>
+<div class="ink-rule r3" aria-hidden="true">
+  <img src="/img/home/ridge.webp" width="1400" height="233" alt="" loading="lazy" decoding="async" />
+  <svg class="ink-deco lan" viewBox="0 0 40 52"><path d="M4 16Q4 2 20 2T36 16L30 46H10z" /><path d="M10 47h20v4H10z" /></svg>
+</div>
