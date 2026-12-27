@@ -1,0 +1,50 @@
+{
+ "source": "2ca3e7137731c911",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "故宮南院",
+    "items": [
+     [
+      "開放",
+      "週二至週日，週一休館"
+     ],
+     [
+      "票價",
+      "參觀券 150 元"
+     ],
+     [
+      "交通",
+      "高鐵嘉義站 2 號出口搭 BRT 7212"
+     ],
+     [
+      "停車",
+      "小客車每次 60 元"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Southern Branch of the National Palace Museum",
+    "items": [
+     [
+      "Hours",
+      "Tuesday to Sunday, closed on Mondays"
+     ],
+     [
+      "Tickets",
+      "Admission 150 yuan"
+     ],
+     [
+      "Transport",
+      "BRT 7212 from exit 2 of Chiayi HSR Station"
+     ],
+     [
+      "Parking",
+      "60 yuan per entry for cars"
+     ]
+    ]
+   }
+  }
+ ]
+}
