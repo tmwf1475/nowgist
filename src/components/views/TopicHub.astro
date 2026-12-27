@@ -13,19 +13,19 @@ const n = guides.length;
 const life = n > 0 && guides.every(isLife);
 const L = {
   zh: {
-    title: `${name}旅遊攻略：出國前必看（${n} 篇） | NowGist`,
+    title: `${name}旅遊攻略 | NowGist`,
     description: `各國${name}重點整理：${places}等，共 ${n} 篇，每篇附來源與查核日期。`,
     intro: `共 ${n} 篇，依目的地排列。每篇都附來源與查核日期。`,
   },
   en: {
-    title: `${name}: what to know before you travel | NowGist`,
+    title: `${name} | NowGist`,
     description: `${name} for ${places} and more: ${n} guides, each with sources and a check date.`,
     intro: `${n} guides, grouped by destination. Each lists its sources and check date.`,
   },
 }[locale];
 const lifeText = locale === 'en'
-  ? { title: `${name}: life guides for Taiwan | NowGist`, description: `${name} in Taiwan: ${n} guides, each with official sources and a check date.`, intro: `${n} guides, each with sources and a check date.`, heading: name }
-  : { title: `${name}：重點整理（${n} 篇） | NowGist`, description: `${name}重點整理，共 ${n} 篇，依官方公開資料撰寫，每篇附來源與查核日期。`, intro: `共 ${n} 篇，每篇都附來源與查核日期。`, heading: name };
+  ? { title: `${name} | NowGist`, description: `${name} in Taiwan: ${n} guides, each with official sources and a check date.`, intro: `${n} guides, each with sources and a check date.`, heading: name }
+  : { title: `${name} | NowGist`, description: `${name}重點整理，共 ${n} 篇，依官方公開資料撰寫，每篇附來源與查核日期。`, intro: `共 ${n} 篇，每篇都附來源與查核日期。`, heading: name };
 ---
 {life
   ? <GuideHub locale={locale} name={name} title={lifeText.title} description={lifeText.description} intro={lifeText.intro} groups={[{ heading: name, href: lifeHref(locale), guides }]} noAlternate={noAlternate} life />

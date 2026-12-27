@@ -1,0 +1,50 @@
+{
+ "source": "f090e9cd2c777416",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "運動前準備",
+    "items": [
+     [
+      "自我評量",
+      "7 題問卷"
+     ],
+     [
+      "暖身",
+      "伸展 5 到 10 分鐘"
+     ],
+     [
+      "運動",
+      "量力而為"
+     ],
+     [
+      "緩和",
+      "10 到 15 分鐘"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Exercise prep",
+    "items": [
+     [
+      "Check",
+      "7 questions"
+     ],
+     [
+      "Warm up",
+      "5 to 10 minutes"
+     ],
+     [
+      "Exercise",
+      "Within limits"
+     ],
+     [
+      "Cool down",
+      "10 to 15 minutes"
+     ]
+    ]
+   }
+  }
+ ]
+}

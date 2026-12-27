@@ -1,0 +1,50 @@
+{
+ "source": "8c322fe5b04732a5",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "故宮參觀",
+    "items": [
+     [
+      "時間",
+      "週二到週日 09:00"
+     ],
+     [
+      "票價",
+      "普通票 350 元"
+     ],
+     [
+      "交通",
+      "士林站搭紅 30"
+     ],
+     [
+      "免費",
+      "未滿 18 歲"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Visiting the museum",
+    "items": [
+     [
+      "Hours",
+      "Tue to Sun 09:00"
+     ],
+     [
+      "Ticket",
+      "NT$350 standard"
+     ],
+     [
+      "Getting there",
+      "Red 30 from Shilin"
+     ],
+     [
+      "Free",
+      "Under 18"
+     ]
+    ]
+   }
+  }
+ ]
+}

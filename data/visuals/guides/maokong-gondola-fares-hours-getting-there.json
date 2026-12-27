@@ -1,0 +1,50 @@
+{
+ "source": "7af1c6967022a0f5",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "貓空纜車",
+    "items": [
+     [
+      "搭乘",
+      "文湖線動物園站"
+     ],
+     [
+      "步行",
+      "約 350 公尺"
+     ],
+     [
+      "票價",
+      "單次 180 元"
+     ],
+     [
+      "時間",
+      "9:00 到 21:00"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Maokong Gondola",
+    "items": [
+     [
+      "Board",
+      "Wenhu line zoo station"
+     ],
+     [
+      "Walk",
+      "About 350 m"
+     ],
+     [
+      "Fare",
+      "NT$180 single"
+     ],
+     [
+      "Hours",
+      "9:00 to 21:00"
+     ]
+    ]
+   }
+  }
+ ]
+}

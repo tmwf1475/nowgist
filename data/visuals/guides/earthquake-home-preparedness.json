@@ -1,0 +1,50 @@
+{
+ "source": "b42d31930fe394d8",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "地震應變",
+    "items": [
+     [
+      "平時固定",
+      "家具與避難包"
+     ],
+     [
+      "搖晃中",
+      "趴下掩護穩住"
+     ],
+     [
+      "停止後",
+      "人、瓦斯、結構"
+     ],
+     [
+      "必要撤離",
+      "走樓梯"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Quake steps",
+    "items": [
+     [
+      "Before",
+      "Furniture, bag"
+     ],
+     [
+      "Shaking",
+      "Drop, cover"
+     ],
+     [
+      "After",
+      "People, gas"
+     ],
+     [
+      "Leave",
+      "Stairs"
+     ]
+    ]
+   }
+  }
+ ]
+}

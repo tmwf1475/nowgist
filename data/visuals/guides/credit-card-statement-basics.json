@@ -1,0 +1,50 @@
+{
+ "source": "424691f86d5c5084",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "看帳單",
+    "items": [
+     [
+      "核對交易",
+      "不認得就反映"
+     ],
+     [
+      "看到期日",
+      "避免漏繳"
+     ],
+     [
+      "繳全額",
+      "少付利息"
+     ],
+     [
+      "停刷規劃",
+      "及早協商"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Reading the bill",
+    "items": [
+     [
+      "Check",
+      "Unknown items"
+     ],
+     [
+      "Due date",
+      "Do not miss"
+     ],
+     [
+      "Pay full",
+      "Less interest"
+     ],
+     [
+      "Stop",
+      "Talk early"
+     ]
+    ]
+   }
+  }
+ ]
+}

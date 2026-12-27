@@ -1,0 +1,50 @@
+{
+ "source": "307e4c60ec79dfab",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "遺失手機",
+    "items": [
+     [
+      "定位",
+      "尋找功能"
+     ],
+     [
+      "標示遺失",
+      "鎖定停卡"
+     ],
+     [
+      "停話改密碼",
+      "含金融"
+     ],
+     [
+      "報案留紀錄",
+      "防假客服"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Lost phone",
+    "items": [
+     [
+      "Locate",
+      "Find"
+     ],
+     [
+      "Mark lost",
+      "Lock"
+     ],
+     [
+      "Suspend",
+      "Passwords"
+     ],
+     [
+      "Report",
+      "Beware scams"
+     ]
+    ]
+   }
+  }
+ ]
+}

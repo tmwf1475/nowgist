@@ -1,0 +1,50 @@
+{
+ "source": "9d5fb409d5fbbbe7",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "寶藏巖",
+    "items": [
+     [
+      "時間",
+      "週二到週日，週一公休"
+     ],
+     [
+      "戶外",
+      "11:00 到 22:00"
+     ],
+     [
+      "室內",
+      "11:00 到 18:00"
+     ],
+     [
+      "交通",
+      "公館站 1 號出口"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Treasure Hill",
+    "items": [
+     [
+      "Hours",
+      "Tuesday to Sunday, closed Monday"
+     ],
+     [
+      "Outdoors",
+      "11:00 to 22:00"
+     ],
+     [
+      "Indoors",
+      "11:00 to 18:00"
+     ],
+     [
+      "Getting there",
+      "Gongguan station exit 1"
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "source": "662d43ad013f540f",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "老人福利",
+    "items": [
+     [
+      "年滿 65 歲",
+      "法律上的老人"
+     ],
+     [
+      "津貼",
+      "中低收入申請"
+     ],
+     [
+      "半價優待",
+      "運輸與文教設施"
+     ],
+     [
+      "通報",
+      "疑似受虐"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Senior welfare",
+    "items": [
+     [
+      "Age 65",
+      "Legal senior"
+     ],
+     [
+      "Allowance",
+      "Middle-low income"
+     ],
+     [
+      "Half price",
+      "Transport and venues"
+     ],
+     [
+      "Report",
+      "Suspected abuse"
+     ]
+    ]
+   }
+  }
+ ]
+}

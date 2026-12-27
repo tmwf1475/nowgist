@@ -1,0 +1,50 @@
+{
+ "source": "c24f787b4a90cdc5",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "夫妻財產",
+    "items": [
+     [
+      "分清財產制",
+      "有無訂約"
+     ],
+     [
+      "分婚前婚後",
+      "保留證明"
+     ],
+     [
+      "扣債務與無償",
+      "算剩餘"
+     ],
+     [
+      "差額平分",
+      "法院可調整"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Marital property",
+    "items": [
+     [
+      "Regime",
+      "Contract?"
+     ],
+     [
+      "Before or after",
+      "Keep proof"
+     ],
+     [
+      "Deduct",
+      "Debts, gifts"
+     ],
+     [
+      "Split",
+      "Court may adjust"
+     ]
+    ]
+   }
+  }
+ ]
+}

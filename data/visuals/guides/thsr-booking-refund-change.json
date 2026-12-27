@@ -1,0 +1,50 @@
+{
+ "source": "d2ba9d3dc67b7b6d",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "訂票流程",
+    "items": [
+     [
+      "訂位",
+      "期限內付款"
+     ],
+     [
+      "取票",
+      "App 或超商"
+     ],
+     [
+      "改票一次",
+      "發車前 30 分"
+     ],
+     [
+      "退票",
+      "每張 20 元"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Booking",
+    "items": [
+     [
+      "Book",
+      "Pay in time"
+     ],
+     [
+      "Collect",
+      "App, shop"
+     ],
+     [
+      "Change once",
+      "30 minutes before"
+     ],
+     [
+      "Refund",
+      "NT$20 each"
+     ]
+    ]
+   }
+  }
+ ]
+}

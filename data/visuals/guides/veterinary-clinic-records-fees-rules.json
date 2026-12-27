@@ -1,0 +1,50 @@
+{
+ "source": "c55d19ccda31bcfa",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "動物醫院",
+    "items": [
+     [
+      "看證照",
+      "開業執照與診療時間"
+     ],
+     [
+      "問費用",
+      "先問並要明細收據"
+     ],
+     [
+      "看紀錄",
+      "診斷與用藥有記載"
+     ],
+     [
+      "有疑問",
+      "問主管機關或公會"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Vet clinics",
+    "items": [
+     [
+      "Check",
+      "Licence and hours"
+     ],
+     [
+      "Ask",
+      "Itemised bill"
+     ],
+     [
+      "Record",
+      "Diagnosis noted"
+     ],
+     [
+      "Doubt",
+      "Authority or association"
+     ]
+    ]
+   }
+  }
+ ]
+}

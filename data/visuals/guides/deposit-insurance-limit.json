@@ -1,0 +1,50 @@
+{
+ "source": "bf0530cd69b7212c",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "存款保險",
+    "items": [
+     [
+      "盤點存款",
+      "各家合計"
+     ],
+     [
+      "分辨商品",
+      "存款或投資"
+     ],
+     [
+      "超過分散",
+      "另一家機構"
+     ],
+     [
+      "留存紀錄",
+      "存摺對帳單"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Deposit insurance",
+    "items": [
+     [
+      "List deposits",
+      "Per bank"
+     ],
+     [
+      "Check type",
+      "Deposit or not"
+     ],
+     [
+      "Spread",
+      "Another bank"
+     ],
+     [
+      "Keep records",
+      "Statements"
+     ]
+    ]
+   }
+  }
+ ]
+}

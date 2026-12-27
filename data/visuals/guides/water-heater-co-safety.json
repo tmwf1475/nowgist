@@ -1,0 +1,50 @@
+{
+ "source": "27737f0b86ba02af",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "熱水器安全",
+    "items": [
+     [
+      "看位置",
+      "室內或陽臺"
+     ],
+     [
+      "選型式",
+      "強制排氣"
+     ],
+     [
+      "合格安裝",
+      "定期檢修"
+     ],
+     [
+      "有症狀",
+      "開窗撥 119"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Heater safety",
+    "items": [
+     [
+      "Location",
+      "Indoor, balcony"
+     ],
+     [
+      "Type",
+      "Forced exhaust"
+     ],
+     [
+      "Qualified fit",
+      "Service"
+     ],
+     [
+      "Symptoms",
+      "Air, 119"
+     ]
+    ]
+   }
+  }
+ ]
+}

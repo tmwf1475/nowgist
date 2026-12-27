@@ -1,0 +1,50 @@
+{
+ "source": "134e5032d0fd5cb3",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "噪音處理",
+    "items": [
+     [
+      "記錄",
+      "時間與錄音"
+     ],
+     [
+      "分類",
+      "人聲或場所工程"
+     ],
+     [
+      "通報",
+      "110 或環保單位"
+     ],
+     [
+      "追蹤",
+      "案號與調解"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Handling noise",
+    "items": [
+     [
+      "Log",
+      "Times, audio"
+     ],
+     [
+      "Classify",
+      "People or business"
+     ],
+     [
+      "Report",
+      "110 or environment office"
+     ],
+     [
+      "Follow up",
+      "Case number, mediation"
+     ]
+    ]
+   }
+  }
+ ]
+}

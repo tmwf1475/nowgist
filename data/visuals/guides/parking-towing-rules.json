@@ -1,0 +1,50 @@
+{
+ "source": "ccf143d699b713e8",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "停車與拖吊",
+    "items": [
+     [
+      "看標線",
+      "時段與位置"
+     ],
+     [
+      "違停拖吊",
+      "移置保管費"
+     ],
+     [
+      "補繳停車費",
+      "7 日內"
+     ],
+     [
+      "不服申訴",
+      "留照片"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Parking and towing",
+    "items": [
+     [
+      "Read lines",
+      "Times"
+     ],
+     [
+      "Towed",
+      "Fees"
+     ],
+     [
+      "Pay fee",
+      "7 days"
+     ],
+     [
+      "Appeal",
+      "Keep photos"
+     ]
+    ]
+   }
+  }
+ ]
+}

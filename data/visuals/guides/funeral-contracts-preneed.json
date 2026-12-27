@@ -1,0 +1,50 @@
+{
+ "source": "c6655450c9f52baf",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "簽約檢查",
+    "items": [
+     [
+      "查核准",
+      "縣市主管機關"
+     ],
+     [
+      "看契約",
+      "逐項費用"
+     ],
+     [
+      "確認信託",
+      "75%"
+     ],
+     [
+      "留存告知",
+      "家人知道"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Before signing",
+    "items": [
+     [
+      "Check approval",
+      "County or city"
+     ],
+     [
+      "Read terms",
+      "Each fee"
+     ],
+     [
+      "Confirm trust",
+      "75%"
+     ],
+     [
+      "Keep copies",
+      "Tell family"
+     ]
+    ]
+   }
+  }
+ ]
+}

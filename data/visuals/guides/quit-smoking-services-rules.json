@@ -1,0 +1,50 @@
+{
+ "source": "d8980bb601b1b83e",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "戒菸路線",
+    "items": [
+     [
+      "訂日期",
+      "寫原因"
+     ],
+     [
+      "求助",
+      "0800-636363"
+     ],
+     [
+      "用藥與諮詢",
+      "專業評估"
+     ],
+     [
+      "遇到菸癮",
+      "替代做法"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Quit plan",
+    "items": [
+     [
+      "Set date",
+      "Reasons"
+     ],
+     [
+      "Get help",
+      "0800-636363"
+     ],
+     [
+      "Medicine",
+      "Assessed"
+     ],
+     [
+      "Cravings",
+      "Substitutes"
+     ]
+    ]
+   }
+  }
+ ]
+}

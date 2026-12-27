@@ -1,0 +1,50 @@
+{
+ "source": "e264d3c44091bdf8",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "查證業者",
+    "items": [
+     [
+      "記下",
+      "公司全名與統編"
+     ],
+     [
+      "查名單",
+      "金管會合法業者名單"
+     ],
+     [
+      "看登記",
+      "營業項目 H304011"
+     ],
+     [
+      "問專線",
+      "02-2737-3434 或 165"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Verify a firm",
+    "items": [
+     [
+      "Note",
+      "Name and tax ID"
+     ],
+     [
+      "Lists",
+      "FSC licensed lists"
+     ],
+     [
+      "Register",
+      "Item H304011"
+     ],
+     [
+      "Hotline",
+      "02-2737-3434 or 165"
+     ]
+    ]
+   }
+  }
+ ]
+}

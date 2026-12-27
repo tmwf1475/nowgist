@@ -1,0 +1,50 @@
+{
+ "source": "85b76b1148d599d8",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "自費醫材",
+    "items": [
+     [
+      "問品項差異",
+      "功能與價格"
+     ],
+     [
+      "看書面說明",
+      "可討論"
+     ],
+     [
+      "簽同意",
+      "留收據"
+     ],
+     [
+      "理賠或申訴",
+      "明細"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Self-paid devices",
+    "items": [
+     [
+      "Ask",
+      "Function, price"
+     ],
+     [
+      "Read",
+      "Discuss"
+     ],
+     [
+      "Consent",
+      "Keep receipt"
+     ],
+     [
+      "Claim",
+      "Itemised"
+     ]
+    ]
+   }
+  }
+ ]
+}

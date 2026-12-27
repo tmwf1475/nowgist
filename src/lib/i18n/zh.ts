@@ -7,7 +7,7 @@ export const zh = {
     siteTitleSuffix: 'NowGist',
   },
   nav: {
-    subsidies: '補助查詢',
+    subsidies: '補助攻略',
     tools: '工具與試算',
     about: '關於本站',
     laborGroup: '勞工權益試算',

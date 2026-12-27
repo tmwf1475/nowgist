@@ -1,0 +1,50 @@
+{
+ "source": "d835381ab4d89010",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "夫妻報稅",
+    "items": [
+     [
+      "查齊所得",
+      "兩人"
+     ],
+     [
+      "選計算方式",
+      "三種"
+     ],
+     [
+      "選股利方式",
+      "抵減或 28%"
+     ],
+     [
+      "軟體比較",
+      "取較低"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Couples' filing",
+    "items": [
+     [
+      "Gather income",
+      "Both"
+     ],
+     [
+      "Pick method",
+      "Three"
+     ],
+     [
+      "Dividends",
+      "Credit or 28%"
+     ],
+     [
+      "Compare",
+      "Lower tax"
+     ]
+    ]
+   }
+  }
+ ]
+}

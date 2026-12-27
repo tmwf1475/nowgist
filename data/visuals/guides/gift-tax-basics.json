@@ -1,0 +1,50 @@
+{
+ "source": "2383f9d15a618c3d",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "贈與稅判斷",
+    "items": [
+     [
+      "加總當年贈與",
+      "按贈與人"
+     ],
+     [
+      "扣除不計入項目",
+      "婚嫁、扶養等"
+     ],
+     [
+      "超過免稅額？",
+      "依年度公告"
+     ],
+     [
+      "30 日內申報",
+      "戶籍地稽徵機關"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Checking for gift tax",
+    "items": [
+     [
+      "Add up the year",
+      "Per giver"
+     ],
+     [
+      "Remove exclusions",
+      "Wedding, support"
+     ],
+     [
+      "Over exemption?",
+      "Check that year"
+     ],
+     [
+      "File in 30 days",
+      "Local tax office"
+     ]
+    ]
+   }
+  }
+ ]
+}

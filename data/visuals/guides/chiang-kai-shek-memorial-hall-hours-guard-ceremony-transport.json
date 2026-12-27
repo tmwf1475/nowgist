@@ -1,0 +1,50 @@
+{
+ "source": "6ad66a01fe659085",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "中正紀念堂",
+    "items": [
+     [
+      "時間",
+      "9:00 到 18:00"
+     ],
+     [
+      "儀隊",
+      "整點，每天 9 次"
+     ],
+     [
+      "公園",
+      "5:00 到 24:00"
+     ],
+     [
+      "捷運",
+      "3 號出口步行 8 分鐘"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Memorial Hall",
+    "items": [
+     [
+      "Hours",
+      "9:00 to 18:00"
+     ],
+     [
+      "Guards",
+      "On the hour, 9 times a day"
+     ],
+     [
+      "Park",
+      "5:00 to 24:00"
+     ],
+     [
+      "MRT",
+      "8 minutes from exit 3"
+     ]
+    ]
+   }
+  }
+ ]
+}

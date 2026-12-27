@@ -1,0 +1,50 @@
+{
+ "source": "df25ec237d9c6972",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "消防設備",
+    "items": [
+     [
+      "設置",
+      "管理權人負責"
+     ],
+     [
+      "檢修",
+      "設備師或設備士"
+     ],
+     [
+      "申報",
+      "依期限報主管機關"
+     ],
+     [
+      "罰則",
+      "2 萬到 30 萬元"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Fire equipment",
+    "items": [
+     [
+      "Install",
+      "Occupier duty"
+     ],
+     [
+      "Inspect",
+      "Engineer or technician"
+     ],
+     [
+      "Report",
+      "To the authority"
+     ],
+     [
+      "Penalty",
+      "NT$20,000 to 300,000"
+     ]
+    ]
+   }
+  }
+ ]
+}

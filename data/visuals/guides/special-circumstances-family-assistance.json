@@ -1,0 +1,50 @@
+{
+ "source": "b26acf00dd83d6e7",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "特殊境遇扶助",
+    "items": [
+     [
+      "確認情形",
+      "七種情形之一"
+     ],
+     [
+      "收入財產",
+      "低於標準"
+     ],
+     [
+      "備文件",
+      "戶口名簿與證明"
+     ],
+     [
+      "縣市政府",
+      "申請或由公所轉介"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Family assistance",
+    "items": [
+     [
+      "Situation",
+      "One of seven"
+     ],
+     [
+      "Means",
+      "Below limits"
+     ],
+     [
+      "Papers",
+      "Register and proof"
+     ],
+     [
+      "Authority",
+      "Apply or referral"
+     ]
+    ]
+   }
+  }
+ ]
+}

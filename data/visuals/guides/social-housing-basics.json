@@ -1,0 +1,50 @@
+{
+ "source": "e8118388311c6302",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "社會住宅",
+    "items": [
+     [
+      "查招租公告",
+      "各縣市"
+     ],
+     [
+      "備文件",
+      "所得財產"
+     ],
+     [
+      "抽籤審查",
+      "保留比率"
+     ],
+     [
+      "簽約入住",
+      "看租期"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Social housing",
+    "items": [
+     [
+      "Check calls",
+      "By county"
+     ],
+     [
+      "Documents",
+      "Income, assets"
+     ],
+     [
+      "Draw",
+      "Reserved shares"
+     ],
+     [
+      "Sign",
+      "Read the term"
+     ]
+    ]
+   }
+  }
+ ]
+}

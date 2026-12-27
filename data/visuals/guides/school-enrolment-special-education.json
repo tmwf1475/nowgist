@@ -1,0 +1,50 @@
+{
+ "source": "f4e3525a6ff143ac",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "入學與鑑定",
+    "items": [
+     [
+      "確認學區",
+      "戶籍通知"
+     ],
+     [
+      "健康暫緩",
+      "公立醫院證明"
+     ],
+     [
+      "申請鑑定",
+      "依期程"
+     ],
+     [
+      "爭議申訴",
+      "主管機關"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Enrolment",
+    "items": [
+     [
+      "Catchment",
+      "Address"
+     ],
+     [
+      "Defer",
+      "Hospital proof"
+     ],
+     [
+      "Assessment",
+      "Window"
+     ],
+     [
+      "Appeal",
+      "Authority"
+     ]
+    ]
+   }
+  }
+ ]
+}

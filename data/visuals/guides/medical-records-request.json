@@ -1,0 +1,50 @@
+{
+ "source": "5dd75440b677d440",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "申請病歷",
+    "items": [
+     [
+      "確認範圍",
+      "期間科別"
+     ],
+     [
+      "備證件",
+      "代辦委託"
+     ],
+     [
+      "付費領取",
+      "問清天數"
+     ],
+     [
+      "安全保存",
+      "敏感資料"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Records request",
+    "items": [
+     [
+      "Scope",
+      "Dates, dept"
+     ],
+     [
+      "ID",
+      "Authorisation"
+     ],
+     [
+      "Pay",
+      "Ask times"
+     ],
+     [
+      "Keep safe",
+      "Sensitive"
+     ]
+    ]
+   }
+  }
+ ]
+}

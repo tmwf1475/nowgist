@@ -1,0 +1,50 @@
+{
+ "source": "090c59cf99a1fa97",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "保險配置",
+    "items": [
+     [
+      "強制險",
+      "法定必保"
+     ],
+     [
+      "第三人責任",
+      "補不足"
+     ],
+     [
+      "車體竊盜",
+      "看車價"
+     ],
+     [
+      "看條款",
+      "自負額"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Cover",
+    "items": [
+     [
+      "Compulsory",
+      "Required"
+     ],
+     [
+      "Third party",
+      "Fills gap"
+     ],
+     [
+      "Damage, theft",
+      "By value"
+     ],
+     [
+      "Read terms",
+      "Excess"
+     ]
+    ]
+   }
+  }
+ ]
+}

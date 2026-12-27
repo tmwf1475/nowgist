@@ -1,0 +1,50 @@
+{
+ "source": "fb73807194549652",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "申請看護",
+    "items": [
+     [
+      "確認資格",
+      "評估或年齡"
+     ],
+     [
+      "國內招募",
+      "不足才申請"
+     ],
+     [
+      "申請許可",
+      "最長 3 年"
+     ],
+     [
+      "履行義務",
+      "不扣證件"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Hiring",
+    "items": [
+     [
+      "Eligibility",
+      "Assessment or age"
+     ],
+     [
+      "Recruit",
+      "Locally first"
+     ],
+     [
+      "Permit",
+      "Up to 3 years"
+     ],
+     [
+      "Duties",
+      "No seizing"
+     ]
+    ]
+   }
+  }
+ ]
+}

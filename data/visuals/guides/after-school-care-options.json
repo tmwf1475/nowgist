@@ -1,0 +1,50 @@
+{
+ "source": "0e809759a5db9496",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "課後安排",
+    "items": [
+     [
+      "確認立案",
+      "看許可"
+     ],
+     [
+      "問人數師資",
+      "最多 25 人"
+     ],
+     [
+      "簽書面契約",
+      "看退費"
+     ],
+     [
+      "觀察適應",
+      "一個月"
+     ]
+    ]
+   },
+   "en": {
+    "title": "After school",
+    "items": [
+     [
+      "Check licence",
+      "Permit"
+     ],
+     [
+      "Size and staff",
+      "Max 25"
+     ],
+     [
+      "Contract",
+      "Refunds"
+     ],
+     [
+      "Review",
+      "A month"
+     ]
+    ]
+   }
+  }
+ ]
+}

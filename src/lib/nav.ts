@@ -24,11 +24,11 @@ export interface NavItem { label: string; href: string; groups: NavGroup[] }
 
 const TEXT = {
   zh: {
-    subsidies: '補助查詢', check: '資格檢查', checkLink: '一般資格檢查', checkDesc: '回答幾個問題，看你可能符合哪些補助',
+    subsidies: '補助攻略', check: '資格檢查', checkLink: '一般資格檢查', checkDesc: '回答幾個問題，看你可能符合哪些補助',
     plans: '情境規劃', byCategory: '依分類', byCounty: '依縣市', otherCounties: '其他縣市', picks: '精選',
     closing: '即將截止', closingDesc: '30 天內截止', recent: '最近新增', recentDesc: '最近核對的補助',
     tools: '工具與試算', compare: '比較', guides: '旅遊攻略', allGuides: '全部文章', allGuidesDesc: '入境、簽證、退稅與行李規定',
-    life: '生活指南', allLife: '全部生活指南', about: '關於本站', sources: '資料來源與方法', report: '回報錯誤', privacy: '隱私權政策',
+    life: '生活攻略', allLife: '全部生活攻略', about: '關於本站', sources: '資料來源與方法', report: '回報錯誤', privacy: '隱私權政策',
     birthCompare: '六都生育補助比較', birthCompareDesc: '金額與申請方式並列',
     birth: '我要生小孩', birthDesc: '輸入預產期或出生日，產出時間軸與截止日',
     laidOff: '被資遣了', laidOffDesc: '輸入離職日，列出失業給付等申請期限',
@@ -81,7 +81,7 @@ function toolGroups(locale: Locale): NavGroup[] {
   });
 }
 
-export function buildNav(planIds: readonly string[], locale: Locale = 'zh', hasGuides = false, guideGroups: NavGroup[] = [], lifeGroups: NavGroup[] = []): NavItem[] {
+export function buildNav(planIds: readonly string[], locale: Locale = 'zh', hasGuides = false, guideGroups: NavGroup[] = [], lifeGroups: NavGroup[] = [], featured: NavItem[] = []): NavItem[] {
   const x = TEXT[locale];
   const base = sitePrefix(locale);
   const plans = planLinks(locale);
@@ -141,7 +141,7 @@ export function buildNav(planIds: readonly string[], locale: Locale = 'zh', hasG
       ],
     }],
   };
-  return [subsidies, tools, ...(hasGuides ? [guides] : []), ...(lifeGroups.length ? [life] : []), about];
+  return [subsidies, tools, ...(hasGuides ? [guides] : []), ...(lifeGroups.length ? [life] : []), ...featured, about];
 }
 
 // Full nav as shipped when every known plan exists (used by tests).

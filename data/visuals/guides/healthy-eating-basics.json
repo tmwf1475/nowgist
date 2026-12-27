@@ -1,0 +1,50 @@
+{
+ "source": "58dc047ae42792a5",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "健康飲食",
+    "items": [
+     [
+      "先選蔬菜",
+      "深色 1/3"
+     ],
+     [
+      "全穀主食",
+      "高纖"
+     ],
+     [
+      "少糖少鹽",
+      "看標示"
+     ],
+     [
+      "多喝開水",
+      "漸進改"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Healthy eating",
+    "items": [
+     [
+      "Veg first",
+      "Dark 1/3"
+     ],
+     [
+      "Whole grains",
+      "Fibre"
+     ],
+     [
+      "Less sugar, salt",
+      "Labels"
+     ],
+     [
+      "Water",
+      "Step by step"
+     ]
+    ]
+   }
+  }
+ ]
+}

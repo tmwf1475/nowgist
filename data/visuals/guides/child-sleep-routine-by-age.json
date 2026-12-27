@@ -1,0 +1,50 @@
+{
+ "source": "48d89dd7398926a5",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "兒童睡眠",
+    "items": [
+     [
+      "查時數",
+      "依年齡找建議睡眠"
+     ],
+     [
+      "定時間",
+      "固定上床時間"
+     ],
+     [
+      "睡前",
+      "故事、音樂、放下螢幕"
+     ],
+     [
+      "觀察",
+      "長期睡不好問醫師"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Child sleep",
+    "items": [
+     [
+      "Hours",
+      "By age"
+     ],
+     [
+      "Time",
+      "Fixed bedtime"
+     ],
+     [
+      "Ritual",
+      "Story, music, no screens"
+     ],
+     [
+      "Watch",
+      "Ask a doctor"
+     ]
+    ]
+   }
+  }
+ ]
+}

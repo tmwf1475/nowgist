@@ -15,11 +15,18 @@ export const TOPICS = {
   tax: '稅務與發票',
   labor: '勞工與薪資',
   fraud: '防詐與數位安全',
-  admin: '生活手續與居住',
+  admin: '證件與行政手續',
   finance: '保險與理財',
   health: '健保與醫療制度',
   education: '教育與考試',
   consumer: '消費與節費',
+  housing: '租屋與居住',
+  senior: '銀髮與長照',
+  vehicle: '交通與車輛',
+  disaster: '防災與緊急應變',
+  family: '婚姻、繼承與家庭',
+  newcomer: '新住民與外籍人士',
+  pets: '寵物與動物',
 } as const;
 export type Topic = keyof typeof TOPICS;
 const TOPICS_EN: Record<Topic, string> = {
@@ -35,29 +42,43 @@ const TOPICS_EN: Record<Topic, string> = {
   tax: 'Tax and invoices',
   labor: 'Work and pay',
   fraud: 'Scams and online safety',
-  admin: 'Paperwork and housing',
+  admin: 'Documents and administration',
   finance: 'Insurance and money',
   health: 'Health insurance and care system',
   education: 'Education and exams',
   consumer: 'Shopping and bills',
+  housing: 'Renting and housing',
+  senior: 'Seniors and long-term care',
+  vehicle: 'Vehicles and road rules',
+  disaster: 'Disaster and emergency',
+  family: 'Marriage, inheritance and family',
+  newcomer: 'New residents and foreigners',
+  pets: 'Pets and animals',
 };
 export const topicLabel = (t: Topic, locale: Locale = 'zh'): string => (locale === 'en' ? TOPICS_EN[t] : TOPICS[t]);
 export const TOPIC_IDS = Object.keys(TOPICS) as [Topic, ...Topic[]];
 
-/** Topics of the life guides section (生活指南); every other topic is travel. */
-export const LIFE_TOPICS: readonly Topic[] = ['holiday', 'tax', 'labor', 'fraud', 'admin', 'finance', 'health', 'education', 'consumer'];
+/** Topics of the life guides section (生活攻略); every other topic is travel. */
+export const LIFE_TOPICS: readonly Topic[] = ['holiday', 'tax', 'labor', 'fraud', 'admin', 'finance', 'health', 'education', 'consumer', 'housing', 'senior', 'vehicle', 'disaster', 'family', 'newcomer', 'pets'];
 export const isLife = (g: { topic?: Topic }): boolean => LIFE_TOPICS.includes(topicOf(g));
 export const travelOnly = <T extends { topic?: Topic }>(guides: readonly T[]) => guides.filter((g) => !isLife(g));
 export const lifeOnly = <T extends { topic?: Topic }>(guides: readonly T[]) => guides.filter(isLife);
 /** The life section is grouped into a few categories so the menu and hub stay readable as articles grow. */
 export const LIFE_GROUPS: readonly { id: string; label: string; en: string; topics: readonly Topic[] }[] = [
-  { id: 'work-tax', label: '工作與稅', en: 'Work and tax', topics: ['labor', 'tax'] },
-  { id: 'family-home', label: '家庭與生活手續', en: 'Family and paperwork', topics: ['admin'] },
+  { id: 'work-tax', label: '工作與稅務', en: 'Work and tax', topics: ['labor', 'tax'] },
+  { id: 'housing', label: '居住與租屋', en: 'Housing and renting', topics: ['housing'] },
+  { id: 'family-admin', label: '家庭與生活手續', en: 'Family and paperwork', topics: ['family', 'newcomer', 'admin', 'pets'] },
+  { id: 'senior', label: '銀髮與長照', en: 'Seniors and care', topics: ['senior'] },
+  { id: 'vehicle', label: '交通與車輛', en: 'Vehicles and road rules', topics: ['vehicle'] },
+  { id: 'safety', label: '防災與安全', en: 'Disaster and safety', topics: ['disaster', 'fraud'] },
   { id: 'money', label: '金錢與消費', en: 'Money and shopping', topics: ['finance', 'consumer'] },
   { id: 'health-education', label: '健康與教育', en: 'Health and education', topics: ['health', 'education'] },
-  { id: 'safety', label: '防詐與安全', en: 'Scams and safety', topics: ['fraud'] },
   { id: 'calendar', label: '連假行事曆', en: 'Holidays', topics: ['holiday'] },
 ];
+/** Larger or popular life categories that also get their own place in the top menu. */
+export const FEATURED_LIFE_GROUPS: readonly string[] = ['work-tax', 'housing', 'vehicle'];
+/** The life category a guide belongs to, if it is a life guide. */
+export const lifeGroupOf = (g: { topic?: Topic }) => LIFE_GROUPS.find((x) => x.topics.includes(topicOf(g)));
 /** Categories that have at least one article, each with only its used topics. */
 export const usedLifeGroups = (guides: readonly { topic?: Topic }[]) => {
   const used = new Set(guides.map(topicOf));
@@ -85,6 +106,7 @@ export const DESTINATIONS: readonly Destination[] = [
   { id: 'north-america', label: '美國與加拿大', en: 'US and Canada', regions: ['美國', '美加', '加拿大'] },
   { id: 'oceania', label: '紐西蘭與澳洲', en: 'New Zealand and Australia', regions: ['紐澳', '大洋洲'] },
   { id: 'africa-latin-america', label: '非洲與中南美', en: 'Africa and Latin America', regions: ['非洲中南美'] },
+  { id: 'taipei', label: '台北景點', en: 'Taipei sights', regions: ['台北'] },
   { id: 'taiwan', label: '台灣出入境', en: 'Leaving and entering Taiwan', regions: ['台灣出入境'] },
   { id: 'general', label: '出國通用須知', en: 'General travel', regions: ['通用', '行李規定', '簽證總整理'] },
 ];

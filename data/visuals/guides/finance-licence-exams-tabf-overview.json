@@ -1,0 +1,50 @@
+{
+ "source": "09c22c87708e6385",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "金融證照",
+    "items": [
+     [
+      "看職位",
+      "是否須考法定"
+     ],
+     [
+      "選測驗",
+      "法定或專業能力"
+     ],
+     [
+      "取號報名",
+      "號碼牌制"
+     ],
+     [
+      "補發",
+      "2026 年底前申請"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Finance licences",
+    "items": [
+     [
+      "Check job",
+      "Is a statutory test needed"
+     ],
+     [
+      "Choose",
+      "Statutory or proficiency"
+     ],
+     [
+      "Register",
+      "Number ticket"
+     ],
+     [
+      "Reissue",
+      "Apply before end 2026"
+     ]
+    ]
+   }
+  }
+ ]
+}

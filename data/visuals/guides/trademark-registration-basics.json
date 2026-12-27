@@ -1,0 +1,50 @@
+{
+ "source": "f10e205bf4b31c0d",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "商標註冊",
+    "items": [
+     [
+      "查近似",
+      "先搜尋"
+     ],
+     [
+      "送申請",
+      "圖樣與類別"
+     ],
+     [
+      "繳註冊費",
+      "2 個月內"
+     ],
+     [
+      "使用與延展",
+      "10 年"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Trademark",
+    "items": [
+     [
+      "Search",
+      "Similar marks"
+     ],
+     [
+      "File",
+      "Mark, class"
+     ],
+     [
+      "Pay",
+      "2 months"
+     ],
+     [
+      "Use, renew",
+      "10 years"
+     ]
+    ]
+   }
+  }
+ ]
+}

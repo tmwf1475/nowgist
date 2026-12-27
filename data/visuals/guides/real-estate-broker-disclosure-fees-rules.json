@@ -1,0 +1,50 @@
+{
+ "source": "f456b7b7e92d6fb1",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "找房仲",
+    "items": [
+     [
+      "看證照",
+      "營業處所揭示"
+     ],
+     [
+      "報酬",
+      "不收差價"
+     ],
+     [
+      "簽約",
+      "說明書視為契約"
+     ],
+     [
+      "租賃",
+      "30 日內申報"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Using an agent",
+    "items": [
+     [
+      "Licence",
+      "Displayed"
+     ],
+     [
+      "Fees",
+      "No price gap"
+     ],
+     [
+      "Sign",
+      "Statement is part"
+     ],
+     [
+      "Lease",
+      "Report within 30 days"
+     ]
+    ]
+   }
+  }
+ ]
+}

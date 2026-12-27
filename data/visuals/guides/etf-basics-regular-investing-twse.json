@@ -1,0 +1,50 @@
+{
+ "source": "c8f3c06cbd7bb586",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "ETF與定期定額",
+    "items": [
+     [
+      "認識",
+      "ETF 是追蹤指數的基金"
+     ],
+     [
+      "看風險",
+      "不保本、有多種風險"
+     ],
+     [
+      "定期定額",
+      "固定日期、固定金額"
+     ],
+     [
+      "留意",
+      "不保證獲利"
+     ]
+    ]
+   },
+   "en": {
+    "title": "ETF and regular investing",
+    "items": [
+     [
+      "Learn",
+      "ETF tracks an index"
+     ],
+     [
+      "Risks",
+      "Not capital-guaranteed"
+     ],
+     [
+      "Regular",
+      "Fixed day and amount"
+     ],
+     [
+      "Remember",
+      "No profit guarantee"
+     ]
+    ]
+   }
+  }
+ ]
+}

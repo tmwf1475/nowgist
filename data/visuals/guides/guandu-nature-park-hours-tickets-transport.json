@@ -1,0 +1,50 @@
+{
+ "source": "216a97f038642e7a",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "關渡自然公園",
+    "items": [
+     [
+      "時間",
+      "週一休園，平日自然中心到 17:00"
+     ],
+     [
+      "門票",
+      "全票 60 元"
+     ],
+     [
+      "年票",
+      "個人卡 200 元"
+     ],
+     [
+      "交通",
+      "關渡站 1 號出口"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Guandu Nature Park",
+    "items": [
+     [
+      "Hours",
+      "Closed Monday, nature centre until 17:00 on weekdays"
+     ],
+     [
+      "Ticket",
+      "NT$60 full"
+     ],
+     [
+      "Annual pass",
+      "NT$200 for one person"
+     ],
+     [
+      "Getting there",
+      "Guandu station exit 1"
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -8,7 +8,7 @@ interface Group { heading: string; guides: Guide[]; href: string }
 interface Props { locale: Locale; name: string; title: string; description: string; intro: string; groups: Group[]; noAlternate?: boolean; life?: boolean }
 const { locale, name, title, description, intro, groups, noAlternate, life = false } = Astro.props;
 const L = life
-  ? { zh: { crumb: '生活指南', heading: name }, en: { crumb: 'Life guides', heading: name } }[locale]
+  ? { zh: { crumb: '生活攻略', heading: name }, en: { crumb: 'Life guides', heading: name } }[locale]
   : { zh: { crumb: '旅遊攻略', heading: `${name}旅遊攻略` }, en: { crumb: 'Travel guides', heading: `${name}: travel guides` } }[locale];
 ---
 <Base title={title} description={description} locale={locale} noAlternate={noAlternate} wide>

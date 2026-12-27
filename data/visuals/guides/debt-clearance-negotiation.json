@@ -1,0 +1,50 @@
+{
+ "source": "0887a5c06242365e",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "債務清理",
+    "items": [
+     [
+      "盤點債務",
+      "收入支出"
+     ],
+     [
+      "協商或調解",
+      "先行"
+     ],
+     [
+      "更生或清算",
+      "向法院"
+     ],
+     [
+      "誠實揭露",
+      "免責"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Debt clearance",
+    "items": [
+     [
+      "List debts",
+      "Income, costs"
+     ],
+     [
+      "Negotiate",
+      "First"
+     ],
+     [
+      "Court",
+      "Rehab or liquidate"
+     ],
+     [
+      "Disclose",
+      "Discharge"
+     ]
+    ]
+   }
+  }
+ ]
+}

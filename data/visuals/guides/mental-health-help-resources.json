@@ -1,0 +1,50 @@
+{
+ "source": "bd475d73610dfbc2",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "找協助",
+    "items": [
+     [
+      "有危險",
+      "先撥 119"
+     ],
+     [
+      "想聊聊",
+      "1925"
+     ],
+     [
+      "要諮商",
+      "心衛中心"
+     ],
+     [
+      "陪親友",
+      "先聽再問"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Getting help",
+    "items": [
+     [
+      "Danger",
+      "119"
+     ],
+     [
+      "Talk",
+      "1925"
+     ],
+     [
+      "Counselling",
+      "Centre"
+     ],
+     [
+      "Friend",
+      "Listen"
+     ]
+    ]
+   }
+  }
+ ]
+}

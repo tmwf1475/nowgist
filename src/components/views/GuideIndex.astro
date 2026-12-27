@@ -14,14 +14,14 @@ const featured = featuredGuides(guides).slice(0, 6);
 const count = (id: string) => guides.filter((g) => destinationOf(g.region).id === id).length;
 const L = {
   zh: {
-    title: '出國旅遊攻略：簽證入境、海關行李、退稅與交通規定 | NowGist',
+    title: '旅遊攻略 | NowGist',
     description: '日本、韓國、泰國、歐美等地出發前要知道的簽證、海關、退稅、交通與安全規定，每篇附來源與查核日期。',
     heading: '出國旅遊攻略', intro: `出發前五分鐘查清楚：能不能入境、什麼不能帶、錢怎麼退。${guides.length > 0 ? `共 ${guides.length} 篇，` : ''}每篇都附來源與查核日期。`,
     preparing: '文章整理中。', must: '出發前必看', where: '你要去哪裡？', what: '想查什麼？', articles: (n: number) => `${n} 篇`, all: '全部攻略',
     keyword: '關鍵字', example: '例如：退稅、行動電源', destination: '目的地', topic: '主題', any: '全部',
   },
   en: {
-    title: 'Travel guides: visas, customs, baggage, tax refunds and transport | NowGist',
+    title: 'Travel guides | NowGist',
     description: 'Visa, customs, tax refund, transport and safety rules to know before going to Japan, Korea, Thailand, Europe, the US and more, with sources and check dates.',
     heading: 'Travel guides', intro: `Five minutes before you leave: can you enter, what can't you bring, how do you get money back. ${guides.length > 0 ? `${guides.length} guides, ` : ''}each with sources and a check date. Written for travellers holding a Taiwan passport unless a guide says otherwise.`,
     preparing: 'Guides are being prepared.', must: 'Read before you go', where: 'Where are you going?', what: 'What do you need?', articles: (n: number) => `${n} guides`, all: 'All guides',

@@ -1,0 +1,50 @@
+{
+ "source": "1266656f10fd6e79",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "老農津貼",
+    "items": [
+     [
+      "資格",
+      "65 歲、農保 15 年"
+     ],
+     [
+      "不發給",
+      "50 萬或 500 萬"
+     ],
+     [
+      "金額",
+      "7,000 元起算"
+     ],
+     [
+      "限制",
+      "擇一申領"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Farmer allowance",
+    "items": [
+     [
+      "Eligibility",
+      "Age 65, 15 years"
+     ],
+     [
+      "Not paid",
+      "NT$500,000 or 5,000,000"
+     ],
+     [
+      "Amount",
+      "From NT$7,000"
+     ],
+     [
+      "Limit",
+      "Choose one"
+     ]
+    ]
+   }
+  }
+ ]
+}

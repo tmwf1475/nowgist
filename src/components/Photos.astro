@@ -1,0 +1,21 @@
+---
+import type { Locale } from '../lib/i18n';
+import { loadPhotos } from '../lib/photos';
+interface Props { slug: string; locale: Locale }
+const { slug, locale } = Astro.props;
+const photos = loadPhotos(slug);
+const credit = locale === 'en' ? 'Photo' : '照片';
+---
+{photos.map((p) => (
+  <figure class="photo">
+    <img src={p.file} width={p.width} height={p.height} alt={p.alt[locale]} loading="lazy" decoding="async" />
+    <figcaption>
+      {credit}: {p.creator}, <a href={p.licenseUrl} rel="noopener">{p.license}</a>, <a href={p.sourceUrl} rel="noopener">{locale === 'en' ? 'source' : '來源'}</a>
+    </figcaption>
+  </figure>
+))}
+<style is:global>
+  .photo { margin: 1rem 0; }
+  .photo img { width: 100%; height: auto; border-radius: 8px; display: block; }
+  .photo figcaption { font-size: 0.8rem; color: var(--muted, #666); margin-top: 0.4rem; }
+</style>

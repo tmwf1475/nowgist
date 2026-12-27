@@ -1,0 +1,50 @@
+{
+ "source": "d47acb96187678a7",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "陽台墜物",
+    "items": [
+     [
+      "檢查",
+      "陽台外緣不放易掉物"
+     ],
+     [
+      "固定",
+      "盆栽、曬衣架固定"
+     ],
+     [
+      "防墜",
+      "有兒童或長者可設防墜"
+     ],
+     [
+      "事故",
+      "救人、報警、留證"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Falling objects",
+    "items": [
+     [
+      "Check",
+      "Keep edges clear"
+     ],
+     [
+      "Secure",
+      "Fix pots and racks"
+     ],
+     [
+      "Protect",
+      "Fall-prevention"
+     ],
+     [
+      "Accident",
+      "Help, report, document"
+     ]
+    ]
+   }
+  }
+ ]
+}

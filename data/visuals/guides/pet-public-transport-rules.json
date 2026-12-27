@@ -1,0 +1,50 @@
+{
+ "source": "d3aa6a70b8d860b4",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "寵物搭車",
+    "items": [
+     [
+      "量尺寸",
+      "55×45×38 公分內"
+     ],
+     [
+      "裝容器",
+      "頭尾四肢不外露"
+     ],
+     [
+      "件數",
+      "高鐵 1 件免費"
+     ],
+     [
+      "寵物車",
+      "捷運依尺寸和時段"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Pets on transit",
+    "items": [
+     [
+      "Measure",
+      "Within 55×45×38"
+     ],
+     [
+      "Container",
+      "Nothing protruding"
+     ],
+     [
+      "Count",
+      "THSR 1 free"
+     ],
+     [
+      "Stroller",
+      "Size and time"
+     ]
+    ]
+   }
+  }
+ ]
+}

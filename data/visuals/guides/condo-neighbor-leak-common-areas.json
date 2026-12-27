@@ -1,0 +1,50 @@
+{
+ "source": "c161315d4c7b5785",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "鄰居問題處理",
+    "items": [
+     [
+      "蒐證",
+      "照片與時間"
+     ],
+     [
+      "溝通",
+      "留訊息"
+     ],
+     [
+      "管委會",
+      "書面反映"
+     ],
+     [
+      "機關或調解",
+      "仍未解決"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Neighbour problem steps",
+    "items": [
+     [
+      "Gather proof",
+      "Photos, times"
+     ],
+     [
+      "Talk",
+      "Keep messages"
+     ],
+     [
+      "Committee",
+      "In writing"
+     ],
+     [
+      "Authority or mediation",
+      "If unresolved"
+     ]
+    ]
+   }
+  }
+ ]
+}

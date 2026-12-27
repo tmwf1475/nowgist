@@ -1,0 +1,50 @@
+{
+ "source": "4284d8545b96181f",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "薪資行情",
+    "items": [
+     [
+      "找職類",
+      "確認自己的職類和行業"
+     ],
+     [
+      "查調查",
+      "勞動部職類別薪資"
+     ],
+     [
+      "比位置",
+      "薪情平臺比全年薪資"
+     ],
+     [
+      "當參考",
+      "不是唯一標準"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Pay benchmarks",
+    "items": [
+     [
+      "Identify",
+      "Occupation and industry"
+     ],
+     [
+      "Survey",
+      "Ministry of Labor"
+     ],
+     [
+      "Compare",
+      "DGBAS tool"
+     ],
+     [
+      "Use",
+      "As a reference"
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "source": "351512df89d62c36",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "失智照護",
+    "items": [
+     [
+      "懷疑",
+      "盡速就醫，做評估"
+     ],
+     [
+      "確診",
+      "向長照管理中心申請"
+     ],
+     [
+      "評估",
+      "第 2 級以上用四類服務"
+     ],
+     [
+      "分工",
+      "避免單一照顧者"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Dementia care",
+    "items": [
+     [
+      "Suspect",
+      "See a doctor"
+     ],
+     [
+      "Diagnosis",
+      "Apply for care"
+     ],
+     [
+      "Assess",
+      "Level 2 services"
+     ],
+     [
+      "Share",
+      "No single carer"
+     ]
+    ]
+   }
+  }
+ ]
+}

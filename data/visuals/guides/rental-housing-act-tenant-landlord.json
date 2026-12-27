@@ -1,0 +1,50 @@
+{
+ "source": "9f20005ff002452e",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "租屋保障",
+    "items": [
+     [
+      "簽約",
+      "押金上限"
+     ],
+     [
+      "住進",
+      "修繕說清楚"
+     ],
+     [
+      "有問題",
+      "法定終止"
+     ],
+     [
+      "結束",
+      "返還押金"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Tenancy",
+    "items": [
+     [
+      "Sign",
+      "Deposit cap"
+     ],
+     [
+      "Move in",
+      "Repairs"
+     ],
+     [
+      "Problems",
+      "Termination"
+     ],
+     [
+      "End",
+      "Return deposit"
+     ]
+    ]
+   }
+  }
+ ]
+}

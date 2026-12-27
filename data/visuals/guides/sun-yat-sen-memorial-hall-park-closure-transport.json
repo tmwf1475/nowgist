@@ -1,0 +1,50 @@
+{
+ "source": "355cbfdc89553453",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "國父紀念館",
+    "items": [
+     [
+      "館舍",
+      "2024 年起整建休館"
+     ],
+     [
+      "園區",
+      "中山文化園區正常開放"
+     ],
+     [
+      "水霧",
+      "每日 6 次，每 2 小時"
+     ],
+     [
+      "交通",
+      "國父紀念館站 3、4 號出口"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Sun Yat-sen Memorial Hall",
+    "items": [
+     [
+      "Building",
+      "Closed for renovation since 2024"
+     ],
+     [
+      "Park",
+      "Zhongshan Cultural Park open"
+     ],
+     [
+      "Fountain",
+      "6 runs a day, every 2 hours"
+     ],
+     [
+      "Getting there",
+      "Exits 3 and 4"
+     ]
+    ]
+   }
+  }
+ ]
+}

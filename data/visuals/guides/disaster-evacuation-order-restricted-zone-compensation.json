@@ -1,0 +1,50 @@
+{
+ "source": "d81ae32ed5e901a0",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "撤離與警戒區",
+    "items": [
+     [
+      "勸告",
+      "先勸告再強制"
+     ],
+     [
+      "警戒區",
+      "需臨時通行證"
+     ],
+     [
+      "罰鍰",
+      "5 萬到 25 萬元"
+     ],
+     [
+      "補償",
+      "2 年內書面請求"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Evacuation and zones",
+    "items": [
+     [
+      "Urge",
+      "Then compel"
+     ],
+     [
+      "Zone",
+      "Pass needed"
+     ],
+     [
+      "Fine",
+      "NT$50,000 to 250,000"
+     ],
+     [
+      "Claim",
+      "In writing within 2 years"
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "source": "c0cb7e6d4298d58c",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "酒駕後果",
+    "items": [
+     [
+      "不喝不開",
+      "先安排車"
+     ],
+     [
+      "超標罰鍰",
+      "吊扣駕照"
+     ],
+     [
+      "達刑事標準",
+      "判刑罰金"
+     ],
+     [
+      "累犯加重",
+      "公布姓名"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Drink-driving",
+    "items": [
+     [
+      "Plan",
+      "Arrange ride"
+     ],
+     [
+      "Fine",
+      "Suspension"
+     ],
+     [
+      "Criminal",
+      "Prison, fine"
+     ],
+     [
+      "Repeat",
+      "Higher, published"
+     ]
+    ]
+   }
+  }
+ ]
+}

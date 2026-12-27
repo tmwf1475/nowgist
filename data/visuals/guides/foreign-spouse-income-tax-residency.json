@@ -1,0 +1,50 @@
+{
+ "source": "5ca3de437ea4aa30",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "外籍配偶報稅",
+    "items": [
+     [
+      "算天數",
+      "當年在台居留"
+     ],
+     [
+      "滿 183 天",
+      "居住者"
+     ],
+     [
+      "未滿",
+      "多半由給付人扣繳"
+     ],
+     [
+      "5 月",
+      "辦理結算申報"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Foreign spouse tax",
+    "items": [
+     [
+      "Count days",
+      "Days in Taiwan"
+     ],
+     [
+      "183 days",
+      "Resident"
+     ],
+     [
+      "Under",
+      "Withheld"
+     ],
+     [
+      "May",
+      "File the return"
+     ]
+    ]
+   }
+  }
+ ]
+}

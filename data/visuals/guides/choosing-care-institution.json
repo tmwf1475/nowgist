@@ -1,0 +1,50 @@
+{
+ "source": "03a264ba7d31ea34",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "挑長照機構",
+    "items": [
+     [
+      "查評鑑",
+      "看公告"
+     ],
+     [
+      "實地參觀",
+      "兩個時段"
+     ],
+     [
+      "核對收費",
+      "核定表"
+     ],
+     [
+      "簽書面約",
+      "看退費"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Choosing care",
+    "items": [
+     [
+      "Ratings",
+      "Published"
+     ],
+     [
+      "Visit",
+      "Twice"
+     ],
+     [
+      "Fees",
+      "Approved"
+     ],
+     [
+      "Contract",
+      "Refunds"
+     ]
+    ]
+   }
+  }
+ ]
+}

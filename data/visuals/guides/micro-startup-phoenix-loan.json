@@ -1,0 +1,50 @@
+{
+ "source": "a23729293fb3d04d",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "鳳凰貸款",
+    "items": [
+     [
+      "確認對象",
+      "45 歲與離島"
+     ],
+     [
+      "上課輔導",
+      "18 小時"
+     ],
+     [
+      "審查",
+      "通知書"
+     ],
+     [
+      "向銀行貸款",
+      "3 個月內"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Phoenix loan",
+    "items": [
+     [
+      "Eligibility",
+      "Age 45 and islands"
+     ],
+     [
+      "Training",
+      "18 hours"
+     ],
+     [
+      "Review",
+      "Notice"
+     ],
+     [
+      "Bank",
+      "Within 3 months"
+     ]
+    ]
+   }
+  }
+ ]
+}

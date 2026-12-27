@@ -1,0 +1,50 @@
+{
+ "source": "ff4b528aeaeef586",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "土增稅",
+    "items": [
+     [
+      "算漲價額",
+      "扣改良費"
+     ],
+     [
+      "選稅率",
+      "自用或一般"
+     ],
+     [
+      "訂約後申報",
+      "30 日內"
+     ],
+     [
+      "繳稅登記",
+      "2 年重購退稅"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Land value tax",
+    "items": [
+     [
+      "Compute gain",
+      "Less costs"
+     ],
+     [
+      "Rate",
+      "Home or general"
+     ],
+     [
+      "Declare",
+      "30 days"
+     ],
+     [
+      "Pay, register",
+      "2-year refund"
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "source": "1521b3c01c4dd29e",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "韓檢報考",
+    "items": [
+     [
+      "選級別",
+      "TOPIK I 或 II"
+     ],
+     [
+      "註冊會員",
+      "網路報名"
+     ],
+     [
+      "考試日",
+      "帶證件正本"
+     ],
+     [
+      "成績",
+      "兩年有效"
+     ]
+    ]
+   },
+   "en": {
+    "title": "TOPIK",
+    "items": [
+     [
+      "Level",
+      "TOPIK I or II"
+     ],
+     [
+      "Member",
+      "Register online"
+     ],
+     [
+      "Test day",
+      "Bring original ID"
+     ],
+     [
+      "Score",
+      "Valid two years"
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "source": "8cba09a1e97cd519",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "申訴步驟",
+    "items": [
+     [
+      "截圖留網址",
+      "勿轉傳"
+     ],
+     [
+      "平台檢舉",
+      "同時進行"
+     ],
+     [
+      "iWIN 表單",
+      "附信箱"
+     ],
+     [
+      "緊急找警察",
+      "110"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Reporting",
+    "items": [
+     [
+      "Capture",
+      "No forwarding"
+     ],
+     [
+      "Platform",
+      "Also report"
+     ],
+     [
+      "iWIN",
+      "With email"
+     ],
+     [
+      "Urgent",
+      "110"
+     ]
+    ]
+   }
+  }
+ ]
+}

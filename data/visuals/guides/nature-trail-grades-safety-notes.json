@@ -1,0 +1,50 @@
+{
+ "source": "7dec3eea843ab738",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "步道分級",
+    "items": [
+     [
+      "查詢",
+      "山林悠遊網路況"
+     ],
+     [
+      "分級",
+      "0到6級"
+     ],
+     [
+      "準備",
+      "裝備、保險、結伴"
+     ],
+     [
+      "求救",
+      "撥112"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Trail grades",
+    "items": [
+     [
+      "Check",
+      "Conditions online"
+     ],
+     [
+      "Grade",
+      "0 to 6"
+     ],
+     [
+      "Prepare",
+      "Gear, insurance, company"
+     ],
+     [
+      "Help",
+      "Call 112"
+     ]
+    ]
+   }
+  }
+ ]
+}

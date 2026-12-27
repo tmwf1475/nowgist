@@ -1,0 +1,50 @@
+{
+ "source": "abe521f9ef263fc9",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "社區會議",
+    "items": [
+     [
+      "通知",
+      "10 日前書面"
+     ],
+     [
+      "出席",
+      "三分之二"
+     ],
+     [
+      "同意",
+      "出席者四分之三"
+     ],
+     [
+      "異議",
+      "7 日內書面"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Owners' meeting",
+    "items": [
+     [
+      "Notice",
+      "10 days in writing"
+     ],
+     [
+      "Quorum",
+      "Two-thirds"
+     ],
+     [
+      "Approval",
+      "Three-quarters"
+     ],
+     [
+      "Objection",
+      "7 days in writing"
+     ]
+    ]
+   }
+  }
+ ]
+}

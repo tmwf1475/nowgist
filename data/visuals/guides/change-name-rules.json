@@ -1,0 +1,50 @@
+{
+ "source": "2d023fe9b2f69fa1",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "改名流程",
+    "items": [
+     [
+      "確認事由",
+      "法定款項"
+     ],
+     [
+      "算次數",
+      "最多 3 次"
+     ],
+     [
+      "備文件",
+      "問戶政"
+     ],
+     [
+      "更新證件",
+      "健保銀行護照"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Changing a name",
+    "items": [
+     [
+      "Check ground",
+      "Statute"
+     ],
+     [
+      "Count",
+      "Max 3"
+     ],
+     [
+      "Documents",
+      "Ask office"
+     ],
+     [
+      "Update",
+      "ID, bank"
+     ]
+    ]
+   }
+  }
+ ]
+}

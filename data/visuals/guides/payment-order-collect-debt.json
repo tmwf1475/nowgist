@@ -1,0 +1,50 @@
+{
+ "source": "30c792852974925a",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "收款流程",
+    "items": [
+     [
+      "整理證據",
+      "含催款紀錄"
+     ],
+     [
+      "書面催告",
+      "定期限"
+     ],
+     [
+      "支付命令",
+      "20 日異議"
+     ],
+     [
+      "確定執行",
+      "或轉訴訟"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Collecting",
+    "items": [
+     [
+      "Evidence",
+      "And reminders"
+     ],
+     [
+      "Demand",
+      "Set date"
+     ],
+     [
+      "Order",
+      "20-day objection"
+     ],
+     [
+      "Enforce",
+      "Or litigate"
+     ]
+    ]
+   }
+  }
+ ]
+}

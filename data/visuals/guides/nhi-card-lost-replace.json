@@ -1,0 +1,50 @@
+{
+ "source": "70e194c97aaddbf3",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "補發健保卡",
+    "items": [
+     [
+      "確認遺失",
+      "先找找"
+     ],
+     [
+      "備證件相片",
+      "身分證明"
+     ],
+     [
+      "申請補發",
+      "舊卡註銷"
+     ],
+     [
+      "設密碼",
+      "保護資料"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Replace card",
+    "items": [
+     [
+      "Confirm",
+      "Search"
+     ],
+     [
+      "ID and photo",
+      "Bring"
+     ],
+     [
+      "Apply",
+      "Old cancelled"
+     ],
+     [
+      "Password",
+      "Protect"
+     ]
+    ]
+   }
+  }
+ ]
+}

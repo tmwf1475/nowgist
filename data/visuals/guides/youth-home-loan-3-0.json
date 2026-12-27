@@ -1,0 +1,50 @@
+{
+ "source": "2ea93b39178ddaf9",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "青安貸款",
+    "items": [
+     [
+      "看資格",
+      "未滿 50 歲"
+     ],
+     [
+      "選公股銀行",
+      "問利率"
+     ],
+     [
+      "試算月付",
+      "補貼會減少"
+     ],
+     [
+      "核貸撥款",
+      "限貸一次"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Youth loan",
+    "items": [
+     [
+      "Eligibility",
+      "Under 50"
+     ],
+     [
+      "Bank",
+      "Ask rate"
+     ],
+     [
+      "Sums",
+      "Subsidy shrinks"
+     ],
+     [
+      "Approval",
+      "One loan"
+     ]
+    ]
+   }
+  }
+ ]
+}

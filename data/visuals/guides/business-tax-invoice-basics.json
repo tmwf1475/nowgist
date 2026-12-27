@@ -1,0 +1,50 @@
+{
+ "source": "08e464595cf0f277",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "營業稅",
+    "items": [
+     [
+      "辦稅籍",
+      "營業前"
+     ],
+     [
+      "開發票或收據",
+      "依核定"
+     ],
+     [
+      "兩個月申報",
+      "15 日內"
+     ],
+     [
+      "變更註銷",
+      "15 日內"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Business tax",
+    "items": [
+     [
+      "Register",
+      "Before opening"
+     ],
+     [
+      "Invoices",
+      "As assigned"
+     ],
+     [
+      "File",
+      "15 days"
+     ],
+     [
+      "Changes",
+      "15 days"
+     ]
+    ]
+   }
+  }
+ ]
+}

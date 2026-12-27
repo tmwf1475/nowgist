@@ -1,0 +1,50 @@
+{
+ "source": "4e55ef01d6cd8bbf",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "創業型態",
+    "items": [
+     [
+      "看風險規模",
+      "合夥借款"
+     ],
+     [
+      "行號或公司",
+      "責任差別"
+     ],
+     [
+      "開業前登記",
+      "15 日變更"
+     ],
+     [
+      "確認稅籍",
+      "記帳"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Choose a form",
+    "items": [
+     [
+      "Size up",
+      "Partners, loans"
+     ],
+     [
+      "Form",
+      "Liability"
+     ],
+     [
+      "Register",
+      "15 days"
+     ],
+     [
+      "Tax registration",
+      "Books"
+     ]
+    ]
+   }
+  }
+ ]
+}

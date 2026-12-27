@@ -73,3 +73,27 @@ describe('buildSearchIndex (search-name aliases)', () => {
     expect(idx.find((x) => x.id === 'sample-senior')!.keywords).toEqual(['長者照顧']);
   });
 });
+
+describe('guide search entries', () => {
+  const base = { description: 'd', summary: ['s'], related: [] as string[] };
+  const life = { ...base, slug: 'a', title: '租屋押金', region: '台灣', topic: 'housing' } as never;
+  const trip = { ...base, slug: 'b', title: '日本退稅', region: '日本', topic: 'money' } as never;
+  it('files life guides under their category, not under travel', () => {
+    const [a] = buildSearchIndex([], [life], 'zh');
+    expect(a.category).toBe('life');
+    expect(a.keywords).toEqual(['生活', '居住與租屋', '租屋與居住']);
+    expect(a.label).toBe('居住與租屋・租屋與居住');
+    expect(a.keywords).not.toContain('出國');
+  });
+  it('keeps travel guides under their destination', () => {
+    const [b] = buildSearchIndex([], [trip], 'zh');
+    expect(b.category).toBe('travel');
+    expect(b.keywords).toContain('出國');
+  });
+  it('finds a life guide by its category name', () => {
+    expect(search(buildSearchIndex([], [life, trip], 'zh'), '居住').map((x) => x.id)).toEqual(['a']);
+  });
+  it('labels life guides in English', () => {
+    expect(buildSearchIndex([], [life], 'en')[0].label).toBe('Housing and renting · Renting and housing');
+  });
+});

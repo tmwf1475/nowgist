@@ -1,0 +1,50 @@
+{
+ "source": "fb22878b1ffebae9",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "過戶報廢",
+    "items": [
+     [
+      "繳清罰鍰",
+      "先查詢"
+     ],
+     [
+      "備雙方證件",
+      "行照車主聯"
+     ],
+     [
+      "臨時檢驗",
+      "依車齡"
+     ],
+     [
+      "完成登記",
+      "保留證明"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Transfer",
+    "items": [
+     [
+      "Clear fines",
+      "Check"
+     ],
+     [
+      "Documents",
+      "Both sides"
+     ],
+     [
+      "Inspect",
+      "By age"
+     ],
+     [
+      "Register",
+      "Keep proof"
+     ]
+    ]
+   }
+  }
+ ]
+}

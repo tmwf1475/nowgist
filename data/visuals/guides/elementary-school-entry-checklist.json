@@ -1,0 +1,50 @@
+{
+ "source": "19521bd3f154a93c",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "入學準備",
+    "items": [
+     [
+      "收通知",
+      "7 月 15 日前"
+     ],
+     [
+      "查接種",
+      "健康手冊"
+     ],
+     [
+      "請假停課",
+      "通知老師"
+     ],
+     [
+      "適應作息",
+      "早睡早起"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Entry prep",
+    "items": [
+     [
+      "Notice",
+      "By 15 July"
+     ],
+     [
+      "Vaccines",
+      "Booklet"
+     ],
+     [
+      "Absence",
+      "Tell school"
+     ],
+     [
+      "Routine",
+      "Early nights"
+     ]
+    ]
+   }
+  }
+ ]
+}

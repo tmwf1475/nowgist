@@ -1,0 +1,50 @@
+{
+ "source": "3a0c0116d03e8708",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "借款檢查",
+    "items": [
+     [
+      "算年利率",
+      "含手續費"
+     ],
+     [
+      "超過 16%",
+      "部分無效"
+     ],
+     [
+      "要書面",
+      "勿簽空白"
+     ],
+     [
+      "遇威脅",
+      "110、165"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Loan check",
+    "items": [
+     [
+      "Annual rate",
+      "With fees"
+     ],
+     [
+      "Above 16%",
+      "Void part"
+     ],
+     [
+      "Written",
+      "No blanks"
+     ],
+     [
+      "Threats",
+      "110, 165"
+     ]
+    ]
+   }
+  }
+ ]
+}

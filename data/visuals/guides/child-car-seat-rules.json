@@ -1,0 +1,50 @@
+{
+ "source": "8983609a70b05116",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "帶孩子上車",
+    "items": [
+     [
+      "確認年齡體重",
+      "決定座椅"
+     ],
+     [
+      "固定安全椅",
+      "依說明書"
+     ],
+     [
+      "後座乘坐",
+      "避開氣囊"
+     ],
+     [
+      "下車帶走",
+      "不可獨留"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Travelling with a child",
+    "items": [
+     [
+      "Check age, weight",
+      "Pick seat"
+     ],
+     [
+      "Fit seat",
+      "Follow manual"
+     ],
+     [
+      "Ride in back",
+      "No airbag"
+     ],
+     [
+      "Take them out",
+      "Never leave"
+     ]
+    ]
+   }
+  }
+ ]
+}

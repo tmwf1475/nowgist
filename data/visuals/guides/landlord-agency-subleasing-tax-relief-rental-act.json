@@ -1,0 +1,50 @@
+{
+ "source": "e7c1c44bbbebd781",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "包租代管",
+    "items": [
+     [
+      "選業者",
+      "看登記證"
+     ],
+     [
+      "簽約",
+      "應約定事項"
+     ],
+     [
+      "租期",
+      "1 年以上"
+     ],
+     [
+      "減稅",
+      "6,000 元與 53%"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Master lease",
+    "items": [
+     [
+      "Choose",
+      "Check certificate"
+     ],
+     [
+      "Sign",
+      "Required terms"
+     ],
+     [
+      "Term",
+      "1 year or more"
+     ],
+     [
+      "Relief",
+      "NT$6,000 and 53%"
+     ]
+    ]
+   }
+  }
+ ]
+}

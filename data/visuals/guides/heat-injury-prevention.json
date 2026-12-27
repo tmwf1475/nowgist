@@ -1,0 +1,50 @@
+{
+ "source": "271fc22df9afdf58",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "熱傷害",
+    "items": [
+     [
+      "涼",
+      "衣物與通風"
+     ],
+     [
+      "補",
+      "不等口渴"
+     ],
+     [
+      "心",
+      "避開中午"
+     ],
+     [
+      "有徵兆",
+      "降溫就醫"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Heat injury",
+    "items": [
+     [
+      "Cool",
+      "Clothes, air"
+     ],
+     [
+      "Replenish",
+      "Before thirst"
+     ],
+     [
+      "Alert",
+      "Avoid midday"
+     ],
+     [
+      "Signs",
+      "Cool, care"
+     ]
+    ]
+   }
+  }
+ ]
+}

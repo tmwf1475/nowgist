@@ -1,0 +1,50 @@
+{
+ "source": "42e8c0a8e3d708cc",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "領老年年金",
+    "items": [
+     [
+      "65 歲",
+      "可請領"
+     ],
+     [
+      "兩種算法",
+      "取較高"
+     ],
+     [
+      "按月發給",
+      "到死亡當月"
+     ],
+     [
+      "3,000 元",
+      "基本保證年金"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Old-age annuity",
+    "items": [
+     [
+      "Age 65",
+      "May claim"
+     ],
+     [
+      "Two formulas",
+      "Higher paid"
+     ],
+     [
+      "Monthly",
+      "Until death"
+     ],
+     [
+      "NT$3,000",
+      "Guarantee annuity"
+     ]
+    ]
+   }
+  }
+ ]
+}

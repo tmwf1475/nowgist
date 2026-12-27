@@ -1,0 +1,50 @@
+{
+ "source": "9e2ae910d016928e",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "華山 1914",
+    "items": [
+     [
+      "時間",
+      "戶外 24 小時開放"
+     ],
+     [
+      "服務",
+      "每日 9:30 到 21:00"
+     ],
+     [
+      "交通",
+      "忠孝新生站 1 號出口 3 分鐘"
+     ],
+     [
+      "歷史",
+      "1914 年酒廠，2022 年古蹟"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Huashan 1914",
+    "items": [
+     [
+      "Hours",
+      "Outdoors open 24 hours"
+     ],
+     [
+      "Service",
+      "9:30 to 21:00 daily"
+     ],
+     [
+      "Getting there",
+      "3 minutes from Zhongxiao Xinsheng exit 1"
+     ],
+     [
+      "History",
+      "Winery in 1914, historic site in 2022"
+     ]
+    ]
+   }
+  }
+ ]
+}

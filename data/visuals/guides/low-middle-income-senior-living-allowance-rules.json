@@ -1,0 +1,50 @@
+{
+ "source": "f4218f767039c954",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "老人津貼",
+    "items": [
+     [
+      "資格",
+      "65 歲、居住 183 天"
+     ],
+     [
+      "標準",
+      "收入與存款"
+     ],
+     [
+      "申請",
+      "戶籍地公所"
+     ],
+     [
+      "金額",
+      "7,759 與 3,879 元"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Senior allowance",
+    "items": [
+     [
+      "Eligibility",
+      "Age 65, 183 days"
+     ],
+     [
+      "Test",
+      "Income and savings"
+     ],
+     [
+      "Apply",
+      "District office"
+     ],
+     [
+      "Amount",
+      "NT$7,759 and NT$3,879"
+     ]
+    ]
+   }
+  }
+ ]
+}

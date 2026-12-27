@@ -1,0 +1,50 @@
+{
+ "source": "f61e45f3aa2406a3",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "欠費處理",
+    "items": [
+     [
+      "查規約決議",
+      "確認金額"
+     ],
+     [
+      "定期催告",
+      "逾 2 期"
+     ],
+     [
+      "訴請給付",
+      "含遲延利息"
+     ],
+     [
+      "嚴重可遷離",
+      "嚴格條件"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Arrears",
+    "items": [
+     [
+      "Check rules",
+      "Confirm sum"
+     ],
+     [
+      "Demand",
+      "Over 2 periods"
+     ],
+     [
+      "Sue",
+      "With interest"
+     ],
+     [
+      "Eviction",
+      "Strict terms"
+     ]
+    ]
+   }
+  }
+ ]
+}
