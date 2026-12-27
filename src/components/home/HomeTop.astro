@@ -1,0 +1,66 @@
+---
+// New homepage top: painting, carousel of hot articles, big numbers, "before you go" list.
+import { homeContent } from '../../lib/home-content';
+import { guideHref } from '../../lib/guides-href';
+import type { Locale } from '../../lib/i18n';
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const c = homeContent(locale);
+const u = c.ui;
+const href = (slug: string) => guideHref(slug, locale);
+---
+<h1 class="sr-only">{u.h1}</h1>
+<picture class="ink-hero">
+  <source media="(max-width: 860px)" srcset="/img/home/hero-m.webp" width="780" height="488" />
+  <img src="/img/home/hero.webp" width="1600" height="533" fetchpriority="high" decoding="async" alt={u.heroAlt} />
+</picture>
+<div class="ink-front">
+  <div class="ink-main">
+    <section class="ink-car" aria-roledescription="carousel" aria-label={u.carousel} data-story={u.story}>
+      <div class="ink-slides">
+        {c.slides.map((x, i) => (
+          <article class:list={['ink-slide', `tone-${x.tone}`, { on: i === 0 }]} data-exp={x.expires} aria-label={u.story.replace('{n}', String(i + 1))}>
+            <div class="ink-kicker">{x.kicker}</div>
+            <div class="ink-fig">{x.fig}<small>{u.unitSep}{x.unit}</small></div>
+            <h2><a href={href(x.slug)}>{x.title}</a></h2>
+            <p>{x.text}</p>
+            <div class="ink-proof">{u.source}{x.sources.map((src, k) => <>{k > 0 && u.join}<a href={src.url} rel="noopener">{src.name}</a></>)}</div>
+          </article>
+        ))}
+      </div>
+      <div class="ink-ctl" hidden>
+        <button type="button" class="prev" aria-label={u.prev}>‹</button>
+        <div class="ink-dots"></div>
+        <button type="button" class="next" aria-label={u.next}>›</button>
+        <button type="button" class="play" data-pause={u.pause} data-play={u.play}>{u.pause}</button>
+      </div>
+    </section>
+    <section class="ink-nums" aria-label={u.numbers}>
+      {c.numbers.map((n) => (
+        <article class={`ink-num tone-${n.tone}`}>
+          <div class="ink-fig">{n.fig}<small>{u.unitSep}{n.unit}</small></div>
+          <h3><a href={href(n.slug)}>{n.title}</a></h3>
+          <div class="ink-proof">{u.source}<a href={n.source.url} rel="noopener">{n.source.name}</a></div>
+        </article>
+      ))}
+    </section>
+  </div>
+  <aside class="ink-go" aria-labelledby="ink-go-title">
+    <h2 id="ink-go-title">{u.goHeading}</h2>
+    <ul>
+      {c.go.map((g) => (
+        <li>
+          <div>
+            <a href={href(g.slug)}>{g.title}</a>
+            <span>{g.text}</span>
+            <em>{u.source}<a href={g.source.url} rel="noopener">{g.source.name}</a></em>
+          </div>
+        </li>
+      ))}
+    </ul>
+  </aside>
+</div>
+
+<script>
+  import './ink.ts';
+</script>

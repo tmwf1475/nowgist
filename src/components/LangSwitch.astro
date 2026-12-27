@@ -8,6 +8,9 @@ const target = found && noAlternate ? { ...found, href: found.locale === 'en' ? 
 const s = t(locale);
 // No aria-label: the visible endonym, lang and hreflang name the target language in its own language.
 ---
-{target && (target.locale === 'en'
-  ? <a class="lang-switch" lang="en" hreflang="en" href={target.href}>{s.lang.en}</a>
-  : <a class="lang-switch" lang="zh-Hant-TW" hreflang="zh-Hant-TW" href={target.href}>{s.lang.zh}</a>)}
+{target && (
+  <a class="lang-switch" lang={target.locale === 'en' ? 'en' : 'zh-Hant-TW'} hreflang={target.locale === 'en' ? 'en' : 'zh-Hant-TW'} href={target.href}>
+    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9" /><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18" /></svg>
+    {target.locale === 'en' ? s.lang.en : s.lang.zh}
+  </a>
+)}

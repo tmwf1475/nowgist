@@ -3,9 +3,10 @@ import { buildNav } from '../lib/nav';
 import { guidesFor, plansFor } from '../lib/localized';
 import { destinationHref, destinationLabel, topicHref, topicLabel, usedDestinations, usedTopics, lifeOnly, travelOnly } from '../lib/guide-taxonomy';
 import { fmt, t, type Locale } from '../lib/i18n';
+import LangSwitch from './LangSwitch.astro';
 
-interface Props { locale?: Locale }
-const { locale = 'zh' } = Astro.props;
+interface Props { locale?: Locale; noAlternate?: boolean }
+const { locale = 'zh', noAlternate = false } = Astro.props;
 const s = t(locale);
 const all = guidesFor(locale);
 const guides = travelOnly(all);
@@ -16,6 +17,7 @@ const guideGroups = guides.length === 0 ? [] : [
 const NAV = buildNav(plansFor(locale).map((p) => p.id), locale, guides.length > 0, guideGroups, usedTopics(lifeOnly(all)).map((id) => ({ label: topicLabel(id, locale), href: topicHref(id, locale) })));
 ---
 <nav id="main-nav" class="main-nav" aria-label={s.nav.mainLabel}>
+  <div class="nav-in">
   <ul class="menu">
     {NAV.map((item, i) => (
       <li class="menu-item" data-menu>
@@ -44,6 +46,8 @@ const NAV = buildNav(plansFor(locale).map((p) => p.id), locale, guides.length > 
       </li>
     ))}
   </ul>
+  <div class="nav-lang"><LangSwitch locale={locale} noAlternate={noAlternate} /></div>
+  </div>
 </nav>
 
 <script>
