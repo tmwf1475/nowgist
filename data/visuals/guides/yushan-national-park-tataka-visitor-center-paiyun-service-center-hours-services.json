@@ -1,0 +1,50 @@
+{
+ "source": "d0038fd960b88693",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "玉山國家公園遊客中心",
+    "items": [
+     [
+      "塔塔加",
+      "09:00-17:00，海拔 2,610 公尺"
+     ],
+     [
+      "排雲",
+      "06:30-17:00"
+     ],
+     [
+      "視聽室",
+      "每天 6 場，09:30 起"
+     ],
+     [
+      "接駁車",
+      "150 元每人次"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Yushan National Park visitor centres",
+    "items": [
+     [
+      "Tataka",
+      "09:00-17:00, at 2,610 metres"
+     ],
+     [
+      "Paiyun",
+      "06:30-17:00"
+     ],
+     [
+      "Screenings",
+      "6 a day from 09:30"
+     ],
+     [
+      "Shuttle",
+      "150 yuan per person per trip"
+     ]
+    ]
+   }
+  }
+ ]
+}
