@@ -1,0 +1,50 @@
+{
+ "source": "7bba4c104ce972ba",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "國立臺灣史前文化博物館",
+    "items": [
+     [
+      "開放",
+      "週二至週日 09:00 到 17:00"
+     ],
+     [
+      "票價",
+      "全票 100 元"
+     ],
+     [
+      "交通",
+      "臺鐵康樂站，徒步 5 到 10 分鐘"
+     ],
+     [
+      "導覽",
+      "每天 9:30 和 14:30"
+     ]
+    ]
+   },
+   "en": {
+    "title": "National Museum of Prehistory",
+    "items": [
+     [
+      "Hours",
+      "Tuesday to Sunday 09:00 to 17:00"
+     ],
+     [
+      "Tickets",
+      "Full ticket 100 yuan"
+     ],
+     [
+      "Transport",
+      "TRA Kangle Station, 5 to 10 minutes on foot"
+     ],
+     [
+      "Tours",
+      "9:30 am and 14:30 daily"
+     ]
+    ]
+   }
+  }
+ ]
+}
