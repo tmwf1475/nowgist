@@ -1,0 +1,50 @@
+{
+ "source": "54b2ea5fe0e320f5",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "寶寶洗澡流程",
+    "items": [
+     [
+      "備好",
+      "水溫37到38℃、室溫25到28℃"
+     ],
+     [
+      "放水",
+      "先放冷水再放熱水"
+     ],
+     [
+      "洗",
+      "八個步驟，先臉再頭再身體"
+     ],
+     [
+      "不離手",
+      "水很淺也不留寶寶獨自在澡盆"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Baby bath routine",
+    "items": [
+     [
+      "Prepare",
+      "Water 37 to 38℃, room 25 to 28℃"
+     ],
+     [
+      "Fill",
+      "Cold water first, then hot"
+     ],
+     [
+      "Wash",
+      "Eight steps, face then hair then body"
+     ],
+     [
+      "Stay close",
+      "Never leave the baby alone, even in shallow water"
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "source": "0d755ec771fd88c3",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "挑洗衣精前",
+    "items": [
+     [
+      "看洗標",
+      "確認能否水洗、漂白"
+     ],
+     [
+      "找液性",
+      "液性或 pH 值欄"
+     ],
+     [
+      "看用途",
+      "適用衣物和洗法"
+     ],
+     [
+      "照用量",
+      "依包裝濃度，不過量"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Before choosing a detergent",
+    "items": [
+     [
+      "Read the care label",
+      "Can it be washed or bleached?"
+     ],
+     [
+      "Find the pH type",
+      "The pH type or value"
+     ],
+     [
+      "Check the use",
+      "Which fabrics and methods"
+     ],
+     [
+      "Dose it right",
+      "As the pack says, no more"
+     ]
+    ]
+   }
+  }
+ ]
+}

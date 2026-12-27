@@ -1,0 +1,50 @@
+{
+ "source": "a9df553e715d1c18",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "挑選與使用行動電源",
+    "items": [
+     [
+      "看標識",
+      "本體有商品檢驗標識"
+     ],
+     [
+      "看標示",
+      "額定電容量、廠商、日期"
+     ],
+     [
+      "用與收",
+      "避開高溫、不混放金屬"
+     ],
+     [
+      "出問題",
+      "停用移到安全處送修"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Choosing and using a power bank",
+    "items": [
+     [
+      "Mark",
+      "Inspection mark on the unit"
+     ],
+     [
+      "Label",
+      "Rated capacity, maker, date"
+     ],
+     [
+      "Use and store",
+      "No heat, no loose metal"
+     ],
+     [
+      "Problems",
+      "Stop, move it, send for repair"
+     ]
+    ]
+   }
+  }
+ ]
+}

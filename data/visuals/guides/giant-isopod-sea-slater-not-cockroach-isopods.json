@@ -1,0 +1,50 @@
+{
+ "source": "70c6db5326bc7d48",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "等足類和蟑螂",
+    "items": [
+     [
+      "數附肢",
+      "等足類有 7 對相似附肢"
+     ],
+     [
+      "看分類",
+      "屬於軟甲綱的甲殼動物"
+     ],
+     [
+      "看名字",
+      "海蟑螂只是俗稱"
+     ],
+     [
+      "看拉麵主角",
+      "詹姆士巨深水虱，最大 45 公分"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Isopods and cockroaches",
+    "items": [
+     [
+      "Count legs",
+      "Isopods have 7 similar pairs"
+     ],
+     [
+      "Classification",
+      "Malacostracan crustaceans"
+     ],
+     [
+      "Names",
+      "Sea cockroach is a nickname"
+     ],
+     [
+      "The ramen star",
+      "Bathynomus jamesi, up to 45 cm"
+     ]
+    ]
+   }
+  }
+ ]
+}

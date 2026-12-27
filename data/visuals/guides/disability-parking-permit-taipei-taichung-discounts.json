@@ -1,0 +1,50 @@
+{
+ "source": "08bcb1a8dbeb6c54",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "身障停車識別證",
+    "items": [
+     [
+      "申請",
+      "戶籍地社政單位，識別證或專用牌照擇一"
+     ],
+     [
+      "放置",
+      "前擋風玻璃明顯處"
+     ],
+     [
+      "臺北",
+      "路邊計時格前 4 小時免費"
+     ],
+     [
+      "臺中",
+      "黃證每日累計 4 小時"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Disability parking permit",
+    "items": [
+     [
+      "Apply",
+      "Local social affairs office, permit or plate"
+     ],
+     [
+      "Display",
+      "Clearly on the windscreen"
+     ],
+     [
+      "Taipei",
+      "First 4 hours free in timed street bays"
+     ],
+     [
+      "Taichung",
+      "Yellow permit, 4 hours a day"
+     ]
+    ]
+   }
+  }
+ ]
+}

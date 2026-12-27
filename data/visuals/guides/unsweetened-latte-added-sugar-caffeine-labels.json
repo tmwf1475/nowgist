@@ -1,0 +1,50 @@
+{
+ "source": "131fe14d8b5589e2",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "拿鐵的糖與咖啡因",
+    "items": [
+     [
+      "看定義",
+      "添加糖是製備時額外加入的糖或糖漿。"
+     ],
+     [
+      "原味乳",
+      "原味乳的糖不算添加糖。"
+     ],
+     [
+      "抓上限",
+      "添加糖不宜超過總熱量 10%，2000 大卡約 50 公克。"
+     ],
+     [
+      "看標示",
+      "連鎖店咖啡看紅黃綠標示，紅色 201 毫克以上。"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Latte sugar and caffeine",
+    "items": [
+     [
+      "Check the definition",
+      "Added sugar is sugar or syrup added during preparation."
+     ],
+     [
+      "Plain milk",
+      "The sugar in plain milk is not added sugar."
+     ],
+     [
+      "Know the limit",
+      "Added sugar should stay under 10% of calories, about 50 grams on 2000 kcal."
+     ],
+     [
+      "Read the label",
+      "At chain shops read the red, yellow or green label, red being 201 mg or more."
+     ]
+    ]
+   }
+  }
+ ]
+}

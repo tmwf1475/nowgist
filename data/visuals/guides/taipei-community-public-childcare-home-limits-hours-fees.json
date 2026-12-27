@@ -1,0 +1,50 @@
+{
+ "source": "c0bec7e6dca7e710",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "報名小家園前",
+    "items": [
+     [
+      "年齡",
+      "2 足月到未滿 2 足歲"
+     ],
+     [
+      "設籍",
+      "家長雙方滿 6 個月"
+     ],
+     [
+      "登記",
+      "1 家大公托加 1 家小家園"
+     ],
+     [
+      "補助",
+      "15 日內申請，最高 6000 元"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Before applying to a small home",
+    "items": [
+     [
+      "Age",
+      "2 months to under 2 years"
+     ],
+     [
+      "Registration",
+      "Both parents 6 months"
+     ],
+     [
+      "Register",
+      "1 large centre plus 1 small home"
+     ],
+     [
+      "Subsidy",
+      "Apply within 15 days, up to 6000"
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "source": "7334c52b68003ec8",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "換工作的健保銜接",
+    "items": [
+     [
+      "離職",
+      "舊公司 3 日內辦退保"
+     ],
+     [
+      "空窗",
+      "依附家人或公所投保"
+     ],
+     [
+      "報到",
+      "新公司 3 日內辦投保"
+     ],
+     [
+      "眷屬",
+      "名單一起交給新公司"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Health insurance when changing jobs",
+    "items": [
+     [
+      "Leaving",
+      "Old employer files withdrawal within 3 days"
+     ],
+     [
+      "Gap",
+      "Depend on family or enrol at the district office"
+     ],
+     [
+      "Starting",
+      "New employer files enrolment within 3 days"
+     ],
+     [
+      "Dependants",
+      "Give the new employer the list"
+     ]
+    ]
+   }
+  }
+ ]
+}

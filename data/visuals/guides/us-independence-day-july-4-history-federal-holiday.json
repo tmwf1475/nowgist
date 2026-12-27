@@ -1,0 +1,50 @@
+{
+ "source": "da8e8e14edd9f7a9",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "美國獨立紀念日",
+    "items": [
+     [
+      "7月2日",
+      "通過李氏獨立決議"
+     ],
+     [
+      "7月4日",
+      "獨立宣言正式通過"
+     ],
+     [
+      "8月2日",
+      "羊皮紙正本簽署"
+     ],
+     [
+      "2027年",
+      "7月5日週一放假"
+     ]
+    ]
+   },
+   "en": {
+    "title": "US Independence Day",
+    "items": [
+     [
+      "2 July",
+      "Lee Resolution adopted"
+     ],
+     [
+      "4 July",
+      "Declaration adopted"
+     ],
+     [
+      "2 August",
+      "Parchment signed"
+     ],
+     [
+      "2027",
+      "Monday 5 July off"
+     ]
+    ]
+   }
+  }
+ ]
+}

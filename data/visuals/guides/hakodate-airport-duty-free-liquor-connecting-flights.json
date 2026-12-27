@@ -1,0 +1,50 @@
+{
+ "source": "30bf3606858a9592",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "函館免稅酒轉機",
+    "items": [
+     [
+      "購買",
+      "國際線 2 樓免稅店"
+     ],
+     [
+      "封袋",
+      "超過 100ml 裝 STEBs"
+     ],
+     [
+      "轉機",
+      "轉機安檢前不拆"
+     ],
+     [
+      "市區",
+      "市區買的酒要託運"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Hakodate duty-free liquor on connections",
+    "items": [
+     [
+      "Buy",
+      "Duty-free shop on 2F"
+     ],
+     [
+      "Seal",
+      "Over 100 ml in STEBs"
+     ],
+     [
+      "Connect",
+      "Do not open before transfer security"
+     ],
+     [
+      "Town",
+      "Check in liquor bought in town"
+     ]
+    ]
+   }
+  }
+ ]
+}

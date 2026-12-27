@@ -1,0 +1,50 @@
+{
+ "source": "13572e553165b940",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "桑科植物怎麼認",
+    "items": [
+     [
+      "看乳汁和托葉",
+      "白乳狀液汁、具托葉"
+     ],
+     [
+      "看果實",
+      "桑椹是聚合果，榕果包著小花"
+     ],
+     [
+      "看托葉環",
+      "榕屬枝條有托葉環"
+     ],
+     [
+      "看授粉",
+      "榕樹靠專屬榕果小蜂"
+     ]
+    ]
+   },
+   "en": {
+    "title": "How to recognise the mulberry family",
+    "items": [
+     [
+      "Check latex and stipules",
+      "White latex and stipules"
+     ],
+     [
+      "Check the fruit",
+      "Mulberry is an aggregate fruit; a syconium encloses flowers"
+     ],
+     [
+      "Check stipule rings",
+      "Fig-genus twigs have them"
+     ],
+     [
+      "Check pollination",
+      "Banyans rely on their own fig wasps"
+     ]
+    ]
+   }
+  }
+ ]
+}

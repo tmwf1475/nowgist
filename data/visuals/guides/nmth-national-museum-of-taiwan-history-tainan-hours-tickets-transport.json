@@ -1,0 +1,50 @@
+{
+ "source": "cd4b652e5a66497d",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "臺史博",
+    "items": [
+     [
+      "開放",
+      "週二到週日 9:00 到 17:00"
+     ],
+     [
+      "票價",
+      "全票 100 元、優待票 50 元"
+     ],
+     [
+      "交通",
+      "5 或 18 路公車到和順轉運站"
+     ],
+     [
+      "停車",
+      "小客車每次 50 元、機車免費"
+     ]
+    ]
+   },
+   "en": {
+    "title": "National Museum of Taiwan History",
+    "items": [
+     [
+      "Hours",
+      "Tuesday to Sunday 9:00 to 17:00"
+     ],
+     [
+      "Tickets",
+      "Full NT$100, reduced NT$50"
+     ],
+     [
+      "Getting there",
+      "Bus 5 or 18 to Heshun Transfer Station"
+     ],
+     [
+      "Parking",
+      "NT$50 per car, motorcycles free"
+     ]
+    ]
+   }
+  }
+ ]
+}

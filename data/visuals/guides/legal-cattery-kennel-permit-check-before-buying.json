@@ -1,0 +1,50 @@
+{
+ "source": "1c4b9353486a6e99",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "買貓狗前查業者",
+    "items": [
+     [
+      "查許可",
+      "用許可證號在名單查詢"
+     ],
+     [
+      "看文件",
+      "四項文件和晶片號碼"
+     ],
+     [
+      "看廣告",
+      "廣告要標許可證字號"
+     ],
+     [
+      "有疑問",
+      "向縣市主管機關詢問"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Checking a seller before buying",
+    "items": [
+     [
+      "Permit",
+      "Search the list by permit number"
+     ],
+     [
+      "Papers",
+      "The four papers and microchip number"
+     ],
+     [
+      "Adverts",
+      "Adverts must show the permit number"
+     ],
+     [
+      "Doubts",
+      "Ask the county or city authority"
+     ]
+    ]
+   }
+  }
+ ]
+}

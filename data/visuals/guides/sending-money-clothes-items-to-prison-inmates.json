@@ -1,0 +1,50 @@
+{
+ "source": "a12cfb5bd0338938",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "寄物給收容人",
+    "items": [
+     [
+      "確認",
+      "收容人所在監所與編號"
+     ],
+     [
+      "許可",
+      "先拿寄入許可標誌"
+     ],
+     [
+      "備物",
+      "衣褲各 3 件、每月 1 次"
+     ],
+     [
+      "送出",
+      "標誌貼外盒或現場登記"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Sending items to an inmate",
+    "items": [
+     [
+      "Check",
+      "Facility and inmate number"
+     ],
+     [
+      "Permit",
+      "Get the posting label first"
+     ],
+     [
+      "Pack",
+      "3 of each, once a month"
+     ],
+     [
+      "Send",
+      "Label on the box or register in person"
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "source": "4ed563b65fac6a99",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "水道博物館",
+    "items": [
+     [
+      "開放",
+      "每日 9:30 到 17:30"
+     ],
+     [
+      "休園",
+      "每週三"
+     ],
+     [
+      "票價",
+      "博物館區 100 元、淨水池區免費"
+     ],
+     [
+      "交通",
+      "綠幹線轉綠 2-1、綠 10、綠 11"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Waterworks Museum",
+    "items": [
+     [
+      "Hours",
+      "Daily 9:30 to 17:30"
+     ],
+     [
+      "Closed",
+      "Every Wednesday"
+     ],
+     [
+      "Tickets",
+      "Museum area NT$100, clarifier area free"
+     ],
+     [
+      "Getting there",
+      "Green trunk line, then Green 2-1, 10 or 11"
+     ]
+    ]
+   }
+  }
+ ]
+}

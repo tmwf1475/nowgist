@@ -1,0 +1,50 @@
+{
+ "source": "14658d34db9ef46e",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "幾歲可以退休",
+    "items": [
+     [
+      "自請退休",
+      "25 年不限年齡，或 55、60 歲"
+     ],
+     [
+      "強制退休",
+      "65 歲或不堪勝任"
+     ],
+     [
+      "勞退專戶",
+      "60 歲起請領"
+     ],
+     [
+      "勞保年金",
+      "60 歲起逐步到 65 歲"
+     ]
+    ]
+   },
+   "en": {
+    "title": "When you can retire",
+    "items": [
+     [
+      "Voluntary",
+      "25 years any age, or 55 or 60"
+     ],
+     [
+      "Compulsory",
+      "65 or unable to work"
+     ],
+     [
+      "Pension account",
+      "From 60"
+     ],
+     [
+      "Insurance annuity",
+      "From 60 rising to 65"
+     ]
+    ]
+   }
+  }
+ ]
+}

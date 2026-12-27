@@ -1,0 +1,50 @@
+{
+ "source": "b76dead4f9eabe5e",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "水管堵住時用清潔藥劑",
+    "items": [
+     [
+      "看標示",
+      "使用前詳閱包裝標示"
+     ],
+     [
+      "一次一種",
+      "不混用不同藥劑"
+     ],
+     [
+      "通風防護",
+      "開窗、手套口罩護目鏡"
+     ],
+     [
+      "誤觸",
+      "大量清水沖洗並就醫"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Using chemicals on a blocked drain",
+    "items": [
+     [
+      "Read",
+      "Read the label before use"
+     ],
+     [
+      "One at a time",
+      "Do not mix products"
+     ],
+     [
+      "Protect",
+      "Ventilate, gloves, mask, goggles"
+     ],
+     [
+      "Contact",
+      "Rinse with water and see a doctor"
+     ]
+    ]
+   }
+  }
+ ]
+}

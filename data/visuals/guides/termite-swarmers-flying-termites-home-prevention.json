@@ -1,0 +1,50 @@
+{
+ "source": "2963244e8ce6aab7",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "白蟻防範",
+    "items": [
+     [
+      "進屋",
+      "裂縫超過 0.5mm 可穿過"
+     ],
+     [
+      "躲藏",
+      "木窗框、木門框危害最頻繁"
+     ],
+     [
+      "預防",
+      "官方列 8 項要點"
+     ],
+     [
+      "發現後",
+      "先鑑定白蟻物種"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Termite prevention",
+    "items": [
+     [
+      "Entry",
+      "Cracks over 0.5 mm let them through"
+     ],
+     [
+      "Hiding",
+      "Window and door frames hit most"
+     ],
+     [
+      "Prevention",
+      "8 points on the page"
+     ],
+     [
+      "If found",
+      "Identify the species first"
+     ]
+    ]
+   }
+  }
+ ]
+}

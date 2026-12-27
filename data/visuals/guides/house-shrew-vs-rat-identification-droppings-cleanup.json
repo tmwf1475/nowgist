@@ -1,0 +1,50 @@
+{
+ "source": "410002c733af1af4",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "家裡看到「老鼠」時",
+    "items": [
+     [
+      "確認動物",
+      "錢鼠是臭鼩，屬食蟲目不是囓齒目"
+     ],
+     [
+      "斷食物",
+      "廚餘和飼料收好"
+     ],
+     [
+      "做防護",
+      "口罩、手套、開窗"
+     ],
+     [
+      "消毒清理",
+      "稀釋漂白水後密封丟棄"
+     ]
+    ]
+   },
+   "en": {
+    "title": "When you see a rat at home",
+    "items": [
+     [
+      "Know the animal",
+      "The money rat is the house shrew, an insectivore not a rodent"
+     ],
+     [
+      "Cut off food",
+      "Store kitchen waste and feed"
+     ],
+     [
+      "Protect yourself",
+      "Mask, gloves, open windows"
+     ],
+     [
+      "Disinfect and clean",
+      "Diluted bleach, then seal and discard"
+     ]
+    ]
+   }
+  }
+ ]
+}

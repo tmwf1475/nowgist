@@ -1,0 +1,50 @@
+{
+ "source": "9837ab8f46e6cd86",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "溢奶還是吐奶",
+    "items": [
+     [
+      "溢奶",
+      "少量流出，調整速度，餵完半直立"
+     ],
+     [
+      "吐奶",
+      "量少活動力正常不太擔心"
+     ],
+     [
+      "嗆奶",
+      "暫停餵奶，清除口鼻奶水"
+     ],
+     [
+      "就醫",
+      "湧泉式、綠色、活動力下降"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Spit-up or vomiting",
+    "items": [
+     [
+      "Spit-up",
+      "A little comes out; slow the feed, keep upright"
+     ],
+     [
+      "Vomiting",
+      "Small and active: not a big worry"
+     ],
+     [
+      "Choking",
+      "Stop and clear mouth and nose"
+     ],
+     [
+      "See a doctor",
+      "Projectile, green, less active"
+     ]
+    ]
+   }
+  }
+ ]
+}

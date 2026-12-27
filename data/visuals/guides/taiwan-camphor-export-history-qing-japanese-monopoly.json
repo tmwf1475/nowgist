@@ -1,0 +1,50 @@
+{
+ "source": "ce7780eed3c31e07",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "臺灣樟腦的四個時期",
+    "items": [
+     [
+      "清代",
+      "運銷廈門，1886 年官辦"
+     ],
+     [
+      "日治",
+      "專賣，南門工場精製"
+     ],
+     [
+      "戰後",
+      "1952 年改設煉製廠"
+     ],
+     [
+      "結束",
+      "1967 年取消公賣"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Four periods of Taiwan camphor",
+    "items": [
+     [
+      "Qing",
+      "Shipped to Xiamen, state-run from 1886"
+     ],
+     [
+      "Japanese era",
+      "Monopoly, refined at Nanmen"
+     ],
+     [
+      "Postwar",
+      "Refinery from 1952"
+     ],
+     [
+      "End",
+      "Monopoly abolished in 1967"
+     ]
+    ]
+   }
+  }
+ ]
+}

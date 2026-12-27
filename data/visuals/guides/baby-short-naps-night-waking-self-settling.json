@@ -1,0 +1,50 @@
+{
+ "source": "d9c0ffb04d0873ea",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "寶寶睡眠",
+    "items": [
+     [
+      "了解",
+      "睡眠零碎、熟睡約 1 到 2 小時"
+     ],
+     [
+      "前 3 個月",
+      "不急著訓練睡過夜"
+     ],
+     [
+      "6 個月後",
+      "昏昏欲睡放床，3 分鐘、5 分鐘再安撫"
+     ],
+     [
+      "約 9 個月",
+      "白天小睡從 3 次變 2 次"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Baby sleep",
+    "items": [
+     [
+      "Understand",
+      "Broken sleep, 1 to 2 hours deep"
+     ],
+     [
+      "First 3 months",
+      "No rush to sleep through"
+     ],
+     [
+      "After 6 months",
+      "Down drowsy; wait 3, then 5 minutes"
+     ],
+     [
+      "About 9 months",
+      "Naps drop from 3 to 2"
+     ]
+    ]
+   }
+  }
+ ]
+}

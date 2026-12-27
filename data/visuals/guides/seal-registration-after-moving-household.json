@@ -1,0 +1,50 @@
+{
+ "source": "11a2491457a1f689",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "搬家後的印鑑",
+    "items": [
+     [
+      "遷出戶籍地",
+      "戶政司：原登記的印鑑當然廢止"
+     ],
+     [
+      "例外",
+      "遷出國外，或同縣市內且已全面數位化"
+     ],
+     [
+      "重新登記",
+      "到戶籍地戶政事務所親自辦，帶身分證和印鑑章"
+     ],
+     [
+      "印鑑證明",
+      "依需要申請，工本費由縣市政府定"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Seals after a move",
+    "items": [
+     [
+      "Moving out",
+      "Department: the registered seal is revoked"
+     ],
+     [
+      "Exceptions",
+      "Moving abroad, or within a fully digitised county or city"
+     ],
+     [
+      "Register again",
+      "In person at the household registration office, with identity card and seal"
+     ],
+     [
+      "Certificate",
+      "Apply as needed, fee set by the local government"
+     ]
+    ]
+   }
+  }
+ ]
+}

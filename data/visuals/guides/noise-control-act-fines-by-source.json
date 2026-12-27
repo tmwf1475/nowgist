@@ -1,0 +1,50 @@
+{
+ "source": "0b7501c90b783954",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "噪音罰鍰怎麼分",
+    "items": [
+     [
+      "行為",
+      "公告時段 3,000 元到 3 萬元"
+     ],
+     [
+      "場所",
+      "超標限期改善後按類別處罰"
+     ],
+     [
+      "車輛",
+      "3,600 元到 3 萬 6 千元"
+     ],
+     [
+      "警察",
+      "不易量測，1 萬元以下"
+     ]
+    ]
+   },
+   "en": {
+    "title": "How noise fines are split",
+    "items": [
+     [
+      "Acts",
+      "NT$3,000 to NT$30,000 in announced periods"
+     ],
+     [
+      "Places",
+      "Fined by category after the deadline to improve"
+     ],
+     [
+      "Vehicles",
+      "NT$3,600 to NT$36,000"
+     ],
+     [
+      "Police",
+      "Hard to measure, up to NT$10,000"
+     ]
+    ]
+   }
+  }
+ ]
+}

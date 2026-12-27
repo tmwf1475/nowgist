@@ -1,0 +1,50 @@
+{
+ "source": "8ba0d7f312f0be03",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "CAM 植物的一天",
+    "items": [
+     [
+      "白天",
+      "關閉氣孔省水"
+     ],
+     [
+      "晚上",
+      "吸入二氧化碳"
+     ],
+     [
+      "時間錯開",
+      "和卡爾文循環分開"
+     ],
+     [
+      "例子",
+      "仙人掌、鳳梨、景天"
+     ]
+    ]
+   },
+   "en": {
+    "title": "A day in a CAM plant",
+    "items": [
+     [
+      "Day",
+      "Stomata shut to save water"
+     ],
+     [
+      "Night",
+      "Take in carbon dioxide"
+     ],
+     [
+      "Split in time",
+      "Apart from the Calvin cycle"
+     ],
+     [
+      "Examples",
+      "Cacti, pineapple, stonecrops"
+     ]
+    ]
+   }
+  }
+ ]
+}

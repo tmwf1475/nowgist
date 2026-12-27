@@ -1,0 +1,50 @@
+{
+ "source": "360449719b16a119",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "幫小孩開證券戶",
+    "items": [
+     [
+      "開戶",
+      "父母以法定代理人身分辦理"
+     ],
+     [
+      "出資",
+      "父母出錢以贈與論"
+     ],
+     [
+      "申報",
+      "超過免稅額或贈股票 30 天內"
+     ],
+     [
+      "18 歲",
+      "前 30 日通知補正，否則暫停"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Opening a child's securities account",
+    "items": [
+     [
+      "Open",
+      "Parents act as legal representatives"
+     ],
+     [
+      "Money",
+      "Parents' money counts as a gift"
+     ],
+     [
+      "File",
+      "Over exemption or shares, within 30 days"
+     ],
+     [
+      "At 18",
+      "Notice 30 days before, else suspended"
+     ]
+    ]
+   }
+  }
+ ]
+}

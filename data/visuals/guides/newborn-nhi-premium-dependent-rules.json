@@ -1,0 +1,50 @@
+{
+ "source": "7a6e348987d03fcc",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "新生兒加健保",
+    "items": [
+     [
+      "是保險對象",
+      "在台灣出生的新生嬰兒"
+     ],
+     [
+      "隨同投保",
+      "符合眷屬資格者隨同被保險人"
+     ],
+     [
+      "保費",
+      "由被保險人繳，超過三口以三口計"
+     ],
+     [
+      "健保卡",
+      "首張免工本費，可無相片"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Enrolling a newborn in NHI",
+    "items": [
+     [
+      "Insured person",
+      "A newborn born in Taiwan"
+     ],
+     [
+      "Enrol together",
+      "Dependants enrol with the insured person"
+     ],
+     [
+      "Premium",
+      "Paid by the insured person, more than three counted as three"
+     ],
+     [
+      "NHI card",
+      "First card free, photo-free allowed"
+     ]
+    ]
+   }
+  }
+ ]
+}

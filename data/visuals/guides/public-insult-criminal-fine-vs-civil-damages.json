@@ -1,0 +1,50 @@
+{
+ "source": "f9cd174e8c665779",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "公然侮辱的兩條路",
+    "items": [
+     [
+      "蒐證",
+      "錄音錄影、截圖、日期"
+     ],
+     [
+      "刑事",
+      "6 個月內告訴，罰金歸國家"
+     ],
+     [
+      "民事",
+      "慰撫金，2 年時效"
+     ],
+     [
+      "調解",
+      "公所調解，核定後不得再告"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Two routes after a public insult",
+    "items": [
+     [
+      "Evidence",
+      "Recordings, screenshots, dates"
+     ],
+     [
+      "Criminal",
+      "Complain within 6 months; fine to the state"
+     ],
+     [
+      "Civil",
+      "Damages, 2-year limit"
+     ],
+     [
+      "Mediation",
+      "Township mediation, binding once approved"
+     ]
+    ]
+   }
+  }
+ ]
+}

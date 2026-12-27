@@ -1,0 +1,50 @@
+{
+ "source": "8557f969496cef4d",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "查進口關稅稅率",
+    "items": [
+     [
+      "號別",
+      "確認 8 位碼"
+     ],
+     [
+      "產地",
+      "進口地關稅局認定"
+     ],
+     [
+      "欄位",
+      "第 1 欄 WTO，第 2 欄協定"
+     ],
+     [
+      "查詢",
+      "單一窗口或 (02)25505500"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Finding the import tariff rate",
+    "items": [
+     [
+      "Code",
+      "Confirm the 8-digit code"
+     ],
+     [
+      "Origin",
+      "The local customs office determines it"
+     ],
+     [
+      "Column",
+      "Column 1 WTO, column 2 agreements"
+     ],
+     [
+      "Look-up",
+      "Single window or (02)25505500"
+     ]
+    ]
+   }
+  }
+ ]
+}

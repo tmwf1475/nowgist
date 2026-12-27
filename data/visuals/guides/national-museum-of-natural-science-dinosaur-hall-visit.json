@@ -1,0 +1,50 @@
+{
+ "source": "389e7115c59422ca",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "科博館恐龍",
+    "items": [
+     [
+      "展區",
+      "生命科學廳 1 樓恐龍時代"
+     ],
+     [
+      "導覽",
+      "例假日 11:00"
+     ],
+     [
+      "票價",
+      "展示場 NT$120"
+     ],
+     [
+      "交通",
+      "高鐵台中站轉公車 159"
+     ]
+    ]
+   },
+   "en": {
+    "title": "NMNS dinosaurs",
+    "items": [
+     [
+      "Area",
+      "Life Science Hall level 1"
+     ],
+     [
+      "Tour",
+      "11:00 on holidays"
+     ],
+     [
+      "Ticket",
+      "Exhibition halls NT$120"
+     ],
+     [
+      "Transport",
+      "HSR Taichung then bus 159"
+     ]
+    ]
+   }
+  }
+ ]
+}

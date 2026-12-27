@@ -1,0 +1,50 @@
+{
+ "source": "9332561307c06291",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "勞保轉農保",
+    "items": [
+     [
+      "看老年給付",
+      "有沒有領過相關老年給付"
+     ],
+     [
+      "看資格",
+      "15 歲、居留 90 日、無專任職業"
+     ],
+     [
+      "不同時加保",
+      "已加農保再加勞保要退農保"
+     ],
+     [
+      "申請",
+      "親自向戶籍地基層農會申請"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Switching from labor to farmer insurance",
+    "items": [
+     [
+      "Old-age benefit",
+      "Whether one has been taken"
+     ],
+     [
+      "Eligibility",
+      "15, 90 days, no full-time job"
+     ],
+     [
+      "No dual cover",
+      "Joining labor insurance means leaving farmer insurance"
+     ],
+     [
+      "Apply",
+      "In person at the local farmers' association"
+     ]
+    ]
+   }
+  }
+ ]
+}

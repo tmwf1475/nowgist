@@ -1,0 +1,50 @@
+{
+ "source": "9e84b8e9484b85e6",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "曾文水庫風景區",
+    "items": [
+     [
+      "時間",
+      "上午 8 時至下午 5 時"
+     ],
+     [
+      "票價",
+      "全票 100 元，半票 50 元"
+     ],
+     [
+      "規定",
+      "嚴禁游泳、非公告區釣魚"
+     ],
+     [
+      "交通",
+      "善化轉橘幹線和綠 24"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Zengwen Reservoir scenic area",
+    "items": [
+     [
+      "Hours",
+      "8 am to 5 pm"
+     ],
+     [
+      "Tickets",
+      "Adult 100 yuan, half price 50 yuan"
+     ],
+     [
+      "Rules",
+      "No swimming, no fishing outside announced areas"
+     ],
+     [
+      "Transport",
+      "Shanhua, Orange line and Green 24"
+     ]
+    ]
+   }
+  }
+ ]
+}

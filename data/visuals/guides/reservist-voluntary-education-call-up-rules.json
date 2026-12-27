@@ -1,0 +1,50 @@
+{
+ "source": "b661a25c0f9e1543",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "志願教育召集申請",
+    "items": [
+     [
+      "1 月 20 日前",
+      "國防部公告員額"
+     ],
+     [
+      "自我檢查",
+      "未滿 12 年、體格一或二"
+     ],
+     [
+      "60 日前",
+      "向後備指揮部申請"
+     ],
+     [
+      "40 日前",
+      "收到審核結果"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Applying for voluntary call-up",
+    "items": [
+     [
+      "Before 20 January",
+      "Ministry announces quota"
+     ],
+     [
+      "Check",
+      "Under 12 years, grade 1 or 2"
+     ],
+     [
+      "60 days before",
+      "Apply to reserve command"
+     ],
+     [
+      "40 days before",
+      "Receive the result"
+     ]
+    ]
+   }
+  }
+ ]
+}

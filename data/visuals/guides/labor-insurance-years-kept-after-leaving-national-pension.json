@@ -1,0 +1,50 @@
+{
+ "source": "8533b13504178d00",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "勞保年資退保後|Labor insurance years after leaving",
+    "items": [
+     [
+      "退保",
+      "年資保留在勞保局紀錄"
+     ],
+     [
+      "轉國保",
+      "國保年資另外累積"
+     ],
+     [
+      "併計",
+      "合計滿 15 年可向任一保險人請領"
+     ],
+     [
+      "請領",
+      "領了勞保老年給付就不能再參加勞保"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Labor insurance years after leaving",
+    "items": [
+     [
+      "Leave",
+      "Years are kept in the Bureau's record"
+     ],
+     [
+      "Move to national pension",
+      "National pension years accumulate separately"
+     ],
+     [
+      "Combine",
+      "With 15 years in total, claim from either insurer"
+     ],
+     [
+      "Claim",
+      "Once the old-age benefit is received you cannot rejoin"
+     ]
+    ]
+   }
+  }
+ ]
+}

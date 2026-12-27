@@ -1,0 +1,50 @@
+{
+ "source": "9e5c975f5c413a53",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "韓亞訂位併入大韓航空",
+    "items": [
+     [
+      "航班",
+      "OZ 全部改為 KE"
+     ],
+     [
+      "代號",
+      "原本 6 碼照用"
+     ],
+     [
+      "報到",
+      "大韓航空櫃台"
+     ],
+     [
+      "里程",
+      "韓亞里程保留 10 年"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Asiana bookings under Korean Air",
+    "items": [
+     [
+      "Flights",
+      "All OZ become KE"
+     ],
+     [
+      "Code",
+      "Keep the 6-character code"
+     ],
+     [
+      "Check-in",
+      "Korean Air counters"
+     ],
+     [
+      "Miles",
+      "Asiana miles kept 10 years"
+     ]
+    ]
+   }
+  }
+ ]
+}

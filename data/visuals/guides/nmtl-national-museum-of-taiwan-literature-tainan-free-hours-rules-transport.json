@@ -1,0 +1,50 @@
+{
+ "source": "97732e4b4ac5f30e",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "臺灣文學館",
+    "items": [
+     [
+      "門票",
+      "免費參觀"
+     ],
+     [
+      "時間",
+      "週二到週日 9:00 到 18:00"
+     ],
+     [
+      "規定",
+      "禁閃光燈、腳架、自拍棒"
+     ],
+     [
+      "停車",
+      "B3 免費 3 小時"
+     ]
+    ]
+   },
+   "en": {
+    "title": "National Museum of Taiwan Literature",
+    "items": [
+     [
+      "Entry",
+      "Free"
+     ],
+     [
+      "Hours",
+      "Tuesday to Sunday 9:00 to 18:00"
+     ],
+     [
+      "Rules",
+      "No flash, tripods or selfie sticks"
+     ],
+     [
+      "Parking",
+      "B3 free for 3 hours"
+     ]
+    ]
+   }
+  }
+ ]
+}

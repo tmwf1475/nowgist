@@ -1,0 +1,50 @@
+{
+ "source": "9865290222ef4bf5",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "安平古堡",
+    "items": [
+     [
+      "開放",
+      "每天 10:00 到 17:10"
+     ],
+     [
+      "票價",
+      "全票 70、半票 35 元"
+     ],
+     [
+      "交通",
+      "98 府城台江線安平古堡站"
+     ],
+     [
+      "遺跡",
+      "外堡南牆殘壁"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Anping Old Fort",
+    "items": [
+     [
+      "Hours",
+      "Daily 10:00 to 17:10"
+     ],
+     [
+      "Tickets",
+      "Full 70, half 35 dollars"
+     ],
+     [
+      "Transport",
+      "Line 98, Anping Old Fort stop"
+     ],
+     [
+      "Remains",
+      "South wall of the outer fort"
+     ]
+    ]
+   }
+  }
+ ]
+}

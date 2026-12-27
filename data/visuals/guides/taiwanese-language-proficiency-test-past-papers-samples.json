@@ -1,0 +1,50 @@
+{
+ "source": "0e2a853cf4f8034e",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "台語認證準備",
+    "items": [
+     [
+      "官網",
+      "不公布試題及答案"
+     ],
+     [
+      "自學資源",
+      "下載範例題本和音檔"
+     ],
+     [
+      "模擬",
+      "電腦化施測模擬平台"
+     ],
+     [
+      "報名",
+      "250 元，19 歲以下免費"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Preparing for the Taiwanese test",
+    "items": [
+     [
+      "Site",
+      "No papers or answers published"
+     ],
+     [
+      "Self-study",
+      "Download samples and audio"
+     ],
+     [
+      "Simulator",
+      "Practise the computer test"
+     ],
+     [
+      "Register",
+      "NT$250, free at 19 and under"
+     ]
+    ]
+   }
+  }
+ ]
+}

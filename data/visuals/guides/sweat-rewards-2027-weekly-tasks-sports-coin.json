@@ -1,0 +1,50 @@
+{
+ "source": "0c53e8a0e4711857",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "揮汗有禮 116 年",
+    "items": [
+     [
+      "登入",
+      "活動官網註冊或登入"
+     ],
+     [
+      "運動",
+      "每週擇一任務達標"
+     ],
+     [
+      "上傳",
+      "最晚次週一上傳紀錄"
+     ],
+     [
+      "領獎",
+      "50 元運動幣，用到次季截止日"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Sweat rewards 2027",
+    "items": [
+     [
+      "Log in",
+      "Register or log in on the site"
+     ],
+     [
+      "Exercise",
+      "Meet one task each week"
+     ],
+     [
+      "Upload",
+      "Upload by the following Monday"
+     ],
+     [
+      "Reward",
+      "50 dollar coin, usable until the next season ends"
+     ]
+    ]
+   }
+  }
+ ]
+}

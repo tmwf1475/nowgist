@@ -1,0 +1,50 @@
+{
+ "source": "064f35833ff926eb",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "污水接管怎麼走",
+    "items": [
+     [
+      "看公告",
+      "確認是否在排水區域"
+     ],
+     [
+      "算期限",
+      "開始使用日起六個月"
+     ],
+     [
+      "選方式",
+      "留 75 公分免費接管或自費"
+     ],
+     [
+      "完成聯接",
+      "檢驗合格後接上"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Connecting to the sewer",
+    "items": [
+     [
+      "Check the notice",
+      "Is your home in the drainage area?"
+     ],
+     [
+      "Count the deadline",
+      "Six months from the start date"
+     ],
+     [
+      "Choose how",
+      "Leave 75 cm for a free connection, or pay yourself"
+     ],
+     [
+      "Connect",
+      "After passing inspection"
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "source": "cdcc190d73af0f0e",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "月薪 32,000 元扣多少",
+    "items": [
+     [
+      "找級距",
+      "32,000 元對到 33,300 元"
+     ],
+     [
+      "查表",
+      "整月 30 日那一格"
+     ],
+     [
+      "自付",
+      "勞保＋就保 866 元"
+     ],
+     [
+      "其他",
+      "職災公司付、勞退 6% 公司提繳"
+     ]
+    ]
+   },
+   "en": {
+    "title": "How much comes off NT$32,000",
+    "items": [
+     [
+      "Find the grade",
+      "NT$32,000 maps to NT$33,300"
+     ],
+     [
+      "Read the table",
+      "The full 30-day cell"
+     ],
+     [
+      "Your share",
+      "NT$866 for labor plus employment insurance"
+     ],
+     [
+      "Others",
+      "Employer pays accident cover and 6% pension"
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "source": "160df6a6bd3d3283",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "兒童潔牙重點",
+    "items": [
+     [
+      "未長牙",
+      "進食後用紗布擦拭牙床、黏膜及舌頭"
+     ],
+     [
+      "長牙後",
+      "小頭軟毛牙刷，含氟 1000ppm 以上牙膏"
+     ],
+     [
+      "用量",
+      "3 歲以下米粒大小，3 歲以上豌豆大小"
+     ],
+     [
+      "刷完",
+      "減量漱口，睡前一定要刷"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Key points of children's tooth cleaning",
+    "items": [
+     [
+      "No teeth yet",
+      "Wipe the gums, mucous membranes and tongue with gauze after feeding"
+     ],
+     [
+      "Once teeth come in",
+      "Small-headed soft brush and toothpaste of 1000ppm fluoride or more"
+     ],
+     [
+      "Amount",
+      "A grain of rice under 3, a pea from 3"
+     ],
+     [
+      "After brushing",
+      "Rinse less, and always brush before bed"
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "source": "85b55cbdca966809",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "看懂奶粉標示",
+    "items": [
+     [
+      "營養標示",
+      "糖＝單醣加雙醣，含乳糖"
+     ],
+     [
+      "碳水化合物項下",
+      "乳糖、蔗糖可分開列"
+     ],
+     [
+      "原料欄",
+      "依重量排序看有沒有加糖"
+     ],
+     [
+      "沖泡",
+      "70度以上的水"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Reading a formula label",
+    "items": [
+     [
+      "Nutrition table",
+      "Sugar is mono plus disaccharides, lactose included"
+     ],
+     [
+      "Under carbohydrate",
+      "Lactose and sucrose may be listed apart"
+     ],
+     [
+      "Ingredient list",
+      "In weight order, shows added sugar"
+     ],
+     [
+      "Preparation",
+      "Water of at least 70 degrees"
+     ]
+    ]
+   }
+  }
+ ]
+}

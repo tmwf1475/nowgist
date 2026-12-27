@@ -1,0 +1,50 @@
+{
+ "source": "eb7c931ce360c673",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "黑面琵鷺展示館與七股潟湖",
+    "items": [
+     [
+      "展示館",
+      "目前暫停開放"
+     ],
+     [
+      "賞鳥",
+      "9 月至翌年 5 月"
+     ],
+     [
+      "潟湖",
+      "全年開放，夜間無照明"
+     ],
+     [
+      "遊客中心",
+      "09:00 到 17:00，週一休"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Spoonbill hall and Qigu Lagoon",
+    "items": [
+     [
+      "Hall",
+      "Currently closed"
+     ],
+     [
+      "Birds",
+      "September to May"
+     ],
+     [
+      "Lagoon",
+      "Open all year, no night lighting"
+     ],
+     [
+      "Visitor centre",
+      "09:00 to 17:00, closed Monday"
+     ]
+    ]
+   }
+  }
+ ]
+}

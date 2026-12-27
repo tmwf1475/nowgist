@@ -1,0 +1,50 @@
+{
+ "source": "025e63d55357ea51",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "期貨保證金追繳",
+    "items": [
+     [
+      "開戶",
+      "讀契約的代沖銷條件"
+     ],
+     [
+      "交易",
+      "查原始與維持保證金"
+     ],
+     [
+      "跌破",
+      "低於維持保證金被通知"
+     ],
+     [
+      "補繳",
+      "補到原始保證金"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Futures margin calls",
+    "items": [
+     [
+      "Open",
+      "Read the forced liquidation terms"
+     ],
+     [
+      "Trade",
+      "Check initial and maintenance margin"
+     ],
+     [
+      "Breach",
+      "Told when below maintenance"
+     ],
+     [
+      "Top up",
+      "Back to initial margin"
+     ]
+    ]
+   }
+  }
+ ]
+}

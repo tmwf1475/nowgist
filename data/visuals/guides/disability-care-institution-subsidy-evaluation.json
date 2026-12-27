@@ -1,0 +1,50 @@
+{
+ "source": "81c9c5fc83bd9eee",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "身障照顧費用補助",
+    "items": [
+     [
+      "確認資格",
+      "身障證明、國內住滿 183 日"
+     ],
+     [
+      "選單位",
+      "日間或住宿式，經縣市同意"
+     ],
+     [
+      "申請",
+      "戶籍地縣市，1 個月內審核"
+     ],
+     [
+      "查評鑑",
+      "每 4 年一次，優到丁五等"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Disability care cost subsidy",
+    "items": [
+     [
+      "Check eligibility",
+      "Certificate and 183 days in Taiwan"
+     ],
+     [
+      "Choose care",
+      "Day or residential, approved locally"
+     ],
+     [
+      "Apply",
+      "Local government, decided within 1 month"
+     ],
+     [
+      "Check ratings",
+      "Every 4 years, five grades"
+     ]
+    ]
+   }
+  }
+ ]
+}

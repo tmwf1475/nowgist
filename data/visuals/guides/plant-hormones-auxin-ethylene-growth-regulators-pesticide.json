@@ -1,0 +1,50 @@
+{
+ "source": "cb7f772d85191284",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "認識植物荷爾蒙",
+    "items": [
+     [
+      "經典五類",
+      "生長素、激勃素、乙烯、細胞分裂素、脫落酸"
+     ],
+     [
+      "根的訊號",
+      "獨腳金內酯防止枝條過度分枝"
+     ],
+     [
+      "益收生長素",
+      "噴灑後分解成乙烯，促進成熟"
+     ],
+     [
+      "合成調節劑",
+      "屬農藥，受農藥管理法規範"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Getting to know plant hormones",
+    "items": [
+     [
+      "Classic five",
+      "Auxin, gibberellin, ethylene, cytokinin, abscisic acid"
+     ],
+     [
+      "Root signal",
+      "Strigolactone stops excess branching"
+     ],
+     [
+      "Ethephon",
+      "Breaks down into ethylene after spraying and speeds ripening"
+     ],
+     [
+      "Synthetic regulators",
+      "Count as pesticides under the Pesticide Management Act"
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "source": "cdb801e22e24bb93",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "繼承農地 5 年內出售",
+    "items": [
+     [
+      "承受",
+      "農地扣除全數價值"
+     ],
+     [
+      "列管",
+      "自承受日起 5 年"
+     ],
+     [
+      "出售或交換",
+      "屬未繼續農用"
+     ],
+     [
+      "查獲",
+      "先限期回復，逾期追繳"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Inherited farmland sold within 5 years",
+    "items": [
+     [
+      "Inherit",
+      "Full value deducted"
+     ],
+     [
+      "Monitoring",
+      "5 years from takeover"
+     ],
+     [
+      "Sale or swap",
+      "Counts as not farming"
+     ],
+     [
+      "Found",
+      "Deadline to restore, then recovery"
+     ]
+    ]
+   }
+  }
+ ]
+}

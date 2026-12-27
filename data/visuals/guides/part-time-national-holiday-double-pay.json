@@ -1,0 +1,50 @@
+{
+ "source": "dbdc400d8e5c956f",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "國定假日時薪怎麼算",
+    "items": [
+     [
+      "確認",
+      "那天是不是國定假日"
+     ],
+     [
+      "排班",
+      "原本是不是你的班"
+     ],
+     [
+      "是約定出勤日",
+      "放假照給，上班加發一日"
+     ],
+     [
+      "非約定出勤日",
+      "上班給平日兩倍"
+     ]
+    ]
+   },
+   "en": {
+    "title": "How hourly pay works on a national holiday",
+    "items": [
+     [
+      "Check",
+      "Is the day a national holiday"
+     ],
+     [
+      "Roster",
+      "Was it one of your agreed days"
+     ],
+     [
+      "Agreed day",
+      "Paid off, working adds one day"
+     ],
+     [
+      "Not agreed",
+      "Working pays twice"
+     ]
+    ]
+   }
+  }
+ ]
+}

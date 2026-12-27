@@ -16,13 +16,13 @@ const groups = usedLifeGroups(guides).map((g) => ({
 const L = {
   zh: {
     title: '生活攻略 | NowGist',
-    description: '台灣的租屋與居住、銀髮與長照、交通與車輛、防災、稅務、勞健保、防詐與生活手續重點整理，依官方公開資料撰寫，每篇附來源與查核日期。',
-    heading: '生活攻略', intro: `租屋、長照、開車、防災、報稅、薪水，生活裡的事分門別類查。共 ${guides.length} 篇，每篇都附來源與查核日期。`, preparing: '文章整理中。', filter: '在生活攻略裡找', none: '沒有符合的文章。', more: (n: number) => `看其他 ${n} 篇`,
+    description: '台灣的租屋與居住、親子育兒、健康、教育、銀髮與長照、交通與車輛、手機與網路、防詐、稅務、勞健保、法律與生活手續重點整理，依官方公開資料撰寫，每篇附來源與查核日期。',
+    heading: '生活攻略', intro: `租屋、育兒、看病、長照、開車、手機、報稅、薪水，生活裡的事分門別類查。共 ${guides.length} 篇，每篇都附來源與查核日期。`, preparing: '文章整理中。', filter: '在生活攻略裡找', none: '沒有符合的文章。', more: (n: number) => `看其他 ${n} 篇`,
   },
   en: {
     title: 'Life guides | NowGist',
-    description: 'Taiwan housing and renting, senior and long-term care, vehicles, disaster safety, tax, pay and labour insurance, scams and everyday paperwork, with official sources and check dates.',
-    heading: 'Life guides', intro: `Renting, care for seniors, driving, disasters, tax and pay in Taiwan, sorted by topic. ${guides.length} guides, each with sources and a check date.`, preparing: 'Guides are being prepared.', filter: 'Search the life guides', none: 'No matching guides.', more: (n: number) => `Show ${n} more`,
+    description: 'Taiwan housing and renting, parenting, health, education, senior and long-term care, vehicles, phones and the internet, scams, tax, pay and labour insurance, law and everyday paperwork, with official sources and check dates.',
+    heading: 'Life guides', intro: `Renting, babies, health care, care for seniors, driving, phones, tax and pay in Taiwan, sorted by topic. ${guides.length} guides, each with sources and a check date.`, preparing: 'Guides are being prepared.', filter: 'Search the life guides', none: 'No matching guides.', more: (n: number) => `Show ${n} more`,
   },
 }[locale];
 ---

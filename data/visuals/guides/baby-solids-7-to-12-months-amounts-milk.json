@@ -1,0 +1,50 @@
+{
+ "source": "9dce2025af8872e4",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "副食品",
+    "items": [
+     [
+      "次數",
+      "6 到 8 個月 2 到 3 次"
+     ],
+     [
+      "蛋",
+      "先蛋黃，蛋白 1 歲後"
+     ],
+     [
+      "份量",
+      "依月齡列每日建議量"
+     ],
+     [
+      "奶",
+      "看需求，隨副食品減少"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Baby solids",
+    "items": [
+     [
+      "Meals",
+      "2 to 3 a day at 6 to 8 months"
+     ],
+     [
+      "Eggs",
+      "Yolk first, white after age 1"
+     ],
+     [
+      "Portions",
+      "Daily amounts by age"
+     ],
+     [
+      "Milk",
+      "Follows need, falls with solids"
+     ]
+    ]
+   }
+  }
+ ]
+}

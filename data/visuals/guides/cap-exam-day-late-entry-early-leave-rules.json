@@ -1,0 +1,50 @@
+{
+ "source": "641ff08dcc842469",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "會考當天時間線",
+    "items": [
+     [
+      "前一天",
+      "15:00 到 17:00 看考場"
+     ],
+     [
+      "出門前",
+      "准考證和證件"
+     ],
+     [
+      "開考後",
+      "遲到逾 20 分鐘不得入場"
+     ],
+     [
+      "離場",
+      "開始 30 分鐘後才能離開"
+     ]
+    ]
+   },
+   "en": {
+    "title": "CAP exam day timeline",
+    "items": [
+     [
+      "Day before",
+      "View the site 15:00 to 17:00"
+     ],
+     [
+      "Before leaving",
+      "Ticket and ID"
+     ],
+     [
+      "After the start",
+      "No entry after 20 minutes late"
+     ],
+     [
+      "Leaving",
+      "Only after 30 minutes"
+     ]
+    ]
+   }
+  }
+ ]
+}

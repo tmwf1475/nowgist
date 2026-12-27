@@ -1,0 +1,50 @@
+{
+ "source": "64f978879ca459c0",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "雲端發票中獎通知",
+    "items": [
+     [
+      "開獎",
+      "每單月 25 日"
+     ],
+     [
+      "通知",
+      "未歸戶由店家 10 日內通知"
+     ],
+     [
+      "歸戶",
+      "開獎前歸戶手機條碼並設帳戶"
+     ],
+     [
+      "領獎",
+      "次月 6 日起 3 個月內"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Cloud invoice prize notice",
+    "items": [
+     [
+      "Draw",
+      "25th of odd months"
+     ],
+     [
+      "Notice",
+      "Shop has 10 days for unlinked carriers"
+     ],
+     [
+      "Link",
+      "Link and set an account before the draw"
+     ],
+     [
+      "Claim",
+      "3 months from the 6th of next month"
+     ]
+    ]
+   }
+  }
+ ]
+}

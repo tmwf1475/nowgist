@@ -1,0 +1,50 @@
+{
+ "source": "688dc6a3189f7b2b",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "冰箱能源標示",
+    "items": [
+     [
+      "看標示",
+      "等級數字愈小愈省能"
+     ],
+     [
+      "分級表",
+      "2027 年 1 月 1 日修正"
+     ],
+     [
+      "退稅",
+      "1、2 級退 500 到 2,000 元"
+     ],
+     [
+      "申請",
+      "6 個月內，線上或紙本"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Refrigerator energy label",
+    "items": [
+     [
+      "Read label",
+      "Smaller grade number saves more"
+     ],
+     [
+      "Grading table",
+      "Amended 1 January 2027"
+     ],
+     [
+      "Refund",
+      "Grade 1 or 2, 500 to 2,000 dollars"
+     ],
+     [
+      "Apply",
+      "Within 6 months, online or paper"
+     ]
+    ]
+   }
+  }
+ ]
+}

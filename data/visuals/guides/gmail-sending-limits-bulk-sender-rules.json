@@ -1,0 +1,50 @@
+{
+ "source": "0429940805820539",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "寄大量信之前",
+    "items": [
+     [
+      "看帳戶",
+      "個人或 Workspace"
+     ],
+     [
+      "算數量",
+      "個人 500，Workspace 2,000"
+     ],
+     [
+      "改方式",
+      "用 Google 群組寄"
+     ],
+     [
+      "超過 5,000",
+      "SPF、DKIM、DMARC"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Before sending many emails",
+    "items": [
+     [
+      "Account",
+      "Personal or Workspace"
+     ],
+     [
+      "Count",
+      "500 personal, 2,000 Workspace"
+     ],
+     [
+      "Method",
+      "Send to a Google Group"
+     ],
+     [
+      "Over 5,000",
+      "SPF, DKIM, DMARC"
+     ]
+    ]
+   }
+  }
+ ]
+}

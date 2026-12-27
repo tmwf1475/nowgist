@@ -1,0 +1,50 @@
+{
+ "source": "0cd28c8cf20bef9c",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "看 YouTube 轉錄稿",
+    "items": [
+     [
+      "確認",
+      "右下方有字幕圖示"
+     ],
+     [
+      "打開",
+      "說明中點「顯示轉錄稿」"
+     ],
+     [
+      "手機語言",
+      "Android：設定→字幕→選語言"
+     ],
+     [
+      "核對",
+      "自動字幕可能不準"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Viewing a YouTube transcript",
+    "items": [
+     [
+      "Check",
+      "Captions icon at bottom right"
+     ],
+     [
+      "Open",
+      "Show transcript in the description"
+     ],
+     [
+      "Phone language",
+      "Android: Settings, Captions, language"
+     ],
+     [
+      "Verify",
+      "Automatic captions may be wrong"
+     ]
+    ]
+   }
+  }
+ ]
+}

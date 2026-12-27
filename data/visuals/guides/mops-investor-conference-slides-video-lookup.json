@@ -1,0 +1,50 @@
+{
+ "source": "bb8c10077e954485",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "查法說會簡報",
+    "items": [
+     [
+      "入口",
+      "法人說明會一覽表"
+     ],
+     [
+      "市場別",
+      "上市、上櫃要選對"
+     ],
+     [
+      "年度",
+      "輸入年度和公司代號"
+     ],
+     [
+      "結果",
+      "看中英文檔名和影音欄"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Finding investor conference slides",
+    "items": [
+     [
+      "Page",
+      "The investor conference list"
+     ],
+     [
+      "Market",
+      "Pick listed or OTC correctly"
+     ],
+     [
+      "Year",
+      "Enter the year and company code"
+     ],
+     [
+      "Result",
+      "Read the file names and video column"
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "source": "fb1e5f28c58b6c2f",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "捐款沒出現在報稅資料",
+    "items": [
+     [
+      "下載",
+      "4 月 28 日起查所得及扣除額資料"
+     ],
+     [
+      "核對",
+      "看哪筆捐款沒帶出"
+     ],
+     [
+      "沒帶出的",
+      "要檢附收據正本"
+     ],
+     [
+      "申報",
+      "列舉扣除"
+     ]
+    ]
+   },
+   "en": {
+    "title": "A donation missing from the tax data",
+    "items": [
+     [
+      "Download",
+      "From 28 April, look up income and deduction data"
+     ],
+     [
+      "Check",
+      "See which donation is not shown"
+     ],
+     [
+      "Not shown",
+      "Attach the original receipt"
+     ],
+     [
+      "File",
+      "Itemize the deduction"
+     ]
+    ]
+   }
+  }
+ ]
+}

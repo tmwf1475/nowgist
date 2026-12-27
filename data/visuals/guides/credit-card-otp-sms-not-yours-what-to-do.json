@@ -1,0 +1,50 @@
+{
+ "source": "27c3db7651eb5851",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "收到不明 OTP 簡訊",
+    "items": [
+     [
+      "核對",
+      "看幣別、金額、目的"
+     ],
+     [
+      "不輸入",
+      "不符就不要輸入"
+     ],
+     [
+      "聯繫",
+      "通知發卡機構協助瞭解"
+     ],
+     [
+      "查證",
+      "有疑義撥 165"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Getting an unexpected OTP text",
+    "items": [
+     [
+      "Check",
+      "Look at currency, amount, purpose"
+     ],
+     [
+      "Do not enter",
+      "Do not enter it if it does not match"
+     ],
+     [
+      "Contact",
+      "Notify the card issuer"
+     ],
+     [
+      "Verify",
+      "Call 165 if in doubt"
+     ]
+    ]
+   }
+  }
+ ]
+}

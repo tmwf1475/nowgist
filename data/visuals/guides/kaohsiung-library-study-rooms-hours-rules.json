@@ -1,0 +1,50 @@
+{
+ "source": "7670ec4b291c037b",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "去高雄市圖自修",
+    "items": [
+     [
+      "查時間",
+      "看分館頁，最晚多到 21:00"
+     ],
+     [
+      "避休館",
+      "週一、國定假日不開"
+     ],
+     [
+      "入座",
+      "自由入座，不可占位"
+     ],
+     [
+      "守規範",
+      "離座別超過一小時"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Studying at a Kaohsiung library",
+    "items": [
+     [
+      "Check hours",
+      "See the branch page; latest is 21:00"
+     ],
+     [
+      "Avoid closures",
+      "Closed Mondays and national holidays"
+     ],
+     [
+      "Sit",
+      "Free seating, no saving seats"
+     ],
+     [
+      "Follow rules",
+      "Do not leave for over an hour"
+     ]
+    ]
+   }
+  }
+ ]
+}

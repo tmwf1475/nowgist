@@ -1,0 +1,50 @@
+{
+ "source": "580b4e35d6c0531a",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "祀典武廟",
+    "items": [
+     [
+      "開放",
+      "每天 5:30 到 21:00"
+     ],
+     [
+      "門票",
+      "免門票"
+     ],
+     [
+      "參拜",
+      "共 12 炷香"
+     ],
+     [
+      "交通",
+      "赤崁樓站"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Official Wu Temple",
+    "items": [
+     [
+      "Hours",
+      "Daily 5:30 to 21:00"
+     ],
+     [
+      "Admission",
+      "Free"
+     ],
+     [
+      "Worship",
+      "12 sticks of incense in all"
+     ],
+     [
+      "Transport",
+      "Chihkan Tower stop"
+     ]
+    ]
+   }
+  }
+ ]
+}

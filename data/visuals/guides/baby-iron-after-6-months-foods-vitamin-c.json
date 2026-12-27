@@ -1,0 +1,50 @@
+{
+ "source": "562d7e0f7a3cbacb",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "寶寶補鐵",
+    "items": [
+     [
+      "為什麼",
+      "出生時存的鐵 4 到 6 個月用完"
+     ],
+     [
+      "穀類",
+      "添加鐵質的嬰兒專用米精"
+     ],
+     [
+      "含鐵食物",
+      "蛋黃、紅肉、肝、豆類、深色蔬菜"
+     ],
+     [
+      "搭配",
+      "維生素 C 水果泥；一次加一種新食物"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Iron for babies",
+    "items": [
+     [
+      "Why",
+      "The iron stored at birth runs out in 4 to 6 months"
+     ],
+     [
+      "Cereal",
+      "Infant rice cereal with added iron"
+     ],
+     [
+      "Iron foods",
+      "Egg yolk, red meat, liver, beans, dark vegetables"
+     ],
+     [
+      "Pair with",
+      "Vitamin C fruit purée; one new food at a time"
+     ]
+    ]
+   }
+  }
+ ]
+}

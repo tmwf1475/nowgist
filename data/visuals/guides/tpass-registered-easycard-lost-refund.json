@@ -1,0 +1,50 @@
+{
+ "source": "ae18c1d6f316dfd1",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "TPASS 記名卡遺失",
+    "items": [
+     [
+      "確認記名",
+      "無記名卡無法退"
+     ],
+     [
+      "立即掛失",
+      "悠遊卡官網或客服"
+     ],
+     [
+      "按比例退",
+      "1,200 扣 40 元乘日數再扣 20"
+     ],
+     [
+      "補新卡",
+      "向發卡單位申請"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Lost registered TPASS card",
+    "items": [
+     [
+      "Check registration",
+      "Unregistered cards get nothing"
+     ],
+     [
+      "Report at once",
+      "Website or service line"
+     ],
+     [
+      "Pro rata refund",
+      "1,200 less 40 a day less 20"
+     ],
+     [
+      "New card",
+      "Apply to the issuer"
+     ]
+    ]
+   }
+  }
+ ]
+}

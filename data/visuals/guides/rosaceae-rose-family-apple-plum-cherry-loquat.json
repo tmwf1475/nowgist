@@ -1,0 +1,50 @@
+{
+ "source": "101ca95e4714ea55",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "薔薇科",
+    "items": [
+     [
+      "特徵",
+      "花瓣五瓣、雄蕊多數"
+     ],
+     [
+      "水果",
+      "蘋果、梨、桃杏、枇杷、草莓"
+     ],
+     [
+      "花",
+      "玫瑰、櫻花、梅花"
+     ],
+     [
+      "屬",
+      "櫻屬、梅屬、蘋果屬、枇杷屬"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Rose family",
+    "items": [
+     [
+      "Traits",
+      "Five petals, many stamens"
+     ],
+     [
+      "Fruit",
+      "Apple, pear, peach and apricot, loquat, strawberry"
+     ],
+     [
+      "Flowers",
+      "Rose, cherry, plum blossom"
+     ],
+     [
+      "Genera",
+      "Prunus, Malus, Eriobotrya"
+     ]
+    ]
+   }
+  }
+ ]
+}

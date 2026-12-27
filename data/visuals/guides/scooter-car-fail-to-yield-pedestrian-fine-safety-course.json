@@ -1,0 +1,50 @@
+{
+ "source": "7e67ad6c27f030a6",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "沒讓行人之後",
+    "items": [
+     [
+      "罰鍰",
+      "第 44 條第 2 項 1,200 到 6,000 元"
+     ],
+     [
+      "講習",
+      "違反第 2 項到第 4 項應講習"
+     ],
+     [
+      "報到",
+      "帶通知單與駕照或身分證"
+     ],
+     [
+      "不去",
+      "罰 1,800 元，可能吊扣 6 個月"
+     ]
+    ]
+   },
+   "en": {
+    "title": "After not stopping for pedestrians",
+    "items": [
+     [
+      "Fine",
+      "Article 44(2) NT$1,200 to NT$6,000"
+     ],
+     [
+      "Course",
+      "Required for paragraphs 2 to 4"
+     ],
+     [
+      "Attend",
+      "Bring notice and licence or ID"
+     ],
+     [
+      "Skip",
+      "NT$1,800 and possible 6-month suspension"
+     ]
+    ]
+   }
+  }
+ ]
+}

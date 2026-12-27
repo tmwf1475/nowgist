@@ -1,0 +1,50 @@
+{
+ "source": "be41f2302ea1bb20",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "台中清潔隊抽水肥",
+    "items": [
+     [
+      "備文件",
+      "含代徵處理費的水費單"
+     ],
+     [
+      "申請",
+      "向所屬區清潔隊或上網"
+     ],
+     [
+      "等聯繫",
+      "3 日內沒來電再確認"
+     ],
+     [
+      "清運日",
+      "指引位置、打開水肥孔蓋"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Septic pumping by the Taichung cleaning squad",
+    "items": [
+     [
+      "Documents",
+      "Water bill with the waste fee"
+     ],
+     [
+      "Apply",
+      "District squad or online"
+     ],
+     [
+      "Wait",
+      "Phone again if no call in 3 days"
+     ],
+     [
+      "On the day",
+      "Show the tank, open the cover"
+     ]
+    ]
+   }
+  }
+ ]
+}

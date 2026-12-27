@@ -1,0 +1,50 @@
+{
+ "source": "0f5b61964306caaf",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "選 iPhone 相機格式",
+    "items": [
+     [
+      "設定",
+      "設定→相機→格式"
+     ],
+     [
+      "省空間",
+      "高效率（HEVC）"
+     ],
+     [
+      "好分享",
+      "最相容（H.264）"
+     ],
+     [
+      "轉檔",
+      "Mac 輸出為 H.264"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Choosing the iPhone camera format",
+    "items": [
+     [
+      "Settings",
+      "Settings, Camera, Formats"
+     ],
+     [
+      "Save space",
+      "High Efficiency (HEVC)"
+     ],
+     [
+      "Share easily",
+      "Most Compatible (H.264)"
+     ],
+     [
+      "Convert",
+      "Export as H.264 on a Mac"
+     ]
+    ]
+   }
+  }
+ ]
+}

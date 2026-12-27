@@ -1,0 +1,50 @@
+{
+ "source": "5753bcb6b26b30dd",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "新北市寵物過世",
+    "items": [
+     [
+      "看條件",
+      "新北市民、寵物已植晶片並登記"
+     ],
+     [
+      "填申請書",
+      "申請書加身分證影本 1 份"
+     ],
+     [
+      "電話確認",
+      "送件地點官網沒有寫"
+     ],
+     [
+      "註銷登記",
+      "死亡日起一個月內"
+     ]
+    ]
+   },
+   "en": {
+    "title": "New Taipei pet death",
+    "items": [
+     [
+      "Check conditions",
+      "A resident with a chipped, registered pet"
+     ],
+     [
+      "Fill in the form",
+      "The form plus 1 ID photocopy"
+     ],
+     [
+      "Telephone",
+      "The drop-off place is not on the site"
+     ],
+     [
+      "Cancel registration",
+      "Within one month of death"
+     ]
+    ]
+   }
+  }
+ ]
+}

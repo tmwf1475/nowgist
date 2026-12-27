@@ -1,0 +1,50 @@
+{
+ "source": "67f23d189505e076",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "新北投半日行程",
+    "items": [
+     [
+      "交通",
+      "捷運新北投站"
+     ],
+     [
+      "梅庭",
+      "週二到週日 10：00 到 18：00"
+     ],
+     [
+      "地熱谷",
+      "全天開放，水約 90 度"
+     ],
+     [
+      "溫泉博物館",
+      "閉館到 2027 年 10 月"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Half-day trip around Xinbeitou",
+    "items": [
+     [
+      "Getting there",
+      "Xinbeitou MRT station"
+     ],
+     [
+      "Plum Garden",
+      "Tuesday to Sunday 10:00 to 18:00"
+     ],
+     [
+      "Thermal Valley",
+      "Open all day, water about 90 degrees"
+     ],
+     [
+      "Hot Spring Museum",
+      "Closed until October 2027"
+     ]
+    ]
+   }
+  }
+ ]
+}

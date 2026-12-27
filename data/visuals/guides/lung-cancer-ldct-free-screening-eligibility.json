@@ -1,0 +1,50 @@
+{
+ "source": "9ae3d4572fd3ced1",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "公費肺癌篩檢流程",
+    "items": [
+     [
+      "對條件",
+      "家族史或 20 包-年以上"
+     ],
+     [
+      "找醫院",
+      "國健署合作醫院名單"
+     ],
+     [
+      "預約",
+      "向合作醫院詢問並預約；吸菸者先接受戒菸服務"
+     ],
+     [
+      "追蹤",
+      "無異常 2 年後再篩，異常依醫囑"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Free lung cancer screening steps",
+    "items": [
+     [
+      "Check",
+      "Family history or 20 pack-years or more"
+     ],
+     [
+      "Find a hospital",
+      "The administration's partner list"
+     ],
+     [
+      "Book",
+      "Ask a partner hospital and book; smokers use quit services first"
+     ],
+     [
+      "Follow up",
+      "Normal: again after 2 years; abnormal: follow the doctor"
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "source": "e43dc07beadd5b59",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "指引適用與重點",
+    "items": [
+     [
+      "範圍",
+      "行政院及所屬機關（構）"
+     ],
+     [
+      "準用",
+      "公營事業、公立學校等得準用（第九點）"
+     ],
+     [
+      "參照",
+      "其他機關得參照訂定規範（第十點）"
+     ],
+     [
+      "重點",
+      "最終判斷、機密個資、適當揭露"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Scope and key points",
+    "items": [
+     [
+      "Scope",
+      "The Executive Yuan and its agencies"
+     ],
+     [
+      "Analogy",
+      "State-run enterprises and public schools may apply it (point 9)"
+     ],
+     [
+      "Reference",
+      "Other agencies may refer to it (point 10)"
+     ],
+     [
+      "Key points",
+      "Final judgement, confidential and personal data, disclosure"
+     ]
+    ]
+   }
+  }
+ ]
+}

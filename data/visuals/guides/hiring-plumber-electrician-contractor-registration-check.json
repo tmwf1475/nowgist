@@ -1,0 +1,50 @@
+{
+ "source": "604ece10e0b2447d",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "請水電師傅前",
+    "items": [
+     [
+      "電",
+      "找有登記並加入公會的電器承裝業"
+     ],
+     [
+      "等級",
+      "丙級承裝低壓單相受電，執照 5 年"
+     ],
+     [
+      "水",
+      "量水器後到水栓找自來水管承裝商"
+     ],
+     [
+      "費用",
+      "車馬費法規沒有規定，先談好"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Before hiring a plumber or electrician",
+    "items": [
+     [
+      "Electricity",
+      "Use a registered electrical contractor in the trade association"
+     ],
+     [
+      "Class",
+      "Class C covers low-voltage single-phase supply, licence 5 years"
+     ],
+     [
+      "Water",
+      "Between the meter and the tap, use a water pipe contractor"
+     ],
+     [
+      "Fees",
+      "No law sets call-out fees, agree beforehand"
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "source": "2dd4764cca7480a5",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "慢箋領藥時程",
+    "items": [
+     [
+      "看診",
+      "醫師開慢箋，同一慢性病 1 張"
+     ],
+     [
+      "每次調劑",
+      "每次最多 30 日份"
+     ],
+     [
+      "再次領藥",
+      "屆滿前 10 日內才能領"
+     ],
+     [
+      "總量",
+      "整張至多 90 日"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Refill prescription timeline",
+    "items": [
+     [
+      "Visit",
+      "The doctor writes 1 refill prescription per illness"
+     ],
+     [
+      "Each dispensing",
+      "At most 30 days each time"
+     ],
+     [
+      "Next collection",
+      "Only within 10 days before running out"
+     ],
+     [
+      "Total",
+      "At most 90 days in all"
+     ]
+    ]
+   }
+  }
+ ]
+}

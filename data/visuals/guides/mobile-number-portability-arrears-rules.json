@@ -1,0 +1,50 @@
+{
+ "source": "4a8b34a08d4d2941",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "攜碼流程",
+    "items": [
+     [
+      "申請",
+      "向新業者送攜碼申請書"
+     ],
+     [
+      "約定",
+      "新業者和你訂改接日"
+     ],
+     [
+      "通報",
+      "至少 4 個完整工作日前"
+     ],
+     [
+      "改接",
+      "完成前舊服務維持"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Number portability steps",
+    "items": [
+     [
+      "Apply",
+      "Submit the application to the new operator"
+     ],
+     [
+      "Date",
+      "The new operator agrees the switch-over date with you"
+     ],
+     [
+      "Notify",
+      "At least 4 full working days before"
+     ],
+     [
+      "Switch",
+      "Old service kept until completion"
+     ]
+    ]
+   }
+  }
+ ]
+}

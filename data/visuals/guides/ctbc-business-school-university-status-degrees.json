@@ -1,0 +1,50 @@
+{
+ "source": "9af5992feba10801",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "中信金融管理學院對照",
+    "items": [
+     [
+      "校名",
+      "教育部資料庫列全名與英文名"
+     ],
+     [
+      "沿革",
+      "前身興國管理學院，104 年更名"
+     ],
+     [
+      "學制",
+      "列有學士、碩士、博士學制"
+     ],
+     [
+      "條文",
+      "學士以上學位由大學授予"
+     ]
+    ]
+   },
+   "en": {
+    "title": "CTBC Business School at a glance",
+    "items": [
+     [
+      "Name",
+      "Full and English name in the database"
+     ],
+     [
+      "History",
+      "Formerly Hsing Kuo, renamed in year 104"
+     ],
+     [
+      "Programmes",
+      "Bachelor's, master's and doctoral listed"
+     ],
+     [
+      "Provisions",
+      "Bachelor's and higher degrees conferred by universities"
+     ]
+    ]
+   }
+  }
+ ]
+}

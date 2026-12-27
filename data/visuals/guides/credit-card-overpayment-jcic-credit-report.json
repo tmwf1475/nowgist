@@ -1,0 +1,50 @@
+{
+ "source": "13e83926380e0d31",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "信用卡溢繳與聯徵",
+    "items": [
+     [
+      "帳單",
+      "看溢繳應付帳款"
+     ],
+     [
+      "報告",
+      "應付帳款負值代表溢付"
+     ],
+     [
+      "附卡",
+      "帳款歸在正卡持有人"
+     ],
+     [
+      "期限",
+      "繳款資料揭露 1 年"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Card overpayments and JCIC",
+    "items": [
+     [
+      "Statement",
+      "Check the overpaid amount"
+     ],
+     [
+      "Report",
+      "Negative payable means overpaid"
+     ],
+     [
+      "Supplementary card",
+      "Data goes under the main cardholder"
+     ],
+     [
+      "Period",
+      "Payment data kept 1 year"
+     ]
+    ]
+   }
+  }
+ ]
+}

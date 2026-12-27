@@ -1,0 +1,50 @@
+{
+ "source": "4d3c639a1dbafc7f",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "七股鹽山",
+    "items": [
+     [
+      "時間",
+      "3 月至 10 月 9 時到 18 時"
+     ],
+     [
+      "冬季",
+      "11 月至翌年 2 月 8:30 到 17:30"
+     ],
+     [
+      "入園",
+      "徒步 50 元，小客車 100 元"
+     ],
+     [
+      "歷史",
+      "2002 年 5 月停止曬鹽"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Cigu Salt Mountain",
+    "items": [
+     [
+      "Hours",
+      "09:00 to 18:00 from March to October"
+     ],
+     [
+      "Winter",
+      "08:30 to 17:30 from November to February"
+     ],
+     [
+      "Entry",
+      "50 yuan on foot, 100 yuan per car"
+     ],
+     [
+      "History",
+      "Salt making stopped in May 2002"
+     ]
+    ]
+   }
+  }
+ ]
+}

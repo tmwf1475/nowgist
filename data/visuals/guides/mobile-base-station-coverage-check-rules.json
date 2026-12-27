@@ -1,0 +1,50 @@
+{
+ "source": "7357d73e435e5215",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "基地臺與涵蓋資訊",
+    "items": [
+     [
+      "查涵蓋",
+      "問業者客服或看 NCC 網站"
+     ],
+     [
+      "看數量",
+      "開放資料是執照數，不是訊號"
+     ],
+     [
+      "看規定",
+      "設置要有架設許可和電臺執照"
+     ],
+     [
+      "看上限",
+      "57dBm 和各頻段功率密度"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Base stations and coverage",
+    "items": [
+     [
+      "Check coverage",
+      "Ask the operator or use the NCC website"
+     ],
+     [
+      "Check numbers",
+      "Open data counts licences, not signal"
+     ],
+     [
+      "Check rules",
+      "Setting up needs an erection permit and a station licence"
+     ],
+     [
+      "Check limits",
+      "57dBm and power density by band"
+     ]
+    ]
+   }
+  }
+ ]
+}

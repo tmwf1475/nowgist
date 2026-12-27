@@ -1,0 +1,50 @@
+{
+ "source": "bb72dcd69bcd7d70",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "烏山頭",
+    "items": [
+     [
+      "水庫",
+      "每日 8:00 到 17:30"
+     ],
+     [
+      "紀念園區",
+      "9:00 到 17:00，週三休息"
+     ],
+     [
+      "門票",
+      "全票 100 元"
+     ],
+     [
+      "購票",
+      "平日在水庫大門購票亭"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Wushantou",
+    "items": [
+     [
+      "Reservoir",
+      "Daily 8:00 to 17:30"
+     ],
+     [
+      "Memorial park",
+      "9:00 to 17:00, closed Wednesday"
+     ],
+     [
+      "Tickets",
+      "Full NT$100"
+     ],
+     [
+      "Buying",
+      "At the main gate booth on weekdays"
+     ]
+    ]
+   }
+  }
+ ]
+}

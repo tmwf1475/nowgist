@@ -1,0 +1,215 @@
+{
+ "slug": "powerpoint-template-potx-vs-presentation-pptx",
+ "title": "PowerPoint 範本 .potx 和簡報 .pptx 差在哪？建立、儲存與套用範本的步驟",
+ "description": "依 Microsoft 支援頁整理：.pptx 是一般簡報，.potx 是用來排版未來簡報的範本，含巨集的分別是 .pptm 和 .potm；範本要改投影片母片再另存為 PowerPoint 範本，網頁版不能建立範本。",
+ "region": "台灣",
+ "topic": "tech",
+ "checked": "2026-12-23",
+ "summary": [
+  ".pptx 是可以在電腦、Mac 和行動裝置開啟的一般簡報。",
+  ".potx 是「PowerPoint 設計範本」，用來排版未來的簡報，可以分享給同事重複使用。",
+  "含 VBA 程式碼的簡報是 .pptm，含巨集的範本是 .potm。",
+  "建立範本要修改「投影片母片」和投影片版面配置，再在「另存新檔」選「PowerPoint 範本」。",
+  "PowerPoint 網頁版不能建立範本，要用桌面版。"
+ ],
+ "sections": [
+  {
+   "heading": "兩種檔案的用途",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Microsoft 的「PowerPoint 支援的檔案格式」頁把常見格式寫得很清楚：PowerPoint 簡報 .pptx 是一個可以在 PC 或 Mac 上開啟的簡報，也可以在任何安裝了 PowerPoint 的行動裝置上開啟；PowerPoint 設計範本 .potx 則是一個可以用來排版未來簡報的範本。簡單說，.pptx 是「這一份簡報本身」，.potx 是「做新簡報的起點」。如果簡報裡有 Visual Basic for Applications（VBA）程式碼，要用 PowerPoint Macro-Enabled 簡報 .pptm；含預先核准巨集的範本則是 .potm。另外還有 .thmx 辦公室主題，只是一個樣式表，包含色彩、字型和效果主題的定義。",
+     "sources": [
+      "pptfmt"
+     ]
+    },
+    {
+     "type": "table",
+     "head": [
+      "檔案類型",
+      "副檔名",
+      "用途"
+     ],
+     "rows": [
+      [
+       "PowerPoint 簡報",
+       ".pptx",
+       "一般簡報，PC、Mac、行動裝置都能開"
+      ],
+      [
+       "PowerPoint Macro-Enabled 簡報",
+       ".pptm",
+       "含 VBA 程式碼的簡報"
+      ],
+      [
+       "PowerPoint 設計範本",
+       ".potx",
+       "排版未來簡報的範本"
+      ],
+      [
+       "PowerPoint Macro-Enabled 設計範本",
+       ".potm",
+       "含預先核准巨集的範本"
+      ],
+      [
+       "PowerPoint 節目",
+       ".ppsx",
+       "簡報總是以投影片檢視開啟，而非一般檢視"
+      ],
+      [
+       "辦公室主題",
+       ".thmx",
+       "色彩、字型和效果主題的樣式表"
+      ]
+     ],
+     "sources": [
+      "pptfmt"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "建立範本：先改投影片母片",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "「建立並儲存 PowerPoint 範本」頁寫，把簡報儲存為 .potx 後，可以與同事分享並重複使用；要建立範本，須修改投影片母片和一組投影片版面配置。投影片母片是縮圖清單頂端最大的那張投影片，相關版面配置排在它下面。在母片或版面配置上，可以選佈景主題、變更背景樣式，或插入版面配置區來放文字、圖片、圖表、視訊、音效和其他物件；要移動版面配置區，選取邊緣後拖曳，要移除不要的，選取它的框線後按 Delete。",
+     "sources": [
+      "ppttpl"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "開空白簡報，在「設計」→「投影片大小」→「自訂投影片大小」設定方向和尺寸。",
+      "「檢視」→「主檢視」→「投影片母片」，改主題、背景和版面配置區。",
+      "「檔案」→「另存新檔」，類型選「PowerPoint 範本」。",
+      "做新簡報時從「新增」→「個人」選這個範本。"
+     ],
+     "ordered": true,
+     "sources": [
+      "ppttpl"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "儲存與套用範本",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "儲存時，在「檔案」索引標籤選「另存新檔」（使用 Microsoft 365 時是「儲存副本」），在「另存為類型」清單選「PowerPoint 範本」。支援頁寫，選擇範本類型時，PowerPoint 通常會把儲存位置切換到適當的資料夾，也就是「自訂辦公範本」資料夾；輸入檔名後選「儲存」。之後要用這個範本做新簡報，就選「檔案」>「新增」，再選「個人」並按兩下你儲存的範本。",
+     "sources": [
+      "ppttpl"
+     ]
+    },
+    {
+     "type": "warn",
+     "text": "支援頁寫：你無法在 PowerPoint 網頁版建立範本，必須改用桌面版的 PowerPoint。另外，「PowerPoint 支援的檔案格式」頁寫，網頁版可以開啟 .pptx、.ppsx 和 .odp 進行編輯；較舊的 .ppt、.pps 只能讀取，要編輯得先開啟，再用 File>Save a Copy 另存成可編輯的 .pptx。",
+     "sources": [
+      "ppttpl",
+      "pptfmt"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "本文只整理 2026 年 12 月 22 日讀到的 Microsoft 支援頁，其中「建立並儲存 PowerPoint 範本」頁標示為機器翻譯，按鈕名稱可能和你畫面上的中文略有不同。Mac 版建立範本的方式另有說明頁，本文未涵蓋。",
+     "sources": [
+      "ppttpl"
+     ]
+    }
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": ".potx 和 .pptx 最大的差別是什麼？",
+   "a": ".pptx 是一份簡報，.potx 是用來排版未來簡報的範本。",
+   "sources": [
+    "pptfmt"
+   ]
+  },
+  {
+   "q": "簡報裡有巨集要存成什麼？",
+   "a": "簡報用 .pptm，範本用 .potm。",
+   "sources": [
+    "pptfmt"
+   ]
+  },
+  {
+   "q": "範本存到哪裡？",
+   "a": "選「PowerPoint 範本」類型時，PowerPoint 通常會切換到「自訂辦公範本」資料夾。",
+   "sources": [
+    "ppttpl"
+   ]
+  },
+  {
+   "q": "怎麼用自己的範本開新簡報？",
+   "a": "「檔案」>「新增」>「個人」，按兩下你儲存的範本。",
+   "sources": [
+    "ppttpl"
+   ]
+  },
+  {
+   "q": "網頁版 PowerPoint 能做範本嗎？",
+   "a": "不行，支援頁寫要改用桌面版。",
+   "sources": [
+    "ppttpl"
+   ]
+  },
+  {
+   "q": "舊的 .ppt 檔在網頁版能編輯嗎？",
+   "a": "不能直接編輯，只能讀取；支援頁寫要先打開它，再用 File>Save a Copy 另存成可編輯的 .pptx。",
+   "sources": [
+    "pptfmt"
+   ]
+  },
+  {
+   "q": "做範本要改哪裡？",
+   "a": "「檢視」→「投影片母片」，修改母片和投影片版面配置。",
+   "sources": [
+    "ppttpl"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "pptfmt",
+   "name": "Microsoft 支援：PowerPoint 支援的檔案格式",
+   "url": "https://support.microsoft.com/zh-tw/office/powerpoint-%E6%94%AF%E6%8F%B4%E7%9A%84%E6%AA%94%E6%A1%88%E6%A0%BC%E5%BC%8F-252c6fa0-a4bc-41be-ac82-b77c9773f9dc",
+   "official": true,
+   "quotes": [
+    "一個你可以在 PC 或 Mac 上開啟的簡報。你也可以在任何安裝了 PowerPoint 的行動裝置上開啟簡報。",
+    "這是一個包含 Visual Basic for Applications (VBA) 程式碼的簡報。",
+    "一個你可以用來排版未來簡報的 PowerPoint 演示範本。",
+    "一個包含預先核准巨集的範本，你可以加入範本，用於簡報。",
+    "一個樣式表，包含色彩主題、字型主題和效果主題的定義。",
+    "你也可以打開這些舊檔案類型，但只能用來讀取檔案，不能編輯。",
+    "簡報總是以投影片檢視開啟，而非一般檢視。",
+    "您可以開啟以下類型的檔案進行編輯：.pptx .ppsx .odp",
+    "如果你想編輯這種類型的檔案，請打開它，然後使用 File>Save a Copy 將檔案儲存為可編輯的 .pptx"
+   ]
+  },
+  {
+   "id": "ppttpl",
+   "name": "Microsoft 支援：建立並儲存 PowerPoint 範本",
+   "url": "https://support.microsoft.com/zh-tw/powerpoint/create-and-save-a-powerpoint-template",
+   "official": true,
+   "quotes": [
+    "當你建立簡報並儲存為 PowerPoint 範本 (.potx) 檔案時，可以與同事分享並重複使用。 若要建立範本，您將須修改投影片母片和一組投影片版面配置。",
+    "在 「檢視 」標籤，在 「主檢視 」群組中，選擇 「幻燈片母片」。",
+    "投影片母片是投影片縮圖清單頂端的最大投影片影像",
+    "在 另存為類型 清單中，選擇 PowerPoint 範本。",
+    "當你選擇「範本」類型時，PowerPoint 通常會將儲存位置切換到適當的資料夾",
+    "選擇 個人 ，然後雙擊你儲存的範本。",
+    "你無法在 PowerPoint 網頁版建立範本。 你必須改用桌面版的 PowerPoint。",
+    "在 檔案 標籤中，選擇 另存為 (或儲存 副本（如果你使用的是 Microsoft 365) ）。",
+    "若要移除投影片母片或投影片版面配置中不想要的預留位置"
+   ]
+  }
+ ],
+ "related": [
+  "excel-macro-save-xlsm-personal-workbook",
+  "iphone-backup-icloud-storage"
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "source": "3546cacd537b71f6",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "看懂寶寶要什麼",
+    "items": [
+     [
+      "看想喝奶的訊號",
+      "張嘴、吐舌、頭動來動去找"
+     ],
+     [
+      "1 歲以下吸吮",
+      "先餵母奶，仍不滿足或哭鬧可給安撫奶嘴"
+     ],
+     [
+      "親餵初期",
+      "出生沒有奶嘴奶瓶的干擾，能讓親餵更快成功"
+     ],
+     [
+      "戒奶嘴",
+      "2 歲前，從白天漸進減少"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Reading what a baby wants",
+    "items": [
+     [
+      "Signs of wanting milk",
+      "Open mouth, tongue out, head searching"
+     ],
+     [
+      "Under 1 sucking",
+      "Breastfeed first; a pacifier if still unsatisfied or crying"
+     ],
+     [
+      "Early breastfeeding",
+      "No pacifier or bottle interference helps it succeed sooner"
+     ],
+     [
+      "Give it up",
+      "Before 2, cutting down from the daytime"
+     ]
+    ]
+   }
+  }
+ ]
+}

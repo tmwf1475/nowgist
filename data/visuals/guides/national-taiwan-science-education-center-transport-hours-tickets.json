@@ -1,0 +1,50 @@
+{
+ "source": "7fb52100156900e8",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "搭車到科教館",
+    "items": [
+     [
+      "捷運",
+      "劍潭站或士林站"
+     ],
+     [
+      "出口",
+      "劍潭 3 號、士林 1 號"
+     ],
+     [
+      "公車",
+      "紅 30 到國立科教館站"
+     ],
+     [
+      "進館",
+      "週一休館，看開放時間"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Getting to the Science Education Center",
+    "items": [
+     [
+      "MRT",
+      "Jiantan or Shilin"
+     ],
+     [
+      "Exit",
+      "Jiantan 3, Shilin 1"
+     ],
+     [
+      "Bus",
+      "Red 30 to the center stop"
+     ],
+     [
+      "Enter",
+      "Closed Mondays, check hours"
+     ]
+    ]
+   }
+  }
+ ]
+}

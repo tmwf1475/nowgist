@@ -1,0 +1,50 @@
+{
+ "source": "8f2d6df1b3f70375",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "行天宮參拜步驟",
+    "items": [
+     [
+      "時間",
+      "台北本宮 04:00 到 21:00"
+     ],
+     [
+      "準備",
+      "不用帶香和供品"
+     ],
+     [
+      "敬拜",
+      "雙手合十、自我介紹"
+     ],
+     [
+      "禮成",
+      "三跪九叩或合十"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Worshipping at Hsing Tian Kong",
+    "items": [
+     [
+      "Hours",
+      "Taipei temple 04:00 to 21:00"
+     ],
+     [
+      "Prepare",
+      "No incense or offerings needed"
+     ],
+     [
+      "Worship",
+      "Palms together, introduce yourself"
+     ],
+     [
+      "Finish",
+      "Kneeling bow or palms together"
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "source": "1ba9607d74f7ee68",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "設定電話轉接",
+    "items": [
+     [
+      "分清楚",
+      "手機免月租，市話每月 30 元"
+     ],
+     [
+      "申請",
+      "市話先上網或撥 123"
+     ],
+     [
+      "設定",
+      "手機 **21*，市話 *77"
+     ],
+     [
+      "試撥",
+      "確認後出國記得檢查"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Setting up call forwarding",
+    "items": [
+     [
+      "Know which",
+      "Mobile has no monthly fee, landline costs 30 a month"
+     ],
+     [
+      "Apply",
+      "Landline: online or dial 123"
+     ],
+     [
+      "Set it",
+      "Mobile **21*, landline *77"
+     ],
+     [
+      "Test it",
+      "And check before going abroad"
+     ]
+    ]
+   }
+  }
+ ]
+}

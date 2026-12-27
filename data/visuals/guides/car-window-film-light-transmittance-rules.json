@@ -1,0 +1,50 @@
+{
+ "source": "876b84a56ace5c5e",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "隔熱紙怎麼貼才合規",
+    "items": [
+     [
+      "確認",
+      "是否 2026 年 2 月 28 日後新領牌"
+     ],
+     [
+      "前擋",
+      "70% 以上，上緣 15 公分內不限"
+     ],
+     [
+      "前側窗",
+      "40% 以上"
+     ],
+     [
+      "查證",
+      "看合格標識、查合格清單"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Fitting compliant window film",
+    "items": [
+     [
+      "Check",
+      "First registered on or after 28 February 2026"
+     ],
+     [
+      "Windscreen",
+      "At least 70%, top 15 cm exempt"
+     ],
+     [
+      "Front sides",
+      "At least 40%"
+     ],
+     [
+      "Verify",
+      "Check the mark and the certified list"
+     ]
+    ]
+   }
+  }
+ ]
+}

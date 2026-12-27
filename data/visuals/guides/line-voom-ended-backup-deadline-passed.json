@@ -1,0 +1,50 @@
+{
+ "source": "3bfbfa0beddb7766",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "LINE VOOM 結束後",
+    "items": [
+     [
+      "結束",
+      "2026 年 9 月 30 日 10:00"
+     ],
+     [
+      "申請",
+      "8 月 3 日到 9 月 30 日"
+     ],
+     [
+      "下載",
+      "備份完成後 30 天內"
+     ],
+     [
+      "現在",
+      "期間已結束，無法補申請"
+     ]
+    ]
+   },
+   "en": {
+    "title": "After LINE VOOM ended",
+    "items": [
+     [
+      "Ended",
+      "30 September 2026, 10:00"
+     ],
+     [
+      "Requests",
+      "3 August to 30 September"
+     ],
+     [
+      "Download",
+      "Within 30 days of the backup"
+     ],
+     [
+      "Now",
+      "Periods over, no late requests"
+     ]
+    ]
+   }
+  }
+ ]
+}

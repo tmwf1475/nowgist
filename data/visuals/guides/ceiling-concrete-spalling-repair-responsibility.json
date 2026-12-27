@@ -1,0 +1,50 @@
+{
+ "source": "c4f94cd5fad71d71",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "天花板掉水泥",
+    "items": [
+     [
+      "看位置",
+      "自家天花板、共用空間或屋頂"
+     ],
+     [
+      "找條文",
+      "第 12 條、第 10 條、第 7 條"
+     ],
+     [
+      "進屋修",
+      "必要時依第 6 條協調"
+     ],
+     [
+      "查海砂屋",
+      "新北市可查詢或委託鑑定"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Ceiling concrete falls",
+    "items": [
+     [
+      "Location",
+      "Your ceiling, a shared space or the roof"
+     ],
+     [
+      "Articles",
+      "Articles 12, 10 and 7"
+     ],
+     [
+      "Entry",
+      "Coordinate under Article 6 if needed"
+     ],
+     [
+      "Seawater sand",
+      "New Taipei City offers lookup and assessment"
+     ]
+    ]
+   }
+  }
+ ]
+}

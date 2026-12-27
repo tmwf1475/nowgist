@@ -1,0 +1,50 @@
+{
+ "source": "06c4e22152b030b0",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "蓮霧產期",
+    "items": [
+     [
+      "催花",
+      "11 月至翌年 2 到 3 月生產"
+     ],
+     [
+      "高屏",
+      "到 4 月接近後期"
+     ],
+     [
+      "宜蘭",
+      "6 到 7 月，提早催花 5 月上旬"
+     ],
+     [
+      "寒害",
+      "低於 13℃ 可能發生"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Wax apple season",
+    "items": [
+     [
+      "Induced",
+      "Produced from November to February or March"
+     ],
+     [
+      "Kaohsiung and Pingtung",
+      "Near the end by April"
+     ],
+     [
+      "Yilan",
+      "June to July, early May if induced early"
+     ],
+     [
+      "Cold damage",
+      "Possible below 13 degrees"
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "source": "e70db8c12728242d",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "節氣和中氣",
+    "items": [
+     [
+      "拆開",
+      "24 = 12 節氣 + 12 中氣"
+     ],
+     [
+      "看度數",
+      "每 15 度一個，30 的倍數是中氣"
+     ],
+     [
+      "查日期",
+      "日期每年可能變，差異在 3 天內"
+     ],
+     [
+      "對照氣候",
+      "名稱源自黃河流域，台灣不一定吻合"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Solar terms and mid-terms",
+    "items": [
+     [
+      "Split",
+      "24 = 12 solar terms + 12 mid-terms"
+     ],
+     [
+      "Check the degree",
+      "One every 15 degrees; multiples of 30 are mid-terms"
+     ],
+     [
+      "Check the date",
+      "It can shift each year, within 3 days"
+     ],
+     [
+      "Compare the climate",
+      "Names come from the Yellow River basin and may not fit Taiwan"
+     ]
+    ]
+   }
+  }
+ ]
+}

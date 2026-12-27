@@ -27,6 +27,11 @@ export const TOPICS = {
   family: '婚姻、繼承與家庭',
   newcomer: '新住民與外籍人士',
   pets: '寵物與動物',
+  tech: '手機、網路與軟體',
+  parenting: '嬰幼兒與育兒',
+  legal: '法律與權益',
+  culture: '歷史、文化與禮俗',
+  nature: '自然與科學',
 } as const;
 export type Topic = keyof typeof TOPICS;
 const TOPICS_EN: Record<Topic, string> = {
@@ -54,12 +59,17 @@ const TOPICS_EN: Record<Topic, string> = {
   family: 'Marriage, inheritance and family',
   newcomer: 'New residents and foreigners',
   pets: 'Pets and animals',
+  tech: 'Phones, internet and software',
+  parenting: 'Babies and parenting',
+  legal: 'Law and your rights',
+  culture: 'History, culture and customs',
+  nature: 'Nature and science',
 };
 export const topicLabel = (t: Topic, locale: Locale = 'zh'): string => (locale === 'en' ? TOPICS_EN[t] : TOPICS[t]);
 export const TOPIC_IDS = Object.keys(TOPICS) as [Topic, ...Topic[]];
 
 /** Topics of the life guides section (生活攻略); every other topic is travel. */
-export const LIFE_TOPICS: readonly Topic[] = ['holiday', 'tax', 'labor', 'fraud', 'admin', 'finance', 'health', 'education', 'consumer', 'housing', 'senior', 'vehicle', 'disaster', 'family', 'newcomer', 'pets'];
+export const LIFE_TOPICS: readonly Topic[] = ['holiday', 'tax', 'labor', 'fraud', 'admin', 'finance', 'health', 'education', 'consumer', 'housing', 'senior', 'vehicle', 'disaster', 'family', 'newcomer', 'pets', 'tech', 'parenting', 'legal', 'culture', 'nature'];
 export const isLife = (g: { topic?: Topic }): boolean => LIFE_TOPICS.includes(topicOf(g));
 export const travelOnly = <T extends { topic?: Topic }>(guides: readonly T[]) => guides.filter((g) => !isLife(g));
 export const lifeOnly = <T extends { topic?: Topic }>(guides: readonly T[]) => guides.filter(isLife);
@@ -67,12 +77,17 @@ export const lifeOnly = <T extends { topic?: Topic }>(guides: readonly T[]) => g
 export const LIFE_GROUPS: readonly { id: string; label: string; en: string; topics: readonly Topic[] }[] = [
   { id: 'work-tax', label: '工作與稅務', en: 'Work and tax', topics: ['labor', 'tax'] },
   { id: 'housing', label: '居住與租屋', en: 'Housing and renting', topics: ['housing'] },
-  { id: 'family-admin', label: '家庭與生活手續', en: 'Family and paperwork', topics: ['family', 'newcomer', 'admin', 'pets'] },
+  { id: 'parenting', label: '親子與育兒', en: 'Parenting', topics: ['parenting'] },
+  { id: 'family-pets', label: '家庭與寵物', en: 'Family and pets', topics: ['family', 'pets'] },
+  { id: 'health', label: '健康與醫療', en: 'Health and medical care', topics: ['health'] },
+  { id: 'education', label: '教育與考試', en: 'Education and exams', topics: ['education'] },
   { id: 'senior', label: '銀髮與長照', en: 'Seniors and care', topics: ['senior'] },
   { id: 'vehicle', label: '交通與車輛', en: 'Vehicles and road rules', topics: ['vehicle'] },
-  { id: 'safety', label: '防災與安全', en: 'Disaster and safety', topics: ['disaster', 'fraud'] },
   { id: 'money', label: '金錢與消費', en: 'Money and shopping', topics: ['finance', 'consumer'] },
-  { id: 'health-education', label: '健康與教育', en: 'Health and education', topics: ['health', 'education'] },
+  { id: 'admin', label: '證件與法律手續', en: 'Paperwork and law', topics: ['admin', 'legal', 'newcomer'] },
+  { id: 'digital', label: '科技與數位安全', en: 'Tech and digital safety', topics: ['tech', 'fraud'] },
+  { id: 'safety', label: '防災與安全', en: 'Disaster and safety', topics: ['disaster'] },
+  { id: 'knowledge', label: '歷史、文化與自然', en: 'History, culture and nature', topics: ['culture', 'nature'] },
   { id: 'calendar', label: '連假行事曆', en: 'Holidays', topics: ['holiday'] },
 ];
 /** Larger or popular life categories that also get their own place in the top menu. */
@@ -107,6 +122,8 @@ export const DESTINATIONS: readonly Destination[] = [
   { id: 'oceania', label: '紐西蘭與澳洲', en: 'New Zealand and Australia', regions: ['紐澳', '大洋洲'] },
   { id: 'africa-latin-america', label: '非洲與中南美', en: 'Africa and Latin America', regions: ['非洲中南美'] },
   { id: 'taipei', label: '台北景點', en: 'Taipei sights', regions: ['台北'] },
+  { id: 'tainan', label: '台南景點', en: 'Tainan sights', regions: ['台南'] },
+  { id: 'taiwan-sights', label: '台灣其他景點', en: 'Other sights in Taiwan', regions: ['台灣景點'] },
   { id: 'taiwan', label: '台灣出入境', en: 'Leaving and entering Taiwan', regions: ['台灣出入境'] },
   { id: 'general', label: '出國通用須知', en: 'General travel', regions: ['通用', '行李規定', '簽證總整理'] },
 ];

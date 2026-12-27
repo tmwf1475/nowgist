@@ -1,0 +1,50 @@
+{
+ "source": "ad0149e74d7487be",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "機車考照順序",
+    "items": [
+     [
+      "體驗",
+      "完成危險感知教育平臺"
+     ],
+     [
+      "筆試",
+      "50 題，85 分及格"
+     ],
+     [
+      "路考",
+      "70 分及格"
+     ],
+     [
+      "沒過",
+      "7 日後再考，路考沒過免筆試 1 年"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Motorcycle test steps",
+    "items": [
+     [
+      "Platform",
+      "Complete hazard perception"
+     ],
+     [
+      "Written",
+      "50 questions, pass 85"
+     ],
+     [
+      "Road",
+      "Pass 70"
+     ],
+     [
+      "Fail",
+      "Retake after 7 days, 1 year written exemption"
+     ]
+    ]
+   }
+  }
+ ]
+}

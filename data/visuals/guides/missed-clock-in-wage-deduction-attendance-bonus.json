@@ -1,0 +1,50 @@
+{
+ "source": "2b5cee6d4a4c337a",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "漏打卡怎麼處理",
+    "items": [
+     [
+      "說明",
+      "當天告知主管或人資"
+     ],
+     [
+      "補登",
+      "依實際出勤補齊紀錄"
+     ],
+     [
+      "核對",
+      "看工資計算明細"
+     ],
+     [
+      "申訴",
+      "向主管機關或檢查機構"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Handling a missed punch",
+    "items": [
+     [
+      "Tell",
+      "Inform supervisor or HR that day"
+     ],
+     [
+      "Correct",
+      "Record actual attendance"
+     ],
+     [
+      "Check",
+      "Read the itemised wage statement"
+     ],
+     [
+      "Complain",
+      "To the authority or inspection agency"
+     ]
+    ]
+   }
+  }
+ ]
+}

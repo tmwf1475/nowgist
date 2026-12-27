@@ -1,0 +1,50 @@
+{
+ "source": "d3f2d71eab8e0610",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "合法經營犬貓繁殖買賣",
+    "items": [
+     [
+      "申請許可",
+      "向縣市主管機關申請，最長3年"
+     ],
+     [
+      "專任人員",
+      "每場1人以上符合資格"
+     ],
+     [
+      "繁殖規定",
+      "滿1歲、2年度內最多3胎"
+     ],
+     [
+      "廣告",
+      "標示許可證字號"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Running a legal dog or cat breeding or selling business",
+    "items": [
+     [
+      "Apply",
+      "To the local authority, valid up to 3 years"
+     ],
+     [
+      "Staff",
+      "At least 1 qualified person per site"
+     ],
+     [
+      "Breeding",
+      "From 1 year, at most 3 litters in 2 years"
+     ],
+     [
+      "Adverts",
+      "Show the permit number"
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "source": "f97c4c365e42dec3",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "中正紀念堂名稱變化",
+    "items": [
+     [
+      "1980年",
+      "落成開幕"
+     ],
+     [
+      "2007年",
+      "更名臺灣民主紀念館、牌樓改自由廣場"
+     ],
+     [
+      "2009年",
+      "中正紀念堂牌匾掛回"
+     ],
+     [
+      "2026年",
+      "民主教育園區空間計畫原則同意"
+     ]
+    ]
+   },
+   "en": {
+    "title": "How the hall's name changed",
+    "items": [
+     [
+      "1980",
+      "Opened"
+     ],
+     [
+      "2007",
+      "Renamed, gate changed to Liberty Square"
+     ],
+     [
+      "2009",
+      "Original plaque back"
+     ],
+     [
+      "2026",
+      "Democracy park plan approved in principle"
+     ]
+    ]
+   }
+  }
+ ]
+}

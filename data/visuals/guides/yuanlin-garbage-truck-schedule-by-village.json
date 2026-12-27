@@ -1,0 +1,50 @@
+{
+ "source": "8f500d1438c6086e",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "員林垃圾車",
+    "items": [
+     [
+      "找里別",
+      "在公所里別表找你家的里"
+     ],
+     [
+      "記車次",
+      "同一里可能有好幾台車"
+     ],
+     [
+      "下載時刻表",
+      "各車次的檔案"
+     ],
+     [
+      "有疑問",
+      "打 04-8347171"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Yuanlin garbage trucks",
+    "items": [
+     [
+      "Find village",
+      "In the city office table"
+     ],
+     [
+      "Note trucks",
+      "One village may have several"
+     ],
+     [
+      "Download",
+      "Each truck's file"
+     ],
+     [
+      "Questions",
+      "Call 04-8347171"
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "source": "dd36129f08a10359",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "台灣糖業80年",
+    "items": [
+     [
+      "日治",
+      "四大會社、42座糖廠"
+     ],
+     [
+      "1946年",
+      "5月1日台糖成立"
+     ],
+     [
+      "1950年",
+      "改設五個總廠"
+     ],
+     [
+      "現在",
+      "虎尾、善化、小港仍製糖"
+     ]
+    ]
+   },
+   "en": {
+    "title": "80 years of Taiwan sugar",
+    "items": [
+     [
+      "Japanese era",
+      "Four companies, 42 factories"
+     ],
+     [
+      "1946",
+      "Taisugar founded on 1 May"
+     ],
+     [
+      "1950",
+      "Five head factories"
+     ],
+     [
+      "Today",
+      "Huwei, Shanhua, Xiaogang still make sugar"
+     ]
+    ]
+   }
+  }
+ ]
+}
