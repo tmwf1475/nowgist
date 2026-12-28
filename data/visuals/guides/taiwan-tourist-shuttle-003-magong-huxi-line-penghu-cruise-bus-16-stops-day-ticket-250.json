@@ -1,0 +1,50 @@
+{
+ "source": "acf40ea59262cbf5",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "003 媽宮湖西線",
+    "items": [
+     [
+      "預約劃位",
+      "前一天晚上 8 點前"
+     ],
+     [
+      "澎湖好行",
+      "隨車導遊"
+     ],
+     [
+      "沿途景點",
+      "依路線"
+     ],
+     [
+      "回到起點",
+      "環狀"
+     ]
+    ]
+   },
+   "en": {
+    "title": "003 Magong Huxi Line",
+    "items": [
+     [
+      "Book a seat",
+      "by 8 p.m. the day before"
+     ],
+     [
+      "Penghu Hao Xing",
+      "guide on board"
+     ],
+     [
+      "Sights along the way",
+      "by route"
+     ],
+     [
+      "Back to the start",
+      "loop"
+     ]
+    ]
+   }
+  }
+ ]
+}
