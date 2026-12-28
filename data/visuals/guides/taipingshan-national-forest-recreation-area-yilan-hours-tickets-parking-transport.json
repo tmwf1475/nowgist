@@ -1,0 +1,50 @@
+{
+ "source": "f3c049997a887c61",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "宜蘭太平山",
+    "items": [
+     [
+      "開放",
+      "平日 06:00-20:00，假日 04:00-20:00"
+     ],
+     [
+      "門票",
+      "非假日 150 元，假日 200 元"
+     ],
+     [
+      "停車",
+      "小型車 100 元"
+     ],
+     [
+      "公車",
+      "國光客運 1750"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Taipingshan, Yilan",
+    "items": [
+     [
+      "Hours",
+      "weekdays 06:00-20:00, holidays 04:00-20:00"
+     ],
+     [
+      "Tickets",
+      "150 yuan on non-holidays, 200 yuan on holidays"
+     ],
+     [
+      "Parking",
+      "100 yuan for cars"
+     ],
+     [
+      "Bus",
+      "Kuo-Kuang 1750"
+     ]
+    ]
+   }
+  }
+ ]
+}
