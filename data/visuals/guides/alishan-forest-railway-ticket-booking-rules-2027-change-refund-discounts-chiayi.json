@@ -1,0 +1,50 @@
+{
+ "source": "d3067613f9c6b160",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "阿里山林鐵訂票",
+    "items": [
+     [
+      "網路訂票",
+      "前 14 日改前 28 日"
+     ],
+     [
+      "張數",
+      "每人每日 6 張"
+     ],
+     [
+      "退票手續費",
+      "票價 10%"
+     ],
+     [
+      "免票兒童",
+      "身高未滿 115 公分"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Alishan Forest Railway booking",
+    "items": [
+     [
+      "Online booking",
+      "14 days ahead becomes 28 days ahead"
+     ],
+     [
+      "Tickets",
+      "6 per person per day"
+     ],
+     [
+      "Refund fee",
+      "10% of the fare"
+     ],
+     [
+      "Free children",
+      "under 115 cm"
+     ]
+    ]
+   }
+  }
+ ]
+}
