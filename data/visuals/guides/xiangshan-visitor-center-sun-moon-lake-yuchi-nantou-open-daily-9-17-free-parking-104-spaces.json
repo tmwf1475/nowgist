@@ -1,0 +1,50 @@
+{
+ "source": "e9fd977832bf6740",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "向山遊客中心",
+    "items": [
+     [
+      "開放",
+      "09:00-17:00 全年無休"
+     ],
+     [
+      "停車",
+      "免費，小型車 104 位"
+     ],
+     [
+      "電話",
+      "+886-49-2341256"
+     ],
+     [
+      "自行車",
+      "落羽松區、同心橋、永結橋"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Xiangshan Visitor Center",
+    "items": [
+     [
+      "Hours",
+      "09:00-17:00, no closing day"
+     ],
+     [
+      "Parking",
+      "free, 104 car spaces"
+     ],
+     [
+      "Telephone",
+      "+886-49-2341256"
+     ],
+     [
+      "Cycling",
+      "bald cypress area, Tongxin and Yongjie Bridges"
+     ]
+    ]
+   }
+  }
+ ]
+}

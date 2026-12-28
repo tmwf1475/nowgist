@@ -1,0 +1,50 @@
+{
+ "source": "fce85a78dcd5a8d9",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "地利資訊站",
+    "items": [
+     [
+      "開放",
+      "08:00-17:00"
+     ],
+     [
+      "啟用",
+      "111 年 5 月 27 日"
+     ],
+     [
+      "電話",
+      "+886-49-2742808"
+     ],
+     [
+      "進駐",
+      "丹大布農生態旅遊協會"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Dili Information Station",
+    "items": [
+     [
+      "Hours",
+      "08:00-17:00"
+     ],
+     [
+      "Opened",
+      "27 May of year 111"
+     ],
+     [
+      "Telephone",
+      "+886-49-2742808"
+     ],
+     [
+      "Run by",
+      "Danda Bunun Ecotourism Association"
+     ]
+    ]
+   }
+  }
+ ]
+}
