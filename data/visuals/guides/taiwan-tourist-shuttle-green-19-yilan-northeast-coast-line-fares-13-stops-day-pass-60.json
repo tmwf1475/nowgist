@@ -1,0 +1,50 @@
+{
+ "source": "00094aacb3b0e2a1",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "綠 19 宜蘭東北角海岸線",
+    "items": [
+     [
+      "站數",
+      "13 個"
+     ],
+     [
+      "車程",
+      "約 45 分鐘"
+     ],
+     [
+      "現金全票",
+      "20 元"
+     ],
+     [
+      "一日券",
+      "60 元"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Green 19 Yilan Northeast Coast Line",
+    "items": [
+     [
+      "Stops",
+      "13"
+     ],
+     [
+      "Journey",
+      "about 45 minutes"
+     ],
+     [
+      "Cash full",
+      "NT$20"
+     ],
+     [
+      "Day pass",
+      "NT$60"
+     ]
+    ]
+   }
+  }
+ ]
+}

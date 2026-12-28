@@ -1,0 +1,50 @@
+{
+ "source": "675c052756edefbf",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "壯圍沙丘線 綠18",
+    "items": [
+     [
+      "站數",
+      "12 個"
+     ],
+     [
+      "單程",
+      "約 90 分鐘"
+     ],
+     [
+      "每段票",
+      "20 元"
+     ],
+     [
+      "一日券",
+      "60 元"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Zhuangwei Dunes Line Green 18",
+    "items": [
+     [
+      "Stops",
+      "12"
+     ],
+     [
+      "One way",
+      "about 90 minutes"
+     ],
+     [
+      "Per section",
+      "NT$20"
+     ],
+     [
+      "Day pass",
+      "NT$60"
+     ]
+    ]
+   }
+  }
+ ]
+}
