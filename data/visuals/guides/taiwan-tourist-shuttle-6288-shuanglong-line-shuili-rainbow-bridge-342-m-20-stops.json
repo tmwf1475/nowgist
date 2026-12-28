@@ -1,0 +1,58 @@
+{
+ "source": "875efd1cb72a9c77",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "6288 雙龍線",
+    "items": [
+     [
+      "水里火車站",
+      "起點"
+     ],
+     [
+      "蛇窯",
+      "陶藝"
+     ],
+     [
+      "大灣、松柏坑",
+      "沿途"
+     ],
+     [
+      "地利",
+      "接近雙龍"
+     ],
+     [
+      "雙龍",
+      "終點"
+     ]
+    ]
+   },
+   "en": {
+    "title": "6288 Shuanglong Line",
+    "items": [
+     [
+      "Shuili Railway Station",
+      "start"
+     ],
+     [
+      "Snake Kiln",
+      "pottery"
+     ],
+     [
+      "Dawan, Songbokeng",
+      "on the way"
+     ],
+     [
+      "Dili",
+      "nearing Shuanglong"
+     ],
+     [
+      "Shuanglong",
+      "terminus"
+     ]
+    ]
+   }
+  }
+ ]
+}
