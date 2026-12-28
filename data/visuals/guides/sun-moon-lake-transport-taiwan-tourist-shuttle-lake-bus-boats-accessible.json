@@ -1,0 +1,50 @@
+{
+ "source": "9460b82eaeaf7cf1",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "日月潭交通",
+    "items": [
+     [
+      "到達",
+      "台灣好行 6670"
+     ],
+     [
+      "遊湖巴士",
+      "6669，06:40 起"
+     ],
+     [
+      "遊艇",
+      "09:00 到 17:00，逆時針"
+     ],
+     [
+      "無障礙",
+      "049-2984031 分機 18"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Sun Moon Lake transport",
+    "items": [
+     [
+      "Getting there",
+      "Tourist Shuttle 6670"
+     ],
+     [
+      "Lake bus",
+      "6669, from 06:40"
+     ],
+     [
+      "Boats",
+      "09:00 to 17:00, anticlockwise"
+     ],
+     [
+      "Accessible",
+      "049-2984031 ext. 18"
+     ]
+    ]
+   }
+  }
+ ]
+}
