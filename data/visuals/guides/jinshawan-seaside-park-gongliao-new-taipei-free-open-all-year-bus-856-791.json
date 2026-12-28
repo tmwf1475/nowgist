@@ -1,0 +1,50 @@
+{
+ "source": "138199c9bf74ee4c",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "金沙灣海濱公園",
+    "items": [
+     [
+      "看官網",
+      "全年開放、免費參觀"
+     ],
+     [
+      "電話",
+      "886-2-24991210"
+     ],
+     [
+      "設施",
+      "賞景平台、小橋、停車場"
+     ],
+     [
+      "搭車",
+      "台灣好行 856 金沙灣站"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Jinshawan Seaside Park",
+    "items": [
+     [
+      "Check the website",
+      "open all year, free"
+     ],
+     [
+      "Telephone",
+      "886-2-24991210"
+     ],
+     [
+      "Facilities",
+      "viewing platform, small bridge, car park"
+     ],
+     [
+      "Take the bus",
+      "Shuttle 856 to Jinshawan Station"
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "source": "42d356fd35eaad1e",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "雙龍七彩吊橋",
+    "items": [
+     [
+      "公休",
+      "每週三"
+     ],
+     [
+      "上橋",
+      "最後進入 16:00"
+     ],
+     [
+      "買票",
+      "全票 100 元"
+     ],
+     [
+      "承載",
+      "總承載人數 250 人"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Shuanglong Rainbow Suspension Bridge",
+    "items": [
+     [
+      "Closed",
+      "every Wednesday"
+     ],
+     [
+      "Last entry",
+      "16:00"
+     ],
+     [
+      "Buy a ticket",
+      "full 100 dollars"
+     ],
+     [
+      "Capacity",
+      "250 people in total"
+     ]
+    ]
+   }
+  }
+ ]
+}

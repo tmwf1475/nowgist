@@ -1,0 +1,50 @@
+{
+ "source": "769b7cc8217a9886",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "鎮南宮步道",
+    "items": [
+     [
+      "全長",
+      "0.99 公里"
+     ],
+     [
+      "難度",
+      "分級 1"
+     ],
+     [
+      "最高海拔",
+      "105 公尺"
+     ],
+     [
+      "路程",
+      "半天"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Zhennangong Trail",
+    "items": [
+     [
+      "Length",
+      "0.99 km"
+     ],
+     [
+      "Difficulty",
+      "grade 1"
+     ],
+     [
+      "Highest point",
+      "105 metres"
+     ],
+     [
+      "Duration",
+      "half a day"
+     ]
+    ]
+   }
+  }
+ ]
+}

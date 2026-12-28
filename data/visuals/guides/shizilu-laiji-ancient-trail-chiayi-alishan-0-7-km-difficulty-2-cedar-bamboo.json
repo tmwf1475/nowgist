@@ -1,0 +1,50 @@
+{
+ "source": "99ed92b8b1f31aa6",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "十字路來吉古道",
+    "items": [
+     [
+      "全長",
+      "0.7 公里"
+     ],
+     [
+      "難度",
+      "分級 2"
+     ],
+     [
+      "最高海拔",
+      "1500 公尺"
+     ],
+     [
+      "路程",
+      "半天"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Shizilu-Laiji Ancient Trail",
+    "items": [
+     [
+      "Length",
+      "0.7 km"
+     ],
+     [
+      "Difficulty",
+      "grade 2"
+     ],
+     [
+      "Highest point",
+      "1500 metres"
+     ],
+     [
+      "Duration",
+      "half a day"
+     ]
+    ]
+   }
+  }
+ ]
+}

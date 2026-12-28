@@ -1,0 +1,50 @@
+{
+ "source": "6a0a6e28baf6e5da",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "馬崗潮間帶",
+    "items": [
+     [
+      "看官網",
+      "全年開放、免費參觀"
+     ],
+     [
+      "電話",
+      "886-2-24991210"
+     ],
+     [
+      "步道",
+      "長寬約百餘公尺"
+     ],
+     [
+      "搭車",
+      "台灣好行 856"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Magang Intertidal Zone",
+    "items": [
+     [
+      "Check the website",
+      "open all year, free"
+     ],
+     [
+      "Telephone",
+      "886-2-24991210"
+     ],
+     [
+      "Trail",
+      "about a hundred metres long and wide"
+     ],
+     [
+      "Take the bus",
+      "Shuttle 856"
+     ]
+    ]
+   }
+  }
+ ]
+}

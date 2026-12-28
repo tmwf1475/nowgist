@@ -1,0 +1,50 @@
+{
+ "source": "5ff89b3877a624ac",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "二崙自然步道",
+    "items": [
+     [
+      "全長",
+      "3 公里"
+     ],
+     [
+      "難度",
+      "分級 1"
+     ],
+     [
+      "最高海拔",
+      "30 公尺"
+     ],
+     [
+      "路程",
+      "半天"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Erlun Nature Trail",
+    "items": [
+     [
+      "Length",
+      "3 km"
+     ],
+     [
+      "Difficulty",
+      "grade 1"
+     ],
+     [
+      "Highest point",
+      "30 metres"
+     ],
+     [
+      "Duration",
+      "half a day"
+     ]
+    ]
+   }
+  }
+ ]
+}

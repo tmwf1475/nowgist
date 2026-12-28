@@ -1,0 +1,50 @@
+{
+ "source": "6eb5e8b745982de2",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "松羅步道",
+    "items": [
+     [
+      "全長",
+      "2 公里"
+     ],
+     [
+      "難度",
+      "分級 1"
+     ],
+     [
+      "最高海拔",
+      "400 公尺"
+     ],
+     [
+      "路程",
+      "半天"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Songluo Trail",
+    "items": [
+     [
+      "Length",
+      "2 km"
+     ],
+     [
+      "Difficulty",
+      "grade 1"
+     ],
+     [
+      "Highest point",
+      "400 metres"
+     ],
+     [
+      "Duration",
+      "half a day"
+     ]
+    ]
+   }
+  }
+ ]
+}

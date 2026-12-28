@@ -1,0 +1,50 @@
+{
+ "source": "04f0e0c9ead0a214",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "大雪山國家森林遊樂區",
+    "items": [
+     [
+      "看官網開放時間",
+      "06:30-17:00"
+     ],
+     [
+      "買票",
+      "假日全票 200 元"
+     ],
+     [
+      "停車",
+      "小型車 100 元"
+     ],
+     [
+      "神木",
+      "高 50 公尺"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Daxueshan National Forest Recreation Area",
+    "items": [
+     [
+      "Check the hours",
+      "06:30-17:00"
+     ],
+     [
+      "Buy a ticket",
+      "holiday full ticket 200 dollars"
+     ],
+     [
+      "Park",
+      "cars 100 dollars"
+     ],
+     [
+      "Sacred tree",
+      "50 metres tall"
+     ]
+    ]
+   }
+  }
+ ]
+}

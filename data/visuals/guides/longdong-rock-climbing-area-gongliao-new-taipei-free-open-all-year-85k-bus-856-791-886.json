@@ -1,0 +1,50 @@
+{
+ "source": "82b997aa7f762aac",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "龍洞岩場",
+    "items": [
+     [
+      "看官網",
+      "全年開放、免費參觀"
+     ],
+     [
+      "位置",
+      "臺 2 線 85K"
+     ],
+     [
+      "電話",
+      "886-2-24991210"
+     ],
+     [
+      "搭車",
+      "台灣好行 856"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Longdong Climbing Area",
+    "items": [
+     [
+      "Check the website",
+      "open all year, free"
+     ],
+     [
+      "Location",
+      "Route 2 at 85K"
+     ],
+     [
+      "Telephone",
+      "886-2-24991210"
+     ],
+     [
+      "Take the bus",
+      "Shuttle 856"
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "source": "a7200cedc8a98698",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "見晴懷古步道",
+    "items": [
+     [
+      "全長",
+      "0.9 公里"
+     ],
+     [
+      "難度",
+      "分級 2"
+     ],
+     [
+      "最高海拔",
+      "2000 公尺"
+     ],
+     [
+      "路程",
+      "半天"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Jianqing Nostalgia Trail",
+    "items": [
+     [
+      "Length",
+      "0.9 km"
+     ],
+     [
+      "Difficulty",
+      "grade 2"
+     ],
+     [
+      "Highest point",
+      "2000 metres"
+     ],
+     [
+      "Duration",
+      "half a day"
+     ]
+    ]
+   }
+  }
+ ]
+}

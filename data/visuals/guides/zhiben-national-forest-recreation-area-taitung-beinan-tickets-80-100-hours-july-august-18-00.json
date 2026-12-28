@@ -1,0 +1,50 @@
+{
+ "source": "daca5684155e0856",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "知本國家森林遊樂區",
+    "items": [
+     [
+      "看官網開園時間",
+      "07:30 起，7-8 月到 18:00"
+     ],
+     [
+      "買票",
+      "平日 80 元、假日 100 元"
+     ],
+     [
+      "售票截止",
+      "16:30，7-8 月 17:30"
+     ],
+     [
+      "賣店",
+      "觀景窗長 6 公尺"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Zhiben National Forest Recreation Area",
+    "items": [
+     [
+      "Check the hours",
+      "from 07:30, to 18:00 in July and August"
+     ],
+     [
+      "Buy a ticket",
+      "80 dollars on weekdays, 100 on holidays"
+     ],
+     [
+      "Ticketing ends",
+      "16:30, 17:30 in July and August"
+     ],
+     [
+      "Shop",
+      "a 6-metre viewing window"
+     ]
+    ]
+   }
+  }
+ ]
+}

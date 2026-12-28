@@ -1,0 +1,50 @@
+{
+ "source": "32b7ac07cc84003a",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "鯉魚山步道（臺東市）",
+    "items": [
+     [
+      "全長",
+      "1.7 公里"
+     ],
+     [
+      "難度",
+      "分級 1"
+     ],
+     [
+      "最高海拔",
+      "80 公尺"
+     ],
+     [
+      "路程",
+      "半天"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Liyu Mountain Trail (Taitung City)",
+    "items": [
+     [
+      "Length",
+      "1.7 km"
+     ],
+     [
+      "Difficulty",
+      "grade 1"
+     ],
+     [
+      "Highest point",
+      "80 metres"
+     ],
+     [
+      "Duration",
+      "half a day"
+     ]
+    ]
+   }
+  }
+ ]
+}

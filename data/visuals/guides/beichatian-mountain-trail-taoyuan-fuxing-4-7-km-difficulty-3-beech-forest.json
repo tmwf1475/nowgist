@@ -1,0 +1,50 @@
+{
+ "source": "a4526ba30f3e65a1",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "北插天山登山步道",
+    "items": [
+     [
+      "全長",
+      "4.7 公里"
+     ],
+     [
+      "難度",
+      "分級 3"
+     ],
+     [
+      "最高海拔",
+      "1727 公尺"
+     ],
+     [
+      "路程",
+      "一天以上"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Beichatian Mountain Trail",
+    "items": [
+     [
+      "Length",
+      "4.7 km"
+     ],
+     [
+      "Difficulty",
+      "grade 3"
+     ],
+     [
+      "Highest point",
+      "1727 metres"
+     ],
+     [
+      "Duration",
+      "more than one day"
+     ]
+    ]
+   }
+  }
+ ]
+}

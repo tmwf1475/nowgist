@@ -1,0 +1,50 @@
+{
+ "source": "52765bb9015e78c7",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "波津加山步道",
+    "items": [
+     [
+      "全長",
+      "3.2 公里"
+     ],
+     [
+      "難度",
+      "分級 3"
+     ],
+     [
+      "最高海拔",
+      "1770 公尺"
+     ],
+     [
+      "路程",
+      "一天"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Bojinjia Mountain Trail",
+    "items": [
+     [
+      "Length",
+      "3.2 km"
+     ],
+     [
+      "Difficulty",
+      "grade 3"
+     ],
+     [
+      "Highest point",
+      "1770 metres"
+     ],
+     [
+      "Duration",
+      "one day"
+     ]
+    ]
+   }
+  }
+ ]
+}

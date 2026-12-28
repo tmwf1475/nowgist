@@ -1,0 +1,50 @@
+{
+ "source": "d6f1bfc760ec8268",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "東眼山國家森林遊樂區",
+    "items": [
+     [
+      "先看官網開園時間",
+      "平日 08:00、假日 07:00 起"
+     ],
+     [
+      "買票",
+      "平日 80 元、假日 100 元"
+     ],
+     [
+      "停車",
+      "小型車 100 元"
+     ],
+     [
+      "步道與林道",
+      "登頂海拔 1,212 公尺"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Dongyanshan National Forest Recreation Area",
+    "items": [
+     [
+      "Check the hours",
+      "from 08:00 on weekdays, 07:00 on holidays"
+     ],
+     [
+      "Buy a ticket",
+      "80 dollars on weekdays, 100 on holidays"
+     ],
+     [
+      "Park",
+      "cars 100 dollars"
+     ],
+     [
+      "Trails and forest road",
+      "summit at 1,212 metres"
+     ]
+    ]
+   }
+  }
+ ]
+}

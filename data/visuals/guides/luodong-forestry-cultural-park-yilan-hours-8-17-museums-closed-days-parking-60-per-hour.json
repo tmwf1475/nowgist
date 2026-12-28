@@ -1,0 +1,50 @@
+{
+ "source": "8f66bcc04b42c81c",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "羅東林業文化園區",
+    "items": [
+     [
+      "看官網",
+      "08:00-17:00 免預約"
+     ],
+     [
+      "導覽",
+      "遊客中心 10:30、15:30"
+     ],
+     [
+      "停車",
+      "小型車每小時 60 元"
+     ],
+     [
+      "休館",
+      "各館週一至週四輪休"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Luodong Forestry Cultural Park",
+    "items": [
+     [
+      "Check the website",
+      "08:00-17:00 no reservation"
+     ],
+     [
+      "Tours",
+      "visitor center 10:30 and 15:30"
+     ],
+     [
+      "Park",
+      "cars 60 dollars per hour"
+     ],
+     [
+      "Closed",
+      "halls rest on Mondays to Thursdays by turns"
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "source": "68723e24041384e5",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "嘉明湖國家步道",
+    "items": [
+     [
+      "全長",
+      "13 公里"
+     ],
+     [
+      "難度",
+      "分級 6"
+     ],
+     [
+      "最高海拔",
+      "3603 公尺"
+     ],
+     [
+      "路程",
+      "一天以上"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Jiaming Lake National Trail",
+    "items": [
+     [
+      "Length",
+      "13 km"
+     ],
+     [
+      "Difficulty",
+      "grade 6"
+     ],
+     [
+      "Highest point",
+      "3603 metres"
+     ],
+     [
+      "Duration",
+      "more than one day"
+     ]
+    ]
+   }
+  }
+ ]
+}

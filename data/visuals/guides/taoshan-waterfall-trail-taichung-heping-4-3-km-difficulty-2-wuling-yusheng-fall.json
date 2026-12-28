@@ -1,0 +1,50 @@
+{
+ "source": "eaff806228a4f9d4",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "桃山瀑布步道",
+    "items": [
+     [
+      "全長",
+      "4.3 公里"
+     ],
+     [
+      "難度",
+      "分級 2"
+     ],
+     [
+      "最高海拔",
+      "2200 公尺"
+     ],
+     [
+      "路程",
+      "一天"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Taoshan Waterfall Trail",
+    "items": [
+     [
+      "Length",
+      "4.3 km"
+     ],
+     [
+      "Difficulty",
+      "grade 2"
+     ],
+     [
+      "Highest point",
+      "2200 metres"
+     ],
+     [
+      "Duration",
+      "one day"
+     ]
+    ]
+   }
+  }
+ ]
+}

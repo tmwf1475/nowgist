@@ -1,0 +1,50 @@
+{
+ "source": "292afca14de51e36",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "藤枝國家森林遊樂區",
+    "items": [
+     [
+      "先確認",
+      "官網寫休園中"
+     ],
+     [
+      "電話",
+      "(07)6893118"
+     ],
+     [
+      "海拔",
+      "最高 1,804 公尺"
+     ],
+     [
+      "面積",
+      "770 公頃"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Tengzhi National Forest Recreation Area",
+    "items": [
+     [
+      "Check first",
+      "the website says closed"
+     ],
+     [
+      "Telephone",
+      "(07)6893118"
+     ],
+     [
+      "Elevation",
+      "up to 1,804 metres"
+     ],
+     [
+      "Area",
+      "770 hectares"
+     ]
+    ]
+   }
+  }
+ ]
+}

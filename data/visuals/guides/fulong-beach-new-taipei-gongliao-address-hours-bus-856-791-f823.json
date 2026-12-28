@@ -1,0 +1,50 @@
+{
+ "source": "542bc7c8fd1bbb21",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "福隆海水浴場",
+    "items": [
+     [
+      "看官網",
+      "開放時間與票價另有公布"
+     ],
+     [
+      "搭車",
+      "台灣好行 856 福隆站"
+     ],
+     [
+      "電話",
+      "886-2-24992381"
+     ],
+     [
+      "夏季活動",
+      "福隆國際沙雕藝術季"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Fulong Beach",
+    "items": [
+     [
+      "Check the website",
+      "hours and fees are published separately"
+     ],
+     [
+      "Take the bus",
+      "Shuttle 856 to Fulong Station"
+     ],
+     [
+      "Telephone",
+      "886-2-24992381"
+     ],
+     [
+      "Summer event",
+      "Fulong International Sand Sculpture Art Festival"
+     ]
+    ]
+   }
+  }
+ ]
+}

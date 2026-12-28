@@ -1,0 +1,50 @@
+{
+ "source": "8a74b37c61eddcc6",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "九寮溪自然步道",
+    "items": [
+     [
+      "全長",
+      "3 公里"
+     ],
+     [
+      "難度",
+      "分級 1"
+     ],
+     [
+      "最高海拔",
+      "375 公尺"
+     ],
+     [
+      "路程",
+      "半天"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Jiuliaoxi Nature Trail",
+    "items": [
+     [
+      "Length",
+      "3 km"
+     ],
+     [
+      "Difficulty",
+      "grade 1"
+     ],
+     [
+      "Highest point",
+      "375 metres"
+     ],
+     [
+      "Duration",
+      "half a day"
+     ]
+    ]
+   }
+  }
+ ]
+}

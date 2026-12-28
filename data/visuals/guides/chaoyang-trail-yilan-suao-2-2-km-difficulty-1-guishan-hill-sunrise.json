@@ -1,0 +1,50 @@
+{
+ "source": "a6d7ad0ff0d1733d",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "朝陽步道",
+    "items": [
+     [
+      "全長",
+      "2.2 公里"
+     ],
+     [
+      "難度",
+      "分級 1"
+     ],
+     [
+      "最高海拔",
+      "182 公尺"
+     ],
+     [
+      "路程",
+      "半天"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Chaoyang Trail",
+    "items": [
+     [
+      "Length",
+      "2.2 km"
+     ],
+     [
+      "Difficulty",
+      "grade 1"
+     ],
+     [
+      "Highest point",
+      "182 metres"
+     ],
+     [
+      "Duration",
+      "half a day"
+     ]
+    ]
+   }
+  }
+ ]
+}

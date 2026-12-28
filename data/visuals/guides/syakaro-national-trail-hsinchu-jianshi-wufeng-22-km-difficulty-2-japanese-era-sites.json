@@ -1,0 +1,50 @@
+{
+ "source": "4b2da0cfb1a3586b",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "霞喀羅國家步道",
+    "items": [
+     [
+      "全長",
+      "22 公里"
+     ],
+     [
+      "難度",
+      "分級 2"
+     ],
+     [
+      "最高海拔",
+      "1900 公尺"
+     ],
+     [
+      "路程",
+      "一天"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Syakaro National Trail",
+    "items": [
+     [
+      "Length",
+      "22 km"
+     ],
+     [
+      "Difficulty",
+      "grade 2"
+     ],
+     [
+      "Highest point",
+      "1900 metres"
+     ],
+     [
+      "Duration",
+      "one day"
+     ]
+    ]
+   }
+  }
+ ]
+}

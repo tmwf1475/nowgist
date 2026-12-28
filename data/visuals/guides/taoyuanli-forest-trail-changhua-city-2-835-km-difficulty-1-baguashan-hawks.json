@@ -1,0 +1,50 @@
+{
+ "source": "e4bd5e5a84112aef",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "桃源里森林步道",
+    "items": [
+     [
+      "全長",
+      "2.835 公里"
+     ],
+     [
+      "難度",
+      "分級 1"
+     ],
+     [
+      "最高海拔",
+      "140 公尺"
+     ],
+     [
+      "路程",
+      "半天"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Taoyuanli Forest Trail",
+    "items": [
+     [
+      "Length",
+      "2.835 km"
+     ],
+     [
+      "Difficulty",
+      "grade 1"
+     ],
+     [
+      "Highest point",
+      "140 metres"
+     ],
+     [
+      "Duration",
+      "half a day"
+     ]
+    ]
+   }
+  }
+ ]
+}

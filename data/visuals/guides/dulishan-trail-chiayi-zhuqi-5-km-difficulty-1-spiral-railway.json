@@ -1,0 +1,50 @@
+{
+ "source": "96042f658f7ad9f9",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "獨立山步道",
+    "items": [
+     [
+      "全長",
+      "5 公里"
+     ],
+     [
+      "難度",
+      "分級 1"
+     ],
+     [
+      "最高海拔",
+      "816 公尺"
+     ],
+     [
+      "路程",
+      "半天"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Dulishan Trail",
+    "items": [
+     [
+      "Length",
+      "5 km"
+     ],
+     [
+      "Difficulty",
+      "grade 1"
+     ],
+     [
+      "Highest point",
+      "816 metres"
+     ],
+     [
+      "Duration",
+      "half a day"
+     ]
+    ]
+   }
+  }
+ ]
+}

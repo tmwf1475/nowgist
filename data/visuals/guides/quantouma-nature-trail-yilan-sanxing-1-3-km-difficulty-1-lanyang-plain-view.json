@@ -1,0 +1,50 @@
+{
+ "source": "0ccdd7f3a0f3efd6",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "拳頭姆自然步道",
+    "items": [
+     [
+      "全長",
+      "1.3 公里"
+     ],
+     [
+      "難度",
+      "分級 1"
+     ],
+     [
+      "最高海拔",
+      "310 公尺"
+     ],
+     [
+      "路程",
+      "半天"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Quantouma Nature Trail",
+    "items": [
+     [
+      "Length",
+      "1.3 km"
+     ],
+     [
+      "Difficulty",
+      "grade 1"
+     ],
+     [
+      "Highest point",
+      "310 metres"
+     ],
+     [
+      "Duration",
+      "half a day"
+     ]
+    ]
+   }
+  }
+ ]
+}

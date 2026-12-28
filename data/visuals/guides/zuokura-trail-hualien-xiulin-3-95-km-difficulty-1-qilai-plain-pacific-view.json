@@ -1,0 +1,50 @@
+{
+ "source": "29694aa0eaa86cee",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "佐倉步道",
+    "items": [
+     [
+      "全長",
+      "3.95 公里"
+     ],
+     [
+      "難度",
+      "分級 1"
+     ],
+     [
+      "最高海拔",
+      "490 公尺"
+     ],
+     [
+      "路程",
+      "3~4小時"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Zuokura Trail",
+    "items": [
+     [
+      "Length",
+      "3.95 km"
+     ],
+     [
+      "Difficulty",
+      "grade 1"
+     ],
+     [
+      "Highest point",
+      "490 metres"
+     ],
+     [
+      "Duration",
+      "3-4 hours"
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "source": "ed5c6c3079da80e9",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "嘉南雲峰步道",
+    "items": [
+     [
+      "全長",
+      "4.58 公里"
+     ],
+     [
+      "難度",
+      "分級 2"
+     ],
+     [
+      "最高海拔",
+      "1795 公尺"
+     ],
+     [
+      "路程",
+      "一天"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Jianan Yunfeng Trail",
+    "items": [
+     [
+      "Length",
+      "4.58 km"
+     ],
+     [
+      "Difficulty",
+      "grade 2"
+     ],
+     [
+      "Highest point",
+      "1795 metres"
+     ],
+     [
+      "Duration",
+      "one day"
+     ]
+    ]
+   }
+  }
+ ]
+}

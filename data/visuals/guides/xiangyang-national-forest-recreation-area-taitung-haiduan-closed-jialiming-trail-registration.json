@@ -1,0 +1,50 @@
+{
+ "source": "a46a83c48a512f2b",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "向陽國家森林遊樂區",
+    "items": [
+     [
+      "先確認",
+      "官網寫休園中"
+     ],
+     [
+      "登記",
+      "07:00-16:00 現場"
+     ],
+     [
+      "停車",
+      "沒有停車空間"
+     ],
+     [
+      "距離",
+      "嘉明湖步道 2.7 公里"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Xiangyang National Forest Recreation Area",
+    "items": [
+     [
+      "Check first",
+      "the website says closed"
+     ],
+     [
+      "Register",
+      "on site 07:00-16:00"
+     ],
+     [
+      "Parking",
+      "no parking space"
+     ],
+     [
+      "Distance",
+      "2.7 km of the Jialiming Trail"
+     ]
+    ]
+   }
+  }
+ ]
+}

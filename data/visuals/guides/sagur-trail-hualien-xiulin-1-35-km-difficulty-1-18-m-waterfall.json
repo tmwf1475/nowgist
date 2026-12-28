@@ -1,0 +1,50 @@
+{
+ "source": "903a6b565a5f31a3",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "撒固兒步道",
+    "items": [
+     [
+      "全長",
+      "1.35 公里"
+     ],
+     [
+      "難度",
+      "分級 1"
+     ],
+     [
+      "最高海拔",
+      "140 公尺"
+     ],
+     [
+      "路程",
+      "1~1.5小時"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Sagur Trail",
+    "items": [
+     [
+      "Length",
+      "1.35 km"
+     ],
+     [
+      "Difficulty",
+      "grade 1"
+     ],
+     [
+      "Highest point",
+      "140 metres"
+     ],
+     [
+      "Duration",
+      "1-1.5 hours"
+     ]
+    ]
+   }
+  }
+ ]
+}

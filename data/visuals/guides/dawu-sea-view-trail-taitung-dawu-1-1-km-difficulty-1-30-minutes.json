@@ -1,0 +1,50 @@
+{
+ "source": "a67bd56c9dc7187a",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "大武觀海步道",
+    "items": [
+     [
+      "全長",
+      "1.1 公里"
+     ],
+     [
+      "難度",
+      "分級 1"
+     ],
+     [
+      "最高海拔",
+      "40 公尺"
+     ],
+     [
+      "路程",
+      "半天"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Dawu Sea-View Trail",
+    "items": [
+     [
+      "Length",
+      "1.1 km"
+     ],
+     [
+      "Difficulty",
+      "grade 1"
+     ],
+     [
+      "Highest point",
+      "40 metres"
+     ],
+     [
+      "Duration",
+      "half a day"
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "source": "21a78a2921b331ff",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "龍麟山步道",
+    "items": [
+     [
+      "全長",
+      "2.3 公里"
+     ],
+     [
+      "難度",
+      "分級 1"
+     ],
+     [
+      "最高海拔",
+      "530 公尺"
+     ],
+     [
+      "路程",
+      "半天"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Longlinshan Trail",
+    "items": [
+     [
+      "Length",
+      "2.3 km"
+     ],
+     [
+      "Difficulty",
+      "grade 1"
+     ],
+     [
+      "Highest point",
+      "530 metres"
+     ],
+     [
+      "Duration",
+      "half a day"
+     ]
+    ]
+   }
+  }
+ ]
+}
