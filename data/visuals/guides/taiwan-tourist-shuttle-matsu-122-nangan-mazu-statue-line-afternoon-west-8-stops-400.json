@@ -1,0 +1,58 @@
+{
+ "source": "25e11c580a5c3aa3",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "南竿媽祖巨神像線（下午西線）",
+    "items": [
+     [
+      "馬港站",
+      "起點"
+     ],
+     [
+      "天后宮",
+      "沿途"
+     ],
+     [
+      "藍眼淚生態館",
+      "景點"
+     ],
+     [
+      "媽祖巨神像",
+      "景點"
+     ],
+     [
+      "介壽公車總站",
+      "終點"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Nangan Mazu Statue Line (afternoon west)",
+    "items": [
+     [
+      "Magang Station",
+      "start"
+     ],
+     [
+      "Tianhou Temple",
+      "on the way"
+     ],
+     [
+      "Blue Tears Ecology Center",
+      "sight"
+     ],
+     [
+      "Giant Mazu Statue",
+      "sight"
+     ],
+     [
+      "Jieshou Bus Terminal",
+      "terminus"
+     ]
+    ]
+   }
+  }
+ ]
+}

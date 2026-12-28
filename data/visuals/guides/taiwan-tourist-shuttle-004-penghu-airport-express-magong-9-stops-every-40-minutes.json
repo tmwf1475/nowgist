@@ -1,0 +1,50 @@
+{
+ "source": "fe5c35199d63d54d",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "004 澎湖空港快線",
+    "items": [
+     [
+      "馬公港",
+      "起點"
+     ],
+     [
+      "公車總站",
+      "沿途"
+     ],
+     [
+      "澎湖遊客中心",
+      "沿途"
+     ],
+     [
+      "澎湖機場站",
+      "終點"
+     ]
+    ]
+   },
+   "en": {
+    "title": "004 Penghu Airport Express",
+    "items": [
+     [
+      "Magong Port",
+      "start"
+     ],
+     [
+      "Bus Terminal",
+      "on the way"
+     ],
+     [
+      "Penghu Visitor Center",
+      "on the way"
+     ],
+     [
+      "Penghu Airport Stop",
+      "terminus"
+     ]
+    ]
+   }
+  }
+ ]
+}

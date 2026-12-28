@@ -1,0 +1,58 @@
+{
+ "source": "6b65d77a310dc7e9",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "502 小烏來線",
+    "items": [
+     [
+      "桃園總站",
+      "起點"
+     ],
+     [
+      "大溪老街",
+      "沿途"
+     ],
+     [
+      "慈湖",
+      "沿途"
+     ],
+     [
+      "角板山公園",
+      "梅園"
+     ],
+     [
+      "小烏來天空步道",
+      "終點"
+     ]
+    ]
+   },
+   "en": {
+    "title": "502 Xiaowulai Line",
+    "items": [
+     [
+      "Taoyuan Terminal",
+      "start"
+     ],
+     [
+      "Daxi Old Street",
+      "on the way"
+     ],
+     [
+      "Cihu",
+      "on the way"
+     ],
+     [
+      "Jiaobanshan Park",
+      "plum garden"
+     ],
+     [
+      "Xiaowulai Skywalk",
+      "terminus"
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "source": "9ad8130193381d77",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "金門 G 線金門大橋烈嶼線",
+    "items": [
+     [
+      "金城車站",
+      "起點"
+     ],
+     [
+      "金門大橋",
+      "湖下端下車導覽"
+     ],
+     [
+      "勇士堡、鐵漢堡",
+      "景點"
+     ],
+     [
+      "沙溪堡",
+      "景點"
+     ],
+     [
+      "回金城車站",
+      "環狀"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Kinmen Line G Kinmen Bridge-Lieyu Line",
+    "items": [
+     [
+      "Jincheng Station",
+      "start"
+     ],
+     [
+      "Kinmen Bridge",
+      "get off at the Huxia end for a tour"
+     ],
+     [
+      "Yongshi Fort, Tiehan Fort",
+      "sight"
+     ],
+     [
+      "Shaxi Fort",
+      "sight"
+     ],
+     [
+      "Back to Jincheng Station",
+      "loop"
+     ]
+    ]
+   }
+  }
+ ]
+}

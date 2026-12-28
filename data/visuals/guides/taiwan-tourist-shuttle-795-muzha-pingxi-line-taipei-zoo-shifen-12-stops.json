@@ -1,0 +1,58 @@
+{
+ "source": "fa02365999d8bdfc",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "795 木柵平溪線",
+    "items": [
+     [
+      "捷運動物園站",
+      "起點"
+     ],
+     [
+      "深坑老街",
+      "沿途"
+     ],
+     [
+      "平溪老街、菁桐",
+      "沿途"
+     ],
+     [
+      "十分老街",
+      "接近終點"
+     ],
+     [
+      "十分遊客中心",
+      "終點"
+     ]
+    ]
+   },
+   "en": {
+    "title": "795 Muzha-Pingxi Line",
+    "items": [
+     [
+      "Taipei Zoo MRT Station",
+      "start"
+     ],
+     [
+      "Shenkeng Old Street",
+      "on the way"
+     ],
+     [
+      "Pingxi Old Street, Jingtong",
+      "on the way"
+     ],
+     [
+      "Shifen Old Street",
+      "nearing the end"
+     ],
+     [
+      "Shifen Visitor Center",
+      "terminus"
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "source": "2fe8964672deca83",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "6936A 鹿港祈福快線",
+    "items": [
+     [
+      "高鐵臺中站",
+      "起點"
+     ],
+     [
+      "鹿港乘車處",
+      "沿途"
+     ],
+     [
+      "彰濱秀傳健康園區",
+      "沿途"
+     ],
+     [
+      "臺灣玻璃館",
+      "終點"
+     ]
+    ]
+   },
+   "en": {
+    "title": "6936A Lukang Qifu Express",
+    "items": [
+     [
+      "Taichung HSR Station",
+      "start"
+     ],
+     [
+      "Lukang boarding point",
+      "on the way"
+     ],
+     [
+      "Changbin Showchwan Health Park",
+      "on the way"
+     ],
+     [
+      "Taiwan Glass Gallery",
+      "terminus"
+     ]
+    ]
+   }
+  }
+ ]
+}

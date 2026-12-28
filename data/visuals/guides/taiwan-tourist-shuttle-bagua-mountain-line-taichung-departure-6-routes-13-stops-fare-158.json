@@ -1,0 +1,50 @@
+{
+ "source": "7b26d330705c04f7",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "八卦山線（臺中出發）",
+    "items": [
+     [
+      "高鐵臺中站",
+      "起點"
+     ],
+     [
+      "中興新村",
+      "沿途"
+     ],
+     [
+      "猴探井",
+      "景點"
+     ],
+     [
+      "受天宮",
+      "終點"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Bagua Mountain Line (from Taichung)",
+    "items": [
+     [
+      "Taichung HSR Station",
+      "start"
+     ],
+     [
+      "Zhongxing New Village",
+      "on the way"
+     ],
+     [
+      "Houtanjing",
+      "sight"
+     ],
+     [
+      "Shoutian Temple",
+      "terminus"
+     ]
+    ]
+   }
+  }
+ ]
+}

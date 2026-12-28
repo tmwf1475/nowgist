@@ -1,0 +1,58 @@
+{
+ "source": "0635dc60c94500e9",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "518A 牡丹四重溪線",
+    "items": [
+     [
+      "預約",
+      "週五到週日"
+     ],
+     [
+      "潮州轉運站",
+      "報到上車"
+     ],
+     [
+      "石門古戰場、四重溪",
+      "導覽"
+     ],
+     [
+      "看海美術館",
+      "景點"
+     ],
+     [
+      "回潮州轉運站",
+      "終點"
+     ]
+    ]
+   },
+   "en": {
+    "title": "518A Mudan Sichongxi Line",
+    "items": [
+     [
+      "Book",
+      "Friday to Sunday"
+     ],
+     [
+      "Chaozhou Transfer Station",
+      "check in and board"
+     ],
+     [
+      "Shimen Ancient Battlefield, Sichongxi",
+      "guided"
+     ],
+     [
+      "Kanhai Art Museum",
+      "sight"
+     ],
+     [
+      "Back to Chaozhou Transfer Station",
+      "terminus"
+     ]
+    ]
+   }
+  }
+ ]
+}

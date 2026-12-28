@@ -1,0 +1,58 @@
+{
+ "source": "5375e94af9da9833",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "6671 車埕線",
+    "items": [
+     [
+      "日月潭",
+      "起點"
+     ],
+     [
+      "月牙灣、水社壩",
+      "沿湖"
+     ],
+     [
+      "頭社、蛇窯",
+      "陶藝"
+     ],
+     [
+      "水里",
+      "沿途"
+     ],
+     [
+      "車埕",
+      "轉乘集集支線"
+     ]
+    ]
+   },
+   "en": {
+    "title": "6671 Checheng Line",
+    "items": [
+     [
+      "Sun Moon Lake",
+      "start"
+     ],
+     [
+      "Crescent Bay, Shuishe Dam",
+      "along the lake"
+     ],
+     [
+      "Toushe, Snake Kiln",
+      "pottery"
+     ],
+     [
+      "Shuili",
+      "on the way"
+     ],
+     [
+      "Checheng",
+      "change to the Jiji Branch Line"
+     ]
+    ]
+   }
+  }
+ ]
+}

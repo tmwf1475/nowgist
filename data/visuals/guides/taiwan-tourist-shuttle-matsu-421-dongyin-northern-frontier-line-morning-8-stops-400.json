@@ -1,0 +1,58 @@
+{
+ "source": "5c083491c74cc35f",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "東引國之北疆線（上午）",
+    "items": [
+     [
+      "東引鄉公所",
+      "起點"
+     ],
+     [
+      "東引燈塔",
+      "景點"
+     ],
+     [
+      "安東坑道",
+      "景點"
+     ],
+     [
+      "國之北疆",
+      "景點"
+     ],
+     [
+      "東引鄉公所",
+      "終點"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Dongyin Northern Frontier Line (morning)",
+    "items": [
+     [
+      "Dongyin Township Office",
+      "start"
+     ],
+     [
+      "Dongyin Lighthouse",
+      "sight"
+     ],
+     [
+      "Andong Tunnel",
+      "sight"
+     ],
+     [
+      "Northern Frontier",
+      "sight"
+     ],
+     [
+      "Dongyin Township Office",
+      "end"
+     ]
+    ]
+   }
+  }
+ ]
+}

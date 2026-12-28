@@ -1,0 +1,50 @@
+{
+ "source": "49f2723a1f49e721",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "304 洄瀾東海岸線",
+    "items": [
+     [
+      "花蓮轉運站",
+      "起點"
+     ],
+     [
+      "蕃薯寮遊憩區",
+      "第 2 站"
+     ],
+     [
+      "豐濱消防栓景觀台",
+      "第 3 站"
+     ],
+     [
+      "石梯坪",
+      "第 4 站"
+     ]
+    ]
+   },
+   "en": {
+    "title": "304 Hualien East Coast Line",
+    "items": [
+     [
+      "Hualien Bus Station",
+      "start"
+     ],
+     [
+      "Fanshuliao Recreation Area",
+      "stop 2"
+     ],
+     [
+      "Fengbin Fire Hydrant Viewing Platform",
+      "stop 3"
+     ],
+     [
+      "Shitiping",
+      "stop 4"
+     ]
+    ]
+   }
+  }
+ ]
+}

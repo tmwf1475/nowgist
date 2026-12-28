@@ -1,0 +1,58 @@
+{
+ "source": "8b8a06f7a191f946",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "金門 B 線古寧頭戰場線",
+    "items": [
+     [
+      "金城車站",
+      "起點"
+     ],
+     [
+      "光前廟",
+      "沿途"
+     ],
+     [
+      "古寧頭戰史館",
+      "景點"
+     ],
+     [
+      "慈湖三角堡",
+      "景點"
+     ],
+     [
+      "回金城車站",
+      "環狀"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Kinmen Line B Guningtou Battlefield Line",
+    "items": [
+     [
+      "Jincheng Station",
+      "start"
+     ],
+     [
+      "Guangqian Temple",
+      "on the way"
+     ],
+     [
+      "Guningtou War History Museum",
+      "sight"
+     ],
+     [
+      "Cihu Triangle Fort",
+      "sight"
+     ],
+     [
+      "Back to Jincheng Station",
+      "loop"
+     ]
+    ]
+   }
+  }
+ ]
+}

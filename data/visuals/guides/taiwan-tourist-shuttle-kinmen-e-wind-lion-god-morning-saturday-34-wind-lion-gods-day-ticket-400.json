@@ -1,0 +1,50 @@
+{
+ "source": "95ba9fa9c06f3036",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "金門 E 線風獅爺（上午）",
+    "items": [
+     [
+      "山外車站",
+      "起點"
+     ],
+     [
+      "瓊林、斗門",
+      "沿途"
+     ],
+     [
+      "呂厝、田墩",
+      "沿途"
+     ],
+     [
+      "回山外車站",
+      "環狀"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Kinmen Line E Wind Lion God (morning)",
+    "items": [
+     [
+      "Shanwai Station",
+      "start"
+     ],
+     [
+      "Qionglin, Doumen",
+      "on the way"
+     ],
+     [
+      "Lucuo, Tiandun",
+      "on the way"
+     ],
+     [
+      "Back to Shanwai Station",
+      "loop"
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "source": "96abc01bdcde7401",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "8101D 東部海岸線夜訪小野柳",
+    "items": [
+     [
+      "預約",
+      "須事先訂位"
+     ],
+     [
+      "臺東轉運站",
+      "出發"
+     ],
+     [
+      "渚橋、阿美民俗中心",
+      "午後沿途"
+     ],
+     [
+      "小野柳",
+      "夜間生態遊程"
+     ],
+     [
+      "回臺東轉運站",
+      "終點"
+     ]
+    ]
+   },
+   "en": {
+    "title": "8101D East Coast Line Night Visit to Xiaoyeliu",
+    "items": [
+     [
+      "Book",
+      "book in advance"
+     ],
+     [
+      "Taitung Transfer Station",
+      "depart"
+     ],
+     [
+      "Zhuqiao, Amis Folk Center",
+      "afternoon stops"
+     ],
+     [
+      "Xiaoyeliu",
+      "night ecology tour"
+     ],
+     [
+      "Back to Taitung Transfer Station",
+      "terminus"
+     ]
+    ]
+   }
+  }
+ ]
+}

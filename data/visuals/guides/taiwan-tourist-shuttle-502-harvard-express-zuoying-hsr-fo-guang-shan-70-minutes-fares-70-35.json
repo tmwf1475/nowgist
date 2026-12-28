@@ -1,0 +1,50 @@
+{
+ "source": "1c4e0dd6518350e6",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "502 哈佛快線",
+    "items": [
+     [
+      "高鐵左營站",
+      "起點"
+     ],
+     [
+      "國道 10 號",
+      "直達"
+     ],
+     [
+      "佛陀紀念館",
+      "沿途"
+     ],
+     [
+      "佛光山",
+      "終點"
+     ]
+    ]
+   },
+   "en": {
+    "title": "502 Harvard Express",
+    "items": [
+     [
+      "Zuoying HSR Station",
+      "start"
+     ],
+     [
+      "National Freeway 10",
+      "direct"
+     ],
+     [
+      "Buddha Memorial Center",
+      "on the way"
+     ],
+     [
+      "Fo Guang Shan",
+      "terminus"
+     ]
+    ]
+   }
+  }
+ ]
+}

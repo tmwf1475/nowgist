@@ -1,0 +1,58 @@
+{
+ "source": "4195a424119d8699",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "5805A 南庄線",
+    "items": [
+     [
+      "臺鐵竹南站東出口",
+      "起點"
+     ],
+     [
+      "頭份",
+      "沿途"
+     ],
+     [
+      "三灣",
+      "沿途"
+     ],
+     [
+      "南庄",
+      "老街"
+     ],
+     [
+      "南庄遊客中心",
+      "終點"
+     ]
+    ]
+   },
+   "en": {
+    "title": "5805A Nanzhuang Line",
+    "items": [
+     [
+      "Zhunan Station east exit",
+      "start"
+     ],
+     [
+      "Toufen",
+      "on the way"
+     ],
+     [
+      "Sanwan",
+      "on the way"
+     ],
+     [
+      "Nanzhuang",
+      "old street"
+     ],
+     [
+      "Nanzhuang Visitor Center",
+      "terminus"
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "source": "207b24be9e07e045",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "6883B 杉林溪線",
+    "items": [
+     [
+      "干城站",
+      "起點"
+     ],
+     [
+      "車籠埔斷層保存園區",
+      "沿途"
+     ],
+     [
+      "溪頭",
+      "沿途"
+     ],
+     [
+      "杉林溪",
+      "終點"
+     ]
+    ]
+   },
+   "en": {
+    "title": "6883B Shanlinxi Line",
+    "items": [
+     [
+      "Ganchen Station",
+      "start"
+     ],
+     [
+      "Chelungpu Fault Preservation Park",
+      "on the way"
+     ],
+     [
+      "Xitou",
+      "on the way"
+     ],
+     [
+      "Shanlinxi",
+      "terminus"
+     ]
+    ]
+   }
+  }
+ ]
+}

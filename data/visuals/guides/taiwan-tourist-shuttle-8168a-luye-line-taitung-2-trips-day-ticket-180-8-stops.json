@@ -1,0 +1,58 @@
+{
+ "source": "3c2873318ee2416d",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "8168A 縱谷鹿野線",
+    "items": [
+     [
+      "臺東轉運站",
+      "起點"
+     ],
+     [
+      "臺東火車站",
+      "沿途"
+     ],
+     [
+      "卑南遺址公園",
+      "景點"
+     ],
+     [
+      "原生應用植物園",
+      "景點"
+     ],
+     [
+      "鹿野高台",
+      "終點"
+     ]
+    ]
+   },
+   "en": {
+    "title": "8168A Rift Valley Luye Line",
+    "items": [
+     [
+      "Taitung Transfer Station",
+      "start"
+     ],
+     [
+      "Taitung Railway Station",
+      "on the way"
+     ],
+     [
+      "Beinan Site Park",
+      "sight"
+     ],
+     [
+      "Native Applied Plants Garden",
+      "sight"
+     ],
+     [
+      "Luye Highland",
+      "terminus"
+     ]
+    ]
+   }
+  }
+ ]
+}

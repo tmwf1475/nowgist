@@ -1,0 +1,58 @@
+{
+ "source": "f55f66b8a9337110",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "金門 C 線獅山民俗村線（週一）",
+    "items": [
+     [
+      "山外車站",
+      "起點"
+     ],
+     [
+      "沙美老街",
+      "沿途"
+     ],
+     [
+      "獅山砲陣地",
+      "景點"
+     ],
+     [
+      "山后民俗文化村",
+      "景點"
+     ],
+     [
+      "回山外車站",
+      "環狀"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Kinmen Line C Shishan Folk Village Line (Mondays)",
+    "items": [
+     [
+      "Shanwai Station",
+      "start"
+     ],
+     [
+      "Shamei Old Street",
+      "on the way"
+     ],
+     [
+      "Shishan Artillery Position",
+      "sight"
+     ],
+     [
+      "Shanhou Folk Culture Village",
+      "sight"
+     ],
+     [
+      "Back to Shanwai Station",
+      "loop"
+     ]
+    ]
+   }
+  }
+ ]
+}

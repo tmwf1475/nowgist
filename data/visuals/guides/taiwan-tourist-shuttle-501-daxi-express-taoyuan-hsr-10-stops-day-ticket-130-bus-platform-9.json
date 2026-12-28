@@ -1,0 +1,50 @@
+{
+ "source": "3ffcbd6a86336c7c",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "501 大溪快線",
+    "items": [
+     [
+      "高鐵桃園站",
+      "9 號月台"
+     ],
+     [
+      "大溪老街",
+      "沿途"
+     ],
+     [
+      "大溪陵寢",
+      "北橫遊客中心"
+     ],
+     [
+      "慈湖",
+      "終點"
+     ]
+    ]
+   },
+   "en": {
+    "title": "501 Daxi Express",
+    "items": [
+     [
+      "Taoyuan HSR Station",
+      "platform 9"
+     ],
+     [
+      "Daxi Old Street",
+      "on the way"
+     ],
+     [
+      "Daxi Mausoleum",
+      "North Cross-Island Visitor Center"
+     ],
+     [
+      "Cihu",
+      "terminus"
+     ]
+    ]
+   }
+  }
+ ]
+}

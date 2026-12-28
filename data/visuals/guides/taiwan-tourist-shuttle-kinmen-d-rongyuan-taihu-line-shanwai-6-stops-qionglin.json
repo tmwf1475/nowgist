@@ -1,0 +1,58 @@
+{
+ "source": "30f2e21186d1dc2d",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "金門 D 線榕園太湖線",
+    "items": [
+     [
+      "山外車站",
+      "起點"
+     ],
+     [
+      "八二三戰史館、榕園",
+      "沿途"
+     ],
+     [
+      "瓊林聚落",
+      "景點"
+     ],
+     [
+      "陳景蘭洋樓",
+      "景點"
+     ],
+     [
+      "回山外車站",
+      "環狀"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Kinmen Line D Rongyuan-Taihu Line",
+    "items": [
+     [
+      "Shanwai Station",
+      "start"
+     ],
+     [
+      "823 War History Museum, Rongyuan",
+      "on the way"
+     ],
+     [
+      "Qionglin Settlement",
+      "sight"
+     ],
+     [
+      "Chen Jinglan Western-style House",
+      "sight"
+     ],
+     [
+      "Back to Shanwai Station",
+      "loop"
+     ]
+    ]
+   }
+  }
+ ]
+}

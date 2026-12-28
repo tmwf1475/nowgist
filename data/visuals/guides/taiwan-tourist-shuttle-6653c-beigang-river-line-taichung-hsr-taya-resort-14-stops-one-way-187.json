@@ -1,0 +1,50 @@
+{
+ "source": "d37ca984987da993",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "6653C 北港溪線",
+    "items": [
+     [
+      "高鐵臺中站",
+      "起點"
+     ],
+     [
+      "草屯、工藝中心",
+      "沿途"
+     ],
+     [
+      "國姓",
+      "沿途"
+     ],
+     [
+      "泰雅渡假村",
+      "終點"
+     ]
+    ]
+   },
+   "en": {
+    "title": "6653C Beigang River Line",
+    "items": [
+     [
+      "Taichung HSR Station",
+      "start"
+     ],
+     [
+      "Caotun, Craft Center",
+      "on the way"
+     ],
+     [
+      "Guoxing",
+      "on the way"
+     ],
+     [
+      "Taya Resort",
+      "terminus"
+     ]
+    ]
+   }
+  }
+ ]
+}

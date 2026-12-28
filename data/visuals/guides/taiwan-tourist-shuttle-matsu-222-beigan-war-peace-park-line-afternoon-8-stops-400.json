@@ -1,0 +1,58 @@
+{
+ "source": "988747285bc05543",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "北竿戰爭和平公園線（下午）",
+    "items": [
+     [
+      "塘岐站",
+      "起點"
+     ],
+     [
+      "戰爭和平公園",
+      "景點"
+     ],
+     [
+      "壁山觀景台",
+      "景點"
+     ],
+     [
+      "芹壁聚落",
+      "景點"
+     ],
+     [
+      "塘岐站",
+      "終點"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Beigan War and Peace Park Line (afternoon)",
+    "items": [
+     [
+      "Tangqi Station",
+      "start"
+     ],
+     [
+      "War and Peace Park",
+      "sight"
+     ],
+     [
+      "Bishan Viewing Platform",
+      "sight"
+     ],
+     [
+      "Qinbi Settlement",
+      "sight"
+     ],
+     [
+      "Tangqi Station",
+      "end"
+     ]
+    ]
+   }
+  }
+ ]
+}

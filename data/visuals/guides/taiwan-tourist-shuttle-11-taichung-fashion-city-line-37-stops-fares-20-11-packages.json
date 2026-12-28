@@ -1,0 +1,58 @@
+{
+ "source": "b8ca111ca5fe4c37",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "11 臺中時尚城中城線",
+    "items": [
+     [
+      "臺中轉運中心",
+      "起點"
+     ],
+     [
+      "臺中州廳、大墩文化中心",
+      "西區"
+     ],
+     [
+      "美術館、草悟道",
+      "沿途"
+     ],
+     [
+      "科學博物館、中山堂",
+      "沿途"
+     ],
+     [
+      "回臺中轉運中心",
+      "環狀"
+     ]
+    ]
+   },
+   "en": {
+    "title": "11 Taichung Fashion City Line",
+    "items": [
+     [
+      "Taichung Transfer Center",
+      "start"
+     ],
+     [
+      "Prefecture Hall, Dadun Cultural Center",
+      "west side"
+     ],
+     [
+      "Art Museum, Calligraphy Greenway",
+      "on the way"
+     ],
+     [
+      "Science Museum, Zhongshan Hall",
+      "on the way"
+     ],
+     [
+      "Back to Taichung Transfer Center",
+      "loop"
+     ]
+    ]
+   }
+  }
+ ]
+}

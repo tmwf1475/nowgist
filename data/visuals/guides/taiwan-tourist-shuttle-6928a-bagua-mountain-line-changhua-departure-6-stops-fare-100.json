@@ -1,0 +1,50 @@
+{
+ "source": "b9d38c8966284900",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "6928A 八卦山線（彰化出發）",
+    "items": [
+     [
+      "南投",
+      "起點"
+     ],
+     [
+      "松柏嶺",
+      "沿途"
+     ],
+     [
+      "田中火車站",
+      "沿途"
+     ],
+     [
+      "高鐵彰化站",
+      "終點"
+     ]
+    ]
+   },
+   "en": {
+    "title": "6928A Bagua Mountain Line (from Changhua)",
+    "items": [
+     [
+      "Nantou",
+      "start"
+     ],
+     [
+      "Songbailing",
+      "on the way"
+     ],
+     [
+      "Tianzhong Railway Station",
+      "on the way"
+     ],
+     [
+      "Changhua HSR Station",
+      "terminus"
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "source": "2a4a4a2b41a126d3",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "莒光西莒坤坵沙灘線",
+    "items": [
+     [
+      "青帆港",
+      "起點"
+     ],
+     [
+      "菜浦澳",
+      "景點"
+     ],
+     [
+      "陳元帥廟",
+      "沿途"
+     ],
+     [
+      "坤坵與蛇島",
+      "景點"
+     ],
+     [
+      "青帆港",
+      "終點"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Juguang West Kunqiu Beach Line",
+    "items": [
+     [
+      "Qingfan Port",
+      "start"
+     ],
+     [
+      "Caipu Bay",
+      "sight"
+     ],
+     [
+      "Chen Yuanshuai Temple",
+      "on the way"
+     ],
+     [
+      "Kunqiu and Snake Island",
+      "sight"
+     ],
+     [
+      "Qingfan Port",
+      "end"
+     ]
+    ]
+   }
+  }
+ ]
+}

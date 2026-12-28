@@ -1,0 +1,58 @@
+{
+ "source": "f31a98262fc92173",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "8101B 東部海岸線藝術行旅",
+    "items": [
+     [
+      "預約",
+      "須事先訂位"
+     ],
+     [
+      "臺東火車站",
+      "出發"
+     ],
+     [
+      "阿美族民俗中心",
+      "沿途"
+     ],
+     [
+      "江賢二藝術園區",
+      "景點"
+     ],
+     [
+      "回臺東轉運站",
+      "終點"
+     ]
+    ]
+   },
+   "en": {
+    "title": "8101B East Coast Line Art Trip",
+    "items": [
+     [
+      "Book",
+      "book in advance"
+     ],
+     [
+      "Taitung Railway Station",
+      "depart"
+     ],
+     [
+      "Amis Folk Center",
+      "on the way"
+     ],
+     [
+      "Chiang Hsien-Er Art Park",
+      "sight"
+     ],
+     [
+      "Back to Taitung Transfer Station",
+      "terminus"
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "source": "608eb5fe5ac7757b",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "98 府城台江線",
+    "items": [
+     [
+      "臺南轉運站",
+      "起點"
+     ],
+     [
+      "孔廟附近、赤崁樓",
+      "市區"
+     ],
+     [
+      "安平古堡",
+      "安平"
+     ],
+     [
+      "四草",
+      "延駛班次"
+     ],
+     [
+      "七股鹽山",
+      "終點"
+     ]
+    ]
+   },
+   "en": {
+    "title": "98 Fucheng-Taijiang Line",
+    "items": [
+     [
+      "Tainan Transfer Station",
+      "start"
+     ],
+     [
+      "Near the Confucius Temple, Chihkan Tower",
+      "city area"
+     ],
+     [
+      "Anping Old Fort",
+      "Anping"
+     ],
+     [
+      "Sicao",
+      "extended trips"
+     ],
+     [
+      "Qigu Salt Mountain",
+      "terminus"
+     ]
+    ]
+   }
+  }
+ ]
+}

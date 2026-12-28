@@ -1,0 +1,50 @@
+{
+ "source": "7f7d035a9cbd04d1",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "金門 E 線風獅爺（下午）",
+    "items": [
+     [
+      "山外車站",
+      "起點"
+     ],
+     [
+      "陽翟、西吳",
+      "沿途"
+     ],
+     [
+      "沙美、后浦頭",
+      "沿途"
+     ],
+     [
+      "回山外車站",
+      "環狀"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Kinmen Line E Wind Lion God (afternoon)",
+    "items": [
+     [
+      "Shanwai Station",
+      "start"
+     ],
+     [
+      "Yangzhai, Xiwu",
+      "on the way"
+     ],
+     [
+      "Shamei, Houpu Head",
+      "on the way"
+     ],
+     [
+      "Back to Shanwai Station",
+      "loop"
+     ]
+    ]
+   }
+  }
+ ]
+}

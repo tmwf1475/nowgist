@@ -1,0 +1,58 @@
+{
+ "source": "bea6340d91ba8de7",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "清境線 6664、6658、6659",
+    "items": [
+     [
+      "埔里總站",
+      "起點"
+     ],
+     [
+      "霧社",
+      "沿途"
+     ],
+     [
+      "清境農場旅服中心",
+      "6664 到這一帶"
+     ],
+     [
+      "松崗",
+      "6659 終點"
+     ],
+     [
+      "翠峰",
+      "6658 終點"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Qingjing Line 6664, 6658, 6659",
+    "items": [
+     [
+      "Puli Main Station",
+      "start"
+     ],
+     [
+      "Wushe",
+      "on the way"
+     ],
+     [
+      "Qingjing Farm Visitor Service Center",
+      "6664 area"
+     ],
+     [
+      "Songgang",
+      "6659 ends"
+     ],
+     [
+      "Cuifeng",
+      "6658 ends"
+     ]
+    ]
+   }
+  }
+ ]
+}
