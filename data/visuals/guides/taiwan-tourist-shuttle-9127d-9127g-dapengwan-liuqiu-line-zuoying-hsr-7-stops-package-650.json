@@ -1,0 +1,50 @@
+{
+ "source": "8708fdccfa0528da",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "大鵬灣琉球線",
+    "items": [
+     [
+      "高鐵左營站",
+      "起點"
+     ],
+     [
+      "東琉線碼頭站",
+      "轉乘東琉線船班"
+     ],
+     [
+      "東港轉運站",
+      "沿途"
+     ],
+     [
+      "大鵬灣遊客中心",
+      "終點"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Dapengwan-Liuqiu Line",
+    "items": [
+     [
+      "Zuoying HSR Station",
+      "start"
+     ],
+     [
+      "Dongliu Line Pier Stop",
+      "change to the Dongliu Line ferry"
+     ],
+     [
+      "Donggang Transfer Station",
+      "on the way"
+     ],
+     [
+      "Dapengwan Visitor Center",
+      "terminus"
+     ]
+    ]
+   }
+  }
+ ]
+}
