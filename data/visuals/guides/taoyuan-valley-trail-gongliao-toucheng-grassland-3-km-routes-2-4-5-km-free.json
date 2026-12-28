@@ -1,0 +1,50 @@
+{
+ "source": "a73333d8c99b7f96",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "桃源谷步道",
+    "items": [
+     [
+      "看官網",
+      "全年開放、免費參觀"
+     ],
+     [
+      "內寮線",
+      "單程約 2 公里"
+     ],
+     [
+      "草嶺線",
+      "單程約 4.5 公里"
+     ],
+     [
+      "大溪線",
+      "單程約 5 公里"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Taoyuan Valley Trail",
+    "items": [
+     [
+      "Check the website",
+      "open all year, free"
+     ],
+     [
+      "Neiliao route",
+      "about 2 km one way"
+     ],
+     [
+      "Caoling route",
+      "about 4.5 km one way"
+     ],
+     [
+      "Daxi route",
+      "about 5 km one way"
+     ]
+    ]
+   }
+  }
+ ]
+}

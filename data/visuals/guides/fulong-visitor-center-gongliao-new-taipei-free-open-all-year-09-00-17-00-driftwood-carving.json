@@ -1,0 +1,50 @@
+{
+ "source": "11cc42e3796da9be",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "福隆遊客中心",
+    "items": [
+     [
+      "看官網",
+      "全年開放 09:00-17:00"
+     ],
+     [
+      "電話",
+      "886-2-24991210"
+     ],
+     [
+      "展館",
+      "原木再生緣木雕展示館"
+     ],
+     [
+      "搭車",
+      "台灣好行 856 福隆站"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Fulong Visitor Center",
+    "items": [
+     [
+      "Check the website",
+      "open all year 09:00-17:00"
+     ],
+     [
+      "Telephone",
+      "886-2-24991210"
+     ],
+     [
+      "Exhibit",
+      "recycled-log wood-carving hall"
+     ],
+     [
+      "Take the bus",
+      "Shuttle 856 to Fulong Station"
+     ]
+    ]
+   }
+  }
+ ]
+}
