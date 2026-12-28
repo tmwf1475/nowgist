@@ -1,0 +1,50 @@
+{
+ "source": "f9c8ec0f12e72f21",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "安通越嶺道：西段",
+    "items": [
+     [
+      "全長",
+      "2.065 公里"
+     ],
+     [
+      "難度",
+      "分級 1"
+     ],
+     [
+      "最高海拔",
+      "910 公尺"
+     ],
+     [
+      "路程",
+      "2~3小時"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Antong Crossing Trail: West Section",
+    "items": [
+     [
+      "Length",
+      "2.065 km"
+     ],
+     [
+      "Difficulty",
+      "grade 1"
+     ],
+     [
+      "Highest point",
+      "910 metres"
+     ],
+     [
+      "Duration",
+      "2-3 hours"
+     ]
+    ]
+   }
+  }
+ ]
+}

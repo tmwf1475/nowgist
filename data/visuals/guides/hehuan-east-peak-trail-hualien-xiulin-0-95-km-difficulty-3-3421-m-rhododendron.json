@@ -1,0 +1,50 @@
+{
+ "source": "8afc1e2a0d4aa228",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "合歡東峰步道",
+    "items": [
+     [
+      "全長",
+      "0.95 公里"
+     ],
+     [
+      "難度",
+      "分級 3"
+     ],
+     [
+      "最高海拔",
+      "3421 公尺"
+     ],
+     [
+      "路程",
+      "半天"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Hehuan East Peak Trail",
+    "items": [
+     [
+      "Length",
+      "0.95 km"
+     ],
+     [
+      "Difficulty",
+      "grade 3"
+     ],
+     [
+      "Highest point",
+      "3421 metres"
+     ],
+     [
+      "Duration",
+      "half a day"
+     ]
+    ]
+   }
+  }
+ ]
+}

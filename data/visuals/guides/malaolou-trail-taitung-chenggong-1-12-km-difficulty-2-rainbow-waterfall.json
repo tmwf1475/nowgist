@@ -1,0 +1,50 @@
+{
+ "source": "5f8d3bf2d82f7f4e",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "麻荖漏步道",
+    "items": [
+     [
+      "全長",
+      "1.12 公里"
+     ],
+     [
+      "難度",
+      "分級 2"
+     ],
+     [
+      "最高海拔",
+      "550 公尺"
+     ],
+     [
+      "路程",
+      "半天"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Malaolou Trail",
+    "items": [
+     [
+      "Length",
+      "1.12 km"
+     ],
+     [
+      "Difficulty",
+      "grade 2"
+     ],
+     [
+      "Highest point",
+      "550 metres"
+     ],
+     [
+      "Duration",
+      "half a day"
+     ]
+    ]
+   }
+  }
+ ]
+}
