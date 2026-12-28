@@ -1,0 +1,50 @@
+{
+ "source": "8e034f0561eca916",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "大霸尖山登山步道",
+    "items": [
+     [
+      "全長",
+      "11.8 公里"
+     ],
+     [
+      "難度",
+      "分級 6"
+     ],
+     [
+      "最高海拔",
+      "3380 公尺"
+     ],
+     [
+      "路程",
+      "一天以上"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Dabajian Mountain Trail",
+    "items": [
+     [
+      "Length",
+      "11.8 km"
+     ],
+     [
+      "Difficulty",
+      "grade 6"
+     ],
+     [
+      "Highest point",
+      "3380 metres"
+     ],
+     [
+      "Duration",
+      "more than one day"
+     ]
+    ]
+   }
+  }
+ ]
+}

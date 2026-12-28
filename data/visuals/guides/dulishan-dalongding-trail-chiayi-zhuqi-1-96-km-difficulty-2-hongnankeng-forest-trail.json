@@ -1,0 +1,50 @@
+{
+ "source": "41825d2d4419d6d9",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "獨立山－大巃頂步道",
+    "items": [
+     [
+      "全長",
+      "1.96 公里"
+     ],
+     [
+      "難度",
+      "分級 2"
+     ],
+     [
+      "最高海拔",
+      "1190 公尺"
+     ],
+     [
+      "路程",
+      "一天"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Dulishan-Dalongding Trail",
+    "items": [
+     [
+      "Length",
+      "1.96 km"
+     ],
+     [
+      "Difficulty",
+      "grade 2"
+     ],
+     [
+      "Highest point",
+      "1190 metres"
+     ],
+     [
+      "Duration",
+      "one day"
+     ]
+    ]
+   }
+  }
+ ]
+}

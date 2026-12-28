@@ -1,0 +1,50 @@
+{
+ "source": "982acfb472e42379",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "馬那邦山登山步道",
+    "items": [
+     [
+      "全長",
+      "4.2 公里"
+     ],
+     [
+      "難度",
+      "分級 2"
+     ],
+     [
+      "最高海拔",
+      "1406 公尺"
+     ],
+     [
+      "路程",
+      "一天"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Manabang Mountain Trail",
+    "items": [
+     [
+      "Length",
+      "4.2 km"
+     ],
+     [
+      "Difficulty",
+      "grade 2"
+     ],
+     [
+      "Highest point",
+      "1406 metres"
+     ],
+     [
+      "Duration",
+      "one day"
+     ]
+    ]
+   }
+  }
+ ]
+}
