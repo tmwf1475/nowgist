@@ -1,0 +1,50 @@
+{
+ "source": "320b35f79bcd9b2e",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "菱波官田線",
+    "items": [
+     [
+      "新營站",
+      "起點"
+     ],
+     [
+      "烏山頭水庫",
+      "沿途"
+     ],
+     [
+      "官田遊客中心",
+      "沿途"
+     ],
+     [
+      "善化轉運站",
+      "終點"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Lingbo-Guantian Line",
+    "items": [
+     [
+      "Xinying Station",
+      "start"
+     ],
+     [
+      "Wushantou Reservoir",
+      "on the way"
+     ],
+     [
+      "Guantian Visitor Center",
+      "on the way"
+     ],
+     [
+      "Shanhua Transfer Station",
+      "terminus"
+     ]
+    ]
+   }
+  }
+ ]
+}
