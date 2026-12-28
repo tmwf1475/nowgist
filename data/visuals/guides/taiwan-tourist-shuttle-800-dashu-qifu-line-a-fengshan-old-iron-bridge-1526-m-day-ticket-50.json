@@ -1,0 +1,58 @@
+{
+ "source": "9cf8b124f43faf05",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "800 大樹祈福線 A",
+    "items": [
+     [
+      "臺鐵鳳山站",
+      "起點"
+     ],
+     [
+      "九曲堂站",
+      "鳳梨工場"
+     ],
+     [
+      "舊鐵橋溼地",
+      "三和瓦窯"
+     ],
+     [
+      "佛光山",
+      "沿途"
+     ],
+     [
+      "佛陀紀念館",
+      "終點"
+     ]
+    ]
+   },
+   "en": {
+    "title": "800 Dashu Prayer Line A",
+    "items": [
+     [
+      "Fengshan Station",
+      "start"
+     ],
+     [
+      "Jiuqutang Station",
+      "pineapple factory"
+     ],
+     [
+      "Old Iron Bridge Wetland",
+      "Sanhe Tile Kiln"
+     ],
+     [
+      "Fo Guang Shan",
+      "on the way"
+     ],
+     [
+      "Buddha Memorial Center",
+      "terminus"
+     ]
+    ]
+   }
+  }
+ ]
+}

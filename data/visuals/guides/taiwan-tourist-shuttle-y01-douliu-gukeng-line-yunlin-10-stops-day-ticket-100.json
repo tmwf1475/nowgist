@@ -1,0 +1,58 @@
+{
+ "source": "7bac11bb6a7e347b",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "Y01 斗六古坑線",
+    "items": [
+     [
+      "臺鐵斗六站",
+      "後站右前方等候"
+     ],
+     [
+      "雲中街",
+      "咖啡"
+     ],
+     [
+      "古坑綠色隧道",
+      "沿途"
+     ],
+     [
+      "劍湖山世界",
+      "遊樂園"
+     ],
+     [
+      "華山咖啡大街",
+      "終點"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Y01 Douliu-Gukeng Line",
+    "items": [
+     [
+      "Douliu Station",
+      "wait at right front of the rear exit"
+     ],
+     [
+      "Yunzhong Street",
+      "coffee"
+     ],
+     [
+      "Gukeng Green Tunnel",
+      "on the way"
+     ],
+     [
+      "Janfusun Fancyworld",
+      "amusement park"
+     ],
+     [
+      "Huashan Coffee Street",
+      "terminus"
+     ]
+    ]
+   }
+  }
+ ]
+}
