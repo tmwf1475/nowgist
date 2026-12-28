@@ -2,7 +2,8 @@
 import Quote from '../Quote.astro';
 import { quoteMap } from '../../lib/quote-en';
 import { jsonForScript, t, type Locale } from '../../lib/i18n';
-import { loadPlans } from '../../lib/plans';
+import { plansFor } from '../../lib/localized';
+import { sitePrefix } from '../../lib/guides-href';
 import { INFO, RULES, SOURCE_URLS as U } from '../../lib/maternity';
 interface Props { locale: Locale }
 const { locale } = Astro.props;
@@ -57,7 +58,7 @@ const i18n = {
 };
 const isEn = locale === 'en';
 const zhLink = isEn ? 'zh-Hant-TW' : undefined;
-const hasBirthPlan = !isEn && loadPlans().some((p) => p.id === 'birth');
+const hasBirthPlan = plansFor(locale).some((p) => p.id === 'birth');
 ---
 <h1>{s.heading}</h1>
 <p>{s.intro}<strong>{s.privacy}</strong></p>
@@ -110,7 +111,7 @@ const hasBirthPlan = !isEn && loadPlans().some((p) => p.id === 'birth');
   </fieldset>
 </form>
 <p class="notice">{s.disclaimer}</p>
-{hasBirthPlan && <p><a href="/zh-tw/plan/birth/">{s.planLink}</a></p>}
+{hasBirthPlan && <p><a href={`${sitePrefix(locale)}/plan/birth/`}>{s.planLink}</a></p>}
 <section>
   <h2>{s.infoHeading}</h2>
   <p>{s.timeLimitM}</p>
@@ -124,7 +125,7 @@ const hasBirthPlan = !isEn && loadPlans().some((p) => p.id === 'birth');
 </section>
 <section class="notice">
   <h2>{s.amendHeading}</h2>
-  <p>{s.amendText}</p>
+  <p>{s.amendText} <a href="https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=N0050021">{isEn ? 'Effective date and amendment history' : '查施行日與修法沿革'}</a></p>
   <blockquote><Quote q={s.amendQuote} locale={locale} /></blockquote>
   <p>{s.amendMore}</p>
 </section>

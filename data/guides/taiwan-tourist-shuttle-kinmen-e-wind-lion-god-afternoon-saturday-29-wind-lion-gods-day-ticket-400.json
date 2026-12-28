@@ -14,13 +14,39 @@
  ],
  "sections": [
   {
-   "heading": "路線簡介",
+   "heading": "從山外車站出發，兩班怎麼選？",
    "blocks": [
     {
-     "type": "p",
-     "text": "官網寫，台灣好行金門E線風獅爺主題下午路線為週六行駛的郵輪式公車，串聯金門特色風獅爺，下午行程可參觀29尊。旅客可透過主題遊程認識金門風獅爺文化。",
+     "type": "table",
+     "head": [
+      "班次",
+      "表定出發",
+      "表定回站"
+     ],
+     "rows": [
+      [
+       "上午",
+       "08:25",
+       "12:05"
+      ],
+      [
+       "下午",
+       "13:25",
+       "17:15"
+      ]
+     ],
      "sources": [
-      "tr38"
+      "am",
+      "pm"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "想看沙美或陽翟，可從下方下午站表核對。如果傍晚還要轉車，請從表定回站時間往後留出緩衝。",
+     "sources": [
+      "tr38",
+      "am",
+      "pm"
      ]
     }
    ]
@@ -67,13 +93,6 @@
       "路線、發車時間與乘車地點請洽金門縣公共車船管理處，服務電話 082-332814、0800-822823。"
      ],
      "ordered": false,
-     "sources": [
-      "tr38"
-     ]
-    },
-    {
-     "type": "warn",
-     "text": "官網沒有寫的項目（例如時刻表中的班距與首末班時間），本文不猜。",
      "sources": [
       "tr38"
      ]
@@ -148,11 +167,29 @@
     "本券為不記名，遺失恕無法掛失及補發",
     "有關金門台灣好行路線、發車時間及乘車地點等資訊，請詳洽金門縣公共車船管理處，服務電話082-332814、0800-822823"
    ]
+  },
+  {
+   "id": "am",
+   "name": "台灣好行：上午時刻表",
+   "url": "https://www.taiwantrip.com.tw/Frontend/Route/Schedule?routeId=R0037",
+   "official": true,
+   "quotes": [
+    "08:25",
+    "12:05"
+   ]
+  },
+  {
+   "id": "pm",
+   "name": "台灣好行：下午時刻表",
+   "url": "https://www.taiwantrip.com.tw/Frontend/Route/Schedule?routeId=R0038",
+   "official": true,
+   "quotes": [
+    "13:25",
+    "17:15"
+   ]
   }
  ],
  "related": [
-  "taiwan-tourist-shuttle-kinmen-e-wind-lion-god-morning-saturday-34-wind-lion-gods-day-ticket-400",
-  "taiwan-tourist-shuttle-kinmen-d-rongyuan-taihu-line-shanwai-6-stops-qionglin",
-  "taiwan-tourist-shuttle-kinmen-c-shishan-folk-village-line-shanwai-8-stops-monday"
+  "taiwan-tourist-shuttle-kinmen-e-wind-lion-god-morning-saturday-34-wind-lion-gods-day-ticket-400"
  ]
 }

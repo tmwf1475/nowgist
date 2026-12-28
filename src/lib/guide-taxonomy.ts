@@ -167,15 +167,29 @@ export const FEATURED_SLUGS = [
 
 interface Related { slug: string; region: string; topic?: Topic; related: string[] }
 
-/** Further reading: same destination first (same topic ahead), then same topic elsewhere. */
-export function moreLike<T extends Related>(g: T, all: readonly T[], limit = 6): T[] {
+export const localDestination = (id: string) => ['taipei', 'new-taipei', 'taichung', 'tainan', 'kaohsiung', 'taiwan-sights'].includes(id);
+
+// Slugs are shared across languages. Generic route words and fare numbers
+// should not connect unrelated trips on different islands.
+const common = new Set('taiwan tourist shuttle line route stops day ticket pass fare fares hours open free rules transport time morning afternoon taipei new tainan taichung kaohsiung trail difficulty tickets from how when what the with and for'.split(' '));
+const terms = (slug: string) => new Set(slug.split('-').filter(w => w.length > 2 && !common.has(w) && !/^\d+$/.test(w)));
+
+export function moreLike<T extends Related>(g: T, all: readonly T[], limit = 4): T[] {
   const skip = new Set([g.slug, ...g.related]);
   const dest = destinationOf(g.region).id;
-  const score = (x: T) => (!isLife(g) && destinationOf(x.region).id === dest ? 2 : 0) + (topicOf(x) === topicOf(g) ? 1 : 0);
-  return all
-    .filter((x) => !skip.has(x.slug) && isLife(x) === isLife(g) && score(x) > 0)
-    .sort((a, b) => score(b) - score(a) || a.slug.localeCompare(b.slug))
-    .slice(0, limit);
+  const words = terms(g.slug);
+  const local = localDestination(dest);
+  return all.flatMap(x => {
+    if (skip.has(x.slug) || isLife(x) !== isLife(g)) return [];
+    const other = destinationOf(x.region).id;
+    if (local !== localDestination(other)) return [];
+    const overlap = [...terms(x.slug)].filter(w => words.has(w)).length;
+    const sameTopic = topicOf(x) === topicOf(g);
+    if (local && !overlap && (dest === 'taiwan-sights' || other !== dest)) return [];
+    if (isLife(g) && words.size && !overlap) return [];
+    const score = Math.min(overlap, 4) * 2 + (!isLife(g) && other === dest ? 10 : 0) + Number(sameTopic);
+    return score ? [{ x, score }] : [];
+  }).sort((a,b) => b.score - a.score || a.x.slug.localeCompare(b.x.slug)).slice(0,limit).map(({ x }) => x);
 }
 
 export const META_MAX_CHARS = 110;

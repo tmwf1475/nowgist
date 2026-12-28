@@ -5,7 +5,7 @@ import { countyName, labels } from '../../lib/labels';
 import { subsidiesFor } from '../../lib/localized';
 import { COUNTY_SLUGS } from '../../lib/nav';
 import { COUNTIES } from '../../lib/schema';
-import { byCategory } from '../../lib/browse';
+import { byCategory, byCounty } from '../../lib/browse';
 import { sitePrefix } from '../../lib/guides-href';
 import type { Locale } from '../../lib/i18n';
 
@@ -24,7 +24,8 @@ const L = {
     ? <p>{all.length} subsidies from the Taiwan government and local governments. Use the search box above or the <a href={`${base}/check/`}>eligibility check</a>.</p>
     : <p>共 {all.length} 筆。也可以用上方搜尋框，或<a href={`${base}/check/`}>資格檢查</a>。</p>}
   <h2 id="counties">{L.counties}</h2>
-  <p>{COUNTIES.map((c) => <a href={`${base}/county/${COUNTY_SLUGS[c]}/`}>{countyName(c, locale)}</a>).flatMap((a, i) => (i === 0 ? [a] : [L.sep, a]))}</p>
+  <p>{locale === 'en' ? 'Only areas with local listings are shown. For other areas, check the national programs below.' : '這裡只列出已收錄地方補助的縣市。其他縣市的居民也可以查看下方的全國方案。'}</p>
+  <p>{COUNTIES.filter(c => byCounty(all, c).length > 0).map((c) => <a href={`${base}/county/${COUNTY_SLUGS[c]}/`}>{countyName(c, locale)}</a>).flatMap((a, i) => (i === 0 ? [a] : [L.sep, a]))}</p>
   {Object.entries(labels(locale).category).map(([key, label]) => (
     <section>
       <h2><a href={`${base}/category/${key}/`}>{label}</a></h2>

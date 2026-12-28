@@ -1,5 +1,6 @@
 ---
 import Quote from '../Quote.astro';
+import NextSteps from '../NextSteps.astro';
 import Visuals from '../Visuals.astro';
 import Base from '../../layouts/Base.astro';
 import { labels } from '../../lib/labels';
@@ -8,7 +9,7 @@ import { ageQuotes, eligibilitySentences, lawChangeNotices, noEligibilityText, s
 import { sitePrefix } from '../../lib/guides-href';
 import type { Locale } from '../../lib/i18n';
 
-interface Props { locale: Locale; s: SubsidyView; title: string; noAlternate?: boolean }
+interface Props { locale: Locale; s: SubsidyView; title: string; noAlternate?: boolean; planIds: string[] }
 const { locale, s, title, noAlternate } = Astro.props;
 const en = locale === 'en';
 const who = eligibilitySentences(s, locale);
@@ -33,14 +34,15 @@ const L = {
 }[locale];
 const reportUrl = `mailto:contact@nowgist.com?subject=${encodeURIComponent(L.issue + s.name)}`;
 ---
-<Base title={title} description={subsidyDescription(s, locale)} locale={locale} noAlternate={noAlternate}>
-  <p><a href={`${sitePrefix(locale)}/`}>{L.back}</a></p>
+<Base title={title} description={subsidyDescription(s, locale)} locale={locale} noAlternate={noAlternate} ads={!s.expired && !s.stale}>
+  <p><a href={`${sitePrefix(locale)}/subsidies/`}>{L.back}</a></p>
   <h1>{s.name} {s.expired && <span class="badge">{L.closed}</span>}</h1>
   <p>{labels(locale).category[s.category]}{L.agency}{s.agency}</p>
 
   {s.stale && <p class="notice">{L.stale}</p>}
 
   <p>{s.summary}</p>
+  <NextSteps locale={locale} slug={s.id} planIds={Astro.props.planIds} subsidy />
   <Visuals kind="subsidies" id={s.id} locale={locale} />
   <h2>{L.who}</h2>
   {who.length + quotedAges.length > 0 ? (
@@ -55,6 +57,7 @@ const reportUrl = `mailto:contact@nowgist.com?subject=${encodeURIComponent(L.iss
     <aside class="notice law-change">
       <h3>{L.notice}</h3>
       {notices.map((n) => <p>{n}</p>)}
+      {['early-reemployment-bonus','parental-leave-allowance','unemployment-benefit'].includes(s.id) && <a href="https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=N0050021">{en ? 'Employment Insurance Act: effective date' : '就業保險法沿革與施行日期'}</a>}
     </aside>
   )}
   <h2>{L.amount}</h2>

@@ -68,7 +68,7 @@ const base = sitePrefix(locale);
           a.href = h.url;
           const places = h.counties.join(en ? ', ' : '、');
           const label = places === '' ? h.name : en ? `${h.name} (${places})` : `${h.name}（${places}）`;
-          const kind = h.type === 'guide' ? (en ? 'Guide' : '攻略') : en ? 'Subsidy' : '補助';
+          const kind = h.type === 'tool' ? (en ? 'Tool' : '工具') : h.type === 'guide' ? (en ? 'Guide' : '攻略') : en ? 'Subsidy' : '補助';
           a.textContent = `${kind}${en ? ': ' : '｜'}${label}`;
           li.appendChild(a);
           return li;

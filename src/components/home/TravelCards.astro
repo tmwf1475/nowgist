@@ -10,7 +10,7 @@ import type { Locale } from '../../lib/i18n';
 interface Props { locale: Locale; guides: Guide[]; skip?: ReadonlySet<string> }
 const { locale, guides, skip = new Set<string>() } = Astro.props;
 const L = {
-  zh: { heading: '出國旅遊攻略', lead: '能不能入境、什麼不能帶、錢怎麼退，出發前先查清楚。', must: '出發前必看', fresh: '最近更新', trip: '依時間順序看', all: `看全部 ${guides.length} 篇旅遊攻略` },
+  zh: { heading: '台灣與出國旅遊攻略', lead: '從台灣步道與交通，到海外入境、海關與退稅，依目的地找。', must: '出發前必看', fresh: '最近更新', trip: '依時間順序看', all: `看全部 ${guides.length} 篇旅遊攻略` },
   en: { heading: 'Travel guides', lead: 'Whether you can enter, what you cannot bring and how to get money back: check before you go.', must: 'Read before you go', fresh: 'Recently updated', trip: 'In order, start to finish', all: `See all ${guides.length} travel guides` },
 }[locale];
 const picked = featuredGuides(guides);

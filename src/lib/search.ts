@@ -1,5 +1,5 @@
 import type { Guide } from './guide-schema';
-import { destinationLabel, destinationOf, lifeGroupOf, topicLabel, topicOf } from './guide-taxonomy';
+import { destinationLabel, destinationOf, lifeGroupOf, localDestination, topicLabel, topicOf } from './guide-taxonomy';
 import { guideHref, sitePrefix } from './guides-href';
 import type { Locale } from './i18n/format';
 import type { SubsidyView } from './load';
@@ -8,13 +8,13 @@ import { SEARCH_NAMES } from './seo';
 import type { Category } from './schema';
 
 export interface SearchEntry {
-  type: 'subsidy' | 'guide';
+  type: 'subsidy' | 'guide' | 'tool';
   url: string;
   id: string;
   name: string;
   agency: string;
   summary: string;
-  category: Category | 'travel' | 'life';
+  category: Category | 'travel' | 'life' | 'tool';
   counties: string[];
   keywords: string[];
   /** Shown under a guide result; not searched, so a topic name does not match every article in it. */
@@ -54,6 +54,7 @@ export function expandQuery(q: string): { original: string; synonyms: string[] }
 
 function score(entry: SearchEntry, term: string, weight: number): number {
   if (term === '') return 0;
+  if (entry.type === 'tool' && (normalize(entry.name) === term || entry.keywords.some(k => normalize(k) === term))) return 15 * weight;
   if (normalize(entry.name).includes(term)) return 10 * weight;
   if (normalize(entry.agency).includes(term) || entry.keywords.some((k) => normalize(k).includes(term))) return 4 * weight;
   if (normalize(entry.summary).includes(term)) return 2 * weight;
@@ -125,6 +126,7 @@ export function buildSearchIndex(items: SubsidyView[], guides: readonly Guide[] 
       };
     }
     const dest = destinationLabel(destinationOf(g.region), locale);
+    const domestic = localDestination(destinationOf(g.region).id);
     return {
       type: 'guide',
       url: guideHref(g.slug, locale),
@@ -134,7 +136,7 @@ export function buildSearchIndex(items: SubsidyView[], guides: readonly Guide[] 
       summary: `${g.description} ${g.summary.join(' ')}`,
       category: 'travel',
       counties: [],
-      keywords: locale === 'en' ? [dest, 'travel', 'abroad'] : [g.region, dest, '旅遊', '出國'],
+      keywords: locale === 'en' ? [dest, 'travel', domestic ? 'Taiwan' : 'abroad'] : [g.region, dest, '旅遊', domestic ? '國內' : '出國'],
       label: `${dest}${locale === 'en' ? ' · ' : '・'}${topicLabel(topicOf(g), locale)}`,
     };
   });

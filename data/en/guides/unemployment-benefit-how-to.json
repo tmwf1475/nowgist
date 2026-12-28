@@ -1,12 +1,12 @@
 {
- "source": "1eab2dbdb43d5b64",
+ "source": "674355cc1d233f25",
  "text": [
   "Unemployment benefit: who qualifies, how much, and the 2027 waiting period",
   "For involuntary job loss with 1 year of insurance in the past 3 years: 60% of the 6-month average insured salary, for up to 6 or 9 months.",
   "Involuntary job loss, with at least 1 year of employment insurance in the 3 years before leaving.",
   "Paid at 60% of the average monthly insured salary of the 6 months before leaving.",
   "Up to 6 months; 9 months if aged 45 or over or disabled.",
-  "The waiting period is 14 days now; the amendment makes it 7 days, expected from January 1, 2027.",
+  "Waiting period: 14 days under the old rules; 7 days from January 1, 2027.",
   "Who can claim",
   "Involuntary loss of work (closure, relocation, suspension, dissolution, bankruptcy, or leaving under certain articles of the Labor Standards Act).",
   "At least 1 year of insurance in total in the 3 years before the policy ends.",
@@ -20,10 +20,10 @@
   "Take the employment counselling.",
   "If no job or training is arranged within the waiting period, unemployment is recognised.",
   "To keep claiming, be re-recognised monthly with at least 2 job-search records.",
-  "Waiting period: the current notice says 14 days from registration; the amended Act says 7. The Executive Yuan sets the effective date, which the Ministry of Labor gives as January 1, 2027; check before applying.",
+  "From January 1, 2027 the waiting period falls from 14 to 7 days and the early re-employment allowance rises from 50% to 60% of unclaimed benefits. For transitional cases consult the public employment service.",
   "The application step by step",
   "Within 2 years of leaving, go in person to a public employment service with proof of leaving and ID to register as a jobseeker and apply for unemployment confirmation.",
-  "Within 7 days of registering, the service refers you to work or training; if it cannot, it confirms unemployment the next day and passes it on for payment.",
+  "Under the new rules, if no placement or training is arranged within 7 days of registration, recognition follows the next day. Payment may arrive later.",
   "Missing documents must be supplied within 7 days, or the application counts as not made.",
   "Each month after, attend in person for re-confirmation with at least 2 job search records to keep being paid.",
   "No leaving certificate, or a dispute with the employer",
@@ -31,11 +31,12 @@
   "Extra for dependants",
   "For each dependent parent, spouse, minor child or disabled child with no work income, you get an extra 10% of average insured salary, up to 20%.",
   "Bonus for finding work early",
-  "If you are hired before your benefit runs out and stay insured for at least 3 months, you can claim an early employment bonus of 60% of the unclaimed benefit, paid once.",
+  "Under the new rules: If you are hired before your benefit runs out and stay insured for at least 3 months, you can claim an early employment bonus of 60% of the unclaimed benefit, paid once.",
   "Can I claim if I resigned?",
   "The benefit is for involuntary job loss; leaving under Article 14 of the Labor Standards Act and similar cases counts. Confirm your case with the employment office.",
   "Ministry of Labor: unemployment benefit",
   "Laws and Regulations Database: Employment Insurance Act (with amendments not yet in force)",
-  "Ministry of Labor: Q&A on the amended Act of Gender Equality in Employment"
+  "Employment Insurance Act: effective date",
+  "Employment Insurance Act before amendment"
  ]
 }

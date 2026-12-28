@@ -50,12 +50,16 @@
     {
       "id": "leave-for-childbirth",
       "title": "產假、產檢假與陪產檢及陪產假",
-      "summary": "受僱者分娩前後可請產假，妊娠期間有產檢假，配偶陪伴產檢或分娩前後可請陪產檢及陪產假。性別平等工作法修正條文已於 115 年 12 月 2 日公布，但全國法規資料庫載明施行日期由行政院另定，目前尚未公布，實際天數與適用時間請洽雇主或勞動部。",
+      "summary": "產假、產檢及陪產相關修正自 2027 年 1 月 1 日施行。假期跨年時，請向雇主確認已休與剩餘日數。",
       "phase": "pregnancy",
       "timing": {
         "kind": "none"
       },
-      "lastVerified": "2026-12-10"
+      "lastVerified": "2026-12-10",
+      "evidence": {
+        "quote": "定自一百十六年一月一日施行。",
+        "sourceUrl": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=N0030014"
+      }
     },
     {
       "id": "register-birth",
@@ -362,7 +366,7 @@
     {
       "id": "parental-leave-allowance-step",
       "title": "育兒（育嬰）留職停薪津貼",
-      "summary": "就業保險被保險人須先向投保單位辦妥留職停薪手續，再向勞保局申請津貼，請求權時效為 2 年。就業保險法修正條文已於 115 年 12 月 2 日修正公布，但尚未生效：全國法規資料庫標示最後生效日期「未定」，施行日期由行政院定之。勞動部 115.11.18 Q&A 說明修正案於 115 年 11 月 13 日三讀通過、預計 116 年 1 月 1 日上路；給付月數與適用條件的實際施行日以行政院指定為準。",
+      "summary": "先向雇主辦妥留職停薪，再向勞保局申請津貼。就業保險法修正自 2027 年 1 月 1 日施行，跨期案件請洽勞保局。",
       "phase": "first-year",
       "subsidyId": "parental-leave-allowance",
       "appliesTo": {
@@ -375,8 +379,8 @@
       },
       "lastVerified": "2026-12-11",
       "evidence": {
-        "quote": "本法規部分或全部條文尚未生效，最後生效日期：未定",
-        "sourceUrl": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0050021"
+        "quote": "定自一百十六年一月一日施行。",
+        "sourceUrl": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=N0050021"
       }
     },
     {

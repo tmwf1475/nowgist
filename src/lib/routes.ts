@@ -10,6 +10,7 @@ import { loadPlans } from './plans';
 import { COUNTY_SLUGS } from './nav';
 import { COUNTIES } from './schema';
 import { buildSearchIndex } from './search';
+import { toolEntries } from './reader-tools';
 import { subsidyTitles, subsidyTitlesEn } from './seo';
 
 /** ids of the items that have no counterpart page in the other language. */
@@ -18,9 +19,24 @@ function untranslated<T>(kind: 'guides' | 'subsidies' | 'plans', items: T[], id:
 }
 
 export function guideRoutes(locale: Locale) {
+  const planIds = plansFor(locale).map(p => p.id);
+  const subsidies = new Map(subsidiesFor(locale).map(s => [s.id, s.name]));
+  const applications: Record<string, string[]> = {
+    'unemployment-benefit-how-to': ['unemployment-benefit','early-reemployment-bonus'],
+    'unemployment-insurance-benefits-nhi-premium-subsidy': ['unemployed-nhi-premium-subsidy','unemployment-benefit'],
+    'severance-pay-how-to': ['unemployment-benefit'],
+    'newborn-checklist': ['birth-grant','labor-insurance-maternity-benefit','childcare-allowance-under-2'],
+    'parental-leave-allowance-2027': ['parental-leave-allowance','labor-insurance-maternity-benefit'],
+    'rent-subsidy-how-to': ['central-rent-subsidy-300b'],
+    'labor-old-age-benefit': ['labor-insurance-old-age-benefit'],
+  };
   const all = guidesFor(locale);
   const missing = untranslated('guides', loadGuides(), (g) => g.slug);
-  return all.map((guide) => ({ params: { slug: guide.slug }, props: { guide, all, noAlternate: missing.has(guide.slug) } }));
+  return all.map((guide) => {
+    const benefits = (applications[guide.slug] ?? [guide.slug]).filter(id => subsidies.has(id))
+      .map(id => ({ id, name: subsidies.get(id)! }));
+    return { params: { slug: guide.slug }, props: { guide, all, planIds, benefits, noAlternate: missing.has(guide.slug) } };
+  });
 }
 
 export function destinationRoutes(locale: Locale) {
@@ -42,10 +58,11 @@ export function topicRoutes(locale: Locale) {
 }
 
 export function subsidyRoutes(locale: Locale) {
+  const planIds = plansFor(locale).map(p => p.id);
   const all = subsidiesFor(locale);
   const titles = locale === 'en' ? subsidyTitlesEn(all) : subsidyTitles(all);
   const missing = untranslated('subsidies', loadSubsidies(), (s) => s.id);
-  return all.map((s) => ({ params: { slug: s.id }, props: { s, title: titles.get(s.id)!, noAlternate: missing.has(s.id) } }));
+  return all.map((s) => ({ params: { slug: s.id }, props: { s, planIds, title: titles.get(s.id)!, noAlternate: missing.has(s.id) } }));
 }
 
 export function categoryRoutes(locale: Locale) {
@@ -80,7 +97,9 @@ export function journeyRoutes(locale: Locale) {
 }
 
 export function searchIndexResponse(locale: Locale): Response {
-  return new Response(JSON.stringify(buildSearchIndex(subsidiesFor(locale), guidesFor(locale), locale)), {
+  const entries = buildSearchIndex(subsidiesFor(locale), guidesFor(locale), locale);
+  entries.push(...toolEntries(locale, plansFor(locale).map(p => p.id)));
+  return new Response(JSON.stringify(entries), {
     headers: { 'Content-Type': 'application/json; charset=utf-8' },
   });
 }
