@@ -1,0 +1,50 @@
+{
+ "source": "322f01244a4bba7b",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "開車去花東",
+    "items": [
+     [
+      "臺北到花蓮",
+      "約 175 公里，3-4 小時"
+     ],
+     [
+      "臺北到臺東",
+      "約 360 公里，8-9 小時"
+     ],
+     [
+      "台 11 線海岸線",
+      "168 公里"
+     ],
+     [
+      "加油",
+      "在花蓮或臺東市區加滿"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Driving to Hualien and Taitung",
+    "items": [
+     [
+      "Taipei to Hualien",
+      "about 175 km, 3-4 hours"
+     ],
+     [
+      "Taipei to Taitung",
+      "about 360 km, 8-9 hours"
+     ],
+     [
+      "Highway 11 coast",
+      "168 km"
+     ],
+     [
+      "Fuel",
+      "fill up in Hualien or Taitung city"
+     ]
+    ]
+   }
+  }
+ ]
+}
