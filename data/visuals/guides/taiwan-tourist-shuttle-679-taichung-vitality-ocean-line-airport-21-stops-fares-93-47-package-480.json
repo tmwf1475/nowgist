@@ -1,0 +1,50 @@
+{
+ "source": "3435d53fe1e53e3a",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "679 臺中活力海洋線",
+    "items": [
+     [
+      "新政大安港路口",
+      "起點"
+     ],
+     [
+      "高美濕地",
+      "沿途"
+     ],
+     [
+      "梧棲觀光漁港",
+      "沿途"
+     ],
+     [
+      "臺中國際機場",
+      "終點"
+     ]
+    ]
+   },
+   "en": {
+    "title": "679 Taichung Vitality Ocean Line",
+    "items": [
+     [
+      "Xinzheng Da'angang Intersection",
+      "start"
+     ],
+     [
+      "Gaomei Wetlands",
+      "on the way"
+     ],
+     [
+      "Wuqi Tourist Fishing Port",
+      "on the way"
+     ],
+     [
+      "Taichung International Airport",
+      "terminus"
+     ]
+    ]
+   }
+  }
+ ]
+}

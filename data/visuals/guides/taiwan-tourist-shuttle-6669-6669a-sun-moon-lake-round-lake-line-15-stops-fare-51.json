@@ -1,0 +1,50 @@
+{
+ "source": "b1d1ce76c0b4488e",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "6669 日月潭環湖線",
+    "items": [
+     [
+      "日月潭",
+      "起點"
+     ],
+     [
+      "文武廟",
+      "沿途"
+     ],
+     [
+      "日月潭纜車、伊達邵",
+      "沿途"
+     ],
+     [
+      "玄光寺",
+      "終點"
+     ]
+    ]
+   },
+   "en": {
+    "title": "6669 Sun Moon Lake Round-Lake Line",
+    "items": [
+     [
+      "Sun Moon Lake",
+      "start"
+     ],
+     [
+      "Wenwu Temple",
+      "on the way"
+     ],
+     [
+      "Sun Moon Lake Ropeway, Ita Thao",
+      "on the way"
+     ],
+     [
+      "Xuanguang Temple",
+      "terminus"
+     ]
+    ]
+   }
+  }
+ ]
+}
