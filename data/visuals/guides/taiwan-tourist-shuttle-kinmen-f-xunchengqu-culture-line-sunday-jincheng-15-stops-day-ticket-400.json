@@ -1,0 +1,58 @@
+{
+ "source": "2057e20a798abb44",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "金門 F 線尋城趣文化小旅行",
+    "items": [
+     [
+      "金城車站",
+      "起點"
+     ],
+     [
+      "北門、古地城隍廟",
+      "沿途"
+     ],
+     [
+      "西門甕城、舊城牆",
+      "景點"
+     ],
+     [
+      "東門、魯王疑塚",
+      "景點"
+     ],
+     [
+      "回金城車站",
+      "環狀"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Kinmen Line F Xunchengqu Cultural Trip",
+    "items": [
+     [
+      "Jincheng Station",
+      "start"
+     ],
+     [
+      "North Gate, Old City God Temple",
+      "on the way"
+     ],
+     [
+      "West Gate Barbican, Old City Wall",
+      "sight"
+     ],
+     [
+      "East Gate, Lu Wang's Suspected Tomb",
+      "sight"
+     ],
+     [
+      "Back to Jincheng Station",
+      "loop"
+     ]
+    ]
+   }
+  }
+ ]
+}
