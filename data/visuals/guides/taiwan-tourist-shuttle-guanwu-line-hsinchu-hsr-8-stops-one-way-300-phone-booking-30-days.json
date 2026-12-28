@@ -1,0 +1,58 @@
+{
+ "source": "ff8281391e6d4d27",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "觀霧線",
+    "items": [
+     [
+      "預約",
+      "網路 00:00、電話 08:00"
+     ],
+     [
+      "高鐵新竹站",
+      "起點"
+     ],
+     [
+      "竹東、軟橋彩繪村",
+      "沿途"
+     ],
+     [
+      "觀霧遊客中心",
+      "沿途"
+     ],
+     [
+      "觀霧山莊",
+      "終點"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Guanwu Line",
+    "items": [
+     [
+      "Book",
+      "online 00:00, phone 08:00"
+     ],
+     [
+      "Hsinchu HSR Station",
+      "start"
+     ],
+     [
+      "Zhudong, Ruanqiao Painted Village",
+      "on the way"
+     ],
+     [
+      "Guanwu Visitor Center",
+      "on the way"
+     ],
+     [
+      "Guanwu Lodge",
+      "terminus"
+     ]
+    ]
+   }
+  }
+ ]
+}

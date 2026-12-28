@@ -1,0 +1,50 @@
+{
+ "source": "4af64e9099bb3210",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "6333D 集集線",
+    "items": [
+     [
+      "干城站",
+      "起點"
+     ],
+     [
+      "高鐵臺中站",
+      "沿途"
+     ],
+     [
+      "集集",
+      "景點"
+     ],
+     [
+      "水里",
+      "終點"
+     ]
+    ]
+   },
+   "en": {
+    "title": "6333D Jiji Line",
+    "items": [
+     [
+      "Ganchen Station",
+      "start"
+     ],
+     [
+      "Taichung HSR Station",
+      "on the way"
+     ],
+     [
+      "Jiji",
+      "sight"
+     ],
+     [
+      "Shuili",
+      "terminus"
+     ]
+    ]
+   }
+  }
+ ]
+}
