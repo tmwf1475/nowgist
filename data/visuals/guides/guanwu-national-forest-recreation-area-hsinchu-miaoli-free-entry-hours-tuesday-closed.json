@@ -1,0 +1,50 @@
+{
+ "source": "0932b14e9e471bfa",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "觀霧國家森林遊樂區",
+    "items": [
+     [
+      "看官網",
+      "遊客中心週二休館"
+     ],
+     [
+      "入園",
+      "免收門票"
+     ],
+     [
+      "園區時間",
+      "08:00 到 17:00"
+     ],
+     [
+      "林道",
+      "大鹿林道分東西線"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Guanwu National Forest Recreation Area",
+    "items": [
+     [
+      "Check the website",
+      "visitor center closed Tuesdays"
+     ],
+     [
+      "Enter",
+      "no ticket charged"
+     ],
+     [
+      "Park hours",
+      "08:00 to 17:00"
+     ],
+     [
+      "Forest road",
+      "Dalu road forks east and west"
+     ]
+    ]
+   }
+  }
+ ]
+}
