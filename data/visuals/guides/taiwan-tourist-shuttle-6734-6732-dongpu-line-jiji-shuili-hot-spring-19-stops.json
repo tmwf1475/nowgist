@@ -1,0 +1,58 @@
+{
+ "source": "fb87c4ab9501ea31",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "6734、6732 東埔線",
+    "items": [
+     [
+      "集集火車站",
+      "起點"
+     ],
+     [
+      "水里",
+      "沿途"
+     ],
+     [
+      "信義農會、土場",
+      "進入山區"
+     ],
+     [
+      "泰山、發電所",
+      "沿途"
+     ],
+     [
+      "東埔",
+      "終點"
+     ]
+    ]
+   },
+   "en": {
+    "title": "6734 and 6732 Dongpu Line",
+    "items": [
+     [
+      "Jiji Railway Station",
+      "start"
+     ],
+     [
+      "Shuili",
+      "on the way"
+     ],
+     [
+      "Xinyi Farmers' Association, Tuchang",
+      "into the hills"
+     ],
+     [
+      "Taishan, Power Station",
+      "on the way"
+     ],
+     [
+      "Dongpu",
+      "terminus"
+     ]
+    ]
+   }
+  }
+ ]
+}

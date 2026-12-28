@@ -1,0 +1,58 @@
+{
+ "source": "d627aa9be163030a",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "8101C 東部海岸線午後海風",
+    "items": [
+     [
+      "預約",
+      "須事先訂位"
+     ],
+     [
+      "臺東轉運站",
+      "出發"
+     ],
+     [
+      "渚橋、阿美族民俗中心",
+      "沿途"
+     ],
+     [
+      "水往上流",
+      "景點"
+     ],
+     [
+      "回臺東轉運站",
+      "終點"
+     ]
+    ]
+   },
+   "en": {
+    "title": "8101C East Coast Line Afternoon Sea Breeze",
+    "items": [
+     [
+      "Book",
+      "book in advance"
+     ],
+     [
+      "Taitung Transfer Station",
+      "depart"
+     ],
+     [
+      "Zhuqiao, Amis Folk Center",
+      "on the way"
+     ],
+     [
+      "Water Running Upward",
+      "sight"
+     ],
+     [
+      "Back to Taitung Transfer Station",
+      "terminus"
+     ]
+    ]
+   }
+  }
+ ]
+}

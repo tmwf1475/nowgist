@@ -1,0 +1,50 @@
+{
+ "source": "22351e60465755d6",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "9189 墾丁快線",
+    "items": [
+     [
+      "高鐵左營站",
+      "二樓 2 號出口櫃台"
+     ],
+     [
+      "劃班次",
+      "領取班次預約卡"
+     ],
+     [
+      "搭乘",
+      "約 140 分鐘"
+     ],
+     [
+      "小灣（墾丁）",
+      "終點"
+     ]
+    ]
+   },
+   "en": {
+    "title": "9189 Kenting Express",
+    "items": [
+     [
+      "Zuoying HSR Station",
+      "counter at Exit 2, 2nd floor"
+     ],
+     [
+      "Book a trip",
+      "collect the reservation card"
+     ],
+     [
+      "Ride",
+      "about 140 minutes"
+     ],
+     [
+      "Xiaowan (Kenting)",
+      "terminus"
+     ]
+    ]
+   }
+  }
+ ]
+}

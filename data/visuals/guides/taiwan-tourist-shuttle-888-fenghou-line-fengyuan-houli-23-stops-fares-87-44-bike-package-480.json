@@ -1,0 +1,58 @@
+{
+ "source": "6d1b429731de1f87",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "888 豐后線",
+    "items": [
+     [
+      "豐原轉運中心",
+      "第 2 月台"
+     ],
+     [
+      "葫蘆墩公園",
+      "沿途"
+     ],
+     [
+      "后里馬場",
+      "沿途"
+     ],
+     [
+      "麗寶樂園",
+      "沿途"
+     ],
+     [
+      "泰安車站",
+      "終點"
+     ]
+    ]
+   },
+   "en": {
+    "title": "888 Fenghou Line",
+    "items": [
+     [
+      "Fengyuan Transfer Center",
+      "platform 2"
+     ],
+     [
+      "Huludun Park",
+      "on the way"
+     ],
+     [
+      "Houli Horse Farm",
+      "on the way"
+     ],
+     [
+      "Lihpao Land",
+      "on the way"
+     ],
+     [
+      "Taian Station",
+      "terminus"
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "source": "c19bb2db59f8a473",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "503 大龍門線",
+    "items": [
+     [
+      "中壢總站",
+      "首班 8:30"
+     ],
+     [
+      "龍潭大池",
+      "划船"
+     ],
+     [
+      "三坑老街",
+      "租單車"
+     ],
+     [
+      "石門山、嵩台",
+      "水庫景觀"
+     ],
+     [
+      "大溪陵寢",
+      "終點"
+     ]
+    ]
+   },
+   "en": {
+    "title": "503 Dalongmen Line",
+    "items": [
+     [
+      "Zhongli Terminal",
+      "first bus 8:30"
+     ],
+     [
+      "Longtan Pond",
+      "boating"
+     ],
+     [
+      "Sankeng Old Street",
+      "bike rental"
+     ],
+     [
+      "Shimen Mountain, Songtai",
+      "reservoir views"
+     ],
+     [
+      "Daxi Mausoleum",
+      "terminus"
+     ]
+    ]
+   }
+  }
+ ]
+}

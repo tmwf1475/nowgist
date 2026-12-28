@@ -1,0 +1,50 @@
+{
+ "source": "bd0d65a3073a0215",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "6883 溪頭線",
+    "items": [
+     [
+      "臺中轉運中心",
+      "G 區櫃檯"
+     ],
+     [
+      "領號碼牌",
+      "依序排隊"
+     ],
+     [
+      "車籠埔斷層保存園區",
+      "沿途"
+     ],
+     [
+      "溪頭",
+      "終點"
+     ]
+    ]
+   },
+   "en": {
+    "title": "6883 Xitou Line",
+    "items": [
+     [
+      "Taichung Transfer Center",
+      "Zone G counter"
+     ],
+     [
+      "Take a number ticket",
+      "queue in order"
+     ],
+     [
+      "Chelungpu Fault Preservation Park",
+      "on the way"
+     ],
+     [
+      "Xitou",
+      "terminus"
+     ]
+    ]
+   }
+  }
+ ]
+}

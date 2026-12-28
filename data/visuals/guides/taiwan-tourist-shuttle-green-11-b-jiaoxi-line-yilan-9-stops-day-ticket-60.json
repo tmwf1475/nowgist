@@ -1,0 +1,50 @@
+{
+ "source": "79849e2bf236b02a",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "綠 11-B 礁溪線",
+    "items": [
+     [
+      "臺鐵礁溪站",
+      "起點"
+     ],
+     [
+      "湯圍溝公園",
+      "沿途"
+     ],
+     [
+      "李寶興圳",
+      "沿途"
+     ],
+     [
+      "淡江大學蘭陽校區",
+      "終點"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Green 11-B Jiaoxi Line",
+    "items": [
+     [
+      "Jiaoxi Station",
+      "start"
+     ],
+     [
+      "Tangweigou Park",
+      "on the way"
+     ],
+     [
+      "Li Baoxing Canal",
+      "on the way"
+     ],
+     [
+      "Tamkang University Lanyang Campus",
+      "terminus"
+     ]
+    ]
+   }
+  }
+ ]
+}

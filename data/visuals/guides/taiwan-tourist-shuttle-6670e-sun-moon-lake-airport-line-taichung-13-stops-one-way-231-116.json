@@ -1,0 +1,50 @@
+{
+ "source": "004a7937e237918d",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "6670E 日月潭機場線",
+    "items": [
+     [
+      "臺中國際機場",
+      "起點"
+     ],
+     [
+      "高鐵臺中站",
+      "沿途"
+     ],
+     [
+      "埔里遊客中心",
+      "沿途"
+     ],
+     [
+      "日月潭",
+      "終點"
+     ]
+    ]
+   },
+   "en": {
+    "title": "6670E Sun Moon Lake Airport Line",
+    "items": [
+     [
+      "Taichung International Airport",
+      "start"
+     ],
+     [
+      "Taichung HSR Station",
+      "on the way"
+     ],
+     [
+      "Puli Visitor Center",
+      "on the way"
+     ],
+     [
+      "Sun Moon Lake",
+      "terminus"
+     ]
+    ]
+   }
+  }
+ ]
+}

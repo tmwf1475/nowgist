@@ -1,0 +1,50 @@
+{
+ "source": "beb290aeae75ab24",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "6739 日月潭阿里山線",
+    "items": [
+     [
+      "預約",
+      "出發前 2 到 60 天"
+     ],
+     [
+      "日月潭向山行政中心",
+      "起點"
+     ],
+     [
+      "神木村、塔塔加",
+      "沿途"
+     ],
+     [
+      "阿里山轉運站",
+      "終點"
+     ]
+    ]
+   },
+   "en": {
+    "title": "6739 Sun Moon Lake-Alishan Line",
+    "items": [
+     [
+      "Book",
+      "2 to 60 days ahead"
+     ],
+     [
+      "Xiangshan Administration Center",
+      "start"
+     ],
+     [
+      "Shenmucun, Tataka",
+      "on the way"
+     ],
+     [
+      "Alishan Transfer Station",
+      "terminus"
+     ]
+    ]
+   }
+  }
+ ]
+}

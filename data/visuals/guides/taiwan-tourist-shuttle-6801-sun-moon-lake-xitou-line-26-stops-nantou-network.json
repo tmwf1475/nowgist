@@ -1,0 +1,50 @@
+{
+ "source": "33e86467e90741b4",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "6801 日月潭溪頭線",
+    "items": [
+     [
+      "日月潭",
+      "起點"
+     ],
+     [
+      "水里、集集",
+      "沿途"
+     ],
+     [
+      "竹山交流道",
+      "沿途"
+     ],
+     [
+      "溪頭",
+      "終點"
+     ]
+    ]
+   },
+   "en": {
+    "title": "6801 Sun Moon Lake-Xitou Line",
+    "items": [
+     [
+      "Sun Moon Lake",
+      "start"
+     ],
+     [
+      "Shuili, Jiji",
+      "on the way"
+     ],
+     [
+      "Zhushan Interchange",
+      "on the way"
+     ],
+     [
+      "Xitou",
+      "terminus"
+     ]
+    ]
+   }
+  }
+ ]
+}

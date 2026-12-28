@@ -1,0 +1,58 @@
+{
+ "source": "4b10422a34a822e1",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "6721A 瑞龍瀑布線",
+    "items": [
+     [
+      "竹山站",
+      "起點"
+     ],
+     [
+      "鯉魚、照安寮",
+      "沿途"
+     ],
+     [
+      "木瓜潭",
+      "沿途"
+     ],
+     [
+      "瑞興橋、瑞竹",
+      "接近終點"
+     ],
+     [
+      "瑞龍瀑布",
+      "終點"
+     ]
+    ]
+   },
+   "en": {
+    "title": "6721A Ruilong Waterfall Line",
+    "items": [
+     [
+      "Zhushan Station",
+      "start"
+     ],
+     [
+      "Liyu, Zhaoanliao",
+      "on the way"
+     ],
+     [
+      "Muguatan",
+      "on the way"
+     ],
+     [
+      "Ruixing Bridge, Ruizhu",
+      "nearing the end"
+     ],
+     [
+      "Ruilong Waterfall",
+      "terminus"
+     ]
+    ]
+   }
+  }
+ ]
+}

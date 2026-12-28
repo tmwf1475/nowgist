@@ -1,0 +1,58 @@
+{
+ "source": "e34c48a654172e19",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "9117B 墾丁機場快線",
+    "items": [
+     [
+      "自立站",
+      "起點"
+     ],
+     [
+      "高雄國際機場",
+      "國內、國際航廈"
+     ],
+     [
+      "東港轉運站",
+      "沿途"
+     ],
+     [
+      "恆春轉運站、墾丁牌樓",
+      "沿途"
+     ],
+     [
+      "小灣",
+      "終點"
+     ]
+    ]
+   },
+   "en": {
+    "title": "9117B Kenting Airport Express",
+    "items": [
+     [
+      "Zili Station",
+      "start"
+     ],
+     [
+      "Kaohsiung International Airport",
+      "domestic and international terminals"
+     ],
+     [
+      "Donggang Transfer Station",
+      "on the way"
+     ],
+     [
+      "Hengchun Transfer Station, Kenting Archway",
+      "on the way"
+     ],
+     [
+      "Xiaowan",
+      "terminus"
+     ]
+    ]
+   }
+  }
+ ]
+}

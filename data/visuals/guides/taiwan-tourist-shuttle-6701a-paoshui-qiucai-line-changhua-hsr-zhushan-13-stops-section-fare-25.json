@@ -1,0 +1,58 @@
+{
+ "source": "e5a6260d919f897f",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "6701A 跑水求財線",
+    "items": [
+     [
+      "高鐵彰化站",
+      "起點"
+     ],
+     [
+      "田中站",
+      "沿途"
+     ],
+     [
+      "二水站",
+      "沿途"
+     ],
+     [
+      "紫南宮",
+      "景點"
+     ],
+     [
+      "竹山站",
+      "終點"
+     ]
+    ]
+   },
+   "en": {
+    "title": "6701A Paoshui Qiucai Line",
+    "items": [
+     [
+      "Changhua HSR Station",
+      "start"
+     ],
+     [
+      "Tianzhong Station",
+      "on the way"
+     ],
+     [
+      "Ershui Station",
+      "on the way"
+     ],
+     [
+      "Zinan Temple",
+      "sight"
+     ],
+     [
+      "Zhushan Station",
+      "terminus"
+     ]
+    ]
+   }
+  }
+ ]
+}

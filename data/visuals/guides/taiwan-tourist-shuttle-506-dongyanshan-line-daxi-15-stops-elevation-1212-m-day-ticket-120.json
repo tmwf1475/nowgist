@@ -1,0 +1,50 @@
+{
+ "source": "213c9689da52cba4",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "506 東眼山線",
+    "items": [
+     [
+      "大溪總站",
+      "起點"
+     ],
+     [
+      "大溪陵寢、慈湖",
+      "沿途"
+     ],
+     [
+      "角板山公園",
+      "沿途"
+     ],
+     [
+      "東眼山",
+      "終點"
+     ]
+    ]
+   },
+   "en": {
+    "title": "506 Dongyanshan Line",
+    "items": [
+     [
+      "Daxi Terminal",
+      "start"
+     ],
+     [
+      "Daxi Mausoleum, Cihu",
+      "on the way"
+     ],
+     [
+      "Jiaobanshan Park",
+      "on the way"
+     ],
+     [
+      "Dongyanshan",
+      "terminus"
+     ]
+    ]
+   }
+  }
+ ]
+}

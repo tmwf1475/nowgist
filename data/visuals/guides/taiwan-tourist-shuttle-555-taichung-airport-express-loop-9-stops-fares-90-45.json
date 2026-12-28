@@ -1,0 +1,50 @@
+{
+ "source": "db6e0881b8177343",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "555 臺中機場快捷線",
+    "items": [
+     [
+      "臺中國際機場",
+      "起點"
+     ],
+     [
+      "水湳轉運中心",
+      "沿途"
+     ],
+     [
+      "市政府",
+      "沿途"
+     ],
+     [
+      "回臺中國際機場",
+      "單循環"
+     ]
+    ]
+   },
+   "en": {
+    "title": "555 Taichung Airport Express",
+    "items": [
+     [
+      "Taichung International Airport",
+      "start"
+     ],
+     [
+      "Shuinan Transfer Center",
+      "on the way"
+     ],
+     [
+      "City Hall",
+      "on the way"
+     ],
+     [
+      "Back to Taichung International Airport",
+      "single loop"
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "source": "4567c03c6135b6e4",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "111 臺南小港機場線",
+    "items": [
+     [
+      "小西門",
+      "起點"
+     ],
+     [
+      "臺南轉運站",
+      "沿途"
+     ],
+     [
+      "臺南航空站",
+      "沿途"
+     ],
+     [
+      "高雄國際航空站",
+      "終點"
+     ]
+    ]
+   },
+   "en": {
+    "title": "111 Tainan-Xiaogang Airport Line",
+    "items": [
+     [
+      "Xiaosimen",
+      "start"
+     ],
+     [
+      "Tainan Bus Station",
+      "on the way"
+     ],
+     [
+      "Tainan Airport",
+      "on the way"
+     ],
+     [
+      "Kaohsiung International Airport",
+      "terminus"
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "source": "a8b1115af542f94b",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "8101A 東部海岸線",
+    "items": [
+     [
+      "臺東轉運站",
+      "起點"
+     ],
+     [
+      "臺鐵臺東站",
+      "接駁"
+     ],
+     [
+      "小野柳、加路蘭",
+      "台 11 線沿途"
+     ],
+     [
+      "都蘭糖廠、金樽",
+      "沿途"
+     ],
+     [
+      "三仙台遊憩區",
+      "終點"
+     ]
+    ]
+   },
+   "en": {
+    "title": "8101A East Coast Line",
+    "items": [
+     [
+      "Taitung Transfer Station",
+      "start"
+     ],
+     [
+      "Taiwan Railways Taitung Station",
+      "connection"
+     ],
+     [
+      "Xiaoyeliu, Jialulan",
+      "along Highway 11"
+     ],
+     [
+      "Dulan Sugar Factory, Jinzun",
+      "on the way"
+     ],
+     [
+      "Sanxiantai Recreation Area",
+      "terminus"
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "source": "af7c1fa128e14d7c",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "002 媽宮澎南線",
+    "items": [
+     [
+      "預約劃位",
+      "前一天晚上 8 點前"
+     ],
+     [
+      "澎湖好行",
+      "隨車導遊"
+     ],
+     [
+      "沿途景點",
+      "依路線"
+     ],
+     [
+      "回到起點",
+      "環狀"
+     ]
+    ]
+   },
+   "en": {
+    "title": "002 Magong Pengnan Line",
+    "items": [
+     [
+      "Book a seat",
+      "by 8 p.m. the day before"
+     ],
+     [
+      "Penghu Hao Xing",
+      "guide on board"
+     ],
+     [
+      "Sights along the way",
+      "by route"
+     ],
+     [
+      "Back to the start",
+      "loop"
+     ]
+    ]
+   }
+  }
+ ]
+}

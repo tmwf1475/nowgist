@@ -1,0 +1,58 @@
+{
+ "source": "c79748be2c4449a6",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "603C 沿山可愛咖線",
+    "items": [
+     [
+      "預約",
+      "每週三 17 時前截止"
+     ],
+     [
+      "屏東轉運站",
+      "起點"
+     ],
+     [
+      "原住民文化園區、可可巧克力園區",
+      "沿途"
+     ],
+     [
+      "銘泉農場",
+      "下午茶"
+     ],
+     [
+      "回屏東轉運站",
+      "終點"
+     ]
+    ]
+   },
+   "en": {
+    "title": "603C Yanshan Cute Cafe Line",
+    "items": [
+     [
+      "Book",
+      "before 17:00 Wednesday"
+     ],
+     [
+      "Pingtung Transfer Station",
+      "start"
+     ],
+     [
+      "Indigenous Cultural Park, cocoa park",
+      "on the way"
+     ],
+     [
+      "Mingquan Farm",
+      "afternoon tea"
+     ],
+     [
+      "Back to Pingtung Transfer Station",
+      "terminus"
+     ]
+    ]
+   }
+  }
+ ]
+}
