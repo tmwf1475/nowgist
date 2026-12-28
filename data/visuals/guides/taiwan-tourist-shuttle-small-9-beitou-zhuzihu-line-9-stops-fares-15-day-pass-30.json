@@ -1,0 +1,58 @@
+{
+ "source": "7aa11f6471143708",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "小 9 北投竹子湖線",
+    "items": [
+     [
+      "捷運北投站",
+      "起點"
+     ],
+     [
+      "北投公園",
+      "溫泉博物館、地熱谷"
+     ],
+     [
+      "陽明山",
+      "公車轉乘站、遊客中心"
+     ],
+     [
+      "陽明書屋",
+      "沿途"
+     ],
+     [
+      "竹子湖",
+      "終點"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Small 9 Beitou-Zhuzihu Line",
+    "items": [
+     [
+      "Beitou MRT Station",
+      "start"
+     ],
+     [
+      "Beitou Park",
+      "Hot Spring Museum, Thermal Valley"
+     ],
+     [
+      "Yangmingshan",
+      "bus transfer station, visitor center"
+     ],
+     [
+      "Yangming Residence",
+      "on the way"
+     ],
+     [
+      "Zhuzihu",
+      "terminus"
+     ]
+    ]
+   }
+  }
+ ]
+}

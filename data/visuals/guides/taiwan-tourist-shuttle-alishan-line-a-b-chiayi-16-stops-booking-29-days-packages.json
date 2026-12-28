@@ -1,0 +1,58 @@
+{
+ "source": "2896d9e0a6a9bf06",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "阿里山線 A、B 線",
+    "items": [
+     [
+      "嘉義站",
+      "A 線高鐵、B 線臺鐵"
+     ],
+     [
+      "預購報到",
+      "發車前 10 分鐘（預約票）"
+     ],
+     [
+      "觸口、隙頂",
+      "沿台 18 線"
+     ],
+     [
+      "奮起湖",
+      "部分班次"
+     ],
+     [
+      "阿里山轉運站",
+      "終點"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Alishan Lines A and B",
+    "items": [
+     [
+      "Chiayi stations",
+      "A from HSR, B from Taiwan Railways"
+     ],
+     [
+      "Check in",
+      "10 minutes before departure (reserved tickets)"
+     ],
+     [
+      "Chukou, Xiding",
+      "along Highway 18"
+     ],
+     [
+      "Fenqihu",
+      "some trips"
+     ],
+     [
+      "Alishan Transfer Station",
+      "terminus"
+     ]
+    ]
+   }
+  }
+ ]
+}
