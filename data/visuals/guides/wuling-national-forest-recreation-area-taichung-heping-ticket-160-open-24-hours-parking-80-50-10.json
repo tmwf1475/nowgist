@@ -1,0 +1,50 @@
+{
+ "source": "3364be25d020ade9",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "武陵國家森林遊樂區",
+    "items": [
+     [
+      "看官網開放時間",
+      "園區 24 小時"
+     ],
+     [
+      "買票",
+      "全票 160 元"
+     ],
+     [
+      "停車",
+      "小型車 50 元"
+     ],
+     [
+      "獼猴",
+      "不餵食、不接觸"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Wuling National Forest Recreation Area",
+    "items": [
+     [
+      "Check the hours",
+      "park open 24 hours"
+     ],
+     [
+      "Buy a ticket",
+      "full ticket 160 dollars"
+     ],
+     [
+      "Park",
+      "cars 50 dollars"
+     ],
+     [
+      "Macaques",
+      "do not feed or touch"
+     ]
+    ]
+   }
+  }
+ ]
+}

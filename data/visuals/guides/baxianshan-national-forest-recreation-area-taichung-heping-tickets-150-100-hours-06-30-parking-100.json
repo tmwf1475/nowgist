@@ -1,0 +1,50 @@
+{
+ "source": "29de6b510da79c16",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "八仙山國家森林遊樂區",
+    "items": [
+     [
+      "看官網開園時間",
+      "6:30-17:00"
+     ],
+     [
+      "買票",
+      "假日全票 150 元"
+     ],
+     [
+      "停車",
+      "小型車 100 元"
+     ],
+     [
+      "週四",
+      "親水設施維護"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Baxianshan National Forest Recreation Area",
+    "items": [
+     [
+      "Check the hours",
+      "6:30-17:00"
+     ],
+     [
+      "Buy a ticket",
+      "holiday full ticket 150 dollars"
+     ],
+     [
+      "Park",
+      "cars 100 dollars"
+     ],
+     [
+      "Thursday",
+      "water facilities maintenance"
+     ]
+    ]
+   }
+  }
+ ]
+}
