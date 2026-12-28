@@ -1,0 +1,50 @@
+{
+ "source": "1ba0414a4daa9989",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "716 皇冠北海岸線",
+    "items": [
+     [
+      "淡水捷運站",
+      "1 或 2 號出口"
+     ],
+     [
+      "第 5 候車區",
+      "排隊上車"
+     ],
+     [
+      "北海岸各站",
+      "20 個站點"
+     ],
+     [
+      "野柳地質公園",
+      "終點"
+     ]
+    ]
+   },
+   "en": {
+    "title": "716 Crown North Coast Line",
+    "items": [
+     [
+      "Tamsui MRT Station",
+      "Exit 1 or 2"
+     ],
+     [
+      "Waiting area 5",
+      "queue to board"
+     ],
+     [
+      "North-coast stops",
+      "20 stops"
+     ],
+     [
+      "Yehliu Geopark",
+      "terminus"
+     ]
+    ]
+   }
+  }
+ ]
+}
