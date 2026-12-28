@@ -1,0 +1,50 @@
+{
+ "source": "a0db0f5512ddbceb",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "15 路溪頭線（彰化出發）",
+    "items": [
+     [
+      "員客二林站",
+      "起點"
+     ],
+     [
+      "高鐵彰化站",
+      "沿途"
+     ],
+     [
+      "車籠埔斷層保存園區",
+      "沿途"
+     ],
+     [
+      "溪頭停車場",
+      "終點"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Route 15 Xitou Line (from Changhua)",
+    "items": [
+     [
+      "Yuanke Erlin Station",
+      "start"
+     ],
+     [
+      "Changhua HSR Station",
+      "on the way"
+     ],
+     [
+      "Chelungpu Fault Preservation Park",
+      "on the way"
+     ],
+     [
+      "Xitou parking lot",
+      "terminus"
+     ]
+    ]
+   }
+  }
+ ]
+}
