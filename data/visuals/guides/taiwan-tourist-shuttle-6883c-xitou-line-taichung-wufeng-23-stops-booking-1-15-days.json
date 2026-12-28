@@ -1,0 +1,50 @@
+{
+ "source": "e4ece73162462a33",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "6883C 溪頭線",
+    "items": [
+     [
+      "預約",
+      "出發前 1 到 15 天"
+     ],
+     [
+      "臺中轉運中心",
+      "起點"
+     ],
+     [
+      "霧峰",
+      "沿途"
+     ],
+     [
+      "溪頭",
+      "終點"
+     ]
+    ]
+   },
+   "en": {
+    "title": "6883C Xitou Line",
+    "items": [
+     [
+      "Book",
+      "1 to 15 days ahead"
+     ],
+     [
+      "Taichung Transfer Center",
+      "start"
+     ],
+     [
+      "Wufeng",
+      "on the way"
+     ],
+     [
+      "Xitou",
+      "terminus"
+     ]
+    ]
+   }
+  }
+ ]
+}
