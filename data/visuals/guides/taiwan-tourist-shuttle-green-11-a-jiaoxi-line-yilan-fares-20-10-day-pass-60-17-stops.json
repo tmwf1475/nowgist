@@ -1,0 +1,58 @@
+{
+ "source": "27378926ad340b98",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "綠 11-A 礁溪線",
+    "items": [
+     [
+      "台鐵礁溪站",
+      "起點"
+     ],
+     [
+      "礁溪溫泉公園",
+      "溫泉遊客中心"
+     ],
+     [
+      "五峰旗",
+      "沿途"
+     ],
+     [
+      "林美石磐步道",
+      "沿途"
+     ],
+     [
+      "佛光大學雲起樓",
+      "終點"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Green 11-A Jiaoxi Line",
+    "items": [
+     [
+      "Jiaoxi Station",
+      "start"
+     ],
+     [
+      "Jiaoxi Hot Spring Park",
+      "hot spring visitor center"
+     ],
+     [
+      "Wufengqi",
+      "on the way"
+     ],
+     [
+      "Linmei Shipan Trail",
+      "on the way"
+     ],
+     [
+      "Fo Guang University Yunqi Hall",
+      "terminus"
+     ]
+    ]
+   }
+  }
+ ]
+}
