@@ -1,0 +1,50 @@
+{
+ "source": "6916de4854b5833b",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "太平山蹦蹦車",
+    "items": [
+     [
+      "票價",
+      "局部行駛每人 80 元"
+     ],
+     [
+      "班次",
+      "7:30 到 16:00，每天 18 班"
+     ],
+     [
+      "購票",
+      "現場購買，7:00 開賣"
+     ],
+     [
+      "保養",
+      "每月第二、四個星期二"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Taipingshan Bong-bong train",
+    "items": [
+     [
+      "Fare",
+      "80 yuan per person on the partial service"
+     ],
+     [
+      "Services",
+      "7:30 to 16:00, 18 a day"
+     ],
+     [
+      "Tickets",
+      "on site, from 7:00"
+     ],
+     [
+      "Maintenance",
+      "second and fourth Tuesday of each month"
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "source": "bcc30311d4339d37",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "小琉球規定",
+    "items": [
+     [
+      "潮間帶",
+      "觀光保育費 60 元"
+     ],
+     [
+      "封閉休養期",
+      "12/1 至 3/31"
+     ],
+     [
+      "賞龜距離",
+      "五公尺以上"
+     ],
+     [
+      "通報",
+      "海巡 118"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Xiaoliuqiu rules",
+    "items": [
+     [
+      "Intertidal zone",
+      "NT$60 conservation fee"
+     ],
+     [
+      "Closed season",
+      "12/1 to 3/31"
+     ],
+     [
+      "Turtle distance",
+      "at least five metres"
+     ],
+     [
+      "Report",
+      "coast guard 118"
+     ]
+    ]
+   }
+  }
+ ]
+}

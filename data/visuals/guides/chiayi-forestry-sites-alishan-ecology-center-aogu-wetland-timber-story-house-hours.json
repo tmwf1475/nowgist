@@ -1,0 +1,50 @@
+{
+ "source": "8523c91b52e84308",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "嘉義林業園區",
+    "items": [
+     [
+      "阿里山生態館",
+      "08:30-16:30"
+     ],
+     [
+      "鰲鼓濕地",
+      "09:00-16:30"
+     ],
+     [
+      "木材故事館",
+      "週二到週日 09:30-16:00"
+     ],
+     [
+      "龜類園區",
+      "預約制，免費"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Chiayi forestry sites",
+    "items": [
+     [
+      "Alishan Ecology Center",
+      "08:30-16:30"
+     ],
+     [
+      "Aogu Wetland",
+      "09:00-16:30"
+     ],
+     [
+      "Timber Story House",
+      "Tuesday to Sunday 09:30-16:00"
+     ],
+     [
+      "Turtle park",
+      "by booking, free"
+     ]
+    ]
+   }
+  }
+ ]
+}

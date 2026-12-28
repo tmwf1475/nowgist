@@ -1,0 +1,50 @@
+{
+ "source": "dc9b5a804f4b9d02",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "黃金博物館",
+    "items": [
+     [
+      "開放",
+      "週一到週五 09:30 到 17:00，週末到 18:00"
+     ],
+     [
+      "門票",
+      "80 元，八類身分免費"
+     ],
+     [
+      "體驗",
+      "本山五坑 70 公尺，淘金 100 元"
+     ],
+     [
+      "交通",
+      "瑞芳站轉基隆客運 788"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Gold Museum",
+    "items": [
+     [
+      "Hours",
+      "09:30 to 17:00 Monday to Friday, to 18:00 at weekends"
+     ],
+     [
+      "Tickets",
+      "80 yuan, eight groups free"
+     ],
+     [
+      "Experiences",
+      "Benshan No. 5 tunnel 70 metres, gold panning 100 yuan"
+     ],
+     [
+      "Transport",
+      "Ruifang Station then Keelung Bus 788"
+     ]
+    ]
+   }
+  }
+ ]
+}

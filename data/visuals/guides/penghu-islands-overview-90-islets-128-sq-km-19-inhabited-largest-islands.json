@@ -1,0 +1,50 @@
+{
+ "source": "f3ebd27f6c506f96",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "澎湖概況",
+    "items": [
+     [
+      "島礁",
+      "90 個"
+     ],
+     [
+      "有人居住",
+      "19 個"
+     ],
+     [
+      "總面積",
+      "約 128 平方公里"
+     ],
+     [
+      "海岸線",
+      "320 公里"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Penghu overview",
+    "items": [
+     [
+      "Islands and reefs",
+      "90"
+     ],
+     [
+      "Inhabited",
+      "19"
+     ],
+     [
+      "Total area",
+      "about 128 sq km"
+     ],
+     [
+      "Coastline",
+      "320 km"
+     ]
+    ]
+   }
+  }
+ ]
+}

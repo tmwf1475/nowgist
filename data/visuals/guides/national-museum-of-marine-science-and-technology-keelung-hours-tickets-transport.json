@@ -1,0 +1,50 @@
+{
+ "source": "b38cb96e129ae1f8",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "海洋科技博物館",
+    "items": [
+     [
+      "開放",
+      "主題館 09:00 到 17:00，週一休館"
+     ],
+     [
+      "票價",
+      "主題館成人 200 元"
+     ],
+     [
+      "交通",
+      "瑞芳轉深澳線到海科館站，約 10 分鐘"
+     ],
+     [
+      "停車",
+      "平日每小時 30 元"
+     ]
+    ]
+   },
+   "en": {
+    "title": "National Museum of Marine Science and Technology",
+    "items": [
+     [
+      "Hours",
+      "Main Hall 09:00 to 17:00, closed on Mondays"
+     ],
+     [
+      "Tickets",
+      "Main Hall adult 200 yuan"
+     ],
+     [
+      "Transport",
+      "Ruifang then the Shen'ao Line to Haikeguan, about 10 minutes"
+     ],
+     [
+      "Parking",
+      "30 yuan per hour on weekdays"
+     ]
+    ]
+   }
+  }
+ ]
+}

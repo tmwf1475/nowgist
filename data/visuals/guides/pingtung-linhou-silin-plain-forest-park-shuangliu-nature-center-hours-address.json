@@ -1,0 +1,50 @@
+{
+ "source": "dc7f59417e04921d",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "屏東林業園區",
+    "items": [
+     [
+      "林後四林",
+      "遊客中心 08:00-17:00"
+     ],
+     [
+      "休園",
+      "除夕與停班日"
+     ],
+     [
+      "雙流",
+      "海拔 150 到 700 公尺"
+     ],
+     [
+      "票價",
+      "官網沒有寫"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Pingtung forestry sites",
+    "items": [
+     [
+      "Linhou Silin",
+      "visitor centre 08:00-17:00"
+     ],
+     [
+      "Closed",
+      "Lunar New Year's Eve and non-working days"
+     ],
+     [
+      "Shuangliu",
+      "150 to 700 metres"
+     ],
+     [
+      "Prices",
+      "not given on the website"
+     ]
+    ]
+   }
+  }
+ ]
+}

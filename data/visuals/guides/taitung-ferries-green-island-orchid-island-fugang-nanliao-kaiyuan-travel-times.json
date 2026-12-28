@@ -1,0 +1,50 @@
+{
+ "source": "ddc10bfc20d11f91",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "去綠島蘭嶼",
+    "items": [
+     [
+      "富岡到綠島",
+      "約 50 分鐘"
+     ],
+     [
+      "富岡到蘭嶼",
+      "約 120 分鐘"
+     ],
+     [
+      "後壁湖到蘭嶼",
+      "約 2-2.5 小時"
+     ],
+     [
+      "淡季停駛",
+      "後壁湖 10-3 月"
+     ]
+    ]
+   },
+   "en": {
+    "title": "To Green and Orchid Islands",
+    "items": [
+     [
+      "Fugang to Green Island",
+      "about 50 minutes"
+     ],
+     [
+      "Fugang to Orchid Island",
+      "about 120 minutes"
+     ],
+     [
+      "Houbihu to Orchid Island",
+      "about 2-2.5 hours"
+     ],
+     [
+      "Off-season",
+      "Houbihu, months 10-3"
+     ]
+    ]
+   }
+  }
+ ]
+}

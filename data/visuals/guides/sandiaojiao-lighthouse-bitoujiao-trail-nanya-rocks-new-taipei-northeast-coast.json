@@ -1,0 +1,50 @@
+{
+ "source": "f5a12ce1dcf035cc",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "東北角三處海岸景點",
+    "items": [
+     [
+      "三貂角燈塔",
+      "每 28 秒連閃白、紅光兩次"
+     ],
+     [
+      "鼻頭角",
+      "燈塔線封閉，步道約 3.5 公里"
+     ],
+     [
+      "南雅奇岩",
+      "地質步道三百多公尺"
+     ],
+     [
+      "交通",
+      "台灣好行 856 三處皆停"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Three Northeast Coast sights",
+    "items": [
+     [
+      "Sandiaojiao",
+      "flashes white and red twice every 28 seconds"
+     ],
+     [
+      "Bitoujiao",
+      "lighthouse section closed, trail about 3.5 km"
+     ],
+     [
+      "Nanya",
+      "geological trail over 300 metres"
+     ],
+     [
+      "Transport",
+      "Shuttle 856 stops at all three"
+     ]
+    ]
+   }
+  }
+ ]
+}

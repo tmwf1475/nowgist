@@ -1,0 +1,50 @@
+{
+ "source": "66a5bce0e192beda",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "福隆海水浴場",
+    "items": [
+     [
+      "地址",
+      "福隆里福隆街 40 號"
+     ],
+     [
+      "公車",
+      "856、791、F823"
+     ],
+     [
+      "票價",
+      "官網沒有列金額"
+     ],
+     [
+      "遊客中心",
+      "09:00-17:00"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Fulong Beach",
+    "items": [
+     [
+      "Address",
+      "40 Fulong Street"
+     ],
+     [
+      "Buses",
+      "856, 791, F823"
+     ],
+     [
+      "Price",
+      "no amount given"
+     ],
+     [
+      "Visitor center",
+      "09:00-17:00"
+     ]
+    ]
+   }
+  }
+ ]
+}

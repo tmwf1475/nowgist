@@ -1,0 +1,50 @@
+{
+ "source": "b3fa98adf069c239",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "花蓮林業園區",
+    "items": [
+     [
+      "林田山",
+      "週二到週日 09:00-16:00（多數展館）"
+     ],
+     [
+      "大農大富",
+      "週二到週日 08:00-17:00"
+     ],
+     [
+      "瑞穗生態館",
+      "09:00-17:00"
+     ],
+     [
+      "票價",
+      "官網沒有寫"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Hualien forestry sites",
+    "items": [
+     [
+      "Lintianshan",
+      "Tuesday to Sunday 09:00-16:00 (most halls)"
+     ],
+     [
+      "Danong Dafu",
+      "Tuesday to Sunday 08:00-17:00"
+     ],
+     [
+      "Ruisui centre",
+      "09:00-17:00"
+     ],
+     [
+      "Prices",
+      "not given on the website"
+     ]
+    ]
+   }
+  }
+ ]
+}

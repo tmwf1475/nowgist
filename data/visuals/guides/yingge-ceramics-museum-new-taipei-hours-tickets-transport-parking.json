@@ -1,0 +1,50 @@
+{
+ "source": "e6d39ae075f5e3be",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "鶯歌陶瓷博物館",
+    "items": [
+     [
+      "開放",
+      "平日 09:30 到 17:00，假日到 18:00"
+     ],
+     [
+      "門票",
+      "80 元，園區免門票"
+     ],
+     [
+      "交通",
+      "捷運三鶯線 LB09 陶瓷老街站，步行約 5 到 7 分鐘"
+     ],
+     [
+      "停車",
+      "園區 26 格，平日每小時 30 元"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Yingge Ceramics Museum",
+    "items": [
+     [
+      "Hours",
+      "09:30 to 17:00 on weekdays, to 18:00 on holidays"
+     ],
+     [
+      "Tickets",
+      "80 yuan, park free"
+     ],
+     [
+      "Transport",
+      "Sanying Line LB09 Taoci Old Street Station, about 5 to 7 minutes on foot"
+     ],
+     [
+      "Parking",
+      "26 spaces, 30 yuan per hour on weekdays"
+     ]
+    ]
+   }
+  }
+ ]
+}

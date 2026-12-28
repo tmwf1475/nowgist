@@ -1,0 +1,50 @@
+{
+ "source": "ed94ba224838da88",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "草嶺古道與桃源谷",
+    "items": [
+     [
+      "草嶺古道",
+      "全長 8.5 公里，免費"
+     ],
+     [
+      "芒花季",
+      "每年 11 月"
+     ],
+     [
+      "桃源谷",
+      "三條路線，最短單程約 2 公里"
+     ],
+     [
+      "提醒",
+      "請勿攀折芒花"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Caoling Trail and Taoyuan Valley",
+    "items": [
+     [
+      "Caoling trail",
+      "8.5 kilometres, free"
+     ],
+     [
+      "Silvergrass",
+      "every November"
+     ],
+     [
+      "Taoyuan Valley",
+      "three routes, shortest about 2 km one way"
+     ],
+     [
+      "Reminder",
+      "do not pick silvergrass"
+     ]
+    ]
+   }
+  }
+ ]
+}

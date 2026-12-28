@@ -1,0 +1,50 @@
+{
+ "source": "a0c41956be87ae1d",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "鳩之澤與太平山莊",
+    "items": [
+     [
+      "鳩之澤",
+      "09:00-19:00，位在 4.1K"
+     ],
+     [
+      "星光票",
+      "50 元，16:00 後購買"
+     ],
+     [
+      "太平山莊",
+      "08:00-20:00，海拔 2,000 公尺"
+     ],
+     [
+      "餐廳",
+      "單點每份 300 元"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Jiuzhize and Taiping Lodge",
+    "items": [
+     [
+      "Jiuzhize",
+      "09:00-19:00 at 4.1K"
+     ],
+     [
+      "Evening ticket",
+      "50 yuan, bought after 16:00"
+     ],
+     [
+      "Taiping Lodge",
+      "08:00-20:00 at 2,000 metres"
+     ],
+     [
+      "Restaurant",
+      "300 yuan per set"
+     ]
+    ]
+   }
+  }
+ ]
+}

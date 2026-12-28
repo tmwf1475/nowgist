@@ -1,0 +1,50 @@
+{
+ "source": "eaadfd422d3a6dc6",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "黃金福隆線 856",
+    "items": [
+     [
+      "全票",
+      "15 元（一段）"
+     ],
+     [
+      "學生票",
+      "12 元"
+     ],
+     [
+      "半票",
+      "8 元"
+     ],
+     [
+      "站數",
+      "23 個"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Gold-Fulong Line 856",
+    "items": [
+     [
+      "Full",
+      "NT$15 per section"
+     ],
+     [
+      "Student",
+      "NT$12"
+     ],
+     [
+      "Half",
+      "NT$8"
+     ],
+     [
+      "Stops",
+      "23"
+     ]
+    ]
+   }
+  }
+ ]
+}

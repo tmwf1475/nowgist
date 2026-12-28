@@ -1,0 +1,50 @@
+{
+ "source": "76ec08b385adbebb",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "大溪漁港",
+    "items": [
+     [
+      "開放",
+      "全年"
+     ],
+     [
+      "票價",
+      "免費"
+     ],
+     [
+      "拍賣",
+      "約下午 2-3 點"
+     ],
+     [
+      "公車",
+      "綠 19"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Daxi Fishing Port",
+    "items": [
+     [
+      "Open",
+      "all year"
+     ],
+     [
+      "Price",
+      "free"
+     ],
+     [
+      "Auction",
+      "around 2-3 pm"
+     ],
+     [
+      "Bus",
+      "Green 19"
+     ]
+    ]
+   }
+  }
+ ]
+}

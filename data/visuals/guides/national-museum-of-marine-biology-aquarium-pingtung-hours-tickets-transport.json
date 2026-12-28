@@ -1,0 +1,50 @@
+{
+ "source": "9488239f83a3a0ea",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "國立海洋生物博物館",
+    "items": [
+     [
+      "開放",
+      "每天 09:00 到 17:00，週二休館"
+     ],
+     [
+      "票價",
+      "全票 450 元"
+     ],
+     [
+      "停車",
+      "小客車 50 元"
+     ],
+     [
+      "交通",
+      "枋寮轉客運到南保力站"
+     ]
+    ]
+   },
+   "en": {
+    "title": "National Museum of Marine Biology and Aquarium",
+    "items": [
+     [
+      "Hours",
+      "09:00 to 17:00 daily, closed on Tuesdays"
+     ],
+     [
+      "Tickets",
+      "Full ticket 450 yuan"
+     ],
+     [
+      "Parking",
+      "50 yuan for cars"
+     ],
+     [
+      "Transport",
+      "Coach from Fangliao to Nanbaoli"
+     ]
+    ]
+   }
+  }
+ ]
+}

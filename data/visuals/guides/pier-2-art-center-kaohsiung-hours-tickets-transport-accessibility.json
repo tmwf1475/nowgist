@@ -1,0 +1,50 @@
+{
+ "source": "64ada6a16c7ee2fb",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "駁二藝術特區",
+    "items": [
+     [
+      "開放",
+      "當代館週一至週四 10:00 到 18:00"
+     ],
+     [
+      "票價",
+      "套票一般票 120 元"
+     ],
+     [
+      "交通",
+      "捷運鹽埕埔站 1 號出口，步行約 5 分鐘"
+     ],
+     [
+      "無障礙",
+      "各區設有無障礙廁所與坡道"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Pier-2 Art Center",
+    "items": [
+     [
+      "Hours",
+      "Contemporary Museum 10:00 to 18:00 Monday to Thursday"
+     ],
+     [
+      "Tickets",
+      "Combo ticket 120 yuan full"
+     ],
+     [
+      "Transport",
+      "Yanchengpu Station exit 1, about 5 minutes on foot"
+     ],
+     [
+      "Access",
+      "Accessible toilets and ramps in every area"
+     ]
+    ]
+   }
+  }
+ ]
+}

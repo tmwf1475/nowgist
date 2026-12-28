@@ -1,0 +1,50 @@
+{
+ "source": "21d160efcaaa0757",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "日月潭停車與遊客中心",
+    "items": [
+     [
+      "免費",
+      "山明、水秀、文武廟等"
+     ],
+     [
+      "中興",
+      "小客車平日 50 元一小時"
+     ],
+     [
+      "纜車站",
+      "150 元"
+     ],
+     [
+      "諮詢",
+      "049-2341256"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Sun Moon Lake parking and visitor centers",
+    "items": [
+     [
+      "Free",
+      "Shanming, Shuixiu, Wenwu Temple and others"
+     ],
+     [
+      "Zhongxing",
+      "cars 50 yuan an hour on weekdays"
+     ],
+     [
+      "Ropeway",
+      "150 yuan"
+     ],
+     [
+      "Enquiries",
+      "049-2341256"
+     ]
+    ]
+   }
+  }
+ ]
+}
