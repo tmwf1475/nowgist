@@ -1,0 +1,50 @@
+{
+ "source": "52b4d121511c434a",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "雙流國家森林遊樂區",
+    "items": [
+     [
+      "看官網開園時間",
+      "08:00-17:00"
+     ],
+     [
+      "買票",
+      "假日 100 元"
+     ],
+     [
+      "停車",
+      "小型車 50 元"
+     ],
+     [
+      "瀑布",
+      "雙流瀑布"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Shuangliu National Forest Recreation Area",
+    "items": [
+     [
+      "Check the hours",
+      "08:00-17:00"
+     ],
+     [
+      "Buy a ticket",
+      "100 dollars on holidays"
+     ],
+     [
+      "Park",
+      "cars 50 dollars"
+     ],
+     [
+      "Waterfall",
+      "Shuangliu Waterfall"
+     ]
+    ]
+   }
+  }
+ ]
+}
