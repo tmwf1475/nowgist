@@ -1,0 +1,50 @@
+{
+ "source": "8abfe69234a7b35c",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "合歡山國家森林遊樂區",
+    "items": [
+     [
+      "入園",
+      "免收門票"
+     ],
+     [
+      "停車",
+      "每半小時 25 或 30 元"
+     ],
+     [
+      "免費緩衝",
+      "15 分鐘內"
+     ],
+     [
+      "上限",
+      "當日 300 元"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Hehuanshan National Forest Recreation Area",
+    "items": [
+     [
+      "Enter",
+      "no ticket charged"
+     ],
+     [
+      "Park",
+      "25 or 30 dollars per half hour"
+     ],
+     [
+      "Free grace period",
+      "within 15 minutes"
+     ],
+     [
+      "Cap",
+      "300 dollars a day"
+     ]
+    ]
+   }
+  }
+ ]
+}
