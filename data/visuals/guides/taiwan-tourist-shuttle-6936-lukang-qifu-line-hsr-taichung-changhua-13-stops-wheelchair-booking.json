@@ -1,0 +1,58 @@
+{
+ "source": "c88e0f5fffd9bbfc",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "6936 鹿港祈福線",
+    "items": [
+     [
+      "高鐵臺中站",
+      "一樓 5 號出口 5 月台"
+     ],
+     [
+      "彰化",
+      "大佛、彰化火車站"
+     ],
+     [
+      "鹿港乘車處",
+      "鹿港"
+     ],
+     [
+      "彰濱",
+      "觀光工廠"
+     ],
+     [
+      "臺灣玻璃館",
+      "終點"
+     ]
+    ]
+   },
+   "en": {
+    "title": "6936 Lukang Prayer Line",
+    "items": [
+     [
+      "Taichung HSR Station",
+      "1st floor, Exit 5, platform 5"
+     ],
+     [
+      "Changhua",
+      "Great Buddha, railway station"
+     ],
+     [
+      "Lukang boarding point",
+      "Lukang"
+     ],
+     [
+      "Changbin",
+      "tourist factories"
+     ],
+     [
+      "Taiwan Glass Gallery",
+      "terminus"
+     ]
+    ]
+   }
+  }
+ ]
+}

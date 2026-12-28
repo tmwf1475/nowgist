@@ -1,0 +1,58 @@
+{
+ "source": "bd405ea818a0ae72",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "889 大雪山線",
+    "items": [
+     [
+      "豐原轉運中心",
+      "第二月台"
+     ],
+     [
+      "東勢",
+      "沿途"
+     ],
+     [
+      "長壽山、橫嶺山步道",
+      "沿途"
+     ],
+     [
+      "大雪山遊客中心",
+      "接近終點"
+     ],
+     [
+      "小雪山旅遊資訊站",
+      "終點"
+     ]
+    ]
+   },
+   "en": {
+    "title": "889 Dasyueshan Line",
+    "items": [
+     [
+      "Fengyuan Transfer Center",
+      "platform 2"
+     ],
+     [
+      "Dongshi",
+      "on the way"
+     ],
+     [
+      "Changshou Mountain, Hengling Mountain Trail",
+      "on the way"
+     ],
+     [
+      "Visitor Center",
+      "near the end"
+     ],
+     [
+      "Xiaoxueshan Travel Information Station",
+      "terminus"
+     ]
+    ]
+   }
+  }
+ ]
+}
