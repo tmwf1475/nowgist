@@ -1,0 +1,50 @@
+{
+ "source": "8f6ed4c781b00c5c",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "黃金瀑布",
+    "items": [
+     [
+      "看官網",
+      "全年開放、免費參觀"
+     ],
+     [
+      "搭車",
+      "台灣好行 856 黃金瀑布站"
+     ],
+     [
+      "電話",
+      "886-2-24972250"
+     ],
+     [
+      "串聯",
+      "九份老街與黃金博物館"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Golden Waterfall",
+    "items": [
+     [
+      "Check the website",
+      "open all year, free"
+     ],
+     [
+      "Take the bus",
+      "Shuttle 856 to Golden Waterfall Station"
+     ],
+     [
+      "Telephone",
+      "886-2-24972250"
+     ],
+     [
+      "Link with",
+      "Jiufen Old Street and the Gold Museum"
+     ]
+    ]
+   }
+  }
+ ]
+}

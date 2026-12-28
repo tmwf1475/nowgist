@@ -1,0 +1,50 @@
+{
+ "source": "48edda372914e862",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "外澳服務區",
+    "items": [
+     [
+      "看官網",
+      "09:00-17:20、免費參觀"
+     ],
+     [
+      "電話",
+      "886-3-9789799"
+     ],
+     [
+      "搭車",
+      "綠 19 外澳服務區站"
+     ],
+     [
+      "活動",
+      "衝浪與飛行傘"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Waiao Service Area",
+    "items": [
+     [
+      "Check the website",
+      "09:00-17:20, free"
+     ],
+     [
+      "Telephone",
+      "886-3-9789799"
+     ],
+     [
+      "Take the bus",
+      "Green 19 to Waiao Service Area Station"
+     ],
+     [
+      "Activities",
+      "surfing and paragliding"
+     ]
+    ]
+   }
+  }
+ ]
+}

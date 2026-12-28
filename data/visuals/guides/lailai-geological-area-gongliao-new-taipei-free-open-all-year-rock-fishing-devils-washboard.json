@@ -1,0 +1,50 @@
+{
+ "source": "6d804d9318d07c9d",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "萊萊地質區",
+    "items": [
+     [
+      "看官網",
+      "全年開放、免費參觀"
+     ],
+     [
+      "路邊位置",
+      "臺 2 線 110.4 公里處"
+     ],
+     [
+      "電話",
+      "886-3-9780727"
+     ],
+     [
+      "地景",
+      "魔鬼的洗衣板、火龍岩"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Lailai Geological Area",
+    "items": [
+     [
+      "Check the website",
+      "open all year, free"
+     ],
+     [
+      "Location",
+      "Route 2 at 110.4 km"
+     ],
+     [
+      "Telephone",
+      "886-3-9780727"
+     ],
+     [
+      "Landforms",
+      "Devil's Washboard, Fire Dragon Rock"
+     ]
+    ]
+   }
+  }
+ ]
+}

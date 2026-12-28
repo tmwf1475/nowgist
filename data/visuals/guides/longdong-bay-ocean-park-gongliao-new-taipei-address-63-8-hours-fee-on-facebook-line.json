@@ -1,0 +1,50 @@
+{
+ "source": "99a99c9464c4175c",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "龍洞灣海洋公園",
+    "items": [
+     [
+      "看官網",
+      "開放時間與票價看粉絲專頁或 Line"
+     ],
+     [
+      "電話",
+      "886-2-24909258"
+     ],
+     [
+      "禁帶",
+      "撈網與捕撈用具"
+     ],
+     [
+      "搭車",
+      "台灣好行 856"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Longdong Bay Ocean Park",
+    "items": [
+     [
+      "Check the source",
+      "hours and fees are on the fan page or Line"
+     ],
+     [
+      "Telephone",
+      "886-2-24909258"
+     ],
+     [
+      "Not allowed",
+      "nets and fishing gear"
+     ],
+     [
+      "Take the bus",
+      "Shuttle 856"
+     ]
+    ]
+   }
+  }
+ ]
+}

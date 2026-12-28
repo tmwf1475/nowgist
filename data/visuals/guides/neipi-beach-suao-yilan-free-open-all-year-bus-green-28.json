@@ -1,0 +1,50 @@
+{
+ "source": "8f05bedb55186c12",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "內埤海灘",
+    "items": [
+     [
+      "看官網",
+      "全年開放、免費參觀"
+     ],
+     [
+      "電話",
+      "886-3-9973421"
+     ],
+     [
+      "搭車",
+      "國光客運綠 28"
+     ],
+     [
+      "提醒",
+      "不適合下水"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Neipi Beach",
+    "items": [
+     [
+      "Check the website",
+      "open all year, free"
+     ],
+     [
+      "Telephone",
+      "886-3-9973421"
+     ],
+     [
+      "Take the bus",
+      "Kuo-Kuang Green 28"
+     ],
+     [
+      "Note",
+      "not suitable for wading in"
+     ]
+    ]
+   }
+  }
+ ]
+}
