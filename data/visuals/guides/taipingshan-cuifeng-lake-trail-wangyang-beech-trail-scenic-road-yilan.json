@@ -1,0 +1,50 @@
+{
+ "source": "1752476df762e151",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "翠峰湖一帶步道",
+    "items": [
+     [
+      "翠峰湖環山步道",
+      "3.95 公里"
+     ],
+     [
+      "望洋山步道",
+      "1.2 公里"
+     ],
+     [
+      "山毛櫸步道",
+      "3.8 公里，往返約 4 小時"
+     ],
+     [
+      "景觀道路",
+      "200 輛小型車總量管制"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Cuifeng Lake area trails",
+    "items": [
+     [
+      "Cuifeng Lake trail",
+      "3.95 kilometres"
+     ],
+     [
+      "Wangyang trail",
+      "1.2 kilometres"
+     ],
+     [
+      "Beech trail",
+      "3.8 kilometres, about 4 hours return"
+     ],
+     [
+      "Scenic road",
+      "200-car capacity control"
+     ]
+    ]
+   }
+  }
+ ]
+}
