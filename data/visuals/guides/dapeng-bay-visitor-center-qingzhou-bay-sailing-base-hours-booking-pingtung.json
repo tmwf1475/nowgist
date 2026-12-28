@@ -1,0 +1,50 @@
+{
+ "source": "f1f38f7eacdadcf2",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "大鵬灣",
+    "items": [
+     [
+      "遊客中心",
+      "09:00-17:00，免費"
+     ],
+     [
+      "青洲灣",
+      "全天，免費"
+     ],
+     [
+      "導覽預約",
+      "5 天前，20 人以上"
+     ],
+     [
+      "帆船基地",
+      "09:00-19:00"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Dapeng Bay",
+    "items": [
+     [
+      "Visitor center",
+      "09:00-17:00, free"
+     ],
+     [
+      "Qingzhou Bay",
+      "all day, free"
+     ],
+     [
+      "Tour booking",
+      "5 days ahead, 20 or more"
+     ],
+     [
+      "Sailing Base",
+      "09:00-19:00"
+     ]
+    ]
+   }
+  }
+ ]
+}

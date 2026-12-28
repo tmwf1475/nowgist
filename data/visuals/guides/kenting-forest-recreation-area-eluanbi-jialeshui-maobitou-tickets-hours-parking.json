@@ -1,0 +1,50 @@
+{
+ "source": "c30f52b438cc2bc6",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "墾丁收費景點",
+    "items": [
+     [
+      "墾丁森林遊樂區",
+      "150 元"
+     ],
+     [
+      "鵝鑾鼻",
+      "60 元"
+     ],
+     [
+      "佳樂水",
+      "80 元"
+     ],
+     [
+      "貓鼻頭",
+      "30 元"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Kenting paid sites",
+    "items": [
+     [
+      "Kenting Forest Recreation Area",
+      "NT$150"
+     ],
+     [
+      "Eluanbi",
+      "NT$60"
+     ],
+     [
+      "Jialeshui",
+      "NT$80"
+     ],
+     [
+      "Maobitou",
+      "NT$30"
+     ]
+    ]
+   }
+  }
+ ]
+}
