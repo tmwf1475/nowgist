@@ -1,0 +1,50 @@
+{
+ "source": "a1ba86ab30cd15e2",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "去小琉球",
+    "items": [
+     [
+      "高鐵左營站",
+      "搭 9127D"
+     ],
+     [
+      "下車站",
+      "東琉線碼頭站"
+     ],
+     [
+      "東港碼頭",
+      "朝隆路 1 號或 43 號"
+     ],
+     [
+      "船票價格",
+      "官網沒有寫"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Getting to Xiaoliuqiu",
+    "items": [
+     [
+      "Zuoying HSR",
+      "take 9127D"
+     ],
+     [
+      "Get off",
+      "Donglio Line Pier stop"
+     ],
+     [
+      "Donggang Pier",
+      "1 or 43 Chaolong Road"
+     ],
+     [
+      "Fares",
+      "not on this page"
+     ]
+    ]
+   }
+  }
+ ]
+}
