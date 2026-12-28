@@ -1,0 +1,50 @@
+{
+ "source": "45891cff29708859",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "檜意森活村",
+    "items": [
+     [
+      "看官網",
+      "10:00-18:00"
+     ],
+     [
+      "入園",
+      "免費"
+     ],
+     [
+      "暫停",
+      "嘉義製材所等 3 處"
+     ],
+     [
+      "電話",
+      "(05)2779843"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Hinoki Village",
+    "items": [
+     [
+      "Check the website",
+      "10:00-18:00"
+     ],
+     [
+      "Entry",
+      "free"
+     ],
+     [
+      "Closed",
+      "3 sites including the Chiayi Sawmill"
+     ],
+     [
+      "Telephone",
+      "(05)2779843"
+     ]
+    ]
+   }
+  }
+ ]
+}

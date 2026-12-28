@@ -1,0 +1,50 @@
+{
+ "source": "2d80aead45dc2258",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "觸口自然教育中心",
+    "items": [
+     [
+      "位置",
+      "台 18 線上"
+     ],
+     [
+      "電話",
+      "(05)2590211"
+     ],
+     [
+      "海拔",
+      "193 公尺"
+     ],
+     [
+      "面積",
+      "10 公頃"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Chukou Nature Education Center",
+    "items": [
+     [
+      "Location",
+      "on Highway 18"
+     ],
+     [
+      "Telephone",
+      "(05)2590211"
+     ],
+     [
+      "Elevation",
+      "193 metres"
+     ],
+     [
+      "Area",
+      "10 hectares"
+     ]
+    ]
+   }
+  }
+ ]
+}
