@@ -1,0 +1,58 @@
+{
+ "source": "cad74f712661d981",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "金門 A 線水頭翟山線",
+    "items": [
+     [
+      "金城車站",
+      "起點"
+     ],
+     [
+      "莒光樓",
+      "沿途"
+     ],
+     [
+      "水頭聚落",
+      "沿途"
+     ],
+     [
+      "翟山坑道",
+      "景點"
+     ],
+     [
+      "回金城車站",
+      "環狀"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Kinmen Line A Shuitou-Zhaishan Line",
+    "items": [
+     [
+      "Jincheng Station",
+      "start"
+     ],
+     [
+      "Juguang Tower",
+      "on the way"
+     ],
+     [
+      "Shuitou Settlement",
+      "on the way"
+     ],
+     [
+      "Zhaishan Tunnel",
+      "sight"
+     ],
+     [
+      "Back to Jincheng Station",
+      "loop"
+     ]
+    ]
+   }
+  }
+ ]
+}
