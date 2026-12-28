@@ -1,0 +1,50 @@
+{
+ "source": "a083bcb218f35969",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "林美石磐步道",
+    "items": [
+     [
+      "全長",
+      "1.7 公里"
+     ],
+     [
+      "難度",
+      "分級 2"
+     ],
+     [
+      "最高海拔",
+      "300 公尺"
+     ],
+     [
+      "路程",
+      "半天"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Linmei Shipan Trail",
+    "items": [
+     [
+      "Length",
+      "1.7 km"
+     ],
+     [
+      "Difficulty",
+      "grade 2"
+     ],
+     [
+      "Highest point",
+      "300 metres"
+     ],
+     [
+      "Duration",
+      "half a day"
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "source": "5b7572c618873f61",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "鳩之澤自然步道",
+    "items": [
+     [
+      "全長",
+      "1.2 公里"
+     ],
+     [
+      "難度",
+      "分級 2"
+     ],
+     [
+      "最高海拔",
+      "700 公尺"
+     ],
+     [
+      "路程",
+      "半天"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Jiouzhize Nature Trail",
+    "items": [
+     [
+      "Length",
+      "1.2 km"
+     ],
+     [
+      "Difficulty",
+      "grade 2"
+     ],
+     [
+      "Highest point",
+      "700 metres"
+     ],
+     [
+      "Duration",
+      "half a day"
+     ]
+    ]
+   }
+  }
+ ]
+}

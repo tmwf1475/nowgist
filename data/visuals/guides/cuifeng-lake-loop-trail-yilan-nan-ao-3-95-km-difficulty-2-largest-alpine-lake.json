@@ -1,0 +1,50 @@
+{
+ "source": "d706f165409cbab4",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "翠峰湖環山步道",
+    "items": [
+     [
+      "全長",
+      "3.95 公里"
+     ],
+     [
+      "難度",
+      "分級 2"
+     ],
+     [
+      "最高海拔",
+      "2000 公尺"
+     ],
+     [
+      "路程",
+      "半天"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Cuifeng Lake Loop Trail",
+    "items": [
+     [
+      "Length",
+      "3.95 km"
+     ],
+     [
+      "Difficulty",
+      "grade 2"
+     ],
+     [
+      "Highest point",
+      "2000 metres"
+     ],
+     [
+      "Duration",
+      "half a day"
+     ]
+    ]
+   }
+  }
+ ]
+}

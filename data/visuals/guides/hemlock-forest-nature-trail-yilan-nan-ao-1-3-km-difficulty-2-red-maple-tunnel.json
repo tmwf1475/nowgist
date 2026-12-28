@@ -1,0 +1,50 @@
+{
+ "source": "6c92e9dabdbddd7f",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "鐵杉林自然步道",
+    "items": [
+     [
+      "全長",
+      "1.3 公里"
+     ],
+     [
+      "難度",
+      "分級 2"
+     ],
+     [
+      "最高海拔",
+      "2180 公尺"
+     ],
+     [
+      "路程",
+      "半天"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Hemlock Forest Nature Trail",
+    "items": [
+     [
+      "Length",
+      "1.3 km"
+     ],
+     [
+      "Difficulty",
+      "grade 2"
+     ],
+     [
+      "Highest point",
+      "2180 metres"
+     ],
+     [
+      "Duration",
+      "half a day"
+     ]
+    ]
+   }
+  }
+ ]
+}
