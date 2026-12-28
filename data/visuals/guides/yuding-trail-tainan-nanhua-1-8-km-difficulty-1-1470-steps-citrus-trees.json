@@ -1,0 +1,50 @@
+{
+ "source": "9e19d9dc0e4024c4",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "鈺鼎步道",
+    "items": [
+     [
+      "全長",
+      "1.8 公里"
+     ],
+     [
+      "難度",
+      "分級 1"
+     ],
+     [
+      "最高海拔",
+      "430 公尺"
+     ],
+     [
+      "路程",
+      "半天"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Yuding Trail",
+    "items": [
+     [
+      "Length",
+      "1.8 km"
+     ],
+     [
+      "Difficulty",
+      "grade 1"
+     ],
+     [
+      "Highest point",
+      "430 metres"
+     ],
+     [
+      "Duration",
+      "half a day"
+     ]
+    ]
+   }
+  }
+ ]
+}

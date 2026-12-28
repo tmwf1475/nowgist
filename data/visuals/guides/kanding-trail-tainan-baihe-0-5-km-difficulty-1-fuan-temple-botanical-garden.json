@@ -1,0 +1,50 @@
+{
+ "source": "681b2e1416dced20",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "崁頂步道",
+    "items": [
+     [
+      "全長",
+      "0.5 公里"
+     ],
+     [
+      "難度",
+      "分級 1"
+     ],
+     [
+      "最高海拔",
+      "530 公尺"
+     ],
+     [
+      "路程",
+      "半天"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Kanding Trail",
+    "items": [
+     [
+      "Length",
+      "0.5 km"
+     ],
+     [
+      "Difficulty",
+      "grade 1"
+     ],
+     [
+      "Highest point",
+      "530 metres"
+     ],
+     [
+      "Duration",
+      "half a day"
+     ]
+    ]
+   }
+  }
+ ]
+}

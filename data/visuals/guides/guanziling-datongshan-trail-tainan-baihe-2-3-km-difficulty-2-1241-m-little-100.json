@@ -1,0 +1,50 @@
+{
+ "source": "cf778ac7307bead8",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "關子嶺大凍山步道",
+    "items": [
+     [
+      "全長",
+      "2.3 公里"
+     ],
+     [
+      "難度",
+      "分級 2"
+     ],
+     [
+      "最高海拔",
+      "1241 公尺"
+     ],
+     [
+      "路程",
+      "一天"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Guanziling Dadongshan Trail",
+    "items": [
+     [
+      "Length",
+      "2.3 km"
+     ],
+     [
+      "Difficulty",
+      "grade 2"
+     ],
+     [
+      "Highest point",
+      "1241 metres"
+     ],
+     [
+      "Duration",
+      "one day"
+     ]
+    ]
+   }
+  }
+ ]
+}
