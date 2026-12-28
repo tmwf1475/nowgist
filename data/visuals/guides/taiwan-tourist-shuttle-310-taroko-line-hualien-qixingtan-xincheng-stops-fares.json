@@ -1,0 +1,50 @@
+{
+ "source": "13ccefd002c2ab7a",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "310 太魯閣線",
+    "items": [
+     [
+      "花蓮轉運站",
+      "第 3 月台上車"
+     ],
+     [
+      "沿途景點",
+      "七星潭、新城老街等"
+     ],
+     [
+      "付費",
+      "現金或電子票證"
+     ],
+     [
+      "終點",
+      "太魯閣遊客中心"
+     ]
+    ]
+   },
+   "en": {
+    "title": "310 Taroko Line",
+    "items": [
+     [
+      "Hualien Bus Station",
+      "board at platform 3"
+     ],
+     [
+      "Along the way",
+      "Qixingtan, Xincheng Old Street and more"
+     ],
+     [
+      "Pay",
+      "cash or electronic ticket"
+     ],
+     [
+      "Terminus",
+      "Taroko Visitor Center"
+     ]
+    ]
+   }
+  }
+ ]
+}
