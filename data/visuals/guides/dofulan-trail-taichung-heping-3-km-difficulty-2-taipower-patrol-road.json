@@ -1,0 +1,50 @@
+{
+ "source": "687075824c3ec8c8",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "德芙蘭步道",
+    "items": [
+     [
+      "全長",
+      "3 公里"
+     ],
+     [
+      "難度",
+      "分級 2"
+     ],
+     [
+      "最高海拔",
+      "1000 公尺"
+     ],
+     [
+      "路程",
+      "半天"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Dofulan Trail",
+    "items": [
+     [
+      "Length",
+      "3 km"
+     ],
+     [
+      "Difficulty",
+      "grade 2"
+     ],
+     [
+      "Highest point",
+      "1000 metres"
+     ],
+     [
+      "Duration",
+      "half a day"
+     ]
+    ]
+   }
+  }
+ ]
+}

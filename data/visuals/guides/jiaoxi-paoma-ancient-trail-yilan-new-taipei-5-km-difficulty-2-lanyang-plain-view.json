@@ -1,0 +1,50 @@
+{
+ "source": "2a23958149abcb81",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "礁溪跑馬古道",
+    "items": [
+     [
+      "全長",
+      "5 公里"
+     ],
+     [
+      "難度",
+      "分級 2"
+     ],
+     [
+      "最高海拔",
+      "419 公尺"
+     ],
+     [
+      "路程",
+      "一天"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Jiaoxi Paoma Ancient Trail",
+    "items": [
+     [
+      "Length",
+      "5 km"
+     ],
+     [
+      "Difficulty",
+      "grade 2"
+     ],
+     [
+      "Highest point",
+      "419 metres"
+     ],
+     [
+      "Duration",
+      "one day"
+     ]
+    ]
+   }
+  }
+ ]
+}

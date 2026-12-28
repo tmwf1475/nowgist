@@ -1,0 +1,50 @@
+{
+ "source": "bd13f2b03b76e228",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "橫嶺山步道",
+    "items": [
+     [
+      "全長",
+      "6.6 公里"
+     ],
+     [
+      "難度",
+      "分級 2"
+     ],
+     [
+      "最高海拔",
+      "1200 公尺"
+     ],
+     [
+      "路程",
+      "一天"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Hengling Mountain Trail",
+    "items": [
+     [
+      "Length",
+      "6.6 km"
+     ],
+     [
+      "Difficulty",
+      "grade 2"
+     ],
+     [
+      "Highest point",
+      "1200 metres"
+     ],
+     [
+      "Duration",
+      "one day"
+     ]
+    ]
+   }
+  }
+ ]
+}
