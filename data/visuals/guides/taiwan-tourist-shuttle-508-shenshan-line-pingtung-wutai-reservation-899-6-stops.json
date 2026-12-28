@@ -1,0 +1,58 @@
+{
+ "source": "ce05d8999b0e7d82",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "508 神山線",
+    "items": [
+     [
+      "預約購票",
+      "週二到週日"
+     ],
+     [
+      "屏東轉運站",
+      "報到上車"
+     ],
+     [
+      "神山部落、霧台部落",
+      "導覽步行"
+     ],
+     [
+      "禮納里部落",
+      "沿途"
+     ],
+     [
+      "回屏東轉運站",
+      "終點"
+     ]
+    ]
+   },
+   "en": {
+    "title": "508 Shenshan Line",
+    "items": [
+     [
+      "Book a ticket",
+      "Tuesday to Sunday"
+     ],
+     [
+      "Pingtung Transfer Station",
+      "check in and board"
+     ],
+     [
+      "Shenshan and Wutai tribes",
+      "guided on foot"
+     ],
+     [
+      "Rinari Tribe",
+      "on the way"
+     ],
+     [
+      "Back to Pingtung Transfer Station",
+      "terminus"
+     ]
+    ]
+   }
+  }
+ ]
+}
