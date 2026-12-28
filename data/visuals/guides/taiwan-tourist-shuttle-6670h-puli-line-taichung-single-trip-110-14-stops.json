@@ -1,0 +1,50 @@
+{
+ "source": "7587521b8fd7ff7b",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "6670H 埔里線",
+    "items": [
+     [
+      "臺中轉運中心",
+      "起點"
+     ],
+     [
+      "高鐵臺中站",
+      "沿途"
+     ],
+     [
+      "埔里遊客中心",
+      "沿途"
+     ],
+     [
+      "埔里站",
+      "終點"
+     ]
+    ]
+   },
+   "en": {
+    "title": "6670H Puli Line",
+    "items": [
+     [
+      "Taichung Transfer Center",
+      "start"
+     ],
+     [
+      "Taichung HSR Station",
+      "on the way"
+     ],
+     [
+      "Puli Visitor Center",
+      "on the way"
+     ],
+     [
+      "Puli Station",
+      "terminus"
+     ]
+    ]
+   }
+  }
+ ]
+}

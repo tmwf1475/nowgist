@@ -1,0 +1,50 @@
+{
+ "source": "28191dba92f3236c",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "0715A 光林我嘉支線",
+    "items": [
+     [
+      "港坪運動公園",
+      "起點"
+     ],
+     [
+      "嘉義火車站",
+      "沿途"
+     ],
+     [
+      "檜意森活村",
+      "景點"
+     ],
+     [
+      "東洋新村",
+      "終點"
+     ]
+    ]
+   },
+   "en": {
+    "title": "0715A Guanglin Woja Branch Line",
+    "items": [
+     [
+      "Gangping Sports Park",
+      "start"
+     ],
+     [
+      "Chiayi Railway Station",
+      "on the way"
+     ],
+     [
+      "Hinoki Village",
+      "sight"
+     ],
+     [
+      "Dongyang New Village",
+      "terminus"
+     ]
+    ]
+   }
+  }
+ ]
+}
