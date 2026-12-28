@@ -1,0 +1,50 @@
+{
+ "source": "72d6bb43017553a5",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "北得拉曼巨木步道",
+    "items": [
+     [
+      "全長",
+      "2.6 公里"
+     ],
+     [
+      "難度",
+      "分級 3"
+     ],
+     [
+      "最高海拔",
+      "1300 公尺"
+     ],
+     [
+      "路程",
+      "一天"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Beideleman Giant Tree Trail",
+    "items": [
+     [
+      "Length",
+      "2.6 km"
+     ],
+     [
+      "Difficulty",
+      "grade 3"
+     ],
+     [
+      "Highest point",
+      "1300 metres"
+     ],
+     [
+      "Duration",
+      "one day"
+     ]
+    ]
+   }
+  }
+ ]
+}

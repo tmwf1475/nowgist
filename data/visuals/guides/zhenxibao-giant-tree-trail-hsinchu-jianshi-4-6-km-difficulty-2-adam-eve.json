@@ -1,0 +1,50 @@
+{
+ "source": "cb56a7d77b4e672c",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "鎮西堡巨木群步道",
+    "items": [
+     [
+      "全長",
+      "4.6 公里"
+     ],
+     [
+      "難度",
+      "分級 2"
+     ],
+     [
+      "最高海拔",
+      "1927 公尺"
+     ],
+     [
+      "路程",
+      "一天"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Cinsbu Giant Tree Trail",
+    "items": [
+     [
+      "Length",
+      "4.6 km"
+     ],
+     [
+      "Difficulty",
+      "grade 2"
+     ],
+     [
+      "Highest point",
+      "1927 metres"
+     ],
+     [
+      "Duration",
+      "one day"
+     ]
+    ]
+   }
+  }
+ ]
+}

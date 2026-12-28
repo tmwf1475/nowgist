@@ -1,0 +1,50 @@
+{
+ "source": "9231ecc94f5eef6f",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "清水岩步道群",
+    "items": [
+     [
+      "全長",
+      "3.374 公里"
+     ],
+     [
+      "難度",
+      "分級 1"
+     ],
+     [
+      "最高海拔",
+      "320 公尺"
+     ],
+     [
+      "路程",
+      "一天"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Qingshuiyan Trail Group",
+    "items": [
+     [
+      "Length",
+      "3.374 km"
+     ],
+     [
+      "Difficulty",
+      "grade 1"
+     ],
+     [
+      "Highest point",
+      "320 metres"
+     ],
+     [
+      "Duration",
+      "one day"
+     ]
+    ]
+   }
+  }
+ ]
+}

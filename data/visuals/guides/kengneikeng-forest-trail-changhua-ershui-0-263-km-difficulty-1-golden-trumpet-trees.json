@@ -1,0 +1,50 @@
+{
+ "source": "df841aa0dbf4f8d1",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "坑內坑森林步道",
+    "items": [
+     [
+      "全長",
+      "0.263 公里"
+     ],
+     [
+      "難度",
+      "分級 1"
+     ],
+     [
+      "最高海拔",
+      "380 公尺"
+     ],
+     [
+      "路程",
+      "半天"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Kengneikeng Forest Trail",
+    "items": [
+     [
+      "Length",
+      "0.263 km"
+     ],
+     [
+      "Difficulty",
+      "grade 1"
+     ],
+     [
+      "Highest point",
+      "380 metres"
+     ],
+     [
+      "Duration",
+      "half a day"
+     ]
+    ]
+   }
+  }
+ ]
+}

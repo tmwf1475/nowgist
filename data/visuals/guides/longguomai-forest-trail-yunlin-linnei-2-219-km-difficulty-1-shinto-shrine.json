@@ -1,0 +1,50 @@
+{
+ "source": "468205b68512b535",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "龍過脈森林步道",
+    "items": [
+     [
+      "全長",
+      "2.219 公里"
+     ],
+     [
+      "難度",
+      "分級 1"
+     ],
+     [
+      "最高海拔",
+      "200 公尺"
+     ],
+     [
+      "路程",
+      "半天"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Longguomai Forest Trail",
+    "items": [
+     [
+      "Length",
+      "2.219 km"
+     ],
+     [
+      "Difficulty",
+      "grade 1"
+     ],
+     [
+      "Highest point",
+      "200 metres"
+     ],
+     [
+      "Duration",
+      "half a day"
+     ]
+    ]
+   }
+  }
+ ]
+}
