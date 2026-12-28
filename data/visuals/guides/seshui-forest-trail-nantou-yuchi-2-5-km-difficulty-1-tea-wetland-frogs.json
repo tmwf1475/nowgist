@@ -1,0 +1,50 @@
+{
+ "source": "7630725374530ada",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "澀水森林步道",
+    "items": [
+     [
+      "全長",
+      "2.5 公里"
+     ],
+     [
+      "難度",
+      "分級 1"
+     ],
+     [
+      "最高海拔",
+      "800 公尺"
+     ],
+     [
+      "路程",
+      "半天"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Seshui Forest Trail",
+    "items": [
+     [
+      "Length",
+      "2.5 km"
+     ],
+     [
+      "Difficulty",
+      "grade 1"
+     ],
+     [
+      "Highest point",
+      "800 metres"
+     ],
+     [
+      "Duration",
+      "half a day"
+     ]
+    ]
+   }
+  }
+ ]
+}

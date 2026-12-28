@@ -1,0 +1,50 @@
+{
+ "source": "09d440536325eead",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "里美避難步道",
+    "items": [
+     [
+      "全長",
+      "1.6 公里"
+     ],
+     [
+      "難度",
+      "分級 3"
+     ],
+     [
+      "最高海拔",
+      "980 公尺"
+     ],
+     [
+      "路程",
+      "一天"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Limei Refuge Trail",
+    "items": [
+     [
+      "Length",
+      "1.6 km"
+     ],
+     [
+      "Difficulty",
+      "grade 3"
+     ],
+     [
+      "Highest point",
+      "980 metres"
+     ],
+     [
+      "Duration",
+      "one day"
+     ]
+    ]
+   }
+  }
+ ]
+}

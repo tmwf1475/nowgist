@@ -1,0 +1,50 @@
+{
+ "source": "dec65f147cd70c84",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "水山療癒步道",
+    "items": [
+     [
+      "全長",
+      "2.36 公里"
+     ],
+     [
+      "難度",
+      "分級 1"
+     ],
+     [
+      "最高海拔",
+      "2317 公尺"
+     ],
+     [
+      "路程",
+      "半天"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Shuishan Healing Trail",
+    "items": [
+     [
+      "Length",
+      "2.36 km"
+     ],
+     [
+      "Difficulty",
+      "grade 1"
+     ],
+     [
+      "Highest point",
+      "2317 metres"
+     ],
+     [
+      "Duration",
+      "half a day"
+     ]
+    ]
+   }
+  }
+ ]
+}

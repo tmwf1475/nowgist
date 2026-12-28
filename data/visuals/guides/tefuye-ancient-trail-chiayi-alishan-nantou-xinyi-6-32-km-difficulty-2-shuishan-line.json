@@ -1,0 +1,50 @@
+{
+ "source": "c9a84cdc70f37964",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "特富野古道",
+    "items": [
+     [
+      "全長",
+      "6.32 公里"
+     ],
+     [
+      "難度",
+      "分級 2"
+     ],
+     [
+      "最高海拔",
+      "2282 公尺"
+     ],
+     [
+      "路程",
+      "一天"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Tefuye Ancient Trail",
+    "items": [
+     [
+      "Length",
+      "6.32 km"
+     ],
+     [
+      "Difficulty",
+      "grade 2"
+     ],
+     [
+      "Highest point",
+      "2282 metres"
+     ],
+     [
+      "Duration",
+      "one day"
+     ]
+    ]
+   }
+  }
+ ]
+}

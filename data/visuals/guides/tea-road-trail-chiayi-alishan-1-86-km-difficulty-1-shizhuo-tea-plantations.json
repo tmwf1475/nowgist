@@ -1,0 +1,50 @@
+{
+ "source": "66ab4bfde2870ff9",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "茶之道步道",
+    "items": [
+     [
+      "全長",
+      "1.86 公里"
+     ],
+     [
+      "難度",
+      "分級 1"
+     ],
+     [
+      "最高海拔",
+      "1696 公尺"
+     ],
+     [
+      "路程",
+      "一天"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Tea Road Trail",
+    "items": [
+     [
+      "Length",
+      "1.86 km"
+     ],
+     [
+      "Difficulty",
+      "grade 1"
+     ],
+     [
+      "Highest point",
+      "1696 metres"
+     ],
+     [
+      "Duration",
+      "one day"
+     ]
+    ]
+   }
+  }
+ ]
+}
