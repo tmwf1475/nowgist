@@ -1,0 +1,50 @@
+{
+ "source": "9b0df4e6192f884f",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "103B 斯卡羅線",
+    "items": [
+     [
+      "預約",
+      "出發前五天截止"
+     ],
+     [
+      "報到",
+      "09:30 恆春、09:50 海口港"
+     ],
+     [
+      "鵝鑾鼻",
+      "景點"
+     ],
+     [
+      "回恆春轉運站",
+      "終點"
+     ]
+    ]
+   },
+   "en": {
+    "title": "103B Scarlo Line",
+    "items": [
+     [
+      "Book",
+      "closes five days before"
+     ],
+     [
+      "Check in",
+      "09:30 Hengchun, 09:50 Haikou Port"
+     ],
+     [
+      "Eluanbi",
+      "sight"
+     ],
+     [
+      "Back to Hengchun Transfer Station",
+      "terminus"
+     ]
+    ]
+   }
+  }
+ ]
+}
