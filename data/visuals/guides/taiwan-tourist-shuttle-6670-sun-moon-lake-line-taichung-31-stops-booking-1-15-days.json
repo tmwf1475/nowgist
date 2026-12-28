@@ -1,0 +1,50 @@
+{
+ "source": "08ee33a040946652",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "6670 日月潭線",
+    "items": [
+     [
+      "臺中轉運中心",
+      "G 區櫃檯"
+     ],
+     [
+      "高鐵臺中站",
+      "沿途"
+     ],
+     [
+      "埔里",
+      "沿途"
+     ],
+     [
+      "日月潭",
+      "終點"
+     ]
+    ]
+   },
+   "en": {
+    "title": "6670 Sun Moon Lake Line",
+    "items": [
+     [
+      "Taichung Transfer Center",
+      "Zone G counter"
+     ],
+     [
+      "Taichung HSR Station",
+      "on the way"
+     ],
+     [
+      "Puli",
+      "on the way"
+     ],
+     [
+      "Sun Moon Lake",
+      "terminus"
+     ]
+    ]
+   }
+  }
+ ]
+}
