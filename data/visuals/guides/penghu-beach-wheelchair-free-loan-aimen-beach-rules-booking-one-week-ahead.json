@@ -1,0 +1,50 @@
+{
+ "source": "36a5fcee054a7af5",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "借沙灘輪椅",
+    "items": [
+     [
+      "預約",
+      "1 星期前線上申請"
+     ],
+     [
+      "結果通知",
+      "3 日前"
+     ],
+     [
+      "借用",
+      "3 小時，可延長 1 次"
+     ],
+     [
+      "地點",
+      "隘門沙灘"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Borrowing a beach wheelchair",
+    "items": [
+     [
+      "Booking",
+      "online, 1 week ahead"
+     ],
+     [
+      "Result",
+      "3 days ahead"
+     ],
+     [
+      "Loan",
+      "3 hours, extendable once"
+     ],
+     [
+      "Place",
+      "Aimen Beach"
+     ]
+    ]
+   }
+  }
+ ]
+}

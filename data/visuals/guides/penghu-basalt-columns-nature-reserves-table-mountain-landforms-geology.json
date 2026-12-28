@@ -1,0 +1,50 @@
+{
+ "source": "1d1b695ad8676c20",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "澎湖玄武岩",
+    "items": [
+     [
+      "最老地層",
+      "花嶼群"
+     ],
+     [
+      "石柱代表",
+      "桶盤嶼"
+     ],
+     [
+      "最高島",
+      "貓嶼 70 公尺"
+     ],
+     [
+      "南海保留區",
+      "176.2544 公頃"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Penghu basalt",
+    "items": [
+     [
+      "Oldest stratum",
+      "Huayu Group"
+     ],
+     [
+      "Best columns",
+      "Tongpan Islet"
+     ],
+     [
+      "Highest island",
+      "Mao Islet, 70 metres"
+     ],
+     [
+      "Southern Sea reserve",
+      "176.2544 hectares"
+     ]
+    ]
+   }
+  }
+ ]
+}
