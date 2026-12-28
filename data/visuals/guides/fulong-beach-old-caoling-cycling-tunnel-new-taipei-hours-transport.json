@@ -1,0 +1,50 @@
+{
+ "source": "136e16f90bde723a",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "福隆與舊草嶺隧道",
+    "items": [
+     [
+      "隧道",
+      "全長 2,167 公尺，免費"
+     ],
+     [
+      "開放",
+      "夏季 8:30 到 17:30"
+     ],
+     [
+      "假日",
+      "僅限自行車進入"
+     ],
+     [
+      "交通",
+      "台灣好行 856 到福隆站"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Fulong and the Old Caoling Tunnel",
+    "items": [
+     [
+      "Tunnel",
+      "2,167 metres, free"
+     ],
+     [
+      "Hours",
+      "8:30 to 17:30 in summer"
+     ],
+     [
+      "Holidays",
+      "bicycles only"
+     ],
+     [
+      "Transport",
+      "Shuttle 856 to Fulong Station"
+     ]
+    ]
+   }
+  }
+ ]
+}
