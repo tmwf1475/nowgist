@@ -1,10 +1,10 @@
 {
- "source": "bc418da9ed011022",
+ "source": "0bcb4b2064caa531",
  "text": [
   "Taiwan Tourist Shuttle 113 Taiping Line: 7 stops from Dalin to the Taiping Skywalk, holiday service and a 170-dollar day ticket",
   "From the Tourism Administration's Taiwan Tourist Shuttle website: the 113 Taiping Line's introduction, 7 stops, fare box, day ticket and three packages, ticket point and two telephones.",
   "The 113 Taiping Line is a holiday route leaving Dalin Transfer Station and ending at the Taiping Skywalk, with 7 stops.",
-  "The fare box shows $90 full and $45 half (the unit is labelled per kilometre) and says distances differ by stop, so see the fare table.",
+  "Distance-based per official fare table (\"per km\" on the overview card is mislabeled): Dalin Transit Station to Taiping Suspension Bridge is NT$90 adult / NT$45 half one way.",
   "The holiday Taiping Line day ticket is $170, or $266 with Taiping Skywalk admission.",
   "The Cloud-Climbing Aesthetics tour package is $499; the combined ticket with the Alishan Line and accommodation is $899.",
   "After first use the one-day round-trip ticket allows unlimited rides during that day's operating hours.",
@@ -13,7 +13,7 @@
   "Stops",
   "The stops listed on the website, in order, are: 1 Dalin Transfer Station (Taiwan Railways Dalin Station), 2 Dapumei Park Service Center, 3 Zuo Deni Castle, 4 Laoyang Square City, 5 Meishan New Community (Meiwenwu Plum Energy Hall), 6 Meishan, 7 Taiping Skywalk.",
   "Fares and tickets",
-  "The fare box shows $90 full and $45 half, with the unit labelled per kilometre.",
+  "Distance-based per official schedule (not NT$90 per km): Dalin Transit Station to Taiping Suspension Bridge costs NT$90 adult / NT$45 half single trip (\"/km\" on the overview card is mislabeled).",
   "Cash fares get no change, and distances differ by stop, so see the fare table for exact prices.",
   "The Taiping Line day ticket is $170.",
   "The Taiping Line day ticket plus Taiping Skywalk admission is $266.",
@@ -31,6 +31,9 @@
   "The Taiping Skywalk, 7 stops.",
   "Where do I buy tickets?",
   "On site at the Chiayi County Public Bus Administration, or online via Alishan easy go.",
-  "Tourism Administration Taiwan Tourist Shuttle: 113 Taiping Line"
+  "Tourism Administration Taiwan Tourist Shuttle: 113 Taiping Line",
+  "Tourism Administration Taiwan Tourist Shuttle: Route 113 Timetable & Fare Schedule",
+  "Tourism Administration Taiwan Tourist Shuttle: Route 113 Timetable & Fare Schedule",
+  "Tourism Administration Taiwan Tourist Shuttle: Route 113 Timetable & Fare Schedule"
  ]
 }

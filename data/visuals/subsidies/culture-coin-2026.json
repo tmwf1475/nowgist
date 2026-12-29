@@ -1,5 +1,5 @@
 {
- "source": "f3d9f9ab1f373d28",
+ "source": "0d8ef065d88ce688",
  "visuals": [
   {
    "type": "flow",
@@ -58,6 +58,10 @@
      [
       "115 年 12 月 31 日前",
       "115 年度額度須用完，逾期失效"
+     ],
+     [
+      "116 年 1 月 1 日上午 8 時起",
+      "94/1/1 至 103/12/31 出生；指定 80 地區加發 1,200 點"
      ]
     ]
    },
@@ -71,6 +75,10 @@
      [
       "Before December 31, 115",
       "ROC year: use up the ROC year 115 points; unused points expire"
+     ],
+     [
+      "From 8 a.m. on Jan 1, 2027 (ROC 116)",
+      "Born ROC 94/1/1–103/12/31; 80 designated areas get +1,200 points"
      ]
     ]
    }

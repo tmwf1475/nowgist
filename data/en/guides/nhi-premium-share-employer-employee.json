@@ -1,5 +1,5 @@
 {
- "source": "f99e464819303aa5",
+ "source": "71e48c7b62812fe3",
  "text": [
   "Who pays an employee's health insurance premium? You 30%, the employer 60%, the government 10%",
   "From Articles 18, 27, 29 and 30 of the National Health Insurance Act: ordinary employees and their dependents pay 30%, the employer 60% and the government 10%; dependents' premiums are paid by the insured person and capped at 3; the lowest insured amount equals the basic wage.",
@@ -23,7 +23,7 @@
   "Farmers' and fishers' associations (Category 3)",
   "How the premium is worked out",
   "Article 18 says premiums for Categories 1 to 3 and their dependents are calculated from the insured amount and the premium rate, with the rate capped at 6%. So the insured amount is multiplied by the rate and then split between you, the employer and the government under Article 27. Under Article 20 an employee's insured amount is based on their salary, and Article 19 sets the lowest level of the scale equal to the basic wage. Article 21 adds that, unless already at the top level, the insured amount may not be lower than the monthly pension contribution wage or the insured salary of other social insurance.",
-  "The rate for each year is reviewed by the National Health Insurance Committee, approved by the Executive Yuan and then announced; this guide quotes only the legal cap of 6%, so for actual amounts see the insurer's current premium table or your payslip.",
+  "The statutory cap on the general NHI premium rate is 6%, and the current general rate is 5.17% (which the NHI Committee also used in its ROC 116/2027 budget financial projection), while the lowest insured tier matches the NT$30,900 minimum wage from January 1, 2027. Check the NHIA premium burden table or your payslip for exact monthly amounts.",
   "Premiums for dependents",
   "Article 18 paragraph 2 says dependents' premiums are paid by the insured person, and anyone beyond three is counted as three. So your share for a spouse, children and other dependents is paid by you and based on your insured amount, and however many dependents you have, at most 3 are charged. On the employer's and government's side, Article 29 says the number of dependents they pay for is the average actual number of dependents across Category 1 items 1 to 3, so the employer pays on an average, not on the number in your own family.",
   "You: 30%.",
@@ -45,12 +45,13 @@
   "I have 5 dependents; are all 5 charged?",
   "No, dependents beyond 3 are counted as 3.",
   "What is the premium rate?",
-  "The legal cap is 6%; the rate for each year is announced after review, so check the insurer's current notice or your payslip.",
+  "The statutory cap is 6%, and the current general rate is 5.17% (also used in the NHI Committee’s ROC 116 financial projection). Check the NHIA’s latest notice or your payslip for exact deductions.",
   "Can the insured amount be lower than my salary?",
   "Employees are insured on their salary, and the amount may not be lower than the pension contribution wage or other social insurance salaries, unless already at the top level.",
   "Do I pay for the month I leave?",
   "No premium is due for the month of withdrawal; a full month is due for the month of enrolment.",
   "Laws and Regulations Database: National Health Insurance Act",
-  "Laws and Regulations Database: Enforcement Rules of the National Health Insurance Act"
+  "Laws and Regulations Database: Enforcement Rules of the National Health Insurance Act",
+  "NHI Committee (MOHW): ROC 116 global budget consensus (financial projection keeps 5.17% rate)"
  ]
 }

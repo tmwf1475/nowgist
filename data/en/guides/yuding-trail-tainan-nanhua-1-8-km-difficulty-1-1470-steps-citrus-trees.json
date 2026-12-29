@@ -1,5 +1,5 @@
 {
- "source": "2d53c1cd5edd7cc8",
+ "source": "a08b61b6bc230bd1",
  "text": [
   "Yuding Trail: 1.8 km long, difficulty 1, highest point 430 metres, half a day",
   "From the Forestry and Nature Conservation Agency website: Yuding Trail: location, length, difficulty grade, highest and lowest elevation, surface, planned duration, best time to visit, whether vehicles may enter and mountain-entry control.",
@@ -40,18 +40,14 @@
   "no",
   "Two lengths on the website",
   "The website's introduction text says the trail is 1.6 km long, while the data table gives a full length of 1.8 km. Both are listed here without choosing between them.",
-  "How long is the Yuding Trail?",
-  "The website says 1.8 km, planned duration half a day.",
-  "How hard is it?",
-  "The website's difficulty grade is 1 and the highest point is 430 metres.",
-  "Can a car drive in?",
-  "The website says whether cars may enter: yes.",
-  "When is the best time to go?",
-  "The website gives the best time to visit as: all year.",
-  "Who manages it?",
-  "The Chiayi Branch.",
-  "Is the length consistent?",
-  "Not quite: the introduction says the trail is 1.6 km and the data table says 1.8 km.",
+  "Where is Yuding Trail located, and how long is the hike?",
+  "Yuding Trail is in Nanhua District, Tainan, spanning 1.8 km with a planned duration of half a day.",
+  "What are the difficulty grade, elevation range and trail surface of Yuding Trail?",
+  "Yuding Trail carries difficulty grade 1, climbs between 170 metres and 430 metres, and features a stone steps and log boardwalk.",
+  "Can passenger cars or tour buses reach the Yuding Trail trailhead?",
+  "According to the Chiayi Branch listing for Yuding Trail, Passenger cars, medium tour buses and large tour buses may all enter (watch mountain road width and parking).",
+  "When is the best season to hike Yuding Trail, and is a mountain permit needed?",
+  "Yuding Trail is open year-round; managed by the Forestry and Nature Conservation Agency Chiayi Branch, no mountain entry permit is required per the official page.",
   "Forestry and Nature Conservation Agency: Yuding Trail"
  ]
 }

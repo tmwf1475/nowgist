@@ -1,30 +1,30 @@
 {
- "source": "e24db23ece0b2b05",
+ "source": "c3e058cae4088a57",
  "visuals": [
   {
    "type": "compare",
    "zh": {
-    "title": "現行與修正後的子女年齡上限",
+    "title": "2026 年底前與 2027/1/1 起子女年齡上限",
     "items": [
      [
-      "現行",
+      "2026 年底前",
       "未滿 3 歲"
      ],
      [
-      "修正後",
+      "2027/1/1 起",
       "滿 9 歲前"
      ]
     ]
    },
    "en": {
-    "title": "Child age limit, now and after the change",
+    "title": "Child age limit: through 2026 vs from January 1, 2027",
     "items": [
      [
-      "Now",
+      "Through December 31, 2026",
       "Under 3"
      ],
      [
-      "After the change",
+      "From January 1, 2027",
       "Before age 9"
      ]
     ]
@@ -40,19 +40,19 @@
     "title": "產假天數",
     "items": [
      [
-      "現行產假",
+      "2026/12/31 前產假",
       "8 週"
      ],
      [
-      "新制產假",
+      "2027/1/1 起產假",
       "14 週"
      ],
      [
-      "現行陪產",
+      "2026/12/31 前陪產",
       "7 天"
      ],
      [
-      "新制陪產",
+      "2027/1/1 起陪產",
       "14 天"
      ]
     ]
@@ -61,19 +61,19 @@
     "title": "Leave length",
     "items": [
      [
-      "Maternity now",
+      "Maternity (through December 31, 2026)",
       "8 weeks"
      ],
      [
-      "Maternity new",
+      "Maternity (from January 1, 2027)",
       "14 weeks"
      ],
      [
-      "Partner now",
+      "Partner (through December 31, 2026)",
       "7 days"
      ],
      [
-      "Partner new",
+      "Partner (from January 1, 2027)",
       "14 days"
      ]
     ]

@@ -1,19 +1,19 @@
 {
- "source": "96e216ffbe9666b2",
+ "source": "693c51a79adcafef",
  "text": [
   "Taiwan Tourist Shuttle Alishan Line (A from HSR, B from Taiwan Railways): 16 stops, booking 29 days ahead and package prices",
   "From the Tourism Administration's Taiwan Tourist Shuttle website: the Alishan Line B (from Taiwan Railways Chiayi Station) introduction, 16 stops, package prices, the 29-day advance booking and check-in rules, where to board lines A and B, telephones and notes.",
   "Alishan Line B leaves Taiwan Railways Chiayi Station and ends at Alishan Transfer Station; Line A leaves Chiayi HSR Station.",
   "Along Provincial Highway 18 it climbs from about 200 metres to 2,500 metres above sea level.",
   "Advance tickets can be bought from 29 days before travel (not counting the travel day).",
-  "The fare box shows $244 full and $122 half (the unit is labelled per kilometre) and says distances differ by stop, so see the fare table for exact prices.",
+  "Distance-based per official fare table (overview \"$244/km\" is mislabeled): Line B (TRA Chiayi–Alishan) is NT$244 cash (NT$214 smartcard) adult / NT$122 half; Line A (HSR Chiayi–Alishan) is NT$283 cash (NT$249 smartcard).",
   "The line lists 16 stops.",
   "Which Chiayi station is on your ticket?",
   "Look for line A from Chiayi HSR and line B from the conventional railway station. The list below begins at the latter. Only some departures go via Fenqihu, so check that call and the onward service separately.",
   "Stops",
   "The stops listed on the website, in order, are: 1 Taiwan Railways Chiayi Station, 2 Dingliu Elementary School, 3 Wufeng Temple, 4 Chukou Visitor Center, 5 Love Grassland, 6 Chukou, 7 Gongxing Eco Park (Zhuhu Road intersection), 8 Longmei, 9 Eryanping Trail (Anding), 10 Xiding, 11 Longtouping, 12 Shizhuo, 13 Fenqihu, 14 Shizi Village, 15 Youth Activity Center, 16 Alishan Transfer Station.",
   "Fares and tickets",
-  "The fare box shows $244 full and $122 half, with the unit labelled per kilometre, and says distances differ by stop, so see the fare table for exact prices.",
+  "Distance-based fare (not NT$244/km): Line B (TRA Chiayi to Alishan) costs NT$244 cash (NT$214 smartcard, NT$122 half; page text also mentions NT$254), while Line A (HSR Chiayi) costs NT$283 cash (NT$249 smartcard).",
   "Distances differ by stop; see the fare table for exact prices.",
   "One package is the one-day tea-farmer experience plus an Alishan Line round-trip ticket for $1290.",
   "Another package is the Alishan Line plus Gongxing Eco Park admission for $510.",
@@ -42,6 +42,8 @@
   "The website gives 10 minutes (reserved tickets) in one place and 5 minutes (pre-sold seat tickets) in another.",
   "How many boardings does a round-trip package allow?",
   "The website says 4, to be used within three days.",
-  "Tourism Administration Taiwan Tourist Shuttle: Alishan Line B (from Taiwan Railways)"
+  "Tourism Administration Taiwan Tourist Shuttle: Alishan Line B (from Taiwan Railways)",
+  "Tourism Administration Taiwan Tourist Shuttle: Alishan Line A/B Timetable & Fare Schedule",
+  "Tourism Administration Taiwan Tourist Shuttle: Alishan Line A/B Timetable & Fare Schedule"
  ]
 }

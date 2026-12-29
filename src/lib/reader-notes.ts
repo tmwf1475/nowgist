@@ -232,4 +232,46 @@ export const notes: Record<string, [string, string][]> = {
       'Leave the message and navigate to the finance ministry directly. If funds moved, contact the bank and police immediately. Preserve times, account details and screenshots.',
     ],
   ],
+  'credit-card-foreign-transaction-fee-twd-overseas-merchant': [
+    [
+      '網購結帳頁面是繁體中文、標價顯示新台幣或網址結尾為 .tw，仍可能由境外收單機構請款。先找頁尾公司全名與統一編號，收到帳單再對照「交易國家／地區」欄與契約約定的國外交易服務費比例。',
+      'A Traditional Chinese checkout page, TWD pricing, or a .tw domain can still route through an overseas acquirer. Check the company name and registration in the footer before paying, then inspect the transaction country field and fee rate on your card statement.',
+    ],
+  ],
+  'taiwan-cash-limit': [
+    [
+      '全家出遊時，新台幣 10 萬元、人民幣 2 萬元與外幣等值 1 萬美元的限額都是「每人分開計算」，不要把同行家人的現金集中放在同一人隨身包裡，免得在海關被認定由單人超額攜帶。',
+      'When travelling as a family, the NT$100,000, RMB 20,000 and US$10,000 equivalent limits apply per person—do not pool everyone’s cash into one person’s bag, or customs may treat it as one traveller exceeding the limit.',
+    ],
+  ],
+  'visit-japan-web': [
+    [
+      '出發前截圖或開啟離線可讀頁面並先準備好自己的網路，因為官方二維碼需要在入境審查與海關機台現場出示；只要網站跳出信用卡付款畫面就立即關閉，並回日本數位廳官網重開。',
+      'Keep your QR code ready on your own phone or tablet for immigration and customs; close any page asking for a credit card immediately and restart from the Digital Agency’s official site.',
+    ],
+  ],
+  'japan-payment': [
+    [
+      '日本鄉鎮餐館與老字號旅館仍常見只收現金；用海外金融卡在便利商店 ATM 領日圓時，優先選 IC 晶片提款（單次上限 10 萬日圓）並一次領足預計金額，減少多次被收單筆固定手續費。',
+      'Rural eateries and traditional inns in Japan still often take cash only; when using an overseas debit card at a convenience-store ATM, choose chip withdrawal (up to ¥100,000 per use) in fewer larger batches to limit per-withdrawal fees.',
+    ],
+  ],
+  'nhi-premium-share-employer-employee': [
+    [
+      '核對薪資單上的健保自付額時，先確認自己是否為公司一般受僱者（自付 30%、公司 60%、政府 10%），再看投保金額級距與有加保的眷屬人數（超過 3 口以 3 口計），避免把公務員 70% 或職業工會 60% 的比例套錯。',
+      'When checking health insurance deductions on your payslip, confirm you are a private-sector employee (30% employee, 60% employer, 10% government), then verify your insured tier and covered dependants (capped at 3) rather than mixing up civil-servant 70% or union 60% ratios.',
+    ],
+  ],
+  'holidays-2027': [
+    [
+      '2027 年政府辦公日曆表沒有週六補班，但適用勞基法的排班制、服務業與變形工時勞工仍須依公司班表與勞動契約出勤；國定假日遇例假或休息日的補假日，請與人資確認排定在哪一天。',
+      'The 2027 government office calendar has no Saturday make-up workdays, though shift-based or flexible-hour employees still follow their workplace schedules; confirm with payroll which day is designated as the make-up day off when a national holiday falls on a rest or regular day off.',
+    ],
+  ],
+  'parental-leave-allowance-2027': [
+    [
+      '產假與陪產假是向公司請假的給假天數，育嬰留停津貼與生育給付則是勞保／就保發的現金給付；若預產期橫跨 2026 年底與 2027 年 1 月 1 日，請把分娩日與留停起日交給公司人資與勞保局分別確認適用新舊制。',
+      'Maternity and paternity leave govern time off from your employer, while parental leave allowance and childbirth benefits are cash payouts from employment/labour insurance; if your due date falls around January 1, 2027, ask payroll and the labour bureau which rules apply to your birth and leave dates.',
+    ],
+  ],
 };

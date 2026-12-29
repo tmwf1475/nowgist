@@ -1,391 +1,394 @@
 {
-  "slug": "southeast-asia-visas",
-  "title": "東南亞入境總整理：越南、印尼、馬來西亞、菲律賓、新加坡",
-  "description": "越南電子簽、印尼落地簽、馬來西亞 MDAC、菲律賓 eTravel、新加坡入境卡一次看。",
-  "region": "東南亞",
-  "topic": "entry",
-  "checked": "2026-12-14",
-  "summary": [
-    "免簽：新加坡、馬來西亞、泰國 30 天；汶萊、菲律賓 14 天。",
-    "台灣適用越南電子簽證，最長停留 90 天。",
-    "停留 30 天，可延長一次 30 天。",
-    "抵達馬來西亞前 3 天內填寫並送出。",
-    "抵達或離開菲律賓前 72 小時（3 天）內登記。",
-    "抵達前 3 天內（含抵達當天）填寫送出。"
-  ],
-  "sections": [
+ "slug": "southeast-asia-visas",
+ "title": "新加坡、馬來西亞、菲律賓、越南、印尼官方入境卡與電子簽：何時填、免費網址一次看",
+ "description": "一次核對東南亞 5 國免費官方入境卡（SGAC、MDAC、eTravel）與越南電子簽（25／50 美元）、印尼落地簽／e-VOA（50 萬印尼盾）填寫時機與官方網址，避開付費代辦假網站。",
+ "region": "東南亞",
+ "topic": "entry",
+ "checked": "2026-12-29",
+ "summary": [
+  "免簽停留：新加坡、馬來西亞、泰國 30 天；汶萊 14 天；菲律賓免簽 14 天（至 2027 年 6 月 30 日）。",
+  "免費入境卡（切勿在付費代辦網站付款）：新加坡 SGAC、馬來西亞 MDAC（皆抵達前 3 天內），菲律賓 eTravel（抵達或離開前 72 小時內）。",
+  "越南須辦電子簽證（單次 25 美元、多次 50 美元，最長 90 天，僅認 evisa.gov.vn）。",
+  "印尼落地簽或電子落地簽（evisa.imigrasi.go.id）費用 500,000 印尼盾，自入境日起停留 30 天。"
+ ],
+ "sections": [
+  {
+   "heading": "簽證與免費官方入境卡總覽（避開付費代辦）",
+   "blocks": [
     {
-      "heading": "簽證總覽",
-      "blocks": [
-        {
-          "type": "table",
-          "head": [
-            "國家",
-            "方式",
-            "停留"
-          ],
-          "rows": [
-            [
-              "新加坡",
-              "免簽",
-              "30 天"
-            ],
-            [
-              "馬來西亞",
-              "免簽",
-              "30 天"
-            ],
-            [
-              "泰國",
-              "免簽",
-              "30 天"
-            ],
-            [
-              "汶萊",
-              "免簽",
-              "14 天"
-            ],
-            [
-              "菲律賓",
-              "免簽（至 2027/6/30）",
-              "14 天"
-            ],
-            [
-              "印尼",
-              "落地簽／電子落地簽",
-              "30 天"
-            ],
-            [
-              "柬埔寨",
-              "落地簽",
-              "30 天"
-            ],
-            [
-              "寮國",
-              "落地簽",
-              "30 天"
-            ],
-            [
-              "東帝汶",
-              "落地簽",
-              "30 天"
-            ],
-            [
-              "越南",
-              "電子簽證",
-              "最長 90 天"
-            ]
-          ],
-          "sources": [
-            "boca"
-          ]
-        },
-        {
-          "type": "warn",
-          "text": "清單僅供參考，實際條件以各國法令為準；部分國家另有入境卡要先填。",
-          "sources": [
-            "boca"
-          ]
-        }
+     "type": "table",
+     "head": [
+      "國家",
+      "入境方式與停留",
+      "是否需先填入境卡／申辦",
+      "官方免費或直辦網址"
+     ],
+     "rows": [
+      [
+       "新加坡",
+       "免簽 30 天",
+       "抵達前 3 天內填寫 SGAC（含抵達日）",
+       "eservices.ica.gov.sg/sgarrivalcard（或 MyICA App）"
+      ],
+      [
+       "馬來西亞",
+       "免簽 30 天",
+       "抵達前 3 天內填寫 MDAC",
+       "imigresen-online.imi.gov.my/mdac/main"
+      ],
+      [
+       "菲律賓",
+       "免簽 14 天（至 2027/6/30）",
+       "抵達或離開前 72 小時（3 天）內登記 eTravel",
+       "etravel.gov.ph（或 eGovPH App）"
+      ],
+      [
+       "越南",
+       "電子簽證（最長 90 天）",
+       "出發前 3–7 個工作天申請（25／50 美元）",
+       "evisa.gov.vn"
+      ],
+      [
+       "印尼",
+       "落地簽／電子落地簽 30 天",
+       "可線上先辦 e-VOA 或機場臨櫃辦（500,000 印尼盾）",
+       "evisa.imigrasi.go.id"
+      ],
+      [
+       "泰國",
+       "免簽 30 天",
+       "另見本站泰國入境卡說明",
+       "tdac.immigration.go.th"
+      ],
+      [
+       "汶萊",
+       "免簽 14 天",
+       "出發前再核對當地最新申報",
+       "—"
+      ],
+      [
+       "柬埔寨／寮國／東帝汶",
+       "落地簽 30 天",
+       "實際條件以各國法令為準",
+       "—"
       ]
+     ],
+     "sources": [
+      "boca",
+      "ica",
+      "kln",
+      "ph",
+      "evisa",
+      "img"
+     ]
     },
     {
-      "heading": "越南：費用與天數",
-      "blocks": [
-        {
-          "type": "table",
-          "head": [
-            "項目",
-            "內容"
-          ],
-          "rows": [
-            [
-              "單次入境",
-              "25 美元"
-            ],
-            [
-              "多次入境",
-              "50 美元"
-            ],
-            [
-              "最長效期",
-              "90 天"
-            ],
-            [
-              "作業時間",
-              "3 至 7 個工作天"
-            ]
-          ],
-          "sources": [
-            "evisa",
-            "boca"
-          ]
-        },
-        {
-          "type": "warn",
-          "text": "簽證沒核准也不退費。",
-          "sources": [
-            "evisa"
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "越南：護照效期",
-      "blocks": [
-        {
-          "type": "p",
-          "text": "電子簽證的效期必須比護照效期短至少 30 天，申請前先看護照到期日。",
-          "sources": [
-            "faq"
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "印尼",
-      "blocks": [
-        {
-          "type": "table",
-          "head": [
-            "項目",
-            "內容"
-          ],
-          "rows": [
-            [
-              "停留期",
-              "30 天，可延一次 30 天"
-            ],
-            [
-              "費用",
-              "500,000 印尼盾"
-            ],
-            [
-              "付款",
-              "e-VoA 線上刷卡；臨櫃在指定銀行櫃台"
-            ],
-            [
-              "護照",
-              "申請時效期 6 個月以上"
-            ]
-          ],
-          "sources": [
-            "img"
-          ]
-        },
-        {
-          "type": "p",
-          "text": "外交部清單列出：台灣護照到印尼可辦落地簽證停留 30 天，也可申請電子落地簽（eVOA）。",
-          "sources": [
-            "boca"
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "馬來西亞：怎麼填",
-      "blocks": [
-        {
-          "type": "p",
-          "text": "所有入境馬來西亞的外國人，要在入境前 3 天內填寫 Malaysia Digital Arrival Card。",
-          "sources": [
-            "kln"
-          ]
-        },
-        {
-          "type": "warn",
-          "text": "這項服務不應收取任何費用。",
-          "sources": [
-            "kln"
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "馬來西亞：其他",
-      "blocks": [
-        {
-          "type": "p",
-          "text": "出發前確認護照效期至少還有 6 個月。",
-          "sources": [
-            "kln"
-          ]
-        },
-        {
-          "type": "p",
-          "text": "依外交部清單，台灣護照免簽可停留 30 天。",
-          "sources": [
-            "boca"
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "菲律賓：怎麼登記",
-      "blocks": [
-        {
-          "type": "p",
-          "text": "到官方網站 etravel.gov.ph 或 eGovPH App 登記，出示 QR code 供查驗。",
-          "sources": [
-            "ph"
-          ]
-        },
-        {
-          "type": "warn",
-          "text": "官方不收任何費用，小心仿冒網站。",
-          "sources": [
-            "ph"
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "菲律賓：簽證方面",
-      "blocks": [
-        {
-          "type": "p",
-          "text": "外交部同一份清單列出兩種方式：免簽 14 天（至 2027 年 6 月 30 日），以及線上申請電子旅遊憑證（ETA），停留 30 天。想待超過 14 天，出發前請向馬尼拉經濟文化辦事處確認。",
-          "sources": [
-            "boca"
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "新加坡：怎麼填",
-      "blocks": [
-        {
-          "type": "p",
-          "text": "用移民與關卡局（ICA）網站的 e-Service 或 MyICA 手機 App 送出。例如 6 月 30 日抵達，可在抵達日往前算的 3 天內填。",
-          "sources": [
-            "ica"
-          ]
-        },
-        {
-          "type": "warn",
-          "text": "收費代辦網站與 ICA 無關；填寫不實屬違法。",
-          "sources": [
-            "ica"
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "新加坡：簽證",
-      "blocks": [
-        {
-          "type": "p",
-          "text": "外交部清單：台灣護照赴新加坡免簽可停留 30 天。",
-          "sources": [
-            "boca"
-          ]
-        }
-      ]
+     "type": "warn",
+     "text": "新加坡 SGAC、馬來西亞 MDAC 與菲律賓 eTravel 官方皆完全免費，搜尋時若看到要求刷卡代辦費用的網頁，請勿輸入護照或信用卡資料。",
+     "sources": [
+      "ica",
+      "kln",
+      "ph"
+     ]
     }
-  ],
-  "faq": [],
-  "sources": [
+   ]
+  },
+  {
+   "heading": "越南：費用與天數",
+   "blocks": [
     {
-      "id": "boca",
-      "name": "外交部領事事務局：國人可以免簽證、落地簽證及電子簽證前往之國家與地區",
-      "url": "https://www.boca.gov.tw/dl-4250-bc7da479a4d2418ab92b51a6dae38019.html",
-      "official": true,
-      "quotes": [
-        "更新日期：2026.12.11",
-        "新加坡 Singapore 30",
-        "馬來西亞 Malaysia 30 天",
-        "泰國 Thailand 30 天",
-        "汶萊 Brunei 14 天",
-        "菲律賓 Philippines 14 天",
-        "柬埔寨 Cambodia 30 天",
-        "印尼 Indonesia 落地簽證 30 天",
-        "寮國 Laos 30 天",
-        "東帝汶 Timor Leste 30 天",
-        "越南 Vietnam",
-        "電子簽證最長停留時間為 90 天",
-        "開放所有國家/地區 申請赴越電子簽證，其中適用對象包含我國",
-        "申請工作日 3 至 7 天",
-        "https://evisa.gov.vn/",
-        "印尼 Indonesia",
-        "菲律賓 Philippines 14 天（至 2027 年 6 月",
-        "電 子 旅 遊 憑 證",
-        "停留期限 30 天"
+     "type": "table",
+     "head": [
+      "項目",
+      "內容"
+     ],
+     "rows": [
+      [
+       "單次入境",
+       "25 美元"
+      ],
+      [
+       "多次入境",
+       "50 美元"
+      ],
+      [
+       "最長效期",
+       "90 天"
+      ],
+      [
+       "作業時間",
+       "3 至 7 個工作天"
       ]
+     ],
+     "sources": [
+      "evisa",
+      "boca"
+     ]
     },
     {
-      "id": "evisa",
-      "name": "越南電子簽證官方網站",
-      "url": "https://evisa.gov.vn/",
-      "official": true,
-      "quotes": [
-        "Viet Nam e-Visa is valid for a maximum of 90 days",
-        "25 USD for a single-entry visa / 50 USD for a multiple-entry visa",
-        "non-refundable in case the visa is not granted"
-      ]
-    },
-    {
-      "id": "faq",
-      "name": "越南電子簽證官方網站：常見問答",
-      "url": "https://evisa.gov.vn/faq",
-      "official": true,
-      "quotes": [
-        "the validity of the electronic visa must be at least 30 day"
-      ]
-    },
-    {
-      "id": "img",
-      "name": "印尼移民總局：B1 落地簽",
-      "url": "https://www.imigrasi.go.id/wna/daftar-visa-indonesia/B1?lang=en-US",
-      "official": true,
-      "quotes": [
-        "up to 30 days, starting from the arrival date",
-        "extend this stay permit one time for another 30 days",
-        "Visa B1 cost IDR 500,000",
-        "digital payment with a debit/credit card",
-        "still valid for at least 6 months"
-      ]
-    },
-    {
-      "id": "kln",
-      "name": "馬來西亞外交部（駐伯斯總領事館）：外國人入境須知",
-      "url": "https://www.kln.gov.my/web/aus_perth/requirement_foreigner",
-      "official": true,
-      "quotes": [
-        "All foreigners traveling to Malaysia must complete and submit the Malaysia Digital Arrival Card (MDAC) within 3 days before entering Malaysia",
-        "there should be NO PAYMENT for this service",
-        "at least 6 months validity"
-      ]
-    },
-    {
-      "id": "ph",
-      "name": "菲律賓 eTravel 官方網站常見問答",
-      "url": "https://etravel.gov.ph/frequently-asked-questions",
-      "official": true,
-      "quotes": [
-        "You may register within 72 hours (3 days) prior to your arrival into or departure from the Philippines",
-        "absolutely free of charge",
-        "Beware of fake, fraudulent, or scam websites",
-        "eGovPH",
-        "QR code"
-      ]
-    },
-    {
-      "id": "ica",
-      "name": "新加坡移民與關卡局：SG Arrival Card",
-      "url": "https://www.ica.gov.sg/enter-transit-depart/entering-singapore/sg-arrival-card",
-      "official": true,
-      "quotes": [
-        "You must submit the SGAC within 3 days (including the day of arrival) before you arrive in Singapore",
-        "Submitting the SGAC is free",
-        "The SGAC is not a visa",
-        "MyICA Mobile",
-        "It is an offence to submit a false declaration",
-        "if you are arriving in Singapore on 30 June"
-      ]
+     "type": "warn",
+     "text": "簽證沒核准也不退費。",
+     "sources": [
+      "evisa"
+     ]
     }
-  ],
-  "related": [
-    "bali-rules",
-    "thailand-arrival-card"
-  ]
+   ]
+  },
+  {
+   "heading": "越南：護照效期",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "電子簽證的效期必須比護照效期短至少 30 天，申請前先看護照到期日。",
+     "sources": [
+      "faq"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "印尼",
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "項目",
+      "內容"
+     ],
+     "rows": [
+      [
+       "停留期",
+       "自入境日起 30 天（官方 e-Visa 網站標示單次停留 30 天，延簽規定依移民局現場/系統為準）"
+      ],
+      [
+       "費用",
+       "500,000 印尼盾"
+      ],
+      [
+       "付款",
+       "e-Visa 線上可使用 Mastercard、Visa 或 JCB 信用卡付款"
+      ],
+      [
+       "官方申請入口",
+       "evisa.imigrasi.go.id（或入境時於機場港口辦理落地簽）"
+      ]
+     ],
+     "sources": [
+      "img"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "外交部清單列出：台灣護照到印尼可辦落地簽證停留 30 天，也可申請電子落地簽（eVOA）。",
+     "sources": [
+      "boca"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "馬來西亞：怎麼填",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "所有入境馬來西亞的外國人，要在入境前 3 天內填寫 Malaysia Digital Arrival Card。",
+     "sources": [
+      "kln"
+     ]
+    },
+    {
+     "type": "warn",
+     "text": "這項服務不應收取任何費用。",
+     "sources": [
+      "kln"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "馬來西亞：其他",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "出發前確認護照效期至少還有 6 個月。",
+     "sources": [
+      "kln"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "依外交部清單，台灣護照免簽可停留 30 天。",
+     "sources": [
+      "boca"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "菲律賓：怎麼登記",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "到官方網站 etravel.gov.ph 或 eGovPH App 登記，出示 QR code 供查驗。",
+     "sources": [
+      "ph"
+     ]
+    },
+    {
+     "type": "warn",
+     "text": "官方不收任何費用，小心仿冒網站。",
+     "sources": [
+      "ph"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "菲律賓：簽證方面",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "外交部同一份清單列出兩種方式：免簽 14 天（至 2027 年 6 月 30 日），以及線上申請電子旅遊憑證（ETA），停留 30 天。想待超過 14 天，出發前請向馬尼拉經濟文化辦事處確認。",
+     "sources": [
+      "boca"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "新加坡：怎麼填",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "用移民與關卡局（ICA）網站的 e-Service 或 MyICA 手機 App 送出。例如 6 月 30 日抵達，可在抵達日往前算的 3 天內填。",
+     "sources": [
+      "ica"
+     ]
+    },
+    {
+     "type": "warn",
+     "text": "收費代辦網站與 ICA 無關；填寫不實屬違法。",
+     "sources": [
+      "ica"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "新加坡：簽證",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "外交部清單：台灣護照赴新加坡免簽可停留 30 天。",
+     "sources": [
+      "boca"
+     ]
+    }
+   ]
+  }
+ ],
+ "faq": [],
+ "sources": [
+  {
+   "id": "boca",
+   "name": "外交部領事事務局：國人可以免簽證、落地簽證及電子簽證前往之國家與地區",
+   "url": "https://www.boca.gov.tw/dl-4250-bc7da479a4d2418ab92b51a6dae38019.html",
+   "official": true,
+   "quotes": [
+    "更新日期：2026.12.11",
+    "新加坡 Singapore 30",
+    "馬來西亞 Malaysia 30 天",
+    "泰國 Thailand 30 天",
+    "汶萊 Brunei 14 天",
+    "菲律賓 Philippines 14 天",
+    "柬埔寨 Cambodia 30 天",
+    "印尼 Indonesia 落地簽證 30 天",
+    "寮國 Laos 30 天",
+    "東帝汶 Timor Leste 30 天",
+    "越南 Vietnam",
+    "電子簽證最長停留時間為 90 天",
+    "開放所有國家/地區 申請赴越電子簽證，其中適用對象包含我國",
+    "申請工作日 3 至 7 天",
+    "https://evisa.gov.vn/",
+    "印尼 Indonesia",
+    "菲律賓 Philippines 14 天（至 2027 年 6 月",
+    "電 子 旅 遊 憑 證",
+    "停留期限 30 天"
+   ]
+  },
+  {
+   "id": "evisa",
+   "name": "越南電子簽證官方網站",
+   "url": "https://evisa.gov.vn/",
+   "official": true,
+   "quotes": [
+    "Viet Nam e-Visa is valid for a maximum of 90 days",
+    "25 USD for a single-entry visa / 50 USD for a multiple-entry visa",
+    "non-refundable in case the visa is not granted"
+   ]
+  },
+  {
+   "id": "faq",
+   "name": "越南電子簽證官方網站：常見問答",
+   "url": "https://evisa.gov.vn/faq",
+   "official": true,
+   "quotes": [
+    "the validity of the electronic visa must be at least 30 day"
+   ]
+  },
+  {
+   "id": "img",
+   "name": "印尼移民總局官方電子簽證網站（e-Visa）：常見問答與訪客簽證說明",
+   "url": "https://evisa.imigrasi.go.id/front/faqs/university",
+   "official": true,
+   "quotes": [
+    "Visitor Visa fee is IDR 500,000",
+    "The stay of Visitor Visa holder is 30 days from the arrival date",
+    "Visitor Visa is an alternative to visas issued electronically via e-VISA Application, visa on arrival at the port of entry",
+    "Mastercard, Visa, or JCB"
+   ]
+  },
+  {
+   "id": "kln",
+   "name": "馬來西亞外交部（駐伯斯總領事館）：外國人入境須知",
+   "url": "https://www.kln.gov.my/web/aus_perth/requirement_foreigner",
+   "official": true,
+   "quotes": [
+    "All foreigners traveling to Malaysia must complete and submit the Malaysia Digital Arrival Card (MDAC) within 3 days before entering Malaysia",
+    "there should be NO PAYMENT for this service",
+    "at least 6 months validity"
+   ]
+  },
+  {
+   "id": "ph",
+   "name": "菲律賓 eTravel 官方網站常見問答",
+   "url": "https://etravel.gov.ph/frequently-asked-questions",
+   "official": true,
+   "quotes": [
+    "You may register within 72 hours (3 days) prior to your arrival into or departure from the Philippines",
+    "absolutely free of charge",
+    "Beware of fake, fraudulent, or scam websites",
+    "eGovPH",
+    "QR code"
+   ]
+  },
+  {
+   "id": "ica",
+   "name": "新加坡移民與關卡局：SG Arrival Card",
+   "url": "https://www.ica.gov.sg/enter-transit-depart/entering-singapore/sg-arrival-card",
+   "official": true,
+   "quotes": [
+    "You must submit the SGAC within 3 days (including the day of arrival) before you arrive in Singapore",
+    "Submitting the SGAC is free",
+    "The SGAC is not a visa",
+    "MyICA Mobile",
+    "It is an offence to submit a false declaration",
+    "if you are arriving in Singapore on 30 June"
+   ]
+  }
+ ],
+ "related": [
+  "bali-rules",
+  "thailand-arrival-card"
+ ]
 }

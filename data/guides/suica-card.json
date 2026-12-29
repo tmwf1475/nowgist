@@ -1,240 +1,421 @@
 {
-  "slug": "suica-card",
-  "title": "日本交通攻略：Suica、計程車、腳踏車與女性專用車廂",
-  "description": "Suica 怎麼用、計程車深夜加成、腳踏車罰則與女性專用車廂，市區移動一次看懂。",
-  "region": "日本",
-  "topic": "transport",
-  "checked": "2026-12-14",
-  "summary": [
-    "實體卡押金 500 日圓，退回卡片時原則上退還。",
-    "原則時段：晚上 10 點到清晨 5 點。",
-    "邊騎邊拿手機：反則金 12,000 日圓。",
-    "都營新宿線、大江戶線在平日早上特定時段設女性專用車。"
-  ],
-  "sections": [
+ "slug": "suica-card",
+ "title": "日本 Suica 西瓜卡怎麼選？Apple Pay 手機綁定、實體卡販售與退卡規定",
+ "description": "一次看懂一般實體 Suica（押金 500 日圓、退卡扣 220 日圓）、短期旅客 Welcome Suica（免押金 28 天有效、不可退費）與 Apple Wallet 手機綁定規定，並整理計程車深夜加成與腳踏車罰則。",
+ "region": "日本",
+ "topic": "transport",
+ "checked": "2026-12-29",
+ "summary": [
+  "一般實體 Suica 押金 500 日圓，退卡退還押金，退儲值餘額收 220 日圓手續費（不足 220 日圓以餘額為限）。",
+  "短期旅客專用 Welcome Suica 免押金、有效期限 28 天（含購買日），僅限現金加值且餘額與卡片不退費。",
+  "Apple Wallet 可直接新增 Suica 或轉入實體卡（iPhone 7 以上適用；13 歲以下無法用 Apple Pay），轉入後實體卡失效、500 日圓押金轉入餘額。",
+  "日本計程車深夜早朝加成原則為 22:00 至 05:00 加成 2 成；邊騎腳踏車邊拿手機反則金 12,000 日圓。"
+ ],
+ "sections": [
+  {
+   "heading": "Suica 怎麼選：一般實體卡、Welcome Suica、Apple Wallet 比較",
+   "blocks": [
     {
-      "heading": "Suica：押金",
-      "blocks": [
-        {
-          "type": "p",
-          "text": "向 Suica 發卡業者借用實體卡時收 500 日圓現金作為押金；歸還卡片時，除規則另有規定外退還。",
-          "sources": [
-            "rule"
-          ]
-        }
+     "type": "table",
+     "head": [
+      "卡別",
+      "押金與費用",
+      "有效期限",
+      "儲值與退卡重點"
+     ],
+     "rows": [
+      [
+       "一般實體 Suica",
+       "押金 500 日圓",
+       "最後使用等隔天起 10 年未動失效",
+       "退還餘額收 220 日圓手續費（餘額不足 220 日圓以餘額為限），退卡原則退還押金"
+      ],
+      [
+       "Welcome Suica（短期旅客）",
+       "免押金",
+       "購買日起 28 天（第 29 天失效）",
+       "僅限現金儲值（不能刷信用卡加值）；餘額與卡片皆不可退費"
+      ],
+      [
+       "Apple Wallet 手機 Suica",
+       "新卡免押金",
+       "依 Apple 帳號與手機裝置管理",
+       "可用 Wallet 內合格付款卡儲值；若由實體卡轉入，實體卡會作廢且 500 日圓押金併入餘額"
       ]
+     ],
+     "sources": [
+      "rule",
+      "welcome",
+      "wfaq",
+      "apple"
+     ]
     },
     {
-      "heading": "Suica：失效",
-      "blocks": [
-        {
-          "type": "p",
-          "text": "以最後一次使用、加值、購票等的隔天起算，10 年間都沒有這些行為，卡內權利就失效。",
-          "sources": [
-            "rule"
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "Suica：退卡",
-      "blocks": [
-        {
-          "type": "p",
-          "text": "退還儲值餘額時收 220 日圓手續費（餘額不足 220 日圓時以餘額為限）。",
-          "sources": [
-            "rule"
-          ]
-        },
-        {
-          "type": "warn",
-          "text": "這是 JR 東日本的 Suica 規則；ICOCA 等其他公司的卡、手機版 Suica、外國旅客專用卡各有自己的規定。",
-          "sources": [
-            "rule"
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "計程車",
-      "blocks": [
-        {
-          "type": "p",
-          "text": "日本國土交通省的運費制度通達：深夜早朝加成原則適用午後 10 時以後到午前 5 時之間的運送，加成率 2 成。",
-          "sources": [
-            "mlit"
-          ]
-        },
-        {
-          "type": "warn",
-          "text": "這是原則性規定，實際金額以車內公告與各地核定費率為準。",
-          "sources": [
-            "mlit"
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "腳踏車：反則金舉例",
-      "blocks": [
-        {
-          "type": "table",
-          "head": [
-            "違規",
-            "反則金（日圓）"
-          ],
-          "rows": [
-            [
-              "拿著手機使用",
-              "12,000"
-            ],
-            [
-              "闖越放下的平交道",
-              "7,000"
-            ],
-            [
-              "無視號誌",
-              "6,000"
-            ],
-            [
-              "逆向等通行區分違反",
-              "6,000"
-            ]
-          ],
-          "sources": [
-            "fee"
-          ]
-        },
-        {
-          "type": "warn",
-          "text": "飲酒駕駛、危險逼車等重大違規不是繳反則金了事，會走刑事程序。",
-          "sources": [
-            "faq"
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "腳踏車：取締方式",
-      "blocks": [
-        {
-          "type": "p",
-          "text": "輕微違規原則上給指導警告；惡質危險的行為才舉發。反則金用繳納單到銀行或郵局繳，警察不會當場收款。",
-          "sources": [
-            "faq"
-          ]
-        },
-        {
-          "type": "warn",
-          "text": "有人自稱警察要你當場交錢，請打 110 報警。",
-          "sources": [
-            "faq"
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "腳踏車：耳機與撐傘",
-      "blocks": [
-        {
-          "type": "p",
-          "text": "戴耳機到聽不見周圍聲音、或撐傘影響操控，可能違規。下雨穿雨衣。",
-          "sources": [
-            "faq"
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "女性專用車廂",
-      "blocks": [
-        {
-          "type": "p",
-          "text": "東京都交通局：新宿線與大江戶線在平日早上特定班次設女性專用車；例如大江戶線在 8 節車廂中的第 4 節。車窗與月台乘車位置貼有指示貼紙。",
-          "sources": [
-            "toei"
-          ]
-        },
-        {
-          "type": "list",
-          "items": [
-            "上車前看月台乘車位置的貼紙。",
-            "留意站內廣播與海報。",
-            "其他鐵路公司的時段與車廂另查各公司網站。"
-          ]
-        }
-      ]
+     "type": "warn",
+     "text": "這是 JR 東日本 Suica 與 Apple 官方說明；ICOCA 等其他鐵路公司 IC 卡與訪日旅客專用 App 另有各自規定。",
+     "sources": [
+      "rule",
+      "apple"
+     ]
     }
-  ],
-  "faq": [],
-  "sources": [
+   ]
+  },
+  {
+   "heading": "Suica：Apple Pay 手機綁定與轉卡規則",
+   "blocks": [
     {
-      "id": "rule",
-      "name": "JR 東日本：IC 卡乘車券使用規則",
-      "url": "https://www.jreast.co.jp/kippu/yakkan/pdf/ic_card.pdf",
-      "official": true,
-      "quotes": [
-        "Suica カード１枚につき 500 円を現金で収受します",
-        "デポジットは SF の使用等に充当することはできません",
-        "10 年間これらの取扱いが行われない場合には",
-        "数料として 220 円"
-      ]
+     "type": "p",
+     "text": "Apple 支援文件說明，iPhone 7／7 Plus 以上機型（須搭配最新版 iOS 與雙重認證 Apple 帳號）可在「錢包」App 新增 Suica，並預設開啟「快速模式」，過閘門與結帳免解鎖感應。",
+     "sources": [
+      "apple"
+     ]
     },
     {
-      "id": "mlit",
-      "name": "日本國土交通省：一般乘用旅客自動車運送事業運費制度",
-      "url": "https://www.mlit.go.jp/notice/noticedata/sgml/111/82000118/82000118.html",
-      "official": true,
-      "quotes": [
-        "深夜早朝割増は、原則午後一〇時以降午前五時までの間における運送に適用し、割増率は二割とする"
-      ]
-    },
-    {
-      "id": "fee",
-      "name": "日本警察廳：自行車反則行為與反則金額",
-      "url": "https://www.npa.go.jp/bureau/traffic/bicycle/pdf/jitensyahansokukoui.pdf",
-      "official": true,
-      "quotes": [
-        "携帯電話使用等（保持）",
-        "12,000円",
-        "遮断踏切立入り",
-        "7,000円",
-        "信号無視",
-        "6,000円",
-        "通行区分違反"
-      ]
-    },
-    {
-      "id": "faq",
-      "name": "日本警察廳：自行車入口網站常見問題",
-      "url": "https://www.npa.go.jp/bureau/traffic/bicycle/portal/faq.html",
-      "official": true,
-      "quotes": [
-        "基本的に、取締りには至らない指導警告が行われる",
-        "飲酒運転やあおり運転などの重大な違反は赤切符",
-        "警察官が交通違反の取締りの現場で反則金を徴収することはありません",
-        "安全な運転に必要な交通に関する音又は声が聞こえないと認められる状態で運転することは禁止されています"
-      ]
-    },
-    {
-      "id": "toei",
-      "name": "東京都交通局：女性專用車",
-      "url": "https://www.kotsu.metro.tokyo.jp/subway/kanren/women.html",
-      "official": true,
-      "quotes": [
-        "女性専用車の窓及び駅ホームの乗車位置には、案内ステッカー等が貼ってあります",
-        "8両編成中の4号車",
-        "平日の7時00分から8時30分までの間に",
-        "平日の7時15分から9時00分までの間に本八幡駅を発車する"
-      ]
+     "type": "list",
+     "items": [
+      "可直接點「＋」→「交通卡」新增數位 Suica，或選擇「轉移現有卡片」把實體 Suica 貼近 iPhone 頂端轉入。",
+      "實體卡轉入 Apple 錢包後，原本的塑膠卡立即停用，500 日圓押金會直接加進手機卡餘額中。",
+      "同一張數位 Suica 同時只能存在於一台裝置（iPhone 或 Apple Watch），乘車進站期間無法跨裝置轉移。",
+      "13 歲以下兒童無法使用 Apple Pay，兒童同行建議改買實體兒童卡或現場售票機購票。"
+     ],
+     "sources": [
+      "apple"
+     ]
     }
-  ],
-  "related": [
-    "jr-pass",
-    "japan-accommodation-tax",
-    "japan-payment",
-    "japan-emergency",
-    "japan-onsen-tattoo",
-    "japan-driving-license"
-  ]
+   ]
+  },
+  {
+   "heading": "Suica：一般實體卡押金、退卡與 10 年失效",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "向 JR 東日本領取一般實體 Suica 時須以現金支付 500 日圓押金，押金不能用來扣車資或購物。自最後一次乘車、加值或購票的隔天起算，若連續 10 年完全沒有使用紀錄，卡內權利即失效。",
+     "sources": [
+      "rule"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "退還儲值餘額時會扣除 220 日圓手續費（餘額不足 220 日圓時以剩餘金額為限），並於歸還卡片時退還 500 日圓押金。JR 東日本發行的一般 Suica 須於 JR 東日本車站辦理退卡。",
+     "sources": [
+      "rule"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Welcome Suica：免押金 28 天短期卡注意",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Welcome Suica 為短期訪日旅客專用，不收 500 日圓押金，效期自購買當天起算共 28 天，第 29 天起無法再使用（卡背印的 GOOD THRU 並非此 28 天效期）。",
+     "sources": [
+      "welcome",
+      "wfaq"
+     ]
+    },
+    {
+     "type": "warn",
+     "text": "Welcome Suica 只能用現金加值，不能用信用卡儲值，且無論效期內或過期後，卡內剩餘餘額皆不可退費（卡片可留作紀念）；請按行程分次少量儲值並於離境前在超商或車站用完。",
+     "sources": [
+      "welcome",
+      "wfaq"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "計程車",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "日本國土交通省的運費制度通達：深夜早朝加成原則適用午後 10 時以後到午前 5 時之間的運送，加成率 2 成。",
+     "sources": [
+      "mlit"
+     ]
+    },
+    {
+     "type": "warn",
+     "text": "這是原則性規定，實際金額以車內公告與各地核定費率為準。",
+     "sources": [
+      "mlit"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "腳踏車：反則金舉例",
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "違規",
+      "反則金（日圓）"
+     ],
+     "rows": [
+      [
+       "拿著手機使用",
+       "12,000"
+      ],
+      [
+       "闖越放下的平交道",
+       "7,000"
+      ],
+      [
+       "無視號誌",
+       "6,000"
+      ],
+      [
+       "逆向等通行區分違反",
+       "6,000"
+      ]
+     ],
+     "sources": [
+      "fee"
+     ]
+    },
+    {
+     "type": "warn",
+     "text": "飲酒駕駛、危險逼車等重大違規不是繳反則金了事，會走刑事程序。",
+     "sources": [
+      "faq"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "腳踏車：取締方式與騎乘提醒",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "輕微違規原則上給指導警告；惡質危險的行為才舉發。反則金用繳納單到銀行或郵局繳，警察不會當場收款；有人自稱警察要你當場交錢，請打 110 報警。",
+     "sources": [
+      "faq"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "戴耳機到聽不見周圍聲音、或撐傘影響操控，可能違規，下雨請改穿雨衣。",
+     "sources": [
+      "faq"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "女性專用車廂",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "東京都交通局：新宿線與大江戶線在平日早上特定班次設女性專用車；例如大江戶線在 8 節車廂中的第 4 節。車窗與月台乘車位置貼有指示貼紙。",
+     "sources": [
+      "toei"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "上車前看月台乘車位置的貼紙。",
+      "留意站內廣播與海報。",
+      "其他鐵路公司的時段與車廂另查各公司網站。"
+     ]
+    }
+   ]
+  }
+ ],
+ "faq": [],
+ "sources": [
+  {
+   "id": "rule",
+   "name": "JR 東日本：IC 卡乘車券使用規則",
+   "url": "https://www.jreast.co.jp/kippu/yakkan/pdf/ic_card.pdf",
+   "official": true,
+   "quotes": [
+    "Suica カード１枚につき 500 円を現金で収受します",
+    "デポジットは SF の使用等に充当することはできません",
+    "10 年間これらの取扱いが行われない場合には",
+    "数料として 220 円"
+   ]
+  },
+  {
+   "id": "mlit",
+   "name": "日本國土交通省：一般乘用旅客自動車運送事業運費制度",
+   "url": "https://www.mlit.go.jp/notice/noticedata/sgml/111/82000118/82000118.html",
+   "official": true,
+   "quotes": [
+    "深夜早朝割増は、原則午後一〇時以降午前五時までの間における運送に適用し、割増率は二割とする"
+   ]
+  },
+  {
+   "id": "fee",
+   "name": "日本警察廳：自行車反則行為與反則金額",
+   "url": "https://www.npa.go.jp/bureau/traffic/bicycle/pdf/jitensyahansokukoui.pdf",
+   "official": true,
+   "quotes": [
+    "携帯電話使用等（保持）",
+    "12,000円",
+    "遮断踏切立入り",
+    "7,000円",
+    "信号無視",
+    "6,000円",
+    "通行区分違反"
+   ]
+  },
+  {
+   "id": "faq",
+   "name": "日本警察廳：自行車入口網站常見問題",
+   "url": "https://www.npa.go.jp/bureau/traffic/bicycle/portal/faq.html",
+   "official": true,
+   "quotes": [
+    "基本的に、取締りには至らない指導警告が行われる",
+    "飲酒運転やあおり運転などの重大な違反は赤切符",
+    "警察官が交通違反の取締りの現場で反則金を徴収することはありません",
+    "安全な運転に必要な交通に関する音又は声が聞こえないと認められる状態で運転することは禁止されています"
+   ]
+  },
+  {
+   "id": "toei",
+   "name": "東京都交通局：女性專用車",
+   "url": "https://www.kotsu.metro.tokyo.jp/subway/kanren/women.html",
+   "official": true,
+   "quotes": [
+    "女性専用車の窓及び駅ホームの乗車位置には、案内ステッカー等が貼ってあります",
+    "8両編成中の4号車",
+    "平日の7時00分から8時30分までの間に",
+    "平日の7時15分から9時00分までの間に本八幡駅を発車する"
+   ]
+  },
+  {
+   "id": "welcome",
+   "name": "JR 東日本：Welcome Suica 使用與購卡說明",
+   "url": "https://www.jreast.co.jp/en/multi/welcomesuica/purchase.html",
+   "official": true,
+   "quotes": [
+    "The card’s validity period is 28 days, including the date of purchase.",
+    "No refunds are available, regardless of the validity period status or remaining balance on your card."
+   ]
+  },
+  {
+   "id": "wfaq",
+   "name": "JR 東日本：訪日旅客常見問答（Welcome Suica）",
+   "url": "https://www.jreast.co.jp/en/multi/faq",
+   "official": true,
+   "quotes": [
+    "Welcome Suica cards have a usage period of 28 days and aren’t charged a deposit fee when purchased.",
+    "Unfortunately, Welcome Suica cannot be charged using a credit card. It can only be charged with cash."
+   ]
+  },
+  {
+   "id": "apple",
+   "name": "Apple 支援：在日本將交通卡加入 Apple 錢包",
+   "url": "https://support.apple.com/en-us/108772",
+   "official": true,
+   "quotes": [
+    "For Suica transit cards, you need an iPhone 7, iPhone 7 Plus or later.",
+    "After the transfer, your physical card won't work. Your deposit will be added to your transit card balance in Apple Wallet.",
+    "Apple Pay isn't available for children under 13."
+   ]
+  },
+  {
+   "id": "welcome",
+   "name": "JR 東日本：Welcome Suica 使用與購卡說明",
+   "url": "https://www.jreast.co.jp/en/multi/welcomesuica/purchase.html",
+   "official": true,
+   "quotes": [
+    "The card’s validity period is 28 days, including the date of purchase.",
+    "No refunds are available, regardless of the validity period status or remaining balance on your card."
+   ]
+  },
+  {
+   "id": "wfaq",
+   "name": "JR 東日本：訪日旅客常見問答（Welcome Suica）",
+   "url": "https://www.jreast.co.jp/en/multi/faq",
+   "official": true,
+   "quotes": [
+    "Welcome Suica cards have a usage period of 28 days and aren’t charged a deposit fee when purchased.",
+    "Unfortunately, Welcome Suica cannot be charged using a credit card. It can only be charged with cash."
+   ]
+  },
+  {
+   "id": "apple",
+   "name": "Apple 支援：在日本將交通卡加入 Apple 錢包",
+   "url": "https://support.apple.com/en-us/108772",
+   "official": true,
+   "quotes": [
+    "For Suica transit cards, you need an iPhone 7, iPhone 7 Plus or later.",
+    "After the transfer, your physical card won't work. Your deposit will be added to your transit card balance in Apple Wallet.",
+    "Apple Pay isn't available for children under 13."
+   ]
+  },
+  {
+   "id": "welcome",
+   "name": "JR 東日本：Welcome Suica 使用與購卡說明",
+   "url": "https://www.jreast.co.jp/en/multi/welcomesuica/purchase.html",
+   "official": true,
+   "quotes": [
+    "The card’s validity period is 28 days, including the date of purchase.",
+    "No refunds are available, regardless of the validity period status or remaining balance on your card."
+   ]
+  },
+  {
+   "id": "wfaq",
+   "name": "JR 東日本：訪日旅客常見問答（Welcome Suica）",
+   "url": "https://www.jreast.co.jp/en/multi/faq",
+   "official": true,
+   "quotes": [
+    "Welcome Suica cards have a usage period of 28 days and aren’t charged a deposit fee when purchased.",
+    "Unfortunately, Welcome Suica cannot be charged using a credit card. It can only be charged with cash."
+   ]
+  },
+  {
+   "id": "apple",
+   "name": "Apple 支援：在日本將交通卡加入 Apple 錢包",
+   "url": "https://support.apple.com/en-us/108772",
+   "official": true,
+   "quotes": [
+    "For Suica transit cards, you need an iPhone 7, iPhone 7 Plus or later.",
+    "After the transfer, your physical card won't work. Your deposit will be added to your transit card balance in Apple Wallet.",
+    "Apple Pay isn't available for children under 13."
+   ]
+  },
+  {
+   "id": "welcome",
+   "name": "JR 東日本：Welcome Suica 使用與購卡說明",
+   "url": "https://www.jreast.co.jp/en/multi/welcomesuica/purchase.html",
+   "official": true,
+   "quotes": [
+    "The card’s validity period is 28 days, including the date of purchase.",
+    "No refunds are available, regardless of the validity period status or remaining balance on your card."
+   ]
+  },
+  {
+   "id": "wfaq",
+   "name": "JR 東日本：訪日旅客常見問答（Welcome Suica）",
+   "url": "https://www.jreast.co.jp/en/multi/faq",
+   "official": true,
+   "quotes": [
+    "Welcome Suica cards have a usage period of 28 days and aren’t charged a deposit fee when purchased.",
+    "Unfortunately, Welcome Suica cannot be charged using a credit card. It can only be charged with cash."
+   ]
+  },
+  {
+   "id": "apple",
+   "name": "Apple 支援：在日本將交通卡加入 Apple 錢包",
+   "url": "https://support.apple.com/en-us/108772",
+   "official": true,
+   "quotes": [
+    "For Suica transit cards, you need an iPhone 7, iPhone 7 Plus or later.",
+    "After the transfer, your physical card won't work. Your deposit will be added to your transit card balance in Apple Wallet.",
+    "Apple Pay isn't available for children under 13."
+   ]
+  }
+ ],
+ "related": [
+  "jr-pass",
+  "japan-accommodation-tax",
+  "japan-payment",
+  "japan-emergency",
+  "japan-onsen-tattoo",
+  "japan-driving-license"
+ ]
 }

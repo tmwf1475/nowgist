@@ -1,11 +1,11 @@
 {
- "source": "260481010d723291",
+ "source": "943b7aa94b7fd7ec",
  "text": [
   "Taiwan Tourist Shuttle 701 Yunlin Caoling Line: 22 stops from Douliu to Dongbi Lodge, running Wednesday to Sunday with a 250-dollar day ticket",
   "From the Tourism Administration's Taiwan Tourist Shuttle website: the 701 Yunlin Caoling Line's ten Caoling sights, running days, 22 stops, fare box, day ticket, booking rules and carrying rules.",
   "The 701 Yunlin Caoling Line leaves Douliu Railway Station and ends at Dongbi Lodge, with 22 stops.",
   "The website says the route runs Wednesday to Sunday.",
-  "The fare box shows $140 full and $70 half (the unit is labelled per kilometre); the day ticket is $250.",
+  "Distance-based per official fare table (\"$140/km\" on the overview card is mislabeled): TRA Douliu to Dongbi Villa costs NT$140 adult / NT$70 half one way; 1-day pass NT$250.",
   "From 115/7/30, bookings open at 7:30 a.m. 1 day before travel at the Taixi Bus Douliu station; the website writes the telephone number differently in two places.",
   "To prevent avian flu, birds and poultry may not be brought on board.",
   "Which Caoling stop is on your itinerary?",
@@ -14,7 +14,7 @@
   "Stops",
   "The stops listed on the website, in order, are: 1 Douliu Railway Station, 2 Zhenxi Elementary School, 3 Waterfront Art Park, 4 NCKU Hospital, 5 Shoutian Temple, 6 Labor Recreation Center, 7 Transworld University side gate, 8 Donghe, 9 Hebaocuo, 10 Hebaoshan Tung Blossom Park, 11 Zaoliao, 12 Erpingzai, 13 Dongneiliao, 14 Xiaoqizai, 15 Binlangzhai, 16 Waihu, 17 Neihu, 18 Xin Caoling Elementary School, 19 Caoling Lodge, 20 Caoling Park, 21 Caoling, 22 Dongbi Lodge.",
   "Fares and tickets",
-  "The fare box shows $140 full and $70 half, with the unit labelled per kilometre.",
+  "Distance-based fare (not NT$140/km): TRA Douliu to Dongbi Villa full-route single fare is NT$140 adult / NT$70 half (overview \"$140/km\" is a unit mislabel).",
   "The day ticket is $250.",
   "For cash tickets (token card) bring small change; no change is given.",
   "Day tickets and packages are already discounted and get no further discount.",
@@ -36,6 +36,8 @@
   "The website says from 115/7/30 bookings open at 7:30 a.m. 1 day before at the Taixi Bus Douliu station, and on-site tickets are also sold that day.",
   "What are the ten Caoling sights?",
   "The website lists Penglai Waterfall, Duanya Chunqiu, Qiaobi Xiongfeng, Shuilian Cave, Frog Rock, Qimiao Cave, Duanhun Valley, Tongxin Waterfall, Lianzhu Pond and Qingxi Little World.",
-  "Tourism Administration Taiwan Tourist Shuttle: 701 Yunlin Caoling Line"
+  "Tourism Administration Taiwan Tourist Shuttle: 701 Yunlin Caoling Line",
+  "Tourism Administration Taiwan Tourist Shuttle: Route 701 Timetable & Fare Schedule",
+  "Tourism Administration Taiwan Tourist Shuttle: Route 701 Timetable & Fare Schedule"
  ]
 }

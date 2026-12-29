@@ -1,11 +1,11 @@
 {
- "source": "3cf54c82bc08c01c",
+ "source": "f6a21c6d128efbf6",
  "text": [
   "Taiwan Tourist Shuttle 6801 Sun Moon Lake-Xitou Line: 26 stops from Sun Moon Lake to Xitou and the Nantou network",
   "From the Tourism Administration's Taiwan Tourist Shuttle website: the 6801 Sun Moon Lake-Xitou Line's introduction, 26 stops, fare box, ticket point and four telephones, half-fare and free-ride rules.",
   "The 6801 Sun Moon Lake-Xitou Line links Nantou's two major areas, Sun Moon Lake and Xitou, with 26 stops.",
   "The website says you can take the Xitou or Sun Moon Lake line from Taichung to one place and then change to this route.",
-  "The fare box shows $185 full, while the half-fare box shows $0, which does not match, so it is not used here.",
+  "Distance-based per official fare table (overview \"$185/km\" and \"$0\" half-fare are errors): Sun Moon Lake to Xitou costs NT$185 cash or NT$162 by smartcard one way.",
   "It passes the Jiji shopping area and Zinan Temple.",
   "The route connects with the Puli, Sun Moon Lake and Xitou lines.",
   "Route overview",
@@ -13,8 +13,7 @@
   "Stops",
   "The stops listed on the website, in order, are: 1 Sun Moon Lake, 2 Xiangshan Administration Center, 3 Toushe, 4 Dingkan, 5 Snake Kiln, 6 Shuili Township Office, 7 Taiwan Power Company (Shuili), 8 Shuili Railway Station, 9 Jiji, 10 Sheliao, 11 Shanjiao, 12 Showchwan Hospital, 13 Zhushan Interchange, 14 Chuxiang, 15 Zhongxing Tea Garden, 16 Luzhang, 17 Guangxing, 18 Guangxing Elementary School, 19 Neihu, 20 Neihu Elementary School, 21 Xinmingshan, 22 Bengkanding, 23 Wankeng, 24 Midi, 25 Lower Xitou, 26 Xitou.",
   "Fares and tickets",
-  "The fare box shows $185 full (the unit is labelled per kilometre) while the half-fare box shows $0, which does not match.",
-  "The website's half-fare box shows $0.",
+  "Distance-based fare (not NT$185/km): Sun Moon Lake to Xitou costs NT$185 cash or NT$162 smartcard one way (\"/km\" and \"$0\" half-fare on the overview card are display errors).",
   "The Nantou Bus Sun Moon Lake counter is at 163 Zhongshan Road, Yuchi Township (telephone 049-2856879).",
   "Children under 115 cm, or at least 115 cm and under six, ride free on showing ID; free children are limited to one on a reserved-seat bus and two on an unreserved one, and may not take a seat.",
   "Children at least 115 cm and under 150 cm tall, or at least 150 cm and under twelve, may buy a half-fare ticket.",
@@ -27,12 +26,13 @@
   "Pets must not obstruct other passengers, must not take a seat and cost no extra.",
   "Where does the 6801 run?",
   "Sun Moon Lake to Xitou, 26 stops.",
-  "How do I read the fare?",
-  "The full-fare box shows $185 and the half-fare box $0, which does not match; check on site.",
+  "How are Route 6801 fares calculated—is it NT$185/km or free for half-fare?",
+  "No—per the official schedule, Sun Moon Lake to Xitou is NT$185 cash (NT$162 smartcard) one way; both \"/km\" and \"$0\" half-fare on the overview card are display errors.",
   "How do I connect from Taichung?",
   "The website says take the Xitou or Sun Moon Lake line first, then change to this route.",
   "Where do I buy tickets?",
   "At the Nantou Bus Sun Moon Lake counter.",
-  "Tourism Administration Taiwan Tourist Shuttle: 6801 Sun Moon Lake-Xitou Line"
+  "Tourism Administration Taiwan Tourist Shuttle: 6801 Sun Moon Lake-Xitou Line",
+  "Tourism Administration Taiwan Tourist Shuttle: Route 6801 Timetable & Fare Schedule"
  ]
 }

@@ -1,11 +1,11 @@
 {
- "source": "97829ac629246d0c",
+ "source": "a9c849af6fc4d7f5",
  "text": [
   "Income tax special deductions: salary, disability, tuition, young children, care and savings",
   "Amounts, who qualifies and exclusions for each special deduction, which you claim on top of the standard or itemised deduction.",
   "Special deductions come on top of the standard or itemised deduction.",
-  "Salary and disability deductions are each NT$227,000 for 2027.",
-  "Preschool: NT$150,000 for the first child, NT$225,000 each after.",
+  "Salary income and disability special deductions are both NT$227,000 per person for ROC year 115 (filed May 2027) and ROC year 116 (filed May 2028).",
+  "Pre-school child deduction: NT$150,000 for the 1st child and NT$225,000 each from the 2nd; the ROC 115 basic living expense is NT$220,000 per person.",
   "Care and rent deductions have income limits.",
   "How the deductions stack",
   "Net income is total income less exemptions and deductions. You pick the standard or itemised deduction, and then also take the special deductions, so standard filers can claim them too.",
@@ -34,7 +34,7 @@
   "Rent",
   "NT$180,000 per household",
   "Renting to live, owning no home",
-  "Salary and disability figures are those announced for 2027 income; the NT$200,000 in the statute is the base before indexing.",
+  "Per Ministry of Finance notices, the NT$227,000 salary and disability deductions apply to both ROC year 115 (filed May 2027) and ROC year 116 (filed May 2028). On December 1, 2026, the Ministry also set the ROC 115 basic living expense at NT$220,000 per person, lifted the itemized deduction cap for labor, farmer, national pension, and public-servant insurance premiums from January 1, 2026, and confirmed the 50% higher exemption for dependent minor children.",
   "Salary and disability",
   "Each person with salary may deduct up to their own salary, counted separately for spouse and dependants. The disability deduction covers certificate holders and patients under the Mental Health Act, one each, alongside the salary one.",
   "The NT$270,000 savings deduction",
@@ -64,6 +64,8 @@
   "Can a student's part-time pay be deducted?",
   "A dependant's salary can be deducted under the salary rule, up to their own salary.",
   "Laws and Regulations Database: Income Tax Act",
-  "Ministry of Finance: 2027 income tax amounts"
+  "Ministry of Finance: 2027 income tax amounts",
+  "Ministry of Finance: ROC 115 (2026) income tax exemptions, deductions, and brackets",
+  "Ministry of Finance: ROC 115 (2026) basic living expense per person (December 1, 2026)"
  ]
 }

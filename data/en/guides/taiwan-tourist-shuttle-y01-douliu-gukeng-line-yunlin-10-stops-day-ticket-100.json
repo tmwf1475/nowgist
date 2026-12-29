@@ -1,11 +1,11 @@
 {
- "source": "753900b829494eb7",
+ "source": "d28b05fe64af6ab6",
  "text": [
   "Taiwan Tourist Shuttle Y01 Douliu-Gukeng Line: 10 stops from Douliu to Huashan Coffee Street and a 100-dollar day ticket",
   "From the Tourism Administration's Taiwan Tourist Shuttle website: the Y01 Douliu-Gukeng Line's introduction, 10 stops, fare box, day ticket, the change of waiting point at Douliu Station, half-fare and free-ride groups and carrying rules.",
   "The Y01 Douliu-Gukeng Line leaves Taiwan Railways Douliu Station and ends at Huashan Coffee Street, with 10 stops.",
   "The website says another feature is Taiwan's coffee culture, with Yunzhong Street, Yongguang Story House and Huashan Coffee Street to visit.",
-  "The fare box shows $63 full and $31 half (the unit is labelled per kilometre); the day ticket is $100, full fare only.",
+  "Distance-based per official fare table (\"$63/km\" on the overview card is mislabeled): Douliu to Huashan Coffee Street single fare is NT$63 adult / NT$31 half; 1-day pass NT$100 (adult only).",
   "The waiting point at Douliu Station moved 100 metres to the right of the old one (right front outside the rear exit).",
   "To prevent avian flu, birds and poultry may not be brought on board.",
   "Janfusun or Huashan Coffee Street first?",
@@ -13,9 +13,8 @@
   "Stops",
   "The stops listed on the website, in order, are: 1 Taiwan Railways Douliu Station, 2 Yunzhong Street, 3 Shekou Visitor Center, 4 National Yunlin University of Science and Technology, 5 Green Tunnel, 6 Gukeng Jiaxing Temple, 7 Fulushou Winery, 8 Yongguang Story House, 9 Janfusun Fancyworld, 10 Huashan Coffee Street.",
   "Fares and tickets",
-  "The fare box shows $63 full and $31 half, with the unit labelled per kilometre.",
+  "Distance-based fare (not NT$63/km): single adult fare up to NT$63 / NT$31 half (\"$63/km\" on the overview card is mislabeled).",
   "The day ticket is $100, full fare only.",
-  "The day ticket is full fare only.",
   "For cash tickets (token card) bring small change; no change is given.",
   "Day tickets and packages are already discounted and get no further discount.",
   "Half fares and free riders",
@@ -35,6 +34,7 @@
   "100 metres to the right of the old waiting point (right front outside the rear exit).",
   "Can I bring a bird?",
   "No, birds and poultry are banned to prevent avian flu.",
-  "Tourism Administration Taiwan Tourist Shuttle: Y01 Douliu-Gukeng Line"
+  "Tourism Administration Taiwan Tourist Shuttle: Y01 Douliu-Gukeng Line",
+  "Tourism Administration Taiwan Tourist Shuttle: Route Y01 Timetable & Fare Schedule"
  ]
 }

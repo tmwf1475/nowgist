@@ -1,12 +1,12 @@
 {
- "source": "32bde4d043a3adbe",
+ "source": "f20a7885e54e522e",
  "text": [
   "Taiwan Tourist Shuttle 6670 Sun Moon Lake Line: 31 stops from Taichung to Sun Moon Lake, booking 1 to 15 days ahead",
   "From the Tourism Administration's Taiwan Tourist Shuttle website: the 6670 Sun Moon Lake Line's introduction, 31 stops, fare box, booking and ticket points, five-language e-guide and telephone.",
   "The 6670 Sun Moon Lake Line is run by Nantou Bus, leaves Taichung and ends at Sun Moon Lake.",
   "The line lists 31 stops, and some trips continue to the Xiangshan Visitor Center.",
   "The website says you can reserve a seat on the Nantou Bus site 1 to 15 days before departure.",
-  "The fare box shows $193 full and $96 half (the unit is labelled per kilometre).",
+  "Per Nantou Bus: Taichung (Gancheng / TRA) to Formosan Aboriginal Culture Village / Sun Moon Lake is NT$193 single (NT$360 round trip), and NT$166 single (NT$330 round trip) from HSR Taichung (\"/km\" on Taiwan Tourist Shuttle is mislabeled).",
   "A five-language e-guide in Chinese, English, Japanese, Korean and Thai is offered.",
   "Sun Moon Lake, Shuishe or Xiangshan: choose a service",
   "For Xiangshan, check the Xiangshan Administration Center row. The list separates Sun Moon Lake, Shuishe and Xiangshan. Only some services call at Xiangshan or Formosan Aboriginal Culture Village, so the destination sign alone is insufficient.",
@@ -14,7 +14,7 @@
   "Stops",
   "The stops listed on the website, in order, are: 1 Taichung Transfer Center, 2 Taichung Station (Minzu Road intersection), 3 Minxing Park (Administrative Enforcement Branch), 4 Daqing MRT Station, 5 Taichung HSR Station, 6 Puli Visitor Center, 7 Niuer Stone Sculpture Park, 8 Qixia, 9 Dacheng Elementary School, 10 Veterans Hospital, 11 Puli Winery, 12 Renai Park, 13 Chung Tai Chan Temple, 14 Chung Tai World Museum, 15 Fuxing Hot Spring Visitor Center, 16 Geographic Center Monument, 17 Puli Station, 18 National Chi Nan University (inside campus), 19 National Chi Nan University (outside campus), 20 Taomikeng (Paper Church), 21 Dayan (Seshui Community), 22 Xincheng Elementary School, 23 Sanyu Seminary, 24 Classic Inn, 25 Jingyuan Resort, 26 Formosan Aboriginal Culture Village (some trips), 27 Yuchi, 28 Sun Moon Old Tea Farm, 29 Sun Moon Lake, 30 Shuishe, 31 Xiangshan Administration Center (some trips).",
   "Fares and tickets",
-  "The fare box shows $193 full and $96 half, with the unit labelled per kilometre.",
+  "Nantou Bus fares (not NT$193/km as mislabeled on the overview card): Taichung (Gancheng/TRA) to Formosan Aboriginal Culture Village or Sun Moon Lake costs NT$193 single / NT$360 round trip (station or 7-11 ibon only); from HSR Taichung, NT$166 single / NT$330 round trip.",
   "Cash on the bus gets no change, while tickets bought at a station can get change.",
   "The website says seats can be reserved 1 to 15 days before the departure date on the Nantou Bus site, Nantou Holiday.",
   "The on-site ticket point is the Nantou Bus counter in Zone G of Taichung Transfer Center.",
@@ -28,6 +28,7 @@
   "Yes, a five-language e-guide in Chinese, English, Japanese, Korean and Thai.",
   "Where do I buy tickets on site?",
   "The Nantou Bus counter in Zone G of Taichung Transfer Center.",
-  "Tourism Administration Taiwan Tourist Shuttle: 6670 Sun Moon Lake Line"
+  "Tourism Administration Taiwan Tourist Shuttle: 6670 Sun Moon Lake Line",
+  "Nantou Bus: Taiwan Tourist Shuttle Sun Moon Lake Line Fares & Timetable"
  ]
 }

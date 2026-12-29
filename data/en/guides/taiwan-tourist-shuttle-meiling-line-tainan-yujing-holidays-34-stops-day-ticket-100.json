@@ -1,10 +1,10 @@
 {
- "source": "5c2b7ae639e13b4e",
+ "source": "28ba9e4aefdf3df4",
  "text": [
   "Taiwan Tourist Shuttle Meiling Line: 34 stops from Yujing to Meiling, holiday service and a 100-dollar day ticket",
   "From the Tourism Administration's Taiwan Tourist Shuttle website: the Meiling Line's introduction, 34 stops, fare box, day ticket, telephone and luggage and pet rules.",
   "The Meiling Line runs on holidays from Yujing Station and ends at Meiling, with 34 stops.",
-  "The fare box shows $26 full and $13 half (the unit is labelled per kilometre); the day ticket is $100.",
+  "Distance-based per official schedule (\"$26/km\" on the overview card is mislabeled): base fare is NT$26 adult / NT$13 half, Yujing to Meiling is NT$56 cash (up to NT$30 via smartcard with free base fare); 1-day pass NT$100.",
   "The website says holiday service includes national holidays and does not run on make-up workdays.",
   "There is no luggage compartment; placing items is free as long as other passengers' seats are not affected.",
   "Pets must be in a pet cage.",
@@ -13,7 +13,7 @@
   "Stops",
   "The stops listed on the website, in order, are: 1 Yujing Station, 2 Yu'an Street intersection, 3 Yutian Village, 4 Houdan, 5 Zhuwei, 6 Lutao Temple, 7 Lutao, 8 Putouzi, 9 Dalin Road intersection, 10 Lutaoyang, 11 Dongxiyan, 12 Youche, 13 Nanxi Bridge, 14 Nanxi District Library, 15 Nanxi District Office, 16 Nanxi Street, 17 Dongshi Village, Nanxi District, 18 Nanxi, 19 Taipower Nanxi Service Office, 20 Qiebaa intersection, 21 Yangmei, 22 Neipu, 23 Guandi Hall, 24 Xiangjiaoshi, 25 Zhongshan Hall, 26 Wanqiu, 27 Tudigong Temple, 28 Meiling Information Station, 29 Xiangjiaoshan, 30 Beishizi, 31 Lower Jingzihu, 32 Upper Jingzihu, 33 Erchengping, 34 Meiling.",
   "Fares and tickets",
-  "The fare box shows $26 full and $13 half, with the unit labelled per kilometre.",
+  "Distance-based fare (not NT$26/km): NT$26 is the base adult fare (NT$13 half), reaching NT$56 cash from Yujing to Meiling; iPASS/EasyCard riders get the NT$26 base fare waived (max NT$30) plus NT$9 off transfers within 2 hours.",
   "Cash fares get no change.",
   "The day ticket is $100.",
   "Holders of concession tickets must show proof; those who use them improperly pay the full through fare.",
@@ -33,6 +33,7 @@
   "The website says there is no luggage compartment and it is not recommended on busy holidays.",
   "How many stops?",
   "34 stops from Yujing Station to Meiling.",
-  "Tourism Administration Taiwan Tourist Shuttle: Meiling Line"
+  "Tourism Administration Taiwan Tourist Shuttle: Meiling Line",
+  "Tourism Administration Taiwan Tourist Shuttle: Meiling Line Timetable & Fare Schedule"
  ]
 }

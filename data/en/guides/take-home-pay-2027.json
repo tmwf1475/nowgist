@@ -1,12 +1,13 @@
 {
- "source": "9e001716b47d0218",
+ "source": "d25d31625c82fb5c",
  "text": [
   "Take-home pay in 2027: premiums and your payslip",
   "How labour and health premiums are deducted, what a payslip must show and what lands in your account.",
-  "Labour plus employment insurance: NT$1,042 a month at the NT$40,100 grade, by the official table.",
-  "From January 1, 2027, the ordinary labour insurance rate is 13%.",
-  "Premium = insured amount × rate, then shared according to your status.",
-  "At least: agreed total, each item, deductions, net pay.",
+  "Applies to employees covered by Taiwan’s Labor Insurance and National Health Insurance (including foreign nationals lawfully employed in Taiwan; foreign workers’ Labor Pension eligibility depends on the Labor Pension Act).",
+  "Labour plus employment insurance: NT$1,042 a month at the NT$40,100 grade from 2027 (ROC 116) by the official table.",
+  "From January 1, 2027, the ordinary labour insurance rate is 13% (including 1% employment insurance, so 12% is collected for labour insurance).",
+  "Health premium = insured amount × rate; private-sector employees pay 30%, employers 60%, and the central government subsidises 10%.",
+  "Payslip must show agreed total pay, each item, deductions and net pay.",
   "Working out net pay: Deductions on a pay slip",
   "Item",
   "Who pays",
@@ -65,8 +66,8 @@
   "For pay changes from February to July the company notifies by the end of August; from August to the next January, by the end of the next February.",
   "Health insurance: The basic sum",
   "The premium is based on the insured person's insured amount and the premium rate, capped at 6%.",
-  "Employees of public and private employers and their dependants pay 30%; the employer pays 70%.",
-  "This article does not list the current rate or amount table. For 2027 figures see the premium tables announced by the National Health Insurance Administration.",
+  "Private-sector employees and dependants pay 30%, employers pay 60%, and the central government subsidises the remaining 10%.",
+  "The current general NHI premium rate is 5.17% (2.11% for supplementary premiums, with a 6% statutory cap), and the NHI Committee’s 2027 (ROC 116) total-budget financial projection also assumes keeping the 5.17% rate (while the insured-amount floor rises to NT$30,900 from January 1, 2027 with the minimum wage). Check the NHIA premium contribution table and your payslip for exact monthly deductions.",
   "Health insurance: Dependants",
   "The insured person pays dependants' premiums; more than three are counted as three.",
   "Health insurance: Supplementary premium",
@@ -113,6 +114,7 @@
   "Bureau of Labor Insurance: 2027 salary grade table and rate notice",
   "Bureau of Labor Insurance: labour and employment insurance premium shares (from 2026)",
   "Laws and Regulations Database: Labor Standards Act",
-  "Laws and Regulations Database: Enforcement Rules of the Labor Standards Act"
+  "Laws and Regulations Database: Enforcement Rules of the Labor Standards Act",
+  "NHI Committee (MOHW): ROC 116 global budget consensus (financial projection keeps 5.17% rate)"
  ]
 }
