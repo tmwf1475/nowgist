@@ -21,7 +21,7 @@ const TOOL_SLUGS = TOOLS.filter((x) => x.locales.includes('zh') && x.locales.inc
 // A page whose translation is missing passes noAlternate to Base instead.
 const CONTENT_PATHS = [
   /^$/, /^tools\/$/, /^tools\/birth-compare\/$/, /^check\/$/, /^search\/$/,
-  /^guides\/$/, /^guides\/[^/]+\/$/, /^guides\/(destination|topic)\/[^/]+\/$/,
+  /^life\/$/, /^guides\/$/, /^guides\/[^/]+\/$/, /^guides\/(destination|topic)\/[^/]+\/$/,
   /^subsidies\/$/, /^(subsidies|category|county|plan|journeys)\/[^/]+\/$/,
 ];
 

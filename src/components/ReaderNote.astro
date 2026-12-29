@@ -6,6 +6,11 @@ interface Props {
 }
 const { slug, locale } = Astro.props;
 const items = notes[slug];
+const section = ({
+  'china-mobile-pay': [5, '香港海關免稅額', 'Hong Kong customs allowances'],
+  'europe-ees-etias': [7, '英國食品入境', 'UK food restrictions'],
+  'bali-rules': [11, '馬來西亞旅遊稅', 'Malaysia tourism tax'],
+} as Record<string,[number,string,string]>)[slug];
 ---
 
 {
@@ -15,6 +20,7 @@ const items = notes[slug];
       {items.map((pair) => (
         <p>{pair[locale === 'en' ? 1 : 0]}</p>
       ))}
+      {section && <a href={`#s${section[0]}`}>{section[locale==='en'?2:1]} ↓</a>}
     </aside>
   )
 }
