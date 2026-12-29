@@ -193,7 +193,7 @@ export const en: Strings = {
     linkBliCalc: 'Bureau of Labor Insurance: unemployment benefit calculator',
     newTab: ' (in Chinese; opens in a new tab)',
     disclaimer: 'Estimate only. Whether you are eligible is decided by the public employment service agency; the actual amount is as determined by the Bureau of Labor Insurance.',
-    planLink: 'Laid off? Enter your leaving date to list application deadlines such as the unemployment benefit',
+    planLink: 'Laid off? Check your application deadline using your employment insurance withdrawal date',
   },
   maternity: {
     title: 'Maternity and parental-leave benefit calculator',

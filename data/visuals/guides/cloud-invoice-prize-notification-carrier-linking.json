@@ -1,22 +1,22 @@
 {
- "source": "64f978879ca459c0",
+ "source": "caa1febec9ae80f4",
  "visuals": [
   {
-   "type": "flow",
+   "type": "compare",
    "zh": {
     "title": "雲端發票中獎通知",
     "items": [
      [
-      "開獎",
-      "每單月 25 日"
+      "手機條碼",
+      "看平台郵件或兌獎 App"
      ],
      [
-      "通知",
-      "未歸戶由店家 10 日內通知"
+      "未歸戶會員載具",
+      "留意店家簡訊或信件"
      ],
      [
-      "歸戶",
-      "開獎前歸戶手機條碼並設帳戶"
+      "未歸戶信用卡",
+      "自己查平台或超商 KIOSK"
      ],
      [
       "領獎",
@@ -28,16 +28,16 @@
     "title": "Cloud invoice prize notice",
     "items": [
      [
-      "Draw",
-      "25th of odd months"
+      "Mobile barcode",
+      "Check platform email or the prize app"
      ],
      [
-      "Notice",
-      "Shop has 10 days for unlinked carriers"
+      "Unlinked membership",
+      "Check messages from the store"
      ],
      [
-      "Link",
-      "Link and set an account before the draw"
+      "Unlinked credit card",
+      "Check the platform or a kiosk"
      ],
      [
       "Claim",

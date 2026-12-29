@@ -1,5 +1,5 @@
 {
- "source": "e8ade73c678d5897",
+ "source": "ab454205c30e842a",
  "visuals": [
   {
    "type": "flow",
@@ -7,12 +7,12 @@
     "title": "雲端發票中獎後",
     "items": [
      [
-      "看載具",
-      "手機條碼、卡片或會員載具"
+      "核對帳戶",
+      "開獎前是否已啟用匯款"
      ],
      [
-      "等通知",
-      "平台郵件或商家簡訊"
+      "確認憑證",
+      "手機條碼或紙本證明聯"
      ],
      [
       "選管道",
@@ -28,12 +28,12 @@
     "title": "After a cloud invoice wins",
     "items": [
      [
-      "Check the carrier",
-      "Barcode, card or member carrier"
+      "Bank details",
+      "Was transfer enabled before the draw?"
      ],
      [
-      "Watch for notices",
-      "Platform email or store text"
+      "Proof",
+      "Mobile barcode or printed copy"
      ],
      [
       "Pick a channel",

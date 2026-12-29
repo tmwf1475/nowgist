@@ -3,7 +3,7 @@
   "name": "新北市生育獎勵金",
   "agency": "新北市政府民政局（由各戶政事務所受理）",
   "category": "family",
-  "sourceUrl": "https://web.law.ntpc.gov.tw/Scripts/FLAWDAT01.aspx?lncode=1C0020004",
+  "sourceUrl": "https://web.law.ntpc.gov.tw/Scripts/FLAWDAT0202.aspx?fcode=C0020004",
   "summary": "新生兒在新北市辦理出生或初設戶籍登記，出生日母或父之一方已設籍新北市滿十個月以上（或符合其他規定），且申請時母或父及新生兒仍設籍新北市者，可申請生育獎勵金。",
   "amount": "第一名新生兒 4 萬元、第二名 4.5 萬元、第三名以後每名 5 萬元",
   "deadline": null,
