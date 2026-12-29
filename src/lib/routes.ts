@@ -11,6 +11,8 @@ import { COUNTY_SLUGS } from './nav';
 import { COUNTIES } from './schema';
 import { buildSearchIndex } from './search';
 import { toolEntries } from './reader-tools';
+import { travelComparisons } from './travel-comparisons';
+import { benefitComparisons } from './benefit-guides';
 import { subsidyTitles, subsidyTitlesEn } from './seo';
 
 /** ids of the items that have no counterpart page in the other language. */
@@ -29,13 +31,31 @@ export function guideRoutes(locale: Locale) {
     'parental-leave-allowance-2027': ['parental-leave-allowance','labor-insurance-maternity-benefit'],
     'rent-subsidy-how-to': ['central-rent-subsidy-300b'],
     'labor-old-age-benefit': ['labor-insurance-old-age-benefit'],
+    'labor-insurance-sickness-benefit': ['labor-insurance-sickness-benefit'],
+    'unpaid-wage-guarantee-fund': ['unpaid-wage-advance-fund'],
+    'midlife-older-jobseeker-support': ['midage-unemployed-employment-subsidies','job-search-transport-allowance'],
+    'job-training-allowance-public-employment': ['job-training-living-allowance'],
+    'occupational-accident-insurance-claim-timeline': ['occupational-injury-subsidies'],
+    'work-injury-compensation': ['occupational-injury-subsidies'],
+    'death-benefits-labor-national-pension': ['labor-insurance-death-benefit','national-pension-funeral-benefit','national-pension-survivor-annuity'],
+    'funeral-benefits': ['labor-insurance-death-benefit'],
+    'long-term-care-service-types': ['long-term-care-services'],
+    'long-term-care-benefit-limits-respite-copay-rules': ['long-term-care-services','disability-assistive-device-subsidy'],
+    'family-caregiver-support': ['long-term-care-services','mid-low-income-elderly-special-care-allowance'],
+    'elderly-farmer-welfare-allowance-eligibility': ['old-farmer-allowance'],
+    'low-middle-income-senior-living-allowance-rules': ['mid-low-income-elderly-living-allowance'],
+    'national-pension-old-age-annuity-at-65': ['national-pension-old-age-annuity'],
+    'nhi-premium-share-employer-employee': ['nhi-premium-government-subsidy'],
+    'childrearing-allowance-under-2-to-age-5-and-growth-plan': ['childcare-allowance-under-2','childcare-subsidy-under-2','preschool-5y-subsidy'],
   };
   const all = guidesFor(locale);
-  const missing = untranslated('guides', loadGuides(), (g) => g.slug);
+  const originals = loadGuides();
+  const comparisons = travelComparisons(originals,all,locale);
+  const missing = untranslated('guides', originals, (g) => g.slug);
   return all.map((guide) => {
     const benefits = (applications[guide.slug] ?? [guide.slug]).filter(id => subsidies.has(id))
       .map(id => ({ id, name: subsidies.get(id)! }));
-    return { params: { slug: guide.slug }, props: { guide, all, planIds, benefits, noAlternate: missing.has(guide.slug) } };
+    return { params: { slug: guide.slug }, props: { guide, all, planIds, benefits, comparison:comparisons.get(guide.slug), noAlternate: missing.has(guide.slug) } };
   });
 }
 
@@ -61,8 +81,9 @@ export function subsidyRoutes(locale: Locale) {
   const planIds = plansFor(locale).map(p => p.id);
   const all = subsidiesFor(locale);
   const titles = locale === 'en' ? subsidyTitlesEn(all) : subsidyTitles(all);
+  const comparisons = benefitComparisons(all,locale);
   const missing = untranslated('subsidies', loadSubsidies(), (s) => s.id);
-  return all.map((s) => ({ params: { slug: s.id }, props: { s, planIds, title: titles.get(s.id)!, noAlternate: missing.has(s.id) } }));
+  return all.map((s) => ({ params: { slug: s.id }, props: { s, planIds, comparison:comparisons.get(s.id), title: titles.get(s.id)!, noAlternate: missing.has(s.id) } }));
 }
 
 export function categoryRoutes(locale: Locale) {

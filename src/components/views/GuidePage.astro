@@ -1,6 +1,9 @@
 ---
 import Base from '../../layouts/Base.astro';
 import NextSteps from '../NextSteps.astro';
+import TravelComparison from '../TravelComparison.astro';
+import type { TravelComparison as Comparison } from '../../lib/travel-comparisons';
+import { isStale, today } from '../../lib/dates';
 import trailLinks from '../../lib/trail-links.json';
 import { guideHref, sitePrefix } from '../../lib/guides-href';
 import { destinationHref, destinationLabel, destinationOf, guideMetaDescription, guideTabTitle, isLife, lifeHref, moreLike, topicHref, topicLabel, topicOf } from '../../lib/guide-taxonomy';
@@ -11,8 +14,10 @@ import Visuals from '../Visuals.astro';
 import Photos from '../Photos.astro';
 import { journeysOf } from '../../lib/journeys';
 
-interface Props { locale: Locale; guide: Guide; all: Guide[]; noAlternate?: boolean; planIds: string[]; benefits: { id: string; name: string }[] }
+interface Props { locale: Locale; guide: Guide; all: Guide[]; noAlternate?: boolean; planIds: string[]; benefits: { id: string; name: string }[]; comparison?: Comparison }
+const { comparison } = Astro.props;
 const { locale, guide: g, all, noAlternate } = Astro.props;
+const stale = isStale(g.checked,today());
 const number = new Map(g.sources.map((s, i) => [s.id, i + 1]));
 const related = g.related.flatMap((r) => all.filter((x) => x.slug === r));
 const more = moreLike(g, all);
@@ -73,11 +78,12 @@ const jsonLd = JSON.stringify([
   },
 ]).replace(/</g, '\\u003c');
 ---
-<Base title={guideTabTitle(g, locale)} description={description} locale={locale} noAlternate={noAlternate} ogType="article" ads={!g.slug.startsWith('taiwan-tourist-shuttle-') && !trail}>
+<Base title={guideTabTitle(g, locale)} description={description} locale={locale} noAlternate={noAlternate} ogType="article" ads={!stale && !g.slug.startsWith('taiwan-tourist-shuttle-') && !trail}>
   <script type="application/ld+json" is:inline set:html={jsonLd}></script>
   <p>{crumbs.slice(0, -1).map((c, i) => <>{i > 0 && ' › '}<a href={c.path}>{c.name}</a></>)}{!life && <> › <a href={topicHref(topic, locale)}>{topicLabel(topic, locale)}</a></>}</p>
   <h1>{g.title}</h1>
   <p class="meta"><a href={about}>{locale === 'en' ? 'Compiled by NowGist' : 'NowGist 整理'}</a> · {meta}</p>
+  {stale && <p class="notice">{locale === 'en' ? 'This guide may be out of date. Check the linked official sources before acting.' : '這篇攻略可能已過時。辦理或出發前，請先核對文末的官方公告。'}</p>}
 
   {trips.length > 0 && <p class="meta">{L.trip}{trips.map((j, i) => <>{i > 0 && (locale === 'en' ? ', ' : '、')}<a href={`${base}/journeys/${j.id}/`}>{j[locale].title}</a></>)}</p>}
 
@@ -85,13 +91,13 @@ const jsonLd = JSON.stringify([
   <h2>{L.summary}</h2>
   <ul>{g.summary.map((s) => <li>{s}</li>)}</ul>
   <NextSteps locale={locale} slug={g.slug} planIds={Astro.props.planIds} />
-  {g.slug.startsWith('taiwan-tourist-shuttle-') && <p><a href={`${base}/tools/shuttle-compare/#${g.slug}`}>{locale === 'en' ? 'Compare this route with another shuttle' : '帶入這條路線，比較其他班線的停靠站和票價'}</a></p>}
+  {!comparison && g.slug.startsWith('taiwan-tourist-shuttle-') && <p><a href={`${base}/tools/shuttle-compare/#${g.slug}`}>{locale === 'en' ? 'Compare this route with another shuttle' : '帶入這條路線，比較其他班線的停靠站和票價'}</a></p>}
   {Astro.props.benefits.length > 0 && <section>
     <h2>{locale === 'en' ? 'Eligibility and how to apply' : '查資格與申請方式'}</h2>
     <ul>{Astro.props.benefits.map(b => <li><a href={`${base}/subsidies/${b.id}/`}>{b.name}</a></li>)}</ul>
   </section>}
   {trail && <aside class="notice">
-    <p><a href={`${base}/tools/trail-finder/#${g.slug}`}>{locale === 'en' ? 'Compare this trail with others' : '將這條步道加入比較清單'}</a></p>
+    {!comparison && <p><a href={`${base}/tools/trail-finder/#${g.slug}`}>{locale === 'en' ? 'Compare this trail with others' : '將這條步道加入比較清單'}</a></p>}
     <a href={trail}>{locale === 'en' ? 'Check trail status, access and directions' : '到山林悠遊網查這條步道的開放狀態與交通'}</a>
     <p>{locale === 'en' ? 'Check for partial closures, locate the trailhead and allow time to return. Check entry permits and overnight reservations separately.' : '先查有沒有封閉路段，再對照登山口位置，預留回程時間。另查是否需要入山許可或預約山屋。'}</p>
   </aside>}
@@ -99,6 +105,7 @@ const jsonLd = JSON.stringify([
     <a href={`https://www.taiwantrip.com.tw/Frontend/Route/Schedule?routeId=${encodeURIComponent(routeId)}`}>{locale === 'en' ? 'Check the official timetable and service changes' : '查看這條線的官方時刻表與異動'}</a>
     <p>{locale === 'en' ? 'Choose the travel day and direction. Check the return stop and last departure, then confirm each attraction is open.' : '先選搭車日與方向，記下回程站名和末班時間，再確認想去的景點當天是否開放。'}</p>
   </aside>}
+  {comparison && <TravelComparison data={comparison} locale={locale} slug={g.slug} />}
   <Visuals kind="guides" id={g.slug} locale={locale} />
 
   {g.sections.length > 1 && (

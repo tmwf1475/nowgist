@@ -1,9 +1,9 @@
 ---
 import Base from '../../layouts/Base.astro';
 ---
-<Base title="About | NowGist" locale="en">
+<Base title="About | NowGist" description="How NowGist uses official sources, compares rules, checks calculations and handles corrections." locale="en">
   <h1>About NowGist</h1>
-  <p>NowGist turns information scattered across government and official websites into readable guides that show where each fact comes from. It is written mainly for people living in Taiwan or travelling from it.</p>
+  <p>NowGist is an independent site for people living in Taiwan or planning a trip. We compile and translate guides and maintain the tools. We cannot accept applications or decide eligibility for government benefits.</p>
   <h2>What is here</h2>
   <ul>
     <li><a href="/en/life/">Life guides</a>: housing, seniors and care, vehicles, disaster safety, tax, insurance, work rights, scams, documents and holidays.</li>
@@ -11,15 +11,24 @@ import Base from '../../layouts/Base.astro';
     <li><a href="/en/subsidies/">Subsidies</a>: eligibility, amounts and deadlines.</li>
     <li><a href="/en/tools/">Calculators</a>: overtime, annual leave, severance, unemployment, loans and more.</li>
   </ul>
-  <h2>How content is made and checked</h2>
+  <h2 id="method">How content is made and checked</h2>
   <ul>
     <li>Government agencies, the national law database and official foreign sites are the main sources, listed under each article.</li>
     <li>Key figures show the official wording, translated, with the original one click away.</li>
-    <li>Each article carries a last-checked date; entries not re-checked for 90 days are labelled as possibly out of date.</li>
-    <li>Automation and AI tools are used to compile and translate. NowGist is not a government body; follow the agency's announcement when you apply.</li>
+    <li>When the site is built, guides and benefits last checked more than 90 days earlier receive a warning. Application periods, schedules and trail conditions can change sooner.</li>
+    <li>We use automation and AI to compile, draft and translate content. Software checks source fields, numbers in translations and internal links. For individual medical, legal or benefit decisions, consult a professional or the responsible agency.</li>
+  </ul>
+  <h2>How to check a result</h2>
+  <p>In the <a href="/en/tools/birth-compare/">birth grant comparison</a>, one birth date can produce different deadlines for registration and a local grant. Open the registration rule, then check your city’s conditions. A period counted in months can differ from one counted in days.</p>
+  <p>The <a href="/en/tools/shuttle-compare/">shuttle comparison</a> matches Chinese stop names. It cannot guarantee a connection. The <a href="/en/tools/trail-finder/">trail finder</a> uses published profiles. Follow each official link for current access.</p>
+  <h2 id="corrections">Examples of changes</h2>
+  <ul>
+    <li><a href="/en/guides/unemployment-benefit-how-to/">Unemployment benefits</a>: we separated the original and amended waiting periods and early employment rates using the <a href="https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=N0050021">official amendment history</a>.</li>
+    <li><a href="/en/plan/laid-off/">Job loss planner</a>: we replaced a shared last working day estimate with separate dates for insurance withdrawal and dismissal in mass-layoff litigation.</li>
+    <li><a href="/en/guides/cloud-invoice-prize-notification-carrier-linking/">Invoice prize notices</a>: we distinguished unlinked membership and transit cards and explained when to check results yourself.</li>
   </ul>
   <h2>Corrections</h2>
-  <p>Email us the page address and the official information you saw. Corrections are handled first.</p>
+  <p>Send the page address, the passage in question and a link to the official notice. Please leave out ID documents, medical records, bank details and application forms. For confirmed corrections we also check related diagrams, tool instructions and translations.</p>
   <h2 id="contact">Contact</h2>
   <p>Email: <!--email_off--><a href="mailto:contact@nowgist.com">contact@nowgist.com</a><!--/email_off--></p>
   <p>Corrections, topic suggestions, partnerships and privacy questions all go to this address.</p>

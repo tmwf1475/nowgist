@@ -63,6 +63,7 @@ const copy = t(locale).tools.items['shuttle-compare']!;
 </style>
 <script>
   import { normalize } from '../../lib/search';
+  import { pairPriority } from '../../lib/route-pair';
   const en = document.documentElement.lang === 'en';
   const form = document.querySelector<HTMLFormElement>('#shuttles')!;
   const out = document.getElementById('pair')!;
@@ -109,7 +110,7 @@ const copy = t(locale).tools.items['shuttle-compare']!;
   function init() {
     const a = routes.find(r=>r.slug === location.hash.slice(1)) ?? routes.find(r=>r.slug.includes('kinmen-e-wind-lion-god-morning')) ?? routes[0];
     const b = a && routes.filter(r => r !== a).map(r => ({
-      route:r, common:[...r.stops].filter(stop => a.stops.has(stop)).length,
+      route:r, common:pairPriority(a.slug,r.slug,[...r.stops].filter(stop => a.stops.has(stop)).length),
     })).filter(x=>x.common>0).sort((x,y)=>y.common-x.common)[0]?.route;
     inputs.forEach(i=>i.value='');
     populate(0,a?.slug); populate(1,b?.slug);

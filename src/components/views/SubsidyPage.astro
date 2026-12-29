@@ -8,9 +8,10 @@ import type { SubsidyView } from '../../lib/load';
 import { ageQuotes, eligibilitySentences, lawChangeNotices, noEligibilityText, sourceLinkLabel, subsidyDescription } from '../../lib/seo';
 import { sitePrefix } from '../../lib/guides-href';
 import type { Locale } from '../../lib/i18n';
+import type { BenefitComparison } from '../../lib/benefit-guides';
 
-interface Props { locale: Locale; s: SubsidyView; title: string; noAlternate?: boolean; planIds: string[] }
-const { locale, s, title, noAlternate } = Astro.props;
+interface Props { locale: Locale; s: SubsidyView; title: string; noAlternate?: boolean; planIds: string[]; comparison?: BenefitComparison }
+const { locale, s, title, noAlternate, comparison } = Astro.props;
 const en = locale === 'en';
 const who = eligibilitySentences(s, locale);
 // Chinese pages already carry the quoted age wording inside `who`.
@@ -20,14 +21,14 @@ const L = {
   zh: {
     back: '← 所有補助', closed: '已截止', agency: '｜主管機關：', stale: `資料最後核對於 ${s.lastVerified}，距今已超過 90 天，內容可能已過時，請以官方公告為準。`,
     who: '誰能領', age: '年齡條件（官方原文）：', notice: '法規變動預告', amount: '領多少', how: '怎麼申請',
-    deadline: s.deadline ? `截止日：${s.deadline}` : '無固定截止日（請依官方公告）', colon: '：',
+    deadline: s.deadline ? `截止日：${s.deadline}` : '本站未列統一截止日。申請期間或個人請領期限請依上方說明與官方公告確認。', colon: '：',
     evidence: '原文依據', official: '官方來源：', checked: '最後核對日期：', report: '回報資料錯誤', issue: '資料更正：',
     fields: { amount: '金額', deadline: '截止日', minAge: '最低年齡', maxAge: '最高年齡', counties: '適用縣市', statuses: '身分', requiresChildren: '子女條件', requiresRenting: '租屋條件', incomeBands: '所得級距' } as Record<string, string>,
   },
   en: {
     back: '← All subsidies', closed: 'Closed', agency: ' · Agency: ', stale: `Last checked on ${s.lastVerified}, more than 90 days ago. It may be out of date; follow the official announcement.`,
     who: 'Who can get it', age: 'Age condition (official wording): ', notice: 'Notice of a law change', amount: 'How much', how: 'How to apply',
-    deadline: s.deadline ? `Deadline: ${s.deadline}` : 'No fixed deadline (follow the official announcement)', colon: ': ',
+    deadline: s.deadline ? `Deadline: ${s.deadline}` : 'No common deadline listed here. Check personal time limits and application periods with the agency.', colon: ': ',
     evidence: 'Official wording (translated)', official: 'Official source: ', checked: 'Last checked: ', report: 'Report an error', issue: '資料更正：',
     fields: { amount: 'Amount', deadline: 'Deadline', minAge: 'Minimum age', maxAge: 'Maximum age', counties: 'Areas', statuses: 'Status', requiresChildren: 'Children', requiresRenting: 'Renting', incomeBands: 'Income group' } as Record<string, string>,
   },
@@ -42,7 +43,7 @@ const reportUrl = `mailto:contact@nowgist.com?subject=${encodeURIComponent(L.iss
   {s.stale && <p class="notice">{L.stale}</p>}
 
   <p>{s.summary}</p>
-  <NextSteps locale={locale} slug={s.id} planIds={Astro.props.planIds} subsidy />
+  {!s.expired && <NextSteps locale={locale} slug={s.id} planIds={Astro.props.planIds} subsidy />}
   <Visuals kind="subsidies" id={s.id} locale={locale} />
   <h2>{L.who}</h2>
   {who.length + quotedAges.length > 0 ? (
@@ -67,6 +68,17 @@ const reportUrl = `mailto:contact@nowgist.com?subject=${encodeURIComponent(L.iss
   <p>{L.deadline}</p>
   <p>{sourceLinkLabel(s.sourceUrl, locale)}{L.colon}<a href={s.sourceUrl} rel="nofollow noopener">{s.agency}</a></p>
 
+  {comparison && <section class="benefit-options">
+    <h2>{comparison.heading}</h2>
+    <p>{comparison.note}</p>
+    {comparison.rows.filter(r=>r.id!==s.id).map(row => <div>
+      <h3><a href={`${sitePrefix(locale)}/subsidies/${row.id}/`}>{row.name}</a></h3>
+      <p>{row.summary}</p>
+      <small><a href={row.sourceUrl}>{en?'Official rules':'官方規定'}</a> · {L.checked}{row.lastVerified}</small>
+    </div>)}
+    <p>{en?'Check each scheme separately before assuming that benefits can be combined.':'各項資格和併領限制不同，請分別向承辦機關確認。'}</p>
+  </section>}
+
   <h2>{L.evidence}</h2>
   {s.evidence.map((e) => (
     <blockquote><strong>{L.fields[e.field] ?? e.field}{L.colon}</strong><Quote q={e.quote} locale={locale} /></blockquote>
@@ -82,4 +94,8 @@ const reportUrl = `mailto:contact@nowgist.com?subject=${encodeURIComponent(L.iss
 <style>
   /* long official URLs must wrap instead of widening the page on phones */
   .source-url { overflow-wrap: anywhere; }
+  .benefit-options {margin:1.5rem 0; background:var(--wash);padding:1rem}
+  .benefit-options h2,.benefit-options h3 {margin:.3rem 0;font-size:1.15rem}
+  .benefit-options div {border-top:1px solid var(--hair);padding:.8rem 0}
+  .benefit-options p {margin:.5rem 0}
 </style>

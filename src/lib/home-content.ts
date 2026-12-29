@@ -78,9 +78,9 @@ const ZH: HomeContent = {
   fresh: [
     { slug: 'japan-pre-departure-checklist', title: '日本行前清單：上網、保險、緊急電話', tone: 'travel', img: 't-n1', tag: '旅遊' },
     { slug: 'after-a-death-checklist', title: '親人過世要辦什麼', tone: 'family', img: 't-n2', tag: '家庭' },
-    { slug: 'compulsory-car-insurance-claim', title: '強制險理賠怎麼申請', tone: 'family', img: 't-n3', tag: '家庭' },
+    { slug: 'compulsory-car-insurance-claim', title: '強制險理賠怎麼申請', tone: 'family', img: 't-n3', tag: '保險' },
     { slug: 'labor-old-age-benefit', title: '勞保老年給付怎麼領', tone: 'work', img: 't-n4', tag: '勞工' },
-    { slug: 'traffic-ticket-pay-appeal', title: '交通罰單怎麼查、繳、申訴', tone: 'family', img: 't-n5', tag: '家庭' },
+    { slug: 'traffic-ticket-pay-appeal', title: '交通罰單怎麼查、繳、申訴', tone: 'family', img: 't-n5', tag: '交通' },
   ],
   categories: [
     { tone: 'travel', name: '旅遊', links: [{ slug: 'travel-insurance-types', title: '出國保險怎麼選' }, { slug: 'lost-passport-abroad', title: '國外護照遺失' }, { slug: 'suica-card', title: 'Suica 與日本交通' }] },
@@ -89,7 +89,7 @@ const ZH: HomeContent = {
     { tone: 'fraud', name: '防詐', links: [{ slug: 'suspicious-sms-check-165', title: '可疑簡訊辨識' }, { slug: 'scammed-what-to-do', title: '被詐騙了怎麼辦' }] },
   ],
   ui: {
-    goHeading: '出發前查', countHeading: '倒數日曆', countNote: '天數每天自動更新', freshHeading: '本週新增', freshNote: '生活與旅遊', catHeading: '遇到事情，先查這裡',
+    goHeading: '出發前查', countHeading: '倒數日曆', countNote: '天數每天自動更新', freshHeading: '精選辦事指南', freshNote: '生活與旅遊', catHeading: '遇到事情，先查這裡',
     days: '天後', source: '來源：', prev: '上一則', next: '下一則', pause: '暫停', play: '播放', carousel: '熱門文章', story: '第 {n} 則', numbers: '重要數字', ad: '廣告',
     heroAlt: '原創水墨山水畫：積雪的玉山與雲海、天燈、台灣藍鵲、阿里山小火車和紅瓦三合院', unitSep: '', h1: '生活大小事，一次查清楚', join: '、',
   },
@@ -133,7 +133,7 @@ const EN: HomeContent = {
     { tone: 'fraud', name: 'Scams', links: [{ slug: 'suspicious-sms-check-165', title: 'Spotting scam texts' }, { slug: 'scammed-what-to-do', title: 'If you have been scammed' }] },
   ],
   ui: {
-    goHeading: 'Travel and arrivals', countHeading: 'Coming up', countNote: 'Updates daily', freshHeading: 'New this week', freshNote: 'Life and travel', catHeading: 'When something happens, start here',
+    goHeading: 'Travel and arrivals', countHeading: 'Coming up', countNote: 'Updates daily', freshHeading: 'Selected guides', freshNote: 'Life and travel', catHeading: 'When something happens, start here',
     days: 'days', source: 'Source: ', prev: 'Previous', next: 'Next', pause: 'Pause', play: 'Play', carousel: 'Featured', story: 'Story {n}', numbers: 'Key numbers', ad: 'Advertisement',
     heroAlt: 'Original ink landscape of Taiwan: snowy Yushan above clouds, sky lanterns, blue magpies, the Alishan forest train and a red-brick courtyard house', unitSep: ' ', h1: 'Everyday rules, checked in one place', join: ', ',
   },
