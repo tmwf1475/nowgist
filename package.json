@@ -12,6 +12,7 @@
     "preview": "astro preview",
     "test": "vitest run",
     "validate": "tsx scripts/validate-data.ts",
+    "review": "tsx scripts/editorial-review.ts",
     "probe": "tsx scripts/probe-sources.ts",
     "fetch": "tsx scripts/fetch-sources.ts",
     "smoke": "tsx scripts/smoke.ts",

@@ -1,0 +1,285 @@
+---
+import Base from '../../layouts/Base.astro';
+import { practical, type PracticalId } from '../../lib/practical-tools';
+import { guidesFor } from '../../lib/localized';
+import { loadJourneys } from '../../lib/journeys';
+import { sitePrefix, guideHref } from '../../lib/guides-href';
+import evidence from '../../lib/tool-evidence.json';
+import { labor2027 } from '../../lib/estimates';
+interface Props {
+  locale: 'zh' | 'en';
+  id: PracticalId;
+}
+const { locale, id } = Astro.props;
+const en = locale === 'en',
+  base = sitePrefix(locale),
+  t = (a: string, b: string) => (en ? b : a);
+const [name, desc] = practical[id][locale];
+const sources = id === 'trip-planner' ? [] : evidence[id];
+const links = guidesFor(locale).filter((g) => practical[id].guides.some((x) => x === g.slug));
+const journeys = id === 'trip-planner' ? loadJourneys() : [];
+const fields: {
+  label: string;
+  value: string | number;
+  options?: string[];
+  min: number;
+  max: number;
+  step: number | string;
+}[] = [];
+function num(label: string, value: number | string = '', min = 0, max = 99999999, step: number | string = 1) {
+  fields.push({ label, value, min, max, step });
+}
+function select(label: string, options: string[]) {
+  fields.push({ label, value: 0, options, min: 0, max: 0, step: 1 });
+}
+const yn = t('否|是', 'No|Yes').split('|');
+let note = '';
+switch (id) {
+  case 'paycheck':
+    note = t(
+      '限一般全職、整月參加勞保與就保者。健保請填帳單的單人自付額；自提請用提繳級距。其他扣款含預扣稅，未填入的項目不會自動扣除。',
+      'Full-month employees with both labor and employment insurance. Use your billed NHI share per person and actual pension band. Include withholding in other deductions.',
+    );
+    num(t('月薪（新台幣）', 'Gross pay (NT$)'), '', 30900);
+    select(t('勞保投保薪資', 'Insured pay'), [
+      t('按月薪估算', 'Estimate from gross'),
+      ...labor2027.map((r) => String(r[0])),
+    ]);
+    num(t('每人健保自付額', 'NHI per person'));
+    num(t('依附眷屬人數（最多計三人）', 'Dependants (three charged at most)'), 0, 0, 30);
+    num(t('勞退月提繳工資', 'Pension contribution base'), 0);
+    num(t('自提比例 %', 'Voluntary %'), 0, 0, 6, 0.1);
+    num(t('其他扣款', 'Other deductions'), 0);
+    break;
+  case 'japan-refund':
+    note = t(
+      '限 2026/11/1 起符合退稅資格且帶出境的商品。同店同日未稅合計須滿 5,000 日圓。含稅價分別除以 1.1 和 1.08，收據尾差、海關確認與店家退款條件會影響結果。',
+      'Eligible goods exported from Nov 1, 2026. Divide by 1.10 and 1.08 respectively. The daily pre-tax minimum per store is ¥5,000. Receipt rounding, customs and store terms may change the refund.',
+    );
+    num(t('10% 商品含稅日圓', 'Gross yen at 10%'));
+    num(t('8% 商品含稅日圓', 'Gross yen at 8%'), 0);
+    num(t('店家或退款服務費（日圓）', 'Refund service fee (yen)'), 0);
+    break;
+  case 'atm-fees':
+    note = t(
+      '比較領到同額現金的兩個方案。固定費按次計，百分比只計提款本金。請用發卡行報價，另核對單筆上限及 ATM 即時換匯條件。',
+      'Compare equal cash amounts. Fixed charges apply per transaction, percentages to principal only. Check withdrawal limits and currency conversion offers separately.',
+    );
+    num(t('外幣總額', 'Total foreign cash'), '', 0.01, 1e9, 'any');
+    for (const k of ['A', 'B']) {
+      num(k + t(' 匯率（每單位外幣換台幣）', ' TWD per foreign unit'), '', 0.000001, 1e5, 'any');
+      num(k + t(' 當地每次費用（外幣）', ' ATM fee in local currency'), 0, 0, 1e6, 'any');
+      num(k + t(' 每次銀行費（台幣）', ' Bank fee per use (TWD)'), 0);
+      num(k + t(' 銀行費率 %', ' Bank rate %'), 0, 0, 100, 'any');
+      num(k + t(' 提款次數', ' Withdrawals'), 1, 1, 100);
+    }
+    break;
+  case 'leave-planner':
+    note = t(
+      '依 2027 行政機關辦公日曆、週休六日計算，列出區間內最長的五種安排，部分日期可能重疊。輪班請依實際班表。',
+      'Top five windows within 2027 for government offices with weekends off. Dates can overlap. Shift schedules vary.',
+    );
+    num(t('特休天數', 'Leave days'), 2, 0, 30);
+    num(t('最早休假日', 'From'), '2027-01-01');
+    num(t('最晚休假日', 'Through'), '2027-12-31');
+    break;
+  case 'family-budget':
+    note = t(
+      '限 2026 年起單胎活產，先核對設籍、胎次和各項資格。中央只列符合國保或無相關社會保險者的方案。未滿兩歲育兒津貼與送托擇一，送托列起額。',
+      'Single live birth from 2026. Verify residency and eligibility first. National option covers eligible National Pension or uninsured cases only. Choose one under-two benefit; daycare shows starting rates.',
+    );
+    select(
+      t('已確認符合的市別', 'Eligible city'),
+      t(
+        '不列入|台北|新北|桃園|台中|台南|高雄',
+        'Exclude|Taipei|New Taipei|Taoyuan|Taichung|Tainan|Kaohsiung',
+      ).split('|'),
+    );
+    num(t('市府認定胎次', 'City birth order'), 1, 1, 20);
+    select(t('已確認符合上述中央補助', 'Confirmed national eligibility'), yn);
+    select(
+      t('已符合的照顧方式', 'Eligible care'),
+      t('不列入|育兒津貼|公共化|準公共', 'Exclude|Home allowance|Public|Quasi-public').split('|'),
+    );
+    num(t('育兒津貼子女排序', 'Allowance child order'), 1, 1, 20);
+    break;
+  case 'rent-support':
+    note = t(
+      '限 115 年度一般新戶。先確認成年、有本國戶籍、家庭無自有住宅、租約合規且無重複住宅協助。分區請先查下方「級別與地區」附表四，同市依表列順序。特殊方案及 116 年案件請另查。',
+      'General 2026 new cases only. Confirm adult citizenship with Taiwan registration, no family home ownership, eligible lease and no overlapping housing aid. See Table 4 under Tiers below for district groups in listed order. Excludes special programs and 2027.',
+    );
+    select(
+      t('租屋地（附表四分區）', 'Rental area (Table 4)'),
+      t(
+        '台北|新北一|新北二|桃園|新竹縣市|台中一|台中二|台南一|台南二|高雄一|高雄二|金門、連江|其餘',
+        'Taipei|New Taipei 1|New Taipei 2|Taoyuan|Hsinchu|Taichung 1|Taichung 2|Tainan 1|Tainan 2|Kaohsiung 1|Kaohsiung 2|Kinmen & Lienchiang|Other',
+      ).split('|'),
+    );
+    num(t('月租（元）', 'Rent NT$'), '', 1);
+    num(t('家庭每人月均所得', 'Monthly income per member'));
+    num(t('家庭人數（含胎兒）', 'Members including unborn'), 1, 1, 50);
+    num(t('申請人年齡', 'Age'), '', 18, 120);
+    select(t('經濟弱勢', 'Income status'), t('無|低收入戶|中低收入戶', 'None|Low|Middle-low').split('|'));
+    select(t('符合附表三社會弱勢', 'Table 3 social status'), yn);
+    select(t('單身未滿 40 歲', 'Single under 40'), yn);
+    select(t('符合兩年內新婚資格', 'Eligible newlywed within two years'), yn);
+    num(t('未成年子女含胎兒', 'Minor children including unborn'), 0, 0, 30);
+    break;
+  case 'trip-planner':
+    note = t(
+      '以下日期是個人整理建議。簽證、入境卡及報到期限請逐一查看目的地清單的官方連結。',
+      'Dates are planning suggestions. Verify visa, arrival form and check-in deadlines in the destination checklist.',
+    );
+    select(
+      t('目的地', 'Destination'),
+      journeys.map((j) => j[locale].title),
+    );
+    num(t('出發日期', 'Departure'), 'date');
+    break;
+  case 'taiwan-customs':
+    note = t(
+      '旅客自用物品初查。出發地、成分、加工方式與數量都會影響判定。不確定時保留包裝，主動走紅線詢問。',
+      'Preliminary personal baggage check. Origin, ingredients, processing and quantities matter. Keep the packaging and ask at the red channel if unsure.',
+    );
+    select(
+      t('選擇行李中的物品', 'Choose an item'),
+      t(
+        '鮮果|果乾、茶葉|肉乾、肉鬆|泡麵|非處方藥|處方藥|酒|紙菸|電子煙|種子、蔬菜',
+        'Fresh fruit|Dried fruit or tea|Dried meat|Instant noodles|OTC medication|Prescription drugs|Alcohol|Cigarettes|Vapes|Seeds or vegetables',
+      ).split('|'),
+    );
+    break;
+}
+---
+
+<Base title={`${name} | NowGist`} description={desc} locale={locale}>
+  <a href={`${base}/tools/`}>{t('工具與試算', 'Tools')}</a>
+  <h1>{name}</h1><p>{note}</p>
+  <form data-tool={id} autocomplete="off" onsubmit="return false">
+    {
+      fields.map((f, i) => (
+        <label>
+          {f.label}
+          {f.options ? (
+            <select>
+              {f.options.map((x, k) => (
+                <option value={k}>{x}</option>
+              ))}
+            </select>
+          ) : (typeof f.value === 'string' && f.value.includes('date')) || String(f.value).includes('-') ? (
+            <input
+              required
+              type="date"
+              min={id === 'trip-planner' ? '2026-01-01' : '2027-01-01'}
+              max={id === 'trip-planner' ? '2099-12-31' : '2027-12-31'}
+              value={f.value === 'date' ? '' : f.value}
+            />
+          ) : (
+            <input required type="number" step={f.step} min={f.min} max={f.max} value={f.value} />
+          )}
+        </label>
+      ))
+    }
+    <button disabled>{t('查看結果', 'Show result')}</button>
+  </form>
+  <noscript
+    >{t('請開啟 JavaScript 使用，或閱讀下方攻略。', 'Enable JavaScript or read the guides below.')}</noscript
+  >
+  <div role="status" tabindex="-1" id="answer"></div>
+  {
+    journeys.map((j) => (
+      <a hidden data-trip href={`${base}/journeys/${j.id}/`}>
+        {j[locale].title} →
+      </a>
+    ))
+  }
+  <p>
+    {
+      t(
+        '輸入值只在這台裝置計算。結果供核對，實際以主管機關或業者為準。',
+        'Inputs stay on this device. Verify estimates with the authority or provider.',
+      )
+    }
+  </p>
+  <h2>{t('接著核對', 'What to check next')}</h2>
+  <ul>
+    {
+      links.map((g) => (
+        <li>
+          <a href={guideHref(g.slug, locale)}>{g.title}</a>
+        </li>
+      ))
+    }{
+      id === 'family-budget' && (
+        <li>
+          <a href={`${base}/tools/birth-compare/`}>{t('六都申請條件', 'City eligibility')}</a>
+        </li>
+      )
+    }
+  </ul>
+  {sources.length > 0 && <h2>{t('計算與查詢依據', 'Sources and rules')}</h2>}
+  {
+    sources.map((s) => (
+      <details>
+        <a href={s.url}>{t('查看官方原文', 'Official source')}</a>
+        {s.quotes.map((q) => (
+          <p lang={id === 'japan-refund' ? 'ja' : 'zh-Hant'}>{q}</p>
+        ))}
+      </details>
+    ))
+  }
+</Base>
+<style>
+  form {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
+    gap: 1rem;
+    align-items: end;
+    padding: 1.3rem 0;
+    border-top: 2px solid var(--ink);
+  }
+  label {
+    display: grid;
+    gap: 0.4rem;
+    min-width: 0;
+    font-weight: 600;
+  }
+  input,
+  select,
+  button {
+    box-sizing: border-box;
+    min-width: 0;
+    width: 100%;
+    min-height: 48px;
+    font: inherit;
+    padding: 0.5rem;
+    background: transparent;
+    border: 1px solid;
+    color: inherit;
+  }
+  button {
+    background: var(--ink);
+    color: var(--wash);
+    cursor: pointer;
+  }
+  button:hover {
+    opacity: 0.85;
+  }
+  #answer:not(:empty) {
+    white-space: pre-line;
+    font: 600 1.15rem/1.85 var(--serif);
+    border-left: 4px solid #a33929;
+    padding: 0.6rem 1rem;
+    background: #8881;
+    margin-bottom: 1rem;
+  }
+  summary {
+    cursor: pointer;
+    padding: 0.8rem 0;
+    border-top: 1px solid #8885;
+  }
+  details {
+    overflow-wrap: anywhere;
+  }
+</style>
+<script src="../../lib/practical-client.ts"></script>

@@ -11,7 +11,11 @@ const s = t(locale);
 const all = guidesFor(locale);
 const guides = travelOnly(all);
 const guideGroups = guides.length === 0 ? [] : [
-  { title: locale === 'en' ? 'By destination' : '依目的地', links: usedDestinations(guides).map((d) => ({ label: destinationLabel(d, locale), href: destinationHref(d.id, locale) })) },
+  { title: locale === 'en' ? 'Before departure' : '行前查詢', links: [
+    {label:locale==='en'?'Trip planner':'規劃出國行程',href:`${locale==='en'?'/en':'/zh-tw'}/tools/trip-planner/`},
+    {label:locale==='en'?'Taiwan customs':'回台入境物品',href:`${locale==='en'?'/en':'/zh-tw'}/tools/taiwan-customs/`},
+  ] },
+  { title: locale === 'en' ? 'By destination'  : '依目的地', links: usedDestinations(guides).map((d) => ({ label: destinationLabel(d, locale), href: destinationHref(d.id, locale) })) },
   { title: locale === 'en' ? 'By topic' : '依主題', links: usedTopics(guides).map((id) => ({ label: topicLabel(id, locale), href: topicHref(id, locale) })) },
 ];
 const NAV = buildNav(plansFor(locale).map((p) => p.id), locale, guides.length > 0, guideGroups, usedLifeGroups(lifeOnly(all)).map((g) => ({

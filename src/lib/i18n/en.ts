@@ -1,6 +1,7 @@
 import type { Strings } from './zh';
 import { zh } from './zh';
 
+import { practicalLabels } from '../practical-tools';
 export const en: Strings = {
   site: {
     brand: 'NowGist',
@@ -38,6 +39,7 @@ export const en: Strings = {
     intro: 'All calculations run in your browser; what you enter is not uploaded or stored. Results are for reference only; the announcements of the competent authority prevail.',
     planGroup: 'Situation planners',
     items: {
+      ...practicalLabels('en'),
       'trail-finder': { name: 'Taiwan trail finder', desc: 'Compare trails by location, duration and difficulty, then check current access' },
       'shuttle-compare': { name: 'Taiwan Tourist Shuttle comparison', desc: 'Find routes by stop, compare fares and check official schedules' },
       'annual-leave': { name: 'Annual leave and unused-leave pay', desc: 'Annual leave days from your start date' },

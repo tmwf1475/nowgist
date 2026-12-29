@@ -1,4 +1,5 @@
 ---
+import ReaderNote from '../ReaderNote.astro';
 import Base from '../../layouts/Base.astro';
 import NextSteps from '../NextSteps.astro';
 import TravelComparison from '../TravelComparison.astro';
@@ -87,10 +88,11 @@ const jsonLd = JSON.stringify([
 
   {trips.length > 0 && <p class="meta">{L.trip}{trips.map((j, i) => <>{i > 0 && (locale === 'en' ? ', ' : '、')}<a href={`${base}/journeys/${j.id}/`}>{j[locale].title}</a></>)}</p>}
 
-  <Photos slug={g.slug} locale={locale} />
   <h2>{L.summary}</h2>
   <ul>{g.summary.map((s) => <li>{s}</li>)}</ul>
+  <ReaderNote slug={g.slug} locale={locale} />
   <NextSteps locale={locale} slug={g.slug} planIds={Astro.props.planIds} />
+  <Photos slug={g.slug} locale={locale} />
   {!comparison && g.slug.startsWith('taiwan-tourist-shuttle-') && <p><a href={`${base}/tools/shuttle-compare/#${g.slug}`}>{locale === 'en' ? 'Compare this route with another shuttle' : '帶入這條路線，比較其他班線的停靠站和票價'}</a></p>}
   {Astro.props.benefits.length > 0 && <section>
     <h2>{locale === 'en' ? 'Eligibility and how to apply' : '查資格與申請方式'}</h2>

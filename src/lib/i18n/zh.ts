@@ -1,6 +1,7 @@
 // Traditional Chinese strings, moved verbatim from the current pages.
 // `home` is the copy of the English home page (/en/). The zh values are faithful Chinese renderings kept for key parity; /zh-tw/ has its own page.
 // {name} marks a dynamic part filled in with fmt().
+import { practicalLabels } from '../practical-tools';
 export const zh = {
   site: {
     brand: 'NowGist',
@@ -38,6 +39,7 @@ export const zh = {
     intro: '所有計算都在你的瀏覽器中完成，輸入的內容不會上傳或儲存。結果僅供參考，以主管機關公告為準。',
     planGroup: '情境規劃',
     items: {
+      ...practicalLabels('zh'),
       'trail-finder': { name: '台灣步道篩選與比較', desc: '依縣市、路程和難度找步道，再查最新開放狀態' },
       'shuttle-compare': { name: '台灣好行路線比較', desc: '依站名找車，並排核對停靠站、票價與官方時刻表' },
       'annual-leave': { name: '特休天數與未休工資', desc: '依到職日算特休天數' },

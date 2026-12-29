@@ -1,0 +1,31 @@
+---
+import { notes } from '../lib/reader-notes';
+interface Props {
+  slug: string;
+  locale: 'zh' | 'en';
+}
+const { slug, locale } = Astro.props;
+const items = notes[slug];
+---
+
+{
+  items && (
+    <aside id="case-note">
+      <strong>{locale === 'en' ? 'Practical example' : '實際辦理時'}</strong>
+      {items.map((pair) => (
+        <p>{pair[locale === 'en' ? 1 : 0]}</p>
+      ))}
+    </aside>
+  )
+}
+<style>
+  aside {
+    border-inline-start: 3px solid #a33929;
+    padding: 0.3rem 1rem;
+    margin-block: 1rem;
+    scroll-margin-top: 6rem;
+  }
+  p {
+    margin: 0.45rem 0;
+  }
+</style>

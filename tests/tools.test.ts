@@ -18,8 +18,8 @@ describe('tool registry', () => {
     for (const l of LOCALES) for (const tool of toolsFor(l)) expect(tool.locales).toContain(l);
     expect(toolsFor('zh').length).toBe(TOOLS.length);
   });
-  it('registers the five labor calculators', () => {
-    expect(TOOLS.filter((x) => x.group === 'labor').map((x) => x.id)).toEqual(['annual-leave', 'severance', 'overtime', 'unemployment-benefit', 'maternity-benefits']);
+  it('registers the labor calculators and planners', () => {
+    expect(TOOLS.filter((x) => x.group === 'labor').map((x) => x.id)).toEqual(['annual-leave', 'severance', 'overtime', 'unemployment-benefit', 'maternity-benefits','paycheck','leave-planner']);
   });
   it('has name and desc strings for every tool in every locale', () => {
     for (const l of LOCALES) for (const tool of toolsFor(l)) {
