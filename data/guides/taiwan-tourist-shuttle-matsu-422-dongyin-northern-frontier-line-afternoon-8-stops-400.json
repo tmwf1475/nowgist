@@ -14,11 +14,11 @@
  ],
  "sections": [
   {
-   "heading": "路線簡介",
+   "heading": "下午遊東引，回程如何接下一段？",
    "blocks": [
     {
      "type": "p",
-     "text": "官網寫，台灣好行馬祖東引國之北疆線為下午行駛的郵輪式公車，提供預約及隨車導覽服務，以東引北疆景點為主題，串聯東引百年燈塔及安東坑道。旅客可透過沿線導覽認識東引的戰地風情、坑道設施，以及百年燈塔指引東海船隻航行的重要歷史與功能。",
+     "text": "站表末段依序為安東坑道、國之北疆及東引鄉公所。若還要接船，請問導覽人員當天回到鄉公所的時間，另留前往港口的時間。遇軍事景點管制時，先確認調整後的回程安排。",
      "sources": [
       "tr53"
      ]
@@ -155,7 +155,6 @@
   }
  ],
  "related": [
-  "taiwan-tourist-shuttle-kinmen-a-shuitou-zhaishan-line-jincheng-12-stops-day-ticket-400",
-  "taiwan-tourist-shuttle-98-fucheng-taijiang-line-tainan-25-stops-day-ticket-80-section-fare-18"
+  "taiwan-tourist-shuttle-matsu-421-dongyin-northern-frontier-line-morning-8-stops-400"
  ]
 }

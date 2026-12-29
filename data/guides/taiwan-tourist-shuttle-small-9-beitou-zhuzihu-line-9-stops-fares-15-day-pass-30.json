@@ -14,11 +14,11 @@
  ],
  "sections": [
   {
-   "heading": "路線簡介",
+   "heading": "花鐘和陽明山遊客中心要查同一站嗎？",
    "blocks": [
     {
      "type": "p",
-     "text": "官網寫，台灣好行北投竹子湖線（小9）自北投捷運站出發，沿途行經北投公園、硫磺谷、草山行館、陽明書屋及竹子湖等9大熱門景點，串聯北投溫泉區與陽明山旅遊路網。沿線景點涵蓋地熱地質景觀、自然生態、溫泉文化及人文風情，並提供中文、英文、日文及韓文四種語音導覽，方便旅客認識臺北自然景觀與地方文化。",
+     "text": "花鐘和陽明公園列在同一項，後面另有公車轉乘站與陽明山國家公園遊客中心。北投溫泉博物館、梅庭、地熱谷也合列在一項內。這張表適合找景點群，實際步行入口要再看地圖。",
      "sources": [
       "tr22"
      ]
@@ -150,7 +150,6 @@
   }
  ],
  "related": [
-  "beitou-hot-spring-museum-closure-thermal-valley-plum-garden",
-  "taiwan-tourist-shuttle-795-muzha-pingxi-line-taipei-zoo-shifen-12-stops"
+  "beitou-hot-spring-museum-closure-thermal-valley-plum-garden"
  ]
 }

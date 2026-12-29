@@ -14,11 +14,11 @@
  ],
  "sections": [
   {
-   "heading": "路線簡介",
+   "heading": "到溪頭後還要繼續搭嗎？",
    "blocks": [
     {
      "type": "p",
-     "text": "官網寫，台灣好行杉林溪線（6883B）自臺中直達杉林溪森林生態渡假園區，單程約100至120分鐘，是前往杉林溪避暑及欣賞自然景觀的便利交通方式。",
+     "text": "往杉林溪方向，站表依序列下溪頭、溪頭、銀杏森林、忘憂森林、杉林溪。若目的地在溪頭之後，請確認車頭和班表都標往杉林溪；同行有人要在溪頭先下車，也請先約好回程會合站。",
      "sources": [
       "tr129"
      ]
@@ -155,7 +155,6 @@
   }
  ],
  "related": [
-  "taiwan-tourist-shuttle-6883c-xitou-line-taichung-wufeng-23-stops-booking-1-15-days",
-  "taiwan-tourist-shuttle-6883-xitou-line-taichung-one-way-192-163-numbered-tickets"
+  "taiwan-tourist-shuttle-6883c-xitou-line-taichung-wufeng-23-stops-booking-1-15-days"
  ]
 }

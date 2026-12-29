@@ -14,11 +14,11 @@
  ],
  "sections": [
   {
-   "heading": "路線簡介",
+   "heading": "火車抵達玉里後，能直接刷卡上車嗎？",
    "blocks": [
     {
      "type": "p",
-     "text": "官網寫，台灣好行309玉長豐濱線為郵輪式公車遊程，並非火車路線，每日一班，上午10時50分自玉里火車站出發，串聯花東縱谷與東部海岸。沿途經過安通溫泉、長濱、北回歸線、石梯坪及金剛大道等景點，並提供專業導覽，帶領旅客認識花東縱谷與東海岸的自然景觀及人文風情。",
+     "text": "這是從玉里火車站出發的公車遊程，搭火車只是抵達集合地。電子票證無法預先保留座位，請先訂位再選能趕上集合的火車。站表兩次列安通溫泉，請核對導覽安排，不要當成兩班可任選的車。",
      "sources": [
       "tr69"
      ]
@@ -156,7 +156,6 @@
   }
  ],
  "related": [
-  "driving-to-hualien-taitung-distances-highway-11-east-coast-168-km-road-conditions",
-  "taiwan-tourist-shuttle-310-taroko-line-hualien-qixingtan-xincheng-stops-fares"
+  "antong-crossing-trail-west-section-hualien-yuli-2-065-km-difficulty-1"
  ]
 }

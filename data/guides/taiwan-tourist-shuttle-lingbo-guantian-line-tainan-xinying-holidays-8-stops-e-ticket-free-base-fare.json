@@ -14,11 +14,11 @@
  ],
  "sections": [
   {
-   "heading": "路線簡介",
+   "heading": "在隆田接火車還是去遊客中心？",
    "blocks": [
     {
      "type": "p",
-     "text": "官網寫，台灣好行菱波官田線假日行駛，自新營客運總站出發，串聯柳營、官田及善化的尖山埤渡假村、烏山頭水庫、官田遊客中心、隆田CHACHA文化資產教育園區及善化啤酒廠，結合自然、文化及親子踏青。",
+     "text": "從新營往善化，官田遊客中心和隆田火車站相鄰列站。搭火車接這條線，先對隆田的到站時間；想去烏山頭水庫則要查往新營的方向。假日路線要先確認去回程當天都有車。",
      "sources": [
       "tr76"
      ]
@@ -146,7 +146,6 @@
   }
  ],
  "related": [
-  "taiwan-tourist-shuttle-33-guanziling-line-holidays-chiayi-hsr-7-stops-e-ticket-free-base-fare",
-  "taiwan-tourist-shuttle-98-fucheng-taijiang-line-tainan-25-stops-day-ticket-80-section-fare-18"
+  "taiwan-tourist-shuttle-33-guanziling-line-holidays-chiayi-hsr-7-stops-e-ticket-free-base-fare"
  ]
 }

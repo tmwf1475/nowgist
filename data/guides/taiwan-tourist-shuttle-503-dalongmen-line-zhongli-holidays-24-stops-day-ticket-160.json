@@ -14,11 +14,11 @@
  ],
  "sections": [
   {
-   "heading": "路線簡介",
+   "heading": "龍潭轉車和遊湖，要查不同站名",
    "blocks": [
     {
      "type": "p",
-     "text": "官網寫，台灣好行大龍門線為假日行駛的運動休憩路線，自中壢總站發車，首班車為上午8時30分，沿途停靠龍潭大池、三坑老街、石門山及石門水庫。旅客可在龍潭大池划船、於三坑老街租借單車漫遊鄉間、登石門山小百岳欣賞水庫湖景，也可在石門水庫園區騎車或健走，並登上嵩台俯瞰溢洪道與大壩。",
+     "text": "中正北龍路口括號標示龍潭站，龍潭大池則標神龍路。若搭火車到中壢，先把前站到客運總站的步行時間算進去；首班發車時間指的是總站，不是火車抵達的時間。",
      "sources": [
       "tr45"
      ]
@@ -167,7 +167,6 @@
   }
  ],
  "related": [
-  "taiwan-tourist-shuttle-5700-lion-mountain-line-hsinchu-day-ticket-100-15-stops",
-  "taiwan-tourist-shuttle-716-crown-north-coast-line-tamsui-yehliu-20-stops-fares-15-8"
+  "taiwan-tourist-shuttle-501-daxi-express-taoyuan-hsr-10-stops-day-ticket-130-bus-platform-9"
  ]
 }

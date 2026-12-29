@@ -14,11 +14,11 @@
  ],
  "sections": [
   {
-   "heading": "路線簡介",
+   "heading": "從後壁接車，還能先到菁寮嗎？",
    "blocks": [
     {
      "type": "p",
-     "text": "官網寫，台灣好行關子嶺線自嘉義高鐵站出發，經白河及後壁交通節點，串聯關子嶺溫泉、菁寮老街、寶泉橋及仙草埔甕仔雞街，結合農村、文創及溫泉體驗。",
+     "text": "從高鐵嘉義站往嶺頂的站序，先經菁寮才到後壁火車站。若搭臺鐵在後壁下車，要去菁寮和要往白河、寶泉橋的方向不同。先看假日班表，再決定先逛老街或先去溫泉區。",
      "sources": [
       "tr39"
      ]
@@ -145,7 +145,6 @@
   }
  ],
  "related": [
-  "guanziling-hot-spring-tainan-mud-spring-transport-notes",
-  "taiwan-tourist-shuttle-98-fucheng-taijiang-line-tainan-25-stops-day-ticket-80-section-fare-18"
+  "guanziling-hot-spring-tainan-mud-spring-transport-notes"
  ]
 }

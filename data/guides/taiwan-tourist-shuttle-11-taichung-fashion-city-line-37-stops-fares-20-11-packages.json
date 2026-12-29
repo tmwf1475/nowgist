@@ -14,11 +14,11 @@
  ],
  "sections": [
   {
-   "heading": "路線簡介",
+   "heading": "要去美術館，別只搜「美術」",
    "blocks": [
     {
      "type": "p",
-     "text": "官網寫，台灣好行臺中時尚城中城線設有38個站點，串聯臺中市區歷史古蹟、熱門打卡景點、商圈市集、文化展館及公園廣場。沿線景點包括臺中火車站舊站、臺中州廳、大墩文化中心、美術園道、國立臺灣美術館、審計新村、草悟道、國立自然科學博物館、中山堂、一中商圈、臺中公園及帝國製糖廠臺中營業所。",
+     "text": "從臺中轉運中心出發，站表先列美術園道，再經美村五權五街口到美術館。看展可查美術館（美村路），在五權五街會合則核對美術園道。官網簡介和站表的總數不同，約人請傳站名和道路。",
      "sources": [
       "tr77"
      ]
@@ -176,7 +176,6 @@
   }
  ],
  "related": [
-  "sun-moon-lake-transport-taiwan-tourist-shuttle-lake-bus-boats-accessible",
-  "taiwan-tourist-shuttle-6883-xitou-line-taichung-one-way-192-163-numbered-tickets"
+  "taiwan-tourist-shuttle-555-taichung-airport-express-loop-9-stops-fares-90-45"
  ]
 }
