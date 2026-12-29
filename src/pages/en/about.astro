@@ -1,5 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
+import { plansFor } from '../../lib/localized';
+const hasLayoffPlan = plansFor('en').some(plan => plan.id === 'laid-off');
 ---
 <Base title="About | NowGist" description="How NowGist uses official sources, compares rules, checks calculations and handles corrections." locale="en">
   <h1>About NowGist</h1>
@@ -24,7 +26,7 @@ import Base from '../../layouts/Base.astro';
   <h2 id="corrections">Examples of changes</h2>
   <ul>
     <li><a href="/en/guides/unemployment-benefit-how-to/">Unemployment benefits</a>: we separated the original and amended waiting periods and early employment rates using the <a href="https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=N0050021">official amendment history</a>.</li>
-    <li><a href="/en/plan/laid-off/">Job loss planner</a>: we replaced a shared last working day estimate with separate dates for insurance withdrawal and dismissal in mass-layoff litigation.</li>
+    {hasLayoffPlan && <li><a href="/en/plan/laid-off/">Job loss planner</a>: we replaced a shared last working day estimate with separate dates for insurance withdrawal and dismissal in mass-layoff litigation.</li>}
     <li><a href="/en/guides/cloud-invoice-prize-notification-carrier-linking/">Invoice prize notices</a>: we distinguished unlinked membership and transit cards and explained when to check results yourself.</li>
   </ul>
   <h2>Corrections</h2>

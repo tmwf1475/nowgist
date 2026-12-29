@@ -1,5 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
+import { plansFor } from '../lib/localized';
+const hasLayoffPlan = plansFor('zh').some(plan => plan.id === 'laid-off');
 ---
 <Base title="關於本站 | NowGist" description="NowGist 的資料來源、試算依據、查核限制、內容更正與聯絡方式。" locale="zh">
   <h1>關於 NowGist</h1>
@@ -24,7 +26,7 @@ import Base from '../layouts/Base.astro';
   <h2 id="corrections">更正與查核案例</h2>
   <ul>
     <li><a href="/zh-tw/guides/unemployment-benefit-how-to/">失業給付</a>：把等待期和提早就業獎助比例按修法前後分開說明，依<a href="https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=N0050021">就業保險法沿革</a>核對施行日。</li>
-    <li><a href="/zh-tw/plan/laid-off/">資遣時間軸</a>：原先用離職日估算兩種期限，現在依就業保險退保日和大量解僱訴訟的解僱日分別處理。</li>
+    {hasLayoffPlan && <li><a href="/zh-tw/plan/laid-off/">資遣時間軸</a>：原先用離職日估算兩種期限，現在依就業保險退保日和大量解僱訴訟的解僱日分別處理。</li>}
     <li><a href="/zh-tw/guides/cloud-invoice-prize-notification-carrier-linking/">雲端發票通知</a>：區分未歸戶的會員載具和電子票證，說明哪些情況需自行查詢。</li>
   </ul>
   <h2>更正政策</h2>
