@@ -1,5 +1,5 @@
 {
- "source": "601321f9c6dd5ccd",
+ "source": "dc12e44352b3b56c",
  "visuals": [
   {
    "type": "flow",
@@ -7,8 +7,8 @@
     "title": "遇到疑似深偽",
     "items": [
      [
-      "測試",
-      "請對方轉頭、在臉前揮手"
+      "暫停",
+      "先不匯款"
      ],
      [
       "密語",
@@ -28,8 +28,8 @@
     "title": "When you suspect a deepfake",
     "items": [
      [
-      "Test",
-      "Ask them to turn their head or wave a hand in front of the face"
+      "Pause",
+      "Do not transfer funds yet"
      ],
      [
       "Code phrase",

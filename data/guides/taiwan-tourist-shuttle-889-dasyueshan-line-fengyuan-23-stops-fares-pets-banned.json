@@ -14,11 +14,11 @@
  ],
  "sections": [
   {
-   "heading": "路線簡介",
+   "heading": "大雪山後門、登山口和終點怎麼選？",
    "blocks": [
     {
      "type": "p",
-     "text": "官網寫，台灣好行889大雪山線自豐原轉運中心出發，沿途行經東豐自行車綠廊、東勢、長壽山、賞鳥平台、橫嶺山步道、鳶嘴山、稍來山及大雪山國家森林遊樂區，串聯山林步道與自然景點。路線以森林感官體驗及沉浸式車體設計為特色，旅客可沿線欣賞大雪山山林景觀，觀察豐富動植物生態，感受森林旅遊。",
+     "text": "大雪山後門在前段，橫嶺山步道和鳶嘴山登山口則列在賞鳥平台後方。先選定要走的步道，再查該站回程，別把小雪山旅遊資訊站的發車時間當成登山口的到站時間。登山前另查道路及步道開放情形。",
      "sources": [
       "tr110"
      ]
@@ -81,13 +81,6 @@
       "導盲犬、導聾犬、肢體輔助犬不予收費。"
      ],
      "ordered": false,
-     "sources": [
-      "tr110"
-     ]
-    },
-    {
-     "type": "warn",
-     "text": "官網沒有寫的項目（例如時刻表中的班距與首末班時間），本文不猜。",
      "sources": [
       "tr110"
      ]
@@ -169,7 +162,6 @@
   }
  ],
  "related": [
-  "sun-moon-lake-transport-taiwan-tourist-shuttle-lake-bus-boats-accessible",
-  "taiwan-tourist-shuttle-6883-xitou-line-taichung-one-way-192-163-numbered-tickets"
+  "daxueshan-national-forest-recreation-area-taichung-heping-tickets-200-150-100-hours-06-30-parking-100"
  ]
 }

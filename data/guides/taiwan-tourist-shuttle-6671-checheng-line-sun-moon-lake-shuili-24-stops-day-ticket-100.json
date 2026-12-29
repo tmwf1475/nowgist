@@ -14,11 +14,11 @@
  ],
  "sections": [
   {
-   "heading": "路線簡介",
+   "heading": "車埕接火車，水里要在哪裡下？",
    "blocks": [
     {
      "type": "p",
-     "text": "官網寫，台灣好行車埕線行駛於日月潭、水里及車埕之間，沿途經過月牙灣、水社壩及向山行政中心，可欣賞日月潭水岸景色；並停靠頭社及蛇窯，讓旅客認識頭社活盆地環境、體驗陶藝。路線終點為木造車站車埕站，旅客可感受山城聚落氛圍，並於車埕轉乘臺鐵集集支線前往集集、龍泉等站，串聯日月潭與集集線山城景點。",
+     "text": "從日月潭出發，水里國中、水里鄉公所和水里都在車埕之前。要在車埕接集集支線，請用終點到站時間核對臺鐵當天的班次。若只搭到水里，先問該段票價，優惠身分也要另比一日券的規定。",
      "sources": [
       "tr61"
      ]
@@ -82,13 +82,6 @@
       "此路線行駛中巴，無法提供自行車或折疊式腳踏車上車。"
      ],
      "ordered": false,
-     "sources": [
-      "tr61"
-     ]
-    },
-    {
-     "type": "warn",
-     "text": "官網沒有寫的項目（例如時刻表中的班距與首末班時間），本文不猜。",
      "sources": [
       "tr61"
      ]
@@ -172,7 +165,6 @@
   }
  ],
  "related": [
-  "taiwan-tourist-shuttle-310-taroko-line-hualien-qixingtan-xincheng-stops-fares",
-  "driving-to-hualien-taitung-distances-highway-11-east-coast-168-km-road-conditions"
+  "taiwan-tourist-shuttle-6333d-jiji-line-taichung-ganchen-shuili-16-stops-fares"
  ]
 }

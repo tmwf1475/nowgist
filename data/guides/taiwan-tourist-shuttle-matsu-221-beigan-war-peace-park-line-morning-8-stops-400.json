@@ -14,11 +14,11 @@
  ],
  "sections": [
   {
-   "heading": "路線簡介",
+   "heading": "早上從塘岐出發，如何排後續交通？",
    "blocks": [
     {
      "type": "p",
-     "text": "官網寫，台灣好行馬祖北竿戰爭和平公園線為上午行駛的郵輪式公車，提供預約及隨車導覽服務，主要走訪戰爭和平公園及相關戰地據點，以及保存完整閩東建築特色的芹壁聚落。沿線另經橋仔村多座廟宇及壁山觀景台，半日行程亦可搭配前往大坵島，近距離觀賞野生梅花鹿，體驗北竿戰地文化、聚落建築與自然生態。",
+     "text": "上午線由塘岐出發再回塘岐。若抵達北竿當天就想上車，先問清集合位置與報到時間，再看下船或下機後是否趕得上。橋仔與芹壁都在站表內，導覽停留時間要向承辦單位確認。",
      "sources": [
       "tr49"
      ]
@@ -85,13 +85,6 @@
       "網路預約購票的第一條路線全票，乘車後可向導遊索取免費市區公車乘車券七日券。"
      ],
      "ordered": false,
-     "sources": [
-      "tr49"
-     ]
-    },
-    {
-     "type": "warn",
-     "text": "官網沒有寫的項目（例如時刻表中的班距與首末班時間），本文不猜。",
      "sources": [
       "tr49"
      ]
@@ -162,7 +155,6 @@
   }
  ],
  "related": [
-  "taiwan-tourist-shuttle-kinmen-a-shuitou-zhaishan-line-jincheng-12-stops-day-ticket-400",
-  "taiwan-tourist-shuttle-98-fucheng-taijiang-line-tainan-25-stops-day-ticket-80-section-fare-18"
+  "taiwan-tourist-shuttle-matsu-222-beigan-war-peace-park-line-afternoon-8-stops-400"
  ]
 }

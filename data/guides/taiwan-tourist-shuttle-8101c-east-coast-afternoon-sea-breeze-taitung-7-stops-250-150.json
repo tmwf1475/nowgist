@@ -14,11 +14,11 @@
  ],
  "sections": [
   {
-   "heading": "路線簡介",
+   "heading": "行程寫「預計開行」，訂車前怎麼核對？",
    "blocks": [
     {
      "type": "p",
-     "text": "官網寫，台灣好行8101C東部海岸線午後海風為郵輪式公車，自臺東轉運站出發，串聯渚橋、阿美族民俗中心及水往上流等景點，提供導覽服務，適合安排午後東海岸之旅。",
+     "text": "路線頁標的是預計開始日期，單看日期已過，仍不能確認指定日有班。先查訂位系統是否開放，再核對臺東轉運站和火車站的集合時間。想看水往上流，確認訂的是午後海風這個遊程。",
      "sources": [
       "tr78"
      ]
@@ -89,13 +89,6 @@
      "sources": [
       "tr78"
      ]
-    },
-    {
-     "type": "warn",
-     "text": "官網沒有寫的項目（例如時刻表中的班距與首末班時間），本文不猜。",
-     "sources": [
-      "tr78"
-     ]
     }
    ]
   }
@@ -162,7 +155,6 @@
   }
  ],
  "related": [
-  "taiwan-tourist-shuttle-8101a-east-coast-line-taitung-70-km-100-minutes-23-stops",
-  "taiwan-tourist-shuttle-8168a-luye-line-taitung-2-trips-day-ticket-180-8-stops"
+  "taiwan-tourist-shuttle-8101b-east-coast-art-trip-taitung-6-stops-half-day-ticket-250"
  ]
 }

@@ -7,7 +7,7 @@ interface Props { locale: Locale; scenarios: Record<string, Scenario> }
 const { locale, scenarios } = Astro.props;
 const L = {
   zh: { heading: '你的情況是？', lead: '選一個最接近的情況，直接帶入資格檢查。' },
-  en: { heading: 'What is your situation?', lead: 'Pick the closest one to start the eligibility check with it filled in.' },
+  en: { heading: 'What is your situation?', lead: 'Pick a topic to explore. You choose which personal details to enter.' },
 }[locale];
 ---
 <section class="band" id="scenarios" aria-labelledby="scenarios-title">

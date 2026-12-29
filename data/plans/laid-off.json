@@ -2,7 +2,8 @@
   "id": "laid-off",
   "name": "被資遣了：失業補助時間軸",
   "anchors": [
-    "separationDate"
+    "withdrawalDate",
+    "dismissalDate"
   ],
   "phases": [
     {
@@ -18,12 +19,12 @@
     {
       "id": "apply-unemployment-benefit",
       "title": "申請失業給付",
-      "summary": "非自願離職者向公立就業服務機構辦理求職登記，申請失業認定；初次申請須在離職退保後 2 年內提出，時間軸以離職日估算，實際以退保日為準。是否屬於非自願離職、投保年資是否足夠，請依勞動部說明確認。",
+      "summary": "初次申請須在離職退保後 2 年內提出。請先向公立就業服務機構辦理求職登記及失業認定，並確認離職原因與投保年資。這個日期只用於提醒申請期限，不能用來推算入帳日。",
       "phase": "right-after",
       "subsidyId": "unemployment-benefit",
       "timing": {
         "kind": "dated",
-        "anchor": "separationDate",
+        "anchor": "withdrawalDate",
         "offset": {
           "amount": 24,
           "unit": "months",
@@ -51,7 +52,7 @@
     {
       "id": "early-reemployment-bonus-step",
       "title": "提早就業獎助津貼",
-      "summary": "領失業給付期間若在請領期限屆滿前找到工作並參加就業保險滿 3 個月，可請領尚未領取失業給付的 50%，一次發給。",
+      "summary": "重新受僱後，先核對就業保險加保紀錄與剩餘給付金額。提早就業獎助津貼的比例依適用法規版本而異，跨期案件請向勞保局確認。",
       "phase": "job-search",
       "subsidyId": "early-reemployment-bonus",
       "timing": {
@@ -73,12 +74,12 @@
     {
       "id": "mass-layoff-living-subsidy",
       "title": "大量解僱訴訟期間必要生活費用補助",
-      "summary": "僅適用大量解僱勞工提起訴訟的情形；生活費用補助至遲應自解僱之日起六個月內申請，時間軸以離職日代替解僱日估算。",
+      "summary": "僅供因大量解僱提起訴訟的勞工查詢。申請生活費用補助須注意解僱日起六個月內的期限，請另向承辦機關確認訴訟與申請條件。",
       "phase": "job-search",
       "subsidyId": "mass-layoff-litigation-living-subsidy",
       "timing": {
         "kind": "dated",
-        "anchor": "separationDate",
+        "anchor": "dismissalDate",
         "offset": {
           "amount": 6,
           "unit": "months",

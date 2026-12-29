@@ -1,0 +1,18 @@
+---
+import { nextSteps, readerTools } from '../lib/reader-tools';
+import type { Locale } from '../lib/i18n';
+interface Props { locale: Locale; slug: string; planIds: string[]; subsidy?: boolean }
+const {locale, slug, planIds, subsidy} = Astro.props;
+const tools = readerTools(locale, planIds);
+const actions = nextSteps(slug, subsidy).flatMap(id => tools.get(id) ?? []);
+---
+{actions.length > 0 && <aside>
+  <strong>{locale === 'en' ? 'Next steps' : '接下來可以做什麼'}</strong>
+  <ul>{actions.map(a => <li><a href={a.href}>{a.label}</a><small>{a.desc}</small></li>)}</ul>
+</aside>}
+<style>
+  aside { margin: 1.4rem 0; padding: 1rem; background:var(--wash); border-inline-start:3px solid var(--ink); }
+  ul { list-style:none; padding:0; margin:.4rem 0 0; display:grid; gap:.75rem 1rem; grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr)); }
+  a { display:flex;align-items:center;min-height:44px;font-weight:600; }
+  small { display:block;color:var(--ink-soft);line-height:1.5; }
+</style>

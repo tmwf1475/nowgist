@@ -31,7 +31,7 @@ const TEXT = {
     life: '生活攻略', allLife: '全部生活攻略', about: '關於本站', sources: '資料來源與方法', report: '回報錯誤', privacy: '隱私權政策',
     birthCompare: '六都生育補助比較', birthCompareDesc: '金額與申請方式並列',
     birth: '我要生小孩', birthDesc: '輸入預產期或出生日，產出時間軸與截止日',
-    laidOff: '被資遣了', laidOffDesc: '輸入離職日，列出失業給付等申請期限',
+    laidOff: '被資遣了', laidOffDesc: '用就保退保日查失業給付申請期限',
     scenarios: [['育兒家庭', '生育、托育、育兒津貼'], ['長者', '年滿 65 歲可看的補助'], ['租屋與購屋', '租金補貼、貸款利息'], ['失業與就業', '失業給付、求職補助'], ['身心障礙', '生活補助、輔具、照顧']],
   },
   en: {
@@ -42,7 +42,7 @@ const TEXT = {
     life: 'Life guides', allLife: 'All life guides', about: 'About', sources: 'Sources and method', report: 'Report an error', privacy: 'Privacy policy',
     birthCompare: 'Birth subsidies in six cities', birthCompareDesc: 'Amounts and how to apply, side by side',
     birth: 'Having a baby', birthDesc: 'Enter the due date or birth date to get a timeline with deadlines',
-    laidOff: 'Laid off', laidOffDesc: 'Enter your last working day to list deadlines for unemployment benefit and more',
+    laidOff: 'Laid off', laidOffDesc: 'Check the application deadline from your employment insurance withdrawal date',
     scenarios: [['Families with children', 'Birth, daycare and childcare allowances'], ['Seniors', 'Subsidies from age 65'], ['Renting or buying a home', 'Rent subsidy, loan interest'], ['Job loss and job search', 'Unemployment benefit, job search help'], ['Disability', 'Living allowance, assistive devices, care']],
   },
 } as const;

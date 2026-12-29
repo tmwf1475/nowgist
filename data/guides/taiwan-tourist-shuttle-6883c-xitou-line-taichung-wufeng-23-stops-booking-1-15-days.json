@@ -14,11 +14,11 @@
  ],
  "sections": [
   {
-   "heading": "路線簡介",
+   "heading": "從霧峰上車，先找經霧峰的班線",
    "blocks": [
     {
      "type": "p",
-     "text": "官網寫，台灣好行溪頭線（臺中出發、經霧峰）是前往溪頭的公車接駁服務，串聯臺中干城站及臺中市大里區、霧峰區，再前往溪頭，方便旅客從臺鐵、高鐵等交通場站周邊轉乘前往山區。路線適合不想長途自行開車或參加旅行團、希望自行安排旅程的旅客，提供便利的大眾運輸選擇，也響應節能減碳的低碳旅遊。",
+     "text": "站表分列霧峰農工、霧峰和省議會。詢問訂位時說出站名，比只說「從霧峰出發」更清楚。下溪頭排在溪頭前面，若住宿方提供接駁，請先確認接的是哪一站。",
      "sources": [
       "tr116"
      ]
@@ -78,13 +78,6 @@
       "購票與其他規定請參考各客運業者官網或現場購票說明。"
      ],
      "ordered": false,
-     "sources": [
-      "tr116"
-     ]
-    },
-    {
-     "type": "warn",
-     "text": "官網沒有寫的項目（例如時刻表中的班距與首末班時間），本文不猜。",
      "sources": [
       "tr116"
      ]
@@ -163,7 +156,6 @@
   }
  ],
  "related": [
-  "taiwan-tourist-shuttle-6883-xitou-line-taichung-one-way-192-163-numbered-tickets",
-  "taiwan-tourist-shuttle-6801-sun-moon-lake-xitou-line-26-stops-nantou-network"
+  "taiwan-tourist-shuttle-6883b-shanlinxi-line-taichung-ganchen-19-stops-100-120-minutes"
  ]
 }

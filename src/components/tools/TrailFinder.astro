@@ -1,0 +1,118 @@
+---
+import Base from '../../layouts/Base.astro';
+import { t, type Locale } from '../../lib/i18n';
+import { guidesFor } from '../../lib/localized';
+import { guideHref } from '../../lib/guides-href';
+import { countyName } from '../../lib/labels';
+import { trailRows } from '../../lib/trails';
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const en = locale === 'en';
+const copy = t(locale).tools.items['trail-finder']!;
+const zh = guidesFor('zh');
+const trails = trailRows(zh,en ? guidesFor('en') : zh);
+const counties = [...new Set(trails.flatMap(t=>t.counties))];
+const grades = [...new Set(trails.map(t=>t.grade))].sort();
+const durations = [...new Set(trails.map(t=>t.duration))].sort();
+const any = en ? 'All' : '不限';
+---
+<Base title={`${copy.name} | NowGist`} description={copy.desc} locale={locale} wide noindex={!trails.length}>
+  <h1>{copy.name}</h1>
+  <p>{en ? 'Filter the trails, then mark the ones you want to compare. Your selection stays on this page only.' : '用縣市、難度和路程縮小範圍。勾選想走的步道，就能跨縣市比較；離開頁面後不會儲存。'}</p>
+  <p class="notice">{en ? 'Listed trail length may exclude the approach. Peak elevation is not elevation gain. Check closures, weather, permits and return transport separately before leaving.' : '步道長度可能未含走到登山口的路程。最高海拔與累積爬升不同。出發前請另查封閉路段、天候、入山許可與回程交通。'}</p>
+  <form id="trails" autocomplete="off">
+    <label>{en ? 'Area' : '縣市'}<select name="area"><option value="">{any}</option>{counties.map(c=><option value={c}>{countyName(c,locale)}</option>)}</select></label>
+    <label>{en ? 'Difficulty grade' : '難度分級'}<select name="grade"><option value="">{any}</option>{grades.map(g=><option>{g}</option>)}</select></label>
+    <label>{en ? 'Duration' : '官方路程規劃'}<select name="duration"><option value="">{any}</option>{durations.map(d=><option>{d}</option>)}</select></label>
+    <button type="submit" disabled>{en ? 'View results' : '查看結果'}</button>
+    <button type="reset">{en ? 'Clear filters' : '清除篩選'}</button>
+  </form>
+  <div class="actions" hidden>
+    <output id="trail-count" aria-live="polite"></output>
+    <button type="button" id="trail-compare" aria-pressed="false">{en ? 'Compare selected' : '比較已勾選步道'}</button>
+    <button type="button" id="trail-clear">{en ? 'Clear selection' : '取消全部勾選'}</button>
+    <button type="button" id="trail-print">{en ? 'Print results' : '列印目前結果'}</button>
+  </div>
+  <section id="trail-list">
+    {trails.map(r=><article data-trail={r.slug} data-area={r.counties.join(',')} data-duration={r.duration} data-grade={r.grade}>
+      <h2><a href={guideHref(r.slug,locale)}>{r.title}</a></h2>
+      <p>{r.place}</p>
+      <dl>
+        <dt>{en ? 'Duration' : '路程規劃'}</dt><dd>{r.duration}</dd>
+        <dt>{en ? 'Grade' : '難度'}</dt><dd>{r.grade}</dd>
+        <dt>{en ? 'Length' : '步道長度'}</dt><dd>{r.length}</dd>
+        <dt>{en ? 'Peak elevation' : '最高海拔'}</dt><dd>{r.altitude}</dd>
+        <dt>{en ? 'Surface' : '路面'}</dt><dd>{r.surface}</dd>
+      </dl>
+      {r.different && <p class="notice">{en ? 'Official figures differ. Open the guide for details.' : '官方資料數字有差異，請點標題看說明。'}</p>}
+      {r.warning && <p>{r.warning}</p>}
+      <a href={r.status} target="_blank" rel="noopener">{en ? 'Check official trail status ↗' : '查官方開放狀態 ↗'}</a>
+      <small>{en ? 'Profile checked' : '基本資料核對'} {r.checked}</small>
+      <label><input type="checkbox" autocomplete="off" aria-label={`${en?'Compare':'比較'} ${r.title}`} />{en ? 'Compare' : '加入比較'}</label>
+    </article>)}
+  </section>
+</Base>
+<style>
+  #trails,.actions:not([hidden]) {display:flex;flex-wrap:wrap;align-items:end;gap:.6rem;padding:1rem;background:var(--wash)}
+  #trails label {flex:1 1 12rem;min-width:0}
+  select,button {font:inherit;min-height:44px;padding:.35rem .65rem;cursor:pointer;box-sizing:border-box}
+  select {display:block;width:100%;margin-top:.25rem}
+  button {border:1px solid var(--brand);border-radius:4px;color:var(--brand);background:var(--paper)}
+  button[type=submit],button[aria-pressed=true] {background:var(--brand);color:white}
+  button:disabled {opacity:.6;cursor:default}
+  .actions:not([hidden]) {align-items:center;background:var(--band-cool);margin-bottom:1rem}
+  output {margin-right:auto;font-weight:600}
+  #trail-list {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),1fr));gap:1rem}
+  article {border:1px solid var(--hair);padding:1rem;break-inside:avoid;overflow-wrap:anywhere}
+  article:has(:checked) {border-color:var(--brand);background:var(--band-cool)}
+  h2 {font-size:1.15rem;margin:0}
+  p {margin:.5rem 0}
+  dl {display:grid;grid-template-columns:auto 1fr;gap:.5rem .85rem}
+  dt,small {color:var(--ink-soft)} dd {margin:0} small {display:block}
+  article label {display:flex;align-items:center;gap:.6rem;min-height:44px;cursor:pointer}
+  input {width:1.2rem;height:1.2rem;accent-color:var(--brand)}
+  @media print {#trails,.actions:not([hidden]),:global(.site-header),:global(.site-footer),article label {display:none}}
+</style>
+<script>
+  const form = document.querySelector<HTMLFormElement>('#trails')!;
+  const list = document.querySelector<HTMLElement>('#trail-list')!;
+  const rows = [...list.querySelectorAll<HTMLElement>('[data-trail]')].map(node=>({node, check:node.querySelector('input')!}));
+  const compare = document.querySelector<HTMLButtonElement>('#trail-compare')!;
+  const count = document.querySelector<HTMLOutputElement>('#trail-count')!;
+  const en = document.documentElement.lang === 'en';
+  let selectedOnly = false;
+  function render() {
+    const n = rows.filter(r=>r.check.checked).length;
+    if (!n) selectedOnly = false;
+    const filters = new FormData(form);
+    const area = String(filters.get('area') ?? '');
+    let shown = 0;
+    for (const {node,check} of rows) {
+      const data = node.dataset;
+      const matches = (!area || data.area?.split(',').includes(area)) && (!filters.get('grade') || data.grade===filters.get('grade')) && (!filters.get('duration') || data.duration===filters.get('duration'));
+      node.hidden = selectedOnly ? !check.checked : !matches;
+      if (!node.hidden) shown++;
+    }
+    compare.setAttribute('aria-pressed',String(selectedOnly));
+    compare.disabled = n===0;
+    compare.textContent = selectedOnly ? (en ? 'Back to filters' : '回到篩選') : (en ? 'Compare selected' : '比較已勾選步道');
+    count.value = en ? `${shown} trails · ${n} selected${shown ? '' : '. Try removing a filter.'}` : `顯示 ${shown} 條 · 已選 ${n} 條${shown ? '' : '，請放寬篩選條件。'}`;
+  }
+  const from = rows.find(r=>r.node.dataset.trail===location.hash.slice(1));
+  if (from) { from.check.checked = true; list.prepend(from.node); }
+  form.addEventListener('change',()=>{ selectedOnly=false; render(); });
+  form.addEventListener('submit',e=>{ e.preventDefault(); selectedOnly=false; render(); count.scrollIntoView(); });
+  form.addEventListener('reset',event=>{
+    event.preventDefault();
+    form.querySelectorAll('select').forEach(s=>s.selectedIndex=0);
+    selectedOnly=false;
+    render();
+  });
+  list.addEventListener('change',render);
+  compare.addEventListener('click',()=>{selectedOnly=!selectedOnly;render();});
+  document.getElementById('trail-clear')!.addEventListener('click',()=>{rows.forEach(r=>r.check.checked=false);render();});
+  document.getElementById('trail-print')!.addEventListener('click',()=>window.print());
+  form.querySelector<HTMLButtonElement>('[type=submit]')!.disabled=false;
+  count.parentElement!.hidden=false;
+  render();
+</script>

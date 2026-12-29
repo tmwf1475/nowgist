@@ -14,11 +14,11 @@
  ],
  "sections": [
   {
-   "heading": "路線簡介",
+   "heading": "西莒的車從青帆港出發",
    "blocks": [
     {
      "type": "p",
-     "text": "官網寫，台灣好行馬祖莒光西莒坤坵沙灘線為郵輪式公車，提供預約及隨車導覽服務，串聯莒光地區的歷史文化與自然景點。沿線可認識東莒國家二、三級古蹟東犬燈塔、大埔石刻、閩東聚落及呂河崖小海灣，也可前往西莒菜浦澳、坤坵與蛇島等景點，體驗海岸風光、聚落文化及悠閒漫步行程。",
+     "text": "行程介紹同時談到東莒和西莒，實際選車請先看港口。青帆港這班列有菜浦澳、陳元帥廟、坤坵與蛇島，沒有列東犬燈塔。若想去燈塔，請另核對東莒船班和當地遊程。",
      "sources": [
       "tr51"
      ]
@@ -88,13 +88,6 @@
      "sources": [
       "tr51"
      ]
-    },
-    {
-     "type": "warn",
-     "text": "官網沒有寫的項目（例如時刻表中的班距與首末班時間），本文不猜。",
-     "sources": [
-      "tr51"
-     ]
     }
    ]
   }
@@ -160,7 +153,6 @@
   }
  ],
  "related": [
-  "taiwan-tourist-shuttle-kinmen-a-shuitou-zhaishan-line-jincheng-12-stops-day-ticket-400",
-  "taiwan-tourist-shuttle-98-fucheng-taijiang-line-tainan-25-stops-day-ticket-80-section-fare-18"
+  "taiwan-tourist-shuttle-matsu-321-juguang-dongju-lighthouse-line-7-stops-400"
  ]
 }

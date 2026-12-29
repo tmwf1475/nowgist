@@ -1,26 +1,27 @@
 {
  "slug": "fulong-beach-address-phone-buses-856-791-f823-visitor-center-hours-new-taipei",
- "title": "福隆海水浴場：地址、電話、公車 856／791／F823 與福隆遊客中心時間",
+ "title": "福隆海水浴場怎麼去？下車站、浴場票價查詢與遊客中心時間",
  "description": "依東北角及宜蘭海岸國家風景區官網整理：福隆海水浴場的地址、電話、無障礙設施、前往的公車、官網沒有寫的票價與時間，以及福隆遊客中心的開放時間與草嶺古道接駁資訊。",
  "region": "新北",
  "topic": "local",
- "checked": "2026-12-28",
+ "checked": "2026-12-29",
  "summary": [
   "福隆海水浴場在新北市貢寮區福隆里福隆街 40 號，電話 886-2-24992381。",
-  "官網寫開放時間與票價「依福隆海水浴場官網公布為準」，沒有列出數字。",
+  "浴場開放時間與票價要另外向浴場確認。下方的遊客中心時間只適用於旅遊諮詢。",
   "可搭台灣好行 856、基隆客運 791、新北市新巴士 F823，在福隆站下車。",
   "福隆遊客中心上午 09:00 到下午 17:00 開放。",
   "平日沒有福隆到草嶺古道的接駁車，可搭 791、887 或 F831、F823。"
  ],
  "sections": [
   {
-   "heading": "福隆海水浴場",
+   "heading": "先分清海水浴場與遊客中心",
    "blocks": [
     {
      "type": "p",
-     "text": "官網寫，福隆海水浴場早在日據時代就已是相當知名的海水浴場。雙溪河在此入海，金黃色沙灘被太平洋與雙溪河前後簇擁，形成內河外海、獨一無二的雙重景觀；連接兩處的彎月型拱橋名為「彩虹橋」。河面寬廣、水流平穩，風帆、獨木舟、衝浪等水上活動都很適合；夏天有福隆國際沙雕藝術季與貢寮國際海洋音樂祭。",
+     "text": "要去沙灘，請找福隆街的海水浴場入口。要詢問草嶺古道交通或解說服務，則查遊客中心。兩處都以福隆為名，出發前把地址和開放時間分開存，避免拿諮詢櫃檯的時間安排下水。",
      "sources": [
-      "nc331"
+      "nc331",
+      "nc133"
      ]
     },
     {
@@ -70,6 +71,14 @@
      "ordered": false,
      "sources": [
       "nc331"
+     ]
+    },
+    {
+     "type": "warn",
+     "text": "同樣搭 791，去海水浴場在福隆站下車，走草嶺古道則先確認遠望坑街口的班次。兩個目的地要查不同站名。",
+     "sources": [
+      "nc331",
+      "nc133"
      ]
     }
    ]
@@ -122,6 +131,14 @@
    "sources": [
     "nc133"
    ]
+  },
+  {
+   "q": "想看沙雕，能用遊客中心時間安排行程嗎？",
+   "a": "風景區介紹列有福隆國際沙雕藝術季。活動、海水浴場及遊客中心的時間要分開確認，請查當期活動公告。",
+   "sources": [
+    "nc331",
+    "nc133"
+   ]
   }
  ],
  "sources": [
@@ -161,6 +178,8 @@
  ],
  "related": [
   "fulong-beach-old-caoling-cycling-tunnel-new-taipei-hours-transport",
-  "gold-museum-jinguashi-new-taipei-hours-tickets-transport-gold-panning"
+  "fulong-visitor-center-gongliao-new-taipei-free-open-all-year-09-00-17-00-driftwood-carving",
+  "taiwan-tourist-shuttle-856-gold-fulong-line-fares-23-stops-ruifang-fulong",
+  "caoling-historic-trail-taoyuan-valley-hiking-new-taipei-yilan"
  ]
 }

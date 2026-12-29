@@ -1,0 +1,47 @@
+---
+import type { TravelComparison } from '../lib/travel-comparisons';
+import type { Locale } from '../lib/i18n';
+import { guideHref, sitePrefix } from '../lib/guides-href';
+interface Props { data: NonNullable<TravelComparison>; locale: Locale; slug: string }
+const {data,locale,slug} = Astro.props;
+const en = locale === 'en';
+const join = (stops: {label:string}[]) => stops.map(s=>s.label).join(en ? ', ' : '、');
+---
+<section class="comparison">
+  {data.kind === 'bus' ? <>
+    <h2>{en ? 'Which stops are different?' : '兩條路線，哪些站不一樣？'}</h2>
+    <p>{data.here} ／ <a href={guideHref(data.slug,locale)}>{data.there}</a></p>
+    <dl>
+      <dt>{en ? 'On both lists' : '兩線同名站'}</dt><dd>{join(data.shared)}</dd>
+      <dt>{data.here}{en ? ' only' : ' 才列出'}</dt><dd>{join(data.onlyHere) || (en ? 'None' : '無')}</dd>
+      <dt>{data.there}{en ? ' only' : ' 才列出'}</dt><dd>{join(data.onlyThere) || (en ? 'None' : '無')}</dd>
+    </dl>
+    <p>{en ? 'NowGist compares the original Chinese names on both stop lists, counting repeats once. A shared name does not guarantee a transfer. Verify direction, stop location and service dates.' : 'NowGist 以這兩條路線的中文站名逐字比對，重複站名只列一次。同名站可能在不同位置；轉車前請查站牌、方向和行駛日。'}</p>
+    <a href={data.source}>{en ? 'Check the second route’s official stop list' : '查另一條線的官方站表'}</a>
+    <a href={`${sitePrefix(locale)}/tools/shuttle-compare/#${slug}`}>{en ? 'Compare stop order and tickets' : '比較站序、票價與班表'}</a>
+  </> : <>
+    <h2>{en ? 'Compare trails in the same county or city' : '同縣市步道怎麼選？'}</h2>
+    <p>{en ? 'We list the current trail first and prioritise routes with the same grade or planned duration. Trail length may exclude the walk to the trailhead.' : '第一列是本篇步道，接著優先列出難度或路程規劃相同的步道。步道長度可能不含走到登山口的距離。'}</p>
+    <div class="scroll"><table>
+      <thead><tr>{(en ? ['Trail and location','Grade','Length','Duration'] : ['步道與地點','難度','步道長度','路程規劃']).map(h=><th scope="col">{h}</th>)}</tr></thead>
+      <tbody>{data.rows.map((r,i)=><tr>
+        <th scope="row">{i ? <a href={guideHref(r.slug,locale)}>{r.title}</a> : r.title}<small>{r.place}</small></th>
+        <td>{r.grade}</td><td>{r.length}</td><td>{r.duration}</td>
+      </tr>)}</tbody>
+    </table></div>
+    {data.rows.filter(r=>r.different || r.warning).map(r=><p><strong>{r.title}：</strong>{r.warning || (en ? 'Official figures differ. Check the notes in the guide.' : '官方資料數字有差異，請看該篇的對照說明。')}</p>)}
+    <a href={`${sitePrefix(locale)}/tools/trail-finder/#${slug}`}>{en ? 'Compare surfaces and check trail status' : '比較路面、海拔與查詢開放狀態'}</a>
+  </>}
+</section>
+<style>
+  .comparison {margin:1.4rem 0;padding:1rem;background:var(--band-cool);overflow-wrap:anywhere}
+  h2 {margin-top:0;font-size:1.2rem}
+  dt {font-weight:700} dd {margin:0 0 .7rem}
+  .comparison > a {display:inline-block;margin-right:1rem;padding:.6rem 0}
+  .scroll {overflow-x:auto}
+  table {width:100%;border-collapse:collapse;text-align:left}
+  td,th {padding:.55rem;border-bottom:1px solid var(--hair);vertical-align:top}
+  td,thead th {white-space:nowrap}
+  tbody th {min-width:8rem}
+  small {display:block;font-weight:400}
+</style>

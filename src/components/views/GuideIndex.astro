@@ -1,6 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import GuideCards from '../GuideCards.astro';
+import { localDestination } from '../../lib/guide-taxonomy';
 import { guidesFor } from '../../lib/localized';
 import { destinationHref, destinationLabel, destinationOf, featuredGuides, travelOnly, topicHref, topicLabel, usedDestinations, usedTopics } from '../../lib/guide-taxonomy';
 import type { Locale } from '../../lib/i18n';
@@ -16,14 +17,14 @@ const L = {
   zh: {
     title: '旅遊攻略 | NowGist',
     description: '日本、韓國、泰國、歐美等地出發前要知道的簽證、海關、退稅、交通與安全規定，每篇附來源與查核日期。',
-    heading: '出國旅遊攻略', intro: `出發前五分鐘查清楚：能不能入境、什麼不能帶、錢怎麼退。${guides.length > 0 ? `共 ${guides.length} 篇，` : ''}每篇都附來源與查核日期。`,
+    heading: '台灣與出國旅遊攻略', intro: `查台灣步道、景點交通與海外入境、行李、退稅規定。共 ${guides.length} 篇，每篇都附來源與查核日期。`,
     preparing: '文章整理中。', must: '出發前必看', where: '你要去哪裡？', what: '想查什麼？', articles: (n: number) => `${n} 篇`, all: '全部攻略',
     keyword: '關鍵字', example: '例如：退稅、行動電源', destination: '目的地', topic: '主題', any: '全部',
   },
   en: {
     title: 'Travel guides | NowGist',
     description: 'Visa, customs, tax refund, transport and safety rules to know before going to Japan, Korea, Thailand, Europe, the US and more, with sources and check dates.',
-    heading: 'Travel guides', intro: `Five minutes before you leave: can you enter, what can't you bring, how do you get money back. ${guides.length > 0 ? `${guides.length} guides, ` : ''}each with sources and a check date. Written for travellers holding a Taiwan passport unless a guide says otherwise.`,
+    heading: 'Travel in Taiwan and abroad', intro: `Find trails, sights and transport in Taiwan, plus entry, baggage and tax rules for trips abroad. ${guides.length} guides with sources and check dates. Overseas entry advice assumes a Taiwan passport unless stated otherwise.`,
     preparing: 'Guides are being prepared.', must: 'Read before you go', where: 'Where are you going?', what: 'What do you need?', articles: (n: number) => `${n} guides`, all: 'All guides',
     keyword: 'Keyword', example: 'e.g. tax refund, power bank', destination: 'Destination', topic: 'Topic', any: 'All',
   },
@@ -32,6 +33,8 @@ const L = {
 <Base title={L.title} description={L.description} locale={locale} noindex={guides.length === 0} wide>
   <h1>{L.heading}</h1>
   <p>{L.intro}</p>
+  <p><a href={`/${locale === 'en' ? 'en' : 'zh-tw'}/tools/trail-finder/`}>{locale === 'en' ? 'Compare Taiwan trails by location, duration and difficulty' : '依縣市、路程與難度比較台灣步道'}</a></p>
+  <p><a href={`/${locale === 'en' ? 'en' : 'zh-tw'}/tools/shuttle-compare/`}>{locale === 'en' ? 'Find Taiwan Tourist Shuttle routes by stop and compare fares' : '用站名查台灣好行，對照路線與票價'}</a></p>
   {guides.length === 0 && <p class="notice">{L.preparing}</p>}
 
   {featured.length > 0 && (
@@ -43,8 +46,13 @@ const L = {
 
   {destinations.length > 0 && (
     <section>
-      <h2>{L.where}</h2>
-      <p class="pills">{destinations.map((d) => <a href={destinationHref(d.id, locale)}>{destinationLabel(d, locale)}<small>{L.articles(count(d.id))}</small></a>)}</p>
+      {[true,false].map(local => {
+        const places = destinations.filter(d => localDestination(d.id) === local);
+        return places.length > 0 && <>
+          <h2>{local ? (locale === 'en' ? 'Explore Taiwan' : '台灣景點與交通') : (locale === 'en' ? 'International travel' : '出國與出入境')}</h2>
+          <p class="pills">{places.map((d) => <a href={destinationHref(d.id, locale)}>{destinationLabel(d, locale)}<small>{L.articles(count(d.id))}</small></a>)}</p>
+        </>;
+      })}
       <h2>{L.what}</h2>
       <p class="pills">{topics.map((t) => <a href={topicHref(t, locale)}>{topicLabel(t, locale)}</a>)}</p>
     </section>

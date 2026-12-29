@@ -14,11 +14,11 @@
  ],
  "sections": [
   {
-   "heading": "路線簡介",
+   "heading": "從高鐵轉車，留意大溪的兩個站名",
    "blocks": [
     {
      "type": "p",
-     "text": "官網寫，東眼山國家森林遊樂區位於桃園市復興區，地處雪山山脈尾端。從桃園阿姆坪遠眺，山形宛如仰望東方的少女，因此得名東眼山。遊樂區面積近千公頃，擁有綿延約三百多公頃的柳杉林；園區最高點東眼山海拔1,212公尺，可由山頂眺望層疊山景、桃園、三峽及淡水河一帶景致，也是欣賞桃園夜景的景點。",
+     "text": "從高鐵桃園站轉乘時，先核對轉乘說明指定的大溪站。站表另有大溪總站，兩者分開列出。若打算先逛角板山再上山，先查下一班能否抵達森林遊樂區，以及回程是否仍能接上原來的車。",
      "sources": [
       "tr64"
      ]
@@ -84,13 +84,6 @@
       "可攜帶寵物上車，須放在籠子內。"
      ],
      "ordered": false,
-     "sources": [
-      "tr64"
-     ]
-    },
-    {
-     "type": "warn",
-     "text": "官網沒有寫的項目（例如時刻表中的班距與首末班時間），本文不猜。",
      "sources": [
       "tr64"
      ]
@@ -168,7 +161,6 @@
   }
  ],
  "related": [
-  "taiwan-tourist-shuttle-5700-lion-mountain-line-hsinchu-day-ticket-100-15-stops",
-  "taiwan-tourist-shuttle-716-crown-north-coast-line-tamsui-yehliu-20-stops-fares-15-8"
+  "taiwan-tourist-shuttle-502-xiaowulai-line-taoyuan-holidays-17-stops-day-ticket-150"
  ]
 }

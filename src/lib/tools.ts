@@ -22,11 +22,13 @@ export const TOOLS: ToolDef[] = [
   { id: 'image-convert', group: 'file', locales: ['zh', 'en'] },
   { id: 'qr-code', group: 'file', locales: ['zh', 'en'] },
   { id: 'world-clock', group: 'travel', locales: ['zh', 'en'] },
+  { id: 'shuttle-compare', group: 'travel', locales: ['zh', 'en'] },
+  { id: 'trail-finder', group: 'travel', locales: ['zh', 'en'] },
 ];
 
 /** Homepage tool cards: priority order, at most FEATURED_LIMIT shown. Every id must be in TOOLS (tested). */
 export const FEATURED_TOOL_IDS: string[] = [
-  'unemployment-benefit', 'maternity-benefits', 'severance', 'calculator', 'loan', 'image-convert', 'qr-code', 'area',
+  'unemployment-benefit', 'maternity-benefits', 'severance', 'shuttle-compare', 'trail-finder', 'annual-leave', 'overtime',
 ];
 export const FEATURED_LIMIT = 8;
 
@@ -40,7 +42,7 @@ export type ToolIcon = 'calculator' | 'calendar' | 'clock' | 'compare' | 'map' |
 
 const TOOL_ICONS: Record<string, ToolIcon> = {
   'annual-leave': 'calendar', severance: 'source', overtime: 'clock', 'unemployment-benefit': 'people', 'maternity-benefits': 'people',
-  calculator: 'calculator', loan: 'compare', 'date-calc': 'calendar', 'roc-year': 'calendar',
+  calculator: 'calculator', loan: 'compare', 'date-calc': 'calendar', 'roc-year': 'calendar', 'shuttle-compare': 'map', 'trail-finder': 'map',
   area: 'map', 'text-stats': 'source', 'image-convert': 'sparkle', 'qr-code': 'check', 'world-clock': 'clock',
 };
 

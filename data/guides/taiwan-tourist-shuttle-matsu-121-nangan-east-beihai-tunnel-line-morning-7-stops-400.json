@@ -6,6 +6,7 @@
  "topic": "local",
  "checked": "2026-12-28",
  "summary": [
+  "北海坑道自 2026 年 10 月 1 日至 2027 年 3 月 31 日施工，公車仍按原行程規劃，無法進入坑道參觀。",
   "馬祖 121 路線上午從介壽公車總站出發，全線 7 站。",
   "一日券 $400，全票 400 元、優待票 200 元。",
   "每增購一條路線折價 100 元。",
@@ -17,8 +18,15 @@
    "heading": "路線簡介",
    "blocks": [
     {
+     "type": "warn",
+     "text": "訂票前先核對施工公告。站名保留在時刻表上，也可能無法進入景點。",
+     "sources": [
+      "works"
+     ]
+    },
+    {
      "type": "p",
-     "text": "官網寫，台灣好行馬祖南竿東線北海坑道線為上午行駛的郵輪式公車，提供預約及隨車導覽服務，串聯南竿知名景點。路線主要景點包括藍眼淚生態館、媽祖巨神像、北海坑道、八八坑道（酒廠）及鐵堡，並由隨車導覽人員介紹戰地歷史與地方特色。",
+     "text": "上午從介壽公車總站出發，在馬港站結束。若想接著參觀媽祖巨神像，請另看下午西線的班表與停靠點。",
      "sources": [
       "tr54"
      ]
@@ -88,13 +96,6 @@
      "sources": [
       "tr54"
      ]
-    },
-    {
-     "type": "warn",
-     "text": "官網沒有寫的項目（例如時刻表中的班距與首末班時間），本文不猜。",
-     "sources": [
-      "tr54"
-     ]
     }
    ]
   }
@@ -158,10 +159,19 @@
     "本路線為遊輪式，車上及景點均有專業導覽解說",
     "網路預約購票全票(第一條路線)，乘車後現場可向導遊索取免費市區公車乘車券七日卷"
    ]
+  },
+  {
+   "id": "works",
+   "name": "台灣好行：北海坑道施工公告",
+   "url": "https://www.taiwantrip.com.tw/Frontend/Route/Schedule?routeId=R0054",
+   "official": true,
+   "quotes": [
+    "北海坑道景點施工自115年10月1日至116年3月31日期間暫停開放",
+    "施工期間仍依原行程規劃辦理，惟北海坑道景點將無法進入參觀"
+   ]
   }
  ],
  "related": [
-  "taiwan-tourist-shuttle-kinmen-a-shuitou-zhaishan-line-jincheng-12-stops-day-ticket-400",
-  "taiwan-tourist-shuttle-98-fucheng-taijiang-line-tainan-25-stops-day-ticket-80-section-fare-18"
+  "taiwan-tourist-shuttle-matsu-122-nangan-mazu-statue-line-afternoon-west-8-stops-400"
  ]
 }

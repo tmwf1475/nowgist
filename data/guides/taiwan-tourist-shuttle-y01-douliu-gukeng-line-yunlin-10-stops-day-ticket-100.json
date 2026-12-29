@@ -14,11 +14,11 @@
  ],
  "sections": [
   {
-   "heading": "路線簡介",
+   "heading": "劍湖山和華山咖啡大街怎麼排？",
    "blocks": [
     {
      "type": "p",
-     "text": "官網寫，台灣好行斗六古坑線串聯雲林斗六及古坑景點。古坑劍湖山世界是雲林重要觀光遊樂園區，曾創下開幕以來年旅客人次達百萬以上及多次獲產官學界評鑑特優等紀錄。路線另一特色為臺灣咖啡文化，旅客可走訪雲中街、永光故事屋及華山咖啡大街，認識不同咖啡風貌，適合喜愛咖啡與休閒遊樂的國內外旅客。",
+     "text": "往古坑方向，永光故事屋之後是劍湖山世界，最後才到華山咖啡大街。若打算先去終點再回樂園，請查反方向的車。從斗六出發也要看最新候車處公告，避免照舊站牌位置等車。",
      "sources": [
       "tr27"
      ]
@@ -98,13 +98,6 @@
      "sources": [
       "tr27"
      ]
-    },
-    {
-     "type": "warn",
-     "text": "官網沒有寫的項目（例如時刻表中的班距與首末班時間），本文不猜。",
-     "sources": [
-      "tr27"
-     ]
     }
    ]
   }
@@ -178,7 +171,6 @@
   }
  ],
  "related": [
-  "chiayi-forestry-sites-alishan-ecology-center-aogu-wetland-timber-story-house-hours",
-  "taiwan-tourist-shuttle-6288-shuanglong-line-shuili-rainbow-bridge-342-m-20-stops"
+  "taiwan-tourist-shuttle-701-yunlin-caoling-line-douliu-22-stops-wed-sun-day-ticket-250"
  ]
 }

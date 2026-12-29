@@ -4,28 +4,35 @@ import { countyName, joinList, labels } from '../../lib/labels';
 import type { Plan } from '../../lib/plan-schema';
 import { COUNTIES } from '../../lib/schema';
 import type { Locale } from '../../lib/i18n';
+import { sitePrefix } from '../../lib/guides-href';
+import { readerTools } from '../../lib/reader-tools';
+import Quote from '../Quote.astro';
 
 interface Props { locale: Locale; plan: Plan; subsidies: Record<string, { name: string; agency: string; amount: string }>; noAlternate?: boolean }
 const { locale, plan, subsidies, noAlternate } = Astro.props;
-const isSeparation = plan.anchors.includes('separationDate');
+const isSeparation = plan.anchors.includes('withdrawalDate') || plan.anchors.includes('separationDate');
+const en = locale === 'en';
+const tools = readerTools(locale, []);
+const shortcuts = (isSeparation ? ['unemployment-benefit','severance','annual-leave'] : ['birth-compare','maternity-benefits']).map(id => tools.get(id)!);
+const first = plan.steps.find(s => s.id === (isSeparation ? 'apply-unemployment-benefit' : 'register-birth'));
 const dates = plan.steps.map((s) => s.lastVerified).sort();
 const range = locale === 'en' ? ' to ' : ' 至 ';
 const verified = dates[0] === dates[dates.length - 1] ? dates[0] : `${dates[0]}${range}${dates[dates.length - 1]}`;
 const payload = JSON.stringify({ plan, subsidies }).replace(/</g, '\\u003c');
 const L = {
   zh: {
-    description: `輸入${isSeparation ? '離職日' : '預產期或出生日'}，依官方公告列出每一項要處理的期限與可領補助。輸入的內容只在你的瀏覽器處理，不會上傳。`,
-    intro: `${isSeparation ? '輸入離職日' : '輸入預產期或出生日'}，依官方公告算出每一項要在哪天前處理。`, privacy: '你輸入的內容只在這個瀏覽器中運算，不會上傳或儲存。',
+    description: `輸入${isSeparation ? '就業保險退保日' : '預產期或出生日'}，建立可勾選、列印及匯出日曆的辦事清單。`,
+    intro: isSeparation ? '先查離職時的就業保險退保紀錄。求職登記日另用於失業認定，請勿混填。' : '還沒生可以先用預產期規劃。出生後請改填實際出生日，重新核對登記和補助期限。', privacy: '資料只在瀏覽器處理，重算或離開後不保留勾選紀錄。',
     noscript: '此工具需要啟用 JavaScript 才能使用；你輸入的內容不會被送出。',
-    iam: '我是', basis: '日期基準', due: '還沒生，填預產期', born: '已出生，填出生日', sepDate: '離職日', dueDate: '預產期',
+    iam: '我是', basis: '日期基準', due: '還沒生，填預產期', born: '已出生，填出生日', sepDate: '就業保險退保日', dueDate: '預產期',
     county: '設籍縣市', insurance: '投保身分', income: '所得級距', unsure: '（不確定／不填）', submit: '看時間軸',
     note: `資料依官方公告整理，核對日期：${verified}。結果僅供參考，以主管機關公告為準；特殊情況與需個案審查的項目未納入。`, notCovered: '本時間軸未涵蓋：',
   },
   en: {
-    description: `Enter ${isSeparation ? 'your last working day' : 'the due date or birth date'} to list each deadline and subsidy from official announcements. What you enter stays in your browser.`,
-    intro: `Enter ${isSeparation ? 'your last working day' : 'the due date or birth date'} to see by when each item has to be done, based on official announcements. `, privacy: 'What you enter is processed only in this browser and is never uploaded or saved.',
+    description: `Enter ${isSeparation ? 'your employment insurance withdrawal date' : 'the due date or birth date'} to create a printable checklist and calendar.`,
+    intro: isSeparation ? 'Use your employment insurance withdrawal record. The job search registration date serves a separate purpose.' : 'Start with a due date for planning. After birth, recalculate with the actual date for registration and subsidy deadlines.', privacy: 'Your answers stay in this browser. Recalculating or leaving clears your checks.',
     noscript: 'This tool needs JavaScript; what you enter is never sent anywhere.',
-    iam: 'I am the', basis: 'Which date', due: 'Not born yet: due date', born: 'Already born: birth date', sepDate: 'Last working day', dueDate: 'Due date',
+    iam: 'I am the', basis: 'Which date', due: 'Not born yet: due date', born: 'Already born: birth date', sepDate: 'Employment insurance withdrawal date', dueDate: 'Due date',
     county: 'Household registration (county or city)', insurance: 'Insurance', income: 'Income group', unsure: '(Not sure / skip)', submit: 'Show timeline',
     note: `Compiled from official announcements, checked ${verified}. A guide only; the authority's announcements prevail. Special cases and items needing individual review are not included.`, notCovered: 'Not covered by this timeline:',
   },
@@ -33,11 +40,19 @@ const L = {
 ---
 <Base title={`${plan.name} | NowGist`} description={L.description} locale={locale} noAlternate={noAlternate}>
   <h1>{plan.name}</h1>
-  <p>{L.intro}<strong>{L.privacy}</strong></p>
+  <p>{L.intro}</p>
+  {first?.evidence && <aside class="plan-basics">
+    <strong>{first.title}</strong>
+    <p>{first.summary}</p>
+    <details><summary>{en ? 'Check the deadline rule' : '核對期限原文'}</summary>
+      <Quote q={first.evidence.quote} locale={locale} /> · <a href={first.evidence.sourceUrl}>{en ? 'Official source' : '官方來源'}</a>
+    </details>
+  </aside>}
+  <p class="meta">{L.privacy}</p>
 
   <noscript><p class="notice">{L.noscript}</p></noscript>
 
-  <form id="plan-form" autocomplete="off">
+  <form id="plan-form" autocomplete="off" novalidate>
     {!isSeparation && (
       <>
     <fieldset>
@@ -54,6 +69,12 @@ const L = {
       </>
     )}
     <p><label><span id="plan-date-label">{isSeparation ? L.sepDate : L.dueDate}</span> <input name="date" type="date" /></label></p>
+    {isSeparation && <details>
+      <summary>{en ? 'Also suing over a mass layoff?' : '因大量解僱提起訴訟？'}</summary>
+      <p>{en ? 'Enter the dismissal date to include the living expense deadline. Otherwise leave blank.' : '只有這項訴訟生活費補助要用解僱日計算；一般資遣請留白。'}</p>
+      <label>{en ? 'Dismissal date (optional)' : '解僱日（選填）'} <input type="date" name="dismissalDate" /></label>
+    </details>}
+    {!isSeparation && <>
     <p><label>{L.county}
       <select name="county">
         <option value="">{L.unsure}</option>
@@ -69,11 +90,18 @@ const L = {
         <option value="">{L.unsure}</option>
         {Object.entries(labels(locale).income).map(([v, l]) => <option value={v}>{l}</option>)}
       </select></label></p>
-    <p><button type="submit" disabled>{L.submit}</button></p>
+    <small>{en ? 'Leave fields blank to review conditional items separately.' : '未填的條件會另外列為待確認，不會自動加入日曆。'}</small>
+    </>}
+    <p class="plan-actions"><button type="submit" disabled>{L.submit}</button><button type="reset">{en ? 'Clear' : '清除重填'}</button></p>
   </form>
 
   <p id="plan-error" class="notice" role="alert" hidden></p>
   <div id="plan-results" aria-live="polite"></div>
+  <section class="plan-tools">
+    <h2>{en ? 'Check amounts and eligibility' : '接著查金額和資格'}</h2>
+    {shortcuts.map(a => <a href={a.href}>{a.label}</a>)}
+    <a href={`${sitePrefix(locale)}/check/`}>{en ? 'Check subsidies' : '查補助資格'}</a>
+  </section>
 
   <div class="notice">
     <p>{L.note}</p>
@@ -89,6 +117,22 @@ const L = {
 </Base>
 
 <style is:global>
+  .plan-basics, .plan-summary {padding:1rem; background:var(--band-cool); border-inline-start:4px solid var(--t-travel)}
+  .plan-basics p {margin:.4rem 0}
+  #plan-form {background:var(--wash); padding:1rem; border:1px solid var(--hair)}
+  #plan-form fieldset {border:0; padding:0; margin:0 0 .65rem}
+  #plan-form legend {font-weight:600;padding:0}
+  #plan-form label, .plan-tools a, .plan-done {display:inline-flex; flex-wrap:wrap; align-items:center; gap:.5rem; min-height:44px; margin-right:1rem; max-width:100%; overflow-wrap:anywhere}
+  #plan-form fieldset { min-inline-size:0 }
+  #plan-form button, .plan-actions button {font:inherit; padding:.45rem 1rem; border:1px solid var(--brand); color:var(--brand); background:var(--paper); border-radius:5px}
+  #plan-form button[type=submit], #plan-results .plan-actions button:first-child {background:var(--brand); color:var(--on-brand)}
+  .plan-actions button:hover {text-decoration:underline}
+  .plan-card {overflow-wrap:anywhere}
+  #plan-form :is(select,input[type=date],button) {font:inherit; min-height:44px; max-width:100%; box-sizing:border-box; padding:.4rem .65rem}
+  .plan-done input {width:1.25rem;height:1.25rem}
+  .plan-card:has(input:checked) h3 {text-decoration:line-through;color:var(--soft)}
+  .plan-actions button {min-height:44px;cursor:pointer}
+  .plan-review summary, .plan-basics summary, #plan-form summary {cursor:pointer;padding:.6rem 0;font-weight:600}
   .plan-summary { font-weight: 600; }
   .plan-phase { margin-top: 1.5rem; }
   .plan-card { border: 1px solid #c8d0da; border-left-width: 6px; border-radius: 4px; padding: 0.6rem 0.9rem; margin: 0.6rem 0; }
@@ -101,7 +145,7 @@ const L = {
   .plan-undated { border-left-color: #1d4f91; } .plan-undated .plan-badge { background: #e3edfa; color: #1d4f91; }
   .plan-actions { display: flex; gap: 0.6rem; flex-wrap: wrap; margin: 0.8rem 0; }
   @media print {
-    .site-header, .site-footer, #plan-form, .plan-actions { display: none !important; }
+    .site-header, .site-footer, #plan-form, .plan-actions, .plan-tools { display: none !important; }
     .plan-card { break-inside: avoid; }
   }
 </style>
@@ -111,7 +155,7 @@ const L = {
   import { countyName, joinList, labels } from '../../lib/labels';
   import type { Plan } from '../../lib/plan-schema';
   import { isRealDate } from '../../lib/date';
-  import { buildTimeline, type Answers, type StepStatus, type TimelineItem } from '../../lib/planner';
+  import { buildTimeline, needsConfirmation, remainingTasks, type Answers, type StepStatus, type TimelineItem } from '../../lib/planner';
 
   interface SubsidyLite { name: string; agency: string; amount: string }
   const raw = document.getElementById('plan-data')?.textContent;
@@ -153,8 +197,8 @@ const L = {
     if (!i.date) return STATUS_TEXT.undated;
     const t = i.step.timing;
     const opens = t.kind === 'dated' && t.bound === 'opens';
-    if (en) return `${opens ? 'From' : 'By'} ${i.date}${i.estimated ? ' (estimated from the due date)' : ''}`;
-    return `${i.date}${opens ? ' 起' : ' 前'}${i.estimated ? '（以預產期估算）' : ''}`;
+    if (en) return `${opens ? 'From' : 'Deadline reminder:'} ${i.date}${i.estimated ? ' (estimated from the due date)' : ''}`;
+    return `${opens ? '開始日' : '期限提醒'}：${i.date}${i.estimated ? '（以預產期估算）' : ''}`;
   }
 
   function appliesText(i: TimelineItem): string {
@@ -173,7 +217,7 @@ const L = {
     c.appendChild(el('h3', i.step.title));
     const p = el('p');
     p.appendChild(el('span', STATUS_TEXT[i.status], 'plan-badge'));
-    p.appendChild(el('strong', dateLine(i)));
+    if (i.date) p.appendChild(el('strong', dateLine(i)));
     c.appendChild(p);
     if (i.rule) c.appendChild(el('p', `${tr('算法：', 'Rule: ')}${i.rule}`));
     c.appendChild(el('p', i.step.summary));
@@ -212,7 +256,7 @@ const L = {
       const v = new FormData(form).get(name);
       return typeof v === 'string' ? v : '';
     };
-    const sep = plan.anchors.includes('separationDate');
+    const sep = plan.anchors.includes('separationDate') || plan.anchors.includes('withdrawalDate');
     const syncMode = () => {
       if (sep) return;
       if (dateLabel) dateLabel.textContent = field('mode') === 'birth' ? tr('出生日', 'Birth date') : tr('預產期', 'Due date');
@@ -226,21 +270,34 @@ const L = {
       clearResults();
     });
     form.addEventListener('input', clearResults);
+    form.addEventListener('reset', () => { clearResults(); requestAnimationFrame(syncMode); });
 
     form.addEventListener('submit', (ev) => {
       ev.preventDefault();
       errorBox.hidden = true;
       const todayStr = new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Taipei' }).format(new Date());
       const date = field('date');
-      if (!date || !isRealDate(date)) {
-        const wanted = sep ? tr('離職日', 'your last working day') : field('mode') === 'birth' ? tr('出生日', 'the birth date') : tr('預產期', 'the due date');
+      const valid = (s: string) => isRealDate(s) && s >= '0100-01-01' && s < '9989-01-01';
+      if (!valid(date)) {
+        const wanted = sep ? tr('就業保險退保日', 'your employment insurance withdrawal date') : field('mode') === 'birth' ? tr('出生日', 'the birth date') : tr('預產期', 'the due date');
         errorBox.textContent = date ? tr('請填入有效的日期。', 'Please enter a valid date.') : tr(`請先填${wanted}。`, `Please enter ${wanted} first.`);
         errorBox.hidden = false;
         out.replaceChildren();
         return;
       }
       const answers: Answers = { role: field('role') === 'father' ? 'father' : 'mother' };
-      if (sep) answers.separationDate = date;
+      if (sep) {
+        answers.withdrawalDate = date;
+        answers.separationDate = date;
+        const dismissal = field('dismissalDate');
+        if (dismissal && !valid(dismissal)) {
+          errorBox.textContent = tr('解僱日格式有誤。','Check the dismissal date.');
+          errorBox.hidden = false;
+          out.replaceChildren();
+          return;
+        }
+        if (dismissal) answers.dismissalDate = dismissal;
+      }
       else if (field('mode') === 'birth') answers.birthDate = date;
       else answers.dueDate = date;
       if (field('county')) answers.county = field('county') as Answers['county'];
@@ -252,43 +309,74 @@ const L = {
       if (tl.total === 0) {
         nodes.push(el('p', tr('依你填的條件，目前沒有需要處理的項目。', 'Nothing needs doing for what you entered.')));
       } else {
-        const total = tr(`共 ${tl.total} 項要處理`, `${tl.total} item(s) to handle`);
-        const summary = tl.next
-          ? tr(`${total}；最近一項：${dateLine(tl.next)}　${tl.next.step.title}`, `${total}. Next: ${dateLine(tl.next)}, ${tl.next.step.title}`)
-          : tr(`${total}。`, `${total}.`);
-        nodes.push(el('p', summary, 'plan-summary'));
+        const all = tl.phases.flatMap(p => p.items);
+        const review = all.filter(i => needsConfirmation(i.step, answers));
+        const active = all.filter(i => !review.includes(i));
+        const completed = new Set<string>();
+        const summary = el('p', undefined, 'plan-summary');
+        nodes.push(summary);
+        if (!sep && answers.county && !plan.steps.some(s => s.appliesTo?.counties?.includes(answers.county!))) {
+          nodes.push(el('p', tr('尚未收錄此縣市的地方補助，請另向戶政事務所確認。','Local grants for this area are not listed. Check with the household registration office.'), 'notice'));
+        }
         const note = plan.partnerNote?.[answers.role === 'mother' ? 'father' : 'mother'];
         if (note) nodes.push(el('p', `${answers.role === 'mother' ? tr('配偶（爸爸）：', 'Partner (father): ') : tr('配偶（媽媽）：', 'Partner (mother): ')}${note}`, 'notice'));
 
-        const all = tl.phases.flatMap((p) => p.items);
-        const ics = buildIcs(all, { planName: plan.name, now: new Date().toISOString(), locale });
         const actions = el('div', undefined, 'plan-actions');
-        if (ics) {
-          const exportBtn = el('button', tr('匯出到日曆（.ics）', 'Export to calendar (.ics)')) as HTMLButtonElement;
-          exportBtn.type = 'button';
-          exportBtn.addEventListener('click', () => {
-            const url = URL.createObjectURL(new Blob([ics], { type: 'text/calendar;charset=utf-8' }));
-            const a = document.createElement('a');
-            a.href = url;
-            a.download = `${plan.id}.ics`;
-            document.body.appendChild(a);
-            a.click();
-            a.remove();
-            URL.revokeObjectURL(url);
-          });
-          actions.appendChild(exportBtn);
-        }
-        const printBtn = el('button', tr('列印', 'Print')) as HTMLButtonElement;
-        printBtn.type = 'button';
-        printBtn.addEventListener('click', () => window.print());
-        actions.appendChild(printBtn);
+        const refresh = () => {
+          const { pending, upcoming, next } = remainingTasks(active, completed);
+          summary.textContent = tr(`已完成 ${completed.size} 項，剩下 ${pending.length} 項。`, `${completed.size} done, ${pending.length} remaining. `)
+            + (next ? tr('下一個日期：','Next date: ') + next.step.title + ' · ' + dateLine(next) : '');
+          actions.replaceChildren();
+          const ics = buildIcs(upcoming, { planName: plan.name, now: new Date().toISOString(), locale });
+          if (ics) {
+            const exportBtn = el('button', tr(`匯出到日曆（${upcoming.length} 項）`, `Export ${upcoming.length} upcoming dates`)) as HTMLButtonElement;
+            exportBtn.type = 'button';
+            exportBtn.addEventListener('click', () => {
+              const url = URL.createObjectURL(new Blob([ics], { type: 'text/calendar;charset=utf-8' }));
+              const a = document.createElement('a');
+              a.href = url;
+              a.download = `${plan.id}.ics`;
+              document.body.appendChild(a);
+              a.click();
+              a.remove();
+              URL.revokeObjectURL(url);
+            });
+            actions.appendChild(exportBtn);
+          }
+          const printBtn = el('button', tr('列印', 'Print')) as HTMLButtonElement;
+          printBtn.type = 'button';
+          printBtn.addEventListener('click', () => window.print());
+          actions.appendChild(printBtn);
+        };
+        refresh();
         nodes.push(actions);
+        nodes.push(el('small', tr('日期僅供提醒。日曆略過已過期、已開放、無日期與待確認的項目；匯出檔含個人行程，請妥善保管。','Dates are reminders. Export skips past, open, undated and unconfirmed items. Keep the calendar file private.')));
 
         for (const phase of tl.phases) {
           const section = el('section', undefined, 'plan-phase');
           section.appendChild(el('h2', phase.label));
-          for (const item of phase.items) section.appendChild(card(item, subsidies));
-          nodes.push(section);
+          for (const item of phase.items.filter(i => active.includes(i))) {
+            const entry = card(item, subsidies);
+            const label = el('label', undefined, 'plan-done');
+            const check = document.createElement('input');
+            check.type = 'checkbox';
+            check.setAttribute('aria-label', `${tr('已完成','Done')}: ${item.step.title}`);
+            check.addEventListener('change', () => {
+              if (check.checked) completed.add(item.step.id);
+              else completed.delete(item.step.id);
+              refresh();
+            });
+            label.append(check, tr('已完成','Done'));
+            entry.append(label);
+            section.append(entry);
+          }
+          if (section.childElementCount > 1) nodes.push(section);
+        }
+        if (review.length) {
+          const box = el('details', undefined, 'plan-review');
+          box.append(el('summary', tr(`待確認條件（${review.length} 項，未列入日曆）`, `Check applicability (${review.length} items excluded from calendar)`)));
+          for (const item of review) box.append(card(item, subsidies));
+          nodes.push(box);
         }
       }
       out.replaceChildren(...nodes);

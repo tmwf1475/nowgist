@@ -31,6 +31,7 @@ const L = {
     : <>搜尋需要啟用 JavaScript。你也可以改看<a href={`${base}/guides/`}>全部旅遊攻略</a>或<a href={`${base}/subsidies/`}>全部補助列表</a>。</>}</p></noscript>
   <p class="examples">{L.popular}{L.examples.map((q) => <a href={`#q=${encodeURIComponent(q)}`}>{q}</a>)}</p>
   <p id="search-summary" aria-live="polite"></p>
+  <section id="tool-hits" hidden><h2>{locale === 'en' ? 'Tools and planners' : '試算工具與情境規劃'}</h2><ul></ul></section>
   <section id="guide-hits" hidden><h2>{L.guides}</h2><ul></ul></section>
   <section id="subsidy-hits" hidden><h2>{L.subsidies}</h2><ul></ul></section>
   <div id="search-empty" hidden>
@@ -56,7 +57,7 @@ const L = {
   const en = document.documentElement.lang === 'en';
   const base = en ? '/en' : '/zh-tw';
   const summary = document.getElementById('search-summary')!;
-  const groups = { guide: document.getElementById('guide-hits')!, subsidy: document.getElementById('subsidy-hits')! };
+  const groups = { tool: document.getElementById('tool-hits')!, guide: document.getElementById('guide-hits')!, subsidy: document.getElementById('subsidy-hits')! };
   const empty = document.getElementById('search-empty')!;
   const inputs = document.querySelectorAll<HTMLInputElement>('form[data-search] input');
 
@@ -72,7 +73,7 @@ const L = {
     a.href = h.url;
     a.textContent = h.name;
     const small = document.createElement('small');
-    small.textContent = h.type === 'guide' ? (h.label ?? '') : `${h.agency}${en ? ' · ' : '｜'}${h.summary}`;
+    small.textContent = h.type === 'tool' ? h.summary : h.type === 'guide' ? (h.label ?? '') : `${h.agency}${en ? ' · ' : '｜'}${h.summary}`;
     li.append(a, document.createElement('br'), small);
     return li;
   }

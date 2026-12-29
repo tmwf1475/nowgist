@@ -14,11 +14,11 @@
  ],
  "sections": [
   {
-   "heading": "路線簡介",
+   "heading": "水湳轉運中心為什麼出現兩次？",
    "blocks": [
     {
      "type": "p",
-     "text": "官網寫，台灣好行555臺中機場快捷線以機場與市區快速接駁為主要服務，方便旅客往返臺中國際機場及市區。路線採單循環方式行駛，並串聯水湳轉運中心、捷運文華高中站及臺灣大道公車專用道市政府站，可轉乘幹線公車、捷運、臺鐵、高鐵、國道客運及YouBike。車內設有大型行李置放空間，符合搭機旅客攜帶行李需求，提供快速、便利及舒適的觀光交通服務。",
+     "text": "這是單循環路線。站表前段從機場經水湳再往綠美圖，後段從會展中心經水湳回機場。在水湳等車時，先問下一站往哪裡，再決定是否帶著行李上車。",
      "sources": [
       "tr127"
      ]
@@ -81,13 +81,6 @@
       "小動物須自備籠、簍、網，每位購票旅客限一件、不超過 27 立方公寸。"
      ],
      "ordered": false,
-     "sources": [
-      "tr127"
-     ]
-    },
-    {
-     "type": "warn",
-     "text": "官網沒有寫的項目（例如時刻表中的班距與首末班時間），本文不猜。",
      "sources": [
       "tr127"
      ]
@@ -156,7 +149,6 @@
   }
  ],
  "related": [
-  "taiwan-tourist-shuttle-679-taichung-vitality-ocean-line-airport-21-stops-fares-93-47-package-480",
   "taiwan-tourist-shuttle-11-taichung-fashion-city-line-37-stops-fares-20-11-packages"
  ]
 }

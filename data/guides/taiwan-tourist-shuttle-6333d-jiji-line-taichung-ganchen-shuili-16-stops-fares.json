@@ -14,11 +14,11 @@
  ],
  "sections": [
   {
-   "heading": "路線簡介",
+   "heading": "去集集要坐到終點嗎？",
    "blocks": [
     {
      "type": "p",
-     "text": "官網寫，台灣好行集集線由總達客運營運，自臺中干城站出發，沿途經過臺中火車站、大慶火車站及高鐵臺中站等交通場站，接駁旅客前往集集。集集曾入選十大觀光小鎮，也是交通部觀光評選的經典小鎮。集集火車站為檜木建造，經921地震受損後重建，已成為地方地標；旅客亦可騎乘自行車遊覽綠色隧道，並參觀保存地震遺跡的武昌宮、明新書院及特生中心。",
+     "text": "從臺中出發，站表把集集列在林尾之後，後面還有分局前和水里。若在臺中接車，臺中車站的復興路站點和高鐵臺中站分開列出。簡介另提大慶站，站表卻沒有，請先向總達客運確認。",
      "sources": [
       "tr85"
      ]
@@ -79,13 +79,6 @@
       "旅客攜帶小動物，需置於提籠內，且需購買半票乘車。"
      ],
      "ordered": false,
-     "sources": [
-      "tr85"
-     ]
-    },
-    {
-     "type": "warn",
-     "text": "官網沒有寫的項目（例如時刻表中的班距與首末班時間），本文不猜。",
      "sources": [
       "tr85"
      ]
@@ -159,7 +152,6 @@
   }
  ],
  "related": [
-  "taiwan-tourist-shuttle-6671-checheng-line-sun-moon-lake-shuili-24-stops-day-ticket-100",
-  "taiwan-tourist-shuttle-6670-sun-moon-lake-line-taichung-31-stops-booking-1-15-days"
+  "taiwan-tourist-shuttle-6671-checheng-line-sun-moon-lake-shuili-24-stops-day-ticket-100"
  ]
 }

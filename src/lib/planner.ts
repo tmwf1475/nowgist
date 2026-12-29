@@ -10,6 +10,8 @@ export interface Answers {
   dueDate?: string;
   birthDate?: string;
   separationDate?: string;
+  withdrawalDate?: string;
+  dismissalDate?: string;
   county?: County;
   insurance?: Insurance;
   incomeBand?: IncomeBand;
@@ -28,9 +30,9 @@ export interface TimelineItem {
 export interface TimelinePhase { id: string; label: string; items: TimelineItem[] }
 export interface Timeline { phases: TimelinePhase[]; total: number; next: TimelineItem | null }
 
-const ANCHOR_LABELS = { dueDate: '預產期', birthDate: '出生日', separationDate: '離職日' } as const;
+const ANCHOR_LABELS = { dueDate: '預產期', birthDate: '出生日', separationDate: '離職日', withdrawalDate: '就保退保日', dismissalDate: '解僱日' } as const;
 const UNIT_LABELS = { days: '天', weeks: '週', months: '個月' } as const;
-const ANCHOR_EN = { dueDate: 'the due date', birthDate: 'the birth date', separationDate: 'your last working day' } as const;
+const ANCHOR_EN = { dueDate: 'the due date', birthDate: 'the birth date', separationDate: 'your last working day', withdrawalDate: 'employment insurance withdrawal', dismissalDate: 'dismissal' } as const;
 const UNIT_EN = { days: 'day', weeks: 'week', months: 'month' } as const;
 const SOON_DAYS = 30;
 
@@ -61,7 +63,7 @@ export function stepApplies(step: PlanStep, a: Answers): boolean {
   return ok(f.roles, a.role) && ok(f.insurance, a.insurance) && ok(f.counties, a.county) && ok(f.incomeBands, a.incomeBand);
 }
 
-function shift(date: string, o: DatedTiming['offset']): string {
+export function shift(date: string, o: DatedTiming['offset']): string {
   const n = o.direction === 'before' ? -o.amount : o.amount;
   if (o.unit === 'days') return addDays(date, n);
   if (o.unit === 'weeks') return addDays(date, n * 7);
@@ -71,7 +73,7 @@ function shift(date: string, o: DatedTiming['offset']): string {
 type Resolved = 'skip' | { date: string | null; estimated: boolean };
 
 function resolveAnchor(anchor: DatedTiming['anchor'], a: Answers): Resolved {
-  if (anchor === 'separationDate') return { date: a.separationDate ?? null, estimated: false };
+  if (anchor !== 'birthDate' && anchor !== 'dueDate') return { date: a[anchor] ?? null, estimated: false };
   if (anchor === 'birthDate') {
     if (a.birthDate) return { date: a.birthDate, estimated: false };
     if (a.dueDate) return { date: a.dueDate, estimated: true };
@@ -93,6 +95,21 @@ function byDate(x: TimelineItem, y: TimelineItem): number {
   if (x.date === null) return 1;
   if (y.date === null) return -1;
   return x.date < y.date ? -1 : 1;
+}
+
+// Keep possible benefits visible, but don't turn unanswered questions into
+// personal deadlines or calendar entries.
+export function needsConfirmation(step: PlanStep, a: Answers): boolean {
+  const f = step.appliesTo;
+  return !!((f?.counties && !a.county) || (f?.insurance && !a.insurance) ||
+    (f?.incomeBands && !a.incomeBand) ||
+    (step.timing.kind === 'dated' && step.timing.anchor === 'dismissalDate' && !a.dismissalDate));
+}
+
+export function remainingTasks(items: TimelineItem[], completed: ReadonlySet<string>) {
+  const pending = items.filter(i => !completed.has(i.step.id));
+  const upcoming = pending.filter(i => i.date && (i.status === 'soon' || i.status === 'upcoming')).sort(byDate);
+  return { pending, upcoming, next: upcoming[0] ?? null };
 }
 
 export function buildTimeline(plan: Plan, answers: Answers, today: string, locale: Locale = 'zh'): Timeline {

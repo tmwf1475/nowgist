@@ -14,11 +14,11 @@
  ],
  "sections": [
   {
-   "heading": "路線簡介",
+   "heading": "去江賢二藝術園區，要準備哪些票？",
    "blocks": [
     {
      "type": "p",
-     "text": "官網寫，台灣好行8101B東部海岸線藝術行旅為郵輪式公車，自臺東火車站出發，串聯阿美族民俗中心及江賢二藝術園區，結合自然景觀、原住民族文化與藝術美學，並提供專業導覽。",
+     "text": "預訂車位時先問集合站：簡介提到臺東火車站，站表還列有臺東轉運站。半日券和藝術園區門票即使標價相同，仍是不同項目。到園區請依導覽老師指引購票，夜訪也要另外確認。",
      "sources": [
       "tr74"
      ]
@@ -90,13 +90,6 @@
      "sources": [
       "tr74"
      ]
-    },
-    {
-     "type": "warn",
-     "text": "官網沒有寫的項目（例如時刻表中的班距與首末班時間），本文不猜。",
-     "sources": [
-      "tr74"
-     ]
     }
    ]
   }
@@ -163,7 +156,6 @@
   }
  ],
  "related": [
-  "taiwan-tourist-shuttle-8101a-east-coast-line-taitung-70-km-100-minutes-23-stops",
-  "taiwan-tourist-shuttle-8168a-luye-line-taitung-2-trips-day-ticket-180-8-stops"
+  "taiwan-tourist-shuttle-8101c-east-coast-afternoon-sea-breeze-taitung-7-stops-250-150"
  ]
 }

@@ -11,7 +11,8 @@ const items = subsidiesFor(locale)
   .filter((s) => !s.expired)
   .map((s) => ({
     id: s.id, name: s.name, agency: s.agency, amount: s.amount,
-    deadline: s.deadline, eligibility: s.eligibility,
+    deadline: s.deadline, eligibility: s.eligibility, category: s.category,
+    sourceUrl: s.sourceUrl, howToApply: s.howToApply, lastVerified: s.lastVerified,
   }));
 const payload = JSON.stringify(items).replace(/</g, '\\u003c');
 const L = {
@@ -37,9 +38,15 @@ const L = {
 
   <noscript><p class="notice">{L.noscript}</p></noscript>
 
-  <p id="scenario-note" class="notice" hidden></p>
+  <p>{locale === 'en' ? 'Start with a topic. A match only checks the fields below. Open each result to review other conditions and documents. Your shortlist clears when you edit your answers.' : '先選想查的主題。系統只比對下方欄位，展開結果還能核對其他資格與文件。更改答案會清空本次清單。'}</p>
 
   <form id="check-form" autocomplete="off">
+    <p class="full"><label>{locale === 'en' ? 'What do you need?' : '想查哪一類補助？'}
+      <select name="topic">
+        <option value="">{locale === 'en' ? 'All topics' : '全部主題'}</option>
+        {Object.entries(labels(locale).category).map(([key,name]) => <option value={key}>{name}</option>)}
+        <option value="disability">{locale === 'en' ? 'Disability support' : '身心障礙與失能'}</option>
+      </select></label></p>
     <p><label>{L.age} <input name="age" type="number" min="0" max="120" inputmode="numeric" /></label></p>
     <p><label>{L.county}
       <select name="county">
@@ -63,53 +70,77 @@ const L = {
         <option value="">{L.unsure}</option>
         {Object.entries(labels(locale).income).map(([v, l]) => <option value={v}>{l}</option>)}
       </select></label></p>
-    <p><button type="submit" disabled>{L.submit}</button></p>
+    <p class="full"><button type="submit" disabled>{L.submit}</button> <button type="reset">{locale === 'en' ? 'Clear answers' : '清除重填'}</button></p>
   </form>
 
-  <div id="results" aria-live="polite"></div>
   <p class="notice">{L.disclaimer}</p>
+  <aside id="chosen" tabindex="-1" hidden>
+    <h2>{locale === 'en' ? 'My application checklist' : '我的申請清單'}</h2>
+    <p>{locale === 'en' ? 'Keep a printed copy before leaving. These items still need verification.' : '這些項目仍需確認資格。離開前可列印，網站不會保存清單。'}</p>
+    <button type="button" id="print-chosen">{locale === 'en' ? 'Print shortlist' : '列印申請清單'}</button>
+    <div id="chosen-items"></div>
+  </aside>
+  <p id="result-counts" role="status" tabindex="-1"></p>
+  <a id="view-chosen" href="#chosen" hidden></a>
+  <div id="results"></div>
 
   {items.length === 0 && <p>{L.empty}</p>}
 
   <script is:inline type="application/json" id="subsidy-data" set:html={payload}></script>
 </Base>
 
-<script>
-  import { evaluate, type Verdict } from '../../lib/eligibility';
-  import type { Eligibility } from '../../lib/schema';
-  import { buildProfile } from '../../lib/profile';
-  import { isExpired } from '../../lib/dates';
-  import { scenarioFields } from '../../lib/scenarios';
-
-  interface Item {
-    id: string; name: string; agency: string; amount: string;
-    deadline: string | null; eligibility: Eligibility;
+<style is:global>
+  #check-form {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr));gap:1rem;padding:1rem;background:var(--wash)}
+  #check-form p {margin:0; min-width:0}
+  #check-form .full {grid-column:1/-1}
+  #check-form :is(select,input) {display:block;width:100%;min-height:44px;margin-top:.25rem;box-sizing:border-box;padding:.35rem;font:inherit}
+  :is(#check-form,#chosen,#results) button {font:inherit;border:1px solid var(--brand);background:var(--paper);color:var(--brand);min-height:44px;padding:.35rem .7rem;cursor:pointer;border-radius:4px}
+  #check-form button[type=submit],#results button[aria-pressed=true] {color:white;background:var(--brand)}
+  #results article, #chosen article {padding:1rem 0;border-top:1px solid var(--hair);break-inside:avoid;overflow-wrap:anywhere}
+  #results article p,#chosen article p {margin:.35rem 0}
+  #results summary {cursor:pointer;padding:.65rem 0;font-weight:600}
+  #chosen {padding:1rem;background:var(--band-cool)}
+  #chosen h2,#chosen h3,#results h3 {margin:.25rem 0}
+  #result-counts:not(:empty) {padding:.8rem;background:var(--band-warm);scroll-margin-top:1rem}
+  #view-chosen:not([hidden]) {display:block;position:sticky;top:.5rem;z-index:1;background:var(--brand);padding:.7rem;color:white;text-align:center}
+  @media print {
+    body:has(#chosen:not([hidden])) :is(header,footer,main > :not(#chosen,h1),#chosen button) {display:none!important}
   }
-  type Row = { item: Item; reasons: string[] };
+</style>
+
+<script>
+  import type { Verdict } from '../../lib/eligibility';
+  import { benefitMatches, scenarioTopic, type Benefit as Item, type BenefitRow as Row } from '../../lib/benefit-matches';
+  import { buildProfile } from '../../lib/profile';
 
   const locale = document.documentElement.lang === 'en' ? 'en' : 'zh';
   const en = locale === 'en';
   const base = en ? '/en' : '/zh-tw';
-  const todayStr = new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Taipei' }).format(new Date());
-  const items: Item[] = (JSON.parse(document.getElementById('subsidy-data')?.textContent ?? '[]') as Item[])
-    .filter((i) => !isExpired(i.deadline, todayStr));
+  const items: Item[] = JSON.parse(document.getElementById('subsidy-data')?.textContent ?? '[]');
   const form = document.getElementById('check-form') as HTMLFormElement;
   const out = document.getElementById('results') as HTMLElement;
 
-  const scenario = scenarioFields(new URLSearchParams(location.search).get('scenario'), locale);
-  for (const [name, value] of Object.entries(scenario.fields)) {
-    const field = form.elements.namedItem(name);
-    if (field instanceof HTMLInputElement || field instanceof HTMLSelectElement) field.value = value;
+  const topic = form.querySelector<HTMLSelectElement>('[name=topic]')!;
+  topic.value = scenarioTopic(new URLSearchParams(location.search).get('scenario'));
+  const counts = document.getElementById('result-counts')!;
+  const chosen = document.getElementById('chosen')!;
+  const chosenItems = document.getElementById('chosen-items')!;
+  const viewChosen = document.getElementById('view-chosen')!;
+  document.getElementById('print-chosen')!.addEventListener('click', () => window.print());
+  function clear() {
+    counts.textContent = '';
+    out.replaceChildren();
+    chosenItems.replaceChildren();
+    chosen.hidden = true;
+    viewChosen.hidden = true;
   }
-  if (scenario.note) {
-    const note = document.getElementById('scenario-note')!;
-    note.textContent = scenario.note;
-    note.hidden = false;
-  }
+  form.addEventListener('input', clear);
+  form.addEventListener('change', clear);
+  form.addEventListener('reset', clear);
 
   const TITLES: Record<Verdict, string> = en
-    ? { likely: 'May be eligible', verify: 'Needs checking', no: 'Not eligible' }
-    : { likely: '可能符合', verify: '需要再確認', no: '不符合' };
+    ? { likely: 'May be eligible', verify: 'Needs checking', no: 'Does not match your answers' }
+    : { likely: '可能符合', verify: '需要再確認', no: '與目前填答不符' };
   const count = (verdict: Verdict, n: number) => (en ? `${TITLES[verdict]} (${n})` : `${TITLES[verdict]}（${n}）`);
 
   function el(tag: string, text?: string): HTMLElement {
@@ -118,27 +149,67 @@ const L = {
     return node;
   }
 
+  function resultCard({item, reasons}: Row, verdict: Verdict, saved = false) {
+    const card = el('article');
+    const title = el('h3');
+    const a = document.createElement('a');
+    a.href = `${base}/subsidies/${item.id}/`;
+    a.textContent = item.name;
+    a.target = '_blank'; a.rel = 'noopener';
+    title.append(a);
+    card.append(title, el('small', [TITLES[verdict],item.agency,item.deadline ? `${en ? 'Deadline' : '截止'}：${item.deadline}` : ''].filter(Boolean).join(' · ')));
+    const details = el(saved ? 'div' : 'details');
+    if (!saved) details.append(el('summary', verdict === 'no' ? (en ? 'Why?' : '為什麼不符？') : (en ? 'Check conditions, amount and application' : '核對條件、金額與申請方式')));
+    if (reasons.length) {
+      const ul = el('ul');
+      for (const reason of reasons) ul.append(el('li',reason));
+      details.append(ul);
+    }
+    if (verdict !== 'no') details.append(el('p',item.amount), el('p',item.howToApply));
+    const source = document.createElement('a');
+    source.href = item.sourceUrl;
+    source.target = '_blank'; source.rel = 'noopener noreferrer';
+    source.textContent = en ? 'Official source ↗' : '官方資料 ↗';
+    details.append(source, el('small',` · ${en ? 'Checked' : '核對'} ${item.lastVerified}`));
+    card.append(details);
+    if (!saved && verdict !== 'no') {
+      const toggle = document.createElement('button');
+      toggle.type = 'button';
+      const update = (selected: boolean) => {
+        toggle.setAttribute('aria-pressed', String(selected));
+        toggle.textContent = selected ? (en ? 'Remove from shortlist' : '移出清單') : (en ? 'Add to shortlist' : '加入申請清單');
+        toggle.setAttribute('aria-label', `${toggle.textContent}：${item.name}`);
+      };
+      update(false);
+      toggle.addEventListener('click', () => {
+        const id = `saved-${item.id}`;
+        const previous = document.getElementById(id);
+        if (previous) previous.remove();
+        else {
+          const copy = resultCard({item,reasons},verdict,true);
+          copy.id = id;
+          const remove = document.createElement('button');
+          remove.textContent = en ? 'Remove' : '移出清單';
+          remove.addEventListener('click', () => { toggle.click(); toggle.focus(); });
+          copy.append(remove);
+          chosenItems.append(copy);
+        }
+        const n = chosenItems.childElementCount;
+        chosen.hidden = viewChosen.hidden = !n;
+        viewChosen.textContent = en ? `View shortlist (${n})` : `查看申請清單（${n} 項）`;
+        update(!previous);
+      });
+      card.append(toggle);
+    }
+    return card;
+  }
+
   function renderGroup(verdict: Verdict, rows: Row[]): HTMLElement {
     const section = verdict === 'no' ? el('details') : el('section');
     const heading = verdict === 'no' ? el('summary', count(verdict, rows.length)) : el('h2', count(verdict, rows.length));
     section.appendChild(heading);
     if (rows.length === 0) section.appendChild(el('p', en ? 'None' : '無'));
-    const list = el('ul');
-    for (const { item, reasons } of rows) {
-      const li = el('li');
-      const a = el('a', item.name) as HTMLAnchorElement;
-      a.href = `${base}/subsidies/${item.id}/`;
-      li.appendChild(a);
-      li.appendChild(el('span', en ? ` · ${item.agency} · ${item.amount} · Deadline: ${item.deadline ?? 'none fixed'}` : `｜${item.agency}｜${item.amount}｜截止：${item.deadline ?? '無固定截止日'}`));
-      if (reasons.length > 0) {
-        if (verdict === 'likely') li.appendChild(el('p', en ? 'Matches what you entered, but please still check:' : '符合您填寫的條件，但仍請確認：'));
-        const ul = el('ul');
-        for (const r of reasons) ul.appendChild(el('li', r));
-        li.appendChild(ul);
-      }
-      list.appendChild(li);
-    }
-    section.appendChild(list);
+    for (const row of rows) section.append(resultCard(row,verdict));
     return section;
   }
 
@@ -150,16 +221,17 @@ const L = {
     new FormData(form).forEach((v, k) => { if (typeof v === 'string') fields[k] = v; });
     const profile = buildProfile(fields);
 
-    const groups: Record<Verdict, Row[]> = { likely: [], verify: [], no: [] };
-    for (const item of items) {
-      const r = evaluate(item.eligibility, profile, locale);
-      groups[r.verdict].push({ item, reasons: r.reasons });
-    }
+    if (out.childElementCount) { counts.focus(); return; }
+    const today = new Intl.DateTimeFormat('en-CA', { timeZone:'Asia/Taipei' }).format(new Date());
+    const groups = benefitMatches(items,profile,topic.value,today,locale);
+    counts.textContent = (['likely','verify','no'] as const).map(k => count(k,groups[k].length)).join(' · ')
+      + (topic.value === 'disability' ? (en ? ' · Disability status requires manual review.' : ' · 身心障礙、失能及證明資格需另行確認。') : '');
     out.replaceChildren(
       renderGroup('likely', groups.likely),
       renderGroup('verify', groups.verify),
       renderGroup('no', groups.no),
     );
+    counts.focus();
   });
 
   if (submitButton) submitButton.disabled = false;

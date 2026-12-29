@@ -14,11 +14,11 @@
  ],
  "sections": [
   {
-   "heading": "路線簡介",
+   "heading": "從猛澳港去看東犬燈塔",
    "blocks": [
     {
      "type": "p",
-     "text": "官網寫，台灣好行馬祖莒光東莒東犬燈塔線為郵輪式公車，提供預約及隨車導覽服務，串聯東莒與西莒特色景點。東莒代表景點包括國家二、三級古蹟東犬燈塔及大埔石刻，另有閩東聚落與呂河崖小海灣；西莒則可走訪菜浦澳、坤坵及蛇島等自然景觀，適合旅客漫步、拍照，認識莒光戰地歷史與海島風光。",
+     "text": "先核對船票抵達的是東莒。站表從猛澳港出發，大埔石刻和大埔聚落分開列站，東犬燈塔排在東莒遊客中心前面。安排行李和離島船班時，請向導覽單位確認何時回到猛澳港。",
      "sources": [
       "tr50"
      ]
@@ -88,13 +88,6 @@
      "sources": [
       "tr50"
      ]
-    },
-    {
-     "type": "warn",
-     "text": "官網沒有寫的項目（例如時刻表中的班距與首末班時間），本文不猜。",
-     "sources": [
-      "tr50"
-     ]
     }
    ]
   }
@@ -161,7 +154,6 @@
   }
  ],
  "related": [
-  "taiwan-tourist-shuttle-kinmen-a-shuitou-zhaishan-line-jincheng-12-stops-day-ticket-400",
-  "taiwan-tourist-shuttle-98-fucheng-taijiang-line-tainan-25-stops-day-ticket-80-section-fare-18"
+  "taiwan-tourist-shuttle-matsu-322-juguang-west-kunqiu-beach-line-6-stops-300"
  ]
 }

@@ -6,11 +6,18 @@ import { countyName } from '../../lib/labels';
 import { planLinks } from '../../lib/nav';
 import { sitePrefix } from '../../lib/guides-href';
 import type { Locale } from '../../lib/i18n';
+import Quote from '../Quote.astro';
 
 interface Props { locale: Locale }
 const { locale } = Astro.props;
 const rows = compareRows(subsidiesFor(locale));
-const hasBirthPlan = plansFor(locale).some((p) => p.id === 'birth');
+const birth = plansFor(locale).find(p => p.id === 'birth');
+const registration = birth?.steps.find(s => s.id === 'register-birth');
+const en = locale === 'en';
+const grants = rows.flatMap(row => {
+  const step = birth?.steps.find(s => s.subsidyId === row.id);
+  return step?.timing.kind === 'dated' && step.evidence ? [{ row, step }] : [];
+});
 const base = sitePrefix(locale);
 const L = {
   zh: {
@@ -28,6 +35,26 @@ const L = {
 <Base title={L.title} description={L.description} locale={locale}>
   <h1>{L.heading}</h1>
   <p>{L.intro}</p>
+  {registration?.evidence && grants.length > 0 && <section class="deadlines">
+    <h2>{en ? 'When should I register and apply?' : '出生登記和申請生育補助，哪一天要辦好？'}</h2>
+    <p>{en ? 'Birth registration and a local grant can have different deadlines. Enter a birth date to compare the standard periods. Check residence requirements, exceptions and office closures before applying.' : '出生登記和地方補助各有期限。填出生日對照兩個日期，先看哪件事要先辦。日期僅供一般案件提醒；設籍年限、例外及休假日請洽戶政事務所。'}</p>
+    <label>{en ? 'Date of birth' : '寶寶出生日'} <input id="compare-date" type="date" autocomplete="off" /></label>
+    <label>{en ? 'City' : '設籍縣市'} <select id="compare-city">
+      <option value="">{en ? 'All cities' : '比較全部'}</option>
+      {grants.map(({row}) => <option value={row.id}>{countyName(row.city,locale)}</option>)}
+    </select></label>
+    <p class="registration" aria-live="polite"><strong>{registration.title}</strong> <output data-date-rule={JSON.stringify(registration.timing)}></output></p>
+    <details><summary>{en ? 'Registration rule' : '出生登記規定'}</summary><Quote q={registration.evidence.quote} locale={locale} /> <a href={registration.evidence.sourceUrl}>{en ? 'Source' : '法規原文'}</a></details>
+    <div class="city-grid">
+      {grants.map(({row,step}) => <article data-city={row.id}>
+        <h3>{countyName(row.city,locale)}</h3>
+        <output data-date-rule={JSON.stringify(step.timing)}></output>
+        <p>{step.summary}</p>
+        <a href={`${base}/subsidies/${row.id}/`}>{en ? 'Eligibility and documents' : '查設籍條件及文件'}</a> · <a href={step.evidence!.sourceUrl}>{en ? 'Official rule' : '官方規定'}</a>
+      </article>)}
+    </div>
+  </section>}
+  {birth && <p><a href={planLinks(locale).birth!.href}>{L.plan}</a></p>}
   {rows.length === 0 ? <p>{L.preparing}</p> : (
     <div class="table-wrap">
       <table>
@@ -45,9 +72,39 @@ const L = {
       </table>
     </div>
   )}
-  {hasBirthPlan && <p><a href={planLinks(locale).birth!.href}>{L.plan}</a></p>}
 </Base>
 
 <style>
   .table-wrap { overflow-x: auto; }
+  .deadlines label {display:inline-flex;flex-wrap:wrap;align-items:center;gap:.5rem;margin:0 1rem .5rem 0}
+  input,select {font:inherit; min-height:44px; padding:.4rem; box-sizing:border-box}
+  .registration {padding:.9rem;background:var(--band-warm);margin:.8rem 0}
+  .city-grid {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),1fr));gap:1rem;margin-top:1rem}
+  article {padding:1rem;background:var(--wash);border-top:3px solid var(--t-travel)}
+  h3 {margin:0 0 .4rem}
+  output {font-weight:700;color:var(--brand)}
+  summary {cursor:pointer}
 </style>
+
+<script>
+  import { isRealDate } from '../../lib/date';
+  import { ruleText, shift, type DatedTiming } from '../../lib/planner';
+  const date = document.querySelector<HTMLInputElement>('#compare-date');
+  const city = document.querySelector<HTMLSelectElement>('#compare-city');
+  const locale = document.documentElement.lang === 'en' ? 'en' : 'zh';
+  function update() {
+    if (!date || !city) return;
+    for (const entry of document.querySelectorAll<HTMLElement>('[data-city]')) {
+      entry.hidden = !!city.value && city.value !== entry.dataset.city;
+    }
+    for (const output of document.querySelectorAll<HTMLOutputElement>('[data-date-rule]')) {
+      const timing = JSON.parse(output.dataset.dateRule!) as DatedTiming;
+      if (timing.kind !== 'dated') continue;
+      const show = isRealDate(date.value) && date.value >= '0100-01-01' && date.value < '9989-01-01';
+      output.value = show ? `${shift(date.value, timing.offset)} · ${ruleText(timing, locale)}` : ruleText(timing, locale);
+    }
+  }
+  date?.addEventListener('input',update);
+  city?.addEventListener('change',update);
+  update();
+</script>

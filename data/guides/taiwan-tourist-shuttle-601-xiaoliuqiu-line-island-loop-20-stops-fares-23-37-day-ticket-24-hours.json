@@ -14,11 +14,11 @@
  ],
  "sections": [
   {
-   "heading": "路線簡介",
+   "heading": "下午買一日券，隔天怎麼判斷？",
    "blocks": [
     {
      "type": "p",
-     "text": "官網寫，台灣好行小琉球線沿環島路線行駛，於主要景點周邊設站，起訖點為白沙觀光港，方便旅客轉乘及規劃島上行程，並推廣低碳旅遊與永續觀光。",
+     "text": "票券說明採 24 小時的使用期間。請保留購票時間，向售票處確認到期時刻，再比對隔天想搭的班次。環島站表從白沙觀光碼頭繞回原站，若要到大福漁港搭船，請查大福漁港站。",
      "sources": [
       "tr125"
      ]
@@ -62,13 +62,6 @@
       "非動力式腳踏車折疊後長寬高合計 220 公分以下並裝袋，免加收費用；須注意其他旅客上下車動線並自負保管責任。"
      ],
      "ordered": false,
-     "sources": [
-      "tr125"
-     ]
-    },
-    {
-     "type": "warn",
-     "text": "官網沒有寫的項目（例如時刻表中的班距與首末班時間），本文不猜。",
      "sources": [
       "tr125"
      ]
@@ -141,7 +134,6 @@
   }
  ],
  "related": [
-  "taiwan-tourist-shuttle-9189-kenting-express-zuoying-hsr-140-minutes-round-trip-650",
-  "taiwan-tourist-shuttle-603c-yanshan-cute-cafe-line-pingtung-weekends-day-package-861-744"
+  "xiaoliuqiu-ferry-donggang-pier-operators-phone-numbers-bus-9127d-how-to-get-there"
  ]
 }

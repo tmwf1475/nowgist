@@ -14,11 +14,11 @@
  ],
  "sections": [
   {
-   "heading": "路線簡介",
+   "heading": "大溪老街和天空步道能否同日安排？",
    "blocks": [
     {
      "type": "p",
-     "text": "官網寫，台灣好行小烏來線串聯大溪老街、慈湖、角板山、新溪口吊橋及小烏來天空步道等北橫景點，沿線可體驗瀑布、步道、梅園與原住民部落文化。角板山行館可欣賞溪口景色及戰備隧道，也是北台灣賞梅勝地，每年12月下旬至翌年1月白梅盛開。",
+     "text": "桃園往小烏來方向，大溪老街排在大溪站之前，角板山公園則接近終點。先從天空步道預計離開的時間查回程，再決定是否有時間中途下車。公車行駛日和步道能否入場要分開確認。",
      "sources": [
       "tr21"
      ]
@@ -83,13 +83,6 @@
       "可攜帶寵物上車，須放在籠子內。"
      ],
      "ordered": false,
-     "sources": [
-      "tr21"
-     ]
-    },
-    {
-     "type": "warn",
-     "text": "官網沒有寫的項目（例如時刻表中的班距與首末班時間），本文不猜。",
      "sources": [
       "tr21"
      ]
@@ -167,7 +160,6 @@
   }
  ],
  "related": [
-  "taiwan-tourist-shuttle-506-dongyanshan-line-daxi-15-stops-elevation-1212-m-day-ticket-120",
-  "taiwan-tourist-shuttle-501-daxi-express-taoyuan-hsr-10-stops-day-ticket-130-bus-platform-9"
+  "taiwan-tourist-shuttle-506-dongyanshan-line-daxi-15-stops-elevation-1212-m-day-ticket-120"
  ]
 }

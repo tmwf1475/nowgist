@@ -14,11 +14,11 @@
  ],
  "sections": [
   {
-   "heading": "路線簡介",
+   "heading": "小港機場上車，回程要接哪個航廈？",
    "blocks": [
     {
      "type": "p",
-     "text": "官網寫，台灣好行墾丁機場快線自高雄市區火車站附近出發，減少非觀光景點停靠，單程約170分鐘，串聯小港機場、東琉線碼頭、恆春半島及墾丁，提供機場與觀光景點間的接駁。",
+     "text": "高雄國際機場在站表分成國內與國際兩站，捷運小港站又是另一站。先用機票核對航廈，再找對應站牌。回程若在南灣上車，請查南灣當站時間，整條線的車程不能代替中途班表。",
      "sources": [
       "tr109"
      ]
@@ -84,13 +84,6 @@
       "旅客攜帶小動物，需以寵物籃裝置並購買半票乘車，且不得佔用座位。"
      ],
      "ordered": false,
-     "sources": [
-      "tr109"
-     ]
-    },
-    {
-     "type": "warn",
-     "text": "官網沒有寫的項目（例如時刻表中的班距與首末班時間），本文不猜。",
      "sources": [
       "tr109"
      ]
@@ -168,7 +161,6 @@
   }
  ],
  "related": [
-  "taiwan-tourist-shuttle-9189-kenting-express-zuoying-hsr-140-minutes-round-trip-650",
-  "taiwan-tourist-shuttle-9127d-9127g-dapengwan-liuqiu-line-zuoying-hsr-7-stops-package-650"
+  "taiwan-tourist-shuttle-9189-kenting-express-zuoying-hsr-140-minutes-round-trip-650"
  ]
 }

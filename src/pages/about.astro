@@ -1,9 +1,11 @@
 ---
 import Base from '../layouts/Base.astro';
+import { plansFor } from '../lib/localized';
+const hasLayoffPlan = plansFor('zh').some(plan => plan.id === 'laid-off');
 ---
-<Base title="關於本站 | NowGist" locale="zh">
+<Base title="關於本站 | NowGist" description="NowGist 的資料來源、試算依據、查核限制、內容更正與聯絡方式。" locale="zh">
   <h1>關於 NowGist</h1>
-  <p>NowGist 把分散在各機關、各國官方網站的資訊，整理成看得懂、查得到出處的繁體中文指南。主要讀者是在台灣生活、或準備出國的人。</p>
+  <p>NowGist 是民間資訊網站，為在台灣生活或準備旅行的人整理中英文辦事指南。本站負責整理、翻譯和維護工具，不受理政府補助申請，也無法代替承辦機關認定資格。</p>
   <h2>這裡有什麼</h2>
   <ul>
     <li><a href="/zh-tw/life/">生活攻略</a>：租屋與居住、銀髮與長照、交通與車輛、防災、報稅、勞健保、防詐、戶政與證件、連假安排。</li>
@@ -11,15 +13,24 @@ import Base from '../layouts/Base.astro';
     <li><a href="/zh-tw/subsidies/">補助攻略</a>：中央與縣市補助的資格、金額與期限。</li>
     <li><a href="/zh-tw/tools/">試算工具</a>：加班費、特休、資遣費、失業給付、房貸等。</li>
   </ul>
-  <h2>內容怎麼來、怎麼查核</h2>
+  <h2 id="method">內容怎麼來、怎麼查核</h2>
   <ul>
     <li>以政府機關、法規資料庫與各國官方網站為主要來源，每篇文末列出連結。</li>
     <li>金額、期限、資格等關鍵數字附上原文引句，可以自己對照。</li>
-    <li>每篇標示最後查證日；超過 90 天未核對的內容會標示「可能已過時」。</li>
-    <li>整理與翻譯過程使用自動化與 AI 工具。本站不是政府機關，實際辦理請以主管機關公告為準。</li>
+    <li>查核日期記錄資料核對時間。攻略與補助頁在網站建置時，若距上次核對超過 90 天，會顯示過時提醒。申請時間、班次和路況可能更早改變。</li>
+    <li>我們使用自動化與 AI 工具協助整理、起草及翻譯。程式能檢查來源欄位、翻譯數字及站內連結，但無法判斷每個人的情況。涉及健康、法律或給付，請向專業人員或承辦機關確認。</li>
+  </ul>
+  <h2>怎麼檢查試算結果</h2>
+  <p>例如在<a href="/zh-tw/tools/birth-compare/">六都生育補助比較</a>輸入同一個出生日，出生登記和地方補助可能得到不同的日期。請展開登記規定，再比對所在地的申請條件。按月和按日計算的期限也可能不同。</p>
+  <p><a href="/zh-tw/tools/shuttle-compare/">公車比較</a>以官方站表上的中文名稱判斷同名站，無法保證能轉乘。<a href="/zh-tw/tools/trail-finder/">步道比較</a>用的是基本資料，現況請點各路線的官方連結。</p>
+  <h2 id="corrections">更正與查核案例</h2>
+  <ul>
+    <li><a href="/zh-tw/guides/unemployment-benefit-how-to/">失業給付</a>：把等待期和提早就業獎助比例按修法前後分開說明，依<a href="https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=N0050021">就業保險法沿革</a>核對施行日。</li>
+    {hasLayoffPlan && <li><a href="/zh-tw/plan/laid-off/">資遣時間軸</a>：原先用離職日估算兩種期限，現在依就業保險退保日和大量解僱訴訟的解僱日分別處理。</li>}
+    <li><a href="/zh-tw/guides/cloud-invoice-prize-notification-carrier-linking/">雲端發票通知</a>：區分未歸戶的會員載具和電子票證，說明哪些情況需自行查詢。</li>
   </ul>
   <h2>更正政策</h2>
-  <p>發現錯誤請來信告訴我們，附上頁面網址與您看到的官方資料，我們會優先查核並更正。</p>
+  <p>發現錯誤請附頁面網址、需更正的段落及官方公告連結。請勿寄送身分證、病歷、帳戶資料或整份申請書。確認後會一併檢查相關圖表、工具說明和翻譯。</p>
   <h2 id="contact">聯絡我們</h2>
   <p>電子郵件：<!--email_off--><a href="mailto:contact@nowgist.com">contact@nowgist.com</a><!--/email_off--></p>
   <p>內容更正、建議主題、合作與隱私權相關問題，都可以寄到這個信箱。</p>

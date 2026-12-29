@@ -14,11 +14,11 @@
  ],
  "sections": [
   {
-   "heading": "路線簡介",
+   "heading": "高鐵左營轉車，買票後還要做什麼？",
    "blocks": [
     {
      "type": "p",
-     "text": "官網寫，台灣好行墾丁快線自高鐵左營站出發，約140分鐘直達墾丁，沿途停靠枋寮、車城、海生館轉乘站、恆春、南灣及墾丁小灣等站，方便旅客暢遊恆春半島。",
+     "text": "請把「買了來回票」和「已劃好班次」分開確認。高速公路路段不開放站立，離開櫃檯前先核對班次預約卡。若約在墾丁大街附近，請向接送者確認要在墾丁牌樓、派出所還是小灣下車。",
      "sources": [
       "tr11"
      ]
@@ -102,13 +102,6 @@
      "sources": [
       "tr11"
      ]
-    },
-    {
-     "type": "warn",
-     "text": "官網沒有寫的項目（例如時刻表中的班距與首末班時間），本文不猜。",
-     "sources": [
-      "tr11"
-     ]
     }
    ]
   }
@@ -183,7 +176,6 @@
   }
  ],
  "related": [
-  "kenting-forest-recreation-area-eluanbi-jialeshui-maobitou-tickets-hours-parking",
-  "kenting-free-sites-sheding-nanwan-longluan-lake-sisal-museum-hours-parking"
+  "taiwan-tourist-shuttle-9117b-kenting-airport-express-zili-xiaowan-17-stops-170-minutes"
  ]
 }

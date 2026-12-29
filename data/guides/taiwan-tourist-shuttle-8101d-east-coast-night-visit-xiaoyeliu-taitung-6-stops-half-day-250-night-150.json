@@ -14,11 +14,11 @@
  ],
  "sections": [
   {
-   "heading": "路線簡介",
+   "heading": "夜訪活動取消，回程怎麼安排？",
    "blocks": [
     {
      "type": "p",
-     "text": "官網寫，台灣好行8101D東部海岸線－夜訪小野柳為郵輪式公車，提供專業導覽服務。旅客午後沿臺11線欣賞東海岸山海景致，傍晚抵達小野柳後參加夜間生態遊程，在導覽老師帶領下探索地質公園自然生態、觀察星空及夜間環境，體驗不同於白天的東海岸夜間旅遊。",
+     "text": "把搭車和參加夜訪分成兩筆安排。車票不含夜訪費，參加者要另外在現場購買。天候不佳取消活動時會提早回程；若約人接送，先說好在臺鐵臺東站還是臺東轉運站碰面，保留調整時間的方式。",
      "sources": [
       "tr75"
      ]
@@ -86,13 +86,6 @@
       "除導盲犬外，其餘寵物一律不准帶上車。"
      ],
      "ordered": false,
-     "sources": [
-      "tr75"
-     ]
-    },
-    {
-     "type": "warn",
-     "text": "官網沒有寫的項目（例如時刻表中的班距與首末班時間），本文不猜。",
      "sources": [
       "tr75"
      ]
@@ -164,7 +157,6 @@
   }
  ],
  "related": [
-  "taiwan-tourist-shuttle-8101a-east-coast-line-taitung-70-km-100-minutes-23-stops",
-  "taiwan-tourist-shuttle-8168a-luye-line-taitung-2-trips-day-ticket-180-8-stops"
+  "taiwan-tourist-shuttle-8101c-east-coast-afternoon-sea-breeze-taitung-7-stops-250-150"
  ]
 }
