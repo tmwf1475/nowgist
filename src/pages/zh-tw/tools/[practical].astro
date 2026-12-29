@@ -1,0 +1,6 @@
+---
+import Practical from '../../../components/tools/Practical.astro';
+import { practicalIds } from '../../../lib/practical-tools';
+export function getStaticPaths(){return practicalIds.map(id=>({params:{practical:id},props:{id}}))}
+---
+<Practical locale="zh" id={Astro.props.id} />

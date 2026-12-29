@@ -1,0 +1,290 @@
+{
+  "japan-refund": [
+    {
+      "zh": "日本觀光廳免稅店網站：旅客專頁",
+      "en": "Japan Tourism Agency tax-free shop site: for travelers",
+      "url": "https://www.mlit.go.jp/kankocho/tax-free/page01_000001_00021.html",
+      "quotes": [
+        "同一店舗における１日の購入額（税抜）が5,000円以上の購入が対象です",
+        "国内で消費した場合、税関確認（返金）を受けることができません"
+      ]
+    },
+    {
+      "zh": "日本国税庁：消費税及び地方消費税の税率",
+      "en": "National Tax Agency of Japan: consumption tax rates",
+      "url": "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shohi/6303.htm",
+      "quotes": [
+        "標準税率10パーセントと軽減税率8パーセント"
+      ]
+    },
+    {
+      "zh": "日本観光庁：免税店向け よくある質問（リファンド方式）",
+      "en": "Japan Tourism Agency: shop FAQ on the refund method",
+      "url": "https://www.mlit.go.jp/kankocho/tax-free/page01_000001_00024.html",
+      "quotes": [
+        "政府が返金手続に係る手数料を徴収することはありません"
+      ]
+    }
+  ],
+  "atm-fees": [
+    {
+      "zh": "中華郵政：郵政 VISA 金融卡",
+      "en": "Chunghwa Post: Post Office VISA debit card",
+      "url": "https://www.post.gov.tw/post/internet/Visa/index.jsp?ID=1002",
+      "quotes": [
+        "國外ATM提款每筆手續費新臺幣100元",
+        "另加計提款金額×1.5%之國外交易",
+        "每筆不超過新臺幣2萬元"
+      ]
+    },
+    {
+      "zh": "Visa：動態貨幣轉換須知",
+      "en": "Visa: dynamic currency conversion guidance",
+      "url": "https://usa.visa.com/travel-with-visa/dynamic-currency-conversion.html",
+      "quotes": [
+        "Merchants and ATMs should give you a choice to accept or decline currency conversion and must not choose on your behalf"
+      ]
+    }
+  ],
+  "taiwan-customs": [
+    {
+      "zh": "全國法規資料庫：入境旅客攜帶行李物品報驗稅放辦法",
+      "en": "Laws & Regulations Database: rules on inspection and taxation of arriving passengers' luggage",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=G0350003",
+      "quotes": [
+        "酒類一點五公升（不限瓶數），且以年滿十八歲之旅客為限",
+        "捲菸二百支或雪茄二十五支或菸絲一磅",
+        "且以年滿二十歲之旅客為限",
+        "應經由紅線檯通關"
+      ]
+    },
+    {
+      "zh": "農業部動植物防疫檢疫署：端午返台提醒",
+      "en": "Animal and Plant Health Inspection Agency: reminder for Dragon Boat Festival returns",
+      "url": "https://asf.aphia.gov.tw/theme_data.php?theme=NewInfoListWS&sub_theme=asf&id=21559",
+      "quotes": [
+        "亦不可從境外攜帶肉製品入境"
+      ]
+    },
+    {
+      "zh": "財政部關務署臺北關：旅客可以攜帶肉製品入境嗎？",
+      "en": "Taipei Customs: can travellers bring meat products?",
+      "url": "https://web.customs.gov.tw/taipei/singlehtml/3130?cntId=cus2_177199_3130",
+      "quotes": [
+        "旅客攜帶肉類或加工肉類(含真空包裝)入境時，須向防檢署申報檢疫"
+      ]
+    },
+    {
+      "zh": "財政部關務署臺北關：藥物及醫療器材",
+      "en": "Taipei Customs: drugs and medical devices",
+      "url": "https://web.customs.gov.tw/taipei/singlehtml/3392?cntId=cus2_3392_3392_1347",
+      "quotes": [
+        "非處方藥每種至多12瓶(盒、罐、條、支)，合計以不超過36瓶(盒、罐、條、支)為限",
+        "處方藥未攜帶醫師處方箋(或證明文件)以2個月用量為限",
+        "且以6個月用量為限",
+        "針劑產品須攜帶醫師處方箋",
+        "個人自用藥品專案進口許可證"
+      ]
+    },
+    {
+      "zh": "全國法規資料庫：菸害防制法",
+      "en": "Laws & Regulations Database: Tobacco Hazards Prevention Act",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0070021",
+      "quotes": [
+        "製造、輸入類菸品或其組合元件"
+      ]
+    },
+    {
+      "zh": "農業部動植物防疫檢疫署：旅客攜帶植物檢疫問答（2026-2-23 修訂）",
+      "en": "Plant quarantine FAQ",
+      "url": "https://www.aphia.gov.tw/office/tyaphia/redirect_files.php?id=5129&file_name=egQuhznQAZyKNQ0FFvkEvRisERrOAIYaAoTTPGaLWGPlusZQzJrpEjsWGEqualnBRq0IPwJWv1Ox0ItWGPlusL04QiB28gW9tBnzpHQh3n3c5z8inpV0T19nU0Ju",
+      "quotes": [
+        "鮮果實不得隨身攜帶入境。",
+        "土壤、附著土壤之植物、植物產品或任何其他物品。",
+        "煮熟、焙炒、烘烤、醃漬、乾燥等高度加工植物產品，屬於不會受有害生物侵染之產品，均免申請檢疫，可攜帶入境。"
+      ]
+    }
+  ],
+  "family-budget": [
+    {
+      "zh": "生育補助（每胎 10 萬元）",
+      "en": "Birth subsidy (NT$100,000 per birth)",
+      "url": "https://dep.mohw.gov.tw/dosi/cp-3544-86293-102.html",
+      "quotes": [
+        "政府將補助金額加碼提升至每胎10萬元",
+        "雙胞胎領20萬元，三胞胎領30萬元，以此類推"
+      ]
+    },
+    {
+      "zh": "育兒津貼（未滿 2 歲）",
+      "en": "Childcare allowance (under age 2)",
+      "url": "https://www.mohw.gov.tw/cp-5130-58003-1.html",
+      "quotes": [
+        "第1名子女5,000元/月、第2名子女6,000元/月、第3名(含)以上子女7,000元/月"
+      ]
+    },
+    {
+      "zh": "托育補助（未滿 2 歲，公共化與準公共托育）",
+      "en": "Daycare subsidy (under age 2, public and quasi-public daycare)",
+      "url": "https://www.mohw.gov.tw/cp-5130-58003-1.html",
+      "quotes": [
+        "公共化托育補助每月7,000元起、準公共托育補助每月1萬3,000元起"
+      ]
+    },
+    {
+      "zh": "臺北市生育補助",
+      "en": "Taipei City birth subsidy",
+      "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL081869",
+      "quotes": [
+        "第一名新生兒發給申請人新臺幣四萬元，第二名新生兒發給申請人新臺幣四萬五千元，第三名以後之新生兒每一名發給申請人新臺幣五萬元",
+        "死產不分胎次發給申請人新臺幣四萬元"
+      ]
+    },
+    {
+      "zh": "新北市生育獎勵金",
+      "en": "New Taipei City birth incentive",
+      "url": "https://web.law.ntpc.gov.tw/Scripts/FLAWDAT0202.aspx?fcode=C0020004",
+      "quotes": [
+        "第一名新生兒補助生育獎勵金新臺幣（以下同）四萬元、第二名補助四萬五千元、第三名以後之新生兒每一名補助五萬元"
+      ]
+    },
+    {
+      "zh": "桃園市生育津貼",
+      "en": "Taoyuan City birth allowance",
+      "url": "https://law.tycg.gov.tw/LawContent.aspx?id=GL001382",
+      "quotes": [
+        "第一名子女發放新臺幣三萬元、第二名子女發放新臺幣四萬元、第三名以上子女發放新臺幣五萬元；為多胞胎者，每名額外補助新臺幣一萬元"
+      ]
+    },
+    {
+      "zh": "臺中市生育津貼",
+      "en": "Taichung City birth allowance",
+      "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL004113",
+      "quotes": [
+        "第一名新生兒發放新臺幣二萬元、第二名新生兒發放新臺幣二萬元、第三名以後之新生兒，每生育一名新生兒發放金額增加新臺幣一萬元"
+      ]
+    },
+    {
+      "zh": "臺南市生育獎勵金",
+      "en": "Tainan City birth incentive",
+      "url": "https://law01.tainan.gov.tw/glrsnewsout/LawContent.aspx?id=FL059800",
+      "quotes": [
+        "第一名及第二名：新臺幣二萬元",
+        "第三名及第四名：新臺幣三萬元",
+        "第五名以後：每名新臺幣五萬元"
+      ]
+    },
+    {
+      "zh": "高雄市生育津貼",
+      "en": "Kaohsiung City birth allowance",
+      "url": "https://outlaw.kcg.gov.tw/LawContent.aspx?id=GL000578",
+      "quotes": [
+        "每名新生兒之生育津貼發給新臺幣三萬元"
+      ]
+    }
+  ],
+  "paycheck": [
+    {
+      "zh": "勞保局｜116 年分級表",
+      "en": "BLI · 2027 insured salary bands",
+      "url": "https://www.bli.gov.tw/Files/26683",
+      "quotes": [
+        "第1級30,900元以下30,900元第2級30,901元至31,800元31,800元第3級31,801元至33,300元33,300元第4級33,301元至34,800元34,800元第5級34,801元至36,300元36,300元第6級36,301元至38,200元38,200元第7級38,201元至40,100元40,100元第8級40,101元至42,000元42,000元第9級42,001元至43,900元43,900元第10級43,901元以上45,800元"
+      ]
+    },
+    {
+      "zh": "勞保局｜整月勞保及就保分擔表（勞工、單位依序）",
+      "en": "BLI · full month, employee and employer pairs",
+      "url": "https://www.bli.gov.tw/Files/26671",
+      "quotes": [
+        "勞工保險普通事故保險費及就業保險保險費合計之被保險人與投保單位分擔金額表(自116年1月1日起適用)",
+        "804 2,812 827 2,894 866 3,030 905 3,167 944 3,303 993 3,476 1,042 3,649 1,092 3,822 1,142 3,995 1,191 4,168"
+      ]
+    },
+    {
+      "zh": "全民健康保險法｜眷屬",
+      "en": "NHI Act · dependants",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0060001",
+      "quotes": [
+        "前項眷屬之保險費，由被保險人繳納；超過三口者，以三口計。"
+      ]
+    },
+    {
+      "zh": "勞工退休金條例｜自提",
+      "en": "Labor Pension Act · voluntary contributions",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0030020",
+      "quotes": [
+        "雇主應為第七條第一項規定之勞工負擔提繳之退休金，不得低於勞工每月工資百分之六。",
+        "得在其每月工資百分之六範圍內，自願提繳退休金"
+      ]
+    }
+  ],
+  "leave-planner": [
+    {
+      "zh": "人事行政總處｜辦公日曆表（下載試算表可核對休假底色）",
+      "en": "DGPA · calendar, see shaded days in the spreadsheet",
+      "url": "https://www.dgpa.gov.tw/information?uid=30&pid=12982",
+      "quotes": [
+        "中華民國116年（西元2027年）政府行政機關辦公日曆表"
+      ]
+    }
+  ],
+  "rent-support": [
+    {
+      "zh": "115 年度作業規定｜資格條件",
+      "en": "2026 rent rules · Eligibility",
+      "url": "https://thd.taichung.gov.tw/media/1305392/%E9%99%84%E4%BB%B62-115-300%E5%84%84%E7%A7%9F%E9%87%91%E8%A3%9C%E8%B2%BC%E4%BD%9C%E6%A5%AD%E8%A6%8F%E5%AE%9A%E5%85%A8%E6%96%87.pdf?mediaDL=true",
+      "quotes": [
+        "（二）家庭成員均無自有房屋。（三）家庭成員之平均每人每月所得應低於辦理計畫年度公告受理時，租賃房屋所在地中央及直轄市社政主管機關最近一次公布之最低生活費三倍，如附表一。"
+      ]
+    },
+    {
+      "zh": "115 年度作業規定｜申請人",
+      "en": "2026 rent rules · Applicant",
+      "url": "https://thd.taichung.gov.tw/media/1305392/%E9%99%84%E4%BB%B62-115-300%E5%84%84%E7%A7%9F%E9%87%91%E8%A3%9C%E8%B2%BC%E4%BD%9C%E6%A5%AD%E8%A6%8F%E5%AE%9A%E5%85%A8%E6%96%87.pdf?mediaDL=true",
+      "quotes": [
+        "（一）中華民國國民在國內設有戶籍，且符合下列規定之一：1.已成年（無完全行為能力者，得由法定代理人代為申請）。"
+      ]
+    },
+    {
+      "zh": "115 年度作業規定｜計算方式",
+      "en": "2026 rent rules · Method",
+      "url": "https://thd.taichung.gov.tw/media/1305392/%E9%99%84%E4%BB%B62-115-300%E5%84%84%E7%A7%9F%E9%87%91%E8%A3%9C%E8%B2%BC%E4%BD%9C%E6%A5%AD%E8%A6%8F%E5%AE%9A%E5%85%A8%E6%96%87.pdf?mediaDL=true",
+      "quotes": [
+        "九、本專案計畫租金補貼以實際租金金額核計，每戶每月最高補貼金額如附表四及附表五，補貼期間以中央主辦機關公告該年度受理申請期間為限。"
+      ]
+    },
+    {
+      "zh": "115 年度作業規定｜所得上限",
+      "en": "2026 rent rules · Income",
+      "url": "https://thd.taichung.gov.tw/media/1305392/%E9%99%84%E4%BB%B62-115-300%E5%84%84%E7%A7%9F%E9%87%91%E8%A3%9C%E8%B2%BC%E4%BD%9C%E6%A5%AD%E8%A6%8F%E5%AE%9A%E5%85%A8%E6%96%87.pdf?mediaDL=true",
+      "quotes": [
+        "附表一家庭成員之平均每人每月所得基準單位：新臺幣租賃房屋所在地之直轄市、縣(市)家庭成員之平均每人每月所得應低於以下金額(註)臺北市六萬一千一百三十七元新北市五萬零七百元桃園市五萬零三百零四元臺中市四萬八千二百三十一元臺南市四萬六千五百四十五元高雄市四萬八千一百二十元金門縣、連江縣四萬三千零二十三元其餘縣（市）四萬六千五百四十五元"
+      ]
+    },
+    {
+      "zh": "115 年度作業規定｜租金上限",
+      "en": "2026 rent rules · Rent",
+      "url": "https://thd.taichung.gov.tw/media/1305392/%E9%99%84%E4%BB%B62-115-300%E5%84%84%E7%A7%9F%E9%87%91%E8%A3%9C%E8%B2%BC%E4%BD%9C%E6%A5%AD%E8%A6%8F%E5%AE%9A%E5%85%A8%E6%96%87.pdf?mediaDL=true",
+      "quotes": [
+        "附表二每月租金上限單位：新臺幣租賃房屋所在地之直轄市、縣(市)租金上限(每月)臺北市五萬五千元新北市、桃園市、臺中市、新竹市、新竹縣四萬五千元臺南市、高雄市四萬元其餘縣(市)三萬九千元"
+      ]
+    },
+    {
+      "zh": "115 年度作業規定｜級別與地區",
+      "en": "2026 rent rules · Tiers and districts",
+      "url": "https://thd.taichung.gov.tw/media/1305392/%E9%99%84%E4%BB%B62-115-300%E5%84%84%E7%A7%9F%E9%87%91%E8%A3%9C%E8%B2%BC%E4%BD%9C%E6%A5%AD%E8%A6%8F%E5%AE%9A%E5%85%A8%E6%96%87.pdf?mediaDL=true",
+      "quotes": [
+        "附表四每月租金補貼金額表單位：新臺幣租賃房屋所在地之直轄市、縣（市）每月補貼金額上限第一級第二級第三級符合下列條件之一：一、家庭成員二人以上，且成員中具有低收入戶身分者二、家庭成員三人以上，且成員中具有中低收入戶身分者非屬第一級及第三級條件者家庭成員一人且未滿四十歲，且未具有經濟或社會弱勢身分者臺北市八千元五千元三千元新北市三重區、土城區、中和區、永和區、汐止區、板橋區、新店區、新莊區、蘆洲區、八里區、三峽區、五股區、林口區、泰山區、淡水區、深坑區、樹林區、鶯歌區五千元四千元二千四百元三芝區、平溪區、石門區、石碇區、坪林區、金山區、烏來區、貢寮區、瑞芳區、萬里區、雙溪區三千六百元三千二百元二千元新竹縣、新竹市五千元四千元二千四百元桃園市五千元四千元二千四百元臺中市中區、北區、北屯區、西區、西屯區、東區、南區、南屯區、大里區、大雅區、潭子區、龍井區、豐原區、大甲區、太平區、沙鹿區、烏日區五千元四千元二千四百元東勢區、神岡區、大安區、大肚區、外埔區、石岡區、后里區、和平區、梧棲區、清水區、新社區、霧峰區三千六百元三千二百元二千元臺南市中西區、北區、安平區、東區、南區、永康區、善化區、新市區、安南區、仁德區、安定區、西港區、佳里區、柳營區、麻豆區、新化區、新營區、歸仁區、鹽水區四千元三千六百元二千二百元下營區、將軍區、學甲區、關廟區、七股區、大內區、山上區、六甲區、北門區、左鎮區、玉井區、白河區、官田區、東山區、南化區、後壁區、楠西區、龍崎區三千六百元三千二百元二千元高雄市小港區、旗津區、大社區、大寮區、大樹區、仁武區、岡山區、林園區、梓官區、鳥松區、茄萣區、湖內區、路竹區、旗山區、鳳山區、橋頭區、燕巢區、三民區、左營區、前金區、前鎮區、苓雅區、新興區、楠梓區、鼓山區、鹽埕區、永安區、阿蓮區、美濃區、彌陀區四千元三千六百元二千二百元內門區、六龜區、田寮區、甲仙區、杉林區、那瑪夏區、茂林區、桃源區三千六百元三千二百元二千元宜蘭縣、嘉義市、基隆市、臺東縣、花蓮縣、金門縣、澎湖縣、苗栗縣、彰化縣、雲林縣、南投縣、嘉義縣、屏東縣、連江縣三千六百元三千二百元二千元"
+      ]
+    },
+    {
+      "zh": "115 年度作業規定｜加碼",
+      "en": "2026 rent rules · Supplements",
+      "url": "https://thd.taichung.gov.tw/media/1305392/%E9%99%84%E4%BB%B62-115-300%E5%84%84%E7%A7%9F%E9%87%91%E8%A3%9C%E8%B2%BC%E4%BD%9C%E6%A5%AD%E8%A6%8F%E5%AE%9A%E5%85%A8%E6%96%87.pdf?mediaDL=true",
+      "quotes": [
+        "附表五每月租金補貼金額加碼表金額加碼對象單身青年新婚家庭育有未成年子女（胎兒）家庭經濟弱勢社會弱勢補貼金額上限所乘倍數一點二倍一點三倍一人：一點四倍二人：一點六倍三人：一點八倍逾三人者：每增生育一名未成年子女，補貼金額加碼倍數增加零點二倍，依此類推。一點四倍一點二倍註：同時符合二種以上補貼金額加碼身分者，補貼金額擇高補貼。"
+      ]
+    }
+  ]
+}

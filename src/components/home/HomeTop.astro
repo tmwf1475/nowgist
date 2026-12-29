@@ -7,6 +7,7 @@ import type { Locale } from '../../lib/i18n';
 interface Props { locale: Locale; plans: NavLink[] }
 const { locale, plans } = Astro.props;
 const base = sitePrefix(locale);
+const en=locale==='en';
 const c = homeContent(locale);
 const u = c.ui;
 const href = (slug: string) => guideHref(slug, locale);
@@ -17,7 +18,23 @@ const href = (slug: string) => guideHref(slug, locale);
   {plans.map(p => <a href={p.href}>{p.label}</a>)}
   <a href={`${base}/tools/`}>{locale === 'en' ? 'Calculators' : '薪資與權益試算'}</a>
 </div>
+<section class="focus" aria-label={en?'Featured topics':'近期專題'}>
+  <div><h2>{en?'2027 policy changes':'2027 政策異動'}</h2>
+    <a href={href('minimum-wage-2027')}>{en?'Minimum wage and payslips':'最低工資與薪資單'}</a>
+    <a href={href('unemployment-benefit-how-to')}>{en?'Unemployment waiting period':'失業給付等待期'}</a>
+    <a href={`${base}/tools/paycheck/`}>{en?'Estimate take-home pay':'試算每月實領'}</a></div>
+  <div><h2>{en?'Plan your next break':'連假與出國準備'}</h2>
+    <a href={`${base}/tools/leave-planner/`}>{en?'Plan annual leave':'排特休與連假'}</a>
+    <a href={`${base}/tools/japan-refund/`}>{en?'Estimate a Japan tax refund':'日本退稅試算'}</a>
+    <a href={`${base}/tools/taiwan-customs/`}>{en?'Check Taiwan customs':'回台灣能帶什麼？'}</a></div>
+</section>
 <style>
+.focus{display:grid;grid-template-columns:1fr 1fr;gap:1rem;border-top:2px solid var(--ink);padding-block:.65rem}
+.focus h2{font:700 1.15rem/1.5 var(--serif);color:#963921;margin:0}
+.focus a{display:inline-flex;align-items:center;min-height:44px;margin-right:1rem;transition:transform .15s}
+.focus a:hover{transform:translateY(-2px)}
+@media(max-width:700px){.focus a{display:flex;margin:0}.focus h2{font-size:1rem}}
+
   .task-links {display:flex;align-items:center;gap:.3rem 1.2rem;flex-wrap:wrap;padding:.8rem 0;}
   .task-links h1 {font:700 clamp(1.25rem,3vw,1.85rem)/1.3 var(--serif);margin:0 auto 0 0;}
   .task-links a {display:flex;align-items:center;min-height:44px;font-weight:600;}

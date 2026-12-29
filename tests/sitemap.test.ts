@@ -47,7 +47,7 @@ describe('sitemapPaths', () => {
   });
   it('excludes search, check and 404; lists only existing plans', () => {
     const p = sitemapPaths(subs, []);
-    expect(p.some((x) => /search|check|404/.test(x))).toBe(false);
+    expect(p.some((x) => /\/(search|check|404)(\/|$)/.test(x))).toBe(false);
     expect(p.some((x) => x.includes('/plan/'))).toBe(false);
   });
 });

@@ -2,6 +2,7 @@
 import Quote from '../Quote.astro';
 import NextSteps from '../NextSteps.astro';
 import Visuals from '../Visuals.astro';
+import ReaderNote from '../ReaderNote.astro';
 import Base from '../../layouts/Base.astro';
 import { labels } from '../../lib/labels';
 import type { SubsidyView } from '../../lib/load';
@@ -43,6 +44,7 @@ const reportUrl = `mailto:contact@nowgist.com?subject=${encodeURIComponent(L.iss
   {s.stale && <p class="notice">{L.stale}</p>}
 
   <p>{s.summary}</p>
+  {!s.expired && <ReaderNote slug={s.id} locale={locale} />}
   {!s.expired && <NextSteps locale={locale} slug={s.id} planIds={Astro.props.planIds} subsidy />}
   <Visuals kind="subsidies" id={s.id} locale={locale} />
   <h2>{L.who}</h2>
