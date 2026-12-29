@@ -1,11 +1,11 @@
 {
- "source": "c33592e34d115e86",
+ "source": "ce48cf0536fb44bd",
  "text": [
   "Taiwan Tourist Shuttle 11 Taichung Fashion City Line: 37 listed stops, fare box and two packages",
   "From the Tourism Administration's Taiwan Tourist Shuttle website: the 11 Taichung Fashion City Line's introduction, the difference between the 38 stops stated and 37 listed, the fare box, two packages and three bus companies' telephones.",
   "The 11 Taichung Fashion City Line leaves Taichung Transfer Center and returns to it.",
   "The text says there are 38 stops, but the stop list shows only 37; both are given here.",
-  "The fare box shows $20 full and $11 half (the unit is labelled per kilometre); cash fares get no change.",
+  "Distance-based per official fare table: single cash trips cost NT$20–35 adult / NT$11–17 half (\"per km\" on the overview card is mislabeled); exact change required.",
   "There are two packages: Childlike Handcraft Tour $750 and Fashion Arts Tour $599.",
   "Sights along the way include the Taichung Prefecture Hall, the National Taiwan Museum of Fine Arts, Calligraphy Greenway, the National Museum of Natural Science and Taichung Park.",
   "Museum or art promenade?",
@@ -13,7 +13,7 @@
   "Stops",
   "The stops listed on the website, in order, are: 1 Taichung Transfer Center, 2 Minquan Jiguang Street intersection, 3 Taichung Prefecture Hall, 4 Taichung Hospital, 5 Minquan Zhonghua Road intersection, 6 National Taichung University of Education, 7 Wuquan Minsheng Road intersection, 8 Wuquan Zili Street intersection, 9 Dadun Cultural Center (Wuquan Road), 10 Wuquan Wuting Street intersection, 11 Art Museum Greenway (Wuquan 5th Street), 12 Meicun Wuquan 5th Street intersection, 13 Art Museum (Meicun Road), 14 Xiangshang Junior High School, 15 Meicun Xiangshang Road intersection, 16 Meicun Xiangshang North Road intersection, 17 Meicun Gongyi Road intersection, 18 Calligraphy Greenway (Citizen Plaza), 19 Science Museum (Jianxing Road), 20 Zhongming Senior High School, 21 Botanical Garden (Xitun Road), 22 Xitun Yingcai Road intersection, 23 Yingcai Minquan Road intersection, 24 Duxing Elementary School, 25 Wuquan Junior High School, 26 Zhongshan Hall, 27 Wuquan Xueshi Road intersection, 28 Juguang New Town, 29 National Taiwan Sport University Stadium, 30 Taichung First Senior High School, 31 National Taiwan Sport University Swimming Pool, 32 Multi-storey car park (Ziyou Road), 33 Ziyou Futai East Street intersection, 34 Ziyou Jinde Road intersection, 35 Showtime Plaza, 36 Showtime Cinema, 37 Taichung Transfer Center.",
   "Fares and tickets",
-  "The fare box shows $20 full and $11 half, with the unit labelled per kilometre.",
+  "Distance-based per the official fare schedule: single cash fares range NT$20–35 adult / NT$11–17 half (the overview card’s \"$20/km\" is a unit mislabel).",
   "Cash fares get no change.",
   "The Childlike Handcraft Tour package is $750 (the website does not say what it includes).",
   "The Fashion Arts Tour package is $599 (the website does not say what it includes).",
@@ -25,12 +25,15 @@
   "The bus provides an e-guide service.",
   "How many stops does the website say?",
   "The text says 38 stops, but the stop list shows only 37.",
-  "How do I read the fare?",
-  "The fare box shows $20 full and $11 half, unit labelled per kilometre.",
+  "Does Route 11 really charge NT$20 per km, and what is the actual single fare?",
+  "No—it is distance-based, costing NT$20–35 adult (NT$11–17 half) cash per trip (\"/km\" on the summary card is a display error).",
   "Which packages exist?",
   "Childlike Handcraft Tour $750 and Fashion Arts Tour $599.",
   "Which telephones?",
   "Taichung Bus 0800-0800126, Chuan Hang Bus 0800-0889116, Fengyuan Bus 0800-034175.",
-  "Tourism Administration Taiwan Tourist Shuttle: 11 Taichung Fashion City Line"
+  "Tourism Administration Taiwan Tourist Shuttle: 11 Taichung Fashion City Line",
+  "Tourism Administration Taiwan Tourist Shuttle: Route 11 Timetable & Fare Schedule",
+  "Tourism Administration Taiwan Tourist Shuttle: Route 11 Timetable & Fare Schedule",
+  "Tourism Administration Taiwan Tourist Shuttle: Route 11 Timetable & Fare Schedule"
  ]
 }

@@ -1,14 +1,12 @@
 {
- "source": "0266d9793ed40415",
+ "source": "b02fa19d58a4a4ec",
  "text": [
-  "Filing tax in 2027: dates, allowances, deductions and refunds",
-  "The filing window for 2026 income, every main allowance and deduction, and refund dates.",
-  "The statutory filing period is May 1 to May 31 each year.",
-  "The 2027 filing covers 2026 income (ROC year 115).",
-  "Ordinary exemption: NT$101,000.",
-  "Standard deduction: NT$136,000 single, double for couples.",
-  "Batch 1: July 31 each year.",
-  "Batch 2: October 31; batch 3: January 20 of the next year.",
+  "2027 Taiwan tax filing guide: NT$101,000 exemption, NT$220,000 basic living cost & refunds",
+  "In May 2027 you file 2026 (ROC 115) income: covers announced 2026 exemption NT$101,000, standard deduction NT$136,000, salary & disability NT$227,000, basic living expense NT$220,000, +50% exemption for minor children, uncapped statutory social insurance premiums and refund batches.",
+  "Do not mix up tax years: filing from May 1 to May 31, 2027 covers 2026 (ROC 115) income; any holiday shift or extension follows that year’s Ministry of Finance notice.",
+  "Announced increases for 2026 income: NT$101,000 exemption (+50% for age 70+ and supported minor children), NT$136,000 standard deduction (double for couples), and NT$227,000 for salary and disability.",
+  "On December 1, 2026 the Ministry of Finance set the 2026 basic living expense at NT$220,000 per person, and from January 1, 2026 lifted itemised deduction caps on labour, farmer, national pension and military/civil-service/teacher insurance.",
+  "Three direct-deposit refund batches: Batch 1 on July 31, Batch 2 on October 31, and Batch 3 on January 20 of the following year (moved earlier if on a holiday).",
   "Filing: When and what",
   "Taxpayers file the previous year's income from May 1 to May 31.",
   "If the last day is a holiday or an extension is announced, follow the Ministry of Finance's notice for the year.",
@@ -45,7 +43,7 @@
   "Standard deduction",
   "NT$136,000 (double with a spouse)",
   "Itemised: insurance premiums",
-  "NT$24,000 per person a year; health and labour insurance not limited",
+  "NT$24,000 per person a year for commercial life insurance; NHI, labour, farmer, national pension and civil-service insurance have no cap",
   "Itemised: mortgage interest",
   "NT$300,000 per household a year",
   "Itemised: donations",
@@ -70,6 +68,9 @@
   "Savings and investment",
   "NT$270,000 per household",
   "Rent and long-term care have income limits; rent also requires owning no home in Taiwan.",
+  "Announced 2026 rules: NT$220,000 basic living expense and document checklist",
+  "On December 1, 2026 the Ministry of Finance announced a NT$220,000 per-person basic living expense for 2026 income (filed May 2027), up NT$7,000. Any excess of household basic living expense (NT$220,000 × household members) over exemptions plus qualifying deductions (excluding property losses and salary deduction) is deducted from total income.",
+  "Figures reflect official 2026 notices; confirm any May 2027 filing extension, holiday-adjusted refund dates and e-filing rules before filing, and prepare childcare, rent and long-term care receipts using our special deductions guide.",
   "Refunds: The three batches",
   "Batch",
   "Paid on",
@@ -99,6 +100,7 @@
   "Laws and Regulations Database: Income Tax Act",
   "Ministry of Finance: 2026 income year exemption, deductions and brackets",
   "Taipei National Taxation Bureau: direct refund schedule",
-  "Ministry of Finance: tax offices warn of refund scams at filing season"
+  "Ministry of Finance: tax offices warn of refund scams at filing season",
+  "Ministry of Finance: 2026 per-person basic living expense notice (2026-12-01)"
  ]
 }

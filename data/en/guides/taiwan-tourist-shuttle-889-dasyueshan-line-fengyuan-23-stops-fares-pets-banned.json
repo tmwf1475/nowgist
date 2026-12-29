@@ -1,11 +1,11 @@
 {
- "source": "5c1ee873486be86e",
+ "source": "f97c959c318e0a68",
  "text": [
   "Taiwan Tourist Shuttle 889 Dasyueshan Line: 23 stops from Fengyuan to Xiaoxueshan, fares and the pet ban at Dasyueshan",
   "From the Tourism Administration's Taiwan Tourist Shuttle website: the 889 Dasyueshan Line's introduction, 23 stops, fare box, package, e-guide, the Dasyueshan visitor center telephone and the pet rules.",
   "The 889 Dasyueshan Line leaves platform 2 of Fengyuan Transfer Center and ends at the Xiaoxueshan Travel Information Station.",
   "It passes the Dongfeng Bike Green Corridor, Dongshi, Changshou Mountain, the Hengling Mountain trail, Yuanzui Mountain and the Dasyueshan National Forest Recreation Area.",
-  "The fare box shows $163 full and $82 half (the unit is labelled per kilometre); cash fares get no change.",
+  "Distance-based per official fare table (\"$163/km\" on the overview card is mislabeled): Fengyuan to Xiaoxueshan costs NT$163 cash (NT$158 smartcard) adult / NT$82 half; exact cash only.",
   "The bus has an e-guide: scan the QR code to hear voice guides of the sights.",
   "Pets are banned from the Dasyueshan National Forest Recreation Area.",
   "Back gate, trailhead or terminus?",
@@ -13,7 +13,7 @@
   "Stops",
   "The stops listed on the website, in order, are: 1 Fengyuan Transfer Center (platform 2), 2 Shigang Dam, 3 Shigang District Office, 4 Lovers' Wooden Bridge, 5 Xiatuniu, 6 Liyu Bogong Park, 7 Dongshi Riverside Park, 8 Dasyueshan back gate, 9 Yangtaoshujiao, 10 Upper Xiaonankeng, 11 8 km (Dasyueshan Bird Watching Association), 12 Danankeng, 13 Shilipo Ecological Manor, 14 13 km, 15 Izumo Lodge, 16 Hengliu Creek, 17 Changshou Mountain, 18 Bird-watching platform (23 km), 19 Hengling Mountain Trail, 20 Yuanzui Mountain trailhead, 21 Toll station (35 km), 22 Visitor Center, 23 Xiaoxueshan Travel Information Station.",
   "Fares and tickets",
-  "The fare box shows $163 full and $82 half, with the unit labelled per kilometre.",
+  "Distance-based fare (not NT$163/km): Fengyuan Transit Center to Xiaoxueshan Visitor Info Station costs NT$163 cash (NT$158 smartcard) adult / NT$82 half (overview \"$163/km\" is mislabeled).",
   "Cash fares get no change; the citizen discount and senior love cards follow city-bus rules; people already getting half-price or the citizen discount do not get a further half price.",
   "One package, Wandering Nature Fun, is $765 (the website does not say what it includes).",
   "Telephones",
@@ -27,10 +27,12 @@
   "Platform 2 of Fengyuan Transfer Center, ending at the Xiaoxueshan Travel Information Station, 23 stops.",
   "Can I take a pet into Dasyueshan?",
   "No; the website says pets are banned to prevent rabies.",
-  "How do I read the fare?",
-  "The fare box shows $163 full and $82 half, unit labelled per kilometre.",
+  "Does Route 889 really charge NT$163 per km, and what is the Fengyuan–Xiaoxueshan fare?",
+  "No—it is distance-based: Fengyuan Transit Center to Xiaoxueshan is NT$163 cash or NT$158 by smartcard (\"/km\" on the overview card is mislabeled).",
   "Is there a voice guide?",
   "Yes, scan the QR code on the bus.",
-  "Tourism Administration Taiwan Tourist Shuttle: 889 Dasyueshan Line"
+  "Tourism Administration Taiwan Tourist Shuttle: 889 Dasyueshan Line",
+  "Tourism Administration Taiwan Tourist Shuttle: Route 889 Timetable & Fare Schedule",
+  "Tourism Administration Taiwan Tourist Shuttle: Route 889 Timetable & Fare Schedule"
  ]
 }

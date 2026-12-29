@@ -1,10 +1,10 @@
 {
- "source": "1c63afd15e87c92b",
+ "source": "4c75df147abd2e44",
  "text": [
   "Taiwan Tourist Shuttle 6739 Sun Moon Lake-Alishan Line: 14 stops from Sun Moon Lake to Alishan, booking 2 to 60 days ahead",
   "From the Tourism Administration's Taiwan Tourist Shuttle website: the 6739 Sun Moon Lake-Alishan Line's introduction, 14 stops, fare box, booking window, how suspensions in the rainy season are notified and bicycle and pet rules.",
   "The 6739 leaves the Xiangshan Administration Center at Sun Moon Lake and goes via Shenmucun and Tataka to Alishan Transfer Station, with 14 stops.",
-  "The fare box shows $332 full and $166 half (the unit is labelled per kilometre).",
+  "Distance-based per official fare table (\"$332/km\" on the overview card is mislabeled): Sun Moon Lake to Alishan costs NT$332 cash or NT$292 by smartcard one way.",
   "The website says seats can be reserved 2 to 60 days before departure, and bookings stop when seats are full.",
   "In the rainy and typhoon seasons road conditions are assessed, and if the route is suspended booked passengers are notified by email.",
   "The large bus can carry bagged folding bicycles.",
@@ -13,7 +13,7 @@
   "Stops",
   "The stops listed on the website, in order, are: 1 Sun Moon Lake, 2 Xiangshan Administration Center, 3 Toushe, 4 Dingkan, 5 Xinyi Farmers' Association, 6 Heshe, 7 Shenmucun, 8 Caopingtou, 9 Couple Trees, 10 Tataka, 11 Shangdongpu, 12 Shishan, 13 Zizhong, 14 Alishan Transfer Station.",
   "Fares and tickets",
-  "The fare box shows $332 full and $166 half, with the unit labelled per kilometre.",
+  "Distance-based fare (not NT$332/km): Sun Moon Lake to Alishan Transit Station costs NT$332 cash adult (NT$166 half) or NT$292 by smartcard (\"/km\" on the overview card is mislabeled).",
   "Cash fares: no change on the bus.",
   "Seats can be reserved on the Yuanlin Bus ticket site 2 to 60 days before departure.",
   "Telephones",
@@ -30,8 +30,9 @@
   "The website says 2 to 60 days before departure.",
   "Does it stop in rain?",
   "The website says road conditions are assessed and booked passengers are emailed if it must stop.",
-  "Can I bring a folding bicycle?",
-  "Yes, bagged.",
-  "Tourism Administration Taiwan Tourist Shuttle: 6739 Sun Moon Lake-Alishan Line"
+  "How much is Route 6739 one way, and can folding bikes or pets be brought on board?",
+  "Full-route fare is NT$332 cash (NT$292 smartcard); full-size coaches allow bagged folding bikes, and pets must fit inside carriers up to 55 × 45 × 40 cm.",
+  "Tourism Administration Taiwan Tourist Shuttle: 6739 Sun Moon Lake-Alishan Line",
+  "Tourism Administration Taiwan Tourist Shuttle: Route 6739 Timetable & Fare Schedule"
  ]
 }

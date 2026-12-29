@@ -1,5 +1,5 @@
 {
- "source": "73b990eac71d5edf",
+ "source": "0a215e73c78044da",
  "text": [
   "Bojinjia Mountain Trail: 3.2 km long, difficulty 3, highest point 1770 metres, one day",
   "From the Forestry and Nature Conservation Agency website: Bojinjia Mountain Trail: location, length, difficulty grade, highest and lowest elevation, surface, planned duration, best time to visit, whether vehicles may enter and mountain-entry control.",
@@ -38,16 +38,14 @@
   "yes",
   "Mountain-entry control",
   "no",
-  "How long is the Bojinjia Mountain Trail?",
-  "The website says 3.2 km, planned duration one day.",
-  "How hard is it?",
-  "The website's difficulty grade is 3 and the highest point is 1770 metres.",
-  "Can a car drive in?",
-  "The website says whether cars may enter: yes.",
-  "When is the best time to go?",
-  "The website gives the best time to visit as: suitable in every season.",
-  "Who manages it?",
-  "The Taichung Branch.",
+  "Where is Bojinjia Mountain Trail located, and how long is the hike?",
+  "Bojinjia Mountain Trail is in Heping District, Taichung, spanning 3.2 km with a planned duration of 1 day.",
+  "What are the difficulty grade, elevation range and trail surface of Bojinjia Mountain Trail?",
+  "Bojinjia Mountain Trail carries difficulty grade 3, climbs between 812 metres and 1770 metres, and features a stone steps, mountain path and boardwalk.",
+  "Can passenger cars or tour buses reach the Bojinjia Mountain Trail trailhead?",
+  "According to the Taichung Branch listing for Bojinjia Mountain Trail, Passenger cars, medium tour buses and large tour buses may all enter (watch mountain road width and parking).",
+  "When is the best season to hike Bojinjia Mountain Trail, and is a mountain permit needed?",
+  "Bojinjia Mountain Trail is suitable year-round across all seasons; managed by the Forestry and Nature Conservation Agency Taichung Branch, no mountain entry permit is required per the official page.",
   "Forestry and Nature Conservation Agency: Bojinjia Mountain Trail"
  ]
 }

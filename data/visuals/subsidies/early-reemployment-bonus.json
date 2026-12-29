@@ -1,5 +1,5 @@
 {
- "source": "72a31682bcec4eb5",
+ "source": "06cfeaedc2ec81aa",
  "visuals": [
   {
    "type": "flow",
@@ -57,28 +57,28 @@
   {
    "type": "compare",
    "zh": {
-    "title": "現行與修正後比率（修正尚未施行）",
+    "title": "2026 年與 2027 年新制比率（2027/1/1 施行）",
     "items": [
      [
-      "現行：50%",
+      "2026/12/31 前：50%",
       "尚未請領之失業給付金額的 50%，一次發給"
      ],
      [
-      "修正後：60%",
-      "提早就業獎助津貼由尚未請領金額的 50% 提高為 60%。2027 年 1 月 1 日施行。"
+      "2027/1/1 起：60%",
+      "提早就業獎助津貼由 50% 提高為 60%，一次發給"
      ]
     ]
    },
    "en": {
-    "title": "Current vs amended rate (not yet in force)",
+    "title": "2026 vs 2027 rate (effective Jan 1, 2027)",
     "items": [
      [
-      "Current: 50%",
-      "50% of the unclaimed unemployment benefits, paid at once"
+      "Through December 31, 2026: 50%",
+      "50% of unclaimed unemployment benefits, paid in a lump sum"
      ],
      [
-      "Amended: 60%",
-      "The early re-employment allowance rises from 50% to 60% of unclaimed benefits. Effective January 1, 2027."
+      "From January 1, 2027: 60%",
+      "Rate increases from 50% to 60% of unclaimed benefits"
      ]
     ]
    },

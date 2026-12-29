@@ -1,325 +1,397 @@
 {
-  "slug": "power-bank-on-planes",
-  "title": "上飛機行李規定：行動電源、液體與電壓插座",
-  "description": "行動電源能不能託運、液體 100 毫升怎麼帶、出國電壓插座要不要轉接。",
-  "region": "行李規定",
-  "topic": "customs",
-  "checked": "2026-12-14",
-  "summary": [
-    "每位旅客限帶 2 個行動電源。",
-    "一律放手提行李，不可託運。",
-    "每容器最多 100 毫升。",
-    "全部裝入 1 個 1 公升以內可密封透明袋。",
-    "日本 100V、美國 110V。",
-    "韓國、泰國、越南、菲律賓、印尼 220V 左右。"
-  ],
-  "sections": [
+ "slug": "power-bank-on-planes",
+ "title": "行動電源幾 Wh 能上飛機？2026 航空限帶 2 個、禁託運、機上禁止使用與 100ml 液體",
+ "description": "2026 年 4 月 8 日起旅客搭機限帶 2 個行動電源、嚴禁託運且飛行全程禁止使用或充電；容量以 100Wh 為分界（100–160Wh 須經航空公司同意，且部分航空自 2027 年起禁帶逾 100Wh），附 mAh 換算 Wh 對照表與 100ml 液體規定。",
+ "region": "行李規定",
+ "topic": "customs",
+ "checked": "2026-12-29",
+ "summary": [
+  "每位旅客限帶 2 個行動電源，一律放手提行李，嚴禁託運。",
+  "2026 年 4 月 8 日起飛行全程嚴禁使用行動電源為電子產品供電，亦禁止在機上幫行動電源充電。",
+  "鋰離子行動電源容量 100Wh 以下一般免事先同意；超過 100Wh 至 160Wh 須經航空公司同意（且部分航空如長榮航空公告自 2027 年 1 月 1 日起超過 100Wh 即禁止攜帶）。",
+  "隨身液體每容器最多 100 毫升，全部裝入 1 個 1 公升以內可密封透明袋。",
+  "日本 100V、美國 110V；韓國、泰國、越南、菲律賓、印尼約 220V。"
+ ],
+ "sections": [
+  {
+   "heading": "行動電源：三條規定",
+   "blocks": [
     {
-      "heading": "行動電源：三條規定",
-      "blocks": [
-        {
-          "type": "table",
-          "head": [
-            "項目",
-            "規定"
-          ],
-          "rows": [
-            [
-              "數量",
-              "每人限 2 個（容量在規定內的也算）"
-            ],
-            [
-              "放哪裡",
-              "只能手提，禁止託運"
-            ],
-            [
-              "機上",
-              "禁止用它供電，也禁止幫它充電"
-            ]
-          ],
-          "sources": [
-            "kia"
-          ]
-        }
+     "type": "table",
+     "head": [
+      "項目",
+      "規定"
+     ],
+     "rows": [
+      [
+       "數量",
+       "每人限 2 個（容量在規定內的也算）"
+      ],
+      [
+       "放哪裡",
+       "只能手提，禁止託運"
+      ],
+      [
+       "機上",
+       "禁止用它供電，也禁止幫它充電"
       ]
-    },
-    {
-      "heading": "行動電源：打包建議",
-      "blocks": [
-        {
-          "type": "list",
-          "items": [
-            "放原廠包裝，或用膠帶貼住電極端子，或一個一個裝進塑膠袋。",
-            "不要和硬幣、鑰匙等金屬混放。",
-            "帶標示清楚、有合格認證的產品。"
-          ],
-          "sources": [
-            "kia"
-          ]
-        },
-        {
-          "type": "warn",
-          "text": "各航空公司可能另有容量或擺放規定，出發前到航空公司網站確認。",
-          "sources": [
-            "kia"
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "液體：怎麼裝",
-      "blocks": [
-        {
-          "type": "list",
-          "items": [
-            "容器超過 100 毫升就放託運。",
-            "透明袋約長寬各 20 公分。",
-            "酒、罐頭、醃漬品含液體，超量也要託運。",
-            "空水壺、保溫瓶可以帶。"
-          ],
-          "sources": [
-            "caa"
-          ]
-        },
-        {
-          "type": "warn",
-          "text": "這份民航局問答集為 2007 年版本；各國轉機與航空公司可能另有規定。",
-          "sources": [
-            "caa"
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "液體：例外",
-      "blocks": [
-        {
-          "type": "p",
-          "text": "嬰兒奶品、食物及醫療所需液體超過限量時，通過安檢時向檢查人員口頭說明，同意後可帶上機。",
-          "sources": [
-            "caa"
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "電壓插座：電壓表",
-      "blocks": [
-        {
-          "type": "table",
-          "head": [
-            "國家",
-            "電壓",
-            "插頭（外交部有註明者）"
-          ],
-          "rows": [
-            [
-              "日本",
-              "100V（東 50Hz、西 60Hz）",
-              "—"
-            ],
-            [
-              "美國",
-              "110V",
-              "—"
-            ],
-            [
-              "韓國",
-              "220V",
-              "—"
-            ],
-            [
-              "泰國",
-              "220V",
-              "—"
-            ],
-            [
-              "越南",
-              "220V",
-              "—"
-            ],
-            [
-              "菲律賓",
-              "220V",
-              "—"
-            ],
-            [
-              "印尼",
-              "220V",
-              "圓形雙頭"
-            ],
-            [
-              "新加坡",
-              "220–240V，50Hz",
-              "3 孔"
-            ],
-            [
-              "英國",
-              "240V",
-              "三個平針"
-            ]
-          ],
-          "sources": [
-            "jp",
-            "us",
-            "kr",
-            "th",
-            "vn",
-            "ph",
-            "id",
-            "sg",
-            "uk"
-          ]
-        },
-        {
-          "type": "p",
-          "text": "「—」表示外交部頁面沒有寫插頭型式，不代表和台灣一樣。"
-        }
-      ]
-    },
-    {
-      "heading": "電壓插座：帶電器的提醒",
-      "blocks": [
-        {
-          "type": "list",
-          "items": [
-            "吹風機、電熱類電器最容易因電壓不合而故障。",
-            "插頭形狀不同要帶轉接頭；轉接頭不會改變電壓。"
-          ]
-        },
-        {
-          "type": "warn",
-          "text": "外交部提醒：台灣帶到英國的電器，即使加裝變電器和轉接插頭，也容易故障。",
-          "sources": [
-            "uk"
-          ]
-        }
-      ]
+     ],
+     "sources": [
+      "kia"
+     ]
     }
-  ],
-  "faq": [
+   ]
+  },
+  {
+   "heading": "行動電源：100Wh 容量上限與 mAh 換算",
+   "blocks": [
     {
-      "q": "這是哪一天開始的？",
-      "a": "2026 年 4 月 8 日起。",
-      "sources": [
-        "kia"
+     "type": "p",
+     "text": "民航局危險物品規範：鋰離子電池瓦特小時（Wh）在 100Wh 以下可手提攜帶；超過 100Wh 但不超過 160Wh 者須事先經航空公司同意，每人最多 2 個，超過 160Wh 禁止上機。",
+     "sources": [
+      "caa-dg"
+     ]
+    },
+    {
+     "type": "table",
+     "head": [
+      "常見電芯標示（以常見 3.7V 電芯舉例）",
+      "換算 Wh 公式（mAh ÷ 1000 × 電壓 V）",
+      "是否超過 100Wh"
+     ],
+     "rows": [
+      [
+       "10,000 mAh（3.7V）",
+       "約 37 Wh",
+       "低於 100Wh"
+      ],
+      [
+       "20,000 mAh（3.7V）",
+       "約 74 Wh",
+       "低於 100Wh"
+      ],
+      [
+       "27,000 mAh（3.7V）",
+       "約 99.9 Wh",
+       "接近 100Wh 上限，機身須清楚印有 Wh 或 mAh 與 V"
+      ],
+      [
+       "30,000 mAh（3.7V）",
+       "約 111 Wh",
+       "超過 100Wh（須航空公司同意，且部分航空禁止）"
       ]
+     ],
+     "sources": [
+      "caa-dg",
+      "eva"
+     ]
+    },
+    {
+     "type": "warn",
+     "text": "長榮航空等業者已公告自 2027 年 1 月 1 日起，每個行動電源不得超過 100Wh（含），超過者全面禁止攜帶。實際請看各航空公司最新行前須知，勿帶無 Wh／電壓標示的白牌行動電源。",
+     "sources": [
+      "eva"
+     ]
     }
-  ],
-  "sources": [
+   ]
+  },
+  {
+   "heading": "行動電源：打包建議",
+   "blocks": [
     {
-      "id": "kia",
-      "name": "高雄國際航空站公告（轉述交通部民用航空局新規定）",
-      "url": "https://kol.kia.gov.tw/zh_tw/news/-%E9%87%8D%E8%A6%81%E5%85%AC%E5%91%8A-2026%E5%B9%B44%E6%9C%888%E6%97%A5%E8%B5%B7-%E6%97%85%E5%AE%A2%E6%90%AD%E6%A9%9F%E9%99%90%E5%B8%B6-2-%E5%80%8B%E8%A1%8C%E5%8B%95%E9%9B%BB%E6%BA%90%E4%B8%A6%E5%9A%B4%E7%A6%81%E6%A9%9F%E4%B8%8A%E4%BD%BF%E7%94%A8-22212285",
-      "official": true,
-      "quotes": [
-        "自 2026 年 4 月 8 日（週三）起，正式全面實施國際飛安新規定",
-        "每位旅客「限帶 2 個」行動電源",
-        "嚴禁放置於「託運行李」",
-        "嚴禁使用行動電源為電子產品供電，亦嚴禁在機上為行動電源充電",
-        "或以膠帶黏貼電極端子，或個別放入塑膠袋中",
-        "嚴禁將行動電源與硬幣、鑰匙等金屬物品混放",
-        "若標示模糊不清、損壞或有膨脹現象"
-      ]
+     "type": "list",
+     "items": [
+      "放原廠包裝，或用膠帶貼住電極端子，或一個一個裝進塑膠袋。",
+      "不要和硬幣、鑰匙等金屬混放。",
+      "帶標示清楚、有合格認證的產品。"
+     ],
+     "sources": [
+      "kia"
+     ]
     },
     {
-      "id": "caa",
-      "name": "交通部民用航空局：旅客隨身行李安檢措施問答集",
-      "url": "https://www.caa.gov.tw/FileAtt.ashx?lang=1&id=5445",
-      "official": true,
-      "quotes": [
-        "其體積不可超過100毫升",
-        "不超過1公升(1000c.c.)且可重複密封之透明塑膠袋內",
-        "每名旅客僅能攜帶1個",
-        "口頭說明係嬰兒食物"
-      ]
-    },
-    {
-      "id": "jp",
-      "name": "中華民國外交部：日本國家資訊",
-      "url": "https://www.mofa.gov.tw/CountryInfo.aspx?CASN=5&n=5&sms=33&s=142",
-      "official": true,
-      "quotes": [
-        "電壓：100V 〈東日本50Hz、西日本60Hz〉"
-      ]
-    },
-    {
-      "id": "us",
-      "name": "中華民國外交部：美國國家資訊",
-      "url": "https://www.mofa.gov.tw/CountryInfo.aspx?CASN=4&n=165&sms=33&s=63",
-      "official": true,
-      "quotes": [
-        "美國家庭電器電壓為 110 伏特"
-      ]
-    },
-    {
-      "id": "kr",
-      "name": "中華民國外交部：韓國國家資訊",
-      "url": "https://www.mofa.gov.tw/CountryInfo.aspx?CASN=5&n=5&sms=33&s=59",
-      "official": true,
-      "quotes": [
-        "電壓：220V"
-      ]
-    },
-    {
-      "id": "th",
-      "name": "中華民國外交部：泰國國家資訊",
-      "url": "https://www.mofa.gov.tw/CountryInfo.aspx?CASN=5&n=5&sms=33&s=186",
-      "official": true,
-      "quotes": [
-        "電壓：220伏特"
-      ]
-    },
-    {
-      "id": "vn",
-      "name": "中華民國外交部：越南國家資訊",
-      "url": "https://www.mofa.gov.tw/CountryInfo.aspx?CASN=5&n=5&sms=33&s=128",
-      "official": true,
-      "quotes": [
-        "電壓：220伏特"
-      ]
-    },
-    {
-      "id": "ph",
-      "name": "中華民國外交部：菲律賓國家資訊",
-      "url": "https://www.mofa.gov.tw/CountryInfo.aspx?CASN=5&n=5&sms=33&s=126",
-      "official": true,
-      "quotes": [
-        "電壓：220 V"
-      ]
-    },
-    {
-      "id": "id",
-      "name": "中華民國外交部：印尼國家資訊",
-      "url": "https://www.mofa.gov.tw/CountryInfo.aspx?CASN=5&n=5&sms=33&s=176",
-      "official": true,
-      "quotes": [
-        "電壓規格為220伏特，家電用品插頭為圓形雙頭狀"
-      ]
-    },
-    {
-      "id": "sg",
-      "name": "中華民國外交部：新加坡國家資訊",
-      "url": "https://www.mofa.gov.tw/CountryInfo.aspx?CASN=5&n=5&sms=33&s=71&tabs=6AEF94FEF5545E67",
-      "official": true,
-      "quotes": [
-        "220-240V, 50Hz，插座為3孔型"
-      ]
-    },
-    {
-      "id": "uk",
-      "name": "中華民國外交部：英國國家資訊",
-      "url": "https://www.mofa.gov.tw/CountryInfo.aspx?CASN=1&n=164&sms=33&s=88",
-      "official": true,
-      "quotes": [
-        "英國採用240伏特之電壓，插頭為三個平針型式"
-      ]
+     "type": "warn",
+     "text": "各航空公司可能另有容量或擺放規定，出發前到航空公司網站確認。",
+     "sources": [
+      "kia"
+     ]
     }
-  ],
-  "related": [
-    "taiwan-passport",
-    "japan-tax-free-refund",
-    "taiwan-duty-free",
-    "japan-payment"
-  ]
+   ]
+  },
+  {
+   "heading": "液體：怎麼裝",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "容器超過 100 毫升就放託運。",
+      "透明袋約長寬各 20 公分。",
+      "酒、罐頭、醃漬品含液體，超量也要託運。",
+      "空水壺、保溫瓶可以帶。"
+     ],
+     "sources": [
+      "caa"
+     ]
+    },
+    {
+     "type": "warn",
+     "text": "這份民航局問答集為 2007 年版本；各國轉機與航空公司可能另有規定。",
+     "sources": [
+      "caa"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "液體：例外",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "嬰兒奶品、食物及醫療所需液體超過限量時，通過安檢時向檢查人員口頭說明，同意後可帶上機。",
+     "sources": [
+      "caa"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "電壓插座：電壓表",
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "國家",
+      "電壓",
+      "插頭（外交部有註明者）"
+     ],
+     "rows": [
+      [
+       "日本",
+       "100V（東 50Hz、西 60Hz）",
+       "—"
+      ],
+      [
+       "美國",
+       "110V",
+       "—"
+      ],
+      [
+       "韓國",
+       "220V",
+       "—"
+      ],
+      [
+       "泰國",
+       "220V",
+       "—"
+      ],
+      [
+       "越南",
+       "220V",
+       "—"
+      ],
+      [
+       "菲律賓",
+       "220V",
+       "—"
+      ],
+      [
+       "印尼",
+       "220V",
+       "圓形雙頭"
+      ],
+      [
+       "新加坡",
+       "220–240V，50Hz",
+       "3 孔"
+      ],
+      [
+       "英國",
+       "240V",
+       "三個平針"
+      ]
+     ],
+     "sources": [
+      "jp",
+      "us",
+      "kr",
+      "th",
+      "vn",
+      "ph",
+      "id",
+      "sg",
+      "uk"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "「—」表示外交部頁面沒有寫插頭型式，不代表和台灣一樣。"
+    }
+   ]
+  },
+  {
+   "heading": "電壓插座：帶電器的提醒",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "吹風機、電熱類電器最容易因電壓不合而故障。",
+      "插頭形狀不同要帶轉接頭；轉接頭不會改變電壓。"
+     ]
+    },
+    {
+     "type": "warn",
+     "text": "外交部提醒：台灣帶到英國的電器，即使加裝變電器和轉接插頭，也容易故障。",
+     "sources": [
+      "uk"
+     ]
+    }
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "這是哪一天開始的？",
+   "a": "2026 年 4 月 8 日起。",
+   "sources": [
+    "kia"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "kia",
+   "name": "高雄國際航空站公告（轉述交通部民用航空局新規定）",
+   "url": "https://kol.kia.gov.tw/zh_tw/news/-%E9%87%8D%E8%A6%81%E5%85%AC%E5%91%8A-2026%E5%B9%B44%E6%9C%888%E6%97%A5%E8%B5%B7-%E6%97%85%E5%AE%A2%E6%90%AD%E6%A9%9F%E9%99%90%E5%B8%B6-2-%E5%80%8B%E8%A1%8C%E5%8B%95%E9%9B%BB%E6%BA%90%E4%B8%A6%E5%9A%B4%E7%A6%81%E6%A9%9F%E4%B8%8A%E4%BD%BF%E7%94%A8-22212285",
+   "official": true,
+   "quotes": [
+    "自 2026 年 4 月 8 日（週三）起，正式全面實施國際飛安新規定",
+    "每位旅客「限帶 2 個」行動電源",
+    "嚴禁放置於「託運行李」",
+    "嚴禁使用行動電源為電子產品供電，亦嚴禁在機上為行動電源充電",
+    "或以膠帶黏貼電極端子，或個別放入塑膠袋中",
+    "嚴禁將行動電源與硬幣、鑰匙等金屬物品混放",
+    "若標示模糊不清、損壞或有膨脹現象"
+   ]
+  },
+  {
+   "id": "caa",
+   "name": "交通部民用航空局：旅客隨身行李安檢措施問答集",
+   "url": "https://www.caa.gov.tw/FileAtt.ashx?lang=1&id=5445",
+   "official": true,
+   "quotes": [
+    "其體積不可超過100毫升",
+    "不超過1公升(1000c.c.)且可重複密封之透明塑膠袋內",
+    "每名旅客僅能攜帶1個",
+    "口頭說明係嬰兒食物"
+   ]
+  },
+  {
+   "id": "jp",
+   "name": "中華民國外交部：日本國家資訊",
+   "url": "https://www.mofa.gov.tw/CountryInfo.aspx?CASN=5&n=5&sms=33&s=142",
+   "official": true,
+   "quotes": [
+    "電壓：100V 〈東日本50Hz、西日本60Hz〉"
+   ]
+  },
+  {
+   "id": "us",
+   "name": "中華民國外交部：美國國家資訊",
+   "url": "https://www.mofa.gov.tw/CountryInfo.aspx?CASN=4&n=165&sms=33&s=63",
+   "official": true,
+   "quotes": [
+    "美國家庭電器電壓為 110 伏特"
+   ]
+  },
+  {
+   "id": "kr",
+   "name": "中華民國外交部：韓國國家資訊",
+   "url": "https://www.mofa.gov.tw/CountryInfo.aspx?CASN=5&n=5&sms=33&s=59",
+   "official": true,
+   "quotes": [
+    "電壓：220V"
+   ]
+  },
+  {
+   "id": "th",
+   "name": "中華民國外交部：泰國國家資訊",
+   "url": "https://www.mofa.gov.tw/CountryInfo.aspx?CASN=5&n=5&sms=33&s=186",
+   "official": true,
+   "quotes": [
+    "電壓：220伏特"
+   ]
+  },
+  {
+   "id": "vn",
+   "name": "中華民國外交部：越南國家資訊",
+   "url": "https://www.mofa.gov.tw/CountryInfo.aspx?CASN=5&n=5&sms=33&s=128",
+   "official": true,
+   "quotes": [
+    "電壓：220伏特"
+   ]
+  },
+  {
+   "id": "ph",
+   "name": "中華民國外交部：菲律賓國家資訊",
+   "url": "https://www.mofa.gov.tw/CountryInfo.aspx?CASN=5&n=5&sms=33&s=126",
+   "official": true,
+   "quotes": [
+    "電壓：220 V"
+   ]
+  },
+  {
+   "id": "id",
+   "name": "中華民國外交部：印尼國家資訊",
+   "url": "https://www.mofa.gov.tw/CountryInfo.aspx?CASN=5&n=5&sms=33&s=176",
+   "official": true,
+   "quotes": [
+    "電壓規格為220伏特，家電用品插頭為圓形雙頭狀"
+   ]
+  },
+  {
+   "id": "sg",
+   "name": "中華民國外交部：新加坡國家資訊",
+   "url": "https://www.mofa.gov.tw/CountryInfo.aspx?CASN=5&n=5&sms=33&s=71&tabs=6AEF94FEF5545E67",
+   "official": true,
+   "quotes": [
+    "220-240V, 50Hz，插座為3孔型"
+   ]
+  },
+  {
+   "id": "uk",
+   "name": "中華民國外交部：英國國家資訊",
+   "url": "https://www.mofa.gov.tw/CountryInfo.aspx?CASN=1&n=164&sms=33&s=88",
+   "official": true,
+   "quotes": [
+    "英國採用240伏特之電壓，插頭為三個平針型式"
+   ]
+  },
+  {
+   "id": "caa-dg",
+   "name": "交通部民用航空局：旅客及組員可攜帶或託運上機之危險物品表",
+   "url": "https://www.caa.gov.tw/FileAtt.ashx?lang=1&id=40591",
+   "official": true,
+   "quotes": [
+    "鋰離子電池：瓦特小時功率100瓦特小時",
+    "每個鋰離子電池之功率大於100瓦特小時但不超过160瓦特小時者，須經航空公司同意",
+    "符合限制第3點及第4點規定之備用鋰電池，每人攜帶數量不超過2個。"
+   ]
+  },
+  {
+   "id": "eva",
+   "name": "長榮航空：行李注意事項—電子裝置及鋰電池",
+   "url": "https://www.evaair.com/zh-tw/fly-prepare/baggage/additional-baggage-information/restrictions/",
+   "official": true,
+   "quotes": [
+    "自2027年1月1日起，每個行動電源不得超過100Wh / 2g，超過者禁止攜帶。"
+   ]
+  }
+ ],
+ "related": [
+  "taiwan-passport",
+  "japan-tax-free-refund",
+  "taiwan-duty-free",
+  "japan-payment"
+ ]
 }

@@ -1,5 +1,5 @@
 {
- "source": "f599247fbef84a45",
+ "source": "d779cd01793942fa",
  "text": [
   "Dongman Trail: 7.7 km long, difficulty 2, highest point 1130 metres, one day",
   "From the Forestry and Nature Conservation Agency website: Dongman Trail: location, length, difficulty grade, highest and lowest elevation, surface, planned duration, best time to visit, whether vehicles may enter and mountain-entry control.",
@@ -38,16 +38,14 @@
   "yes",
   "Mountain-entry control",
   "no",
-  "How long is the Dongman Trail?",
-  "The website says 7.7 km, planned duration one day.",
-  "How hard is it?",
-  "The website's difficulty grade is 2 and the highest point is 1130 metres.",
-  "Can a car drive in?",
-  "The website says whether cars may enter: yes.",
-  "When is the best time to go?",
-  "The website gives the best time to visit as: suitable in every season.",
-  "Who manages it?",
-  "The Hsinchu Branch.",
+  "Where is Dongman Trail located, and how long is the hike?",
+  "Dongman Trail is in Fuxing District, Taoyuan; Sanxia District, New Taipei, spanning 7.7 km with a planned duration of 1 day.",
+  "What are the difficulty grade, elevation range and trail surface of Dongman Trail?",
+  "Dongman Trail carries difficulty grade 2, climbs between 500 metres and 1130 metres, and features a dirt path, boardwalk and wooden steps.",
+  "Can passenger cars or tour buses reach the Dongman Trail trailhead?",
+  "According to the Hsinchu Branch listing for Dongman Trail, Passenger cars, medium tour buses and large tour buses may all enter (watch mountain road width and parking).",
+  "When is the best season to hike Dongman Trail, and is a mountain permit needed?",
+  "Dongman Trail is suitable year-round across all seasons; managed by the Forestry and Nature Conservation Agency Hsinchu Branch, no mountain entry permit is required per the official page.",
   "Forestry and Nature Conservation Agency: Dongman Trail"
  ]
 }

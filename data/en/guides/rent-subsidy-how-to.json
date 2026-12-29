@@ -1,14 +1,23 @@
 {
- "source": "f6a5136b3862c5f9",
+ "source": "76b256f2b68a7e8f",
  "text": [
-  "Renting in Taiwan: rent subsidy, deposits and ending a lease",
-  "Who gets the rent subsidy, the deposit cap, repairs and leaving a lease early.",
-  "No household member owns a home.",
-  "Average monthly income per person below 3 times the local minimum living expense.",
-  "Taipei's three caps: NT$8,000, 5,000 and 3,000.",
-  "Deposit cap: 2 months of total rent.",
-  "Repairs are generally the landlord's.",
-  "Tenants can end early in set cases.",
+  "Taiwan rent subsidy 2027: household registration, income rules, deposits and ending a lease",
+  "Does Taiwan’s central rent subsidy require moving your household registration or landlord consent? Explains ROC nationality rules, income thresholds by rental location, 2027 (ROC 116) filing dates, the 2-month deposit cap and early lease termination.",
+  "Nationality and registration: applicants must be adult Republic of China (Taiwan) nationals with household registration in Taiwan (special rules apply to certain minors); foreign nationals without ROC nationality and domestic household registration are not eligible under this program.",
+  "Household registration vs rental address: you do not need to move your household registration to the rented home, but both the 3x minimum living expense income cap and the monthly subsidy tier follow the city or county where the rented home is located.",
+  "No landlord consent letter needed: the rules require only your lease and bank account proof (no paper application form if applying online).",
+  "2027 (ROC 116) schedule: the National Land Management Agency set the 2027 application window from 9:00 a.m. on January 1 to 5:00 p.m. on December 31, 2027 (planned quota: 740,000 households). Existing recipients are carried over automatically without reapplying, and newlywed or minor-child families qualify up to 3.5 times the minimum living expense.",
+  "Tenant rights: security deposits are capped at 2 months of rent; repairs are generally the landlord’s responsibility, and tenants may terminate early on statutory grounds with 30 days’ written notice.",
+  "Key questions: registration, landlord consent and 2027 (ROC 116) filing schedule",
+  "Question",
+  "Official rule",
+  "Must I move my household registration to the rental address?",
+  "No household-registration move is required; however, both the income limit (3 times the minimum living expense, or 3.5 times for newlywed or minor-child households in ROC 116/2027) and the monthly subsidy tier follow the rental property’s city or county.",
+  "Do I need a consent letter from my landlord?",
+  "No landlord consent letter is required; submit the application (waived online), fixed-term lease copy or e-lease, and bank account proof.",
+  "When does the 2027 (ROC 116) round open, and how do existing households renew?",
+  "Per the NLMA notice dated October 13, 2026 (ROC 115), applications run from 09:00 on January 1, 2027 to 17:00 on December 31, 2027 (740,000 households). Existing recipients are carried over automatically and only need to upload a valid 2027 lease within 3 months after their current lease expires.",
+  "NowGist’s rent subsidy estimator currently uses the 2026 (ROC 115) general tables for reference. Before applying for 2027 (ROC 116), verify the announced district tables, ROC 114/115 (2025/2026) income reference rules, and the 3.5x household threshold.",
   "Rent subsidy: Who can apply",
   "Adult nationals with household registration in Taiwan (some minors in special cases).",
   "No household member owns a home.",
@@ -59,6 +68,7 @@
   "Can a tenant just move out?",
   "Outside these grounds, follow the lease.",
   "NT$30 billion central rent subsidy programme rules (published by Taichung City)",
-  "Laws and Regulations Database: Rental Housing Market Development and Regulation Act"
+  "Laws and Regulations Database: Rental Housing Market Development and Regulation Act",
+  "National Land Management Agency: 2027 (ROC 116) central rent subsidy operating guidelines (October 13, 2026 Notice No. 1151195952)"
  ]
 }

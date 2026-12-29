@@ -1,5 +1,5 @@
 {
- "source": "ec3bc5e2170769b8",
+ "source": "d90ac9f5e2b90f6a",
  "text": [
   "Hemlock Forest Nature Trail: 1.3 km long, difficulty 2, highest point 2180 metres, half a day",
   "From the Forestry and Nature Conservation Agency website: Hemlock Forest Nature Trail: location, length, difficulty grade, highest and lowest elevation, surface, planned duration, best time to visit, whether vehicles may enter and mountain-entry control.",
@@ -38,16 +38,14 @@
   "no",
   "Mountain-entry control",
   "no",
-  "How long is the Hemlock Forest Nature Trail?",
-  "The website says 1.3 km, planned duration half a day.",
-  "How hard is it?",
-  "The website's difficulty grade is 2 and the highest point is 2180 metres.",
-  "Can a car drive in?",
-  "The website says whether cars may enter: no.",
-  "When is the best time to go?",
-  "The website gives the best time to visit as: suitable in every season.",
-  "Who manages it?",
-  "The Yilan Branch.",
+  "Where is Hemlock Forest Nature Trail located, and how long is the hike?",
+  "Hemlock Forest Nature Trail is in Nan'ao Township, Yilan County, spanning 1.3 km with a planned duration of half a day.",
+  "What are the difficulty grade, elevation range and trail surface of Hemlock Forest Nature Trail?",
+  "Hemlock Forest Nature Trail carries difficulty grade 2, climbs between 2000 metres and 2180 metres, and features a boardwalk, dirt-and-stone road and steps.",
+  "Can passenger cars or tour buses reach the Hemlock Forest Nature Trail trailhead?",
+  "According to the Yilan Branch listing for Hemlock Forest Nature Trail, Passenger cars, medium tour buses and large tour buses cannot enter directly, so plan ahead via access roads or shuttles.",
+  "When is the best season to hike Hemlock Forest Nature Trail, and is a mountain permit needed?",
+  "Hemlock Forest Nature Trail is suitable year-round across all seasons; managed by the Forestry and Nature Conservation Agency Yilan Branch, no mountain entry permit is required per the official page.",
   "Forestry and Nature Conservation Agency: Hemlock Forest Nature Trail"
  ]
 }

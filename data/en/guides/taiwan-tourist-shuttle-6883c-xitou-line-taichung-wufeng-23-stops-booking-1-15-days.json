@@ -1,10 +1,10 @@
 {
- "source": "4f25b21441274c24",
+ "source": "380563486a923ccd",
  "text": [
   "Taiwan Tourist Shuttle 6883C Xitou Line (from Taichung via Wufeng): 23 stops, booking 1 to 15 days ahead",
   "From the Tourism Administration's Taiwan Tourist Shuttle website: the 6883C Xitou Line via Wufeng's introduction, 23 stops, fare box, booking window and telephone.",
   "The 6883C Xitou Line leaves Taichung Transfer Center and goes via Wufeng to Xitou, with 23 stops.",
-  "The fare box shows $178 full and $89 half (the unit is labelled per kilometre); cash fares get no change.",
+  "Distance-based per official schedule (overview \"$178/km\" is mislabeled): Taichung to Xitou shows NT$178 adult / NT$89 half in the cash matrix (header note says NT$173); exact cash only.",
   "The website says seats can be reserved on Nantou Holiday 1 to 15 days before departure.",
   "The route links Taichung Ganchen Station and Dali and Wufeng districts.",
   "The enquiry telephone is Nantou Bus.",
@@ -13,7 +13,7 @@
   "Stops",
   "The stops listed on the website, in order, are: 1 Taichung Transfer Center, 2 Third Market, 3 Provincial Farmers' Association, 4 Dali Ren-Ai Hospital, 5 Qingnian Senior High School, 6 Wufeng Agricultural and Industrial Vocational High School, 7 Wufeng, 8 Provincial Assembly, 9 Chelungpu Fault Preservation Park, 10 Zhushan Interchange, 11 Zhushan Industrial Zone, 12 Chuxiang, 13 Zhongxing Tea Garden, 14 Luzhang, 15 Lugu Township Farmers' Association, 16 Guangxing (Nantou), 17 Neihu, 18 Neihu Elementary School, 19 Bengkanding, 20 Wankeng, 21 Midi, 22 Lower Xitou, 23 Xitou.",
   "Fares and tickets",
-  "The fare box shows $178 full and $89 half, with the unit labelled per kilometre.",
+  "Distance-based fare (not NT$178/km): Taichung Transit Center to Xitou is NT$178 adult / NT$89 half in the cash matrix (header note states NT$173; \"/km\" on the overview card is mislabeled).",
   "Cash fares get no change.",
   "Seats can be reserved on Nantou Holiday 1 to 15 days before departure.",
   "Telephones",
@@ -24,10 +24,11 @@
   "Taichung Transfer Center via Wufeng to Xitou, 23 stops.",
   "How far ahead can I book?",
   "The website says 1 to 15 days before departure.",
-  "How do I read the fare?",
-  "The fare box shows $178 full and $89 half, unit labelled per kilometre.",
+  "Does Route 6883C (via Wufeng) really charge NT$178/km, and what is the single fare?",
+  "No—it is a distance-based single trip, listed at NT$178 adult / NT$89 half in the fare matrix (header note says NT$173; \"/km\" is a display error).",
   "What is the telephone?",
   "Nantou Bus 049-2984031.",
-  "Tourism Administration Taiwan Tourist Shuttle: 6883C Xitou Line"
+  "Tourism Administration Taiwan Tourist Shuttle: 6883C Xitou Line",
+  "Tourism Administration Taiwan Tourist Shuttle: Route 6883C Timetable & Fare Schedule"
  ]
 }

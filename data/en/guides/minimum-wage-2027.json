@@ -1,11 +1,11 @@
 {
- "source": "299da77e82610c54",
+ "source": "c940bbb7b966cc99",
  "text": [
   "Taiwan minimum wage 2027: NT$30,900 a month and NT$205 an hour from January 1",
-  "From January 1, 2027, the monthly minimum wage rises from NT$29,500 to NT$30,900 and the hourly one from NT$196 to NT$205; the first insured salary grade moves with it.",
-  "From 1/1/2027 the monthly minimum is NT$30,900, NT$1,400 more than NT$29,500.",
-  "The hourly minimum is NT$205, up from NT$196.",
-  "The first grade of labour and occupational accident insurance salary becomes NT$30,900.",
+  "Through December 31, 2026, Taiwan’s minimum wage is NT$29,500 per month and NT$196 per hour; from January 1, 2027 (ROC year 116), it rises to NT$30,900 per month and NT$205 per hour, with the lowest labor and NHI insured salary tiers adjusting accordingly.",
+  "From January 1, 2027, the minimum monthly wage is NT$30,900—up NT$1,400 from NT$29,500 in 2026 (the old rate still applies through December 31, 2026).",
+  "From January 1, 2027, the minimum hourly wage is NT$205, up from NT$196.",
+  "Tier 1 for labor insurance, occupational accident insurance, and NHI insured salary tables adjusts to NT$30,900.",
   "The Bureau of Labor Insurance adjusts full-time workers insured below NT$30,900.",
   "Before and after",
   "Item",
@@ -19,7 +19,7 @@
   "NT$205",
   "The monthly rise is 4.745%.",
   "Insured salary grades move too",
-  "From January 1, 2027, the first grade of the labour insurance salary table is NT$30,900 and the old grade 2 of NT$30,300 is removed.",
+  "From January 1, 2027 (ROC 116), Tier 1 of the labor insurance salary table becomes NT$30,900 and the former Tier 2 (NT$30,300) is removed; under Article 19 of the National Health Insurance Act, the NHI table’s lower floor also matches the statutory minimum wage at NT$30,900.",
   "At an insured salary of NT$30,900 an employee pays NT$804 a month for labour and employment insurance.",
   "In 2026 at an insured salary of NT$30,300 it was NT$758.",
   "What to check on payday",
@@ -39,6 +39,7 @@
   "Bureau of Labor Insurance: 2027 salary grade table and rate notice",
   "Bureau of Labor Insurance: labour and employment insurance premium shares (from 2027)",
   "Bureau of Labor Insurance: labour and employment insurance premium shares (from 2026)",
-  "Laws and Regulations Database: Labor Standards Act"
+  "Laws and Regulations Database: Labor Standards Act",
+  "Laws & Regulations Database: National Health Insurance Act"
  ]
 }

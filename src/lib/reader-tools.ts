@@ -44,7 +44,7 @@ export function nextSteps(slug: string, subsidy = false): string[] {
   if (/holidays-2027|leave-planning|holiday-japan/.test(slug)) return ['leave-planner','annual-leave','trip-planner'];
   if (/japan-tax-free|visit-japan|japan-pre-departure/.test(slug)) return ['japan-refund','taiwan-customs','trip-planner'];
   if (/atm-abroad|japan-payment|credit-card-foreign/.test(slug)) return ['atm-fees','japan-refund'];
-  if (/taiwan-duty-free|taiwan-egate|taiwan-cash-limit|customs|power-bank-on-planes|taiwan-passport|thailand-arrival|korea-e-arrival|southeast-asia-visas|europe-ees|travel-insurance-types|china-travel-permit|bali-rules|europe-vat|china-mobile-pay/.test(slug)) return ['trip-planner','taiwan-customs'];
+  if (/taiwan-duty-free|taiwan-egate|taiwan-cash-limit|customs|power-bank-on-planes|taiwan-passport|lost-passport-abroad|thailand-arrival|korea-e-arrival|southeast-asia-visas|europe-ees|travel-insurance-types|china-travel-permit|bali-rules|europe-vat|china-mobile-pay/.test(slug)) return ['trip-planner','taiwan-customs'];
   if (/unemploy|laid-off|reemployment|severance|dismissal|resign-notice|unpaid-wage/.test(slug)) return ['severance', 'unemployment-benefit', 'laid-off', 'annual-leave'];
   if (/overtime|leave-planning|taiwan-leave-days|holidays-2027/.test(slug)) return ['annual-leave', 'overtime'];
   if (/home-loan|housing-loan/.test(slug)) return ['loan', 'check'];

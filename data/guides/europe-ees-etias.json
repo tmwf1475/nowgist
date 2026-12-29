@@ -1,240 +1,332 @@
 {
-  "slug": "europe-ees-etias",
-  "title": "歐洲入境攻略：EES、ETIAS、申根 90/180 與食品禁令",
-  "description": "申根區入境新系統 EES 與 ETIAS、停留天數怎麼算、能帶什麼食物，含英國食品規定。",
-  "region": "歐洲",
-  "topic": "entry",
-  "checked": "2026-12-14",
-  "summary": [
-    "EES（出入境系統）自 2026 年 4 月 10 日起在使用該系統的歐洲國家外部邊境全面運作。",
-    "任何連續 180 天內，停留合計最多 90 天。",
-    "從台灣飛歐洲：不可帶任何肉類或乳製品。",
-    "從台灣入境英國，不要帶肉品和乳製品。"
-  ],
-  "sections": [
+ "slug": "europe-ees-etias",
+ "title": "申根 90 天怎麼算？EES、ETIAS 上路時間與英國肉鬆泡麵規定",
+ "description": "2026 年 4 月 10 日起申根 EES 已全面運作，ETIAS 尚未啟用不收申請。整理申根 180 天內最多 90 天算法與官方計算器，以及歐盟與英國（大不列顛／北愛爾蘭）肉品乳製品禁令。",
+ "region": "歐洲",
+ "topic": "entry",
+ "checked": "2026-12-29",
+ "summary": [
+  "EES（出入境系統）自 2026 年 4 月 10 日起已於使用該系統的歐洲國家外部邊境全面運作；未滿 12 歲兒童不掃指紋。",
+  "ETIAS 目前尚未啟用、不收任何申請（啟用後費用 20 歐元），請勿在代辦網站付費。",
+  "申根免簽算法為任何連續 180 天內停留合計最多 90 天，可用歐盟執委會官方短期停留計算器核對。",
+  "從台灣入境歐盟或英國（大不列顛與北愛爾蘭），不得攜帶肉類或乳製品（包含肉鬆、肉乾、含肉泡麵調理包）。"
+ ],
+ "sections": [
+  {
+   "heading": "EES 與 ETIAS：EES：現在就適用",
+   "blocks": [
     {
-      "heading": "EES 與 ETIAS：EES：現在就適用",
-      "blocks": [
-        {
-          "type": "p",
-          "text": "2026 年 4 月 10 日起，EES 全面運作。免簽旅客的生物資料（臉部影像與 4 枚指紋）會登錄在系統中，目前未滿 12 歲兒童不掃指紋。",
-          "sources": [
-            "ees"
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "EES 與 ETIAS：ETIAS：還沒開始",
-      "blocks": [
-        {
-          "type": "p",
-          "text": "ETIAS 是免簽旅客入境 30 個歐洲國家前要取得的旅行許可，台灣在需要 ETIAS 的名單上。",
-          "sources": [
-            "etias",
-            "who"
-          ]
-        },
-        {
-          "type": "table",
-          "head": [
-            "項目",
-            "公告內容"
-          ],
-          "rows": [
-            [
-              "目前狀態",
-              "尚未啟用，不收申請"
-            ],
-            [
-              "費用（啟用後）",
-              "20 歐元"
-            ],
-            [
-              "停留",
-              "最多 90 天"
-            ]
-          ],
-          "sources": [
-            "etias"
-          ]
-        },
-        {
-          "type": "warn",
-          "text": "現在任何「代辦 ETIAS」的網站都不是真的可以申請。",
-          "sources": [
-            "etias"
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "停留天數：怎麼理解",
-      "blocks": [
-        {
-          "type": "p",
-          "text": "看的是「往回推 180 天」的期間裡，你在申根區總共待了幾天，不能超過 90 天。",
-          "sources": [
-            "ec"
-          ]
-        },
-        {
-          "type": "p",
-          "text": "歐盟官方計算器有兩種用法：檢查目前或過去的停留是否合規，以及估算某天入境最多能待多久。",
-          "sources": [
-            "ec"
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "停留天數：注意",
-      "blocks": [
-        {
-          "type": "warn",
-          "text": "如果你的簽證貼紙上核准停留少於 90 天，以貼紙為準，不要用這個計算器。",
-          "sources": [
-            "ec"
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "歐盟入境攜帶：食物",
-      "blocks": [
-        {
-          "type": "p",
-          "text": "歐盟 Your Europe：從非歐盟國家入境，不得攜帶任何肉類或乳製品；可限量帶蔬果、蛋、蛋製品與蜂蜜。",
-          "sources": [
-            "food"
-          ]
-        },
-        {
-          "type": "warn",
-          "text": "肉鬆、肉乾、含肉泡麵調理包這類食品出發前就不要放進行李。"
-        }
-      ]
-    },
-    {
-      "heading": "歐盟入境攜帶：現金",
-      "blocks": [
-        {
-          "type": "p",
-          "text": "出入歐盟時攜帶 10,000 歐元以上現金（或等值其他貨幣、債券、股票、旅行支票），必須填寫現金申報表。",
-          "sources": [
-            "cash"
-          ]
-        },
-        {
-          "type": "p",
-          "text": "各成員國可能另有規定，不足 1 萬歐元但有犯罪疑慮時，主管機關也可處置。",
-          "sources": [
-            "cash"
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "英國食品規定",
-      "blocks": [
-        {
-          "type": "p",
-          "text": "GOV.UK 禁止與限制物品頁：禁止從大多數非歐盟國家帶肉類與乳製品作個人用途；部分食品與植物另有限制。",
-          "sources": [
-            "gov"
-          ]
-        },
-        {
-          "type": "warn",
-          "text": "規定會因動物疫情調整，出發前再查一次。",
-          "sources": [
-            "gov"
-          ]
-        }
-      ]
+     "type": "p",
+     "text": "2026 年 4 月 10 日起，EES 全面運作。免簽旅客的生物資料（臉部影像與 4 枚指紋）會登錄在系統中，目前未滿 12 歲兒童不掃指紋。",
+     "sources": [
+      "ees"
+     ]
     }
-  ],
-  "faq": [],
-  "sources": [
+   ]
+  },
+  {
+   "heading": "EES 與 ETIAS：ETIAS：還沒開始",
+   "blocks": [
     {
-      "id": "ees",
-      "name": "歐盟：EES 常見問答",
-      "url": "https://travel-europe.europa.eu/ees/faqs-about-ees_en",
-      "official": true,
-      "quotes": [
-        "From 10 April 2026, the EES is fully operational at all external border crossing points",
-        "the system will store 4 of your fingerprints and your facial image",
-        "the fingerprints of children below 12 years old are not scanned"
-      ]
+     "type": "p",
+     "text": "ETIAS 是免簽旅客入境 30 個歐洲國家前要取得的旅行許可，台灣在需要 ETIAS 的名單上。",
+     "sources": [
+      "etias",
+      "who"
+     ]
     },
     {
-      "id": "etias",
-      "name": "歐盟：ETIAS 官方網站",
-      "url": "https://travel-europe.europa.eu/etias_en",
-      "official": true,
-      "quotes": [
-        "ETIAS is the new travel authorisation for visa-exempt travellers to enter 30 European countries",
-        "ETIAS is currently not in operation and no applications for travel authorisations are collected at this point",
-        "The European Union will inform about the specific date for the start of ETIAS several months prior to its launch",
-        "Pay EUR 20 application fee",
-        "Stay for up to 90 days"
+     "type": "table",
+     "head": [
+      "項目",
+      "公告內容"
+     ],
+     "rows": [
+      [
+       "目前狀態",
+       "尚未啟用，不收申請"
+      ],
+      [
+       "費用（啟用後）",
+       "20 歐元"
+      ],
+      [
+       "停留",
+       "最多 90 天"
       ]
+     ],
+     "sources": [
+      "etias"
+     ]
     },
     {
-      "id": "who",
-      "name": "歐盟：誰需要申請 ETIAS",
-      "url": "https://travel-europe.europa.eu/etias/who-should-apply_en",
-      "official": true,
-      "quotes": [
-        "Taiwan"
-      ]
-    },
-    {
-      "id": "ec",
-      "name": "歐盟執委會：短期停留計算器",
-      "url": "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/short-stay-calculator_en",
-      "official": true,
-      "quotes": [
-        "maximum of 90 days within any 180-day period",
-        "If you hold an EU residence permit or long-stay visa, you are not subject to the 90/180-day rule",
-        "If it is shorter than 90 days, don’t use this calculator"
-      ]
-    },
-    {
-      "id": "food",
-      "name": "歐盟 Your Europe：攜帶動物產品、食物與植物",
-      "url": "https://europa.eu/youreurope/citizens/travel/carry/meat-dairy-animal/index_en.htm",
-      "official": true,
-      "quotes": [
-        "If you travel to the EU from a non-EU country, you are not allowed to bring any meat or dairy products with you",
-        "a limited quantity of fruit and vegetables as well as eggs, egg products and honey"
-      ]
-    },
-    {
-      "id": "cash",
-      "name": "歐盟執委會：現金管制",
-      "url": "https://taxation-customs.ec.europa.eu/customs/prohibitions-restrictions/eu-cash-controls_en",
-      "official": true,
-      "quotes": [
-        "All travellers entering or leaving EU territory with EUR 10 000 or more in cash",
-        "authorised to act upon amounts lower than EUR 10 000"
-      ]
-    },
-    {
-      "id": "gov",
-      "name": "GOV.UK：Banned and restricted goods",
-      "url": "https://www.gov.uk/bringing-goods-into-uk-personal-use/banned-and-restricted-goods",
-      "official": true,
-      "quotes": [
-        "personal imports of meat and dairy products from most non-EU countries",
-        "Some food and plant products are also res"
-      ]
+     "type": "warn",
+     "text": "現在任何「代辦 ETIAS」的網站都不是真的可以申請。",
+     "sources": [
+      "etias"
+     ]
     }
-  ],
-  "related": [
-    "uk-eta",
-    "taiwan-passport",
-    "power-bank-on-planes",
-    "europe-vat-refund"
-  ]
+   ]
+  },
+  {
+   "heading": "停留天數：怎麼理解",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "看的是「往回推 180 天」的期間裡，你在申根區總共待了幾天，不能超過 90 天。",
+     "sources": [
+      "ec"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "歐盟執委會官方短期停留計算器（home-affairs.ec.europa.eu 短期停留計算器頁面）有兩種用法：檢查目前或過去的停留是否符合 180 天內不超過 90 天，以及估算某天入境最多能待多久。",
+     "sources": [
+      "ec"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "停留天數：注意",
+   "blocks": [
+    {
+     "type": "warn",
+     "text": "如果你的簽證貼紙上核准停留少於 90 天，以貼紙為準，不要用這個計算器。",
+     "sources": [
+      "ec"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "歐盟入境攜帶：食物",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "歐盟 Your Europe：從非歐盟國家入境，不得攜帶任何肉類或乳製品；可限量帶蔬果、蛋、蛋製品與蜂蜜。",
+     "sources": [
+      "food"
+     ]
+    },
+    {
+     "type": "warn",
+     "text": "肉鬆、肉乾、含肉泡麵調理包這類食品出發前就不要放進行李。"
+    }
+   ]
+  },
+  {
+   "heading": "歐盟入境攜帶：現金",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "出入歐盟時攜帶 10,000 歐元以上現金（或等值其他貨幣、債券、股票、旅行支票），必須填寫現金申報表。",
+     "sources": [
+      "cash"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "各成員國可能另有規定，不足 1 萬歐元但有犯罪疑慮時，主管機關也可處置。",
+     "sources": [
+      "cash"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "英國食品規定：肉品乳製品禁令與大不列顛／北愛爾蘭差異",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "英國政府（GOV.UK）明確禁止旅客從大多數非歐盟國家攜帶肉類與乳製品供個人使用；台灣飛英國（包含肉鬆、肉乾、肉類罐頭、含肉泡麵與鮮乳乳酪製品）均屬禁止或高風險查扣範圍，建議出發前不要帶肉品與乳製品。",
+     "sources": [
+      "gov"
+     ]
+    },
+    {
+     "type": "table",
+     "head": [
+      "入境地區",
+      "自台灣等非歐盟國家攜帶食品規定",
+      "其他個人物品免稅額"
+     ],
+     "rows": [
+      [
+       "大不列顛（英格蘭、蘇格蘭、威爾斯）",
+       "禁止個人攜帶大多數非歐盟國家肉類與乳製品；非歐盟種植之部分食品與植物亦受限制（須無病蟲害且自用）",
+       "其他商品總值上限 390 英鎊（私人飛機／船 270 英鎊）"
+      ],
+      [
+       "北愛爾蘭（自非歐盟入境）",
+       "與大不列顛相同受非歐盟動植物產品禁止與限制規範；另若自歐盟入境北愛爾蘭適用歐盟內部個人攜帶規則",
+       "自非歐盟入境其他商品上限 390 英鎊（私人飛機／船 270 英鎊）"
+      ]
+     ],
+     "sources": [
+      "gov",
+      "gb",
+      "ni"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "部分食品、保健品、異國皮革或木製紀念品若含《瀕危野生動植物種國際貿易公約》（CITES）物種，入境英國前還須申請 CITES 許可證。",
+     "sources": [
+      "gov"
+     ]
+    },
+    {
+     "type": "warn",
+     "text": "英國肉品與植物檢疫規定會隨動物疫情動態調整（例如偶發口蹄疫或非洲豬瘟強化管制），出發前請再確認 GOV.UK 最新清單；違規未申報將被海關沒收。",
+     "sources": [
+      "gov"
+     ]
+    }
+   ]
+  }
+ ],
+ "faq": [],
+ "sources": [
+  {
+   "id": "ees",
+   "name": "歐盟：EES 常見問答",
+   "url": "https://travel-europe.europa.eu/ees/faqs-about-ees_en",
+   "official": true,
+   "quotes": [
+    "From 10 April 2026, the EES is fully operational at all external border crossing points",
+    "the system will store 4 of your fingerprints and your facial image",
+    "the fingerprints of children below 12 years old are not scanned"
+   ]
+  },
+  {
+   "id": "etias",
+   "name": "歐盟：ETIAS 官方網站",
+   "url": "https://travel-europe.europa.eu/etias_en",
+   "official": true,
+   "quotes": [
+    "ETIAS is the new travel authorisation for visa-exempt travellers to enter 30 European countries",
+    "ETIAS is currently not in operation and no applications for travel authorisations are collected at this point",
+    "The European Union will inform about the specific date for the start of ETIAS several months prior to its launch",
+    "Pay EUR 20 application fee",
+    "Stay for up to 90 days"
+   ]
+  },
+  {
+   "id": "who",
+   "name": "歐盟：誰需要申請 ETIAS",
+   "url": "https://travel-europe.europa.eu/etias/who-should-apply_en",
+   "official": true,
+   "quotes": [
+    "Taiwan"
+   ]
+  },
+  {
+   "id": "ec",
+   "name": "歐盟執委會：短期停留計算器",
+   "url": "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/short-stay-calculator_en",
+   "official": true,
+   "quotes": [
+    "maximum of 90 days within any 180-day period",
+    "If you hold an EU residence permit or long-stay visa, you are not subject to the 90/180-day rule",
+    "If it is shorter than 90 days, don’t use this calculator"
+   ]
+  },
+  {
+   "id": "food",
+   "name": "歐盟 Your Europe：攜帶動物產品、食物與植物",
+   "url": "https://europa.eu/youreurope/citizens/travel/carry/meat-dairy-animal/index_en.htm",
+   "official": true,
+   "quotes": [
+    "If you travel to the EU from a non-EU country, you are not allowed to bring any meat or dairy products with you",
+    "a limited quantity of fruit and vegetables as well as eggs, egg products and honey"
+   ]
+  },
+  {
+   "id": "cash",
+   "name": "歐盟執委會：現金管制",
+   "url": "https://taxation-customs.ec.europa.eu/customs/prohibitions-restrictions/eu-cash-controls_en",
+   "official": true,
+   "quotes": [
+    "All travellers entering or leaving EU territory with EUR 10 000 or more in cash",
+    "authorised to act upon amounts lower than EUR 10 000"
+   ]
+  },
+  {
+   "id": "gov",
+   "name": "GOV.UK：Banned and restricted goods",
+   "url": "https://www.gov.uk/bringing-goods-into-uk-personal-use/banned-and-restricted-goods",
+   "official": true,
+   "quotes": [
+    "personal imports of meat and dairy products from most non-EU countries",
+    "Some food and plant products are also res",
+    "Some food and plant products are also restricted if they: are not free from pests and diseases, are not for your own use, were not grown in the EU",
+    "You may need to apply for a permit or certificate if you’re bringing items protected by the Convention on International Trade in Endangered Species of Wild Fauna and Flora (CITES) into the UK.",
+    "Some food and plant products are also restricted if they: are not free from pests and diseases, are not for your own use, were not grown in the EU",
+    "You may need to apply for a permit or certificate if you’re bringing items protected by the Convention on International Trade in Endangered Species of Wild Fauna and Flora (CITES) into the UK.",
+    "Some food and plant products are also restricted if they: are not free from pests and diseases, are not for your own use, were not grown in the EU",
+    "You may need to apply for a permit or certificate if you’re bringing items protected by the Convention on International Trade in Endangered Species of Wild Fauna and Flora (CITES) into the UK."
+   ]
+  },
+  {
+   "id": "gb",
+   "name": "GOV.UK：攜帶個人物品入境大不列顛（英格蘭、蘇格蘭、威爾斯）",
+   "url": "https://www.gov.uk/bringing-goods-into-uk-personal-use/arriving-in-Great-Britain",
+   "official": true,
+   "quotes": [
+    "You can bring in other goods worth up to £390 (or up to £270 if you arrive by private plane or boat)."
+   ]
+  },
+  {
+   "id": "ni",
+   "name": "GOV.UK：攜帶個人物品入境北愛爾蘭",
+   "url": "https://www.gov.uk/bringing-goods-into-uk-personal-use/arriving-in-northern-ireland",
+   "official": true,
+   "quotes": [
+    "The rules and your allowances for Northern Ireland depend on whether you’re travelling from the European Union (EU) or another country."
+   ]
+  },
+  {
+   "id": "gb",
+   "name": "GOV.UK：攜帶個人物品入境大不列顛（英格蘭、蘇格蘭、威爾斯）",
+   "url": "https://www.gov.uk/bringing-goods-into-uk-personal-use/arriving-in-Great-Britain",
+   "official": true,
+   "quotes": [
+    "You can bring in other goods worth up to £390 (or up to £270 if you arrive by private plane or boat)."
+   ]
+  },
+  {
+   "id": "ni",
+   "name": "GOV.UK：攜帶個人物品入境北愛爾蘭",
+   "url": "https://www.gov.uk/bringing-goods-into-uk-personal-use/arriving-in-northern-ireland",
+   "official": true,
+   "quotes": [
+    "The rules and your allowances for Northern Ireland depend on whether you’re travelling from the European Union (EU) or another country."
+   ]
+  },
+  {
+   "id": "gb",
+   "name": "GOV.UK：攜帶個人物品入境大不列顛（英格蘭、蘇格蘭、威爾斯）",
+   "url": "https://www.gov.uk/bringing-goods-into-uk-personal-use/arriving-in-Great-Britain",
+   "official": true,
+   "quotes": [
+    "You can bring in other goods worth up to £390 (or up to £270 if you arrive by private plane or boat)."
+   ]
+  },
+  {
+   "id": "ni",
+   "name": "GOV.UK：攜帶個人物品入境北愛爾蘭",
+   "url": "https://www.gov.uk/bringing-goods-into-uk-personal-use/arriving-in-northern-ireland",
+   "official": true,
+   "quotes": [
+    "The rules and your allowances for Northern Ireland depend on whether you’re travelling from the European Union (EU) or another country."
+   ]
+  }
+ ],
+ "related": [
+  "uk-eta",
+  "taiwan-passport",
+  "power-bank-on-planes",
+  "europe-vat-refund"
+ ]
 }

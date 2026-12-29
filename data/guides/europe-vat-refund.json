@@ -1,259 +1,326 @@
 {
-  "slug": "europe-vat-refund",
-  "title": "歐洲花費攻略：退稅、城市稅與瑞士現金",
-  "description": "歐洲購物退稅、巴黎住宿稅、威尼斯進城費與瑞士用錢習慣。",
-  "region": "歐洲",
-  "topic": "money",
-  "checked": "2026-12-16",
-  "summary": [
-    "限住在歐盟以外的旅客，商品為自己或家人使用。",
-    "依星級按每人每晚計。",
-    "2026 年度的收費期已結束。",
-    "金額沒有上限，不必主動申報。"
-  ],
-  "sections": [
+ "slug": "europe-vat-refund",
+ "title": "歐洲退稅在哪一站辦？多國轉機離境地、巴黎住宿稅與瑞士現金規定",
+ "description": "歐盟退稅須於購買後 3 個月內帶商品出境：手提退稅品在最後離開歐盟的機場驗證，託運行李退稅品則在首段出發機場託運前先由海關蓋章；另整理巴黎住宿稅、威尼斯 2027 入城費與瑞士 1 萬瑞郎現金規定。",
+ "region": "歐洲",
+ "topic": "money",
+ "checked": "2026-12-29",
+ "summary": [
+  "非歐盟居民於歐盟購物後 3 個月內攜出歐盟，限本人或家人自用；轉機時「託運退稅品」要在第一站託運前先辦海關驗證，「手提退稅品」則在最後離開歐盟的機場驗證。",
+  "瑞士不屬歐盟，搭機經瑞士轉機或搭火車進瑞士前，必須在最後一個歐盟機場或邊境海關完成退稅驗證。",
+  "巴黎住宿稅依星級按每位成人每晚計收（2027 年價目沿用 2026 年，保留修法可能）。",
+  "威尼斯入城費 2026 年度已結束，2027 年起重新收取並預告於 12 月 31 日前公布細節。",
+  "瑞士現金進出無金額上限且免主動申報，但受查時攜帶 10,000 瑞郎以上須說明來源與用途。"
+ ],
+ "sections": [
+  {
+   "heading": "購物退稅",
+   "blocks": [
     {
-      "heading": "購物退稅",
-      "blocks": [
-        {
-          "type": "list",
-          "items": [
-            "結帳時向店家索取退稅文件。",
-            "離開歐盟時，帶著商品和文件給海關查驗（實體或電子驗證）。",
-            "依店家或退稅公司的方式領回稅款。"
-          ],
-          "ordered": true,
-          "sources": [
-            "eu"
-          ]
-        },
-        {
-          "type": "warn",
-          "text": "退稅流程沒有歐盟統一做法，請在購買時問清楚。",
-          "sources": [
-            "eu"
-          ]
-        },
-        {
-          "type": "list",
-          "items": [
-            "購買後 3 個月內出境，出境時向海關出示商品和退稅文件。"
-          ]
-        }
-      ]
+     "type": "list",
+     "items": [
+      "結帳時向店家索取退稅文件。",
+      "離開歐盟時，帶著商品和文件給海關查驗（實體或電子驗證）。",
+      "依店家或退稅公司的方式領回稅款。"
+     ],
+     "ordered": true,
+     "sources": [
+      "eu"
+     ]
     },
     {
-      "heading": "巴黎住宿稅：2026 價目（每位成人每晚）",
-      "blocks": [
-        {
-          "type": "table",
-          "head": [
-            "等級",
-            "歐元"
-          ],
-          "rows": [
-            [
-              "Palace",
-              "15.93"
-            ],
-            [
-              "五星",
-              "11.70"
-            ],
-            [
-              "四星",
-              "8.45"
-            ],
-            [
-              "三星",
-              "5.53"
-            ],
-            [
-              "二星",
-              "3.25"
-            ]
-          ],
-          "sources": [
-            "sp"
-          ]
-        },
-        {
-          "type": "p",
-          "text": "市政府公告 2027 年價目與 2026 年相同，但保留修法可能；稅款在住宿時收取。",
-          "sources": [
-            "paris"
-          ]
-        }
-      ]
+     "type": "warn",
+     "text": "退稅流程沒有歐盟統一做法，請在購買時問清楚。",
+     "sources": [
+      "eu"
+     ]
     },
     {
-      "heading": "巴黎住宿稅：免稅",
-      "blocks": [
-        {
-          "type": "p",
-          "text": "未成年人、季節工、巴黎居民（需證明）等可免。",
-          "sources": [
-            "paris"
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "威尼斯進城費：2027 年公告",
-      "blocks": [
-        {
-          "type": "p",
-          "text": "官方網站：入城費自 2027 年起再次收取，方式將於 12 月 31 日前公布；首批日期包含 3 月 26–29 日、4 月至 8 月的多個週末與假日。",
-          "sources": [
-            "venice"
-          ]
-        },
-        {
-          "type": "warn",
-          "text": "金額與豁免條件以官方公布為準，本文不寫未確認的數字。",
-          "sources": [
-            "venice"
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "威尼斯進城費：做法",
-      "blocks": [
-        {
-          "type": "p",
-          "text": "排定威尼斯日期後，到官方網站看當天是否收費、是否可豁免。",
-          "sources": [
-            "venice"
-          ]
-        },
-        {
-          "type": "list",
-          "items": [
-            "適用時段 08:30 到 16:30。"
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "瑞士現金",
-      "blocks": [
-        {
-          "type": "p",
-          "text": "瑞士聯邦海關：現金與外幣、不記名票券可不限金額進出與過境，無申報義務。",
-          "sources": [
-            "bazg"
-          ]
-        },
-        {
-          "type": "p",
-          "text": "受查時若持有或疑似持有 1 萬瑞郎以上，須告知身分、資金來源、用途與實質受益人。",
-          "sources": [
-            "bazg"
-          ]
-        },
-        {
-          "type": "warn",
-          "text": "從台灣出境仍有台灣的現金申報規定，別只看瑞士。"
-        }
-      ]
-    },
-    {
-      "heading": "歐盟退稅的共同原則",
-      "blocks": [
-        {
-          "type": "p",
-          "text": "不住在歐盟的旅客，停留期間在歐盟買的商品可以退 VAT，條件是在購買後 3 個月內，連同退稅文件把商品交給海關查驗。",
-          "sources": [
-            "eu"
-          ]
-        },
-        {
-          "type": "warn",
-          "text": "離開歐盟前，申請一定要經海關以電子或實體方式驗證。部分國家有最低消費金額等條件，申請流程也不是全歐盟一致。",
-          "sources": [
-            "eu"
-          ]
-        }
-      ]
+     "type": "list",
+     "items": [
+      "購買後 3 個月內出境，出境時向海關出示商品和退稅文件。"
+     ]
     }
-  ],
-  "faq": [
+   ]
+  },
+  {
+   "heading": "購物退稅：多國轉機與手提／託運行李驗證點",
+   "blocks": [
     {
-      "q": "每個國家門檻一樣嗎？",
-      "a": "不一樣，有些國家要求最低購買金額或其他條件。",
-      "sources": [
-        "eu"
+     "type": "table",
+     "head": [
+      "回程路線與行李狀態",
+      "在哪裡給海關驗證",
+      "注意事項"
+     ],
+     "rows": [
+      [
+       "法國直飛出境（如巴黎飛台灣）",
+       "巴黎機場海關／PABLO 電子機台",
+       "託運品先找海關或掃描機台後再交運行李；手提品通常於安檢後辦理"
+      ],
+      [
+       "歐盟內轉機（例如法蘭克福經巴黎飛台灣）：託運行李內退稅品",
+       "第一段出發的歐盟機場（託運掛行李前）",
+       "先向航空公司報到櫃檯貼行李條並取回，帶去機場海關蓋章驗貨再交運；已託運就無法出示實物"
+      ],
+      [
+       "歐盟內轉機（例如法蘭克福經巴黎飛台灣）：手提行李內退稅品",
+       "最後一個離開歐盟的機場（例如巴黎）",
+       "必須隨身帶出歐盟，於最終離境歐盟機場由海關確認出口"
+      ],
+      [
+       "搭火車或飛往非歐盟國家（如瑞士、英國）",
+       "離開歐盟前的最後一個歐盟邊境站或歐盟機場",
+       "瑞士與大不列顛均非歐盟成員，進入瑞士後即無法補蓋歐盟國家退稅章"
       ]
+     ],
+     "sources": [
+      "zoll",
+      "douane",
+      "eu"
+     ]
+    },
+    {
+     "type": "warn",
+     "text": "德國海關提醒：未先給海關查驗就直接將退稅品放進直掛託運行李，在轉機機場將無法開箱出示商品，會導致無法完成驗證退稅。",
+     "sources": [
+      "zoll"
+     ]
     }
-  ],
-  "sources": [
+   ]
+  },
+  {
+   "heading": "巴黎住宿稅：2026 價目（每位成人每晚）",
+   "blocks": [
     {
-      "id": "eu",
-      "name": "歐盟 Your Europe：VAT 說明",
-      "url": "https://europa.eu/youreurope/citizens/consumers/shopping/vat/index_en.htm",
-      "official": true,
-      "quotes": [
-        "If you are resident outside the EU you are entitled to a VAT refund",
-        "within 3 months of their purchase together with the VAT refund documents",
-        "is not harmonised at EU level",
-        "All claims must be validated by the customs authority",
-        "some countries set a minimum value of purchases",
-        "personal use, and not intended for resale",
-        "before you leave the EU"
+     "type": "table",
+     "head": [
+      "等級",
+      "歐元"
+     ],
+     "rows": [
+      [
+       "Palace",
+       "15.93"
+      ],
+      [
+       "五星",
+       "11.70"
+      ],
+      [
+       "四星",
+       "8.45"
+      ],
+      [
+       "三星",
+       "5.53"
+      ],
+      [
+       "二星",
+       "3.25"
       ]
+     ],
+     "sources": [
+      "sp"
+     ]
     },
     {
-      "id": "sp",
-      "name": "法國政府 service-public：2026 年巴黎住宿稅",
-      "url": "https://entreprendre.service-public.gouv.fr/actualites/A17929?lang=en",
-      "official": true,
-      "quotes": [
-        "4 stars €2.60 €0.26 €0.39 €5.20 €8.45",
-        "3 stars €1.70 €0.17 €0.26 €3.40 €5.53",
-        "Palace €4.90 €0.49 €0.74 €9.80 €15.93"
-      ]
-    },
-    {
-      "id": "paris",
-      "name": "巴黎市住宿稅官網",
-      "url": "https://taxedesejour.paris.fr/",
-      "official": true,
-      "quotes": [
-        "sera identique à celle applicable en 2026",
-        "les mineurs",
-        "au moment du séjour"
-      ]
-    },
-    {
-      "id": "venice",
-      "name": "威尼斯市官方：Contributo di Accesso",
-      "url": "https://cda.veneziaunica.it/en/access-fee",
-      "official": true,
-      "quotes": [
-        "Il Contributo sarà nuovamente dovuto a partire dal 2027",
-        "che verranno rese note entro il 31.12",
-        "marzo 2027: 26, 27, 28, 29",
-        "08:30"
-      ]
-    },
-    {
-      "id": "bazg",
-      "name": "瑞士聯邦海關與邊境安全局：現金、外幣與證券",
-      "url": "https://www.bazg.admin.ch/bazg/en/home/information-individuals/bans--restrictions-and-authorisations/cash--foreign-currencies--securities.html",
-      "official": true,
-      "quotes": [
-        "Unrestricted amounts of cash",
-        "You are not obliged to declare this",
-        "carrying CHF 10,000 or more",
-        "cash may be temporarily seized"
-      ]
+     "type": "p",
+     "text": "市政府公告 2027 年價目與 2026 年相同，但保留修法可能；稅款在住宿時收取。",
+     "sources": [
+      "paris"
+     ]
     }
-  ],
-  "related": [
-    "europe-ees-etias",
-    "japan-tax-free-refund",
-    "japan-accommodation-tax",
-    "taiwan-cash-limit"
-  ]
+   ]
+  },
+  {
+   "heading": "巴黎住宿稅：免稅",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "未成年人、季節工、巴黎居民（需證明）等可免。",
+     "sources": [
+      "paris"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "威尼斯進城費：2027 年公告",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "官方網站：入城費自 2027 年起再次收取，方式將於 12 月 31 日前公布；首批日期包含 3 月 26–29 日、4 月至 8 月的多個週末與假日。",
+     "sources": [
+      "venice"
+     ]
+    },
+    {
+     "type": "warn",
+     "text": "金額與豁免條件以官方公布為準，本文不寫未確認的數字。",
+     "sources": [
+      "venice"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "威尼斯進城費：做法",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "排定威尼斯日期後，到官方網站看當天是否收費、是否可豁免。",
+     "sources": [
+      "venice"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "適用時段 08:30 到 16:30。"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "瑞士現金",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "瑞士聯邦海關：現金與外幣、不記名票券可不限金額進出與過境，無申報義務。",
+     "sources": [
+      "bazg"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "受查時若持有或疑似持有 1 萬瑞郎以上，須告知身分、資金來源、用途與實質受益人。",
+     "sources": [
+      "bazg"
+     ]
+    },
+    {
+     "type": "warn",
+     "text": "從台灣出境仍有台灣的現金申報規定，別只看瑞士。"
+    }
+   ]
+  },
+  {
+   "heading": "歐盟退稅的共同原則",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "不住在歐盟的旅客，停留期間在歐盟買的商品可以退 VAT，條件是在購買後 3 個月內，連同退稅文件把商品交給海關查驗。",
+     "sources": [
+      "eu"
+     ]
+    },
+    {
+     "type": "warn",
+     "text": "離開歐盟前，申請一定要經海關以電子或實體方式驗證。部分國家有最低消費金額等條件，申請流程也不是全歐盟一致。",
+     "sources": [
+      "eu"
+     ]
+    }
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "每個國家門檻一樣嗎？",
+   "a": "不一樣，有些國家要求最低購買金額或其他條件。",
+   "sources": [
+    "eu"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "eu",
+   "name": "歐盟 Your Europe：VAT 說明",
+   "url": "https://europa.eu/youreurope/citizens/consumers/shopping/vat/index_en.htm",
+   "official": true,
+   "quotes": [
+    "If you are resident outside the EU you are entitled to a VAT refund",
+    "within 3 months of their purchase together with the VAT refund documents",
+    "is not harmonised at EU level",
+    "All claims must be validated by the customs authority",
+    "some countries set a minimum value of purchases",
+    "personal use, and not intended for resale",
+    "before you leave the EU"
+   ]
+  },
+  {
+   "id": "sp",
+   "name": "法國政府 service-public：2026 年巴黎住宿稅",
+   "url": "https://entreprendre.service-public.gouv.fr/actualites/A17929?lang=en",
+   "official": true,
+   "quotes": [
+    "4 stars €2.60 €0.26 €0.39 €5.20 €8.45",
+    "3 stars €1.70 €0.17 €0.26 €3.40 €5.53",
+    "Palace €4.90 €0.49 €0.74 €9.80 €15.93"
+   ]
+  },
+  {
+   "id": "paris",
+   "name": "巴黎市住宿稅官網",
+   "url": "https://taxedesejour.paris.fr/",
+   "official": true,
+   "quotes": [
+    "sera identique à celle applicable en 2026",
+    "les mineurs",
+    "au moment du séjour"
+   ]
+  },
+  {
+   "id": "venice",
+   "name": "威尼斯市官方：Contributo di Accesso",
+   "url": "https://cda.veneziaunica.it/en/access-fee",
+   "official": true,
+   "quotes": [
+    "Il Contributo sarà nuovamente dovuto a partire dal 2027",
+    "che verranno rese note entro il 31.12",
+    "marzo 2027: 26, 27, 28, 29",
+    "08:30"
+   ]
+  },
+  {
+   "id": "bazg",
+   "name": "瑞士聯邦海關與邊境安全局：現金、外幣與證券",
+   "url": "https://www.bazg.admin.ch/bazg/en/home/information-individuals/bans--restrictions-and-authorisations/cash--foreign-currencies--securities.html",
+   "official": true,
+   "quotes": [
+    "Unrestricted amounts of cash",
+    "You are not obliged to declare this",
+    "carrying CHF 10,000 or more",
+    "cash may be temporarily seized"
+   ]
+  },
+  {
+   "id": "zoll",
+   "name": "德國聯邦海關總署（Zoll）：旅客免稅購物出境驗證規定",
+   "url": "https://www.zoll.de/EN/Private-individuals/Travel/Leaving-Germany/Tax-free-shopping/tax-free-shopping_node.html",
+   "official": true,
+   "quotes": [
+    "If you are travelling by air you must have any hold baggage items confirmed by the customs office at your first airport of departure before you check them in at the check-in desk.",
+    "The export of items in your hand baggage, though, will be confirmed by the customs at your last EU airport of departure."
+   ]
+  },
+  {
+   "id": "douane",
+   "name": "法國海關總署：旅客退稅電子驗證說明（PABLO）",
+   "url": "https://www.douane.gouv.fr/en/fiche/tax-exemption-france-tourists-pablo",
+   "official": true,
+   "quotes": [
+    "When you leave the European Union from France, you will find a PABLO terminal near the customs counter: choose your language on the touch screen."
+   ]
+  }
+ ],
+ "related": [
+  "europe-ees-etias",
+  "japan-tax-free-refund",
+  "japan-accommodation-tax",
+  "taiwan-cash-limit"
+ ]
 }

@@ -1,10 +1,10 @@
 {
- "source": "01d4a3e36f1ffee6",
+ "source": "8c0d5fa5971e993f",
  "text": [
   "Taiwan Tourist Shuttle Green 21 Dongshan River Line: 14 stops from Luodong Sports Park to the Traditional Arts Center, a 60-dollar day ticket",
   "From the Tourism Administration's Taiwan Tourist Shuttle website: the Green 21 Dongshan River Line's introduction, 14 stops, fare box, day ticket, ticket point and telephones, and bicycle and pet rules.",
   "The Green 21 Dongshan River Line runs between Luodong Sports Park and the National Center for Traditional Arts, averaging about 50 minutes one way, with 14 stops.",
-  "The fare box shows $20 full and $10 half (the unit is labelled per kilometre); the day ticket is $60 with unlimited boardings.",
+  "Distance-based per official fare table (\"$20/km\" on the overview card is mislabeled): single adult fares run NT$20–41 cash (NT$20–31 smartcard), half-fare from NT$10; 1-day pass NT$60.",
   "The ticket point is the Capital Bus counter at Luodong Transfer Station, telephone 03-9556585.",
   "Ordinary vehicles cannot carry folding bicycles; accessible vehicles carry at most 2.",
   "To prevent avian influenza, birds may not be brought on board.",
@@ -13,7 +13,7 @@
   "Stops",
   "The stops listed on the website, in order, are: 1 Luodong Sports Park, 2 Beicheng Park (Guan Tianxia), 3 Luodong Sports Park bike path (Luodong Senior High School), 4 Luodong Night Market (Gongzheng Elementary School), 5 Luodong Forestry Cultural Park, 6 Luodong rear railway station, 7 Luodong Transfer Station, 8 Tzu Chi Abode, 9 Wujie city center, 10 Dongshan River Water Park, 11 Qingzaidi, 12 Lize Old Street, 13 Xinshui Leisure Aquaculture Demonstration Area, 14 National Center for Traditional Arts.",
   "Fares and tickets",
-  "The fare box shows $20 full and $10 half, with the unit labelled per kilometre.",
+  "Distance-based fare (not NT$20/km): single adult trips cost NT$20–41 cash or NT$20–31 smartcard, half-fare from NT$10 (\"$20/km\" on the overview card is mislabeled).",
   "The day ticket is $60 with unlimited boardings (a flat 60 dollars).",
   "Day tickets and packages are already discounted, so no further discount applies.",
   "The ticket point is at 2 Luorong Road, Luodong Township (telephone 03-9556585).",
@@ -34,6 +34,7 @@
   "Not on ordinary vehicles; up to 2 on accessible ones.",
   "Can I bring a bird?",
   "No, birds are banned to prevent avian influenza.",
-  "Tourism Administration Taiwan Tourist Shuttle: Green 21 Dongshan River Line"
+  "Tourism Administration Taiwan Tourist Shuttle: Green 21 Dongshan River Line",
+  "Tourism Administration Taiwan Tourist Shuttle: Route Green 21 Timetable & Fare Schedule"
  ]
 }

@@ -1,5 +1,5 @@
 {
- "source": "d0edf47a88e3305d",
+ "source": "71cd270df3e51675",
  "text": [
   "Dongmaoshan Trail: 6.7 km long, difficulty 2, highest point 1690 metres, one day",
   "From the Forestry and Nature Conservation Agency website: Dongmaoshan Trail: location, length, difficulty grade, highest and lowest elevation, surface, planned duration, best time to visit, whether vehicles may enter and mountain-entry control.",
@@ -40,18 +40,14 @@
   "no",
   "Two heights on the website",
   "The website's introduction says Dongmaoshan is 1,692 metres high, while the data table gives the trail's highest point as 1690 metres. Both are listed here without choosing between them.",
-  "How long is the Dongmaoshan Trail?",
-  "The website says 6.7 km, planned duration one day.",
-  "How hard is it?",
-  "The website's difficulty grade is 2 and the highest point is 1690 metres.",
-  "Can a car drive in?",
-  "The website says whether cars may enter: yes.",
-  "When is the best time to go?",
-  "The website gives the best time to visit as: suitable in every season.",
-  "Who manages it?",
-  "The Taichung Branch.",
-  "Is the elevation consistent?",
-  "Not exactly: the introduction says Dongmaoshan is 1,692 metres, while the data table gives the trail's highest point as 1690 metres.",
+  "Where is Dongmaoshan Trail located, and how long is the hike?",
+  "Dongmaoshan Trail is in Heping District, Taichung, spanning 6.7 km with a planned duration of 1 day.",
+  "What are the difficulty grade, elevation range and trail surface of Dongmaoshan Trail?",
+  "Dongmaoshan Trail carries difficulty grade 2, climbs between 791 metres and 1690 metres, and features a stone steps, rock climbing, mountain path and boardwalk.",
+  "Can passenger cars or tour buses reach the Dongmaoshan Trail trailhead?",
+  "According to the Taichung Branch listing for Dongmaoshan Trail, Passenger cars and medium tour buses may enter, while large tour buses cannot.",
+  "When is the best season to hike Dongmaoshan Trail, and is a mountain permit needed?",
+  "Dongmaoshan Trail is suitable year-round across all seasons; managed by the Forestry and Nature Conservation Agency Taichung Branch, no mountain entry permit is required per the official page.",
   "Forestry and Nature Conservation Agency: Dongmaoshan Trail"
  ]
 }

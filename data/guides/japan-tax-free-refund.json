@@ -1,323 +1,322 @@
 {
-  "slug": "japan-tax-free-refund",
-  "title": "日本退稅完整攻略：新制流程、可退金額、手續費與 Kiosk 紅燈",
-  "description": "日本退稅改為先付含稅價、出境確認後退款。整理新制流程、10% 與 8% 可退多少、手續費，以及機台亮紅燈怎麼辦。",
-  "region": "日本",
-  "topic": "money",
-  "checked": "2026-12-14",
-  "summary": [
-    "2026 年 11 月 1 日起購買的商品，店內先付含稅價，出境確認後再退消費稅。",
-    "同一家店、同一天的購買額稅前滿 5,000 日圓，才是退稅對象。",
-    "標準稅率 10%、輕減稅率 8%。",
-    "含稅價中的消費稅才是退款基礎，不是含稅價的 10%。",
-    "2026 年 11 月 1 日起的購物，離境確認後才退消費稅。",
-    "購買日起 90 天內在機場或港口刷護照。"
-  ],
-  "sections": [
+ "slug": "japan-tax-free-refund",
+ "title": "日本退稅先託運還是先掃護照？2026 新制流程、10% 與 8% 退多少與 Kiosk 紅燈",
+ "description": "日本 2026 年 11 月 1 日起全面改為機場出境確認後退款：務必在向航空公司託運行李「前」先去免稅終端機或 Visit Japan Web 刷護照！一次整理 5,000 日圓門檻、8%／10% 退稅算法、手續費與紅燈查驗處理。",
+ "region": "日本",
+ "topic": "money",
+ "checked": "2026-12-29",
+ "summary": [
+  "先掃護照再託運：2026 年 11 月 1 日起購買的商品須先在店內付含稅價，出境時在「航空櫃檯託運行李之前」先掃護照過海關確認，託運後即無法補辦退稅。",
+  "購買門檻：同一家店、同一天購買總額未稅滿 5,000 日圓以上才適用；須於購買日起 90 天內出境。",
+  "稅率算法：標準稅率 10%、飲食料品輕減稅率 8%，以含稅價 × 10 ÷ 110（食品 8 ÷ 108）計算，不是直接打九折或九二折；可使用下方「日本退稅試算」工具試算。",
+  "機台判定：綠燈即可直接完成離境確認；紅燈須帶齊同張收據全部退稅商品至指定海關櫃檯查驗。",
+  "消耗品不再需要封袋，但在日本境內用掉就無法退稅；實際入帳可能依店家或退稅業者扣除手續費。"
+ ],
+ "sections": [
+  {
+   "heading": "新制怎麼運作：誰適用、門檻是多少",
+   "blocks": [
     {
-      "heading": "新制怎麼運作：誰適用、門檻是多少",
-      "blocks": [
-        {
-          "type": "p",
-          "text": "同一家店一天的購買金額（未稅）達 5,000 日圓以上才能適用。要帶出日本的數量，限於出境時你能自己全部帶走的量。",
-          "sources": [
-            "kanko"
-          ]
-        },
-        {
-          "type": "p",
-          "text": "2026 年 10 月 31 日以前購買的，仍照舊制在店內直接免稅；11 月 1 日起購買的才走新制。",
-          "sources": [
-            "kanko2"
-          ]
-        }
-      ]
+     "type": "p",
+     "text": "同一家店一天的購買金額（未稅）達 5,000 日圓以上才能適用。要帶出日本的數量，限於出境時你能自己全部帶走的量。",
+     "sources": [
+      "kanko"
+     ]
     },
     {
-      "heading": "新制怎麼運作：出境時怎麼辦",
-      "blocks": [
-        {
-          "type": "list",
-          "items": [
-            "在報到、搭機手續之前，先到免稅手續機（Kiosk）掃描護照。",
-            "畫面顯示不需檢查（綠色判定）就完成了。",
-            "顯示需要檢查（紅色判定）時，要到海關檢查處出示商品。"
-          ],
-          "ordered": true,
-          "sources": [
-            "kanko",
-            "customs"
-          ]
-        },
-        {
-          "type": "warn",
-          "text": "要把退稅手續（含可能的檢查）在搭機手續前做完，請提早到機場。因為趕不及而中途放棄，就不算完成海關確認；因此搭不上飛機，航空公司和海關不賠償。",
-          "sources": [
-            "kanko"
-          ]
-        },
-        {
-          "type": "p",
-          "text": "成田、羽田、關西、中部、福岡、新千歲、那霸七個機場，也可以在出境大廳（安檢前）連手續專用的 Wi-Fi，用 Visit Japan Web 線上辦理。",
-          "sources": [
-            "kanko",
-            "customs"
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "新制怎麼運作：消耗品",
-      "blocks": [
-        {
-          "type": "p",
-          "text": "食品、化妝品等消耗品不再需要特殊包裝，但如果在日本國內用掉，就拿不到退稅。",
-          "sources": [
-            "kanko"
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "能退多少與手續費：能退多少",
-      "blocks": [
-        {
-          "type": "p",
-          "text": "日本消費稅含地方消費稅，標準稅率 10%，輕減稅率（飲食料品等）8%。",
-          "sources": [
-            "nta"
-          ]
-        },
-        {
-          "type": "p",
-          "text": "以含稅價換算：稅額 = 含稅價 × 10 ÷ 110（食品類 8 ÷ 108）。",
-          "sources": [
-            "nta"
-          ]
-        },
-        {
-          "type": "table",
-          "head": [
-            "含稅金額",
-            "10% 商品的稅額",
-            "8% 商品的稅額"
-          ],
-          "rows": [
-            [
-              "11,000 日圓",
-              "1,000 日圓",
-              "約 814 日圓"
-            ],
-            [
-              "55,000 日圓",
-              "5,000 日圓",
-              "約 4,074 日圓"
-            ]
-          ],
-          "sources": [
-            "nta"
-          ]
-        },
-        {
-          "type": "warn",
-          "text": "實際拿到的金額可能再扣手續費，以店家告知為準。",
-          "sources": [
-            "mfaq"
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "能退多少與手續費：手續費",
-      "blocks": [
-        {
-          "type": "p",
-          "text": "政府不會對返金收手續費。委託返金業者時的費用由旅客或免稅店負擔，沒有特別規定；觀光廳提到外國一般由旅客負擔。",
-          "sources": [
-            "mfaq"
-          ]
-        },
-        {
-          "type": "p",
-          "text": "購買前問清楚：扣多少、用什麼方式退、多久入帳。",
-          "sources": [
-            "mfaq"
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "能退多少與手續費：要拿得到的條件",
-      "blocks": [
-        {
-          "type": "list",
-          "items": [
-            "購買日起 90 天內，出境時完成海關確認。",
-            "行李託運前先辦。",
-            "同一張收據的商品要都帶齊，缺一件整張不退。",
-            "食品、化妝品等在日本用掉就不能退。"
-          ],
-          "sources": [
-            "faq"
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "機場辦理與紅燈：流程",
-      "blocks": [
-        {
-          "type": "list",
-          "items": [
-            "到出境大廳的免稅手續終端刷護照。",
-            "綠燈：海關確認完成。",
-            "紅燈：帶著免稅商品到指定的海關檢查區。"
-          ],
-          "ordered": true,
-          "sources": [
-            "customs-2"
-          ]
-        },
-        {
-          "type": "warn",
-          "text": "託運行李之後就無法檢查商品，也無法退稅。",
-          "sources": [
-            "narita"
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "機場辦理與紅燈：常見錯誤",
-      "blocks": [
-        {
-          "type": "p",
-          "text": "成田機場提醒：要在向航空公司託運行李之前，透過 Visit Japan Web 或退稅終端完成海關確認。",
-          "sources": [
-            "narita"
-          ]
-        }
-      ]
+     "type": "p",
+     "text": "2026 年 10 月 31 日以前購買的，仍照舊制在店內直接免稅；11 月 1 日起購買的才走新制。",
+     "sources": [
+      "kanko2"
+     ]
     }
-  ],
-  "faq": [
+   ]
+  },
+  {
+   "heading": "新制怎麼運作：出境時怎麼辦",
+   "blocks": [
     {
-      "q": "什麼時候拿回稅金？",
-      "a": "完成海關確認後，由免稅店或受託的退款業者退款；退款的詳細做法請向免稅店詢問。",
-      "sources": [
-        "kanko"
-      ]
+     "type": "list",
+     "items": [
+      "在報到、搭機手續之前，先到免稅手續機（Kiosk）掃描護照。",
+      "畫面顯示不需檢查（綠色判定）就完成了。",
+      "顯示需要檢查（紅色判定）時，要到海關檢查處出示商品。"
+     ],
+     "ordered": true,
+     "sources": [
+      "kanko",
+      "customs"
+     ]
     },
     {
-      "q": "可以超過 90 天才出境嗎？",
-      "a": "不行，須在購買日起 90 天內於出境時完成海關確認。",
-      "sources": [
-        "customs"
-      ]
+     "type": "warn",
+     "text": "要把退稅手續（含可能的檢查）在搭機手續前做完，請提早到機場。因為趕不及而中途放棄，就不算完成海關確認；因此搭不上飛機，航空公司和海關不賠償。",
+     "sources": [
+      "kanko"
+     ]
     },
     {
-      "q": "可以拿現金嗎？",
-      "a": "有可能在出境機場以現金返金，但各店方式不同，請問店家。",
-      "sources": [
-        "faq"
-      ]
+     "type": "p",
+     "text": "成田、羽田、關西、中部、福岡、新千歲、那霸七個機場，也可以在出境大廳（安檢前）連手續專用的 Wi-Fi，用 Visit Japan Web 線上辦理。",
+     "sources": [
+      "kanko",
+      "customs"
+     ]
     }
-  ],
-  "sources": [
+   ]
+  },
+  {
+   "heading": "新制怎麼運作：消耗品",
+   "blocks": [
     {
-      "id": "kanko",
-      "name": "日本觀光廳免稅店網站：旅客專頁",
-      "url": "https://www.mlit.go.jp/kankocho/tax-free/page01_000001_00021.html",
-      "official": true,
-      "quotes": [
-        "同一店舗における１日の購入額（税抜）が5,000円以上の購入が対象です",
-        "消耗品の特殊包装は廃止されますが",
-        "国内で消費した場合、税関確認（返金）を受けることができません",
-        "出国時にその全てを自らが所持して海外に持ち出すことができる数量に限られます",
-        "検査が必要と判定された場合（レッド判定）",
-        "検査が不要と判定された場合（グリーン判定）",
-        "搭乗手続に間に合わない等",
-        "航空会社及び税関による補償はございません",
-        "返金の詳細は免税店等にお問い合わせください"
-      ]
-    },
-    {
-      "id": "customs",
-      "name": "日本海關：外國旅客免稅制度",
-      "url": "https://www.customs.go.jp/kaigairyoko/taxrefund/jpn.htm",
-      "official": true,
-      "quotes": [
-        "免税対象物品の購入日から90日以内に",
-        "成田、羽田、関西、中部、福岡、新千歳、那覇"
-      ]
-    },
-    {
-      "id": "kanko2",
-      "name": "日本觀光廳免稅店網站：退款方式說明",
-      "url": "https://www.mlit.go.jp/kankocho/tax-free/page01_000001_00019.html",
-      "official": true,
-      "quotes": [
-        "2026年10月までの",
-        "2026年11月１日の販売からは"
-      ]
-    },
-    {
-      "id": "nta",
-      "name": "日本国税庁：消費税及び地方消費税の税率",
-      "url": "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shohi/6303.htm",
-      "official": true,
-      "quotes": [
-        "標準税率10パーセントと軽減税率8パーセント"
-      ]
-    },
-    {
-      "id": "faq",
-      "name": "日本観光庁：旅行者向け よくある質問（リファンド方式）",
-      "url": "https://www.mlit.go.jp/kankocho/tax-free/page01_000001_00023.html",
-      "official": true,
-      "quotes": [
-        "返金を受けるためには、購入日から90日以内の出国時に税関の確認を受ける必要があります。",
-        "手荷物の機内預け入れ前までに税関での確認手続を完了する必要がある",
-        "当該レシートに係る消費税相当額が返金されません",
-        "免税店により返金方法が異なります"
-      ]
-    },
-    {
-      "id": "mfaq",
-      "name": "日本観光庁：免税店向け よくある質問（リファンド方式）",
-      "url": "https://www.mlit.go.jp/kankocho/tax-free/page01_000001_00024.html",
-      "official": true,
-      "quotes": [
-        "政府が返金手続に係る手数料を徴収することはありません",
-        "諸外国では、旅行者負担とすることが一般的です"
-      ]
-    },
-    {
-      "id": "customs-2",
-      "name": "日本海關：外國旅客免稅（退稅）制度",
-      "url": "https://www.customs.go.jp/kaigairyoko/taxrefund.htm",
-      "official": true,
-      "quotes": [
-        "Within 90 days from the date of purchase",
-        "If no inspection is required (Green Result)",
-        "If inspection is required (Red Result), you must bring your tax‑free goods to the designated customs inspection area",
-        "for purchases made on or after November 1, 2"
-      ]
-    },
-    {
-      "id": "narita",
-      "name": "成田機場：外國旅客消費稅退稅手續",
-      "url": "https://www.narita-airport.jp/en/service/exchange/taxrefund/",
-      "official": true,
-      "quotes": [
-        "before checking in your baggage with your airline",
-        "After checking in your baggage, you will not be able to receive a consumption tax refund"
-      ]
+     "type": "p",
+     "text": "食品、化妝品等消耗品不再需要特殊包裝，但如果在日本國內用掉，就拿不到退稅。",
+     "sources": [
+      "kanko"
+     ]
     }
-  ],
-  "related": [
-    "japan-accommodation-tax",
-    "visit-japan-web",
-    "power-bank-on-planes"
-  ]
+   ]
+  },
+  {
+   "heading": "能退多少與手續費：能退多少",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "日本消費稅含地方消費稅，標準稅率 10%，輕減稅率（飲食料品等）8%。",
+     "sources": [
+      "nta"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "以含稅價換算：稅額 = 含稅價 × 10 ÷ 110（食品類 8 ÷ 108）。",
+     "sources": [
+      "nta"
+     ]
+    },
+    {
+     "type": "table",
+     "head": [
+      "含稅金額",
+      "10% 商品的稅額",
+      "8% 商品的稅額"
+     ],
+     "rows": [
+      [
+       "11,000 日圓",
+       "1,000 日圓",
+       "約 814 日圓"
+      ],
+      [
+       "55,000 日圓",
+       "5,000 日圓",
+       "約 4,074 日圓"
+      ]
+     ],
+     "sources": [
+      "nta"
+     ]
+    },
+    {
+     "type": "warn",
+     "text": "實際拿到的金額可能再扣手續費，以店家告知為準。",
+     "sources": [
+      "mfaq"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "能退多少與手續費：手續費",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "政府不會對返金收手續費。委託返金業者時的費用由旅客或免稅店負擔，沒有特別規定；觀光廳提到外國一般由旅客負擔。",
+     "sources": [
+      "mfaq"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "購買前問清楚：扣多少、用什麼方式退、多久入帳。",
+     "sources": [
+      "mfaq"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "能退多少與手續費：要拿得到的條件",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "購買日起 90 天內，出境時完成海關確認。",
+      "行李託運前先辦。",
+      "同一張收據的商品要都帶齊，缺一件整張不退。",
+      "食品、化妝品等在日本用掉就不能退。"
+     ],
+     "sources": [
+      "faq"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "機場辦理與紅燈：流程",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "到出境大廳的免稅手續終端刷護照。",
+      "綠燈：海關確認完成。",
+      "紅燈：帶著免稅商品到指定的海關檢查區。"
+     ],
+     "ordered": true,
+     "sources": [
+      "customs-2"
+     ]
+    },
+    {
+     "type": "warn",
+     "text": "託運行李之後就無法檢查商品，也無法退稅。",
+     "sources": [
+      "narita"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "機場辦理與紅燈：常見錯誤",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "成田機場提醒：要在向航空公司託運行李之前，透過 Visit Japan Web 或退稅終端完成海關確認。",
+     "sources": [
+      "narita"
+     ]
+    }
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "什麼時候拿回稅金？",
+   "a": "完成海關確認後，由免稅店或受託的退款業者退款；退款的詳細做法請向免稅店詢問。",
+   "sources": [
+    "kanko"
+   ]
+  },
+  {
+   "q": "可以超過 90 天才出境嗎？",
+   "a": "不行，須在購買日起 90 天內於出境時完成海關確認。",
+   "sources": [
+    "customs"
+   ]
+  },
+  {
+   "q": "可以拿現金嗎？",
+   "a": "有可能在出境機場以現金返金，但各店方式不同，請問店家。",
+   "sources": [
+    "faq"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "kanko",
+   "name": "日本觀光廳免稅店網站：旅客專頁",
+   "url": "https://www.mlit.go.jp/kankocho/tax-free/page01_000001_00021.html",
+   "official": true,
+   "quotes": [
+    "同一店舗における１日の購入額（税抜）が5,000円以上の購入が対象です",
+    "消耗品の特殊包装は廃止されますが",
+    "国内で消費した場合、税関確認（返金）を受けることができません",
+    "出国時にその全てを自らが所持して海外に持ち出すことができる数量に限られます",
+    "検査が必要と判定された場合（レッド判定）",
+    "検査が不要と判定された場合（グリーン判定）",
+    "搭乗手続に間に合わない等",
+    "航空会社及び税関による補償はございません",
+    "返金の詳細は免税店等にお問い合わせください"
+   ]
+  },
+  {
+   "id": "customs",
+   "name": "日本海關：外國旅客免稅制度",
+   "url": "https://www.customs.go.jp/kaigairyoko/taxrefund/jpn.htm",
+   "official": true,
+   "quotes": [
+    "免税対象物品の購入日から90日以内に",
+    "成田、羽田、関西、中部、福岡、新千歳、那覇"
+   ]
+  },
+  {
+   "id": "kanko2",
+   "name": "日本觀光廳免稅店網站：退款方式說明",
+   "url": "https://www.mlit.go.jp/kankocho/tax-free/page01_000001_00019.html",
+   "official": true,
+   "quotes": [
+    "2026年10月までの",
+    "2026年11月１日の販売からは"
+   ]
+  },
+  {
+   "id": "nta",
+   "name": "日本国税庁：消費税及び地方消費税の税率",
+   "url": "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shohi/6303.htm",
+   "official": true,
+   "quotes": [
+    "標準税率10パーセントと軽減税率8パーセント"
+   ]
+  },
+  {
+   "id": "faq",
+   "name": "日本観光庁：旅行者向け よくある質問（リファンド方式）",
+   "url": "https://www.mlit.go.jp/kankocho/tax-free/page01_000001_00023.html",
+   "official": true,
+   "quotes": [
+    "返金を受けるためには、購入日から90日以内の出国時に税関の確認を受ける必要があります。",
+    "手荷物の機内預け入れ前までに税関での確認手続を完了する必要がある",
+    "当該レシートに係る消費税相当額が返金されません",
+    "免税店により返金方法が異なります"
+   ]
+  },
+  {
+   "id": "mfaq",
+   "name": "日本観光庁：免税店向け よくある質問（リファンド方式）",
+   "url": "https://www.mlit.go.jp/kankocho/tax-free/page01_000001_00024.html",
+   "official": true,
+   "quotes": [
+    "政府が返金手続に係る手数料を徴収することはありません",
+    "諸外国では、旅行者負担とすることが一般的です"
+   ]
+  },
+  {
+   "id": "customs-2",
+   "name": "日本海關：外國旅客免稅（退稅）制度",
+   "url": "https://www.customs.go.jp/kaigairyoko/taxrefund.htm",
+   "official": true,
+   "quotes": [
+    "Within 90 days from the date of purchase",
+    "If no inspection is required (Green Result)",
+    "If inspection is required (Red Result), you must bring your tax‑free goods to the designated customs inspection area",
+    "for purchases made on or after November 1, 2"
+   ]
+  },
+  {
+   "id": "narita",
+   "name": "成田機場：外國旅客消費稅退稅手續",
+   "url": "https://www.narita-airport.jp/en/service/exchange/taxrefund/",
+   "official": true,
+   "quotes": [
+    "before checking in your baggage with your airline",
+    "After checking in your baggage, you will not be able to receive a consumption tax refund"
+   ]
+  }
+ ],
+ "related": [
+  "japan-accommodation-tax",
+  "visit-japan-web",
+  "power-bank-on-planes"
+ ]
 }

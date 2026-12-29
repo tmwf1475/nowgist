@@ -1,11 +1,11 @@
 {
- "source": "978175584adc37fe",
+ "source": "d4c3a7e1c5d4f38d",
  "text": [
   "Taiwan Tourist Shuttle 6671 Checheng Line: 24 stops from Sun Moon Lake to Checheng, fares and the 100-dollar day ticket",
   "From the Tourism Administration's Taiwan Tourist Shuttle website: the 6671 Checheng Line linking Sun Moon Lake, Shuili and Checheng, its 24 stops, fares, the day ticket, wheelchair-bus booking and telephones.",
   "The 6671 Checheng Line runs between Sun Moon Lake, Shuili and Checheng.",
   "The terminus is the wooden Checheng Station, where you can change to the Taiwan Railways Jiji Branch Line for Jiji, Longquan and other stations.",
-  "The fare box shows $67 full and $34 half (the unit is labelled per kilometre); the day ticket is 100 dollars full fare.",
+  "Distance-based per official fare table (\"$67/km\" on the overview card is mislabeled): Sun Moon Lake to Checheng is NT$66 single trip; 1-day pass NT$100 adult.",
   "The day ticket has no concession categories and is always charged at the full fare.",
   "The route uses a midi-bus and cannot take bicycles or folding bicycles.",
   "Changing to rail at Checheng",
@@ -13,7 +13,7 @@
   "Stops",
   "The stops listed on the website, in order, are: 1 Sun Moon Lake, 2 Fuli Hotel, 3 Shuishe, 4 Shuishe Dam, 5 Xiangshan Administration Center, 6 Crescent Bay, 7 Toushe Elementary School, 8 Toushe Police Station, 9 Toushe, 10 Sun Moon Lake Characteristic Study Center, 11 Chonggui, 12 Daping Forest, 13 Ganzilin, 14 Dingkan, 15 Huiyao, 16 Snake Kiln, 17 Shezi, 18 Shuili Junior High School, 19 Shuili Township Office, 20 Taiwan Power Company, 21 Shuili, 22 Dawan, 23 Zhenchang Lumber Mill, 24 Checheng.",
   "Fares and tickets",
-  "The fare box shows $67 full and $34 half, with the unit labelled per kilometre.",
+  "Distance-based fare (not NT$67/km): Sun Moon Lake to Checheng costs NT$66 cash one way (overview card shows NT$67 / NT$34 half with a \"/km\" mislabel).",
   "The website says that cash on the bus gets no change, while tickets bought at a station can get change.",
   "The day ticket is 100 dollars full fare and allows unlimited rides on the Checheng Line on the day of purchase.",
   "Tickets can be bought at the Nantou Bus Sun Moon Lake station (163 Zhongshan Road, Yuchi Township, telephone 049-2856879) or on the bus.",
@@ -32,6 +32,7 @@
   "No, the route uses a midi-bus.",
   "Where do I change to the train?",
   "At Checheng, onto the Taiwan Railways Jiji Branch Line.",
-  "Tourism Administration Taiwan Tourist Shuttle: 6671 Checheng Line"
+  "Tourism Administration Taiwan Tourist Shuttle: 6671 Checheng Line",
+  "Tourism Administration Taiwan Tourist Shuttle: Route 6671 Timetable & Fare Schedule"
  ]
 }

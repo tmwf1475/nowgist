@@ -43,7 +43,7 @@ it('keeps recurring grants separate', () => {
   expect(familyBudget('tainan', 5, false, 'partner', 1)).toMatchObject({ once: 50000, monthly: 13000 });
 });
 it('attaches bilingual examples to published records', () => {
-  expect(Object.keys(notes)).toHaveLength(34);
+  expect(Object.keys(notes)).toHaveLength(41);
   for (const [id, entries] of Object.entries(notes)) {
     expect(['guides', 'subsidies'].some((k) => existsSync(`data/${k}/${id}.json`))).toBe(true);
     for (const [zh, en] of entries) {

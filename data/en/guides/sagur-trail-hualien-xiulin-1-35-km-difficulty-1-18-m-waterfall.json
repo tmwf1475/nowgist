@@ -1,5 +1,5 @@
 {
- "source": "63953b4bfb049614",
+ "source": "2b1d61e419b54217",
  "text": [
   "Sagur Trail: 1.35 km long, difficulty 1, highest point 140 metres, 1-1.5 hours",
   "From the Forestry and Nature Conservation Agency website: Sagur Trail: location, length, difficulty grade, highest and lowest elevation, surface, planned duration, best time to visit, whether vehicles may enter and mountain-entry control.",
@@ -38,16 +38,14 @@
   "yes",
   "Mountain-entry control",
   "no",
-  "How long is the Sagur Trail?",
-  "The website says 1.35 km, planned duration 1-1.5 hours.",
-  "How hard is it?",
-  "The website's difficulty grade is 1 and the highest point is 140 metres.",
-  "Can a car drive in?",
-  "The website says whether cars may enter: yes.",
-  "When is the best time to go?",
-  "The website gives the best time to visit as: suitable in every season.",
-  "Who manages it?",
-  "The Hualien Branch.",
+  "Where is Sagur Trail located, and how long is the hike?",
+  "Sagur Trail is in Xiulin Township, Hualien County, spanning 1.35 km with a planned duration of 1–1.5 hours.",
+  "What are the difficulty grade, elevation range and trail surface of Sagur Trail?",
+  "Sagur Trail carries difficulty grade 1, climbs between 65 metres and 140 metres, and features a natural dirt-and-stone surface, with steps and boardwalk on steep slopes.",
+  "Can passenger cars or tour buses reach the Sagur Trail trailhead?",
+  "According to the Hualien Branch listing for Sagur Trail, Passenger cars, medium tour buses and large tour buses may all enter (watch mountain road width and parking).",
+  "When is the best season to hike Sagur Trail, and is a mountain permit needed?",
+  "Sagur Trail is suitable year-round across all seasons; managed by the Forestry and Nature Conservation Agency Hualien Branch, no mountain entry permit is required per the official page.",
   "Forestry and Nature Conservation Agency: Sagur Trail"
  ]
 }

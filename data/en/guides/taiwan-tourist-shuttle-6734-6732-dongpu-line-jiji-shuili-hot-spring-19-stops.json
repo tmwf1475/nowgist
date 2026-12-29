@@ -1,11 +1,11 @@
 {
- "source": "ae21057e9f768bdc",
+ "source": "5310b329f353f5f6",
  "text": [
   "Taiwan Tourist Shuttle 6734 and 6732 Dongpu Line: 19 stops from Jiji to Dongpu hot spring, fares and carrying rules",
   "From the Tourism Administration's Taiwan Tourist Shuttle website: the 6734 and 6732 Dongpu Line linking Shuili, Jiji and Dongpu, its 19 stops, the fare box, telephone, and folding-bicycle and pet rules.",
   "The Dongpu Line runs from Jiji Railway Station to Dongpu.",
   "The website says it links Shuili, Jiji and Dongpu at the foot of Yushan, for indigenous culture and Dongpu hot spring.",
-  "The fare box shows $146 full and $73 half (the unit is labelled per kilometre); cash fares get no change.",
+  "Distance-based per official fare table (\"$146/km\" on the overview card is mislabeled): Jiji to Dongpu costs NT$146 adult / NT$73 half one way; exact cash required.",
   "The line has 19 stops, and the large bus can carry bagged folding bicycles.",
   "Pets must be in a box, cage or bag no larger than 55 cm long, 45 cm wide and 40 cm high.",
   "Route overview",
@@ -13,7 +13,7 @@
   "Stops",
   "The stops listed on the website, in order, are: 1 Jiji Railway Station, 2 Shuili, 3 Shuili Junior High School, 4 Snake Kiln, 5 Dingkan, 6 Junkeng, 7 Anchun, 8 Checkpoint, 9 Xinyi Farmers' Association, 10 Fengqiu, 11 Bishi, 12 Tuchang, 13 Tongfu Junior High School, 14 Longcheng, 15 Taishan, 16 Power Station, 17 Maxihalan, 18 Dagulan, 19 Dongpu.",
   "Fares and tickets",
-  "The fare box shows $146 full and $73 half, with the unit labelled per kilometre.",
+  "Distance-based fare (not NT$146/km): Jiji to Dongpu full-route single fare is NT$146 adult / NT$73 half (\"/km\" on the overview card is a unit mislabel).",
   "Cash fares get no change.",
   "Payment is by cash or electronic ticket, and tickets are bought on the bus.",
   "Telephones",
@@ -23,12 +23,13 @@
   "Pets must be in a box, cage or bag no larger than 55 cm long, 45 cm wide and 40 cm high, one per ticketed passenger.",
   "Where does the Dongpu Line run?",
   "Jiji Railway Station to Dongpu, 19 stops.",
-  "How do I read the fare?",
-  "The fare box shows $146 full and $73 half, unit labelled per kilometre.",
+  "Do Dongpu Line Routes 6734/6732 really charge NT$146 per km, and what is the Jiji–Dongpu fare?",
+  "No—it is not per km. Per the official schedule, Jiji to Dongpu costs NT$146 adult / NT$73 half single trip (\"/km\" on the overview card is a display error).",
   "Can I bring a folding bicycle?",
   "Yes, bagged.",
   "How big can a pet carrier be?",
   "Within 55 cm long, 45 cm wide and 40 cm high.",
-  "Tourism Administration Taiwan Tourist Shuttle: 6734 and 6732 Dongpu Line"
+  "Tourism Administration Taiwan Tourist Shuttle: 6734 and 6732 Dongpu Line",
+  "Tourism Administration Taiwan Tourist Shuttle: Routes 6734 & 6732 Timetable & Fare Schedule"
  ]
 }

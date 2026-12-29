@@ -1,11 +1,11 @@
 {
- "source": "7748d289fd8c3214",
+ "source": "f4502e4af9a5a8b7",
  "text": [
   "Taiwan Tourist Shuttle 506 Dongyanshan Line: 15 stops from Daxi to Dongyanshan, elevation 1,212 metres and a 120-dollar day ticket",
   "From the Tourism Administration's Taiwan Tourist Shuttle website: the 506 Dongyanshan Line's introduction to Dongyanshan, 15 stops, fare box, day ticket, three ticket points, connecting buses and bicycle and pet rules.",
   "The 506 Dongyanshan Line leaves Daxi Terminal and ends at the Dongyanshan National Forest Recreation Area, with 15 stops.",
   "The website says the park's highest point, Dongyan Mountain, is 1,212 metres above sea level, with more than 300 hectares of Japanese cedar forest.",
-  "The fare box shows $18 full and $9 half (the unit is labelled per kilometre); the day ticket is $120.",
+  "Distance-based per official schedule (not NT$18/km): NT$18 within 8 km plus NT$2.58/km thereafter, up to NT$81 from Daxi to Dongyanshan; discounted 1-day pass NT$120.",
   "From Taoyuan HSR take the 501 to Daxi Station and change; from Taiwan Railways take the 5096 or 5098 at Taoyuan or Zhongli.",
   "There is no luggage compartment, so folding bicycles may not be brought.",
   "Changing buses in Daxi",
@@ -13,9 +13,9 @@
   "Stops",
   "The stops listed on the website, in order, are: 1 Daxi Terminal, 2 Daxi Station, 3 Sanceng (Tieliaoliao Trail), 4 Daxi Mausoleum (North Cross-Island Visitor Center), 5 Caolingjiao (Futian Farm), 6 Cihu, 7 Nangou (Old Baiji Tunnel), 8 Baiji (Wulu Caishen Temple), 9 Shuiliudong (Daxi Old Tea Factory), 10 Zhentoushan, 11 Jiaobanshan Park, 12 Zhiji Tribe, 13 Agricultural Products Bamboo Pavilion, 14 Guoli Deba Li, 15 Dongyanshan National Forest Recreation Area.",
   "Fares and tickets",
-  "The fare box shows $18 full and $9 half, with the unit labelled per kilometre.",
+  "Distance-based fare: NT$18 adult (NT$9 half) within 8 km, then NT$2.58/km rounded, reaching NT$81 from Daxi Terminal to Dongyanshan Forest Recreation Area (overview \"$18/km\" is mislabeled).",
   "Cash fares get no change; the student e-ticket fare is only for holders of the citizen student card, at 75 zhe (75% of the fare).",
-  "The day ticket is $120 with unlimited boardings.",
+  "1-day pass: discounted NT$120 adult (regular NT$150) and NT$60 half (regular NT$75) for unlimited hop-on hop-off rides.",
   "The Taoyuan terminal ticket point is at 28 Yanping Road, Taoyuan District.",
   "The Daxi terminal ticket point is at 63 Fuxing Road, Daxi District.",
   "The Zhongli terminal ticket point is at 225 Zhonghe Road, Zhongli District, 2nd floor.",
@@ -32,8 +32,10 @@
   "The website says 1,212 metres above sea level.",
   "How do I change from the HSR?",
   "Take the 501 from Taoyuan HSR Station to Daxi Station and change.",
-  "Can I bring a folding bicycle?",
-  "No, there is no luggage compartment.",
-  "Tourism Administration Taiwan Tourist Shuttle: 506 Dongyanshan Line"
+  "Can folding bicycles or pets be brought onto Route 506 Dongyanshan Line?",
+  "Folding bicycles are not permitted on Route 506 because buses have no luggage bay; pets are allowed if kept inside a pet carrier.",
+  "Tourism Administration Taiwan Tourist Shuttle: 506 Dongyanshan Line",
+  "Tourism Administration Taiwan Tourist Shuttle: Route 506 Timetable & Fare Schedule",
+  "Tourism Administration Taiwan Tourist Shuttle: Route 506 Timetable & Fare Schedule"
  ]
 }

@@ -1,5 +1,5 @@
 {
- "source": "8ba04d13bf45ea64",
+ "source": "375df5c627e836e8",
  "text": [
   "Shimen Mountain Trail: 1.03 km long, difficulty 3, highest point 384 metres, half a day",
   "From the Forestry and Nature Conservation Agency website: Shimen Mountain Trail: location, length, difficulty grade, highest and lowest elevation, surface, planned duration, best time to visit, whether vehicles may enter and mountain-entry control.",
@@ -38,16 +38,14 @@
   "yes",
   "Mountain-entry control",
   "no",
-  "How long is the Shimen Mountain Trail?",
-  "The website says 1.03 km, planned duration half a day.",
-  "How hard is it?",
-  "The website's difficulty grade is 3 and the highest point is 384 metres.",
-  "Can a car drive in?",
-  "The website says whether cars may enter: yes.",
-  "When is the best time to go?",
-  "The website gives the best time to visit as: spring.",
-  "Who manages it?",
-  "The Pingtung Branch.",
+  "Where is Shimen Mountain Trail located, and how long is the hike?",
+  "Shimen Mountain Trail is in Mudan Township, Pingtung County, spanning 1.03 km with a planned duration of half a day.",
+  "What are the difficulty grade, elevation range and trail surface of Shimen Mountain Trail?",
+  "Shimen Mountain Trail carries difficulty grade 3, climbs between 80 metres and 384 metres, and features a mountain path, gravel road and wooden steps.",
+  "Can passenger cars or tour buses reach the Shimen Mountain Trail trailhead?",
+  "According to the Pingtung Branch listing for Shimen Mountain Trail, Passenger cars, medium tour buses and large tour buses may all enter (watch mountain road width and parking).",
+  "When is the best season to hike Shimen Mountain Trail, and is a mountain permit needed?",
+  "Shimen Mountain Trail is spring; managed by the Forestry and Nature Conservation Agency Pingtung Branch, no mountain entry permit is required per the official page.",
   "Forestry and Nature Conservation Agency: Shimen Mountain Trail"
  ]
 }

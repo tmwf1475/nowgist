@@ -1,10 +1,10 @@
 {
- "source": "b2294444255fdc1d",
+ "source": "b1d3ae10477f9136",
  "text": [
   "Taiwan Tourist Shuttle 168 Hubi Old Street Line: 12 stops from Xinshi Railway Station to Dakeng Leisure Farm, a 90-dollar day ticket",
   "From the Tourism Administration's Taiwan Tourist Shuttle website: the 168 Hubi Old Street Line's introduction, 12 stops, fare box, day ticket, telephone and the note on the fruit and vegetable market closure.",
   "The 168 Hubi Old Street Line links Xinshi Station, Xinhua's town centre and Nan 168 Road sights, with 12 stops ending at Dakeng Leisure Farm.",
-  "The fare box shows $26 full and $13 half (the unit is labelled per kilometre); the day ticket is $90.",
+  "Distance-based per official fare table (\"$26/km\" on the overview card is mislabeled): short trips start at NT$26 adult / NT$13 half, up to NT$53 end-to-end (Xinshi Station to Dakeng Leisure Farm); 1-day pass NT$90.",
   "Online tickets are only for the day ticket.",
   "If the Xinhua fruit and vegetable market is closed, traffic control means the stop is not served.",
   "The enquiry telephone is Hsingnan Bus.",
@@ -14,7 +14,7 @@
   "Stops",
   "The stops listed on the website, in order, are: 1 Xinshi Railway Station, 2 CTBC University of Technology, 3 Cathay Building (Xinhua Old Street), 4 Xinhua Station, 5 Xinhua Fruit and Vegetable Market, 6 Hutoupi Scenic Area, 7 Pihou, 8 Koupi, 9 NCHU Forest Farm, 10 Sunchang, 11 Nanping Farm, 12 Dakeng Leisure Farm.",
   "Fares and tickets",
-  "The fare box shows $26 full and $13 half, with the unit labelled per kilometre.",
+  "Distance-based (not NT$26 per km): base fare NT$26 adult / NT$13 half, and NT$53 end-to-end between Xinshi Station and Dakeng Leisure Farm.",
   "Cash fares get no change.",
   "The day ticket is $90.",
   "Online tickets are only for the day ticket.",
@@ -31,6 +31,9 @@
   "The website says that stop is not served.",
   "What is the telephone?",
   "Hsingnan Bus 06-2653121.",
-  "Tourism Administration Taiwan Tourist Shuttle: 168 Hubi Old Street Line"
+  "Tourism Administration Taiwan Tourist Shuttle: 168 Hubi Old Street Line",
+  "Tourism Administration Taiwan Tourist Shuttle: Route 168 Timetable & Fare Schedule",
+  "Tourism Administration Taiwan Tourist Shuttle: Route 168 Timetable & Fare Schedule",
+  "Tourism Administration Taiwan Tourist Shuttle: Route 168 Timetable & Fare Schedule"
  ]
 }

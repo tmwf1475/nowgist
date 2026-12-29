@@ -1,5 +1,5 @@
 {
- "source": "96890265836c1eee",
+ "source": "73a1164596b10de1",
  "visuals": [
   {
    "type": "timeline",
@@ -49,6 +49,67 @@
      ],
      [
       "May 6",
+      "Sapporo"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "timeline",
+   "zh": {
+    "title": "2027 第 1 回預測盛開順序（2026/12/17）",
+    "items": [
+     [
+      "3 月 27 日",
+      "東京"
+     ],
+     [
+      "3 月 30 日",
+      "名古屋"
+     ],
+     [
+      "3 月 31 日",
+      "大阪、福岡"
+     ],
+     [
+      "4 月 1 日",
+      "京都"
+     ],
+     [
+      "4 月 5 日",
+      "仙台"
+     ],
+     [
+      "4 月 23 日",
+      "札幌"
+     ]
+    ]
+   },
+   "en": {
+    "title": "2027 1st forecast full-bloom order (December 17, 2026)",
+    "items": [
+     [
+      "March 27",
+      "Tokyo"
+     ],
+     [
+      "March 30",
+      "Nagoya"
+     ],
+     [
+      "March 31",
+      "Osaka, Fukuoka"
+     ],
+     [
+      "April 1",
+      "Kyoto"
+     ],
+     [
+      "April 5",
+      "Sendai"
+     ],
+     [
+      "April 23",
       "Sapporo"
      ]
     ]
