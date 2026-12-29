@@ -1,0 +1,126 @@
+---
+import Base from '../../layouts/Base.astro';
+import { guidesFor } from '../../lib/localized';
+import { guideHref } from '../../lib/guides-href';
+import { t, type Locale } from '../../lib/i18n';
+import { shuttleRoutes } from '../../lib/shuttle';
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const routes = shuttleRoutes(guidesFor(locale),locale);
+const en = locale === 'en';
+const alternateLabels = new Map(shuttleRoutes(guidesFor(en ? 'zh' : 'en'),en ? 'zh' : 'en').map(r => [r.slug,r.label]));
+const copy = t(locale).tools.items['shuttle-compare']!;
+---
+<Base title={`${copy.name} | NowGist`} description={copy.desc} locale={locale} wide noindex={!routes.length}>
+  <h1>{copy.name}</h1>
+  <p>{en ? 'Search each side separately by route or stop. Compare the listed stops before checking service dates, direction and ticket restrictions.' : '左右兩欄可以分別用路線名、編號或站名搜尋。先比停靠站，再查營運日、方向及票券限制。'}</p>
+  <form id="shuttles" autocomplete="off">
+    <div class="pair">
+      {['A','B'].map(letter => <fieldset>
+        <legend>{en ? 'Route ' : '路線 '}{letter}</legend>
+        <label>{en ? 'Search by stop or route' : '輸入站名或路線'}<input type="search" placeholder={en ? 'e.g. Shanwai' : '例如：山外車站、金門'} /></label>
+        <label>{en ? 'Choose a service' : '選擇班線'}<select></select></label>
+      </fieldset>)}
+    </div>
+    <button type="submit" disabled>{en ? 'Compare routes' : '比較路線'}</button>
+    <button type="reset">{en ? 'Reset' : '重新選擇'}</button>
+  </form>
+  <p id="shared" role="status"></p>
+  <div id="pair" class="pair"></div>
+  <p>{en ? 'Only routes with individually listed stops support stop matching. Identical stop names do not guarantee a transfer or a shared platform. Confirm current service with the operator.' : '只有逐站列出站名的路線可以比對站點。同名站可能在不同位置，請先查站牌、發車方向、班次及臨時異動，再安排轉乘。'}</p>
+  <details id="route-list">
+    <summary>{en ? 'All routes and sources' : '全部路線及資料來源'}（{routes.length}）</summary>
+    {routes.map(r => <article id={`route-${r.slug}`} data-slug={r.slug} data-label={r.label} data-alias={alternateLabels.get(r.slug)}>
+      <h2><a href={guideHref(r.slug,locale)}>{r.title}</a></h2>
+      <p>{r.summary}</p>
+      <p class="links">
+        {r.schedule && <a href={r.schedule} target="_blank" rel="noopener">{en ? 'Schedule and alerts ↗' : '班表與異動 ↗'}</a>}
+        <a href={r.source} target="_blank" rel="noopener">{en ? 'Official route ↗' : '官方路線 ↗'}</a>
+        <small>{en ? 'Checked' : '核對'} {r.checked}</small>
+      </p>
+      <h3>{en ? 'Tickets and fares' : '票價與購票'}</h3>
+      <ul>{r.fares.map(item => <li>{item}</li>)}</ul>
+      {r.stops.length ? <><h3>{en ? 'Stops in published order' : '官網列站順序'}</h3>
+        <ol>{r.stops.map(s => <li data-stop={s.name}>{s.label}</li>)}</ol></> : <p>{en ? 'Open the guide for stop information. No stop matching for this route.' : '此線未收錄可比對的逐站資料，請開啟上方攻略查站點。'}</p>}
+    </article>)}
+  </details>
+</Base>
+<style>
+  .pair {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
+  fieldset,article {min-width:0;background:var(--wash);padding:1rem;border:1px solid var(--hair);overflow-wrap:anywhere}
+  legend {font-weight:700;color:var(--brand)}
+  input,select,button {font:inherit;min-height:44px;padding:.4rem;box-sizing:border-box}
+  input,select {width:100%;display:block;margin:.25rem 0 .6rem}
+  button {cursor:pointer;border:1px solid var(--brand);background:var(--paper);color:var(--brand);padding:.5rem 1rem;margin-top:.8rem}
+  button[type=submit] {background:var(--brand);color:var(--paper)}
+  h2 {font-size:1.15rem;margin:0}
+  #shared:not(:empty) {padding:1rem;background:var(--band-cool)}
+  .links {display:flex;align-items:center;gap:.8rem;flex-wrap:wrap}
+  summary {cursor:pointer;padding:1rem 0}
+  li.common {font-weight:bold;background:var(--band-warm)}
+  @media (max-width:700px){.pair{grid-template-columns:1fr}}
+  @media print { #shuttles,#route-list,:global(.site-header),:global(.site-footer){display:none} }
+</style>
+<script>
+  import { normalize } from '../../lib/search';
+  const en = document.documentElement.lang === 'en';
+  const form = document.querySelector<HTMLFormElement>('#shuttles')!;
+  const out = document.getElementById('pair')!;
+  const status = document.getElementById('shared')!;
+  const routes = [...document.querySelectorAll<HTMLElement>('#route-list article')].map(node => ({
+    node, slug:node.dataset.slug!, name:node.dataset.label!,
+    stops:new Set([...node.querySelectorAll<HTMLElement>('[data-stop]')].map(s=>s.dataset.stop)),
+    index:normalize([node.dataset.label,node.dataset.alias,...[...node.querySelectorAll<HTMLElement>('[data-stop]')].flatMap(s => [s.textContent,s.dataset.stop])].join(' ')),
+  }));
+  const selects = [...form.querySelectorAll('select')];
+  function compare() {
+    const chosen = selects.map(s => routes.find(r => r.slug === s.value));
+    const [a,b] = chosen;
+    out.replaceChildren();
+    if (!a || !b || a === b) {
+      status.textContent = en ? 'Choose two different routes. Clear a search to see more options.' : '請選兩條不同路線；找不到班線時，清除搜尋字詞再試。';
+      return;
+    }
+    const lists = [a,b].map(r => {
+      const copy = r.node.cloneNode(true) as HTMLElement;
+      copy.removeAttribute('id');
+      out.append(copy);
+      return [...copy.querySelectorAll<HTMLElement>('[data-stop]')];
+    });
+    if (lists.some(l => !l.length)) {
+      status.textContent = en ? 'Stop comparison unavailable. Check the official route pages.' : '逐站資料不完整，請直接查官方路線。';
+      return;
+    }
+    const second = new Set(lists[1]!.map(s => s.dataset.stop));
+    const shared = new Map(lists[0]!.filter(s => second.has(s.dataset.stop)).map(s => [s.dataset.stop,s.textContent]));
+    for (const stop of lists.flat()) stop.classList.toggle('common',shared.has(stop.dataset.stop));
+    status.textContent = shared.size ? (en ? 'Matching stop names: ' : '兩線同名站：') + [...shared.values()].join(en ? ', ' : '、')
+      : (en ? 'No exact stop name match in the recorded data.' : '收錄的站表中沒有完全同名的站點。');
+  }
+  const inputs = [...form.querySelectorAll('input')];
+  function populate(i: number, preferred = '') {
+    const query = normalize(inputs[i]!.value);
+    const options = routes.filter(r => r.index.includes(query));
+    const select = selects[i]!;
+    select.replaceChildren(...options.map(r => new Option(r.name,r.slug)));
+    if (!options.length) select.add(new Option(en ? 'No matching routes' : '找不到路線',''));
+    if (options.some(r => r.slug === preferred)) select.value = preferred;
+  }
+  function init() {
+    const a = routes.find(r=>r.slug === location.hash.slice(1)) ?? routes.find(r=>r.slug.includes('kinmen-e-wind-lion-god-morning')) ?? routes[0];
+    const b = a && routes.filter(r => r !== a).map(r => ({
+      route:r, common:[...r.stops].filter(stop => a.stops.has(stop)).length,
+    })).filter(x=>x.common>0).sort((x,y)=>y.common-x.common)[0]?.route;
+    inputs.forEach(i=>i.value='');
+    populate(0,a?.slug); populate(1,b?.slug);
+    if (!b) selects[1]!.add(new Option(en ? 'Choose another route' : '請選另一條路線','',true,true),0);
+    compare();
+  }
+  inputs.forEach((input,i) => input.addEventListener('input',()=>{populate(i,selects[i]!.value);compare();}));
+  selects.forEach(s => s.addEventListener('change',compare));
+  form.addEventListener('submit', e => {e.preventDefault();compare();status.scrollIntoView({block:'start'});});
+  form.addEventListener('reset', e => {e.preventDefault();init();});
+  window.addEventListener('hashchange',init);
+  init();
+  form.querySelector<HTMLButtonElement>('[type=submit]')!.disabled=false;
+</script>

@@ -38,6 +38,8 @@ export const zh = {
     intro: '所有計算都在你的瀏覽器中完成，輸入的內容不會上傳或儲存。結果僅供參考，以主管機關公告為準。',
     planGroup: '情境規劃',
     items: {
+      'trail-finder': { name: '台灣步道篩選與比較', desc: '依縣市、路程和難度找步道，再查最新開放狀態' },
+      'shuttle-compare': { name: '台灣好行路線比較', desc: '依站名找車，並排核對停靠站、票價與官方時刻表' },
       'annual-leave': { name: '特休天數與未休工資', desc: '依到職日算特休天數' },
       severance: { name: '資遣費', desc: '新制、舊制資遣費估算' },
       overtime: { name: '平日加班費', desc: '依勞基法第 24 條計算' },

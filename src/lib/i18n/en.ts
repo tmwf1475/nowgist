@@ -38,6 +38,8 @@ export const en: Strings = {
     intro: 'All calculations run in your browser; what you enter is not uploaded or stored. Results are for reference only; the announcements of the competent authority prevail.',
     planGroup: 'Situation planners',
     items: {
+      'trail-finder': { name: 'Taiwan trail finder', desc: 'Compare trails by location, duration and difficulty, then check current access' },
+      'shuttle-compare': { name: 'Taiwan Tourist Shuttle comparison', desc: 'Find routes by stop, compare fares and check official schedules' },
       'annual-leave': { name: 'Annual leave and unused-leave pay', desc: 'Annual leave days from your start date' },
       severance: { name: 'Severance pay', desc: 'Estimate under the new and old pension systems' },
       overtime: { name: 'Weekday overtime pay', desc: 'Calculated under Article 24 of the Labor Standards Act' },

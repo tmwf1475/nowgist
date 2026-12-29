@@ -85,11 +85,13 @@ const jsonLd = JSON.stringify([
   <h2>{L.summary}</h2>
   <ul>{g.summary.map((s) => <li>{s}</li>)}</ul>
   <NextSteps locale={locale} slug={g.slug} planIds={Astro.props.planIds} />
+  {g.slug.startsWith('taiwan-tourist-shuttle-') && <p><a href={`${base}/tools/shuttle-compare/#${g.slug}`}>{locale === 'en' ? 'Compare this route with another shuttle' : '帶入這條路線，比較其他班線的停靠站和票價'}</a></p>}
   {Astro.props.benefits.length > 0 && <section>
     <h2>{locale === 'en' ? 'Eligibility and how to apply' : '查資格與申請方式'}</h2>
     <ul>{Astro.props.benefits.map(b => <li><a href={`${base}/subsidies/${b.id}/`}>{b.name}</a></li>)}</ul>
   </section>}
   {trail && <aside class="notice">
+    <p><a href={`${base}/tools/trail-finder/#${g.slug}`}>{locale === 'en' ? 'Compare this trail with others' : '將這條步道加入比較清單'}</a></p>
     <a href={trail}>{locale === 'en' ? 'Check trail status, access and directions' : '到山林悠遊網查這條步道的開放狀態與交通'}</a>
     <p>{locale === 'en' ? 'Check for partial closures, locate the trailhead and allow time to return. Check entry permits and overnight reservations separately.' : '先查有沒有封閉路段，再對照登山口位置，預留回程時間。另查是否需要入山許可或預約山屋。'}</p>
   </aside>}

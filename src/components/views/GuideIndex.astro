@@ -33,6 +33,8 @@ const L = {
 <Base title={L.title} description={L.description} locale={locale} noindex={guides.length === 0} wide>
   <h1>{L.heading}</h1>
   <p>{L.intro}</p>
+  <p><a href={`/${locale === 'en' ? 'en' : 'zh-tw'}/tools/trail-finder/`}>{locale === 'en' ? 'Compare Taiwan trails by location, duration and difficulty' : '依縣市、路程與難度比較台灣步道'}</a></p>
+  <p><a href={`/${locale === 'en' ? 'en' : 'zh-tw'}/tools/shuttle-compare/`}>{locale === 'en' ? 'Find Taiwan Tourist Shuttle routes by stop and compare fares' : '用站名查台灣好行，對照路線與票價'}</a></p>
   {guides.length === 0 && <p class="notice">{L.preparing}</p>}
 
   {featured.length > 0 && (

@@ -270,7 +270,7 @@ const L = {
       clearResults();
     });
     form.addEventListener('input', clearResults);
-    form.addEventListener('reset', () => { clearResults(); queueMicrotask(syncMode); });
+    form.addEventListener('reset', () => { clearResults(); requestAnimationFrame(syncMode); });
 
     form.addEventListener('submit', (ev) => {
       ev.preventDefault();

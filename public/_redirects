@@ -1,5 +1,10 @@
 # The Chinese home page is the site root.
 /zh-tw/ / 301
+# Retain links to consolidated guides in their original language.
+/zh-tw/guides/fulong-beach-new-taipei-gongliao-address-hours-bus-856-791-f823/ /zh-tw/guides/fulong-beach-address-phone-buses-856-791-f823-visitor-center-hours-new-taipei/ 301
+/en/guides/fulong-beach-new-taipei-gongliao-address-hours-bus-856-791-f823/ /en/guides/fulong-beach-address-phone-buses-856-791-f823-visitor-center-hours-new-taipei/ 301
+/zh-tw/guides/baby-bath-after-feeding-water-temperature/ /zh-tw/guides/baby-bath-water-temperature-steps-timing/ 301
+/en/guides/baby-bath-after-feeding-water-temperature/ /en/guides/baby-bath-water-temperature-steps-timing/ 301
 # Pages merged into another because they described the same benefit.
 /zh-tw/subsidies/military-insurance-retirement/ /zh-tw/subsidies/military-insurance-discharge-benefit/ 301
 /en/subsidies/military-insurance-retirement/ /en/subsidies/military-insurance-discharge-benefit/ 301
