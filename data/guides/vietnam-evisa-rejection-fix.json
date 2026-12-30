@@ -9,7 +9,7 @@
   "收到「Amendment required」（補件通知）時，可回官方網站 evisa.gov.vn 查詢並修正資料重新送出；若直接遭拒（Denial），線上刷卡的單次 25 美元或多次 50 美元規費依官方規定不予退費。",
   "姓名須完全比照護照資料頁底部 ICAO 機讀碼大寫英文拼寫；台灣護照常見的「姓在前、逗號或連字號」若與表單欄位填反，可能導致登機受阻或海關拒絕入境。",
   "大頭照須為近期 4x6 cm 正面脫帽無眼鏡、正式服裝、純白背景 JPG/JPEG 檔且小於 2MB；護照資料頁僅上傳 1 頁且四角完整、底部兩行 MRZ 機讀碼清楚可辨。",
-  "官方標準審核時間為 3 個工作天（駐越南代表處實務建議預留約 3 至 7 個工作天），核發後務必核對生效日期，未到生效日不得持憑入境。"
+  "法定審核時間為收齊資料與規費後 3 個工作天（駐越南代表處公告寫約 3 至 7 個工作天），核發後務必核對生效日期，未到生效日不得持憑入境。"
  ],
  "sections": [
   {
@@ -47,7 +47,7 @@
    "blocks": [
     {
      "type": "p",
-     "text": "台灣護照資料頁上的英文姓名通常寫為「WANG, XIAO-MING」，但系統要求比照資料頁最下方兩行機器可判讀區（ICAO 機讀碼）的大寫英文字母格式，不可輸入特殊符號或連字號以外的標點。",
+     "text": "台灣護照資料頁上的英文姓名通常寫為「WANG, XIAO-MING」，但系統要求比照資料頁最下方兩行機器可判讀區（ICAO 機讀碼）的大寫英文字母格式，官網寫明只能輸入拉丁字母、不得含特殊字元。",
      "sources": [
       "evisa"
      ]
@@ -73,7 +73,7 @@
       [
        "標點與特殊字元",
        "含逗號「,」或連字號「-」",
-       "僅允許拉丁字母，去掉逗號，連字號依系統提示改為空格以免被判讀異常"
+       "僅允許拉丁字母：去掉逗號；連字號在機讀碼中不會印出，依機讀碼以空格分開"
       ]
      ],
      "sources": [
@@ -123,15 +123,20 @@
     {
      "type": "list",
      "items": [
-      "預留審核緩衝：官方表定標準處理時間為 3 個工作天（03 working days），越南旅遊局指南則列出 3 至 5 個工作天，駐越南代表處實務提醒約需 3 至 7 個工作天；遇補件會重新排審，建議最晚於出發前 2 週送件。",
+      "預留審核緩衝：越南出入境法規定收齊申請資料與規費後 3 個工作天內回覆，越南旅遊局指南列出 3 至 5 個工作天，駐越南代表處公告寫約 3 至 7 個工作天；補件後需重新等候，建議最晚於出發前 2 週送件。",
       "檢查護照餘額與簽證效期：電子簽證最長效期為 90 天，依規定護照效期必須比簽證到期日多出至少 30 天（實務搭機與一般入境建議護照效期維持 6 個月以上、至少 2 頁空白頁）。",
-      "核對核發日與生效日：簽證上分列「核發日期」與「生效日期」，務必確認「生效日期」早於或等於實際抵達越南當日，提前抵達會被視為簽證尚未生效而遭拒登機。"
+      "核對核發日與生效日：簽證上分列「核發日期」與「生效日期」，務必確認「生效日期」早於或等於實際抵達越南當日，提前抵達會被視為簽證尚未生效而遭拒登機。",
+      "抵達前另填入境前資料申報：拿到簽證不等於完成申報。非越南護照旅客搭機入境，可在抵達前 3 天內到 prearrival.immigration.gov.vn 填寫並保存 QR Code；美國駐越南大使館公告寫為必填，但越南公安部 2026 年 5 月公告稱尚非強制，建議仍先填寫，出發前再確認是否已改為必填。"
      ],
      "ordered": true,
      "sources": [
       "evisa",
       "boca-vn",
-      "vietnam-travel"
+      "vietnam-travel",
+      "vn-law",
+      "teco-vn-ev",
+      "us-vn",
+      "mps"
      ]
     }
    ]
@@ -142,7 +147,8 @@
    "q": "越南電子簽證補件有規定幾天內一定要改完嗎？",
    "a": "目前越南電子簽證官網（evisa.gov.vn）針對狀態為「Amendment required」的案件，並未公開明定統一的「3 天補件截止日」，但每次補件後仍需重新等候約 3 個工作天以上的審核流程，建議收到通知當日立即修正送出以免趕不上航班。",
    "sources": [
-    "evisa"
+    "evisa",
+    "vn-law"
    ]
   },
   {
@@ -172,9 +178,9 @@
     "The visa applicant's photo must be a recent 4x6 cm image in JPG or JPEG format, with a file size of less than 2MB. The photo should be a front-facing image with no hat, no glasses, in formal attire, and with a white background.",
     "Only upload 1 passport data page, upload clear photos, no lost corners",
     "The e-visa application fee is paid through the e-visa portal's e-payment gateway and is non-refundable in case the visa is not granted.",
-    "03 working days",
     "Amendment required",
-    "No MRZ detected in the passport image. Your application may be rejected. Please upload another photo"
+    "No MRZ detected in the passport image. Your application may be rejected. Please upload another photo",
+    "Only Latin characters allowed, no special characters"
    ]
   },
   {
@@ -204,6 +210,45 @@
    "quotes": [
     "All foreign travelers entering Vietnam must hold a passport valid for at least six (6) months beyond their date of entry, with at least two (2) blank pages remaining for entry and exit stamps.",
     "Processing Time: 3 – 5 working days."
+   ]
+  },
+  {
+   "id": "vn-law",
+   "name": "越南國會辦公室彙整版《外國人入出境、過境及居留法》（越南政府公報）",
+   "url": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2023/8/40515/47239-1-20231257-125830-vbhn-vpqh.pdf",
+   "official": true,
+   "quotes": [
+    "Cơ quan quản lý xuất nhập cảnh xem xét, giải quyết, trả lời người đề nghị cấp thị thực điện tử tại Trang thông tin cấp thị thực điện tử trong thời hạn 03 ngày làm việc kể từ ngày nhận đủ thông tin đề nghị cấp thị thực điện tử và phí cấp thị thực."
+   ]
+  },
+  {
+   "id": "teco-vn-ev",
+   "name": "駐越南台北經濟文化辦事處（越南電子簽證公告）",
+   "url": "https://www.roc-taiwan.org/vn/post/27173.html",
+   "official": true,
+   "quotes": [
+    "越南政府頃於2023年8月14日頒布第127/NQ-CP號決議，自2023年8月15日起，允許所有國家或地區之公民申請越南電子簽證 (約3至7個工作天)"
+   ]
+  },
+  {
+   "id": "us-vn",
+   "name": "美國駐越南大使館公告（越南入境前資料申報）",
+   "url": "https://vn.usembassy.gov/notice-implementation-of-pre-arrival-declaration-for-international-visitors-arriving-at-airports-in-vietnam/",
+   "official": true,
+   "quotes": [
+    "Vietnam is expanding its mandatory pre-arrival personal information declaration for international arrivals to all airports in Vietnam.",
+    "Complete the declaration upon arrival, or not more than three days before arrival."
+   ]
+  },
+  {
+   "id": "mps",
+   "name": "越南公安部：出入境管理局啟用 PAI 系統公告",
+   "url": "https://bocongan.gov.vn/bai-viet/cuc-quan-ly-xuat-nhap-canh-trien-khai-he-thong-cung-cap-thong-tin-truoc-chuyen-di-pai-1778469461",
+   "official": true,
+   "quotes": [
+    "Từ ngày 15/4/2026, Cục Quản lý xuất nhập cảnh, Bộ Công an triển khai thí điểm",
+    "trong vòng 03 ngày trước khi nhập cảnh",
+    "(chưa bắt buộc)"
    ]
   }
  ],

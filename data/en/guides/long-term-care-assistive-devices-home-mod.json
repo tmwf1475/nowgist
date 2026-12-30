@@ -1,10 +1,10 @@
 {
- "source": "b92aa6044df018d5",
+ "source": "e3b101005d945a54",
  "text": [
   "How to Claim Taiwan LTC Assistive Devices & Home Modification Subsidies: 3-Year NT$40,000 Quota & Rent vs. Buy Guide",
   "Covers Taiwan LTC assistive device and home modification subsidies: Group 1 (NT$40,000/3 yrs) vs. Group 2 smart devices (NT$60,000/3 yrs), vendor direct billing, and rent-vs-buy math.",
   "CMS Level 2 to 8 recipients receive one 3-year assistive device and home modification quota: NT$40,000 under Group 1, or NT$60,000 under Group 2 smart devices starting July 1, 2026 (choose one).",
-  "Direct vendor billing took effect nationwide on January 1, 2024: once you have a Type-A assessment report, you pay only your 0%, 10%, or 30% copay at contracted pharmacies or device stores.",
+  "Since January 1, 2024, vendors advance the government share: after approval (items that require assessment need a Class A assessment report first), you pay contracted pharmacies or medical suppliers only the 0%, 10% or 30% copay plus any amount above the price cap.",
   "Power wheelchairs, scooters, stair climbers, and 5 smart tech categories are rental-only; Type B wheelchairs, alternating-pressure mattresses, and care beds can be rented or bought, with purchase beating rent after roughly 8 to 27 months.",
   "Home modifications apply only to the recipient's living space, and anyone who received Group 1 benefits on or before June 30, 2026 must wait 3 years to apply for Group 2.",
   "Choosing Between Group 1 (NT$40,000) and Group 2 (NT$60,000)",
@@ -27,11 +27,11 @@
   "If a recipient already had a Group 1 benefit approved on or before June 30, 2026, they must wait 3 full years from that care plan approval date before applying for Group 2 smart assistive devices.",
   "Assessment & Direct Billing Flow: Get Evaluated Before Buying or Remodeling",
   "Call 1966 or contact your municipal care management center; once the evaluator identifies device or home modification needs, you are referred to an assistive tech center or contracted evaluator.",
-  "A Type-A assistive technology evaluator issues a standard or smart assistive device assessment report (at home or at the center) to be approved in your care plan.",
+  "For items the schedule says require assessment (including home modifications): A Type-A assistive technology evaluator issues a standard or smart assistive device assessment report (at home or at the center) to be approved in your care plan.",
   "Bring the approved report to a contracted pharmacy, medical device store, or home modification contractor; confirm drawings, quotes, and warranty terms before any remodeling begins.",
   "Under nationwide direct billing since January 1, 2024, you only pay your copay share and any amount above the per-item ceiling at contracted vendors, who bill the city or county directly.",
   "Wheelchairs, Care Beds & Air Mattresses: Rent or Buy?",
-  "Items fall into buy-only, rent-only, and rent-or-buy categories. Power wheelchairs (EC11 at NT$2,500/month), mobility scooters (EC12 at NT$1,200/month), stair climbers (EH04 at NT$700/trip; EH05 at NT$4,000/month), and EI01–EI05 smart devices are rental-only; rentals are billed monthly (half month for up to 15 days, full month over half a month).",
+  "LTC assistive devices are purchase-only, rental-only, or rent-or-buy. Power wheelchairs (EC11, NT$2,500/mo), mobility scooters (EC12, NT$1,200/mo), stair climbers (EH04 NT$700 per trip, EH05 NT$4,000/mo) and EI01 to EI05 smart devices are rented. Rental is billed by the month: for Appendix 4 items such as wheelchairs, care beds, air mattresses and power wheelchairs, less than 1 month is prorated; for smart devices (EI01 to EI05), half a month or less counts as half a month and more than half a month counts as 1 month.",
   "Common Device (Code)",
   "Monthly Rental Cap",
   "Purchase Cap & Min. Lifespan",
@@ -68,6 +68,9 @@
   "Yes. Although Group 2 offers NT$60,000 over 3 years, spending on FA08–FA44 home modifications is capped at NT$20,000 within those 3 years; if remodeling costs exceed NT$20,000 and you do not need smart sensor rentals, Group 1's NT$40,000 quota is more flexible.",
   "MOHW LTC Portal: Assistive Devices and Home Environment Modification",
   "Laws & Regulations Database: Regulations for Long-Term Care Application and Payment",
-  "VGHTPE Suao Branch: LTC Fee & Copay Schedule (Schedules E/F/EI)"
+  "Laws & Regulations Database: LTC Payment Regulations, Appendix 2 (benefit quotas by level)",
+  "Laws & Regulations Database: LTC Payment Regulations, Appendix 4 (care packages and prices)",
+  "Laws & Regulations Database: LTC Payment Regulations, Appendix 4-1 (smart technology assistive devices)",
+  "Laws & Regulations Database: LTC Payment Regulations, Appendix 5 (copay rates)"
  ]
 }

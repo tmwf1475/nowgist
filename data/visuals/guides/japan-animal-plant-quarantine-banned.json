@@ -1,5 +1,5 @@
 {
- "source": "664650fdffa34902",
+ "source": "3d3b1a07a21157ff",
  "visuals": [
   {
    "type": "compare",
@@ -7,12 +7,12 @@
     "title": "台灣出發赴日常見食品檢疫清單",
     "items": [
      [
-      "肉乾／肉鬆／火腿／含肉泡麵",
-      "禁止帶入（真空、熟食或免稅店買也不行）"
+      "肉乾／肉鬆／火腿／香腸",
+      "禁止帶入（真空、熟食或免稅店買也不行；合格罐頭、殺菌軟袋與泡麵乾燥配料除外）"
      ],
      [
-      "蛋類（含蛋殼）與鴯鶓製品",
-      "動物檢疫管制（鴯鶓 2026 年 10 月起納管）"
+      "生蛋／蛋殼／鴯鶓製品",
+      "動物檢疫管制（鴯鶓 2026 年 10 月起納管；水煮蛋、蛋糕等熟化蛋品排除）"
      ],
      [
       "芒果／芭樂／蓮霧／荔枝／土壤",
@@ -24,7 +24,7 @@
      ],
      [
       "台灣烏龍茶／綠茶／紅茶／純魚乾",
-      "免檢可直接帶入（自用乳品未滿 10 公斤亦免）"
+      "免檢可直接帶入（隨身乳製品亦免動物檢疫）"
      ]
     ]
    },
@@ -32,12 +32,12 @@
     "title": "Japan quarantine checklist for travelers from Taiwan",
     "items": [
      [
-      "Jerky / meat floss / ham / meat noodles",
-      "Prohibited (even vacuum-packed, cooked, or duty-free)"
+      "Jerky / meat floss / ham / sausage",
+      "Prohibited (vacuum-packed, cooked or duty-free too; qualifying cans, retort pouches and instant-noodle dried toppings excepted)"
      ],
      [
-      "Eggs (with shells) & emu products",
-      "Animal quarantine (emus covered from October 1, 2026)"
+      "Raw eggs / shells / emu products",
+      "Animal quarantine (emus covered from October 1, 2026; fully cooked eggs and cakes excluded)"
      ],
      [
       "Mango / guava / wax apple / lychee / soil",
@@ -49,7 +49,7 @@
      ],
      [
       "Taiwanese tea leaves & pure dried fish",
-      "Allowed without inspection (personal dairy <10 kg exempt)"
+      "Allowed without inspection (dairy in baggage also exempt)"
      ]
     ]
    }

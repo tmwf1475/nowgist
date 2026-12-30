@@ -1,5 +1,5 @@
 {
- "source": "01cf038724f4bdaa",
+ "source": "decc7e5f69fd797f",
  "visuals": [
   {
    "type": "compare",
@@ -65,7 +65,7 @@
      ],
      [
       "其他超額一般物品",
-      "15%（課稅品總額逾 30 萬日圓須辦商業報關）"
+      "15%（按海外零售價 60% 課稅；課稅品總額逾 30 萬日圓須辦商業報關）"
      ]
     ]
    },
@@ -86,7 +86,7 @@
      ],
      [
       "Other excess goods",
-      "15% (commercial clearance required over ¥300,000)"
+      "15% on 60% of retail price (commercial clearance over ¥300,000)"
      ]
     ]
    }

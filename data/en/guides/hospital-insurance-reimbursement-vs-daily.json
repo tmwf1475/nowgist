@@ -1,5 +1,5 @@
 {
- "source": "c123ddc5922f87ba",
+ "source": "432297f9c567fe19",
  "text": [
   "Hospital insurance: reimbursement type vs daily-benefit type, and seven things to check before buying",
   "From Financial Supervisory Commission statements: how reimbursement and daily-benefit hospital insurance differ, waiting periods, limits, exclusions, health disclosure, the cap on reimbursement-type policies and recent policy direction.",
@@ -7,6 +7,7 @@
   "Hospital cover other than cancer or major illness often has a 30-day waiting period.",
   "Either type usually pays within an agreed limit, never unlimited.",
   "Each insured may hold at most 3 reimbursement-type medical policies.",
+  "Reimbursement-type medical policies newly taken out from July 1, 2024 pay claims under the indemnity principle and need original receipts; earlier policies keep their original terms.",
   "The two types",
   "Type",
   "How it pays",
@@ -25,8 +26,12 @@
   "Health disclosure: answer truthfully and sign personally to avoid later disputes.",
   "The cap on policies",
   "In August 2019 (ROC year 108) the FSC instructed that each insured may hold at most 3 reimbursement-type medical policies, including products with either daily or reimbursement benefits, counted separately for medical and accident-medical cover. Certain policies such as student group insurance, travel accident insurance and micro insurance need not be counted. This was a 2019 control measure, so rely on the latest FSC and insurer rules for current practice.",
-  "Recent policy direction",
-  "In late 2023 media reported a wave of withdrawals of reimbursement-type medical products, and the FSC clarified that the products insurers stopped accepting were those paying on copies of medical receipts, not every reimbursement product, and that it had not banned sales. It also said that, with IFRS 17 and the new solvency regime, products should gradually return to the essence of protection, including applying the indemnity principle to reimbursement cover, with details still needing time to work out.",
+  "The late-2023 withdrawals and the FSC statement",
+  "In late 2023 media reported a wave of withdrawals of reimbursement-type medical products, and the FSC clarified that the products insurers stopped accepting were those paying on copies of medical receipts, not every reimbursement product, and that it had not banned sales. It also said that, with IFRS 17 and the new solvency regime, products should gradually return to the essence of protection, including applying the indemnity principle to reimbursement cover, with details still needing time to work out at that stage. The change made the following year is described next.",
+  "Since July 2024: the original-receipt rules",
+  "In June 2024 the FSC amended its review guidelines for life and health insurance products: from July 1, 2024, claims under reimbursement-type medical and accident medical policies must follow the indemnity principle, so the total paid for one course of treatment across policies of the same kind cannot exceed the medical expenses you actually bore.",
+  "In July 2024 the FSC Insurance Bureau said the only products then on the market paid against original receipts, so a claim needs the original receipt. With more than one policy, you choose which insurer to claim from first; it issues a certificate of the product type and amount paid, and the next insurer pays only the shortfall.",
+  "Policies in force that were sold before July 1, 2024 are not affected and follow the terms signed at the time. If an older policy accepts receipt copies, check carefully before cancelling or replacing it.",
   "Getting the policy terms",
   "The rights and duties of the parties are set out in the policy terms, which can be downloaded from the Insurance Development Center's online insurance database, requested through the insurer's toll-free 0800 line or from the agent, and any unclear point can be confirmed with the agent or insurer.",
   "Common misunderstandings",
@@ -39,6 +44,9 @@
   "Not necessarily, as contracts outside cancer and major illness often have a 30-day waiting period.",
   "FSC: points to note when buying hospitalisation insurance (2018)",
   "FSC: clarification on reimbursement-type medical insurance (2023)",
-  "FSC letter: controls on reimbursement-type medical insurance (2019, ROC year 108)"
+  "FSC letter: controls on reimbursement-type medical insurance (2019, ROC year 108)",
+  "FSC: review guidelines for life and health insurance products (points 48 and 57)",
+  "FSC letter: contracts from before July 1, 2024 are not affected",
+  "CNA: original-receipt rule for reimbursement medical cover takes effect (July 2, 2024)"
  ]
 }

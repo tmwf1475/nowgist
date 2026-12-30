@@ -6,7 +6,7 @@
  "topic": "entry",
  "checked": "2026-12-30",
  "summary": [
-  "外國旅客（含持台灣護照者）直飛富國島國際機場或經越南其他國際機場「國際轉機管制區」當天轉赴富國島，且僅停留富國島者，享有最長 30 天免簽證待遇。",
+  "外國旅客（含持台灣護照者）直飛富國島國際機場，或經越南其他國際機場「國際轉機管制區」（不入境）轉赴富國島，且僅停留富國島者，享有最長 30 天免簽證待遇。",
   "護照須自入境日起至少有 6 個月以上效期並保留至少 2 頁空白頁；計畫去完富國島再飛胡志明市、河內或峴港者，務必在出發前就先辦妥越南簽證。",
   "駐胡志明市辦事處明確提醒：入境富國島後才核准或才申請的越南電子簽證，不能直接拿來搭國內線前往越南其他城市，必須先離境再重新入境。",
   "事先辦好電子簽證卻打算先玩富國島再去本島時，申請表「預計入境日期」一定要填抵達富國島當天，否則到達富國島時簽證尚未生效會被算成免簽入境。"
@@ -17,10 +17,12 @@
    "blocks": [
     {
      "type": "p",
-     "text": "依越南政府第 80/2013/QD-TTg 號決定及越南國家旅遊局說明，外國人前往堅江省富國島（Phu Quoc Island）作為最終目的地時，可享最長 30 天免簽證入境，且護照自入境日起須有至少 6 個月效期、至少 2 頁空白頁。",
+     "text": "依越南政府第 80/NQ-CP 號決議（2020 年 7 月 1 日施行）及越南國家旅遊局說明，外國人前往富國島（現為安江省富國特區，2025 年 7 月行政區合併前屬堅江省）且僅停留當地時，可享最長 30 天免簽證；護照自入境日起須有至少 6 個月效期、至少 2 頁空白頁。",
      "sources": [
       "teco-hcmc",
-      "vietnam-travel"
+      "vietnam-travel",
+      "mps-vn",
+      "angiang"
      ]
     },
     {
@@ -39,7 +41,7 @@
       [
        "經胡志明（SGN）／河內（HAN）轉機赴富國島",
        "有條件適用（實務不建議）",
-       "須符合當天轉機機票且在國際機場管制區內轉機；若行李未直掛或廉航無轉機櫃檯需入境領行李，則須事先辦越簽"
+       "須全程留在國際轉機管制區、不辦入境即轉赴富國島；若行李未直掛或廉航無轉機櫃檯需入境領行李，則須事先辦越簽"
       ],
       [
        "富國島 ＋ 越南本島（胡志明／河內／峴港）",
@@ -60,6 +62,14 @@
      "sources": [
       "teco-hcmc",
       "boca-vn"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "免簽不等於免申報：非越南護照旅客搭機入境越南（含富國島），可在抵達前 3 天內到 prearrival.immigration.gov.vn 填寫入境前資料申報並保存 QR Code；美國駐越南大使館公告寫為必填，但越南公安部 2026 年 5 月公告稱尚非強制，建議仍先填寫，出發前再確認是否已改為必填。",
+     "sources": [
+      "us-vn",
+      "mps"
      ]
     }
    ]
@@ -168,6 +178,45 @@
     "Phu Quoc Airport Border Gate.",
     "25 USD",
     "50 USD"
+   ]
+  },
+  {
+   "id": "mps-vn",
+   "name": "越南公安部官網問答（政府第 80/NQ-CP 號決議）",
+   "url": "https://bocongan.gov.vn/chinh-sach-phap-luat/chi-tiet-cau-hoi/fcdd6f39-b9c6-43b8-9216-004e4499afb6",
+   "official": true,
+   "quotes": [
+    "Nghị quyết số 80/NQ-CP về việc miễn thị thực cho người nước ngoài vào khu kinh tế Phú Quốc, tỉnh Kiên Giang"
+   ]
+  },
+  {
+   "id": "angiang",
+   "name": "安江省政府入口網站（富國特區）",
+   "url": "https://angiang.gov.vn/en/an-giang-proposes-recognizing-phu-quoc-special-zone-special-economic-zone",
+   "official": true,
+   "quotes": [
+    "An Giang proposes recognizing Phu Quoc special zone as a special economic zone"
+   ]
+  },
+  {
+   "id": "us-vn",
+   "name": "美國駐越南大使館公告（越南入境前資料申報）",
+   "url": "https://vn.usembassy.gov/notice-implementation-of-pre-arrival-declaration-for-international-visitors-arriving-at-airports-in-vietnam/",
+   "official": true,
+   "quotes": [
+    "Vietnam is expanding its mandatory pre-arrival personal information declaration for international arrivals to all airports in Vietnam.",
+    "Complete the declaration upon arrival, or not more than three days before arrival."
+   ]
+  },
+  {
+   "id": "mps",
+   "name": "越南公安部：出入境管理局啟用 PAI 系統公告",
+   "url": "https://bocongan.gov.vn/bai-viet/cuc-quan-ly-xuat-nhap-canh-trien-khai-he-thong-cung-cap-thong-tin-truoc-chuyen-di-pai-1778469461",
+   "official": true,
+   "quotes": [
+    "Từ ngày 15/4/2026, Cục Quản lý xuất nhập cảnh, Bộ Công an triển khai thí điểm",
+    "trong vòng 03 ngày trước khi nhập cảnh",
+    "(chưa bắt buộc)"
    ]
   }
  ],

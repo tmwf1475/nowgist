@@ -1,5 +1,5 @@
 {
- "source": "e2c1346bd0b7e728",
+ "source": "c6e056643cfab500",
  "text": [
   "How to Claim House and Land Tax Repurchase Refund: 2-Year Full Refund for Upgrading and 5-Year Lock-in Rule",
   "House and Land Tax 2.0 self-use repurchase refund and credit guide: 2-year transfer registration window (presale signing date does not count), full refund on upgrading vs. prorated refund on downsizing, spouse-name repurchase, and 5-year clawback rule.",
@@ -22,7 +22,7 @@
   "Claim the prorated credit directly when filing the old home's House and Land Tax return (capped at tax payable)",
   "Claimed when filing within 30 days after the old home's transfer registration",
   "Full Refund for Upgrading vs. Prorated Calculation for Downsizing",
-  "Unlike Land Value Increment Tax—which allows NT$0 refund when downsizing—House and Land Tax compares total property transaction prices, so downsizing homeowners who meet self-use rules still receive a proportional refund or credit.",
+  "The land value increment tax repurchase refund looks at land value: the new land value must exceed the old land's sale value minus the land value increment tax paid, and the refund covers only the shortfall, within the tax paid. House and land income tax instead compares total transaction prices, so even a downsize that meets the self-use conditions gets a proportional refund or credit.",
   "Upgrading (repurchase price >= sale price): 100% refund or credit rate, returning all tax paid or offsetting all tax due. For example, selling for NT$15,000,000 with NT$1,200,000 tax paid and buying a NT$20,000,000 home within 2 years refunds the full NT$1,200,000.",
   "Downsizing (repurchase price < sale price): refund or credit cap equals repurchase price divided by sale price. For example, selling for NT$20,000,000 with NT$1,200,000 tax paid and buying a NT$15,000,000 home within 2 years yields a 75% ratio (1,500 / 2,000), refunding NT$900,000.",
   "Self-Use Conditions, Spouse-Name Repurchase, and the Presale 2-Year Trap",
@@ -35,7 +35,7 @@
   "Copies of the purchase and sale contracts and payment proof for both the old and new properties.",
   "Copies of land and building ownership certificates for both homes (plus marriage proof if repurchased under a spouse's name).",
   "If I downsize to a cheaper home, can I still claim a House and Land Tax repurchase refund?",
-  "Yes, on a prorated basis. Under Article 14-8 of the Income Tax Act, the refund or credit is calculated by the ratio of repurchase price to sale price, unlike Land Value Increment Tax which grants no refund when downsizing.",
+  "Yes, on a proportional basis. Article 14-8 of the Income Tax Act calculates the refund or credit using the ratio of the repurchase price to the sale price. The land value increment tax repurchase refund works differently: it depends on whether the new land value exceeds the old land sale value minus the tax paid.",
   "If the sold home was in the husband's name and the new home is bought in the wife's name, can we claim the refund?",
   "Yes. Per MOF eTax guidance, when one spouse sells and the other spouse buys the replacement home, the repurchase refund or credit still applies provided the 2-year transfer and household residency conditions are met.",
   "When buying a presale home as the replacement property, does the 2-year clock run from signing or handover transfer?",
@@ -44,6 +44,7 @@
   "The National Taxation Bureau will claw back the entire refunded or credited tax. Under Article 14-8, Paragraph 3 and MOF rules, failing to maintain household registration and residence, renting, business use, or transferring title within 5 years triggers full recovery.",
   "Laws & Regulations Database: Income Tax Act Article 14-8",
   "eTax Portal (MOF): FAQ 1812 Self-Use Repurchase Tax Credit & Documents",
-  "Taipei National Taxation Bureau (MOF): Presale Repurchase Tax Relief Eligibility"
+  "Taipei National Taxation Bureau (MOF): Presale Repurchase Tax Relief Eligibility",
+  "Laws & Regulations Database: Land Tax Act Article 35"
  ]
 }

@@ -1,12 +1,12 @@
 {
- "source": "b3cd513e77ac1f74",
+ "source": "5b0b57c8b1aebe70",
  "text": [
   "Eurail & Eurostar Guide: Mandatory Seat Fees, 85 cm Luggage & 30-Min Border Check",
-  "Can you hop straight on European trains with a Eurail Pass? Covers Eurostar, TGV, Frecciarossa & ICE reservation fees, the €2 booking fee, 30-minute check-in, and 85 cm bags.",
+  "Do you need more than a Eurail Pass to board? Mandatory reservation fees and the €2 booking fee for Eurostar, TGV, Frecciarossa and German ICE, plus Eurostar arrival times and 85/75 cm luggage limits.",
   "Eurail/Interrail Pass holders still need paid seat reservations on most high-speed and cross-border trains, plus a €2 booking fee per passenger per train through the official reservation tool.",
   "Per Eurail's latest fee tables: Eurostar London–Paris/Brussels costs €35 Standard / €40 Plus (€35 / €43 for London–Amsterdam), domestic French TGV is €10 / €20, and domestic Italian Frecciarossa is €10 / €13.",
   "German ICE reservations are normally optional (€5.50 / €6.90), but become mandatory between June 26 and August 31 on international Amsterdam–Frankfurt and Amsterdam–Berlin ICE routes.",
-  "Eurostar services to/from London require border immigration and security screening: arrive at least 30 minutes before departure for boarding procedures, with a standard allowance of 2 large bags (up to 85 cm max side) plus hand luggage.",
+  "Eurostar gates close 30 minutes before departure for Standard, but Eurostar recommends arriving much earlier on London routes (about 75 minutes in London, 75–90 in Paris). Adults may bring 2 bags plus 1 small hand item; the maximum length is 85 cm on routes to and from London and 75 cm on other routes.",
   "Why Reservations Cost Extra: High-Speed Seat Fees Across Europe",
   "A Eurail Pass covers the base fare, but major European high-speed operators (especially France, Italy, Spain, and Eurostar) require all-reserved seating with passholder quotas, adding €2 per passenger per train via the official reservation system.",
   "Popular Route / Train",
@@ -29,9 +29,9 @@
   "€5.50 / €6.90 (Paris–Frankfurt/Munich TGV/ICE €19)",
   "Watch seasonal mandates and supplements: besides June 26–August 31 on NL–DE ICE trains, Hamburg–Copenhagen ECE/RJ requires reservations June 26–August 16, and Munich–Brenner–Italy Railjet carries a mandatory supplement.",
   "Eurostar Check-In Timing, Border Screening & Bag Dimensions",
-  "Unlike Schengen-internal trains where you board 2 minutes before departure, Eurostar services linking London St Pancras with Paris, Brussels, and Amsterdam require airport-style security and passport control.",
-  "Arrive at least 30 minutes ahead: Eurail's London–Paris guide states you must arrive 30 minutes prior for boarding procedures (allow extra queue time in peak periods); gates close strictly before departure.",
-  "2 large bags + 1 hand bag: Eurail notes Eurostar includes a 2-bag allowance plus hand luggage, and Eurostar's luggage policy sets an 85 cm maximum length per standard bag.",
+  "Unlike most European trains, which you can board shortly before departure, Eurostar services between London St Pancras and Paris Gare du Nord, Brussels or Amsterdam require security and border passport checks.",
+  "Arrive at the recommended time, not at the deadline: Standard/Plus gates close 30 minutes before departure (Premier 15). For London routes Eurostar recommends arriving 75 minutes early in London, 75–90 minutes in Paris and 45–60 minutes in Brussels; your ticket shows the latest recommendation.",
+  "Standard allowance (adult: 2 bags + hand item): Standard/Plus adults get 2 pieces of luggage plus 1 small hand item (children 1 plus 1); maximum length is 85 cm on London routes and 75 cm on other routes such as Paris–Brussels.",
   "Book early: passholder seats on Eurostar are capped, so Eurail recommends reserving 2 to 3 months ahead.",
   "Sold Out of Passholder Seats? Workarounds & Fee-Saving Tips",
   "Lock in Eurostar and Paris–Barcelona TGV (€35) first: these routes have the tightest passholder quotas.",
@@ -42,9 +42,11 @@
   "Can Eurail Pass holders board an Amsterdam–Frankfurt ICE train without reserving a seat?",
   "It depends on the season. Domestic ICE seats are optional (€5.50/€6.90), but Eurail's international table specifies that Amsterdam–Frankfurt and Amsterdam–Berlin ICE routes require mandatory reservations from June 26 to August 31.",
   "Does a 29-inch checked suitcase exceed Eurostar's 85 cm luggage limit?",
-  "Most 28–29 inch suitcases measure roughly 75–80 cm including wheels and fit within the 85 cm limit; trunks over 30 inches, large instrument cases, or gear over 85 cm count as oversized and do not fit standard 2-bag onboard allowances.",
+  "On London routes the limit is 85 cm, and most 28–29 inch suitcases measure about 75–80 cm with wheels, so they usually fit. On routes that do not serve London the limit is only 75 cm, which the same case may exceed, so measure it including wheels and handle before you go.",
   "Eurail / Interrail Official Website (International Train Reservation Fees & €2 Booking Fee)",
   "Eurail / Interrail Official Website (Domestic High-Speed Train Reservation Fees)",
-  "Eurail / Interrail Official Website (London–Paris Eurostar Check-In & Luggage Rules)"
+  "Eurail / Interrail Official Website (London–Paris Eurostar Check-In & Luggage Rules)",
+  "Eurostar: luggage allowance and size limits",
+  "Eurostar: when to arrive at the station and gate closing times"
  ]
 }

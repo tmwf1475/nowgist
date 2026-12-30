@@ -1,240 +1,274 @@
 {
-  "slug": "korea-customs",
-  "title": "韓國海關、檢疫與退稅：能帶什麼、怎麼退稅",
-  "description": "韓國入境免稅額、檢疫禁帶品與購物退稅方式。",
-  "region": "韓國",
-  "topic": "customs",
-  "checked": "2026-12-14",
-  "summary": [
-    "免稅總額每人 800 美元。",
-    "酒類：2 瓶、合計 2 公升、價值 400 美元以內。",
-    "香腸、火腿、肉乾、肉罐頭都屬要申報的肉製品。",
-    "所有新鮮水果與蔬菜禁止攜入。",
-    "單張收據滿 15,000 韓元才能退稅。",
-    "店內即時退稅：單筆未滿 100 萬韓元、整趟累計 500 萬韓元以內。"
-  ],
-  "sections": [
+ "slug": "korea-customs",
+ "title": "韓國海關、檢疫與退稅：能帶什麼、怎麼退稅",
+ "description": "韓國入境免稅額、檢疫禁帶品與購物退稅方式。",
+ "region": "韓國",
+ "topic": "customs",
+ "checked": "2026-12-30",
+ "summary": [
+  "免稅總額每人 800 美元。",
+  "酒類：合計 2 公升以下、價值 400 美元以內，不限瓶數（2 瓶上限已於 2025 年 3 月 21 日取消）。",
+  "香腸、火腿、肉乾、肉罐頭都屬要申報的肉製品。",
+  "所有新鮮水果與蔬菜禁止攜入。",
+  "單張收據滿 15,000 韓元才能退稅。",
+  "店內即時退稅：單筆未滿 100 萬韓元、整趟累計 500 萬韓元以內。"
+ ],
+ "sections": [
+  {
+   "heading": "海關：免稅限量（每人）",
+   "blocks": [
     {
-      "heading": "海關：免稅限量（每人）",
-      "blocks": [
-        {
-          "type": "table",
-          "head": [
-            "品項",
-            "限量"
-          ],
-          "rows": [
-            [
-              "一般物品總額",
-              "800 美元"
-            ],
-            [
-              "酒",
-              "2 瓶，合計 2 公升且 400 美元以內"
-            ],
-            [
-              "香菸",
-              "200 支"
-            ],
-            [
-              "香水",
-              "100 ml"
-            ]
-          ],
-          "sources": [
-            "vk"
-          ]
-        },
-        {
-          "type": "warn",
-          "text": "韓國海關部分英文舊頁面仍寫酒類 1 瓶、1 公升；這裡採韓國觀光公社較新的說明，若要帶超過 1 瓶，出發前請再確認海關公告。",
-          "sources": [
-            "vk",
-            "kcs"
-          ]
-        }
+     "type": "table",
+     "head": [
+      "品項",
+      "限量"
+     ],
+     "rows": [
+      [
+       "一般物品總額",
+       "800 美元"
+      ],
+      [
+       "酒",
+       "合計 2 公升以下且 400 美元以內，不限瓶數"
+      ],
+      [
+       "香菸",
+       "200 支"
+      ],
+      [
+       "香水",
+       "100 ml"
       ]
+     ],
+     "sources": [
+      "kcs-ko",
+      "kcs-law"
+     ]
     },
     {
-      "heading": "海關：線上申報",
-      "blocks": [
-        {
-          "type": "p",
-          "text": "可以在抵達前用韓國旅客海關申報 App 或網站填寫，入境時掃 QR code；一家人填一份即可。",
-          "sources": [
-            "vk"
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "海關：遇到問題",
-      "blocks": [
-        {
-          "type": "p",
-          "text": "韓國旅遊熱線 1330（從國外撥打 +82-2-1330），提供中文、英文、日文等語言。",
-          "sources": [
-            "vk"
-          ]
-        },
-        {
-          "type": "list",
-          "items": [
-            "19 歲以下沒有菸酒免稅。"
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "檢疫：要申報的肉品",
-      "blocks": [
-        {
-          "type": "list",
-          "items": [
-            "牛、豬、羊、雞等肉類。",
-            "火腿、香腸、牛肉乾、醃肉、肉罐頭等加工品。",
-            "鹿茸、骨頭、角等動物骨製品。",
-            "蛋製品。"
-          ],
-          "sources": [
-            "vk-2"
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "檢疫：蔬果與植物",
-      "blocks": [
-        {
-          "type": "p",
-          "text": "攜帶植物、水果、蔬菜、種子、切花、土壤等須向海關申報並接受檢查。",
-          "sources": [
-            "vk-2"
-          ]
-        },
-        {
-          "type": "warn",
-          "text": "所有新鮮水果與蔬菜屬禁止攜入品。",
-          "sources": [
-            "vk-2"
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "退稅：三種常見方式",
-      "blocks": [
-        {
-          "type": "table",
-          "head": [
-            "方式",
-            "怎麼做",
-            "限額"
-          ],
-          "rows": [
-            [
-              "店內即時退稅",
-              "結帳出示護照，直接扣掉稅額",
-              "單筆未滿 100 萬、累計 500 萬韓元以內"
-            ],
-            [
-              "市區退稅",
-              "拿退稅單到市區櫃檯或自助機辦理",
-              "單筆 600 萬韓元以下"
-            ],
-            [
-              "機場退稅",
-              "出境時在海關確認後，到櫃檯或自助機領取",
-              "滿 15,000 韓元即可"
-            ]
-          ],
-          "sources": [
-            "vk-3"
-          ]
-        },
-        {
-          "type": "warn",
-          "text": "機場的退稅點可能更換位置，抵達後先確認；要託運的商品請在託運前辦海關確認，預留時間。",
-          "sources": [
-            "vk-3"
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "退稅：資格與例外",
-      "blocks": [
-        {
-          "type": "p",
-          "text": "適用停留韓國 6 個月以內的外國人。免稅店商品、熟食、按摩服務、已拆封或使用過的物品不在退稅範圍。",
-          "sources": [
-            "vk-3"
-          ]
-        },
-        {
-          "type": "list",
-          "items": [
-            "購買的商品要在 3 個月內帶出韓國。"
-          ]
-        }
-      ]
+     "type": "warn",
+     "text": "韓國觀光公社英文頁仍寫酒類 2 瓶，韓國關稅廳部分英文舊頁面仍寫 1 瓶、1 公升；兩者都已過時，請以關稅廳韓文現行規定為準。",
+     "sources": [
+      "kcs-ko",
+      "kcs-law",
+      "vk"
+     ]
     }
-  ],
-  "faq": [],
-  "sources": [
+   ]
+  },
+  {
+   "heading": "海關：線上申報",
+   "blocks": [
     {
-      "id": "vk",
-      "name": "韓國觀光公社 VISITKOREA：入境說明",
-      "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=140627",
-      "official": true,
-      "quotes": [
-        "purchases valued up to USD 800 in total",
-        "Limited up to the value of USD 400, 2 bottles, 2 liters in total per person",
-        "Limited to 200 cigarettes",
-        "Travelers ages 19 and younger cannot receive tax exemption",
-        "Families need to submit only one form",
-        "1330 Korea Travel Hotline: +82-2-1330"
-      ]
-    },
-    {
-      "id": "kcs",
-      "name": "韓國關稅廳：旅客個人物品免稅額",
-      "url": "https://www.customs.go.kr/english/cm/cntnts/cntntsView.do?mi=8028&cntntsId=2716",
-      "official": true,
-      "quotes": [
-        "Not more than 1L, Not more than US$400"
-      ]
-    },
-    {
-      "id": "vk-2",
-      "name": "韓國觀光公社 VISITKOREA：動植物檢疫",
-      "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=140629",
-      "official": true,
-      "quotes": [
-        "Processed meat products such as ham, sausage, beef jerky, marinated beef, canned meats",
-        "Meat and poultry items such as beef, pork, lamb, chicken",
-        "All fresh fruits and vegetables"
-      ]
-    },
-    {
-      "id": "vk-3",
-      "name": "韓國觀光公社 VISITKOREA：退稅指南",
-      "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=248765",
-      "official": true,
-      "quotes": [
-        "Purchased goods must be worth KRW 15,000 or more",
-        "Purchased goods must be sent overseas within 3 months",
-        "single transaction amount is under KRW 1 million and the total transaction amount is KRW 5 million or less",
-        "single transaction is KRW 6 million or less",
-        "Foreigners staying in South Korea up to 6 months",
-        "Opened or used items",
-        "Duty-free items are not eligible for refund"
-      ]
+     "type": "p",
+     "text": "可以在抵達前用韓國旅客海關申報 App 或網站填寫，入境時掃 QR code；一家人填一份即可。",
+     "sources": [
+      "vk"
+     ]
     }
-  ],
-  "related": [
-    "korea-e-arrival",
-    "japan-customs-limits",
-    "korea-transport-card"
-  ]
+   ]
+  },
+  {
+   "heading": "海關：遇到問題",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "韓國旅遊熱線 1330（從國外撥打 +82-2-1330），提供中文、英文、日文等語言。",
+     "sources": [
+      "vk"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "未滿 19 歲沒有菸酒免稅額；年齡按出生年份計算，當年度滿 19 歲的旅客可以享有。"
+     ],
+     "sources": [
+      "kcs-ko",
+      "kcs-law"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "檢疫：要申報的肉品",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "牛、豬、羊、雞等肉類。",
+      "火腿、香腸、牛肉乾、醃肉、肉罐頭等加工品。",
+      "鹿茸、骨頭、角等動物骨製品。",
+      "蛋製品。"
+     ],
+     "sources": [
+      "vk-2"
+     ]
+    },
+    {
+     "type": "warn",
+     "text": "申報不代表能通關：動物產品須附出發國核發的檢疫或熱處理證明；來自或行經禁止區域的（含加工肉品）一律禁止攜入。",
+     "sources": [
+      "vk-2"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "檢疫：蔬果與植物",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "攜帶植物、水果、蔬菜、種子、切花、土壤等須向海關申報並接受檢查。",
+     "sources": [
+      "vk-2"
+     ]
+    },
+    {
+     "type": "warn",
+     "text": "所有新鮮水果與蔬菜屬禁止攜入品。",
+     "sources": [
+      "vk-2"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "退稅：三種常見方式",
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "方式",
+      "怎麼做",
+      "限額"
+     ],
+     "rows": [
+      [
+       "店內即時退稅",
+       "結帳出示護照，直接扣掉稅額",
+       "單筆未滿 100 萬、累計 500 萬韓元以內"
+      ],
+      [
+       "市區退稅",
+       "拿退稅單到市區櫃檯或自助機辦理",
+       "單筆 600 萬韓元以下"
+      ],
+      [
+       "機場退稅",
+       "出境時在海關確認後，到櫃檯或自助機領取",
+       "滿 15,000 韓元即可"
+      ]
+     ],
+     "sources": [
+      "vk-3"
+     ]
+    },
+    {
+     "type": "warn",
+     "text": "機場的退稅點可能更換位置，抵達後先確認；要託運的商品請在託運前辦海關確認，預留時間。",
+     "sources": [
+      "vk-3",
+      "vk-4"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "退稅：資格與例外",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "適用停留韓國 6 個月以內的外國人。免稅店商品、熟食、按摩服務、已拆封或使用過的物品不在退稅範圍。",
+     "sources": [
+      "vk-3"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "購買的商品要在 3 個月內帶出韓國。"
+     ]
+    }
+   ]
+  }
+ ],
+ "faq": [],
+ "sources": [
+  {
+   "id": "vk",
+   "name": "韓國觀光公社 VISITKOREA：入境說明",
+   "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=140627",
+   "official": true,
+   "quotes": [
+    "purchases valued up to USD 800 in total",
+    "Limited to 200 cigarettes",
+    "Families need to submit only one form",
+    "1330 Korea Travel Hotline: +82-2-1330"
+   ]
+  },
+  {
+   "id": "kcs-ko",
+   "name": "韓國關稅廳：旅客隨身行李通關規定（韓文）",
+   "url": "https://www.customs.go.kr/kcs/cm/cntnts/cntntsView.do?cntntsId=829&mi=2837",
+   "official": true,
+   "quotes": [
+    "위항과 별도로 주류(전체 용량이 2L이하이고 총 가격이 미화 400달러 이하)",
+    "만 19세 미만(출생년도 기준) 미성년자는 주류, 담배 면세범위 없음"
+   ]
+  },
+  {
+   "id": "kcs-law",
+   "name": "韓國國家法令情報中心：《關稅法施行規則》第 48 條",
+   "url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=288525&efYd=20260731",
+   "official": true,
+   "quotes": [
+    "19세 미만인 사람(19세가 되는 해의 1월 1일을 맞이한 사람은 제외한다)이 반입하는 술ㆍ담배에 대해서는 관세를 면제하지 않고"
+   ]
+  },
+  {
+   "id": "vk-2",
+   "name": "韓國觀光公社 VISITKOREA：動植物檢疫",
+   "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=140629",
+   "official": true,
+   "quotes": [
+    "Processed meat products such as ham, sausage, beef jerky, marinated beef, canned meats",
+    "Meat and poultry items such as beef, pork, lamb, chicken",
+    "All fresh fruits and vegetables",
+    "all live animals and animal products entering Korea must be accompanied by valid quarantine or heat treatment certificates issued by the country of departure",
+    "Items originating from or passing through prohibited regions (including live animals and processed meats)"
+   ]
+  },
+  {
+   "id": "vk-3",
+   "name": "韓國觀光公社 VISITKOREA：退稅指南",
+   "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=248765",
+   "official": true,
+   "quotes": [
+    "Purchased goods must be worth KRW 15,000 or more",
+    "Purchased goods must be sent overseas within 3 months",
+    "single transaction amount is under KRW 1 million and the total transaction amount is KRW 5 million or less",
+    "single transaction is KRW 6 million or less",
+    "Foreigners staying in South Korea up to 6 months",
+    "Opened or used items",
+    "Duty-free items are not eligible for refund"
+   ]
+  },
+  {
+   "id": "vk-4",
+   "name": "韓國觀光公社 VISITKOREA：免稅與退稅",
+   "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=140736",
+   "official": true,
+   "quotes": [
+    "Claim your boarding pass, but do not check your baggage and have your VAT refund receipts ready.",
+    "As locations may change, travelers are advised to check the locations upon arrival at the airport."
+   ]
+  }
+ ],
+ "related": [
+  "korea-e-arrival",
+  "japan-customs-limits",
+  "korea-transport-card"
+ ]
 }

@@ -1,5 +1,5 @@
 {
- "source": "225a648c1f75953f",
+ "source": "17ee8c6062ea7082",
  "text": [
   "ICOCA & PASMO on Apple Pay Guide: Top-Up Limits, Refunds & Physical Cards",
   "How to add Kansai ICOCA and Tokyo PASMO to iPhone Apple Pay: 20,000 JPY balance cap, physical card import (500 JPY deposit conversion), mobile refund fees (220/210 JPY), and Japanese bank account rules.",
@@ -9,9 +9,9 @@
   "Setting Up Apple Pay ICOCA & PASMO and Importing Physical Cards",
   "Kansai travelers commonly use JR West's ICOCA while Tokyo visitors often use PASMO; both work across Japan's interoperable transit IC network, differing mainly by issuer app and refund rules.",
   "Issue a new digital card: Open Apple Wallet, tap '+', choose Transit Card, select ICOCA or PASMO, and charge 1,000 JPY or more with an eligible card—no deposit needed.",
-  "Import an existing plastic card: Select 'Transfer Existing Card' in Wallet and rest the card flat under the top of your iPhone. The physical card deactivates permanently and its 500 JPY deposit becomes spendable balance.",
+  "Move an existing card: if you already have a plastic ICOCA or PASMO, pick that card type in the Wallet add-card flow and tap \"Transfer Existing Card\", put the plastic card on a flat surface and rest the top of your iPhone on it until it is read. The plastic card then stops working, and its 500 yen deposit is added to your Apple Pay balance.",
   "Enable Express Transit: Under Settings > Wallet & Apple Pay > Express Transit Card, select your primary card to tap through gates and buses without Face ID.",
-  "Avoid transfers, top-ups, or refunds during 0:50-5:00 maintenance or while inside paid fare gates; if an overseas card fails in Apple Wallet, top up with JPY cash at station trays or convenience stores.",
+  "Mind the service hours: moving a plastic card into the phone runs 5:00–23:45 for ICOCA and 5:00 to 0:50 the next day for PASMO; refunding the phone card is 5:00–23:45 for both; credit card top-ups run 4:00 to 2:00 the next day for both (cash top-ups 24 hours). You cannot move or refund a card during a journey. If your overseas card fails to top up in Apple Wallet, add cash in yen at a station machine that accepts phones or at a convenience store counter.",
   "20,000 JPY Top-Up Cap & Refund Rules by Card Version",
   "Card Type",
   "Deposit & Balance Cap",
@@ -26,7 +26,7 @@
   "Physical ICOCA",
   "2,000 JPY (incl. 500 JPY deposit); 20,000 JPY cap",
   "JR West stations/machines; 220 JPY fee + 500 JPY deposit back",
-  "If balance is 220 JPY or less, only the 500 JPY deposit is returned; SMART ICOCA station refunds paused December 11, 2026-March 2027",
+  "If the balance is 220 yen or less, only the 500 yen deposit is returned; SMART ICOCA station refunds are suspended from 2026/12/11 to 2027/3",
   "Physical PASMO",
   "500 JPY deposit; 20,000 JPY cap (cash purchase only)",
   "PASMO operator counters; 220 JPY fee + 500 JPY deposit back",
@@ -37,7 +37,7 @@
   "Sold at Haneda Keikyu & Narita Keisei; spend all balance before expiry",
   "No Japanese Bank Account? How to Spend Down Mobile Balances",
   "Because Apple Pay ICOCA and PASMO refunds only transfer to domestic Japanese bank accounts, overseas travelers should top up 1,000-3,000 JPY at a time and spend down remaining funds 1 to 2 days before flying home.",
-  "Split payments at airport shops or konbini: Pay down the last few hundred yen on your phone IC card first, then cover the rest with cash or credit card.",
+  "Spend it down with cash: at convenience stores, drugstores or airport souvenir shops, tell staff \"Kotsu-kei IC\", use up the last few hundred yen on your phone and pay the shortfall in cash (whether you can pay the rest by credit card depends on the shop).",
   "Save for your next Japan trip: Apple Pay PASMO stays active for 10 years after your last tap, and ICOCA remains ready in Wallet—no need to close the card without a Japanese bank account.",
   "If I already have Suica on Apple Pay, can I also add ICOCA or PASMO?",
   "Yes. One iPhone can hold Suica, PASMO, and ICOCA together in Apple Wallet, though only your chosen Express Transit card taps without unlocking. Always enter and exit with the same card.",
@@ -53,6 +53,11 @@
   "JR West Official Guide (Buying ICOCA & 500 JPY Deposit)",
   "PASMO Official Guide (Apple Pay PASMO Refunds & Cancellation)",
   "PASMO Official Traditional Chinese Guide (Usage, Balance Cap & Refunds)",
-  "PASMO Official Traditional Chinese Guide (TOURIST PASMO 28-Day Rules)"
+  "PASMO Official Traditional Chinese Guide (TOURIST PASMO 28-Day Rules)",
+  "Apple Support: transit cards in Japan (adding and transferring)",
+  "JR West: Apple Pay ICOCA service hours",
+  "PASMO: Mobile PASMO and Apple Pay PASMO service hours",
+  "JR West: paying in shops with ICOCA e-money",
+  "PASMO user guide (plastic card refund fee)"
  ]
 }

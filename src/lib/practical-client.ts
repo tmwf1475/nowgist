@@ -87,8 +87,9 @@ function result() {
         ['none', 'low', 'mid'][n(5)]!,
         !!n(6),
         !!n(7),
-        !!n(8),
+        n(8),
         n(9),
+        !!n(10),
       );
       if (!r) return invalid;
       return (

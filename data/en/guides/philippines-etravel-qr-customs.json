@@ -1,12 +1,12 @@
 {
- "source": "16cf71f05e4bbe85",
+ "source": "444be29e292511d1",
  "text": [
   "Philippines eTravel Guide & QR Code Fixes: 72-Hour Rule & Customs Declarations",
   "Free Philippines eTravel (etravel.gov.ph) guide within 72 hours before arrival: green vs. red QR codes, fixing errors via Edit Registration, family customs limits, and 14-day visa-free trial.",
   "All arriving foreign passengers must register for free within 72 hours (3 days) before arrival via etravel.gov.ph or the eGovPH App only—never pay third-party sites.",
   "Save or screenshot your QR code before boarding: a green QR code lets you proceed straight to immigration, while a red QR code requires further Bureau of Quarantine (BOQ) inspection first.",
   "If you made a mistake or lost your QR code, use 'Edit Registration' (etravel.gov.ph/search) with your reference number and date of birth before border control verifies it.",
-  "Taiwan passport holders enjoy 14-day visa-free entry on a trial basis until June 30, 2027 (or 30 days with an ETA); declare cash exceeding PHP 50,000 or foreign currency over USD 10,000.",
+  "Taiwan passport holders have a 14-day visa-free trial through 30 June 2027 (a 30-day ETA is also available). Carrying more than PHP 50,000 in pesos needs the Philippine central bank's prior written authorization (declaring it is not enough); foreign currency over USD 10,000 must be declared.",
   "Who Must Register & When: The 72-Hour Window & Taiwan 14-Day Visa-Free Rule",
   "Philippine eTravel combines arrival registration and the electronic Health Declaration Card (eHDC) within 72 hours before arrival for foreign visitors (except diplomatic/official exemptions). Taiwan passport holders get 14-day visa-free entry until June 30, 2027, or 30 days via ETA.",
   "eTravel is completely free on etravel.gov.ph and never asks for online payment. Close any search-result site demanding fees immediately.",
@@ -26,9 +26,9 @@
   "Edit or retrieve via 'Edit Registration' at etravel.gov.ph/search; if registered twice, present only one QR code",
   "Family Declarations & Philippine Customs Limits (Cash, Goods, Pork Ban)",
   "When adding family members or filing customs declarations in eTravel, follow Philippine Bureau of Customs currency and duty-free thresholds to avoid confiscation or penalties.",
-  "Currency: declare cash exceeding PHP 50,000 or foreign currency and negotiable instruments exceeding USD 10,000 equivalent on entry or exit.",
-  "Non-consumables: duty-free allowance is up to USD 200; declare items exceeding that value or reasonable personal use.",
-  "African Swine Fever ban: pork and pork products from ASF-affected areas (such as China and Vietnam) are confiscated with fines of PHP 200,000; meat from non-affected areas still requires prior import permits.",
+  "Cash: each person may carry up to PHP 50,000 in pesos; more requires prior written authorization from the central bank (BSP) plus a customs declaration, or it may be confiscated, and BSP grants it only for narrow purposes such as collecting, exhibits or testing counting machines. Foreign currency and monetary instruments over USD 10,000 equivalent must be declared.",
+  "Duty-free value: Philippine Customs states that travelers bringing goods worth PHP 10,000 or less pay no duties or taxes; declare anything above that or in commercial quantity (Taiwan's MOFA page cites a USD 200 figure from IATA, which differs from the customs site).",
+  "Meat: products from areas affected by African swine fever or other animal diseases are confiscated and destroyed (MOFA's ASF list includes China, Vietnam and Cambodia); frozen or raw meat from unaffected areas needs a prior import clearance. MOFA also notes a planned PHP 200,000 fine with the start date to be announced. Safest is to bring no meat at all.",
   "If I registered for eTravel on a past trip, do I need a brand-new account?",
   "No. Per official FAQs, returning travelers only need to update their trip details under 'Edit Registration' for each new trip.",
   "Do transit passengers in Manila or Cebu need eTravel?",
@@ -36,6 +36,9 @@
   "Will I be refused entry if I accidentally submitted twice and received two green QR codes?",
   "No. The FAQ confirms you may use either QR code, as long as you pick just one to present during inspection to avoid delays.",
   "Philippine Bureau of Immigration eTravel Official FAQs (etravel.gov.ph)",
-  "Bureau of Consular Affairs, MOFA Taiwan (Philippines Visa & Entry Info)"
+  "Bureau of Consular Affairs, MOFA Taiwan (Philippines Visa & Entry Info)",
+  "Philippine Bureau of Customs: traveler currency rules",
+  "Philippine Bureau of Customs: guidelines for arriving passengers",
+  "Philippine Bureau of Animal Industry: meat brought by travelers"
  ]
 }

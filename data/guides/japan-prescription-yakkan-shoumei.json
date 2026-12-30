@@ -6,10 +6,10 @@
  "topic": "customs",
  "checked": "2026-12-30",
  "summary": [
-  "舊稱「藥監證明」自 2020 年 9 月起已更名為「輸入確認書（Yunyu Kakunin-sho）」，自 2025 年 7 月起原則採線上免費申請。",
+  "舊稱「藥監證明」自 2020 年 9 月起已更名為「輸入確認書（Yunyu Kakunin-sho）」，自 2025 年 7 月起原則採線上申請。",
   "處方藥、毒藥、劇藥及預充式或自用注射組件（含藥物與針具），隨身攜帶 1 個月份以內免事先申請；但若單獨攜帶空針筒，即使只有 1 支也要申請。",
   "一般成藥、指定醫藥部外品與拋棄式隱形眼鏡可帶 2 個月份以內，外用藥（非處方）與化妝品每品項 24 個以內免申請。",
-  "含麻藥（如嗎啡、吩坦尼、可待因）或覺醒劑原料（如 Lisdexamfetamine、偽麻黃鹼）須提前至少 14 天向麻藥取締部申請許可；安非他命與甲基安非他命全面禁止攜帶。"
+  "含麻藥（如嗎啡、吩坦尼、含量逾 1% 的可待因）或覺醒劑原料（如 Lisdexamfetamine、含量逾 10% 的偽麻黃鹼）須提前至少 14 天向麻藥取締部申請許可；安非他命與甲基安非他命全面禁止攜帶。"
  ],
  "sections": [
   {
@@ -59,7 +59,7 @@
       [
        "拋棄式隱形眼鏡",
        "2 個月份以內",
-       "雙週拋約 8 副、日拋約 60 對；家用醫療器材（如按摩器）限 1 組"
+       "雙週拋約 4 對（約 8 片）、日拋約 60 對；家用醫療器材（如按摩器）限 1 組"
       ]
      ],
      "sources": [
@@ -103,23 +103,24 @@
       ],
       [
        "麻藥（Narcotics）",
-       "嗎啡、吩坦尼、羥考酮（Oxycodone）、可待因（Codeine）、Tapentadol",
+       "嗎啡、吩坦尼、羥考酮（Oxycodone）、可待因（含量逾 1%）、Tapentadol",
        "不論攜帶天數多少，均須事前向麻藥取締部取得輸入／輸出許可"
       ],
       [
        "覺醒劑原料",
-       "Lisdexamfetamine（Vyvanse）、偽麻黃鹼（Pseudoephedrine）",
-       "須事前向麻藥取締部取得許可；提醒台灣常見複方鼻塞感冒藥常含偽麻黃鹼"
+       "Lisdexamfetamine（Vyvanse）、偽麻黃鹼（含量逾 10% 的製劑）",
+       "須事前向麻藥取締部取得許可；偽麻黃鹼含量 10% 以下的製劑（可待因為 1% 以下）日本不列管制，仍受一般藥品用量上限限制"
       ],
       [
        "向精神藥（Psychotropics）",
        "Zolpidem（史蒂諾斯）、Alprazolam、Clonazepam、Diazepam、Methylphenidate（利他能）",
-       "非針劑且未超過官方限量表通常免麻藥部許可；超量或超過 1 個月份須附英文診斷書或洽地方厚生局"
+       "非針劑且未超過官方限量表不需文件；超過限量表或注射劑型須附醫師英文證明；超過 1 個月份須事前取得輸入確認書"
       ]
      ],
      "sources": [
       "ncd",
-      "mhlw-jp"
+      "mhlw-jp",
+      "ncd-list"
      ]
     },
     {
@@ -152,7 +153,7 @@
      "type": "list",
      "items": [
       "確認申請管道：一般藥品超量請至 impconf.mhlw.go.jp 註冊帳號線上申請（2025 年 7 月 1 日起原則全面改為線上辦理）；麻藥或覺醒劑原料則下載 Word 申請書寄至入境機場轄區 NCD 信箱。",
-      "準備應備文件：效期內處方箋或 3 個月內開立之英文醫師診斷書（須載明病患姓名、現居地址、具體病名與治療理由、藥品劑量與強度、醫師簽名及開立日期），以及藥品外盒或說明書清晰照片（NCD 系統不支援 HEIC 檔，請轉為 JPEG 或 PDF）。",
+      "準備應備文件：申請輸入確認書需處方箋或醫師證明，以及航空公司開立、載明抵達日期、地點、班次與姓名的資料（如行程單）；申請麻藥／覺醒劑原料許可需 3 個月內開立的英文醫師診斷書（姓名、現居地址、具體用藥理由、藥品劑量與強度、醫師簽名、開立日期）及藥品外盒或說明照片（NCD 信箱無法開啟 HEIC 檔，請轉 JPEG 或 PDF）。",
       "掌握申請時程：向麻藥取締部申請許可須於出發前至少 14 天送件（東京 NCD 明確公告不受理任何急件或臨時申請；遇日本年末年始假期如 12 月 29 日至 1 月 3 日更有提前截止日）。",
       "機場通關出示：審核通過後可於系統下載電子版輸入確認書（PDF）或攜帶 NCD 核發的輸入／輸出許可證，入境日本時主動向海關人員出示查驗。"
      ],
@@ -170,7 +171,7 @@
  "faq": [
   {
    "q": "以前說的「藥監證明」現在還是一樣的嗎？",
-   "a": "名稱已經更改但用途相同。日本厚生勞動省自 2020 年 9 月 1 日（令和 2 年 9 月 1 日）起將原本的「藥監證明」正式改名為「輸入確認書（Yunyu Kakunin-sho）」，且自 2025 年 7 月 1 日起原則上改採線上系統免費申辦，無須再跨海郵寄紙本。",
+   "a": "名稱已經更改但用途相同。日本厚生勞動省自 2020 年 9 月 1 日（令和 2 年 9 月 1 日）起將原本的「藥監證明」正式改名為「輸入確認書（Yunyu Kakunin-sho）」，且自 2025 年 7 月 1 日起原則上改採線上系統申辦，無須再跨海郵寄紙本。",
    "sources": [
     "mhlw-jp",
     "mhlw-sys",
@@ -187,9 +188,10 @@
   },
   {
    "q": "台灣常見含偽麻黃鹼（Pseudoephedrine）的感冒藥能直接帶去日本嗎？",
-   "a": "請先核對藥盒或藥單成分！日本麻藥取締部將 Pseudoephedrine 列為「覺醒劑原料（Stimulants' Raw Materials）」管制，依規定攜帶入境須事先取得許可；若只是短期旅遊備用感冒藥，建議改選不含偽麻黃鹼或可待因成分的常備藥品，以免誤觸法規。",
+   "a": "請核對藥盒成分與含量。日本麻藥取締部把偽麻黃鹼列為覺醒劑原料，但含量 10% 以下的製劑不在管制內（可待因 1% 以下亦同），這類感冒藥依一般成藥 2 個月份以內即可攜帶（處方藥為 1 個月份）；含量超過上述比例者須事先取得許可。",
    "sources": [
-    "ncd"
+    "ncd",
+    "ncd-list"
    ]
   },
   {
@@ -266,6 +268,16 @@
    "quotes": [
     "If you bring/send medicines with syringes for them (permissive self-injection like insulin) at the same time for less than 1 month supply, Certificate for Import Confirmation is not required.",
     "However, if you import syringe only (without medicines), you need to apply for Import Confirmation as medical devices even if you import 1 piece."
+   ]
+  },
+  {
+   "id": "ncd-list",
+   "name": "厚生勞動省麻藥取締部：日本管制物質清單（PDF）",
+   "url": "https://www.ncd.mhlw.go.jp/dl_data/keitai/cotrolled_substances_list20241212%20.pdf",
+   "official": true,
+   "quotes": [
+    "Ephedrine, Pseudoephedrine (*Any substances containing 10% or less of ephedrine or pseudoephedrine are excluded.)",
+    "Codeine, Ethylmorphine, other morphine ether (*Any substances containing 1% or less of codeine or its salt are excluded.)"
    ]
   }
  ],

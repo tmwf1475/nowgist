@@ -1,5 +1,5 @@
 {
- "source": "2b5c75429ff90e0b",
+ "source": "ce18a9b7e844a439",
  "visuals": [
   {
    "type": "compare",
@@ -37,7 +37,7 @@
   {
    "type": "flow",
    "zh": {
-    "title": "海外刷卡避開 DCC 陷阱 3 步驟",
+    "title": "海外刷卡避開 DCC 陷阱步驟",
     "items": [
      [
       "看螢幕與簽單幣別",
@@ -54,7 +54,7 @@
     ]
    },
    "en": {
-    "title": "3 steps to avoid DCC when paying abroad",
+    "title": "Steps to avoid DCC when paying abroad",
     "items": [
      [
       "Check terminal & slip currency",

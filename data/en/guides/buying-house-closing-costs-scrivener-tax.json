@@ -1,5 +1,5 @@
 {
- "source": "b6b2a492c229f341",
+ "source": "4df65226a5e81d5e",
  "text": [
   "Cash Needed from Signing to Handover Beyond Down Payment: Deed Tax, Scrivener Fees, Registration Fees, and Escrow Breakdown",
   "Pre-handover cash checklist for homebuyers: 6% deed tax, 0.1% stamp duty, 0.1% land registration fee plus NT$80 certificate fee, market scrivener fee ranges, broker commission cap, and escrow fee split.",
@@ -45,9 +45,9 @@
   "NT$80 per certificate (typically at least 1 for land and 1 for building)",
   "Land Act Certificate & Copy Fee Schedule",
   "Private Service Fee Ranges: Scrivener, Broker, and Escrow Fees",
-  "Land registration agent (scrivener) fees: Under Article 27 of the Land Administration Agent Act, agents may not charge undisclosed extra fees and must post rates and issue receipts. Market rates for a standard 1-land/1-building sale run NT$12,000–NT$15,000 for transfer registration plus NT$4,000–NT$5,000 for mortgage setup (up to NT$8,000 for complex cases), with NT$2,000–NT$3,000 per extra parcel; clearing the seller's old mortgage (about NT$2,000) is usually paid by the seller.",
+  "Land registration agent (scrivener) fees: Under Articles 23 and 27 of the Land Administration Agent Act, agents must post their fee standards at the office, issue receipts for fees, and may not demand or accept pay beyond what is set. Market rates for a standard 1-land/1-building sale run NT$12,000–NT$15,000 for transfer registration plus NT$4,000–NT$5,000 for mortgage setup (up to NT$8,000 for complex cases), with NT$2,000–NT$3,000 per extra parcel; clearing the seller's old mortgage (about NT$2,000) is usually paid by the seller.",
   "Real estate broker fee: Under MOI fee cap rules, combined commissions from buyer and seller cannot exceed 6% of the actual sale price—this is a legal ceiling, not a fixed rate. Buyers commonly pay 1% to 2% and sellers 4%; always negotiate and record it before signing.",
-  "Escrow performance guarantee fee: For resale homes, holding funds in a bank escrow account until transfer and handover typically costs 0.06% (6 per 10,000) of the price (about NT$6,000 on an NT$10,000,000 home), commonly split evenly (0.03%, or 3 per 10,000, each). Presale homes use statutory developer trust guarantees with no extra 0.06% escrow fee.",
+  "Escrow performance guarantee fee: For resale homes, holding funds in a bank escrow account until transfer and handover typically costs 0.06% (6 per 10,000) of the price (about NT$6,000 on an NT$10,000,000 home), commonly split evenly (0.03%, or 3 per 10,000, each). Presales work differently: the standard contract must use one of five performance guarantees (development trust, refund guarantee, price trust, peer-developer joint guarantee, or trade association guarantee pact). The seller pays the refund guarantee fee; check the contract for who pays any other charges.",
   "Never lump official fees and scrivener service fees together without itemization. Before paying the final handover balance, demand original land office fee receipts, deed tax payment slips, and formal scrivener/broker invoices—all are deductible acquisition costs under future House and Land Tax.",
   "Bank Charges and Handover Prorations: The Often-Overlooked Final Step",
   "Beyond transfer taxes and service fees, mortgage banks typically charge loan setup fees (several thousand to over ten thousand NT dollars) and require residential fire and basic earthquake insurance before disbursement. At handover, the scrivener prorates current-year House Tax, Land Value Tax, HOA fees, and utilities by day as of the handover date.",
@@ -58,13 +58,14 @@
   "Do buyers always have to pay a full 2% broker commission?",
   "No. MOI's 6% rule is a combined maximum ceiling for buyer and seller, not a fixed rate. Buyers and brokers can negotiate a lower rate, provided it is clearly written into the offer or brokerage agreement before signing.",
   "Who pays the resale escrow guarantee fee, and do presale buyers pay it too?",
-  "Resale escrow fees typically cost 0.06% (6 per 10,000) of the total price (about NT$6,000 on NT$10,000,000) and are commonly split 0.03% (3 per 10,000) each between buyer and seller. Presale contracts use statutory developer guarantee mechanisms under the Consumer Protection Act and do not charge this separate 0.06% escrow fee.",
+  "Resale escrow fees typically cost 0.06% (6 per 10,000) of the total price (about NT$6,000 on NT$10,000,000) and are commonly split 0.03% (3 per 10,000) each between buyer and seller. Presales are a separate system: under the mandatory contract terms the developer uses one of five performance guarantees. The seller pays the refund guarantee fee; check the contract for other charges.",
   "Laws & Regulations Database: Deed Tax Act",
   "Laws & Regulations Database: Stamp Tax Act Article 7",
   "Laws & Regulations Database: Land Act Article 76",
   "MOI Laws System: Land Act Certificate, Copy & Viewing Fee Schedule",
   "Laws & Regulations Database: Land Administration Agent Act Article 27",
   "MOI Laws System: Real Estate Brokerage Commission Standards",
-  "Ministry of the Interior: Presale Performance Guarantee & Fund Protection"
+  "MOI Laws System: Mandatory and Prohibited Terms for Presale Home Contracts",
+  "Laws & Regulations Database: Land Administration Agent Act Article 23"
  ]
 }

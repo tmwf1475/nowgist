@@ -105,11 +105,11 @@ switch (id) {
     break;
   case 'rent-support':
     note = t(
-      '限 115 年度一般新戶。先確認成年、有本國戶籍、家庭無自有住宅、租約合規且無重複住宅協助。分區請先查下方「級別與地區」附表四，同市依表列順序。特殊方案及 116 年案件請另查。',
-      'General 2026 new cases only. Confirm adult citizenship with Taiwan registration, no family home ownership, eligible lease and no overlapping housing aid. See Table 4 under Tiers below for district groups in listed order. Excludes special programs and 2027.',
+      '採 116 年度（2027/1/1 起受理）限額，限一般新戶。2026/12/31 17:00 前送件屬 115 年度，所得基準不同，本試算不適用。先確認成年、有本國戶籍、家庭無自有住宅、租約合規、每戶租屋面積至少 6.88 平方公尺且無重複住宅協助。116/6/30 前審查看 114 年度所得，7/1 起看 115 年度。分區請先查下方「級別與地區」附表五，同市依表列順序。特殊方案請另查。',
+      'Uses the 2027 limits (applications from January 1, 2027), general new cases only. Applications filed by 5 p.m. on December 31, 2026 fall under the 2026 programme with different income limits and are not covered. Confirm adult citizenship with Taiwan registration, no family home ownership, eligible lease, at least 6.88 square metres per household and no overlapping housing aid. Reviews up to June 30, 2027 use 2025 income, from July 1 2026 income. See Table 5 under Tiers below for district groups in listed order. Excludes special programs.',
     );
     select(
-      t('租屋地（附表四分區）', 'Rental area (Table 4)'),
+      t('租屋地（附表五分區）', 'Rental area (Table 5)'),
       t(
         '台北|新北一|新北二|桃園|新竹縣市|台中一|台中二|台南一|台南二|高雄一|高雄二|金門、連江|其餘',
         'Taipei|New Taipei 1|New Taipei 2|Taoyuan|Hsinchu|Taichung 1|Taichung 2|Tainan 1|Tainan 2|Kaohsiung 1|Kaohsiung 2|Kinmen & Lienchiang|Other',
@@ -122,8 +122,12 @@ switch (id) {
     select(t('經濟弱勢', 'Income status'), t('無|低收入戶|中低收入戶', 'None|Low|Middle-low').split('|'));
     select(t('符合附表三社會弱勢', 'Table 3 social status'), yn);
     select(t('單身未滿 40 歲', 'Single under 40'), yn);
-    select(t('符合兩年內新婚資格', 'Eligible newlywed within two years'), yn);
+    select(
+      t('符合兩年內新婚資格', 'Eligible newlywed within two years'),
+      t('否|是，114/12/31 以前登記|是，115/1/1 以後登記', 'No|Yes, married by Dec 31, 2025|Yes, married from Jan 1, 2026').split('|'),
+    );
     num(t('未成年子女含胎兒', 'Minor children including unborn'), 0, 0, 30);
+    select(t('115/1/1 以後有新生兒出生', 'A child born on or after Jan 1, 2026'), yn);
     break;
   case 'trip-planner':
     note = t(

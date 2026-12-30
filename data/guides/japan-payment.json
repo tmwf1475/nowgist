@@ -1,215 +1,246 @@
 {
-  "slug": "japan-payment",
-  "title": "日本付錢攻略：刷卡、現金、ATM 提款與現金申報",
-  "description": "去日本怎麼付款、哪裡提款、帶多少現金要申報，一次整理。",
-  "region": "日本",
-  "topic": "money",
-  "checked": "2026-12-16",
-  "summary": [
-    "偏遠地區有些店家、旅館只收現金，要備一些日圓。",
-    "Visa、JCB、Mastercard 接受度最高。",
-    "每次提款上限 10 萬日圓。",
-    "磁條交易上限 3 萬日圓。",
-    "合計超過 100 萬日圓就要申報。",
-    "現金（含外幣）、支票、旅支、本票、有價證券都算。"
-  ],
-  "sections": [
+ "slug": "japan-payment",
+ "title": "日本付錢攻略：刷卡、現金、ATM 提款與現金申報",
+ "description": "去日本怎麼付款、哪裡提款、帶多少現金要申報，一次整理。",
+ "region": "日本",
+ "topic": "money",
+ "checked": "2026-12-30",
+ "summary": [
+  "偏遠地區有些店家、旅館只收現金，要備一些日圓。",
+  "Visa、JCB、Mastercard 接受度最高。",
+  "Seven Bank ATM 用海外卡提款，每次上限 10 萬日圓。",
+  "Seven Bank ATM 的磁條卡交易上限是 3 萬日圓。",
+  "合計超過 100 萬日圓就要申報。",
+  "現金（含外幣）、支票、旅支、本票、有價證券都算。"
+ ],
+ "sections": [
+  {
+   "heading": "付款方式：刷卡與行動支付",
+   "blocks": [
     {
-      "heading": "付款方式：刷卡與行動支付",
-      "blocks": [
-        {
-          "type": "p",
-          "text": "海外發行的信用卡可在合作店家使用，市區大型飯店、百貨、購物中心和餐廳通常可刷。",
-          "sources": [
-            "jnto"
-          ]
-        },
-        {
-          "type": "warn",
-          "text": "Apple Pay、Google Pay、支付寶等海外行動支付有時不能使用，請準備現金備用。",
-          "sources": [
-            "jnto"
-          ]
-        }
-      ]
+     "type": "p",
+     "text": "海外發行的信用卡可在合作店家使用，市區大型飯店、百貨、購物中心和餐廳通常可刷。",
+     "sources": [
+      "jnto"
+     ]
     },
     {
-      "heading": "付款方式：IC 交通卡",
-      "blocks": [
-        {
-          "type": "p",
-          "text": "一般實體 IC 卡購買時要押金，大多為 500 日圓，退卡可返還。車站售票機購卡與加值只收現金。",
-          "sources": [
-            "jnto"
-          ]
-        },
-        {
-          "type": "p",
-          "text": "也有為外國旅客設計、免押金的 IC 卡（如 Welcome Suica、PASMO PASSPORT），但有使用期限，存入的金額不能退。",
-          "sources": [
-            "jnto"
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "ATM 提款：上限與手續費",
-      "blocks": [
-        {
-          "type": "table",
-          "head": [
-            "項目",
-            "內容"
-          ],
-          "rows": [
-            [
-              "IC 卡單次上限",
-              "100,000 日圓"
-            ],
-            [
-              "磁條卡單次上限",
-              "30,000 日圓"
-            ],
-            [
-              "ATM 手續費",
-              "依卡片品牌而異"
-            ]
-          ],
-          "sources": [
-            "sb"
-          ]
-        },
-        {
-          "type": "p",
-          "text": "有些印有標誌的卡仍可能無法使用；銀聯卡的服務時間略有限制。",
-          "sources": [
-            "sb"
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "ATM 提款：出發前",
-      "blocks": [
-        {
-          "type": "list",
-          "items": [
-            "向發卡銀行確認海外提款功能與密碼。",
-            "問清楚發卡銀行另收多少手續費。",
-            "多帶一張備用卡。"
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "現金申報",
-      "blocks": [
-        {
-          "type": "p",
-          "text": "日本海關 FAQ：現金（日幣或外幣）、支票（含旅行支票）、本票、有價證券等合計超過 1,000,000 日圓或等值時，須在入境或出境前申報。",
-          "sources": [
-            "jpc"
-          ]
-        },
-        {
-          "type": "p",
-          "text": "填寫「支付手段等攜帶輸出、輸入申報書」交給海關。",
-          "sources": [
-            "jpc"
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "出發前的付款準備",
-      "blocks": [
-        {
-          "type": "list",
-          "items": [
-            "信用卡帶 Visa、JCB 或 Mastercard，這三種在日本接受度最高。",
-            "出發前確認想去的店家和餐廳能不能刷卡，入口或櫃台通常會貼可用的卡別。",
-            "一定要留一些日幣現金，很多地方仍然只收現金。"
-          ],
-          "sources": [
-            "jnto"
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "行動支付",
-      "blocks": [
-        {
-          "type": "p",
-          "text": "在日本最通行的非接觸式 App 或 QR Code 支付是 PayPay、LINE Pay、R pay（樂天 Pay）和 merpay。台灣常用的海外行動支付不一定能用。",
-          "sources": [
-            "jnto"
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "交通 IC 卡怎麼買、怎麼加值",
-      "blocks": [
-        {
-          "type": "p",
-          "text": "大部分車站的櫃台和自動售票機都買得到實體 IC 卡；兒童卡只能在櫃台買，要出示護照或可確認年齡的證件。自動售票機購卡與加值只收現金，不能用信用卡加值。Mobile Suica、Mobile PASMO 等手機 App 可以綁信用卡。",
-          "sources": [
-            "jnto"
-          ]
-        }
-      ]
+     "type": "warn",
+     "text": "Apple Pay、Google Pay、支付寶等海外行動支付有時不能使用，請準備現金備用。",
+     "sources": [
+      "jnto"
+     ]
     }
-  ],
-  "faq": [],
-  "sources": [
+   ]
+  },
+  {
+   "heading": "付款方式：IC 交通卡",
+   "blocks": [
     {
-      "id": "jnto",
-      "name": "日本政府觀光局（JNTO）：日本的無現金支付",
-      "url": "https://www.japan.travel/en/plan/cashless-payments-in-japan/",
-      "official": true,
-      "quotes": [
-        "特別是偏遠地區，店家甚至旅館仍只接受現金",
-        "Visa、JCB 和 Mastercard 卡在日本是接受度最高的信用卡",
-        "有時不能使用 Apple Pay、Google Pay 和支付寶",
-        "大多為 500 日圓，而且退卡時可返還",
-        "僅接受現金付款",
-        "無須押金的 IC 旅遊卡",
-        "存入卡片的金額也無法退款",
-        "PASMO PASSPORT",
-        "兒童用的 IC 旅遊卡僅能透過售票櫃台購買"
-      ]
+     "type": "p",
+     "text": "一般實體 IC 卡購買時要押金，大多為 500 日圓，退卡可返還。車站售票機購卡與加值只收現金。",
+     "sources": [
+      "jnto"
+     ]
     },
     {
-      "id": "sb",
-      "name": "Seven Bank：可於 ATM 使用的海外卡",
-      "url": "https://www.sevenbank.co.jp/intlcard/card2.html",
-      "official": true,
-      "quotes": [
-        "For cards issued overseas, the limit for each withdrawal is 100,000 yen",
-        "The limit for magnetic stripe card transactions is 30,000 yen",
-        "Fees for cards issued overseas vary by the card brand",
-        "Some cards with these marks may not be accepted"
-      ]
-    },
-    {
-      "id": "jpc",
-      "name": "日本海關：支付手段之輸出入 FAQ",
-      "url": "https://www.customs.go.jp/english/c-answer_e/keitaibetsuso/7305_e.htm",
-      "official": true,
-      "quotes": [
-        "exceeding ¥1,000,000",
-        "Cash (Japanese or foreign currencies)",
-        "Checks (including traveler's checks)",
-        "Declaration of Carrying of Means of Payment",
-        "prior to your entry or departure"
-      ]
+     "type": "p",
+     "text": "也有為外國旅客設計、免押金的 IC 卡（如 Welcome Suica、TOURIST PASMO），但有使用期限，存入的金額不能退。TOURIST PASMO 從購買日起 28 天有效；舊的 PASMO PASSPORT 已於 2024 年停辦。",
+     "sources": [
+      "jnto",
+      "pasmo",
+      "passport"
+     ]
     }
-  ],
-  "related": [
-    "suica-card",
-    "jr-pass",
-    "japan-customs-limits",
-    "taiwan-cash-limit"
-  ]
+   ]
+  },
+  {
+   "heading": "ATM 提款：Seven Bank 的上限與手續費",
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "項目",
+      "內容"
+     ],
+     "rows": [
+      [
+       "IC 卡單次上限",
+       "100,000 日圓"
+      ],
+      [
+       "磁條卡單次上限",
+       "30,000 日圓"
+      ],
+      [
+       "ATM 手續費",
+       "依卡片品牌而異"
+      ]
+     ],
+     "sources": [
+      "sb"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "有些印有標誌的卡仍可能無法使用；VISA、Mastercard 全天可用，JCB、銀聯等其他卡別的服務時間略短。",
+     "sources": [
+      "sb"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "ATM 提款：出發前",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "向發卡銀行確認海外提款功能與密碼。",
+      "問清楚發卡銀行另收多少手續費。",
+      "多帶一張備用卡。"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "現金申報",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "日本海關 FAQ：現金（日幣或外幣）、支票（含旅行支票）、本票、有價證券等合計超過 1,000,000 日圓或等值時，須在入境或出境前申報。",
+     "sources": [
+      "jpc"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "填寫「支付手段等攜帶輸出、輸入申報書」交給海關。",
+     "sources": [
+      "jpc"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "出發前的付款準備",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "信用卡帶 Visa、JCB 或 Mastercard，這三種在日本接受度最高。",
+      "出發前確認想去的店家和餐廳能不能刷卡，入口或櫃台通常會貼可用的卡別。",
+      "一定要留一些日幣現金，很多地方仍然只收現金。"
+     ],
+     "sources": [
+      "jnto"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "行動支付",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "日本常見的 QR Code 支付有 PayPay、R pay（樂天 Pay）和 merpay；日本國內的 LINE Pay 已在 2025 年 4 月 30 日前結束服務。台灣常用的海外行動支付不一定能用。",
+     "sources": [
+      "jnto",
+      "linepay"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "交通 IC 卡怎麼買、怎麼加值",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "大部分車站的櫃台和自動售票機都買得到實體 IC 卡；兒童卡只能在櫃台買，要出示護照或可確認年齡的證件。自動售票機購卡與加值只收現金，不能用信用卡加值。Mobile Suica、Mobile PASMO 等手機 App 可以綁信用卡。",
+     "sources": [
+      "jnto"
+     ]
+    }
+   ]
+  }
+ ],
+ "faq": [],
+ "sources": [
+  {
+   "id": "jnto",
+   "name": "日本政府觀光局（JNTO）：日本的無現金支付",
+   "url": "https://www.japan.travel/en/plan/cashless-payments-in-japan/",
+   "official": true,
+   "quotes": [
+    "特別是偏遠地區，店家甚至旅館仍只接受現金",
+    "Visa、JCB 和 Mastercard 卡在日本是接受度最高的信用卡",
+    "有時不能使用 Apple Pay、Google Pay 和支付寶",
+    "大多為 500 日圓，而且退卡時可返還",
+    "僅接受現金付款",
+    "無須押金的 IC 旅遊卡",
+    "存入卡片的金額也無法退款",
+    "兒童用的 IC 旅遊卡僅能透過售票櫃台購買"
+   ]
+  },
+  {
+   "id": "sb",
+   "name": "Seven Bank：可於 ATM 使用的海外卡",
+   "url": "https://www.sevenbank.co.jp/intlcard/card2.html",
+   "official": true,
+   "quotes": [
+    "For cards issued overseas, the limit for each withdrawal is 100,000 yen",
+    "The limit for magnetic stripe card transactions is 30,000 yen",
+    "Fees for cards issued overseas vary by the card brand",
+    "Some cards with these marks may not be accepted"
+   ]
+  },
+  {
+   "id": "jpc",
+   "name": "日本海關：支付手段之輸出入 FAQ",
+   "url": "https://www.customs.go.jp/english/c-answer_e/keitaibetsuso/7305_e.htm",
+   "official": true,
+   "quotes": [
+    "exceeding ¥1,000,000",
+    "Cash (Japanese or foreign currencies)",
+    "Checks (including traveler's checks)",
+    "Declaration of Carrying of Means of Payment",
+    "prior to your entry or departure"
+   ]
+  },
+  {
+   "id": "pasmo",
+   "name": "PASMO 公司：TOURIST PASMO",
+   "url": "https://www.pasmo.co.jp/en/tourist-pasmo/",
+   "official": true,
+   "quotes": [
+    "No deposit, no refunds required",
+    "Valid for 28 days from the date of purchase",
+    "Value added to TOURIST PASMO will not be refunded."
+   ]
+  },
+  {
+   "id": "passport",
+   "name": "PASMO 公司：PASMO PASSPORT 使用規則廢止公告（2024-10-04）",
+   "url": "https://www.pasmo.co.jp/visitors/en/news/pdf/EN_20241004_Rules%20for%20Using%20PASMO%20PASSPORT.pdf",
+   "official": true,
+   "quotes": [
+    "Although sales of PASMO PASSPORT have already ended, all handling will end as of October 11 (Fri)."
+   ]
+  },
+  {
+   "id": "linepay",
+   "name": "LINE Yahoo：日本國內 LINE Pay 服務終了公告",
+   "url": "https://www.lycorp.co.jp/ja/news/release/008628/",
+   "official": true,
+   "quotes": [
+    "日本国内におけるモバイル送金（送付）・決済サービス「LINE Pay」を2025年4月30日（水）までに順次終了することをお知らせします。"
+   ]
+  }
+ ],
+ "related": [
+  "suica-card",
+  "jr-pass",
+  "japan-customs-limits",
+  "taiwan-cash-limit"
+ ]
 }

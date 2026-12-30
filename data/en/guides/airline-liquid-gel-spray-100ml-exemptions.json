@@ -1,10 +1,10 @@
 {
- "source": "cd894aa27f77a4ba",
+ "source": "d58141a132cc934b",
  "text": [
   "100ml Liquid Carry-On Exemptions: Prescription Liquids, Baby Food, and Duty-Free STEB Rules",
   "Complete guide to 100ml liquid, aerosol, and gel (LAG) rules and exemptions: prescription liquids, contact lens solution, and baby food are exempt when declared; duty-free STEB bags allow 48-hour receipts in the US, whereas Taiwan transit bars carry-on liquids over 100ml.",
   "Carry-on LAGs are capped at 100ml (3.4 oz) per container based on container capacity—a half-empty 120ml bottle is not allowed—and must fit in 1 resealable 1L transparent bag (approx. 20x20 cm) per passenger.",
-  "Medically necessary liquids (prescription meds, insulin, contact lens solution, medical ice packs) and baby milk/food are exempt from the 100ml limit when declared at security.",
+  "Medically necessary liquids (prescription liquids, insulin, medical cooling packs) and baby milk and food are exempt from the 100 ml limit: take them out and declare them at security, in quantities needed for the journey. Taoyuan Airport requires medical proof, and treatment of contact lens solution varies by country (Japan treats it as medicine).",
   "Jam, kimchi, chili paste, toothpaste, shaving foam, and hair spray count as LAGs; checked non-radioactive toiletry/medical sprays are capped at 0.5L per item and 2L total per person.",
   "Duty-free liquids over 100ml on connecting flights require an intact STEB with receipt (within 48 hours for US TSA), whereas Taiwan's Aviation Police Bureau prohibits transit passengers from carrying duty-free LAGs over 100ml on board.",
   "Core Rule: Why a Half-Empty 120ml Bottle Is Still Rejected",
@@ -13,12 +13,12 @@
   "Item Category",
   "Exempt from 100ml?",
   "Screening & Carriage Conditions",
-  "Prescription liquids, ointments & contact lens solution",
+  "Prescription liquids, ointments and contact lens solution (lens solution depends on the country)",
   "Exempt (flight-needed amount)",
-  "No 1L bag required; remove and declare at security with prescription or label if asked",
+  "No 1-litre bag needed; take out and declare at security. Taoyuan Airport requires medical proof, so carry the prescription or labelled medicine bag",
   "Baby milk, breast milk & baby food",
   "Exempt (journey-needed amount)",
-  "Declare for separate screening; UK caps breast milk containers at 2,000ml and bans frozen breast milk in cabin",
+  "Declare for separate screening; in Taiwan this covers infants (under 3 or on an infant ticket) and Taoyuan Airport asks for medical proof; UK airports limit each breast milk container to 2,000 ml and do not allow it frozen",
   "Cooling gel packs for medicine or milk",
   "Exempt alongside medicine/milk",
   "In Japan, declare alongside refrigerated prescription meds; general food ice packs over 100g are barred from cabin",
@@ -47,6 +47,7 @@
   "Japan MLIT: Duty-Free Liquid STEBs Transit Rules",
   "UK GOV.UK: Hand Luggage Restrictions for Liquids & Exemptions",
   "Taiwan CAA: Limits on Non-Radioactive Medicinal and Toiletry Aerosols",
-  "Incheon International Airport: Carry-On and Checked Limits for Liquids & Sprays"
+  "Incheon International Airport: Carry-On and Checked Limits for Liquids & Sprays",
+  "Taoyuan International Airport: Departure Security Rules on Carry-On Liquids"
  ]
 }

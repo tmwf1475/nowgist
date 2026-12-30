@@ -1,7 +1,7 @@
 {
  "slug": "japan-alcohol-tobacco-perfume-duty",
  "title": "日本入境酒類、加熱菸與香水免稅額度怎麼算？超量申報稅率與年齡限制",
- "description": "台灣成年旅客入境日本攜帶酒類 3 瓶、紙菸與加熱菸 10 條/盒、香水 2 盎司免稅算法，以及超量簡易稅率、20 歲年齡限制與申報門檻。",
+ "description": "台灣成年旅客入境日本攜帶酒類 3 瓶、紙菸 200 支或加熱菸 10 盒、香水 2 盎司免稅算法，以及超量簡易稅率、20 歲年齡限制與申報門檻。",
  "region": "日本",
  "topic": "customs",
  "checked": "2026-12-30",
@@ -17,7 +17,7 @@
    "blocks": [
     {
      "type": "p",
-     "text": "日本財務省稅關對台灣等海外入境旅客的個人免稅額，會區分隨身行李與 6 個月內後送（分運行李）合併計算。即使日本國內民法成年年齡已下修至 18 歲，日本海關與《菸酒相關法規》仍明文規定「未滿 20 歲者不享有酒類與菸品免稅額」。",
+     "text": "日本財務省稅關對台灣等海外入境旅客的個人免稅額，會將隨身行李與 6 個月內後送（分運行李）合併計算。即使日本國內民法成年年齡已下修至 18 歲，日本海關仍明文規定「未滿 20 歲者不享有酒類與菸品免稅額」。",
      "sources": [
       "jp-pass",
       "jp-7105"
@@ -54,7 +54,7 @@
       [
        "香水",
        "2 盎司（約 56 ml）",
-       "1 盎司約 28 ml（注意古龍水或淡香水在分類上可能歸入一般化妝品）"
+       "1 盎司約 28 ml；官方註明古龍水與淡香水（Eau de Toilette）不含在香水免稅額內"
       ],
       [
        "其他物品（精品、電器等）",
@@ -65,14 +65,16 @@
      "sources": [
       "jp-pass",
       "jp-7105",
-      "jp-7104-2"
+      "jp-7104-2",
+      "jp-menzei"
      ]
     },
     {
      "type": "warn",
-     "text": "未滿 6 歲的同行幼童除了玩具等明顯供兒童自用的物品外，不適用一般成人 20 萬日圓免稅額，家長不能把成人名牌包或相機拆算進 6 歲以下幼童額度；另外日本境內免稅店購買的商品，在出境前不得拆封消費。",
+     "text": "未滿 6 歲的同行幼童除了玩具等明顯供兒童自用的物品外，不適用一般成人 20 萬日圓免稅額，家長不能把成人名牌包或相機拆算進 6 歲以下幼童額度；另外日本境內的免稅購物自 2026 年 11 月 1 日起改為退稅制：購買時付含稅價，90 天內於出境時經海關確認後退還消費稅；食品、化妝品等消耗品若在日本境內已使用就無法退稅。",
      "sources": [
-      "jp-7105"
+      "jp-7105",
+      "jp-refund"
      ]
     }
    ]
@@ -159,11 +161,19 @@
       [
        "其他一般物品（免關稅品項除外）",
        "15%",
-       "針對扣除免稅項目後之超額海外市價課徵"
+       "課稅價格原則為海外零售價 × 0.6；單件課稅價格超過 10 萬日圓者改用一般關稅率，腕錶、高爾夫球桿、電腦等關稅免稅品只課 10% 消費稅"
       ]
      ],
      "sources": [
-      "jp-pass"
+      "jp-pass",
+      "jp-zeigaku"
+     ]
+    },
+    {
+     "type": "warn",
+     "text": "稅率可能調整：2027 年度稅制改正大綱（2026 年 12 月 25 日內閣決定）擬將超量加熱菸草棒改為每支 18 日圓、膠囊每顆 52 日圓、單獨包裝的菸液填充匣每個 131 日圓，並調高超量紙菸稅率；尚未完成立法，大綱對加熱菸部分也未寫明生效日，出發前請再查稅關公告。",
+     "sources": [
+      "jp-taikou"
      ]
     }
    ]
@@ -187,10 +197,11 @@
   },
   {
    "q": "帶進日本的伴手禮或精品超過 20 萬日圓，要主動報稅還是會被全額沒收？",
-   "a": "個人自用物品只要於入境時填妥申報單（或使用 Visit Japan Web）走紅色通道主動申報，並依簡易稅率繳稅（一般物品多為 15%，且 1 萬日圓以下單品不計入、僅單件超過 20 萬日圓才整件計稅），即可正常攜帶入境；但若課稅品總價超過 30 萬日圓則須辦商業報關。",
+   "a": "個人自用物品只要於入境時填妥申報單（或使用 Visit Japan Web）走紅色通道主動申報，並依簡易稅率繳稅（一般物品多為 15%、以海外零售價的 60% 為課稅基準，且 1 萬日圓以下單品不計入、僅單件超過 20 萬日圓才整件計稅），即可正常攜帶入境；但若課稅品總價超過 30 萬日圓則須辦商業報關。",
    "sources": [
     "jp-pass",
-    "jp-7104-2"
+    "jp-7104-2",
+    "jp-zeigaku"
    ]
   },
   {
@@ -235,6 +246,45 @@
    "quotes": [
     "When the total value exceeds ¥200,000, the articles within the value of ¥200,000 are free of duty and duty is imposed on the rest. Customs selects the duty-free items in the travelers’ favor and then imposes duties on the rest.",
     "There is no duty-free allowance for articles worth more than ¥200,000 each, for example, a bag worth ¥250,000, the duty will be imposed on the entire sum of ¥250,000."
+   ]
+  },
+  {
+   "id": "jp-menzei",
+   "name": "日本稅關：海外旅行者免稅範圍（日文）",
+   "url": "https://www.customs.go.jp/kaigairyoko/menzei.htm",
+   "official": true,
+   "quotes": [
+    "1オンスは約28ml（オーデコロン、オードトワレは含まれません。）"
+   ]
+  },
+  {
+   "id": "jp-zeigaku",
+   "name": "日本稅關：稅額計算方法（日文）",
+   "url": "https://www.customs.go.jp/kaigairyoko/zeigaku.htm",
+   "official": true,
+   "quotes": [
+    "税関では、海外での小売価格（購入価格）に0.6を乗じた価格を課税価格とし、この課税価格を基に税率を乗じて税額を決定します。",
+    "1個（1組）の課税価格が10万円を超えるもの"
+   ]
+  },
+  {
+   "id": "jp-refund",
+   "name": "日本稅關：免稅購物退稅制度",
+   "url": "https://www.customs.go.jp/kaigairyoko/taxrefund.htm",
+   "official": true,
+   "quotes": [
+    "However, for purchases made on or after November 1, 2026, the system will shift to the Refund Method, under which the amount equivalent to consumption tax will be refunded after a customs inspection at the airport or seaport confirms that the goods are being taken out of Japan.",
+    "Special packaging for consumables will be abolished; however, if consumables such as food, beverages, or cosmetics are consumed in Japan, you will not be eligible for customs inspection (tax refund)."
+   ]
+  },
+  {
+   "id": "jp-taikou",
+   "name": "日本財務省：令和 9 年度稅制改正大綱（PDF）",
+   "url": "https://www.mof.go.jp/tax_policy/tax_reform/outline/fy2027/20261225taikou.pdf",
+   "official": true,
+   "quotes": [
+    "葉たばこスティックにつき１本当たり 18 円",
+    "特例税率を 1,000 本につき 15,500 円（現行：14,500 円）に引き上げた上"
    ]
   }
  ],

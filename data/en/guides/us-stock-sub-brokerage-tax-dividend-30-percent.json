@@ -1,5 +1,5 @@
 {
- "source": "d2881aacb5ab02ac",
+ "source": "5d645d607bc6d65c",
  "text": [
   "Sub-Brokerage vs. US Online Brokers: 30% Dividend Withholding, Treasury Exemption & US$60,000 Estate Tax",
   "Tax comparison for Taiwan investors buying US stocks and bond ETFs via sub-brokerage or US brokers: 30% withholding, capital gains exemption, and US$60,000 estate tax.",
@@ -40,7 +40,7 @@
   "High-dividend vs. growth stocks: Higher-yield US equities suffer larger annual 30% withholding drag, whereas low- or non-dividend growth stocks rely on capital gains that are US-tax-exempt for Taiwan NRAs.",
   "Capital Gains Are US-Tax-Free, but Count Toward Taiwan's NT$1,000,000 and NT$7,500,000 Gates",
   "Under IRS Publication 519, nonresident aliens physically present in the US for fewer than 183 days in a tax year pay zero US tax on capital gains from stocks or ETFs; only those present 183 days or more risk a 30% US tax on net US-source capital gains.",
-  "Back in Taiwan, realized gains, dividends, and bond interest from either sub-brokerage or US brokers count as overseas income—excluded under NT$1,000,000 and tested against the NT$7,500,000 AMT gate at 20%. Domestic sub-brokerages often provide clearer annual summaries, while US broker users must keep Form 1042-S and authenticate records for any foreign tax credit on the 30% US dividend withholding tax.",
+  "In Taiwan, gains, dividends and bond interest from US securities are overseas income whether you use a sub-brokerage or a foreign broker. A household total under NT$1,000,000 a year is excluded; at NT$1,000,000 or more it enters basic income, and 20% AMT can arise only above NT$7,500,000. To credit US tax already withheld you need that year's tax payment certificate issued by the US tax authority (under a 2017 MOF order, ROC mission verification is then not required). Form 1042-S is issued by the withholding agent, so ask the tax office whether it is accepted.",
   "Often Overlooked Trap: The US$60,000 US Estate Tax Threshold",
   "The IRS requires a Form 706-NA estate tax return whenever a deceased nonresident noncitizen's US-situated assets exceed US$60,000 in fair market value at death. Sub-brokerage accounts merely hold US stocks or US-domiciled ETFs through a local intermediary, so they still count toward that US$60,000 limit.",
   "When a Taiwan-resident national dies holding US assets, Taiwan also requires reporting worldwide assets within 6 months of death under the Estate and Gift Tax Act. US estate tax paid can be credited against Taiwan estate tax using official IRS proof, capped at the extra Taiwan tax attributable to the US assets.",
@@ -49,8 +49,10 @@
   "Do USD cash balances or money market funds in a US brokerage account count toward the US$60,000 estate tax limit?",
   "Personal non-business US bank deposits are generally excluded from a nonresident's US gross estate, but brokerage sweep cash and US-domiciled money market fund shares are treated differently; portfolios over US$60,000 should verify situs rules before filing Form 706-NA.",
   "Can I get a full refund on my Taiwan income tax return for the 30% US dividend withholding?",
-  "No. The 30% withholding can only offset extra Taiwan basic tax (AMT) caused by including overseas income, with authenticated Form 1042-S proof; if your basic income is under NT$7,500,000 and you owe zero AMT, no credit or refund is available.",
+  "No. The withheld tax can only be credited against the extra Taiwan basic tax (AMT) caused by including overseas income, and needs a tax payment certificate issued by the US tax authority; Form 1042-S comes from the withholding agent, so ask the tax office whether it is accepted. If your basic income is under NT$7,500,000 and you pay no basic tax, there is nothing to credit or refund.",
   "Taipei National Tax Bureau, MOF: Estate Tax Filing for Resident Nationals Leaving US Property",
-  "eTax Portal, Ministry of Finance: Individual Basic Income Tax Guide"
+  "eTax Portal, Ministry of Finance: Individual Basic Income Tax Guide",
+  "Laws & Regulations Database (ROC): Income Basic Tax Act",
+  "MOF law database: documents required for foreign tax credits (Order Tai-Cai-Shui No. 10604544060)"
  ]
 }

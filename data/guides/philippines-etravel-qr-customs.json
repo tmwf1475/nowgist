@@ -9,7 +9,7 @@
   "所有入境菲律賓的外籍旅客須於抵達前 72 小時（3 天）內，透過唯一官方網站 etravel.gov.ph 或 eGovPH App 免費完成登記，切勿在收費代辦假網站付款。",
   "登記完成後務必截圖或下載 QR Code 供登機前查驗：綠色 QR Code 可直接前往移民局通關；紅色 QR Code 則須先經檢疫局（BOQ）進一步檢查。",
   "填錯資料或遺失 QR Code 可於邊境查驗前透過網站「Edit Registration」（etravel.gov.ph/search）輸入參考編號與出生日期修正或找回。",
-  "依外交部公告，台灣護照享 14 天免簽證待遇試辦至 2027 年 6 月 30 日（停留 30 天可辦 ETA）；出入境攜帶超過 5 萬披索現金或等值 1 萬美元外幣須申報。"
+  "依外交部公告，台灣護照享 14 天免簽證待遇試辦至 2027 年 6 月 30 日（停留 30 天可辦 ETA）；披索現金超過 50,000 須事先取得菲律賓央行書面許可（不是申報就可以），外幣超過等值 1 萬美元須申報。"
  ],
  "sections": [
   {
@@ -79,18 +79,24 @@
      "type": "p",
      "text": "在 eTravel 系統為家人代填或合併進行同行海關申報時，務必留意菲律賓海關（BOC）對貨幣與攜帶物品的法定免稅門檻，未如實申報可能面臨沒收或罰則。",
      "sources": [
-      "boca-ph"
+      "boca-ph",
+      "boc-cash",
+      "boc-pax",
+      "bai"
      ]
     },
     {
      "type": "list",
      "items": [
-      "現金與外幣：入出境攜帶超過 50,000 菲律賓披索現金，或外幣現鈔及有價證券總值超過等值 10,000 美元，須於海關申報。",
-      "非消耗品免稅額：攜帶非消耗品（non-consumable item）免課稅價值上限為不超過 200 美元；超過額度或個人合理自用範圍之物品須先申報。",
-      "非洲豬瘟肉品禁令：菲律賓農業部嚴禁旅客攜帶來自非洲豬瘟疫區（包含台灣以外多國及越南、中國等）之豬肉及其製品，違者肉品沒收並可處 20 萬披索罰款；非疫區肉品亦須事先取得進口許可。"
+      "現金與外幣：披索現金每人上限 50,000 披索，超過須事先取得菲律賓央行（BSP）書面許可並向海關申報，未獲許可可能被沒收，且央行僅在收藏、教育展示、點鈔機測試等特定用途核准；外幣現鈔及有價證券總值超過等值 10,000 美元須申報。",
+      "免稅額：菲律賓海關官網寫明旅客攜帶物品價值 10,000 披索以下免關稅與稅費；超過或具商業數量者須申報課稅（外交部網頁引 IATA 資料寫非消耗品 200 美元，與菲海關官網不同，以菲海關為準）。",
+      "肉品禁令：來自非洲豬瘟等動物傳染病疫區的肉品一律沒收銷毀（外交部列出的非洲豬瘟疫區包含中國、越南、柬埔寨等）；非疫區的生鮮冷凍肉須事先取得進口許可。外交部網頁另載菲國農業部擬處 20 萬披索罰款、實施日期另行公布。最保險是不帶任何肉品。"
      ],
      "sources": [
-      "boca-ph"
+      "boca-ph",
+      "boc-cash",
+      "boc-pax",
+      "bai"
      ]
     }
    ]
@@ -142,7 +148,36 @@
    "quotes": [
     "依據馬尼拉經濟文化辦事處(MECO)2026年6月30日公告，我國人入境菲國免簽證措施試辦至2027年6月30日。",
     "入出境旅客攜入或攜出超過5萬披索現金，或者攜帶外幣現鈔及有價證券總值超過等值1萬美元須申報，否則將遭刑罰。",
-    "入出境旅客攜帶非消耗品(non-consumable item)免予課稅之價值為不超過200美元"
+    "菲國農業部已計劃在菲國各大機場以防疫犬嗅查旅客是否違反上述規定攜帶豬肉及其產品入境，違者將處以20萬披索罰款，確切實施日期將另公佈。"
+   ]
+  },
+  {
+   "id": "boc-cash",
+   "name": "菲律賓海關：旅客攜帶現金規定",
+   "url": "https://customs.gov.ph/boc-reiterates-existing-rules-on-currency-declaration-for-travelers/",
+   "official": true,
+   "quotes": [
+    "For Philippine currency, travelers may bring into or take out of the country up to ₱50,000 per person without need of prior approval. Any amount exceeding this limit requires written authorization from the Bangko Sentral ng Pilipinas (BSP) and must be properly declared to the BOC.",
+    "Amounts carried in excess of the ₱50,000 limit without the proper authorization shall be subject to confiscation."
+   ]
+  },
+  {
+   "id": "boc-pax",
+   "name": "菲律賓海關：入境旅客須知",
+   "url": "https://customs.gov.ph/guidelines-for-airport-passengers/",
+   "official": true,
+   "quotes": [
+    "All Travelers bringing in goods with a value of Ten Thousand Pesos (P10,000.00) or below shall not pay duties and taxes. (CMTA Sec. 423)"
+   ]
+  },
+  {
+   "id": "bai",
+   "name": "菲律賓動物產業局：旅客攜帶肉品規定",
+   "url": "https://www.bai.gov.ph/Stakeholders/MeatProductsImport",
+   "official": true,
+   "quotes": [
+    "Meat and meat products from countries affected with TADs shall be immediately confiscated and disposed at the port of entry",
+    "SPS Import Clearance is REQUIRED. Any quantity of unprocessed meat products must be accompanied by an approved SPS Import Clearance"
    ]
   }
  ],

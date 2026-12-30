@@ -1,10 +1,10 @@
 {
- "source": "54d4c9b418f8bbc3",
+ "source": "77318474a213fff1",
  "text": [
   "2027 Mobile Tax Filing Guide: 3 Login Options, Adding Deductions & Re-Uploading Corrections",
   "File Taiwan taxes on mobile in May 2027 with no app needed: 3 login methods (carrier auth without Wi-Fi, household number, mobile certificate), editing deductions, 15MB uploads, and corrections.",
-  "In May 2027 (for 2026/ROC 115 income), file directly in a mobile browser on the Ministry of Finance portal—no app or card reader needed—via mobile phone auth, household number + query code, or mobile certificate.",
-  "Mobile phone authentication requires turning off Wi-Fi and using 4G/5G on a monthly postpaid SIM in your own name; foreign nationals, prepaid cards, family SIMs, and corporate lines must use the other two logins.",
+  "The mobile version is for ROC nationals only. Based on the tax year 2025 (ROC 114) filing run in 2026, you can file in a mobile browser on the Ministry of Finance portal—no app or card reader needed—via mobile phone auth, household number + query code, or mobile certificate; details for May 2027 (tax year 2026) await the official announcement.",
+  "Mobile phone authentication requires turning off Wi-Fi and using 4G/5G on a monthly postpaid SIM in your own name; prepaid cards, family SIMs and corporate lines do not work, so nationals use one of the other two logins. Foreign nationals cannot use the mobile version and must use the alien income tax filing system.",
   "After viewing the Tax Estimate Table, tap Disagree to enter edit mode and add dependents, rent, or medical deductions; submit supporting receipts afterward via Attachment Upload (15MB per household).",
   "To fix errors within the May deadline, simply edit and re-upload to overwrite (ID + household number allows up to 5 uploads/day); after the deadline, submit a corrected paper return at your local tax office.",
   "3 Mobile Login Methods: Requirements & Limits",
@@ -17,7 +17,7 @@
   "Turn off Wi-Fi and use 4G/5G; ROC citizens' own postpaid SIM only (excludes prepaid, family, and corporate SIMs)",
   "Household No. + Query Code",
   "National ID, household registry number, tax bureau query code",
-  "Ideal when using non-personal SIMs or for foreign filers; ID + household number allows max 5 uploads/day",
+  "For those without a monthly SIM in their own name (not for foreign nationals); ID + household number allows max 5 uploads/day",
   "Mobile Citizen Digital Certificate",
   "Pre-registered Mobile CDC app with biometrics",
   "Only mobile login that enables direct payment from a demand/savings deposit account",
@@ -41,6 +41,8 @@
   "Central Region National Tax Bureau (5-Step Mobile Fast Filing & 15MB Attachment Upload Guide)",
   "Central Region National Tax Bureau (Mobile Phone Authentication Guide)",
   "Taipei National Tax Bureau (Income Tax Q&A 22: Online Return Corrections & Daily Upload Limit)",
-  "Ministry of Finance eTax Portal (Q&A 1311: Amending Returns Before Deadline)"
+  "Ministry of Finance eTax Portal (Q&A 1311: Amending Returns Before Deadline)",
+  "National Taxation Bureau of Taipei (online filing overview: who can use the mobile version)",
+  "Ministry of Finance (notes on alien income tax filing for tax year 2025)"
  ]
 }

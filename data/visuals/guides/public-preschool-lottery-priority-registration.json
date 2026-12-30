@@ -1,5 +1,5 @@
 {
- "source": "02acf8d4bff3a350",
+ "source": "b6979c148f09ce56",
  "visuals": [
   {
    "type": "flow",
@@ -12,7 +12,7 @@
      ],
      [
       "2. 線上查人數登記",
-      "看即時揭示系統再選 1 所公幼與 1 所非營利送出"
+      "如臺北市：看即時揭示人數，公幼與非營利各選 1 園登記"
      ],
      [
       "3. 電腦統一抽籤",
@@ -24,7 +24,7 @@
      ],
      [
       "5. 備取現場遞補",
-      "未報到缺額由備取依序遞補，多數縣市備取限現場報到"
+      "未報到缺額由備取依序遞補，如臺中市備取限現場報到"
      ]
     ]
    },
@@ -37,7 +37,7 @@
      ],
      [
       "2. Live check & apply",
-      "Check live headcounts and register up to 1 public and 1 non-profit"
+      "e.g. Taipei: check live counts, register 1 public and 1 non-profit"
      ],
      [
       "3. Computerized draw",
@@ -49,7 +49,7 @@
      ],
      [
       "5. Waitlist rollover",
-      "Unclaimed seats go to waitlisted families, often on site only"
+      "Waitlist fills vacancies; e.g. Taichung requires in person"
      ]
     ]
    }
@@ -57,27 +57,27 @@
   {
    "type": "compare",
    "zh": {
-    "title": "法定順位 vs. 職場園所第 1 順位",
+    "title": "法定順位 vs. 雇主附設非營利園",
     "items": [
      [
       "一般公幼與非營利",
       "6 類需要協助幼兒優先（身障先鑑定安置，餘 5 類不排序）"
      ],
      [
-      "職場互助／員工園",
+      "員工子女非營利園",
       "員工子女及孫子女第 1 順位，其次才是需要協助幼兒"
      ]
     ]
    },
    "en": {
-    "title": "Standard Priority vs. Workplace Preschool 1st Tier",
+    "title": "Statutory Priority vs. Employer-Run Non-Profit",
     "items": [
      [
       "Standard public/non-profit",
       "6 statutory priority categories first (disability placed first; other 5 unranked)"
      ],
      [
-      "Workplace / employee center",
+      "Employee non-profit preschool",
       "Employees' children & grandchildren 1st, then statutory priority groups"
      ]
     ]

@@ -1,5 +1,5 @@
 {
- "source": "943a34f814eb693e",
+ "source": "1e7f62eedfc20da8",
  "visuals": [
   {
    "type": "flow",
@@ -12,7 +12,7 @@
      ],
      [
       "確認 Wh 容量標示",
-      "須清楚標示 Wh 與電壓；100Wh 以下免核准，100–160Wh 須事先同意。"
+      "須能確認 Wh 容量；100Wh 以下免核准，100–160Wh 須事先同意。"
      ],
      [
       "拆電池並做絕緣",
@@ -20,7 +20,7 @@
      ],
      [
       "進航廈下車推行",
-      "羽田、仁川等機場禁止在航廈內騎乘電動行李箱，報到後須推行。"
+      "仁川機場禁止在航廈內騎乘，羽田呼籲勿使用，請下車推行。"
      ]
     ]
    },
@@ -33,7 +33,7 @@
      ],
      [
       "Verify Wh rating",
-      "Must show Wh and voltage; 100Wh or less needs no approval, 100-160Wh needs airline approval."
+      "Wh rating must be verifiable; 100Wh or less needs no approval, 100-160Wh needs airline approval."
      ],
      [
       "Remove and insulate",
@@ -41,7 +41,7 @@
      ],
      [
       "Push inside terminals",
-      "Do not ride inside terminals at airports like Haneda or Incheon; push it on foot."
+      "Incheon bans riding indoors and Haneda asks you not to; push it on foot."
      ]
     ]
    }

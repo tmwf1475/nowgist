@@ -204,8 +204,8 @@ export const notes: Record<string, [string, string][]> = {
   ],
   'rent-subsidy-how-to': [
     [
-      '先確認受理年度、租屋行政區與新舊戶。若要申請 116 年度，請以該年度公告核對開放日、所得與加碼，勿套用 115 年度試算。',
-      'Confirm program year, district and renewal status. For 2027 check the new opening date, income and supplements before using any prior-year figures.',
+      '先確認受理年度、租屋行政區與新舊戶。申請 116 年度請以該年度公告核對開放日、所得與加碼；本站租金試算採 116 年度限額，不適用 115 年度案件。',
+      'Confirm program year, district and renewal status. For 2027 check the opening date, income and supplements in that year\'s notice; the rent estimator here uses 2027 limits and does not apply to 2026 cases.',
     ],
   ],
   'newborn-checklist': [

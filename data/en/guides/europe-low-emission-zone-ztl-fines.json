@@ -1,11 +1,11 @@
 {
- "source": "67dbe6430dab0635",
+ "source": "5d0bde771b83346b",
  "text": [
   "Europe Driving LEZ & Italy ZTL Fines: Stickers, Registration & Rental Admin Fees",
   "Avoid European driving fines: covers France's Crit'Air sticker (€3.85 / €68–€450 fine), London ULEZ (£12.50/day / £180 PCN), Rome ZTL (€83), and rental fee traps.",
   "French Low Emission Zones (ZFE-m, such as Greater Paris Mon–Fri 08:00–20:00 banning unclassified and Crit'Air 3/4/5 vehicles) require an official Crit'Air sticker (€3.85 shipped within France; lump-sum fines start at €68 up to €450).",
   "Greater London's 1,500 sq km ULEZ requires Euro 4 petrol or Euro 6 diesel standards for cars: non-compliant vehicles owe £12.50/day, or face a £180 Penalty Charge Notice (£90 if paid within 14 days).",
-  "Italian historic centers like Rome enforce camera-monitored ZTLs: unauthorized entry carries an €83 fine (entering wrong-way to dodge cameras adds €327, 1–3 month suspension, and 10 points). Even EVs or ZTL hotel guests must register plates beforehand.",
+  "Historic centres such as Rome have camera-enforced limited traffic zones (ZTL). The standard fine for unauthorised entry is €83 (driving the wrong way to dodge cameras adds €327, licence suspension and points). If you stay inside the zone, have the hotel register your plate in advance; since July 1, 2026, electric cars also need a ZTL permit, and registering the plate alone no longer grants access.",
   "European traffic penalties are strict, and Taiwan's MOFA BOCA states missions abroad cannot pay fines or handle court matters. Check rental contracts for ticket-forwarding admin fees and pay or appeal official notices on time.",
   "Three Major European City Zones: France Crit'Air, London ULEZ & Italy ZTL",
   "Major European cities rely on automated license-plate cameras to enforce Low Emission Zones (LEZ) and Restricted Traffic Zones (ZTL). Drivers rarely see roadside police, receiving cross-border tickets via their rental agency weeks later.",
@@ -23,7 +23,7 @@
   "£180 PCN if unpaid; reduced to £90 within 14 days",
   "Italy (Rome Centro Storico / Tridente / Fascia Verde)",
   "ZTL cameras restrict entry to authorized plates; Fascia Verde bans Euro 0–2 petrol/diesel & Euro 3 diesel Mon–Sat",
-  "Ask ZTL hotels to whitelist your rental plate in advance; EV/hydrogen cars also require registration",
+  "If staying at a hotel inside the ZTL, have it register your rental plate in advance; since July 1, 2026, electric and hydrogen cars also need a ZTL permit (€1,000 a year for general users)",
   "€83 for unauthorized ZTL entry; €327 + 1–3 mo suspension + 10 points for wrong-way evasion",
   "3 Steps Before Pick-Up & Checking Into a ZTL Hotel",
   "Check for local emission stickers: cross-border rentals picked up in Germany or Switzerland often lack a French Crit'Air vignette before entering Paris or Lyon. Foreign-registered vehicles can only apply online at certificat-air.gouv.fr.",
@@ -40,11 +40,12 @@
   "My rental agency already charged my card a fine fee—does that mean the European ticket is paid?",
   "Usually no. That charge is typically the rental agency's administrative fee for forwarding your driver details to police or municipalities, not the fine itself; you still need the official notice number to pay or appeal.",
   "If I rent an electric car (EV) in Rome, can I drive straight into a ZTL without registering?",
-  "No. Roma Mobilità enforces specific ZTL registration rules even for electric and hydrogen vehicles—unregistered EV drivers or those attempting to bypass cameras have been fined.",
+  "No. Since July 1, 2026, fully electric and hydrogen cars also need a ZTL permit to enter and drive there; registering the plate now only keeps free parking in paid bays. The permit for general users is an annual one costing €1,000, and the official list of applicants covers owners and users such as long-term lessees, so short-term renters should not count on it. To reach a hotel inside the ZTL, ask the hotel first whether it can register your plate.",
   "French Public Service Portal Service-Public (Crit'Air Sticker Rules, Verified December 4, 2026)",
   "Transport for London Official Fact Sheet (ULEZ Key Fact Sheet: 01 July 2026 to 30 Sept 2026)",
   "Roma Mobilità (ZTL Enforcement Notice: €83 Unauthorized Entry & €327 Wrong-Way Fine)",
   "Roma Mobilità (ZTL Permits, Fascia Verde Emission Limits & EV Rules)",
-  "MOFA Bureau of Consular Affairs (Precautions for Driving Abroad)"
+  "MOFA Bureau of Consular Affairs (Precautions for Driving Abroad)",
+  "Roma Mobilità: new ZTL permit rules for electric and hydrogen vehicles (from July 1, 2026)"
  ]
 }

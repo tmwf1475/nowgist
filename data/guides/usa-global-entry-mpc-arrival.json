@@ -1,6 +1,6 @@
 {
  "slug": "usa-global-entry-mpc-arrival",
- "title": "美國入境免排隊實測：台灣人申請 Global Entry 流程與免費 MPC App 通關比較",
+ "title": "美國入境快速通關：台灣人申請 Global Entry 流程與免費 MPC App 比較",
  "description": "比較台灣護照持有人申請付費 Global Entry（含 TSA PreCheck 與良民證步驟）與免費 CBP Mobile Passport Control（MPC）App 快速通關資格、有效時間與機場覆蓋率。",
  "region": "美國",
  "topic": "entry",
@@ -9,7 +9,7 @@
   "台灣是美國「全球入境計畫（Global Entry）」正式夥伴國，年滿 18 歲成人申請費為 120 美元（效期 5 年），父母若已核准或審查中，18 歲以下未成年人免申請費（0 美元）；台灣申請人必先向台灣警政單位取得 12 個月內核發的「警察刑事紀錄證明（良民證）」，否則案件不會受理。",
   "Global Entry 獲准後自動附帶美國國內線 TSA PreCheck 快速安檢資格，台灣成員不會收到實體卡片，須於訂位時填入 PASSID 會員編號；面試可於飛抵美國時免預約使用「抵達時面試（EoA）」完成。",
   "若不想花 120 美元或偶爾赴美，曾持有效 ESTA 入境美國過的免簽回訪旅客（Returning VWP travelers），可免費使用 CBP 官方 Mobile Passport Control（MPC）App 走專屬通道，單一裝置最多可一次為 12 位同行家人親友送出申報。",
-  "截至 2026 年，MPC 已覆蓋 64 個據點（含 38 座美國國際機場、15 個境外預先清關點與 2026 年新增的陸路邊境及通用航空站），送出後於航空口岸有效 4 小時、陸路口岸有效 8 小時，但不包含 TSA PreCheck。"
+  "截至 2026 年，MPC 列出 64 個據點（38 座美國國際機場、15 個境外預先清關點、4 個陸路口岸、4 個海港與 3 個離境點），2026 年另擴及部分通用航空設施；送出後於航空口岸有效 4 小時、陸路口岸有效 8 小時，但不包含 TSA PreCheck。"
  ],
  "sections": [
   {
@@ -28,7 +28,7 @@
      "items": [
       "申請台灣良民證：準備身分證與護照向各縣市警局外事科或線上預約申辦，取得 12 個月內有效之英文版警察刑事紀錄證明書編號。",
       "註冊 TTP 帳號並繳費 120 美元：透過 Login.gov 登入 TTP 官網提交 Global Entry 申請、填入良民證編號並繳交 120 美元不可退還之規費（18 歲以下未成年人若父母或法定監護人已加入或申請審核中，規費為 0 美元）。",
-      "等待審查至 Conditionally Approved：美方與台方完成背景查核後，TTP 儀表板會更新為有條件核准（Conditionally Approved）。",
+      "等待審查至 Conditionally Approved：CBP 完成背景查核後，TTP 儀表板會更新為有條件核准（Conditionally Approved）。",
       "完成面試（推薦使用 EoA 抵達時面試）：可線上預約美國或境外 Global Entry 面試中心，或於下次搭機抵達參與 Enrollment on Arrival（EoA）的美國機場時直接排 EoA 櫃檯免預約面試，須攜帶有效護照及載有現居地址的附照證件（如駕照或地址證明文件；未成年人免附居住證明）。",
       "啟用 5 年會籍與 TSA PreCheck：面試通過後效期立即生效 5 年，到期前 364 天內可申請續期（須重新申請良民證）；在航空訂位填入會員編號（PASSID）即可享有美國國內線 TSA PreCheck，但台灣成員不發給實體 GE 卡。"
      ],
@@ -106,13 +106,14 @@
       [
        "是否含 TSA PreCheck",
        "包含（訂位填入 PASSID 即可走國內線快速安檢）",
-       "不包含（TSA PreCheck 另申請約 85 美元以下／5 年）"
+       "不包含（TSA PreCheck 單獨申請僅限美國公民、國民與合法永久居民）"
       ]
      ],
      "sources": [
       "cbp-ge-tw",
       "cbp-ttp-faq",
-      "cbp-mpc"
+      "cbp-mpc",
+      "tsa-who"
      ]
     }
    ]
@@ -121,7 +122,7 @@
  "faq": [
   {
    "q": "第一次持 ESTA 去美國可以用免費的 MPC App 嗎？",
-   "a": "依 CBP MPC 官方規定，免簽證計畫（VWP）旅客僅限「回訪旅客（returning Visa Waiver Program travelers）」使用，也就是必須曾持有效 ESTA 入境過美國並已錄存生物特徵者；若是人生首次使用 ESTA 入境美國，請走一般訪客查驗櫃檯。",
+   "a": "依 CBP MPC 官方規定，免簽證計畫（VWP）旅客僅限「回訪旅客（returning Visa Waiver Program travelers）」使用，也就是必須曾持有效 ESTA 入境過美國；若是人生首次使用 ESTA 入境美國，請走一般訪客查驗櫃檯。",
    "sources": [
     "cbp-mpc"
    ]
@@ -183,6 +184,15 @@
     "Your submission is active for 4 hours for the air environment and 8 hours for the land environment.",
     "If you are traveling with a group, you can add up to 12 people to a submission from one device.",
     "Available to U.S. citizens, U.S. lawful permanent residents, Canadian B1/B2 citizen visitors and returning Visa Waiver Program travelers with approved ESTA"
+   ]
+  },
+  {
+   "id": "tsa-who",
+   "name": "美國運輸安全管理局（TSA：誰可以申請 TSA PreCheck）",
+   "url": "https://www.tsa.gov/travel/frequently-asked-questions/who-can-apply-tsa-precheckr",
+   "official": true,
+   "quotes": [
+    "The TSA PreCheck® Application Program is only open to U.S. citizens, U.S. nationals and lawful permanent residents."
    ]
   }
  ],

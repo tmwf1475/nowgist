@@ -1,5 +1,5 @@
 {
- "source": "7496057cc8ac72ef",
+ "source": "3042daf1caaf2aa0",
  "text": [
   "2027 Basic Living Expense Tax Deduction: NT$220,000 Per-Person Formula & Multi-Member Examples",
   "Step-by-step guide to the NT$220,000 basic living expense difference for May 2027 (ROC 115) tax filings: formula, 6 included special deductions (excluding salary and property loss), and examples for single, single-parent, and 4-person households.",
@@ -39,7 +39,7 @@
   "NT$220,000",
   "101,000 + 136,000 = NT$237,000",
   "NT$0 (comparison base is higher)",
-  "2. Single filer + 1 parent aged 65 (2 people)",
+  "2. Single filer supporting a mother aged 65 (2 people)",
   "NT$440,000",
   "101,000 x 2 + 136,000 = NT$338,000",
   "NT$102,000",
@@ -57,7 +57,7 @@
   "NT$154,000",
   "Adding an NT$180,000 rent or LTC deduction to cases 4 or 5 pushes the comparison base to NT$856,000 or NT$906,000, cutting the NT$204,000 difference to NT$24,000 or NT$0; claiming two preschoolers aged 6 or under (NT$375,000 deduction) also drops the difference to zero.",
   "3 Practical Pitfalls: Itemizing, Separate Dividend Tax & Mid-Year Departure",
-  "Itemizing can get neutralized by the shrinking difference: in case 2 (single filer + 65-year-old parent), the NT$136,000 standard deduction yields an NT$102,000 difference (NT$440,000 total). Gathering NT$180,000 in itemized receipts (an apparent NT$44,000 gain) raises the comparison base to NT$382,000 and drops the difference to NT$58,000—still NT$440,000 total. Itemizing only helps once it exceeds NT$238,000 here.",
+  "The extra of itemized over standard deductions may be offset first. Example: a single filer supporting a mother aged 65 gets a NT$102,000 basic living difference with the standard deduction of NT$136,000 (NT$440,000 deducted in total). Gathering NT$180,000 of itemized deductions looks like NT$44,000 more, but the comparison total becomes NT$382,000 and the difference shrinks to NT$58,000, so the total stays NT$440,000 and no tax is saved. Itemizing only pays once it exceeds the gap left after the other comparison items (here, more than NT$238,000).",
   "Spousal separate tax calculation does not alter the household calculation: the difference is subtracted from household consolidated income (if choosing the 28% separate dividend tax, it only offsets non-dividend consolidated income).",
   "Mid-year permanent departure proration: residents leaving Taiwan permanently mid-year must prorate exemptions, standard deduction, and the per-person basic living expense by actual days resided in Taiwan.",
   "Do I need to manually calculate or attach proof for the basic living expense difference?",
