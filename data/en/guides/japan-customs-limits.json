@@ -1,5 +1,5 @@
 {
- "source": "1e78854e1fcda192",
+ "source": "4302ac1db31c693e",
  "text": [
   "Bringing things into Japan: duty-free limits, medicine and the meat ban",
   "Duty-free limits, rules for medicine and the ban on meat products when entering Japan.",
@@ -9,6 +9,7 @@
   "Other medicines and designated quasi-drugs: up to 2 months' supply.",
   "Almost no meat or meat products may be brought into Japan.",
   "Jerky, ham, sausages and meat buns all count.",
+  "Exceptions: from 1 July 2026, fully cooked egg products, cakes and confectionery, and canned or retort-pouch foods meeting the official standard are not subject to animal quarantine.",
   "Duty-free limits: Duty-free limits (per person)",
   "Item",
   "Limit",
@@ -43,7 +44,8 @@
   "Meat products: What you cannot bring",
   "Fresh, chilled, frozen or cooked meat and offal.",
   "Processed items such as jerky, ham, sausages, bacon and meat buns.",
-  "Eggs (including shells), bones, fat, blood and so on.",
+  "Raw or not fully cooked eggs (including shells), bones, fat, blood and so on.",
+  "Exceptions from 1 July 2026: fully cooked egg products (hard-boiled eggs, century eggs, Japanese omelet, cakes, confectionery and so on, but not balut), foods in which egg is not the main ingredient, soup stock and seasonings with no pieces of meat, industrially retort-sterilised canned and pouch foods (they must meet the official standard; vacuum packing alone does not count) and industrially made dried toppings in instant noodles are not subject to animal quarantine. Adding meat or another quarantine item still makes it subject to quarantine; if unsure whether something qualifies, ask the Animal Quarantine Service or leave it.",
   "Don't take uneaten in-flight meals containing meat off the plane either.",
   "Meat products: Penalties",
   "Animal Quarantine Service: bringing in meat products without permission carries up to 3 years' imprisonment or a fine of up to 3,000,000 yen (up to 50,000,000 yen for companies).",
@@ -57,6 +59,8 @@
   "Animal Quarantine Service, Japan: meat product souvenirs",
   "Ministry of Health, Labour and Welfare, Japan: bringing medicines for personal use",
   "MHLW Japan: personal import of medicines",
-  "Animal Quarantine Service, Japan: bringing meat products into Japan"
+  "Animal Quarantine Service, Japan: bringing meat products into Japan",
+  "Animal Quarantine Service, Japan: exclusion criteria for animal quarantine (English)",
+  "MAFF Japan: frequently asked questions on animal quarantine"
  ]
 }

@@ -1,5 +1,5 @@
 {
- "source": "2cab00cf4e2a3d7b",
+ "source": "13d52e0bc5046982",
  "text": [
   "NT$40,000 vs. NT$50,000 Monthly Salary in 2027: Tier Jumps, 6% Voluntary Pension, and Meal Allowance",
   "In 2027, NT$40,000 yields NT$38,336 net and NT$50,000 yields NT$48,015 net (a NT$9,679 gap) due to the decoupled NT$50,600 EI cap; includes tier jump thresholds, NT$3,000 meal exemption, and 6% pension tax savings.",
@@ -40,7 +40,7 @@
   "NT$35,930",
   "NT$44,979",
   "+NT$9,049",
-  "Employer Fixed Add-On (Excl. OIA)",
+  "Employer fixed share (excl. occupational accident insurance and wage arrears fund)",
   "NT$7,995 (NT$47,995 total)",
   "NT$9,686 (NT$59,686 total)",
   "+NT$1,691 (+NT$11,691 total)",
@@ -61,7 +61,7 @@
   "LI+EI +NT$5, NHI +NT$37 (+NT$42 total)",
   "NT$3,000 Meal Allowance Tax Exemption vs. Wage Inclusion",
   "Under Article 88 of the Profit-Seeking Enterprise Income Tax Audit Rules, meal allowances up to NT$3,000/month per employee are exempt from income tax. Splitting NT$40,000 (NT$37,000 base) or NT$50,000 (NT$47,000 base) into base pay plus NT$3,000 meal allowance lowers annual taxable income by NT$36,000, saving NT$1,800 at 5% or NT$4,320 at 12%.",
-  "Tax-exempt does not mean non-wage for social insurance: fixed monthly meal allowances paid regularly remain part of gross monthly wages for LI, NHI, and LP at the NT$40,100 or NT$50,600 tier. Excluding NT$3,000 to report NT$38,200 or NT$48,200 is illegal underreporting under LI Act Article 72, triggering a 4x fine and worker compensation liability.",
+  "Exempt from income tax does not mean excluded from insured wages: a fixed monthly meal allowance paid to every employee is still regular pay and must be included in the reported monthly wage. If a company uses it to lower the insured salary (reporting NT$38,200 for NT$40,000, or NT$48,200 for Employment Insurance on NT$50,000; Labor Insurance is capped at NT$45,800 anyway), that is under-reporting: under Article 72 of the Labor Insurance Act and Article 38 of the Employment Insurance Act, the fine is 4 times the under-reported premium, and the employer must compensate the worker for resulting losses.",
   "6% Voluntary Labor Pension Tax Savings vs. Cash Flow",
   "Under Labor Pension Act Article 14, voluntary contributions up to 6% of monthly wages are excluded from taxable salary income in that year. The funds remain yours in your personal pension account.",
   "NT$40,000 salary (NT$40,100 tier): 6% is NT$2,406/mo (NT$28,872/yr), saving about NT$1,444/yr in income tax at a 5% marginal rate.",
@@ -79,12 +79,13 @@
   "BLI: Combined LI Ordinary Accident & EI Premium Share Table (Effective Jan 1, 2027)",
   "BLI: Employment Insurance Premium Share Table (Effective Jan 1, 2027)",
   "BLI: Labor Pension Monthly Contribution Grading Table (Effective Jan 1, 2027)",
-  "NHIA Open Data: Employer-Employee NHI Premium Share Table (CSV)",
+  "NHIA open data: employee NHI premium table (CSV, current 2026 edition; amounts from the NT$40,100 bracket up are unchanged at the same rate)",
   "Laws & Regulations Database: National Health Insurance Act",
   "MOHW NHI Committee: 2027 Global Budget Financial Projection Assuming 5.17% Rate",
   "Laws & Regulations Database: Income Tax Audit Rules Art. 88 (Meal Allowance Tax Exemption)",
   "Laws & Regulations Database: Labor Pension Act",
   "Laws & Regulations Database: Labor Insurance Act",
-  "Laws & Regulations Database: Regulations Governing Withholding of Income Tax on Salaries"
+  "Laws & Regulations Database: Regulations Governing Withholding of Income Tax on Salaries",
+  "Laws & Regulations Database: Employment Insurance Act"
  ]
 }

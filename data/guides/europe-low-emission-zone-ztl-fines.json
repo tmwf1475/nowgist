@@ -8,7 +8,7 @@
  "summary": [
   "法國城市低排放區（ZFE-m，如大巴黎區平日 08:00～20:00 限制未分級或 Crit'Air 3、4、5 級車）須貼官方 Crit'Air 環保標籤，唯一官網申請價（寄法國境內）為 €3.85，未貼或違規一般定額罰款 €68 起、最高可達 €450。",
   "英國大倫敦全區（1,500 平方公里）實施 ULEZ，汽車須達汽油 Euro 4、柴油 Euro 6 排放標準；未達標車輛每日須繳 £12.50，未繳者將被攝影開罰 £180（14 日內繳納減半為 £90）。",
-  "義大利羅馬等古城設有攝影監控的交通限制區（ZTL），未獲授權誤闖標準罰鍰為 €83（逆向躲避攝影機更重罰 €327 並吊扣駕照與記點）；就算開電動車或住區內飯店，也須依當地規定事先登錄車牌。",
+  "義大利羅馬等古城設有攝影監控的交通限制區（ZTL），未獲授權誤闖標準罰鍰為 €83（逆向躲避攝影機更重罰 €327 並吊扣駕照與記點）；住區內飯店須請飯店事先登錄車牌；自 2026 年 7 月 1 日起電動車也要有 ZTL 許可，單純登記車牌不再放行。",
   "歐洲交通罰則普遍較台灣嚴格，且外交部領事事務局明文提醒外館無法代墊罰金或代理訴訟；租車時應確認合約的罰單轉寄與行政手續費條款，收到官方通知應在期限內繳納或依規定申訴。"
  ],
  "sections": [
@@ -48,7 +48,7 @@
       [
        "義大利（羅馬 Centro Storico / Tridente / Fascia Verde）",
        "ZTL 攝影閘門限授權車牌進入；羅馬 Fascia Verde 另禁 Euro 0/1/2 汽柴油及 Euro 3 柴油車於週一至週六行駛",
-       "若入住 ZTL 區內旅館，須事先請飯店協助將租車車牌登錄系統；電動／氫能車亦須依新規辦理登記",
+       "若入住 ZTL 區內旅館，須事先請飯店協助將租車車牌登錄系統；電動／氫能車自 2026 年 7 月 1 日起也須持 ZTL 許可（一般使用者年證 €1,000）",
        "未授權闖入 ZTL 罰鍰 €83；若逆向企圖規避攝影機另罰 €327、吊扣駕照 1 至 3 個月並記 10 點"
       ]
      ],
@@ -56,7 +56,8 @@
       "fr-critair",
       "tfl-ulez",
       "roma-fine",
-      "roma-ztl"
+      "roma-ztl",
+      "roma-ev"
      ]
     }
    ]
@@ -131,9 +132,9 @@
   },
   {
    "q": "在義大利羅馬租電動車（EV），就可以直接開進 ZTL 禁行區不用登記嗎？",
-   "a": "不可未登記就直闖。羅馬交通局（Roma Servizi per la Mobilità）特別公告電動車或氫能車進入 ZTL 亦有專屬申請與登錄規範，先前即有電動車駕駛未依規定登錄又誤以為可免罰或企圖規避攝影機而遭攔查開罰。",
+   "a": "不行。自 2026 年 7 月 1 日起，純電動車與氫能車也必須持有 ZTL 許可才能進入與行駛，單純登記車牌只保留收費停車格免費停車。一般使用者許可為年證 €1,000，官方列出的申請對象是車主及長期租賃等使用人，短期租車旅客不要指望靠它進城；要前往 ZTL 內的飯店，請先向飯店確認能否代為登錄車牌。",
    "sources": [
-    "roma-fine",
+    "roma-ev",
     "roma-ztl"
    ]
   }
@@ -146,7 +147,7 @@
    "official": true,
    "quotes": [
     "Verified 04 December 2026 - Public Service / (Prime Minister)",
-    "There is 6 thumbnails : the higher the number of the sticker, the higher the level of pollution.",
+    "There is 6 thumbnails : the higher the number of the sticker, the higher the level of pollutant emissions.",
     "The price of the Crit'Air vignette is €3.85 postage, including postage, for a shipment to France.",
     "The site certificat-air.gouv.fr is the only official website for issuing Crit'Air stickers .",
     "In the ZFE-m of the Greater Paris Metropolis , light vehicles ( PTAC : titleContent 3.5 tons) not classified or bearing the Crit'Air 5, Crit'Air 4 or Crit'Air 3 sticker may not operate from Monday to Friday, from 8 am to 8 pm, excluding public holidays.",
@@ -159,10 +160,10 @@
    "url": "https://content.tfl.gov.uk/ulez-online-factsheet-jul-sep2026.pdf",
    "official": true,
    "quotes": [
-    "Current Zone SizeExpanded London-wide 1,500 sq km",
-    "Cars, private hire vehicles, vans and specialist vehiclup to 3.5 tonnes and minibuses up to 5 tonnes Euro 4 Petrol NOx, Euro 6 Diesel NOx & PM",
+    "Current Zone Size (Expanded London-wide) 1 1,500 sq km",
+    "Cars, private hire vehicles, vans and specialist vehicles (up to 3.5 tonnes) and minibuses (up to 5 tonnes) – Euro 4 Petrol (NOx), Euro 6 Diesel (NOx & PM)",
     "The daily charge for motorcycles, cars, vans and minibuses that do not meet the ULEZ emission standards is £12.50.",
-    "The penalty charge for motorcycles, cars, vans and minibuses that do not meet the ULEZ emission standards and do not pay to travel in the zone is £180 reduced to £90 if paid within 14 days.",
+    "The penalty charge for motorcycles, cars, vans and minibuses that do not meet the ULEZ emission standards and do not pay to travel in the zone is £180 (reduced to £90 if paid within 14 days).",
     "Should you receive a PCN you have a right to contest it. This may be done through the Representation and Appeals process."
    ]
   },
@@ -195,6 +196,16 @@
    "quotes": [
     "先進國家之交通違規罰則普遍較我國嚴格，造成他人死亡或傷害事故，須受刑事處分並負擔高額賠償。",
     "外館無法「代替」事故當事人報案、代墊罰金、代聘律師、代替出庭、擔任保證人、介入民事糾紛、提供涉及司法事件之法律意見，以上都是當事人必須自行處理之事項。"
+   ]
+  },
+  {
+   "id": "roma-ev",
+   "name": "羅馬市政府交通局 Roma Mobilità：電動與氫能車 ZTL 許可新制（2026 年 7 月 1 日起）",
+   "url": "https://romamobilita.it/servizi-al-pubblico/accesso-in-ztl-dei-veicoli-elettrici-o-a-idrogeno/",
+   "official": true,
+   "quotes": [
+    "La sola registrazione della targa non consente più l’accesso alle ZTL",
+    "€ 1.000 con validità annuale"
    ]
   }
  ],

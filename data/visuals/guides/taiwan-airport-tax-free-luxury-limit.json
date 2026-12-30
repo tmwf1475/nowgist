@@ -1,5 +1,5 @@
 {
- "source": "a802db97043a4cda",
+ "source": "f7c74ad9da06ee9a",
  "visuals": [
   {
    "type": "compare",
@@ -48,8 +48,8 @@
       "新品總值逾 35,000 元或酒逾 1.5 公升即須申報"
      ],
      [
-      "2. 未超限且無禁品：走綠線檯",
-      "免填申報單直接通關；有疑慮時改走紅線詢問"
+      "2. 無應申報事項：走綠線檯",
+      "有水產、動植物產品或不隨身行李請走紅線；有疑慮也走紅線"
      ],
      [
       "3. 超額主動填單：走紅線檯",
@@ -65,8 +65,8 @@
       "Over NT$35,000 or 1.5 L alcohol requires declaration"
      ],
      [
-      "2. Within all limits: Green Channel",
-      "No form needed; if unsure, step into the red channel"
+      "2. Nothing to declare: green",
+      "Aquatic, animal or plant products, unaccompanied bags or doubts: go red"
      ],
      [
       "3. Over limit: Red Channel form",

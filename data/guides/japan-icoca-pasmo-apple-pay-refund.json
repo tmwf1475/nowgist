@@ -26,23 +26,25 @@
      "type": "list",
      "items": [
       "直接於手機新發行：打開 iPhone 內建「錢包（Wallet）」點選右上角「＋」→ 選擇「交通卡」→ 搜尋「ICOCA」或「PASMO」，透過綁定的信用卡儲值 1,000 日圓以上即可免實體卡開通。",
-      "轉移既有實體卡：若已有實體 ICOCA 或 PASMO，可在錢包選擇「轉出原卡」並將卡片平放於 iPhone 上方讀取；完成轉移後實體卡片會永久停用，原卡內 500 日圓押金會直接併入 Apple Pay 可用儲值餘額。",
+      "轉移既有實體卡：若已有實體 ICOCA 或 PASMO，在錢包加卡流程中選該卡種後點「轉移現有卡片」，把實體卡放在平面上、iPhone 上緣貼著卡片讀取；完成後實體卡即無法使用，原卡 500 日圓押金會併入 Apple Pay 可用儲值餘額。",
       "開啟快速交通卡：在「設定 → 錢包與 Apple Pay → 快速交通卡」指定一張常用卡片，過車站閘門或搭公車時無須喚醒螢幕或驗證 Face ID 即可直接感應。"
      ],
      "ordered": true,
      "sources": [
       "icoca-applepay-start",
       "icoca-refund-guide",
-      "pasmo-use"
+      "pasmo-use",
+      "apple-transit"
      ]
     },
     {
      "type": "warn",
-     "text": "切勿於 0:50 至 5:00（JR 西日本系統維護時段）或卡片處於進站未出站狀態下執行轉卡、儲值或退卡操作；若海外 Visa／Mastercard／JCB 在 Apple 錢包加值失敗，可改至日本車站儲值機（有手機放置座）或超商櫃檯以日圓現金儲值。",
+     "text": "留意服務時間：實體卡轉入 ICOCA 限 5:00–23:45、PASMO 限 5:00 至翌日 0:50；手機版退卡兩者皆限 5:00–23:45；信用卡儲值兩者皆為 4:00 至翌日 2:00（現金儲值 24 小時）。進出站途中不可轉移或退卡。若海外信用卡在 Apple 錢包加值失敗，可改到支援手機的車站儲值機或超商櫃檯用日圓現金儲值。",
      "sources": [
-      "icoca-refund-guide",
-      "icoca-applepay-refund",
-      "pasmo-use"
+      "icoca-hours",
+      "pasmo-hours",
+      "apple-transit",
+      "icoca-applepay-refund"
      ]
     }
    ]
@@ -75,7 +77,7 @@
        "一般實體 ICOCA",
        "售價 2,000 日圓（含 500 日圓押金）；上限 20,000 日圓",
        "JR 西日本車站窗口或指定售票機退卡；扣 220 日圓＋退還 500 日圓押金",
-       "若餘額不足 220 日圓，只退還 500 日圓押金；SMART ICOCA 車站退卡於 2026/12/11–2027/3 暫停"
+       "若餘額在 220 日圓以下，只退還 500 日圓押金；SMART ICOCA 車站退卡於 2026/12/11–2027/3 暫停"
       ],
       [
        "一般實體 PASMO",
@@ -96,7 +98,8 @@
       "icoca-applepay-refund",
       "pasmo-applepay-refund",
       "pasmo-use",
-      "pasmo-tourist"
+      "pasmo-tourist",
+      "pasmo-fee"
      ]
     }
    ]
@@ -115,12 +118,13 @@
     {
      "type": "list",
      "items": [
-      "機場與超商併用結帳：在便利商店、藥妝店或機場伴手禮店買東西時，可先告知店員「交通系 IC」，刷空手機內剩餘的幾百日圓後，差額再用現金或信用卡補齊。",
+      "結帳時搭配現金花光：在便利商店、藥妝店或機場伴手禮店可告知店員「交通系 IC」，刷完手機內剩餘的幾百日圓後，不足額以現金補（能否改用信用卡補差額依店家而定）。",
       "先留著下次再來日本用：Apple Pay PASMO 只要自最後一次使用隔日起 10 年內再次感應或儲值就不會失效，ICOCA 也能留待下次赴日繼續使用，無須急著在無日本帳戶的情況下辦理退會。"
      ],
      "sources": [
       "pasmo-applepay-refund",
-      "icoca-applepay-refund"
+      "icoca-applepay-refund",
+      "icoca-money"
      ]
     }
    ]
@@ -157,7 +161,8 @@
    "a": "TOURIST PASMO 本身免收 500 日圓押金，且為購買日起 28 天有效的旅客專用卡，官方規定無論任何原因，已儲值的餘額一律不予退費；如果需要離境退現金的彈性，改買一般實體 PASMO（須付 500 日圓押金，退卡扣 220 日圓手續費）或控制手機版加值額度較妥當。",
    "sources": [
     "pasmo-tourist",
-    "pasmo-use"
+    "pasmo-use",
+    "pasmo-fee"
    ]
   }
  ],
@@ -235,6 +240,56 @@
    "quotes": [
     "TOURIST PASMO的有效期限為購買當日起算28天內。",
     "若不再使用TOURIST PASMO，無論任何理由，卡內已儲值的SF餘額一律不予退還。"
+   ]
+  },
+  {
+   "id": "apple-transit",
+   "name": "Apple 官方支援：在日本使用交通卡（新增與轉移）",
+   "url": "https://support.apple.com/en-us/108772",
+   "official": true,
+   "quotes": [
+    "After the transfer, your physical card won't work. Your deposit will be added to your transit card balance in Apple Wallet.",
+    "Tap Transfer Existing Card.",
+    "Place your card on a flat surface and rest the top of your iPhone on the card until Card Added appears on the screen.",
+    "You can't move your transit card during a transit journey."
+   ]
+  },
+  {
+   "id": "icoca-hours",
+   "name": "JR 西日本：Apple Pay ICOCA 服務提供時間",
+   "url": "https://www.jr-odekake.net/icoca/applepay/offertime/",
+   "official": true,
+   "quotes": [
+    "4:00～翌2:00",
+    "5:00～23:45"
+   ]
+  },
+  {
+   "id": "pasmo-hours",
+   "name": "PASMO 官方：手機 PASMO 服務提供時間",
+   "url": "https://www.pasmo.co.jp/mobile-common/serviceguide/",
+   "official": true,
+   "quotes": [
+    "5:00~翌0:50",
+    "5:00~23:45"
+   ]
+  },
+  {
+   "id": "icoca-money",
+   "name": "JR 西日本：ICOCA 電子錢包購物說明",
+   "url": "https://www.jr-odekake.net/icoca/guide/money/",
+   "official": true,
+   "quotes": [
+    "不足分は現金でお支払いください。"
+   ]
+  },
+  {
+   "id": "pasmo-fee",
+   "name": "PASMO 利用指南（實體卡退卡手續費）",
+   "url": "https://www.pasmo.co.jp/assets/pdf/pasmo_user_guide.pdf",
+   "official": true,
+   "quotes": [
+    "PASMOの払いもどしには手数料220円が必要です。"
    ]
   }
  ],

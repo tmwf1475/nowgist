@@ -1,5 +1,5 @@
 {
- "source": "4cbe36f8124593c2",
+ "source": "89a88ca134266b28",
  "visuals": [
   {
    "type": "compare",
@@ -12,7 +12,7 @@
      ],
      [
       "酒",
-      "2 瓶，合計 2 公升且 400 美元以內；超過 1 瓶建議出發前確認海關公告"
+      "合計 2 公升以下且 400 美元以內，不限瓶數"
      ],
      [
       "香菸",
@@ -23,8 +23,8 @@
       "100 ml"
      ],
      [
-      "19 歲以下",
-      "沒有菸酒免稅"
+      "未滿 19 歲（按出生年份）",
+      "沒有菸酒免稅額"
      ]
     ]
    },
@@ -37,7 +37,7 @@
      ],
      [
       "Alcohol",
-      "2 bottles, 2 litres in total and up to US$400; if carrying more than 1 bottle, check the customs notice before leaving"
+      "Up to 2 litres in total and up to US$400, no bottle limit"
      ],
      [
       "Cigarettes",
@@ -48,7 +48,7 @@
       "100 ml"
      ],
      [
-      "Age 19 and under",
+      "Under 19 (by birth year)",
       "No duty-free allowance for tobacco or alcohol"
      ]
     ]

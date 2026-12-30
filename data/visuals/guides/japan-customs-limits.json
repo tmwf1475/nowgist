@@ -1,5 +1,5 @@
 {
- "source": "1e78854e1fcda192",
+ "source": "4302ac1db31c693e",
  "visuals": [
   {
    "type": "compare",
@@ -106,11 +106,15 @@
      ],
      [
       "其他動物來源",
-      "蛋（含蛋殼）、骨、脂肪、血液等"
+      "生蛋與未全熟蛋（含蛋殼）、骨、脂肪、血液等"
      ],
      [
       "機上沒吃完的含肉餐點",
       "別帶下機"
+     ],
+     [
+      "例外（2026 年 7 月 1 日起）",
+      "全熟蛋品、蛋糕點心、合格罐頭與殺菌軟袋食品、即食麵乾燥配料等"
      ]
     ]
    },
@@ -127,11 +131,15 @@
      ],
      [
       "Other animal products",
-      "Eggs (incl. shells), bone, fat, blood and so on"
+      "Raw or not fully cooked eggs (incl. shells), bone, fat, blood and so on"
      ],
      [
       "Leftover in-flight meals with meat",
       "Do not take them off the plane"
+     ],
+     [
+      "Exceptions (from 1 July 2026)",
+      "Fully cooked eggs, cakes, qualifying canned and retort-pouch foods, dried instant-noodle toppings etc."
      ]
     ]
    }

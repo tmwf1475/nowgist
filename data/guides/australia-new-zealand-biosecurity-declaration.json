@@ -6,7 +6,7 @@
  "topic": "customs",
  "checked": "2026-12-30",
  "summary": [
-  "澳洲與紐西蘭對生物安全採取「有疑問就申報」原則：只要誠實申報攜帶物品，即使現場被檢疫官認定不能入境而銷毀，也不會被開罰；反之若未申報或虛假申報，紐西蘭當場即時罰款 400 紐幣起，澳洲嚴重違規起訴最高可處超過 420,000 澳元罰款或 10 年監禁並可能取消簽證。",
+  "澳洲與紐西蘭對生物安全採取「有疑問就申報」原則：只要誠實申報攜帶物品，即使現場被檢疫官認定不能入境而銷毀，也不會被開罰；反之若未申報或虛假申報，紐西蘭當場即時罰款 400 紐幣起，澳洲機場罰單為 728 至 7,280 澳元並可能取消簽證，嚴重違規起訴最高可處超過 420,000 澳元罰款或 10 年監禁。",
   "所有入境紐西蘭旅客（含嬰幼兒）皆須於出發前 24 小時內免費線上或透過 NZTD App 填寫「紐西蘭旅客申報（NZTD）」；入境澳洲則須以英文填妥紙本「入境旅客卡（IPC）」，年滿 16 歲持有效澳洲簽證與台灣晶片護照可走澳洲 SmartGate（紐西蘭自 2025 年 10 月 13 日起開放 10 歲以上走 4 大機場 e-Gate）。",
   "使用過的登山鞋、露營帳篷、高爾夫球具或自行車只要曾接觸泥土、草籽或水域，兩國均列為必申報風險裝備，建議出發前徹底刷洗鞋底泥垢並晾乾主動申報供檢查。",
   "中藥材與藥品管制嚴格：赴澳所有藥品（含中藥、草藥與維他命）一律須申報；赴紐若含「偽麻黃鹼（pseudoephedrine）」之感冒藥屬管制藥品，僅限本人自用 1 個月用量、放於隨身手提行李並主動申報附英文醫師證明；含西洋參（American ginseng root）、石斛（dendrobium）或木香（saussurea costus）之中藥未持保育許可證將遭查扣。"
@@ -51,7 +51,7 @@
       ],
       [
        "未申報／虛假申報罰則",
-       "遭查扣、民事處罰，情節重大起訴可處 420,000 澳元以上罰金或最高 10 年監禁並可能取消簽證",
+       "機場罰單 728 至 7,280 澳元（依物品風險與是否藏匿）並可能取消簽證；另有民事處罰，情節重大起訴可處 420,000 澳元以上罰金或最高 10 年監禁",
        "海關或 MPI 檢疫官可當場處以 400 紐幣即時罰款，嚴重者起訴；另拒絕解鎖手機等電子裝置最高可處 5,000 紐幣罰款"
       ]
      ],
@@ -59,7 +59,8 @@
       "boca-au",
       "nztd",
       "nz-customs",
-      "boca-nz"
+      "boca-nz",
+      "daff-au"
      ]
     }
    ]
@@ -197,6 +198,16 @@
     "紐西蘭對於旅客攜帶進口之各項物品，尤其草藥/傳統藥品、肉類製品、種子與植物、水果、蜂蜜等均有嚴格規定，違規者可被當場處以紐幣400元之高額罰金。",
     "紐西蘭政府自2018年10月1日正式實施《Customs and Excise Act 2018》，依據該法，紐西蘭海關官員可於旅客抵紐時要求隨身電子裝置(包含手機)解鎖、提供密碼，倘若旅客拒檢，依據相關法規可沒收電子、起訴旅客及最高併科5,000紐幣之罰款。",
     "紐西蘭政府宣布自2025年10月13日起開放持我國效期六個月以上的晶片護照、年滿10歲的旅客出入奧克蘭、威靈頓、基督城及皇后鎮4個國際機場時可使用「自動查驗通關系統」（e-Gate）。"
+   ]
+  },
+  {
+   "id": "daff-au",
+   "name": "澳洲農漁林業部（DAFF：旅客入境生物安全與機場罰單）",
+   "url": "https://www.agriculture.gov.au/biosecurity-trade/policy/legislation/compliance/infringement-notice-scheme/infringement-notices-at-the-airport",
+   "official": true,
+   "quotes": [
+    "The minimum amount for Infringement notices given at the airport for the alleged contravention of s 126(2), s 128(2), s 532(1) or s 533(1) of the Biosecurity Act is 2 penalty units ($728).",
+    "If a traveller conceals conditionally non-prohibited goods that are brought or imported into Australian territory, and in doing so allegedly contravenes s 186A(1), the infringement notice amount increases to 20 penalty units ($7,280)."
    ]
   }
  ],

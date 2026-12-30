@@ -1,17 +1,17 @@
 {
- "source": "44b741c7b3acd230",
+ "source": "a56d4d95392e4507",
  "text": [
-  "Skip the U.S. Customs Line: Taiwan Global Entry Process vs. Free MPC App",
+  "Faster U.S. Arrival: Global Entry for Taiwan Travelers vs. the Free MPC App",
   "Compare Global Entry (with TSA PreCheck and Taiwan police certificate steps) against the free CBP Mobile Passport Control (MPC) app for eligibility, validity, and airport coverage.",
   "Taiwan is a Global Entry partner. The 5-year fee is $120 for adults 18+ and $0 for eligible minors under 18. Taiwanese applicants must first obtain a Police Criminal Record Certificate issued within 12 months.",
   "Global Entry includes TSA PreCheck for U.S. domestic flights (enter your PASSID on bookings; no physical card is mailed to Taiwan members). Interviews can be completed without appointment via Enrollment on Arrival (EoA).",
   "To skip the $120 fee, returning Visa Waiver Program travelers with an approved ESTA can use CBP's free Mobile Passport Control (MPC) app to submit declarations for up to 12 people on one device.",
-  "As of 2026, MPC operates at 64 sites (38 U.S. international airports, 15 preclearance sites, plus 2026 land border and general aviation rollouts); submissions stay active 4 hours for air and 8 hours for land, excluding TSA PreCheck.",
+  "As of 2026, CBP lists 64 MPC sites (38 U.S. international airports, 15 preclearance sites, 4 land ports, 4 seaports and 3 departure sites), and in 2026 it also reached some general aviation facilities. Submissions stay active for 4 hours by air and 8 hours by land, and MPC does not include TSA PreCheck.",
   "5 Steps for Taiwanese Citizens Applying for Global Entry: Police Certificate First",
   "CBP requires Taiwan passport holders to obtain a Police Criminal Record Certificate from a local Taiwan police department before applying on the TTP website. Without a certificate issued within 12 months of filing, the application will not be processed.",
   "Obtain a Taiwan Police Criminal Record Certificate issued within 12 months and note its document number.",
   "Register a TTP account via Login.gov, enter the certificate number, and pay the non-refundable $120 fee ($0 for minors under 18 if a parent or guardian is enrolled or pending).",
-  "Wait for background vetting until your TTP dashboard updates to Conditionally Approved.",
+  "Wait for CBP vetting until your TTP dashboard updates to Conditionally Approved.",
   "Complete your interview at an Enrollment Center or use no-appointment Enrollment on Arrival (EoA) when entering the U.S.; bring your passport and photo ID/proof of residency (not required for minors).",
   "Activate your 5-year membership and TSA PreCheck (renew up to 364 days before expiry with a new police certificate). Enter your PASSID on airline bookings; Taiwan members do not receive a physical card.",
   "Global Entry members still need a valid passport and approved ESTA or U.S. visa. Passport updates can be done on TTP, while new visas or name changes require visiting an Enrollment Center in person (no appointment needed).",
@@ -38,7 +38,7 @@
   "Up to 12 people per submission; active 4 hours (air) / 8 hours (land)",
   "TSA PreCheck Included",
   "Yes (enter PASSID on domestic U.S. bookings)",
-  "No (TSA PreCheck costs $85 or less separately for 5 years)",
+  "No (the separate TSA PreCheck application is open only to U.S. citizens, nationals and lawful permanent residents)",
   "Can first-time ESTA travelers to the U.S. use the free MPC app?",
   "No. CBP restricts MPC to returning Visa Waiver Program travelers with an approved ESTA. First-time ESTA visitors must use the standard visitor inspection line.",
   "Do children under 18 from Taiwan need to pay the $120 Global Entry fee?",
@@ -48,6 +48,7 @@
   "U.S. CBP (Global Entry for Passport Holders of Taiwan)",
   "U.S. CBP (Eligibility for Global Entry)",
   "U.S. CBP (Trusted Traveler Program FAQs)",
-  "U.S. CBP (Mobile Passport Control)"
+  "U.S. CBP (Mobile Passport Control)",
+  "U.S. TSA (Who can apply for TSA PreCheck)"
  ]
 }

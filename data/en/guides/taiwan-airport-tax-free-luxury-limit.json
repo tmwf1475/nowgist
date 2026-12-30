@@ -1,5 +1,5 @@
 {
- "source": "a802db97043a4cda",
+ "source": "f7c74ad9da06ee9a",
  "text": [
   "Taiwan NT$35,000 Duty-Free Allowance: Luxury Goods, Alcohol, Tobacco & Red/Green Channel Rules",
   "How Taiwan's NT$35,000 duty-free limit works, separate alcohol/tobacco caps, used-item exemptions, frequent-traveler exclusions, US$20,000 dutiable cap, and red/green channels.",
@@ -29,7 +29,7 @@
   "Who Loses the NT$35,000 Exemption? Frequent Travelers & Resellers",
   "Articles 11 and 16 of the regulations disqualify commercial couriers and certain frequent travelers from the standard NT$35,000 allowance, and may even halve their permitted baggage limits:",
   "Commercial profit or non-personal goods: Purchasing bulk identical items for resale or carrying goods for commission voids the NT$35,000 exemption.",
-  "Frequent travelers with violation records: Traveling in and out 2+ times within 30 days or 6+ times within 6 months with a violation record forfeits the exemption and halves baggage quantity and value limits.",
+  "Frequent travelers with violation records: Traveling in and out 2+ times within 30 days or 6+ times within 6 months with a violation record forfeits the exemption, and baggage quantity and value limits may be halved.",
   "Airline and ship crew limits: Dutiable items are capped at NT$5,000 per trip, with duty-free tobacco reduced to 5 packs (20 sticks each) of cigarettes or approved heated tobacco.",
   "Commercial samples: Duty-free up to NT$12,000 total value; higher values require formal commercial import clearance.",
   "Exceeding NT$35,000 or Alcohol/Tobacco Limits: Red vs. Green Channel & US$20,000 Cap",
@@ -37,7 +37,7 @@
   "Scenario",
   "Which Channel",
   "Tax, Import Permit & Penalties",
-  "All items within NT$35,000; alcohol, tobacco, plants/animals & cash within limits",
+  "All items within NT$35,000, alcohol, tobacco and cash within limits, and nothing else declarable (no aquatic, animal or plant products, no unaccompanied baggage)",
   "Green Channel (Nothing to Declare)",
   "No customs declaration form needed; if unsure about any item, use the red channel to ask",
   "Luxury/general goods over NT$35,000, total dutiable value within US$20,000",
@@ -57,9 +57,11 @@
   "Do I need an import permit for a single luxury watch worth over US$20,000 for personal use?",
   "No import permit is needed for a single permitted personal-use item, according to Taipei Customs. However, because it exceeds NT$35,000, you must declare it at the red channel and pay import duty and VAT.",
   "Can I bring 200 heated tobacco sticks (such as IQOS) bought at a foreign duty-free shop into Taiwan?",
-  "Only heated tobacco products that have passed MOHW's health risk assessment review qualify for the 200-stick duty-free limit (age 20+). Unapproved foreign heated tobacco and all e-cigarettes are prohibited even if declared.",
+  "Only heated tobacco products that have passed MOHW's health risk assessment review qualify for the 200-stick duty-free limit (age 20+). Unapproved foreign heated tobacco cannot be brought in. E-cigarettes are \"tobacco-like products\" that the Tobacco Hazards Prevention Act bars from import and use, so declaring them does not help.",
   "Laws & Regulations Database: Regulations Governing Baggage Inspection & Clearance (2026 Amendment)",
   "Customs Administration Taipei Customs: Duty-Free & Dutiable Baggage Rules",
-  "Customs Administration Taipei Customs: Alcohol & Tobacco Limits, Declarations & Fines"
+  "Customs Administration Taipei Customs: Alcohol & Tobacco Limits, Declarations & Fines",
+  "Laws & Regulations Database: Duty-Free Shop Establishment and Management Regulations (Art. 8)",
+  "Laws & Regulations Database: Tobacco Hazards Prevention Act (Art. 15)"
  ]
 }

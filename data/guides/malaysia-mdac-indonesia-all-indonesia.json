@@ -1,13 +1,13 @@
 {
  "slug": "malaysia-mdac-indonesia-all-indonesia",
  "title": "馬來西亞 MDAC 與印尼 All Indonesia 入境申報攻略：填寫時機、自動通關與免繳費用提醒",
- "description": "一次比較馬來西亞 MDAC（KLIA/KLIA2 自動通關）與印尼 All Indonesia（整合移民、海關 ECD、健康 SSHP）免費申報規則：抵達前 3 天內填寫、現金門檻與免 IMEI 條件。",
+ "description": "一次比較馬來西亞 MDAC（含 2027 年新申報管道與自動通關）與印尼 All Indonesia（整合移民、海關 ECD、健康 SSHP）免費申報規則：抵達前 3 天內填寫、現金門檻與免 IMEI 條件。",
  "region": "東南亞",
  "topic": "entry",
  "checked": "2026-12-30",
  "summary": [
-  "馬來西亞 MDAC（imigresen-online.imi.gov.my/mdac/main）與印尼 All Indonesia（allindonesia.imigrasi.go.id）皆為官方免費系統，須於抵達前 3 天內線上填寫，切勿在付費代辦假網站刷卡。",
-  "台灣護照入境馬來西亞享免簽 30 天，2024 年 6 月 1 日起免事前註冊即可於吉隆坡 KLIA 與 KLIA2 使用自動通關（其他州屬機場暫不適用），惟仍須先填 MDAC。",
+  "馬來西亞 MDAC（imigresen-online.imi.gov.my/mdac/main）與印尼 All Indonesia（allindonesia.imigrasi.go.id）皆為官方免費系統，須於抵達前 3 天內線上填寫；2027 年 1 月 1 日起 MDAC 改經 MyNIISe App 或 NIISe 入口網（網址相同）申報，並增加健康申報。",
+  "台灣護照入境馬來西亞享免簽 30 天，2024 年 6 月 1 日起免事前註冊即可使用自動通關，惟仍須先填 MDAC；外交部網頁仍寫僅限 KLIA／KLIA2，但馬國移民局 2026 年刊物顯示檳城、亞庇、古晉等機場也已設置 eGate。",
   "印尼 All Indonesia 已整合移民、電子海關（ECD）與健康檢疫（SSHP），填寫完成會取得 QR Code 備查；請注意它不是簽證，台灣旅客仍須另備落地簽（VOA）或電子落地簽（e-VOA，50 萬印尼盾）。",
   "兩國現金申報基準不同：馬來西亞攜帶現金或無記名票據超過等值 10,000 美元須申報（令吉超額須先經國家銀行核准）；印尼攜帶印尼盾或外幣現鈔達 1 億印尼盾（100,000,000）以上即須申報，停留未滿 90 天免辦手機 IMEI 註冊。"
  ],
@@ -17,7 +17,7 @@
    "blocks": [
     {
      "type": "p",
-     "text": "前往吉隆坡或峇里島、雅加達時，這兩套系統都在出發前 3 天內開啟填寫，但簽證與通關定位不同：馬來西亞免簽 30 天只需填 MDAC；印尼則必須把「All Indonesia 入境卡」與「e-VOA／VOA 落地簽（500,000 印尼盾）」分開準備。",
+     "text": "前往吉隆坡或峇里島、雅加達時，這兩套系統都在抵達前 3 天內填寫，但簽證與通關定位不同：馬來西亞免簽 30 天只需填 MDAC；印尼則必須把「All Indonesia 入境卡」與「e-VOA／VOA 落地簽（500,000 印尼盾）」分開準備。",
      "sources": [
       "mdac-egate",
       "boca-my",
@@ -50,7 +50,7 @@
       ],
       [
        "整合申報內容",
-       "旅客入境資料（海關現金另有規定）",
+       "旅客入境資料與健康申報（2027/1/1 起；海關現金另有規定）",
        "一次整合移民、電子海關（ECD）與健康檢疫（SSHP，含過去 21 天旅遊與症狀）"
       ],
       [
@@ -71,17 +71,21 @@
    ]
   },
   {
-   "heading": "馬來西亞 MDAC 與吉隆坡 KLIA / KLIA2 自動通關實務",
+   "heading": "馬來西亞 MDAC 2027 新制與機場自動通關",
    "blocks": [
     {
      "type": "list",
      "items": [
-      "KLIA 與 KLIA2 限定自動通關：台灣護照已列馬國 64 個可使用入出境自動通關（Autogate）國家名單，2024 年 6 月 1 日起抵離吉隆坡國際機場 KLIA 與 KLIA2 免事前註冊，但須持有晶片電子護照並已於抵達前 3 天內填妥 MDAC；檳城、亞庇、古晉等其他州屬國際機場暫不支援。",
+      "2027 年起的 MDAC：馬國內政部宣布 1 月 1 日起經 MyNIISe App（限晶片護照）或移民局 NIISe 入口網申報，分「旅行資料」與「健康申報」兩部分，仍須在抵達前 3 天內完成；入口網仍是 imigresen-online.imi.gov.my/mdac/main。",
+      "自動通關不只吉隆坡：台灣在可使用入出境 eGate 的名單內（共 64 國／地區），須持晶片電子護照並已填妥 MDAC。馬國移民局刊物列出 KLIA T1、T2、檳城、士乃等機場的 eGate，亞庇與古晉列為第一階段試行；現場若要求改走人工櫃檯，依指示辦理。",
       "航廈轉機提醒：在吉隆坡國際機場若同航廈轉接國際線無須入境；但若抵達 KLIA 卻要轉搭 KLIA2 出發的航班，必須先辦理入境再重新出境，行前務必填寫 MDAC。",
       "財力與護照檢查：外交部提醒馬國機場移民局不接受以信用卡作為財力證明，且護照資料頁或內頁若有浸泡、污漬、撕裂或黏貼不當標示常遭拒絕入境。"
      ],
      "sources": [
+      "bernama-mdac",
+      "mdac-2027",
       "mdac-egate",
+      "imi-egate",
       "boca-my"
      ]
     }
@@ -139,10 +143,11 @@
   },
   {
    "q": "飛馬來西亞沙巴亞庇或檳城玩，也能像吉隆坡一樣走電子自動通關嗎？",
-   "a": "目前不行。依外交部與馬國說明，台灣旅客免事前註冊即可使用自動通關的機場僅限吉隆坡國際機場（KLIA 與 KLIA2），其他州屬國際機場仍須於抵達前 3 天內填報 MDAC 並走人工查驗櫃檯。",
+   "a": "可以留意現場 eGate。外交部網頁仍寫僅限 KLIA／KLIA2，但馬國移民局 2026 年刊物顯示檳城已啟用 eGate、亞庇與古晉列為第一階段試行，台灣在適用名單內。仍須先填 MDAC；閘門無法使用時改走人工櫃檯。",
    "sources": [
-    "boca-my",
-    "mdac-egate"
+    "imi-egate",
+    "mdac-egate",
+    "boca-my"
    ]
   }
  ],
@@ -192,13 +197,12 @@
   },
   {
    "id": "evisa-id",
-   "name": "印尼移民總局官方電子簽證平台（evisa.imigrasi.go.id）",
-   "url": "https://evisa.imigrasi.go.id/",
+   "name": "印尼移民總局電子落地簽常見問答（evisa.imigrasi.go.id）",
+   "url": "https://evisa.imigrasi.go.id/front/info/evoa",
    "official": true,
    "quotes": [
-    "IDR 500,000",
-    "Up to 30 Days (extendable)",
-    "This visa must be used within 90 days from the date of issue."
+    "Visitor Visa fee is IDR 500,000.",
+    "Visitor Visa is valid for 90 days. The validity period of your Visitor Visa is different than the duration of your stay. The stay of Visitor Visa holder is 30 days from the arrival date."
    ]
   },
   {
@@ -209,6 +213,34 @@
    "quotes": [
     "印尼政府已全面開放所有國際機場及港口啟用「All Indonesia」入境整合系統 https://allindonesia.imigrasi.go.id/ ，該系統整合移民、海關(ECD)及健康檢疫(SSHP)等入境申報流程，外籍旅客可於抵達印尼3日前上網填報，完成填寫後，請備妥系統產出之QR code，以供入境時查驗。",
     "印尼峇里島省政府自2024年2月14日起，對外籍旅客(無論是否直航進入峇里島)課徵每人每次150,000印尼盾觀光稅。"
+   ]
+  },
+  {
+   "id": "mdac-2027",
+   "name": "馬來西亞移民局公告：2027 年起 MDAC 申報",
+   "url": "https://www.imi.gov.my/index.php/pengumuman/malaysia-digital-arrival-card-mdac-2/",
+   "official": true,
+   "quotes": [
+    "PELAKSANAN PENGISIAN MALAYSIA DIGITAL ARRIVAL CARD(MDAC) BERMULA 1 JANUARI 2027"
+   ]
+  },
+  {
+   "id": "bernama-mdac",
+   "name": "馬來西亞國家新聞社 Bernama（內政部 MDAC 聲明）",
+   "url": "https://www.bernama.com/en/news.php?id=2648992",
+   "official": true,
+   "quotes": [
+    "The submission of the Malaysia Digital Arrival Card (MDAC) by non-citizen travellers subject to the requirement will be carried out through the National Integrated Immigration System (MyNIISe) 2.0 application or the NIISe Portal beginning Jan 1, 2027.",
+    "the MDAC comprises two main components that must be completed before arrival in Malaysia, namely the Travel Information Declaration and the Health Declaration"
+   ]
+  },
+  {
+   "id": "imi-egate",
+   "name": "馬來西亞移民局刊物 PERKASA（eGate 地點與適用國家）",
+   "url": "https://www.imi.gov.my/wp-content/uploads/2026/06/eNewsletter-PERKASA_Edisi-05_Design01-COMBINE_compressed.pdf",
+   "official": true,
+   "quotes": [
+    "eGates at International Airports will be opened to all Malaysia Citizen and international travellers."
    ]
   }
  ],

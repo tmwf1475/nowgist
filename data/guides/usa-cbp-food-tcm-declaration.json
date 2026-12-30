@@ -7,7 +7,7 @@
  "checked": "2026-12-30",
  "summary": [
   "所有入境美國旅客攜帶肉類、蔬果、植物、種子、土壤或湯包高湯等農產品，都必須在 CBP 申報單 Form 6059B 第 11 題勾選「Yes」（或透過 MPC／口頭主動申報）；只要誠實申報，就算現場被海關判定不可攜入而銷毀，也不會被開罰，罰金為 0 美元。",
-  "未誠實申報違禁農產品將面臨沒收與民事罰款：CBP 針對一般非商業數量初犯開罰 300 美元起、再犯最高 500 美元，部分違規最高可處 1,000 美元罰鍰，並可能影響未來使用 Global Entry 與免簽入境紀錄。",
+  "未誠實申報違禁農產品將面臨沒收與民事罰款：CBP 限制物品頁面寫明未申報農產品初犯 300 美元、第二次最高 500 美元；CBP 農產品頁面另載明，非商業數量每次初犯最高可處 1,000 美元，並可能影響 Global Entry 資格。",
   "含肉類或高湯塊的台灣伴手禮（如肉鬆蛋捲、含肉調理包泡麵、肉乾）與「燕窩」（bird's nest）原則上禁止攜入美國；純茶葉（Camellia sinensis）、經烘焙或蒸煮熟製的堅果、市售密封人參或菟絲子草本茶包則需申報並接受檢疫查驗。",
   "外籍旅客隨身攜帶自用處方藥或成藥以 90 天用量為原則，須保留原廠包裝並備妥英文處方箋或醫師診斷證明；含瀕危動植物（CITES）成分的中藥材若無許可證將遭查扣。"
  ],
@@ -49,11 +49,12 @@
    "blocks": [
     {
      "type": "p",
-     "text": "USDA APHIS 針對口蹄疫、非洲豬瘟、狂牛症與高病原性禽流感等疫區國家訂有嚴格輸入限制，單一可攜入品項個人上限不得超過 50 磅（約 22.7 公斤）。以下整理台灣旅客最常攜帶的食品判斷基準：",
+     "text": "USDA APHIS 針對口蹄疫、非洲豬瘟、狂牛症與高病原性禽流感等疫區國家訂有嚴格輸入限制；肉類與禽肉單一品項超過 50 磅（約 22.7 公斤）即視為商業貨物。APHIS 目前仍未將台灣認定為口蹄疫、豬瘟非疫區，台灣豬肉製品不可攜入。以下整理台灣旅客最常攜帶的食品判斷基準：",
      "sources": [
       "cbp-prohibited",
       "aphis-meats",
-      "aphis-tea"
+      "aphis-tea",
+      "aphis-asf-tw"
      ]
     },
     {
@@ -67,7 +68,7 @@
       [
        "肉鬆、肉乾、肉鬆蛋捲／三明治",
        "禁止攜入（受肉品管制）",
-       "豬肉與禽肉製品受疫區動物疾病管制，即使真空或烘焙包裝亦多禁止攜入"
+       "豬肉製品受疫區動物疾病管制，真空或烘焙包裝亦不可攜入；例外是商業包裝未拆封、熟製常溫保存的禽肉產品，仍須申報查驗"
       ],
       [
        "含肉塊／肉汁調理包或高湯塊泡麵",
@@ -107,7 +108,7 @@
      "items": [
       "燕窩一律禁止攜帶：CBP 明確說明，燕窩（edible bird's nests）由鳥類唾液凝結而成，可能攜帶新城疫（Newcastle Disease）或 H5N1 高病原性禽流感病毒，禁止旅客攜帶入境美國，查獲將沒收並高溫滅菌銷毀。",
       "市售密封草本茶包（人參、菟絲子等）：USDA APHIS 允許商用密封包裝且標示供沖泡、水煮或微波飲用的人參（ginseng）或北美黃連草本茶申報後接受查驗；含菟絲子（dodder / tu si zi）的草本茶須裝於獨立茶包且種子經加工呈灰色。",
-      "禁帶柑橘葉果皮與瀕危動植物（CITES）：任何含柑橘屬（Rutaceae）未經熱處理之葉片／果皮、李屬（Prunus）花朵、小檗（barberry）葉片皆禁止攜入；若中藥材含有瀕危野生動植物（如象牙、犀牛角、部分受 CITES 附錄管制之植物樹皮或動物骨角），未持美國魚類及野生動物管理局（FWS）許可證嚴禁攜帶。"
+      "柑橘葉果皮與瀕危動植物（CITES）：含柑橘屬（Rutaceae）成分或李屬（Prunus）樹皮的草本茶，須為市售可直接沖煮的包裝或標示已完成熱處理，否則禁止攜入；李屬花朵、小檗（barberry）葉片一律禁止；含瀕危野生動植物（如象牙、犀牛角、CITES 附錄管制植物的樹皮）的藥材受嚴格管制，未持許可證切勿攜帶。"
      ],
      "sources": [
       "cbp-prohibited",
@@ -147,25 +148,28 @@
  "faq": [
   {
    "q": "帶了不含肉的蛋黃酥、烏魚子或蜂蜜可以入境美國嗎？",
-   "a": "依 USDA APHIS 規定，純個人自用的蜂巢蜜、蜂王乳或蜂膠通常可攜帶；海鮮類多數不由 APHIS 管制（但若外層裹粉含牛奶或蛋等動物性成分則受審查，且仍須留意 FDA 與 FWS 規定）；含全蛋或蛋黃的烘焙糕點在一般商業熟製下多可申報後交由 CBP 農業專員現場認定。只要全部主動申報，即便最終不准攜入也不會受罰。",
+   "a": "依 USDA APHIS 規定，蜂巢蜜、蜂王乳或蜂膠供個人食用通常可攜帶；海鮮類多數不由 APHIS 管制（但外層裹粉含牛奶或蛋等動物性成分者受管制，仍須留意 FDA 與 FWS 規定）；蛋與蛋製品方面，商業包裝未拆封的熟製常溫成品可帶，其他熟蛋製品由 CBP 查驗，看起來徹底熟透者放行，含蛋黃的月餅同理，含肉月餅則不可帶。只要全部主動申報，即便最終不准攜入也不會受罰。",
    "sources": [
     "aphis-meats",
-    "aphis-tea"
+    "aphis-tea",
+    "aphis-eggs"
    ]
   },
   {
    "q": "飛機上發的水果或三明治沒吃完帶下飛機，算未申報嗎？",
-   "a": "算。只要把機上發放的生鮮水果、蔬菜或含肉三明治帶下飛機並經過美國海關查驗區，就屬於攜帶農產品入境。若不想申報或確定不能入境，務必在下機前留置於機上，或於提領行李前丟入海關大廳的檢疫棄置箱。",
+   "a": "生鮮水果、蔬菜與含肉三明治帶下飛機同樣要申報，沒申報被查到就可能受罰。USDA APHIS 明列飛機或郵輪上發的生鮮蔬果也在禁止之列，最簡單的做法是在機上吃完或留在機上；若已帶下機，請申報並交給 CBP 處理。",
    "sources": [
-    "cbp-ag"
+    "cbp-ag",
+    "aphis-fruit"
    ]
   },
   {
    "q": "如果在美國海關被查到未申報違禁食品罰款，會影響下次用 ESTA 入境嗎？",
-   "a": "除了當場沒收物品與處以 300 美元（再犯 500 美元、特定違規最高 1,000 美元）民事罰鍰外，CBP 的海關與農業違規紀錄會留存於系統中，不僅可能導致 Global Entry 資格遭撤銷，未來申請或使用免簽 ESTA 入境時也容易被列為二次審查對象。",
+   "a": "除了沒收物品與民事罰鍰（初犯 300 美元、第二次最高 500 美元；CBP 農產品頁面載明非商業數量初犯最高可達 1,000 美元）外，CBP 的 Global Entry 資格規定明列，違反任何國家海關、移民或農業法規者可能不符資格。至於是否影響 ESTA，本文引用的官方頁面沒有說明。",
    "sources": [
     "cbp-ag",
-    "cbp-prohibited"
+    "cbp-prohibited",
+    "cbp-ge-elig"
    ]
   }
  ],
@@ -230,6 +234,43 @@
    "official": true,
    "quotes": [
     "The FDA will allow foreign nationals to bring or ship a 90-day supply of drug products."
+   ]
+  },
+  {
+   "id": "aphis-asf-tw",
+   "name": "美國農業部動植物衛生檢驗署（USDA APHIS：台灣豬產品輸入限制通告，2026-08-19）",
+   "url": "https://content.govdelivery.com/bulletins/gd/USDAAPHIS-425e7fe",
+   "official": true,
+   "quotes": [
+    "However, APHIS does not consider Taiwan to be free from foot-and-mouth disease (FMD), classical swine fever (CSF), or swine vesicular disease (SVD)"
+   ]
+  },
+  {
+   "id": "aphis-eggs",
+   "name": "美國農業部動植物衛生檢驗署（USDA APHIS：乳製品與蛋製品規定）",
+   "url": "https://www.aphis.usda.gov/traveling-with-ag-products/milk-dairy-eggs",
+   "official": true,
+   "quotes": [
+    "Commercially packaged and labeled, cooked, shelf-stable, fully finished food items from affected countries that are in unopened packages are allowed.",
+    "Moon cakes containing egg or egg yolk that appear “thoroughly cooked throughout” are allowed."
+   ]
+  },
+  {
+   "id": "aphis-fruit",
+   "name": "美國農業部動植物衛生檢驗署（USDA APHIS：蔬果規定）",
+   "url": "https://www.aphis.usda.gov/traveling-with-ag-products/fruits-vegetables",
+   "official": true,
+   "quotes": [
+    "This includes fresh fruits or vegetables given to you on your airplane or cruise ship."
+   ]
+  },
+  {
+   "id": "cbp-ge-elig",
+   "name": "美國海關及邊境保衛局（CBP：Global Entry 申請資格）",
+   "url": "https://www.cbp.gov/travel/trusted-traveler-programs/global-entry/eligibility",
+   "official": true,
+   "quotes": [
+    "Have been found in violation of any customs, immigration or agriculture regulations or laws in any country;"
    ]
   }
  ],

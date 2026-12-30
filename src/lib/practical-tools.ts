@@ -59,10 +59,10 @@ export const practical = {
     guides: ['newborn-checklist', 'parental-leave-allowance-2027'],
   },
   'rent-support': {
-    zh: ['2026 租金補貼資格與金額試算', '按租屋地、平均所得及家庭條件，核對 115 年度一般方案的級距與加碼上限。'],
+    zh: ['2027 租金補貼資格與金額試算', '按租屋地、平均所得及家庭條件，核對 116 年度一般方案的級距與加碼上限。'],
     en: [
-      '2026 Taiwan rent subsidy estimator',
-      'Check income and rent limits, household tiers and supplements under the 2026 general rules.',
+      '2027 Taiwan rent subsidy estimator',
+      'Check income and rent limits, household tiers and supplements under the 2027 general rules.',
     ],
     guides: ['rent-subsidy-how-to'],
   },

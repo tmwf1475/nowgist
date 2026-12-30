@@ -1,12 +1,12 @@
 {
- "source": "fbcb948d65c3d31d",
+ "source": "dc9692044dddad1f",
  "text": [
   "Unpaid Overtime & Comp-Time Traps in Taiwan: Payout Multipliers, Art. 84-1 Filing, and Timecard Proof",
   "Employers cannot force comp time over overtime pay (fines up to NT$1,000,000); unused comp time converts to cash at the original multiplier (4/3 or 1.34x, and 5/3 or 1.67x), and Art. 84-1 exempt status requires all 3 steps including local approval.",
   "Overtime pay is the legal default; comp time applies only when the worker chooses it and the employer agrees. Mandating comp-time-only violates LSA Article 24 and incurs a NT$20,000 to NT$1,000,000 fine.",
   "Comp time accrues 1:1 by hours worked and expires no later than the agreed annual-leave year-end; unclaimed hours at expiry or termination must be paid at the original overtime day's multiplier (e.g., 4/3x or 5/3x), never 1x or forfeited.",
   "Exemption under LSA Article 84-1 requires 3 cumulative elements: an MOL-designated occupation, a written agreement, and filing/approval with the local labor authority. Without local approval (Constitutional Interpretation No. 726), full overtime pay still applies.",
-  "Employers must keep daily attendance logs to the minute for 5 years (NT$90,000 to NT$450,000 fine for violations) and pay fractional hours such as 20/60 hour; in comp-time disputes, the employer bears the burden of proof.",
+  "Employers must record attendance daily to the minute and keep it for 5 years, and even 20 minutes of overtime is paid pro rata as 20/60 of an hour. Failing to keep or retain records carries a fine of NT$90,000 to NT$450,000; not recording to the minute or refusing a copy carries NT$20,000 to NT$1,000,000. In disputes over comp time, the burden of proof is on the employer.",
   "Four Legal Rules on Overtime Comp Time: Worker Choice and Original Multiplier Cash-Out",
   "Under LSA Article 32-1 and MOL guidance, paying overtime under Article 24 is the employer's primary duty; comp time is strictly the worker's option after overtime occurs, and employers may not pre-mandate comp-time-only policies.",
   "Comp-Time Stage",
@@ -32,7 +32,7 @@
   "3. Local labor authority approval: filed with the city/county labor bureau of the employer's headquarters. Without approval, Interpretation No. 726 holds that standard 8h/day, 40h/week limits and Article 24 overtime pay apply in full.",
   "Even with valid Article 84-1 approval, hours are not unlimited and pay is not flat: if agreed normal hours exceed 40/week, minimum wage must increase proportionally above NT$30,900 in 2027, and hours beyond the agreed normal schedule still earn Article 24 overtime pay.",
   "How to Document Unpaid Overtime When Forced to Clock Out Early",
-  "Under LSA Article 30(5)-(6) and Article 79(2), employers must keep minute-by-minute attendance records for 5 years and provide copies upon request (fines of NT$90,000 to NT$450,000 for noncompliance). Common abuses include forcing workers to clock out before finishing work or claiming unapproved overtime is unpaid.",
+  "Under Article 30, paragraphs 5 and 6 of the Labor Standards Act, employers must keep attendance records for 5 years, record attendance daily to the minute, and may not refuse a worker's request for a copy. Failing to keep or retain the records carries a fine of NT$90,000 to NT$450,000 under Article 79, paragraph 2; not recording to the minute or refusing a copy carries NT$20,000 to NT$1,000,000 under paragraph 1. In practice, companies often ask staff to \"clock out on time and then stay on\", or argue that \"overtime not requested in advance does not count\".",
   "Keep task assignment proof: screenshots of after-hours chat messages, emails, or urgent assignments show work performed under employer direction.",
   "Save digital timestamps: computer login/logout logs, badge access, POS logs, or file modification timestamps corroborate actual departure times.",
   "Request your attendance copy and save refusal messages: request your log copy under Article 30(6), keep written refusals of overtime claims, and file for mediation or inspection via 1955 or the local labor bureau.",

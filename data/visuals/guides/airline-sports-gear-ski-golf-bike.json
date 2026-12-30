@@ -1,39 +1,39 @@
 {
- "source": "838e9968dfd323f4",
+ "source": "088a0cb61a462a5f",
  "visuals": [
   {
    "type": "compare",
    "zh": {
-    "title": "託運運動器材三道尺寸上限（公分）",
+    "title": "星宇託運行李三道尺寸線（公分）",
     "items": [
      [
       "標準免超尺寸線",
-      "長寬高合計 158 公分，超過可能收超尺寸費。"
+      "長寬高合計 158 公分；一般行李超過加收費用，運動器材 292 公分內免超尺寸費。"
      ],
      [
       "需事前通報線",
-      "合計 203 公分以上須起飛前 24 小時聯絡客服。"
+      "合計超過 203 公分須起飛前 24 小時聯絡客服；運動器材一律須事先申請。"
      ],
      [
       "客機託運上限線",
-      "合計 292 公分以上原則改走貨運（預先申請除外）。"
+      "合計超過 292 公分限走貨運（事先申請的運動器材除外）。"
      ]
     ]
    },
    "en": {
-    "title": "Three Linear Size Caps for Checked Sports Gear (cm)",
+    "title": "STARLUX checked baggage size lines (cm)",
     "items": [
      [
       "Standard size cap",
-      "158 cm total; larger bags may trigger oversize charges."
+      "158 cm total (L+W+H): ordinary bags pay beyond this; sporting gear pays no oversize fee up to 292 cm."
      ],
      [
       "Advance notice cap",
-      "Over 203 cm requires contacting support 24 hours ahead."
+      "Above 203 cm contact the airline 24 hours ahead; sporting gear always needs notice."
      ],
      [
       "Checked cargo cutoff",
-      "Over 292 cm typically ships as cargo unless pre-approved."
+      "Above 292 cm goes as cargo (except pre-approved sporting equipment)."
      ]
     ]
    },

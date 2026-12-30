@@ -1,5 +1,5 @@
 {
- "source": "2b5c75429ff90e0b",
+ "source": "ce18a9b7e844a439",
  "text": [
   "Local Currency vs. TWD Abroad: DCC Markup & 1.5% Foreign Transaction Fee Math",
   "Should you pay in TWD via Dynamic Currency Conversion (DCC) abroad or online? Compare FSC rules, Visa disclosure mandates, bank 1.5% fees, and refund risks.",
@@ -19,11 +19,11 @@
   "1.5% added (network fee + up to 0.5% issuer fee)",
   "Base NT$30,000 + NT$450 fee = approx. NT$30,450",
   "New Taiwan Dollar (DCC)",
-  "Merchant/acquirer rate plus DCC markup (commonly 3% to 10% depending on quote)",
+  "Converted by the overseas merchant or acquirer at its own rate plus a DCC markup (the markup depends on each merchant's quote)",
   "Still charged 1.5% if acquirer is overseas",
   "With a 5% DCC markup (NT$31,500) plus 1.5% fee (NT$473) = approx. NT$31,973 (NT$1,523 extra)",
   "FSC & Card Network Rules: 4 Disclosures You Must See",
-  "Under Article 6 of the FSC's standard credit card contract provisions, charges in non-USD areas must convert directly to TWD or the agreed foreign currency without double conversion through USD, and issuer fees above card network costs cannot exceed 0.5% per transaction.",
+  "Under Point 6 of the mandatory provisions of the FSC's standard credit card contract provisions, charges in non-USD areas must convert directly to TWD or the agreed foreign currency without double conversion through USD, and issuer fees above card network costs cannot exceed 0.5% per transaction.",
   "Show purchase/withdrawal amounts in both local and cardholder currencies with both currency symbols.",
   "Clearly display the exchange rate used for the currency conversion.",
   "Clearly disclose any additional fees or markup assessed.",

@@ -1,12 +1,12 @@
 {
- "source": "6a340b30f03ea8b8",
+ "source": "bc947f895aa7b16a",
  "text": [
   "Taiwan Employment Gold Card: Eligibility, 50% Tax Exemption, and Family Residency",
   "Guide to Taiwan's 12 Gold Card fields, 4-in-1 validity, the 5-year 50% tax break above NT$3,000,000, dependent residency, and parent visa extensions.",
   "Under the Foreign Professional Talent Act, the Employment Gold Card bundles 4 permits (work permit, resident visa, ARC, and re-entry permit) for 1 to 3 years, renewable for up to 3 years per extension.",
   "Amendments effective in 2026 expand foreign special professionals to 12 designated fields—technology, digital, economy, education, culture/arts, sports, finance, law, architecture/design, national defense, environment, and biotech—plus special case recognition.",
   "Qualifying first-time workers receive a 5-year tax break starting from the first tax year with 183+ days of stay and salary over NT$3,000,000: 50% of salary above NT$3,000,000 and overseas AMT income are tax-exempt.",
-  "Gold Card holders qualify for an APRC after 3 continuous years (averaging 183+ days/year), or 1 year if meeting MOI high-standard criteria; spouses and minor children get dependent residency with matching shortened APRC timelines.",
+  "Gold Card holders qualify for an APRC after 3 continuous years (averaging 183+ days/year), or after 1 year with at least NT$6,000,000 of domestic salary and professional-practice income in the most recent year; spouses and minor children get dependent residency with matching shortened APRC timelines.",
   "What Is the Employment Gold Card? 4-in-1 Permit and 12 Fields",
   "The Employment Gold Card is a personal work-and-residence permit for foreign special professionals. Holders do not need an employer sponsor first and may seek jobs, work, or switch employers freely within its 1-to-3-year validity. Under Article 4(2) of the amended Act effective January 1, 2026, special expertise spans 12 fields plus discretionary recognition.",
   "Dimension",
@@ -39,18 +39,18 @@
   "Work, NHI, and APRC Notes",
   "Spouse",
   "Eligible for dependent ARC; can extend residency alongside the cardholder for up to 1 year (6 months plus one 6-month extension)",
-  "Can apply directly to MOL for a work permit once holding a dependent ARC; joins NHI immediately without the 6-month wait",
+  "Can apply directly to MOL for a work permit once holding a dependent ARC; joins NHI without the 6-month wait only if the cardholder is employed in professional work (or qualifies for NHI as an employer or self-employed business owner)",
   "Minor children & adult children unable to self-care due to disability",
-  "Eligible for dependent ARC and exempt from the 6-month NHI waiting period",
+  "Eligible for dependent ARC; exempt from the 6-month NHI wait only when the cardholder is employed in professional work (or qualifies for NHI as an employer or self-employed business owner)",
   "Once parents hold APRC, adult children meeting birth-in-Taiwan or 10-year residency thresholds may apply directly to MOL for a work permit",
   "Lineal ascendants (parents, grandparents)",
   "Eligible for 1-year multi-entry 6-month visitor visa, extendable in Taiwan up to 1 year total without leaving",
   "May extend further in Taiwan beyond the 1-year cap if covered by medical and full hospitalization insurance for the stay",
-  "Beyond immediate NHI coverage for cardholders and dependent spouses/children, the 2026 amendments extend Taiwan's New Labor Pension scheme (at least 6% monthly employer contribution) to all employed foreign professionals without requiring an APRC.",
+  "The waiver of the 6-month NHI wait applies only when the cardholder is employed in professional work or qualifies for NHI as an employer or self-employed business owner (for the cardholder, spouse and children alike); it does not apply while still job-seeking. Separately, the 2026 amendments extend Taiwan's New Labor Pension scheme (at least 6% monthly employer contribution) to employed foreign professionals without requiring an APRC.",
   "Fast-Track APRC for Gold Card Holders and Dependents",
   "Standard APRC applications require 5 continuous years of residency, but Article 18 shortens this for Gold Card holders, and Taiwan master's or doctoral degrees can further reduce the required years.",
   "Standard Gold Card route: 3 continuous years of legal residency averaging 183+ days/year, meeting adult age, clean record, self-sufficiency, and national interest rules (apply within 2 years of completion).",
-  "1-year express APRC: Holders meeting MOI-announced high-bar criteria (such as qualifying annual income) may apply after 1 year of legal residency with 183+ days in Taiwan.",
+  "1-year express APRC: Holders meeting the MOI condition (domestic salary and professional-practice income of at least NT$6,000,000 in the most recent year) may apply after 1 year of legal residency with 183+ days in Taiwan, provided they also meet the basic requirements above (adult, clean record and so on).",
   "Degree credit: Special professionals may deduct 2 years for a Taiwan PhD or 1 year for a Taiwan master's degree (non-cumulative).",
   "Dependent fast-track: Once the holder obtains an APRC, dependent spouses and eligible children qualify after 3 continuous years (or 1 year with 183+ days under the 1-year route) without financial proof; avoid staying abroad 5+ years continuously to keep APRC validity.",
   "Must Gold Card holders live in Taiwan 183 days every year, or will the card be revoked?",
@@ -63,6 +63,7 @@
   "Yes. Parents entering on a 1-year multi-entry 6-month visitor visa can extend in Taiwan up to 1 year without departing, and with valid medical and full hospitalization insurance covering their stay, they can apply for further in-Taiwan extensions beyond the 1-year cap.",
   "Laws & Regulations Database: Act for the Recruitment and Employment of Foreign Professionals",
   "Laws & Regulations Database: Regulations Governing Reduction and Exemption of Income Tax of Foreign Special Professionals",
-  "Taiwan Employment Gold Card Office: Qualifications (12 Fields)"
+  "Taiwan Employment Gold Card Office: Qualifications (12 Fields)",
+  "Ministry of the Interior: conditions for Foreign Special Professionals to apply for permanent residency"
  ]
 }

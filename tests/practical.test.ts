@@ -32,11 +32,23 @@ it('finds the lunar new year bridge and rejects reversed dates', () => {
   expect(leaveOptions(1, '2027-01-03', '2027-01-01')).toEqual([]);
 });
 it('treats rent cap as inclusive and income limit as exclusive; uses highest supplement', () => {
-  const check = (rent: number, income: number) => rentSupport(0, rent, income, 3, 38, 'mid', true, false, true, 2);
-  expect(check(55000, 61136)).toMatchObject({ amount: 12800, tier: 1 });
+  const check = (rent: number, income: number) =>
+    rentSupport(0, rent, income, 3, 38, 'mid', true, false, 1, 2, false);
+  expect(check(55000, 72603)).toMatchObject({ amount: 12800, tier: 1 });
   expect(check(55001, 0)?.amount).toBeNull();
-  expect(check(5000, 61137)?.amount).toBeNull();
+  expect(check(5000, 72604)?.amount).toBeNull();
   expect(check(5000, 0)?.amount).toBe(5000);
+});
+it('applies the 2027 income limits and marriage or newborn multipliers', () => {
+  const run = (members: number, newlywed: number, children: number, newborn: boolean, income = 0) =>
+    rentSupport(0, 50000, income, members, 38, 'none', false, false, newlywed, children, newborn);
+  expect(run(1, 0, 0, false, 62231)?.amount).toBe(3000);
+  expect(run(1, 0, 0, false, 62232)?.amount).toBeNull();
+  expect(run(2, 1, 0, false, 72603)).toMatchObject({ incomeMax: 72604, multiplier: 1.3 });
+  expect(run(2, 2, 0, false)?.multiplier).toBe(1.5);
+  expect([1, 2, 3, 4].map((n) => run(6, 0, n, false)?.multiplier)).toEqual([1.4, 1.6, 1.8, 2]);
+  expect([1, 2, 3, 4].map((n) => run(6, 0, n, true)?.multiplier)).toEqual([2, 2.5, 3, 3.5]);
+  expect(run(2, 0, 0, true)).toBeNull();
 });
 it('keeps recurring grants separate', () => {
   expect(familyBudget('taipei', 2, true, 'home', 3)).toMatchObject({ once: 145000, monthly: 7000 });

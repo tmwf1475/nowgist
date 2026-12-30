@@ -1,5 +1,5 @@
 {
- "source": "2f91239b4de4d253",
+ "source": "b13910fe7f6f08b6",
  "text": [
   "Should You Notarize a Rental Lease? Direct Enforcement Benefits, Fee Split Rules, and Eviction Conditions",
   "Learn how lease notarization and direct enforcement clauses work, how notary fees are calculated and split, and when eviction, rent, or deposit claims skip court.",
@@ -46,7 +46,7 @@
   "NT$7,500",
   "Sample calculation: for NT$20,000/month rent over 1 year (NT$240,000 total) and 2 months' deposit (NT$40,000), if the assessed building value is NT$220,000 (lower than total rent), the base amount is NT$240,000 + NT$40,000 = NT$280,000. That falls in the over-NT$200,000 to NT$500,000 bracket (base fee NT$2,000), and adding 1/2 for direct enforcement brings the fee to NT$3,000 (plus NT$2 for the request form). Under Mandatory Provisions Art. 7(2), no law forces either party alone to pay; parties commonly split it 50/50 (NT$1,500 each) or assign it to the requesting party.",
   "What Documents Are Required for Court or Private Lease Notarization?",
-  "Many landlords fear notarization triggers automatic tax audits, yet notary files are retained for evidentiary records rather than routine tax filing. Moreover, in social housing subleasing programs, subleases must be notarized and qualify for fee grants, while waiving notarization in agency-managed leases requires stating the reason and forfeits the grant. For standard private leases, prepare these items to finish within 1 hour:",
+  "Notarization does not change the landlord’s duty to report rental income: under Article 30 of the Tax Collection Act, tax authorities investigating tax matters may require relevant agencies to produce documents, so do not assume a notarized lease will never be checked. Also, in social housing subleasing programs, subleases must be notarized and qualify for fee grants, while waiving notarization in agency-managed leases requires stating the reason and forfeits the grant. For standard private leases, prepare these items:",
   "Original national IDs and personal seals for both parties (and any guarantor); if a company or legal entity, bring corporate registration records, representative ID, and company/representative seals.",
   "The landlord must bring property ownership proof (such as the building title deed original and 1 copy) and the latest 1-period property tax bill original and 1 copy to verify assessed tax value.",
   "Bring at least 3 completed copies of the residential lease (or buy printed forms at the notary office for NT$3 per 3 copies) plus 1 notarization request form (NT$2).",
@@ -60,6 +60,7 @@
   "Judicial Yuan: How to Notarize a Residential Lease Contract",
   "Ministry of the Interior: Mandatory and Prohibited Provisions of Standard Residential Leases (Items 7, 16, and 21)",
   "Laws & Regulations Database: Civil Code (Articles 425 and 440)",
-  "MOI Real Estate Information Platform: Social Housing Subleasing Q&A (Landlord Q11)"
+  "MOI Real Estate Information Platform: Social Housing Subleasing Q&A (Landlord Q11)",
+  "Laws and Regulations Database: Tax Collection Act (Article 30)"
  ]
 }

@@ -1,5 +1,5 @@
 {
- "source": "6669a2975bdd3bcf",
+ "source": "0865e6ae8eb049cf",
  "visuals": [
   {
    "type": "timeline",
@@ -12,7 +12,7 @@
      ],
      [
       "延誤晚於 4 小時",
-      "2026 年 4 月新版不便險起賠門檻，定額單次上限 NT$6,000"
+      "2026 年 4 月新版不便險起賠門檻，定額一次式上限 NT$6,000、累進式 NT$12,000"
      ],
      [
       "延誤逾 5 小時",
@@ -29,7 +29,7 @@
      ],
      [
       "Over 4 hours late",
-      "April 2026 insurance payout trigger; fixed single payout capped at NT$6,000"
+      "April 2026 insurance payout trigger; fixed payout capped at NT$6,000 (single) or NT$12,000 (tiered)"
      ],
      [
       "Over 5 hours late",

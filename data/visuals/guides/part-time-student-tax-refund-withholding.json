@@ -1,5 +1,5 @@
 {
- "source": "f11f7298d1e1bf0c",
+ "source": "6d4263f0099bc479",
  "visuals": [
   {
    "type": "compare",
@@ -59,7 +59,7 @@
      ],
      [
       "比對父母列報扶養",
-      "試算學生單報 46.4 萬免稅 vs. 父母加計 25,000 元學費扣除"
+      "試算學生單報 46.4 萬免稅 vs. 父母多減 10.1 萬免稅額與 25,000 元學費"
      ],
      [
       "單報並填本人帳戶",
@@ -76,7 +76,7 @@
      ],
      [
       "Compare with parents",
-      "Test student NT$464,000 buffer vs. parents' NT$25,000 tuition"
+      "Student alone (NT$464,000 tax-free) vs. parents' NT$101,000 exemption + NT$25,000 tuition"
      ],
      [
       "File & set bank account",

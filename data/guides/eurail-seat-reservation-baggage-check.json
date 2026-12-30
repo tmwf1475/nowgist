@@ -1,15 +1,15 @@
 {
  "slug": "eurail-seat-reservation-baggage-check",
  "title": "歐洲跨國火車（歐鐵 Eurail / 歐洲之星）強制訂位費、行李尺寸與安檢通關時間",
- "description": "買了歐鐵 Eurail 通行證就能直接上車嗎？整理 Eurostar、TGV、Frecciarossa 與德國 ICE 最新強制訂位費與 €2 預訂手續費、歐洲之星 30 分鐘報到門檻與 85 cm 行李規範。",
+ "description": "買了歐鐵 Eurail 通行證就能直接上車嗎？整理 Eurostar、TGV、Frecciarossa 與德國 ICE 最新強制訂位費與 €2 預訂手續費、歐洲之星建議到站時間與 85／75 cm 行李規範。",
  "region": "歐洲",
  "topic": "transport",
  "checked": "2026-12-30",
  "summary": [
   "持歐鐵／Interrail 通行證搭乘絕大多數歐洲高速列車與跨國列車仍須額外購買座位預訂，透過官方預訂系統下單每名乘客每段列車另加收 €2 預訂手續費（booking fee）。",
   "依 Eurail 官方最新訂位費表：倫敦往返巴黎／布魯塞爾 Eurostar 強制訂位費為 Standard €35、Plus €40（倫敦—阿姆斯特丹為 €35／€43），巴黎—里昂—馬賽 TGV 為 €10／€20，義大利 Frecciarossa 國內段為 €10／€13。",
-  "德國 ICE 平日多為選配訂位（€5.50／€6.90），但官方明訂每年 6 月 26 日至 8 月 31 日期間搭乘阿姆斯特丹往返法蘭克福或柏林之 ICE 國際線改為「強制訂位」。",
-  "搭乘往返倫敦之歐洲之星（Eurostar）須經過英法／申根邊境查驗與行李安檢，官方提醒務必提前至少 30 分鐘抵達車站辦理登車程序，且隨車行李通常限 2 件大行李（最長邊 85 cm）加 1 件隨身手提包。"
+  "德國 ICE 平時多為選配訂位（€5.50／€6.90），但官方明訂每年 6 月 26 日至 8 月 31 日期間搭乘阿姆斯特丹往返法蘭克福或柏林之 ICE 國際線改為「強制訂位」。",
+  "歐洲之星（Eurostar）標準艙閘門在發車前 30 分鐘關閉，但官方建議往返倫敦者提早到站（倫敦約 75 分鐘、巴黎 75～90 分鐘）；大人限 2 件行李加 1 件手提小包，往返倫敦路線最長 85 cm，其他路線 75 cm。"
  ],
  "sections": [
   {
@@ -76,7 +76,7 @@
    "blocks": [
     {
      "type": "p",
-     "text": "不同於申根區內火車「發車前 2 分鐘直接上車」的乘車習慣，往返英國倫敦聖潘克拉斯（St Pancras）與巴黎北站、布魯塞爾或阿姆斯特丹的 Eurostar 必須經過安檢與邊境證照查驗。",
+     "text": "不同於多數歐洲火車可臨發車才上車，往返英國倫敦聖潘克拉斯（St Pancras）與巴黎北站、布魯塞爾或阿姆斯特丹的 Eurostar 必須經過安檢與邊境證照查驗。",
      "sources": [
       "eurail-lon-par"
      ]
@@ -84,11 +84,13 @@
     {
      "type": "list",
      "items": [
-      "提前至少 30 分鐘到站：Eurail 倫敦—巴黎路線指南明確指出，搭乘 Eurostar 最晚須於開車前 30 分鐘抵達車站辦理登車與邊檢安檢手續（旺季與週末建議預留更多排隊時間），逾期閘門關閉即無法登車。",
-      "一般行李額度（2 件大件＋手提）：Eurail 官方車上設施說明 Eurostar 提供每人 2 件行李加上 1 件手提行李額度；依 Eurostar 行李協助中心規範，每件標準大件行李最長邊不得超過 85 cm。",
+      "照建議時間到站，不是壓線到：Standard／Plus 閘門在發車前 30 分鐘關閉（Premier 為 15 分鐘）；歐洲之星建議往返倫敦時，倫敦提前 75 分鐘、巴黎 75～90 分鐘、布魯塞爾 45～60 分鐘到站，車票上會顯示最新建議時間。",
+      "一般行李額度（大人 2 件＋手提）：Standard／Plus 每位大人 2 件行李加 1 件手提小包（兒童 1 件加 1 件）；往返倫敦路線每件最長 85 cm，其他路線（如巴黎—布魯塞爾）最長 75 cm。",
       "預留搶票期：Eurostar 給通行證旅客的專屬配額有限，官方建議提前 2 至 3 個月完成預訂。"
      ],
      "sources": [
+      "es-arrive",
+      "es-luggage",
       "eurail-lon-par",
       "eurail-intl"
      ]
@@ -132,9 +134,9 @@
   },
   {
    "q": "搭 Eurostar 帶 29 吋大型行李箱會超過 85 cm 限制嗎？",
-   "a": "大多數 28～29 吋標準行李箱含輪子高度約 75～80 cm，仍在 85 cm 上限內；但若為 30 吋以上超大箱、硬殼樂器盒或超過 85 cm 的運動器材，即屬於超大件行李，無法直接隨一般 2 件額度攜帶上車。",
+   "a": "往返倫敦路線上限 85 cm，多數 28～29 吋行李箱含輪子約 75～80 cm，通常可帶；但不經倫敦的路線上限只有 75 cm，同一只箱子就可能超過，出發前請實量含輪子與把手的長度。",
    "sources": [
-    "eurail-lon-par"
+    "es-luggage"
    ]
   }
  ],
@@ -174,6 +176,24 @@
     "You need to turn up at the railway station 30 minutes in advance, for boarding procedures.",
     "We recommend reserving your seat 2 to 3 months in advance.",
     "A generous 2 bag luggage allowance, plus hand luggage"
+   ]
+  },
+  {
+   "id": "es-luggage",
+   "name": "Eurostar 官網：行李額度與尺寸限制",
+   "url": "https://www.eurostar.com/uk-en/travel-info/travel-planning/luggage",
+   "official": true,
+   "quotes": [
+    "Size limits depend on your route. On routes to and from London, you can bring a bag up to a maximum length of 85cm, and on all other routes, 75cm."
+   ]
+  },
+  {
+   "id": "es-arrive",
+   "name": "Eurostar 官網：建議到站時間與閘門關閉時間",
+   "url": "https://www.eurostar.com/uk-en/travel-info/your-trip/check-in",
+   "official": true,
+   "quotes": [
+    "Please arrive at the recommended time and not just before the ticket gates close."
    ]
   }
  ],

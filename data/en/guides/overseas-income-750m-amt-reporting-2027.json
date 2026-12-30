@@ -1,5 +1,5 @@
 {
- "source": "26aa8bc362ea40d2",
+ "source": "a77025ac44b5767f",
  "text": [
   "Must Overseas Income Over NT$1,000,000 Be Reported? 2027 AMT NT$7,500,000 Exemption, Offshore Funds & Sub-Brokerage Tax",
   "Guide to Taiwan's NT$1,000,000 overseas income reporting rule and NT$7,500,000 AMT threshold for 2027, covering sub-brokerage US stocks, FX conversion, cost proof, and loss offsets.",
@@ -29,15 +29,15 @@
   "Domestic sub-brokerage or foreign brokers: Capital gains from selling US stocks or offshore-domiciled ETFs (such as US or Irish ETFs), plus their dividends and bond interest, are overseas income.",
   "Offshore funds and foreign policies: Distributions and redemption gains from funds domiciled abroad are overseas income; Taiwan-issued ETFs holding foreign assets follow their distribution vouchers to split domestic and overseas components.",
   "Mainland China income distinction: Under cross-strait rules, Mainland China-source income is not overseas income, does not enjoy the NT$1,000,000 or NT$7,500,000 thresholds, and must be reported directly in regular gross income.",
-  "Watch combined items: Net regular income, specified insurance payouts, unlisted stock gains, non-cash donations, and dividends taxed separately at 28% are all added into basic income—so overseas income just above NT$1,000,000 plus NT$6,600,000 of net domestic income can push you past NT$7,500,000.",
+  "Other add-backs: net taxable income, specified insurance payouts, gains on unlisted shares, non-cash donations and dividends taxed separately at 28% all count toward basic income, so even overseas income just over NT$1,000,000 can push you past NT$7,500,000 if domestic net income is already NT$6,600,000.",
   "How Income Is Calculated: FX Rates, Cost Proof, and the 20% Deemed-Gain Risk",
   "Foreign-currency overseas income is converted to TWD using the average of Bank of Taiwan's closing spot buying and selling rates on the payment date (unless a fund trust agreement specifies a conversion rate). For purchased securities or funds, taxable gain equals sale proceeds minus original acquisition cost and transaction fees.",
   "Without original cost proof, securities and other property are generally assessed at 20% of gross sale proceeds—but if the tax office obtains records showing actual profit exceeded 20%, it will assess the higher actual gain, so keep purchase statements and wire records.",
   "Can Overseas Losses Offset Gains? Two Limits and Foreign Tax Credits",
   "Same-category offset only: Overseas property transaction losses can only be deducted from same-year overseas property transaction gains, never against overseas dividends or interest.",
   "No carryforward: Unused overseas property transaction losses cannot carry forward to future years, unlike domestic property losses which carry forward for 3 years.",
-  "Foreign tax credit cap: Income tax paid abroad (such as 30% US dividend withholding) may be credited up to the extra basic tax caused by adding overseas income, provided you submit same-year foreign tax certificates authenticated by an ROC overseas mission.",
-  "Self-reporting duty: Pre-loaded tax inquiry data generally omits overseas income; taxpayers must compile broker and bank statements and file proactively to avoid back taxes and penalties of up to 2 times the underpaid tax.",
+  "Foreign tax credit limit: income tax paid in the source country (for example, tax withheld on US dividends) can be credited, with that year's tax payment certificate issued by the source-country tax authority, up to the extra basic tax caused by adding the overseas income. The statute also requires verification by an ROC mission or similar body, but under a 2017 MOF order it may be omitted once the source-country tax authority's certificate is submitted; you must still be able to prove payment if investigated.",
+  "Declare it yourself: the tax office data download generally does not include overseas income, so gather annual statements from brokers and banks. Under-reporting on a filed basic income return is fined up to 2 times the tax evaded; failing to calculate and file at all means paying the tax plus a fine of up to 3 times that amount.",
   "If I leave US broker profits abroad without wiring them back to Taiwan, do they count toward the NT$1,000,000 limit?",
   "Yes. Overseas income is recognized in the year a trade gain is realized or a dividend or interest is paid, regardless of whether funds are remitted to Taiwan; if household totals reach NT$1,000,000, it must be included.",
   "Do unrealized paper gains over NT$1,000,000 on US stocks need to be reported?",
@@ -48,6 +48,7 @@
   "Ministry of Finance: Announcement of 2027 (ROC 116) Income Tax and Basic Income Tax Exemptions, Deductions & Brackets",
   "eTax Portal, Ministry of Finance: Individual Basic Income Tax Guide",
   "Taipei National Tax Bureau, MOF: Guidelines on Including Non-ROC and HK/Macau Income in Individual Basic Income",
-  "Taipei National Tax Bureau, MOF: Overseas Property Transaction Losses Can Only Offset Same-Year Overseas Property Gains"
+  "Taipei National Tax Bureau, MOF: Overseas Property Transaction Losses Can Only Offset Same-Year Overseas Property Gains",
+  "MOF law database: documents required for foreign tax credits (Order Tai-Cai-Shui No. 10604544060)"
  ]
 }

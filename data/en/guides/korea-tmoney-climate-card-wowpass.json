@@ -1,10 +1,10 @@
 {
- "source": "e6a0ecbfba439a02",
+ "source": "ec2d5bf4ea7c1aa9",
  "text": [
   "Seoul Transit Cards: T-money vs. Climate Card Short-Term Pass vs. WOWPASS Break-Even Guide",
   "Compare T-money, Seoul Climate Card short-term passes (1/2/3/5/7-day), and WOWPASS: card fees, top-up caps, refund rules, September/October 2026 coverage limits, and break-even rides.",
   "In September 2026, Seoul's 30-day Climate Card merged into Climate Pass (Everyone's Card) for residents, while tourist short-term passes (1-day 5,000 / 2-day 8,000 / 3-day 10,000 / 5-day 15,000 / 7-day 20,000 KRW) remain active with coverage limited to Seoul plus Incheon Airport exits from October 1.",
-  "With adult Seoul subway base fares at 1,550 KRW (buses 1,400 KRW), a 1-day short-term pass breaks even at 4 subway rides and a 3-day pass at 7 rides (excluding the 3,000 KRW card); T-money fits trips into Gyeonggi or frequent transfers.",
+  "With adult Seoul subway base fares at 1,550 KRW (buses 1,500 KRW), a 1-day short-term pass breaks even at 4 subway rides and a 3-day pass at 7 rides (excluding the 3,000 KRW card); T-money fits trips into Gyeonggi or frequent transfers.",
   "T-money card fees are non-refundable and convenience store balance refunds charge 500 KRW (up to 20,000 KRW at GS25/7-Eleven, 30,000 KRW at CU/emart24); WOWPASS pairs cashless shopping with a separate T-money wallet and 100,000 KRW max kiosk cash withdrawals (1,000 KRW fee).",
   "2026 Update: 30-Day Climate Card Replaced, Tourist Short-Term Passes Stay",
   "On September 1, 2026, Seoul merged the 30-day Climate Card with the national Everyone's Card (K-Pass) into Climate Pass; prepaid 30-day reloads ended August 31 and postpaid cards became standard transit cards on October 1. Because Climate Pass requires a Korean resident or alien registration number, short-term visitors still use 1-, 2-, 3-, 5-, and 7-day Climate Card passes.",
@@ -17,10 +17,10 @@
   "Card Price",
   "Approx. 3,000-5,000 KRW (non-refundable)",
   "3,000 KRW card + pass fare (card non-refundable)",
-  "Approx. 5,000 KRW (5,500 KRW airport pickup kit)",
+  "6,000 won issuance/registration fee (about 5,500 won if pre-booked or in an airport package), non-refundable",
   "Top-Up & Currency",
   "KRW cash top-up up to 500,000 KRW per card",
-  "Load 1/2/3/5/7-day pass at subway kiosks (active same day)",
+  "Load 1/2/3/5/7-day passes at station machines (start the same day); physical cards are paid with cash or a Korean domestic card",
   "Kiosks take 16 currencies or app card top-ups; T-money balance loaded separately",
   "Coverage",
   "Nationwide subways, buses, taxis, and convenience stores",
@@ -30,9 +30,9 @@
   "500 KRW fee; up to 30,000 KRW at CU/emart24, up to 20,000 KRW at GS25/7-Eleven",
   "No refund for unused days once loaded and activated",
   "Withdraw WOWPASS balance at kiosks (max 100,000 KRW, 1,000 KRW fee); T-money balance follows store refund limits",
-  "If you hold two T-money cards and one has under 20,000 KRW, you can combine balances free at Seoul subway customer centers, GS25, or Tmoney Town so you pay the 500 KRW fee once; balances over 30,000 KRW require subway service centers or Tmoney Town.",
+  "If you hold two T-money cards and the one you are moving money from has less than 20,000 won, you can combine balances for free at a Seoul subway customer service centre, GS25 or Tmoney Town before refunding, so the 500 won fee is charged only once; balances over 30,000 won must go to a subway customer service centre or Tmoney headquarters. VISITKOREA notes that refunds over 50,000 won are only possible at Tmoney Town near Seoul Station.",
   "Climate Card Short-Term Pass Prices & 2026 Break-Even Math",
-  "Adult Seoul subway base fares are 1,550 KRW by card (1,650 KRW cash) and Seoul bus fares are 1,400 KRW. Below is the break-even subway ride count at 1,550 KRW with and without the 3,000 KRW card cost:",
+  "The adult card fare for a single Seoul subway ride is 1,550 won (1,650 won cash), and the adult card base fare on Seoul trunk and branch buses is 1,500 won. The table below uses the 1,550 won subway base fare and lists the minimum rides to break even, counting only the pass fee and also counting the 3,000 won blank card:",
   "Pass Option",
   "Pass Fare",
   "Break-Even Rides (Pass Only)",
@@ -69,9 +69,12 @@
   "CU and emart24 refund balances up to 30,000 KRW (under 20,000 KRW at GS25, up to 20,000 KRW at 7-Eleven) in cash minus a 500 KRW fee; card cost is non-refundable, so spend tiny leftover balances on snacks.",
   "Seoul Metropolitan Government (September 2026 Climate Pass Transition & Short-Term Pass Notice)",
   "Seoul Metropolitan Government Policy Archive (Climate Card Short-Term Passes & Coverage)",
-  "Seoul Metropolitan Government Subway Fare Information (2026 Guidebook)",
+  "Seoul Metropolitan Government: subway fare information",
   "Tmoney Official Guide (Physical Card Refund Locations & Fees)",
   "WOWPASS Official English Guide",
-  "Korea Tourism Organization VISITKOREA (Transportation Cards)"
+  "Korea Tourism Organization VISITKOREA (Transportation Cards)",
+  "VISITSEOUL Official Travel Guide: Subway and Bus Base Fares",
+  "WOWPASS Official FAQ (Issuance and Service Fees)",
+  "Seoul Metropolitan Government: Current Climate Card Short-Term Pass Page"
  ]
 }

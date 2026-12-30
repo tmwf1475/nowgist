@@ -1,5 +1,5 @@
 {
- "source": "5c81c17774b54857",
+ "source": "4f0f562233ee6ee9",
  "visuals": [
   {
    "type": "compare",
@@ -16,7 +16,7 @@
      ],
      [
       "企業減工時：每日減 1 小時",
-      "適用 12 歲以下且須雇主同意；政府補助企業最高 4 萬 5,000 元"
+      "薪資照給版限 12 歲以下且須雇主同意；未滿 3 歲另可依法無薪減時"
      ]
     ]
    },
@@ -33,7 +33,7 @@
      ],
      [
       "Reduced Hours: 1 hr less/day",
-      "For kids 12 & under with employer consent; up to NT$45,000 subsidy"
+      "Paid: kids 12 & under, needs consent. Under 3: unpaid legal right"
      ]
     ]
    }
@@ -53,7 +53,7 @@
      ],
      [
       "確認無薪才申請 80% 津貼",
-      "60% 就保＋20% 補助合併核發；雙親領滿 6 個月可各再領 3 個月"
+      "60% 就保＋符合資格者 20% 補助；雙親領滿 6 個月可各再領 3 個月"
      ]
     ]
    },
@@ -70,7 +70,7 @@
      ],
      [
       "Claim 80% allowance if unpaid",
-      "60% EI + 20% subsidy paid together; 6 months each unlocks 3 more"
+      "60% EI + 20% subsidy if eligible; 6 months each unlocks 3 more"
      ]
     ]
    }

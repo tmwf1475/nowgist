@@ -1,5 +1,5 @@
 {
- "source": "b826c3fc56fd7f90",
+ "source": "2dd8d277403bf906",
  "text": [
   "2027 Taiwan NHI Copayment Fee Table: Outpatient, ER, Chronic Refills & Inpatient Caps",
   "Complete 2027 NHI copayment schedule across clinics, district, regional, and medical centers for visits, drugs, chronic refills, and ER, plus 2027 inpatient caps (NT$63,000 / NT$105,000).",
@@ -46,7 +46,7 @@
   "Exempt from 1st fill onward",
   "Deemed-referral follow-ups: The 1st follow-up within 1 month after outpatient/ER surgery or hospital discharge—and within 6 weeks after childbirth—counts as a referral when certified by the hospital (e.g., NT$170 instead of NT$420 at a Medical Center).",
   "Rehab & TCM traumatology: NT$50 per session from the 2nd visit in the same course (excluding 'moderate-complex' and 'complex' physical therapy).",
-  "Statutory exemptions remain intact: Catastrophic illness, childbirth, mountain/offshore island care, low-income households, veterans, children under 3, police/fire/coast guard/military, PCB-oil victims, and alternative service draftees remain exempt.",
+  "Statutory exemptions remain intact: Catastrophic illness, childbirth, mountain/offshore island care, low-income households, non-employed veterans and their survivors, children under 3, police/fire/coast guard/military, PCB-oil victims, and alternative service draftees remain exempt.",
   "2027 (ROC 116) Inpatient Copayment Cap Increase: NT$63,000 & NT$105,000",
   "Under the NHI Enforcement Rules, inpatient copayment caps track DGBAS per-capita national income: 6% per stay for the same illness and 10% annually across all stays. MOHW raised both caps effective January 1, 2027 (ROC 116), compared with 2026 standards:",
   "Year & Effective Period",
@@ -78,6 +78,7 @@
   "MOHW News: Simplified Application for Annual Inpatient Copayment Excess Refunds",
   "CNA: MOHW 2027 New Year Measures (Inpatient Copayment Cap Increase)",
   "UDN: MOHW Raises 2027 Inpatient Copayment Caps",
-  "Storm Media: 2026 NHI Inpatient Copayment Caps & Refund Deadline"
+  "Storm Media: 2026 NHI Inpatient Copayment Caps & Refund Deadline",
+  "Ministry of Health and Welfare release: new NHI copayments take effect on July 1"
  ]
 }

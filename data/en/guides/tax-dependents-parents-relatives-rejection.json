@@ -1,9 +1,9 @@
 {
- "source": "e63c81897f82199e",
+ "source": "f7a33965902ccc50",
  "text": [
   "Claiming Parents, Siblings & Nieces/Nephews as Tax Dependents: Rejection Rules, Student Status & Duplicate Claims",
   "Avoid tax audit rejections when claiming parents, adult children/siblings aged 18+, or nieces and nephews: formal student status, incapacity proof, cohabitation rules, and duplicate-claim tie-breakers.",
-  "When claiming parents under 60 or adult dependents for incapacity, low income under the basic living expense (NT$213,000 in ROC 114; NT$220,000 in ROC 115) applies only to lineal ascendants; others need disability, medical, LTC, or guardianship proof.",
+  "For relatives claimed as unable to earn a living, a lineal ascendant under 60 can qualify with income for the year no higher than the basic living expense per person (NT$213,000 for ROC 114, NT$220,000 for ROC 115); adult children, siblings and other relatives need a disability certificate, a medical diagnosis, MOHW disability eligibility or a guardianship declaration.",
   "Claiming adult children or siblings aged 18+ as students requires formal academic enrollment (day/night programs, Open University, military academies, study abroad); cram schools, summer courses, and teacher prep classes are rejected.",
   "Claiming nieces, nephews, grandchildren, uncles, or aunts requires mutual statutory support duties and permanent shared-household cohabitation under the Civil Code—remittances without living together commonly trigger back taxes.",
   "For same-household other relatives, attach a household registry or ID copy; for cohabiting relatives registered elsewhere, attach a support affidavit signed by the dependent or their guardian.",
@@ -39,7 +39,7 @@
   "Many filers assume sending tuition or living money qualifies a niece, nephew, or uncle. Under Civil Code Articles 1114(4) and 1123(3), the dependent must share a permanent household with you ('cohabiting as one family') plus receive actual support—voluntary financial aid without shared living fails.",
   "Household registration is not decisive: actual shared living matters. Non-registered cohabitants can submit a signed support affidavit from the dependent or guardian backed by utility bills, school mailing addresses, or transfer records.",
   "Close scrutiny when biological parents earn income: if a niece or nephew's parents hold steady jobs, examiners demand strong proof of shared residence before allowing an aunt or uncle to claim them.",
-  "No child-specific special deductions: other relatives grant only the personal exemption—preschool and college tuition special deductions apply strictly to the taxpayer's own children.",
+  "Know the limits of special deductions: nieces, nephews or grandchildren generally give you only the personal exemption, as the preschool and tuition deductions are for the taxpayer's children. Exceptions: a court-appointed, registered guardian claiming a ward, or a grandparent supporting a grandchild whose parents are both dead, missing, serving long sentences or stripped of parental rights, may take both.",
   "Duplicate Claims for Parents or Children: Statutory Tie-Breaker Order",
   "When siblings double-claim parents or separated parents double-claim a child, the tax bureau disallows the duplicate according to two MOF priority rankings:",
   "Priority Tier",
@@ -72,6 +72,8 @@
   "MOF Laws System: Duplicate Claim Rules for Children",
   "Laws & Regulations Database (ROC): Civil Code Article 1114",
   "Laws & Regulations Database (ROC): Civil Code Article 1123",
-  "Taipei National Taxation Bureau: ROC 115 Income Tax Exemptions & Deductions"
+  "Taipei National Taxation Bureau: ROC 115 Income Tax Exemptions & Deductions",
+  "MOF law database: tuition and preschool deductions for dependent grandchildren (Order Tai-Cai-Shui No. 10704567670)",
+  "MOF release (Kaohsiung Tax Bureau): tuition and preschool deductions for wards"
  ]
 }

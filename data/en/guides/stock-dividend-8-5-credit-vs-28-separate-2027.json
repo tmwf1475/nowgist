@@ -1,5 +1,5 @@
 {
- "source": "4ea4a2192af09f9b",
+ "source": "08b3f0d39afe0b0f",
  "text": [
   "2027 Dividend Tax: 8.5% Combined Credit vs. 28% Separate Tax & the NT$940,000 Cap Breakeven",
   "Using 2027 filing figures (ROC 115 / 2026 and ROC 116 / 2027 tax years: NT$101,000 exemption and 5%-40% brackets), compare Taiwan's 8.5% dividend credit (NT$80,000 cap / ~NT$940,000 dividends) vs. 28% separate tax.",
@@ -30,8 +30,8 @@
   "31.5% (already above 28% up to NT$940,000)",
   "Usually 28% separate, but check deductions & AMT",
   "2027 Worked Examples: Small-Investor Refund vs. 30% Bracket Crossover",
-  "For May 2027 filing (2026 tax year, identical to 2027 tax-year amounts), a single employee has a NT$101,000 exemption, NT$136,000 standard deduction, and NT$227,000 salary deduction, totaling NT$464,000. With NT$700,000 salary and NT$300,000 dividends (NT$1,000,000 gross, NT$536,000 net at 5% = NT$26,800 tax), subtracting the 8.5% credit of NT$25,500 leaves only NT$1,300 due; if dividends are within NT$500,000 and net income is zero or small at 5%, excess credit is refunded.",
-  "For an investor already in the 30% bracket (net income over NT$2,770,000), the first NT$941,176 of dividends face an effective 21.5% rate (30% - 8.5%), still below 28%. Separate taxation only wins when dividends far exceed NT$940,000 enough that the 2% savings above the cap (30% vs. 28%) outweighs the lost NT$80,000 credit—several million TWD in dividends—whereas in the 40% bracket, a 12% gap per dollar makes 28% favorable much sooner.",
+  "Example for the May 2027 filing of ROC 115 income (ROC 116 amounts are the same): a single salaried filer has a NT$101,000 exemption, NT$136,000 standard deduction and NT$227,000 salary deduction, NT$464,000 in all. With NT$700,000 salary and NT$300,000 in Taiwan dividends, net income is NT$1,000,000 minus NT$464,000 = NT$536,000 (5% bracket, tax NT$26,800); after the NT$25,500 (8.5%) dividend credit only NT$1,300 is due. If the credit exceeds the tax, the unused part is refunded.",
+  "In the 30% bracket (net income over NT$2,770,000), the first NT$941,176 of dividends taxed jointly carries an effective marginal rate of about 30% - 8.5% = 21.5%, still below 28%. Separate 28% taxation wins only when dividends are so far above NT$940,000 that the 2-point saving on the excess makes up for the NT$80,000 credit given up, which within the 30% bracket takes several million in dividends. If net income before dividends is already in the 40% bracket, joint taxation is still 31.5% after the 8.5% credit, above 28%, so 28% separate taxation usually costs less at any dividend amount (still check deduction eligibility and basic income).",
   "Two Hidden Traps Before Picking 28% Separate Taxation",
   "Under Article 17 exclusion rules, choosing 28% separate dividend taxation bars your household from claiming both the long-term care deduction and the NT$180,000 housing rent special deduction—losing those deductions can easily outweigh any dividend tax savings.",
   "28% dividends add back into AMT: Separate-tax dividends must be included in individual basic income; combined with overseas income or unlisted stock gains, they can push basic income above NT$7,500,000.",
@@ -39,11 +39,12 @@
   "Check all combinations for spouses: Even when spouses split salary or non-salary tax calculations, dividends use one household-wide choice (8.5% or 28%), so test all 3 filing methods x 2 dividend options in e-filing software.",
   "If I am in the 20% bracket and receive NT$1,500,000 in dividends (above the NT$940,000 cap), should I switch to 28% separate tax?",
   "Do not rush to pick 28%. Even above NT$941,176, dividends staying in the 20% bracket are taxed at 20% rather than 28% while keeping the NT$80,000 credit; 8.5% combined taxation remains cheaper unless dividends push substantial income into the 30% or 40% brackets.",
-  "Can a retiree with NT$0 taxable net income who receives NT$400,000 in Taiwan dividends file to get a refund?",
-  "Yes, by filing a return proactively. NT$400,000 in dividends yields an 8.5% credit of NT$34,000 against NT$0 regular tax, which is refundable under the Income Tax Act—but you must file to claim it.",
+  "Can a retiree with no job and no other income get a refund on NT$400,000 of Taiwan dividends?",
+  "Yes, but you need to file. For a single filer under 70 using the standard deduction: net income is NT$400,000 - NT$101,000 exemption - NT$136,000 = NT$163,000, taxed at 5% = NT$8,150; the 8.5% dividend credit is NT$34,000, so NT$25,850 is refunded. Without a return you do not get the refund.",
   "Laws & Regulations Database of the ROC: Income Tax Act",
   "Ministry of Finance: Announcement of 2026 (ROC 115) Income Tax Exemptions, Deductions & Brackets",
   "Ministry of Finance: Announcement of 2027 (ROC 116) Income Tax & Basic Income Tax Amounts",
-  "eTax Portal, Ministry of Finance: Individual Basic Income Tax Guide"
+  "eTax Portal, Ministry of Finance: Individual Basic Income Tax Guide",
+  "National Taxation Bureau of Taipei: ROC 115 exemptions and deductions"
  ]
 }

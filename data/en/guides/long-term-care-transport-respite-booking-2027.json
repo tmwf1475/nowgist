@@ -1,10 +1,10 @@
 {
- "source": "e908e84b60ba4d2c",
+ "source": "1fa37d0f4120469f",
  "text": [
   "Booking Taiwan LTC Transport & Respite Care (2027): Per-Trip Fares, Rural Surcharges & Annual Respite Days",
   "Covers Taiwan LTC Level 2–8 medical transport (DA01) vs. community shuttles (BD03), taxi multipliers and carpool discounts, plus booking and annual day limits for respite codes GA03–GA09.",
   "LTC transport splits into two codes: DA01 for clinic/rehab rides (separate monthly quota of NT$1,680–NT$2,400, often priced at 1.2x taxi rates) and BD03 for daycare/community shuttles (deducted from Bucket 1, NT$115 general or NT$140 Indigenous/island areas).",
-  "DA01 typically requires booking at least 1 day ahead (Taipei opens slots 14 days out Monday–Saturday), and carpooling reduces fares to 66%.",
+  "DA01 booking and shared-ride rules are set by each local government: for example, Taipei requires booking at least 1 day ahead (Monday to Saturday it opens rides 14 days out), and Taipei and Taichung charge shared rides at 66% of the fare.",
   "Annual respite quotas (GA03–GA09) depend on CMS level: Levels 2–6 receive NT$32,340/year (14 residential respite days or 84 home respite hours), while Levels 7–8 receive NT$48,510/year (21 residential days or 126 home hours).",
   "Indigenous and offshore island areas add 20% to respite payment rates; home, community, and residential respite can be mixed and booked through your Unit A case manager.",
   "Medical Transport (DA01) vs. Community Shuttle (BD03)",
@@ -19,7 +19,7 @@
   "Dedicated monthly transport quota of NT$1,680 to NT$2,400 across 4 area tiers",
   "Uses Bucket 1 Care & Professional Services monthly quota (NT$10,020 to NT$36,180)",
   "2027 Fare Rules",
-  "Set by each municipality, commonly 1.2x daytime taxi meter rate; carpooling is billed at 66%",
+  "Set by each local government; e.g. Taipei and Taichung general areas charge 1.2x the taxi rate, with shared rides at 66%",
   "NT$115/trip in general areas or NT$140 in Indigenous/island areas (within 10 km; excess distance self-paid)",
   "Copay Reference",
   "Varies by zone and class (e.g., Zone 1: 0%, 10%, 30%; Zone 2: 0%, 9%, 27%)",
@@ -66,13 +66,16 @@
   "Should I book DA01 or BD03 for clinic visits and rehab?",
   "Use DA01 for round trips to hospitals or clinics for appointments, rehab, or dialysis (deducted from the dedicated transport bucket); use BD03 for trips to daycare centers, dementia hubs, or neighborhood stations (deducted from Bucket 1).",
   "How late can I book a DA01 ride, and can a family member ride along?",
-  "Most municipalities require booking at least 1 day ahead, though booking 14 days out when slots open is safest for busy clinic hours. Companions are allowed: Taipei requires one for Level 7+ or under-18 riders, and Taichung lets the first companion ride free.",
+  "It depends on your city or county. Taipei, for example, requires booking at least 1 day ahead and opens rides 14 days out, so book popular medical time slots as soon as they open. Companion rules are also local: Taipei requires a companion for riders at Level 7 or above or under 18, and Taichung does not charge for the 1st companion.",
   "If we do not use all 14 days of residential respite, can the remaining annual balance pay for home respite?",
   "Yes. Residential (GA05), in-home (GA09), and community/daycare respite codes (GA03, GA04, GA06, GA07) share one annual dollar quota, so any unused balance can be reallocated within the same benefit year through your Unit A case manager.",
   "MOHW LTC Portal: Transportation Services",
   "MOHW LTC Portal: Respite Services",
   "Taipei Dept. of Social Welfare: LTC Transportation Service Guide",
   "Taichung Public Health Bureau: LTC Transport Fee Standard (DA01)",
-  "VGHTPE Suao Branch: LTC Fee & Copay Schedule (Schedules D/G)"
+  "Laws & Regulations Database: LTC Payment Regulations, Appendix 2 (benefit quotas by level)",
+  "Laws & Regulations Database: LTC Payment Regulations, Appendix 4 (care packages and prices)",
+  "Laws & Regulations Database: LTC Payment Regulations, Appendix 5 (copay rates)",
+  "Laws & Regulations Database: LTC Application and Payment Regulations (Articles 11 and 12)"
  ]
 }

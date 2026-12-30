@@ -7,7 +7,7 @@
  "checked": "2026-12-30",
  "summary": [
   "2026 年 9 月起首爾月票型氣候同行卡已整併轉型為居民適用的「Climate Pass（Everyone's Card）」，但外國旅客常用的短期券（1 日 5,000、2 日 8,000、3 日 10,000、5 日 15,000、7 日 20,000 韓元）繼續販售，10 月 1 日起路線限縮為首爾市內與仁川機場下車。",
-  "首爾地鐵成人刷卡單趟基本車資為 1,550 韓元（公車 1,400 韓元），短期氣候同行卡不含 3,000 韓元空卡成本時，1 日券搭 4 趟地鐵即回本，3 日券需搭 7 趟以上；跨市（京畿道、水原等）或頻繁換乘公車地鐵享轉乘優惠者，用 T-money 更彈性。",
+  "首爾地鐵成人刷卡單趟基本車資為 1,550 韓元（市內幹線／支線公車 1,500 韓元），短期氣候同行卡不含 3,000 韓元空卡成本時，1 日券搭 4 趟地鐵即回本，3 日券需搭 7 趟以上；跨市（京畿道、水原等）或頻繁換乘公車地鐵享轉乘優惠者，用 T-money 更彈性。",
   "T-money 空卡費不退，便利商店退款手續費每筆 500 韓元（GS25 限 20,000 韓元以下、7-Eleven 限 20,000 韓元以內、CU 與 emart24 限 30,000 韓元以內）；WOWPASS 整合外幣換匯消費卡與獨立的 T-money 交通餘額，機台提領韓元現金每次上限 100,000 韓元且收 1,000 韓元手續費。"
  ],
  "sections": [
@@ -47,12 +47,12 @@
        "空卡售價",
        "約 3,000–5,000 韓元（不退費）",
        "空卡 3,000 韓元＋指定天數券（不退卡費）",
-       "約 5,000 韓元（機場套組約 5,500 韓元）"
+       "約 6,000 韓元發卡登記費（官方網站預訂或機場套組約 5,500 韓元），不退費"
       ],
       [
        "儲值與幣別",
        "韓元現金儲值，單卡上限 500,000 韓元",
-       "地鐵站儲值機購買 1/2/3/5/7 日券（限當日啟用）",
+       "地鐵站儲值機購買 1/2/3/5/7 日券（限當日啟用）；實體卡以現金或韓國國內卡付款",
        "機台支援 16 種外幣或 App 刷卡儲值；T-money 交通額度須另行儲值"
       ],
       [
@@ -72,14 +72,17 @@
       "visitkorea-cards",
       "seoul-climate-archive",
       "tmoney-refund",
-      "wowpass"
+      "wowpass",
+      "wowpass-faq",
+      "seoul-climate-page"
      ]
     },
     {
      "type": "p",
-     "text": "若同時持有兩張餘額未滿 20,000 韓元的 T-money 卡，可至首爾地鐵顧客服務中心、GS25 或 Tmoney Town 免費合併餘額再辦理退款，就能只被扣一次 500 韓元手續費；餘額超過 30,000 韓元則須前往地鐵顧客服務中心或 Tmoney 總部辦理。",
+     "text": "若持有兩張 T-money 卡，且要轉出的那張餘額未滿 20,000 韓元，可至首爾地鐵顧客服務中心、GS25 或 Tmoney Town 免費合併餘額再辦理退款，就能只被扣一次 500 韓元手續費；餘額超過 30,000 韓元則須前往地鐵顧客服務中心或 Tmoney 總部辦理（VISITKOREA 指出超過 50,000 韓元僅能在首爾站附近的 Tmoney Town 辦理）。",
      "sources": [
-      "tmoney-refund"
+      "tmoney-refund",
+      "visitkorea-cards"
      ]
     }
    ]
@@ -89,8 +92,9 @@
    "blocks": [
     {
      "type": "p",
-     "text": "首爾地鐵成人交通卡基本單程票價為 1,550 韓元（現金單程 1,650 韓元），首爾市內公車成人基本車資為 1,400 韓元。下表以地鐵基本車資 1,550 韓元計算，分別列出「僅計入票券儲值費」與「計入 3,000 韓元空卡費」的回本最低搭乘次數：",
+     "text": "首爾地鐵成人交通卡基本單程票價為 1,550 韓元（現金單程 1,650 韓元），首爾市內幹線／支線公車成人刷卡基本車資為 1,500 韓元。下表以地鐵基本車資 1,550 韓元計算，分別列出「僅計入票券儲值費」與「計入 3,000 韓元空卡費」的回本最低搭乘次數：",
      "sources": [
+      "visitseoul",
       "seoul-subway",
       "seoul-climate-archive"
      ]
@@ -213,11 +217,11 @@
   },
   {
    "id": "seoul-subway",
-   "name": "首爾市政府地鐵票價資訊（2026 修訂版指南）",
+   "name": "首爾市政府地鐵票價資訊",
    "url": "https://english.seoul.go.kr/policy/transportation/modes-of-transport/subway/",
    "official": true,
    "quotes": [
-    "Fare hike from ₩1,250 to ₩1,400 effective as of Sat, Oct. 7."
+    "Subway fares (as of Sat, Jun. 28, 2025)"
    ]
   },
   {
@@ -246,7 +250,35 @@
    "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=140663",
    "official": true,
    "quotes": [
-    "Tmoney cards can be reloaded at subway ticket machines up to 500,000 won."
+    "Reloadable through subway ticket vending machines inside subway stations (Reload amount limited to 500,000 won max.)"
+   ]
+  },
+  {
+   "id": "visitseoul",
+   "name": "首爾官方觀光網 VISITSEOUL：地鐵與公車基本車資",
+   "url": "https://english.visitseoul.net/getting-around-seoul/1184",
+   "official": true,
+   "quotes": [
+    "Base fare 1,550 won",
+    "Base fare 1,500 won"
+   ]
+  },
+  {
+   "id": "wowpass-faq",
+   "name": "WOWPASS 官方常見問答（發卡與手續費）",
+   "url": "https://wowpass.oopy.io/en",
+   "official": true,
+   "quotes": [
+    "First membership registration fee: 6,000 KRW"
+   ]
+  },
+  {
+   "id": "seoul-climate-page",
+   "name": "首爾市政府 Climate Card 短期券現行頁面",
+   "url": "https://english.seoul.go.kr/policy/transportation/climate-card/",
+   "official": true,
+   "quotes": [
+    "Payment method : cash, domestic credit/debit card (corporate card not accepted)"
    ]
   }
  ],

@@ -1,14 +1,14 @@
 {
  "slug": "southeast-asia-visas",
  "title": "新加坡、馬來西亞、菲律賓、越南、印尼官方入境卡與電子簽：何時填、免費網址一次看",
- "description": "一次核對東南亞 5 國免費官方入境卡（SGAC、MDAC、eTravel）與越南電子簽（25／50 美元）、印尼落地簽／e-VOA（50 萬印尼盾）填寫時機與官方網址，避開付費代辦假網站。",
+ "description": "一次核對東南亞 5 國官方入境申報（SGAC、MDAC、eTravel、All Indonesia 等）、越南電子簽（25／50 美元）與印尼落地簽（50 萬印尼盾）的時機與網址，避開付費代辦假網站。",
  "region": "東南亞",
  "topic": "entry",
- "checked": "2026-12-29",
+ "checked": "2026-12-30",
  "summary": [
   "免簽停留：新加坡、馬來西亞、泰國 30 天；汶萊 14 天；菲律賓免簽 14 天（至 2027 年 6 月 30 日）。",
-  "免費入境卡（切勿在付費代辦網站付款）：新加坡 SGAC、馬來西亞 MDAC（皆抵達前 3 天內），菲律賓 eTravel（抵達或離開前 72 小時內）。",
-  "越南須辦電子簽證（單次 25 美元、多次 50 美元，最長 90 天，僅認 evisa.gov.vn）。",
+  "免費入境卡（切勿在付費代辦網站付款）：新加坡 SGAC、馬來西亞 MDAC、印尼 All Indonesia（皆抵達前 3 天內），菲律賓 eTravel（抵達或離開前 72 小時內）。2027 年 1 月 1 日起 MDAC 改經 MyNIISe App 或 NIISe 入口網申報，並增加健康申報。",
+  "越南須辦電子簽證（單次 25 美元、多次 50 美元，最長 90 天，僅認 evisa.gov.vn；富國島另有 30 天免簽例外）；另有抵達前 3 天內的入境前資料申報，目前鼓勵填寫、非強制。",
   "印尼落地簽或電子落地簽（evisa.imigrasi.go.id）費用 500,000 印尼盾，自入境日起停留 30 天。"
  ],
  "sections": [
@@ -33,8 +33,8 @@
       [
        "馬來西亞",
        "免簽 30 天",
-       "抵達前 3 天內填寫 MDAC",
-       "imigresen-online.imi.gov.my/mdac/main"
+       "抵達前 3 天內填寫 MDAC（2027 年起含健康申報）",
+       "imigresen-online.imi.gov.my/mdac/main（2027 年起也可用 MyNIISe App）"
       ],
       [
        "菲律賓",
@@ -45,14 +45,14 @@
       [
        "越南",
        "電子簽證（最長 90 天）",
-       "出發前 3–7 個工作天申請（25／50 美元）",
-       "evisa.gov.vn"
+       "出發前 3–7 個工作天申請（25／50 美元）；入境前資料申報非強制",
+       "evisa.gov.vn；prearrival.immigration.gov.vn"
       ],
       [
        "印尼",
        "落地簽／電子落地簽 30 天",
-       "可線上先辦 e-VOA 或機場臨櫃辦（500,000 印尼盾）",
-       "evisa.imigrasi.go.id"
+       "可線上先辦 e-VOA 或機場臨櫃辦（500,000 印尼盾）；另填 All Indonesia",
+       "evisa.imigrasi.go.id；allindonesia.imigrasi.go.id"
       ],
       [
        "泰國",
@@ -79,7 +79,12 @@
       "kln",
       "ph",
       "evisa",
-      "img"
+      "img",
+      "imi",
+      "mps",
+      "pl",
+      "boca-id",
+      "boca-vn"
      ]
     },
     {
@@ -141,7 +146,27 @@
      "type": "p",
      "text": "電子簽證的效期必須比護照效期短至少 30 天，申請前先看護照到期日。",
      "sources": [
-      "faq"
+      "boca-vn"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "越南：入境前資料申報",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "越南出入境管理局自 2026 年 4 月起試辦入境前資料申報（PAI），涵蓋新山一、內排、峴港、金蘭、富國 5 個國際機場。抵達前 3 天內可到 prearrival.immigration.gov.vn 填寫並保存 QR Code；目前鼓勵填寫、非強制。",
+     "sources": [
+      "mps",
+      "pl"
+     ]
+    },
+    {
+     "type": "warn",
+     "text": "越南國會已於 2026 年 11 月 21 日同意蒐集外國人入境前資料，實施細節交由政府另定；出發前請再查是否已改為強制。",
+     "sources": [
+      "qh"
      ]
     }
    ]
@@ -183,6 +208,13 @@
      "sources": [
       "boca"
      ]
+    },
+    {
+     "type": "p",
+     "text": "簽證之外還要填「All Indonesia」入境整合申報（移民、海關、健康）：可在抵達前 3 天內到 allindonesia.imigrasi.go.id 填寫，保存 QR Code 供查驗。",
+     "sources": [
+      "boca-id"
+     ]
     }
    ]
   },
@@ -194,6 +226,14 @@
      "text": "所有入境馬來西亞的外國人，要在入境前 3 天內填寫 Malaysia Digital Arrival Card。",
      "sources": [
       "kln"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "2027 年 1 月 1 日起，MDAC 改經 MyNIISe 2.0 App（限晶片護照）或移民局 NIISe 入口網申報，分「旅行資料」與「健康申報」兩部分，仍須在抵達前 3 天內完成。",
+     "sources": [
+      "imi",
+      "bernama"
      ]
     },
     {
@@ -295,7 +335,7 @@
    "url": "https://www.boca.gov.tw/dl-4250-bc7da479a4d2418ab92b51a6dae38019.html",
    "official": true,
    "quotes": [
-    "更新日期：2026.12.11",
+    "更新日期：2026.12.17",
     "新加坡 Singapore 30",
     "馬來西亞 Malaysia 30 天",
     "泰國 Thailand 30 天",
@@ -322,18 +362,12 @@
    "url": "https://evisa.gov.vn/",
    "official": true,
    "quotes": [
-    "Viet Nam e-Visa is valid for a maximum of 90 days",
-    "25 USD for a single-entry visa / 50 USD for a multiple-entry visa",
+    "Vietnam e-Visa is valid for maximum of 90 days, single or multiple entry.",
+    "E-visa fee: Visa is valid once",
+    "25 USD",
+    "Visa is valid multiple times",
+    "50 USD",
     "non-refundable in case the visa is not granted"
-   ]
-  },
-  {
-   "id": "faq",
-   "name": "越南電子簽證官方網站：常見問答",
-   "url": "https://evisa.gov.vn/faq",
-   "official": true,
-   "quotes": [
-    "the validity of the electronic visa must be at least 30 day"
    ]
   },
   {
@@ -385,10 +419,82 @@
     "It is an offence to submit a false declaration",
     "if you are arriving in Singapore on 30 June"
    ]
+  },
+  {
+   "id": "boca-vn",
+   "name": "外交部領事事務局：越南簽證及入境須知",
+   "url": "https://www.boca.gov.tw/sp-foof-countrycp-03-9-6b662-02-1.html",
+   "official": true,
+   "quotes": [
+    "簽證效期應短於護照或國際旅行文件效期至少30天。",
+    "國人以免簽證方式入境富國島者，原則上均應在免簽證停留期限30天內自富國島離境越南"
+   ]
+  },
+  {
+   "id": "mps",
+   "name": "越南公安部：出入境管理局啟用 PAI 系統公告",
+   "url": "https://bocongan.gov.vn/bai-viet/cuc-quan-ly-xuat-nhap-canh-trien-khai-he-thong-cung-cap-thong-tin-truoc-chuyen-di-pai-1778469461",
+   "official": true,
+   "quotes": [
+    "Từ ngày 15/4/2026, Cục Quản lý xuất nhập cảnh, Bộ Công an triển khai thí điểm",
+    "trong vòng 03 ngày trước khi nhập cảnh",
+    "(chưa bắt buộc)"
+   ]
+  },
+  {
+   "id": "pl",
+   "name": "越南法律報（Báo Pháp Luật）：公安部提案與試辦現況",
+   "url": "https://phapluatplus.baophapluat.vn/de-xuat-nguoi-nuoc-ngoai-khai-bao-thong-tin-truoc-khi-nhap-canh-viet-nam.html",
+   "official": false,
+   "quotes": [
+    "Việc triển khai được thực hiện theo hướng khuyến khích, không bắt buộc",
+    "gồm: Tân Sơn Nhất, Nội Bài, Đà Nẵng, Cam Ranh và Phú Quốc"
+   ]
+  },
+  {
+   "id": "qh",
+   "name": "LuatVietnam：越南國會第 64/2026/QH16 號決議",
+   "url": "https://luatvietnam.vn/tin-van-ban-moi/quoc-hoi-dong-y-thu-thap-thong-tin-nguoi-nuoc-ngoai-truoc-khi-nhap-canh-viet-nam-186-116483-article.html",
+   "official": false,
+   "quotes": [
+    "thông qua ngày 21/11/2026",
+    "Đồng ý thực hiện thu thập thông tin của người nước ngoài trước khi nhập cảnh Việt Nam"
+   ]
+  },
+  {
+   "id": "boca-id",
+   "name": "外交部領事事務局：印尼簽證及入境須知",
+   "url": "https://www.boca.gov.tw/sp-foof-countrycp-03-12-c23b0-02-1.html",
+   "official": true,
+   "quotes": [
+    "外籍旅客可於抵達印尼3日前上網填報，完成填寫後，請備妥系統產出之QR code，以供入境時查驗。",
+    "停留天數30天，可申請延長乙次。"
+   ]
+  },
+  {
+   "id": "imi",
+   "name": "馬來西亞移民局公告：2027 年起 MDAC 申報",
+   "url": "https://www.imi.gov.my/index.php/pengumuman/malaysia-digital-arrival-card-mdac-2/",
+   "official": true,
+   "quotes": [
+    "PELAKSANAN PENGISIAN MALAYSIA DIGITAL ARRIVAL CARD(MDAC) BERMULA 1 JANUARI 2027"
+   ]
+  },
+  {
+   "id": "bernama",
+   "name": "馬來西亞國家新聞社 Bernama（內政部 MDAC 聲明）",
+   "url": "https://www.bernama.com/en/news.php?id=2648992",
+   "official": true,
+   "quotes": [
+    "will be carried out through the National Integrated Immigration System (MyNIISe) 2.0 application or the NIISe Portal beginning Jan 1, 2027.",
+    "the MDAC comprises two main components that must be completed before arrival in Malaysia, namely the Travel Information Declaration and the Health Declaration"
+   ]
   }
  ],
  "related": [
   "bali-rules",
-  "thailand-arrival-card"
+  "thailand-arrival-card",
+  "vietnam-evisa-rejection-fix",
+  "malaysia-mdac-indonesia-all-indonesia"
  ]
 }

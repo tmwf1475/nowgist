@@ -1,5 +1,5 @@
 {
- "source": "92f3774d36cc321d",
+ "source": "baab2cb3ce6b016c",
  "text": [
   "Tax on dividends and overseas income",
   "Choosing how dividends are taxed and when overseas income triggers the minimum tax.",
@@ -27,13 +27,15 @@
   "NT$1,000,000 or more: all of it goes into basic income.",
   "Basic income of NT$7,500,000 or less: no basic tax.",
   "Above NT$7,500,000: (basic income − NT$7,500,000) × 20%.",
-  "NT$7,500,000 is the current deduction; when indexed, follow the Ministry of Finance.",
+  "The NT$7,500,000 deduction and the NT$37,400,000 death-benefit exclusion are the current amounts; if they are indexed to prices, follow the Ministry of Finance announcement.",
   "Overseas income: Other amounts added back",
-  "Life and annuity insurance paid to a beneficiary other than the policyholder (death benefits up to NT$30,000,000 not counted).",
+  "Life and annuity insurance benefits where the beneficiary differs from the policyholder (death benefits of up to NT$37,400,000 per household a year are not counted).",
   "Gains on securities such as unlisted shares.",
   "Non-cash donations deducted on the return.",
+  "The total of dividends and earnings for which you chose separate taxation.",
   "Overseas income: Watch out",
-  "Foreign income tax is creditable with proof certified by a Taiwan mission or recognised body.",
+  "Foreign income tax already paid can be credited, up to a limit, with a tax payment certificate for the same year issued by the tax authority where the income arose.",
+  "The Act also asks for verification by an ROC mission or other approved body, but under a Ministry of Finance order of August 25, 2017, no verification is needed if you submit the certificate issued by the tax authority of the source country. Keep proof of payment in case the tax office investigates.",
   "Overseas income may not appear in the official data, so gather statements yourself.",
   "What if the credit is larger than the tax due?",
   "Under the Income Tax Act the credit can be refunded; you need to file.",
@@ -42,6 +44,7 @@
   "Laws and Regulations Database: Income Tax Act",
   "Laws and Regulations Database: National Health Insurance Act",
   "Laws and Regulations Database: Income Basic Tax Act",
-  "Ministry of Finance tax portal: the alternative minimum tax"
+  "Ministry of Finance tax portal: the alternative minimum tax",
+  "Ministry of Finance order Tai-Cai-Shui No. 10604544060 (August 25, 2017): documents for foreign tax credits"
  ]
 }

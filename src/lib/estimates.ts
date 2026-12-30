@@ -108,23 +108,27 @@ export function leaveOptions(budget: number, from: string, through: string) {
     .slice(0, 5);
 }
 
+// 116 (2027) programme year, for applications filed from 2027-01-01.
 export const regions = [
-  // income must be strictly below, rent may equal the ceiling, then levels 1/2/3.
-  [61137, 55000, 8000, 5000, 3000],
-  [50700, 45000, 5000, 4000, 2400],
-  [50700, 45000, 3600, 3200, 2000],
-  [50304, 45000, 5000, 4000, 2400],
-  [46545, 45000, 5000, 4000, 2400],
-  [48231, 45000, 5000, 4000, 2400],
-  [48231, 45000, 3600, 3200, 2000],
-  [46545, 40000, 4000, 3600, 2200],
-  [46545, 40000, 3600, 3200, 2000],
-  [48120, 40000, 4000, 3600, 2200],
-  [48120, 40000, 3600, 3200, 2000],
-  [43023, 39000, 3600, 3200, 2000],
-  [46545, 39000, 3600, 3200, 2000],
+  // [income limit, limit for newlyweds or households with minor children, rent ceiling, levels 1/2/3].
+  // Income must be strictly below the limit; rent may equal the ceiling.
+  [62232, 72604, 55000, 8000, 5000, 3000],
+  [53250, 62125, 45000, 5000, 4000, 2400],
+  [53250, 62125, 45000, 3600, 3200, 2000],
+  [51558, 60151, 45000, 5000, 4000, 2400],
+  [46545, 54303, 45000, 5000, 4000, 2400],
+  [49293, 57509, 45000, 5000, 4000, 2400],
+  [49293, 57509, 45000, 3600, 3200, 2000],
+  [46545, 54303, 40000, 4000, 3600, 2200],
+  [46545, 54303, 40000, 3600, 3200, 2000],
+  [50910, 59395, 40000, 4000, 3600, 2200],
+  [50910, 59395, 40000, 3600, 3200, 2000],
+  [45519, 53106, 39000, 3600, 3200, 2000],
+  [46545, 54303, 39000, 3600, 3200, 2000],
 ] as const;
 
+// newlywed: 0 no, 1 married by 2025-12-31, 2 married from 2026-01-01.
+// newborn: a child born on or after 2026-01-01.
 export function rentSupport(
   region: number,
   rent: number,
@@ -134,26 +138,36 @@ export function rentSupport(
   low: string,
   social: boolean,
   young: boolean,
-  newlywed: boolean,
+  newlywed: number,
   children: number,
+  newborn: boolean,
 ) {
   const row = regions[region];
-  if (!row || children >= members || (young && (age >= 40 || newlywed))) return null;
-  const [incomeMax, rentMax] = row;
+  if (!row || children >= members || (newborn && !children) || (young && (age >= 40 || newlywed))) return null;
+  const incomeMax = newlywed || children ? row[1] : row[0];
+  const rentMax = row[2];
   const tier =
     (low === 'low' && members >= 2) || (low === 'mid' && members >= 3)
       ? 1
       : members === 1 && age < 40 && low === 'none' && !social
         ? 3
         : 2;
+  // Multipliers in tenths. Only the highest one applies.
+  const childFactor = !children
+    ? 10
+    : !newborn
+      ? 12 + children * 2
+      : children <= 3
+        ? 15 + children * 5
+        : 30 + (children - 3) * 5;
   const factor = Math.max(
     young ? 12 : 10,
-    newlywed ? 13 : 10,
-    children ? 12 + children * 2 : 10,
+    newlywed === 2 ? 15 : newlywed ? 13 : 10,
+    childFactor,
     low !== 'none' ? 14 : 10,
     social ? 12 : 10,
   );
-  const ceiling = row[tier + 1]!;
+  const ceiling = row[tier + 2]!;
   const amount = income >= incomeMax || rent > rentMax ? null : Math.min(rent, (ceiling * factor) / 10);
   return { incomeMax, rentMax, tier, ceiling, multiplier: factor / 10, amount };
 }
