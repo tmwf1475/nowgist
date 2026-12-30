@@ -1,0 +1,215 @@
+{
+ "slug": "vietnam-evisa-rejection-fix",
+ "title": "越南電子簽證退件與補件怎麼辦？姓名順序、照片規格與 3 個工作天審核說明",
+ "description": "申請越南電子簽證（evisa.gov.vn）遇到補件通知（Amendment required）或退件怎麼處理？整理護照 ICAO 姓名順序、4x6 cm 白底證件照、資料頁裁切地雷與審核天數。",
+ "region": "東南亞",
+ "topic": "entry",
+ "checked": "2026-12-30",
+ "summary": [
+  "收到「Amendment required」（補件通知）時，可回官方網站 evisa.gov.vn 查詢並修正資料重新送出；若直接遭拒（Denial），線上刷卡的單次 25 美元或多次 50 美元規費依官方規定不予退費。",
+  "姓名須完全比照護照資料頁底部 ICAO 機讀碼大寫英文拼寫；台灣護照常見的「姓在前、逗號或連字號」若與表單欄位填反，可能導致登機受阻或海關拒絕入境。",
+  "大頭照須為近期 4x6 cm 正面脫帽無眼鏡、正式服裝、純白背景 JPG/JPEG 檔且小於 2MB；護照資料頁僅上傳 1 頁且四角完整、底部兩行 MRZ 機讀碼清楚可辨。",
+  "官方標準審核時間為 3 個工作天（駐越南代表處實務建議預留約 3 至 7 個工作天），核發後務必核對生效日期，未到生效日不得持憑入境。"
+ ],
+ "sections": [
+  {
+   "heading": "看到「Amendment required」跟「Denial」差在哪？補件與重辦判斷",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "透過越南公安部出入境管理局官網（evisa.gov.vn）送出申請後，查詢案件進度常見四種狀態：Processing（審核中）、Acceptance（核准）、Amendment required（須補件／代碼 YC_BS）與 Denial（拒簽）。",
+     "sources": [
+      "evisa"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "收到 Amendment required：代表申請案尚未被最終否決，可依系統顯示的補件原因，以申請代碼（App no.）、電子郵件與出生日期登入編輯並重新上傳文件或修改欄位，無須重新繳費。",
+      "收到 Denial 或核准後才發現資料打錯：已繳交的電子簽證費（單次入境 25 美元、多次入境 50 美元）透過官方支付閘道扣款後一律不退還；若核准頁上的姓名、生日或護照號碼有誤，只能重新付費申辦新簽證。"
+     ],
+     "sources": [
+      "evisa",
+      "teco-vn"
+     ]
+    },
+    {
+     "type": "warn",
+     "text": "駐越南台北經濟文化辦事處提醒，若電子簽證上的個人資料或效期與護照不符，越南海關依法可當場拒絕入境並遣返，請勿抱持僥倖心態搭機。",
+     "sources": [
+      "teco-vn"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "高頻退件地雷 1：台灣護照 ICAO 姓名順序與標點符號",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "台灣護照資料頁上的英文姓名通常寫為「WANG, XIAO-MING」，但系統要求比照資料頁最下方兩行機器可判讀區（ICAO 機讀碼）的大寫英文字母格式，不可輸入特殊符號或連字號以外的標點。",
+     "sources": [
+      "evisa"
+     ]
+    },
+    {
+     "type": "table",
+     "head": [
+      "比對項目",
+      "台灣護照常見寫法",
+      "evisa.gov.vn 填寫原則"
+     ],
+     "rows": [
+      [
+       "姓名欄位拆法",
+       "WANG, XIAO-MING",
+       "Surname 填 WANG；Given name 填 XIAO MING（依系統欄位分開且全大寫）"
+      ],
+      [
+       "全名欄位順序",
+       "機讀碼為 WANG<<XIAO<MING",
+       "若表單需填全名，依護照 ICAO 機讀碼顯示順序以純大寫英文字母填寫"
+      ],
+      [
+       "標點與特殊字元",
+       "含逗號「,」或連字號「-」",
+       "僅允許拉丁字母，去掉逗號，連字號依系統提示改為空格以免被判讀異常"
+      ]
+     ],
+     "sources": [
+      "evisa"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "高頻退件地雷 2：4x6 cm 大頭照與護照資料頁 MRZ 裁切",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "越南電子簽證系統內建自動影像偵測，上傳當下或人工複審時，只要偵測不到人臉、頭部歪斜、翻拍螢幕照片或護照底部 MRZ 機讀碼模糊，就會觸發錯誤提示或退件要求補件。",
+     "sources": [
+      "evisa"
+     ]
+    },
+    {
+     "type": "table",
+     "head": [
+      "上傳檔案",
+      "官方硬性規格",
+      "最常觸發退件／錯誤碼的原因"
+     ],
+     "rows": [
+      [
+       "個人肖像照",
+       "近期 4x6 cm、JPG/JPEG、小於 2MB、正面直視、純白背景、無帽無眼鏡、穿著端正",
+       "翻拍紙本照片或證件照（系統判為 fake face）、戴眼鏡反光、頭歪或解析度過低"
+      ],
+      [
+       "護照資料頁",
+       "僅上傳 1 頁含照片的資料頁、清晰、四角完整無缺角",
+       "手指遮到邊角、切掉最下方兩行 MRZ 機讀碼（觸發 NO MRZ 錯誤）、反光模糊"
+      ]
+     ],
+     "sources": [
+      "evisa"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "審核天數、生效日期與護照效期檢查",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "預留審核緩衝：官方表定標準處理時間為 3 個工作天（03 working days），越南旅遊局指南則列出 3 至 5 個工作天，駐越南代表處實務提醒約需 3 至 7 個工作天；遇補件會重新排審，建議最晚於出發前 2 週送件。",
+      "檢查護照餘額與簽證效期：電子簽證最長效期為 90 天，依規定護照效期必須比簽證到期日多出至少 30 天（實務搭機與一般入境建議護照效期維持 6 個月以上、至少 2 頁空白頁）。",
+      "核對核發日與生效日：簽證上分列「核發日期」與「生效日期」，務必確認「生效日期」早於或等於實際抵達越南當日，提前抵達會被視為簽證尚未生效而遭拒登機。"
+     ],
+     "ordered": true,
+     "sources": [
+      "evisa",
+      "boca-vn",
+      "vietnam-travel"
+     ]
+    }
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "越南電子簽證補件有規定幾天內一定要改完嗎？",
+   "a": "目前越南電子簽證官網（evisa.gov.vn）針對狀態為「Amendment required」的案件，並未公開明定統一的「3 天補件截止日」，但每次補件後仍需重新等候約 3 個工作天以上的審核流程，建議收到通知當日立即修正送出以免趕不上航班。",
+   "sources": [
+    "evisa"
+   ]
+  },
+  {
+   "q": "已經核准下載 PDF 了才發現名字多一個空格或生日錯一天，可以免費補件嗎？",
+   "a": "不行。案件進入 Acceptance（核准）後便無法再透過補件功能免費修改，已繳交的 25 美元（單次）或 50 美元（多次）規費也不予退還，必須重新送件繳費申請一份正確的電子簽證，否則海關可依法拒絕入境。",
+   "sources": [
+    "evisa",
+    "teco-vn"
+   ]
+  },
+  {
+   "q": "上傳護照資料頁時出現「No MRZ detected」怎麼辦？",
+   "a": "MRZ 是護照資料頁最底部的兩行英文與數字機讀碼。請重新平放拍攝或掃描整頁資料頁，確保四周留有完整邊框、無缺角、無手指遮擋且無反光，再以 JPG/JPEG 格式重新上傳。",
+   "sources": [
+    "evisa"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "evisa",
+   "name": "越南公安部出入境管理局電子簽證官網（evisa.gov.vn）",
+   "url": "https://evisa.gov.vn/",
+   "official": true,
+   "quotes": [
+    "Full name (as in passport data page ICAO lines; in capital letters)",
+    "The visa applicant's photo must be a recent 4x6 cm image in JPG or JPEG format, with a file size of less than 2MB. The photo should be a front-facing image with no hat, no glasses, in formal attire, and with a white background.",
+    "Only upload 1 passport data page, upload clear photos, no lost corners",
+    "The e-visa application fee is paid through the e-visa portal's e-payment gateway and is non-refundable in case the visa is not granted.",
+    "03 working days",
+    "Amendment required",
+    "No MRZ detected in the passport image. Your application may be rejected. Please upload another photo"
+   ]
+  },
+  {
+   "id": "teco-vn",
+   "name": "駐越南台北經濟文化辦事處（申請越南簽證注意事項）",
+   "url": "https://www.roc-taiwan.org/vn/post/27653.html",
+   "official": true,
+   "quotes": [
+    "國人收到電子簽證後務必再次核對資料是否正確。若簽證資訊有誤，越南海關依法可拒絕入境並遣返。"
+   ]
+  },
+  {
+   "id": "boca-vn",
+   "name": "外交部領事事務局（越南簽證及入境須知）",
+   "url": "https://www.boca.gov.tw/sp-foof-countrycp-03-9-6b662-02-1.html",
+   "official": true,
+   "quotes": [
+    "越南簽證分別載有「核發日期」與「生效日期」，須於簽證生效後始得持憑入境越南。",
+    "簽證效期應短於護照或國際旅行文件效期至少30天。"
+   ]
+  },
+  {
+   "id": "vietnam-travel",
+   "name": "越南國家旅遊局官方網站（Vietnam Visa Requirements）",
+   "url": "https://vietnam.travel/plan-your-trip/visa-requirements/",
+   "official": true,
+   "quotes": [
+    "All foreign travelers entering Vietnam must hold a passport valid for at least six (6) months beyond their date of entry, with at least two (2) blank pages remaining for entry and exit stamps.",
+    "Processing Time: 3 – 5 working days."
+   ]
+  }
+ ],
+ "related": [
+  "vietnam-phu-quoc-visa-free-transit",
+  "southeast-asia-visas",
+  "taiwan-passport"
+ ]
+}

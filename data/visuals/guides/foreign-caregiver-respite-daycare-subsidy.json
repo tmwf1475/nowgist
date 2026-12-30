@@ -1,0 +1,101 @@
+{
+ "source": "59b264c3f5377dc0",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "外看家庭喘息與短照年度額度（合計 52 日）",
+    "items": [
+     [
+      "第 2–6 級喘息額度",
+      "約可換機構喘息 14 日"
+     ],
+     [
+      "第 2–6 級短照額度",
+      "約可換機構短照 38 日"
+     ],
+     [
+      "第 7–8 級喘息額度",
+      "約可換機構喘息 21 日"
+     ],
+     [
+      "第 7–8 級短照額度",
+      "約可換機構短照 31 日"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Annual Respite & Short-Term Care Quotas (52 Days Total)",
+    "items": [
+     [
+      "Levels 2–6 Respite",
+      "Roughly 14 residential days"
+     ],
+     [
+      "Levels 2–6 Short-Term",
+      "Roughly 38 residential days"
+     ],
+     [
+      "Levels 7–8 Respite",
+      "Roughly 21 residential days"
+     ],
+     [
+      "Levels 7–8 Short-Term",
+      "Roughly 31 residential days"
+     ]
+    ]
+   },
+   "values": [
+    32340,
+    87780,
+    48510,
+    71610
+   ]
+  },
+  {
+   "type": "flow",
+   "zh": {
+    "title": "聘外看家庭申請長照四步驟",
+    "items": [
+     [
+      "打 1966 評估",
+      "確認達長照第 2 至 8 級"
+     ],
+     [
+      "平日搭 30% 額度",
+      "排入日照、專業服務與全額交通輔具"
+     ],
+     [
+      "休假用 52 日",
+      "提前預約喘息與短照替代人力"
+     ],
+     [
+      "空窗期附證明",
+      "失聯或離境期間享全額居家照顧"
+     ]
+    ]
+   },
+   "en": {
+    "title": "4-Step LTC Flow for Foreign-Caregiver Homes",
+    "items": [
+     [
+      "Call 1966",
+      "Confirm CMS Level 2 to 8 status"
+     ],
+     [
+      "Use 30% + Full",
+      "Book daycare/rehab plus full transport & devices"
+     ],
+     [
+      "52 Leave Days",
+      "Reserve respite & short-term care for days off"
+     ],
+     [
+      "Gap Coverage",
+      "Submit proof for 100% home care during gaps"
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "source": "5ef52972382a7134",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "虛擬資產、NFT 與外匯交易課稅規則對照",
+    "items": [
+     [
+      "境內加密貨幣買賣",
+      "併入綜所稅 5%–40%，虧損可延後 3 年扣抵"
+     ],
+     [
+      "境外交易所加密獲利",
+      "100 萬計入海外所得，逾 750 萬課 20% AMT"
+     ],
+     [
+      "外幣買賣匯差",
+      "屬財產交易所得，不能用 27 萬儲蓄扣除額"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Tax Rules Compared: Crypto, Offshore Trades & FX Gains",
+    "items": [
+     [
+      "Domestic crypto trades",
+      "5%-40% regular income tax; losses carry forward 3 years"
+     ],
+     [
+      "Offshore exchange gains",
+      "NT$1,000,000 overseas inclusion; 20% AMT above NT$7,500,000"
+     ],
+     [
+      "FX spread gains",
+      "Property transaction income; no NT$270,000 savings deduction"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "flow",
+   "zh": {
+    "title": "個人加密資產與匯差報稅準備步驟",
+    "items": [
+     [
+      "備齊成本證明",
+      "留存交易所 CSV、銀行入金水單與鏈上 TxHash"
+     ],
+     [
+      "區分境內或海外",
+      "確認為綜所稅或 100 萬／750 萬海外 AMT"
+     ],
+     [
+      "折算新台幣損益",
+      "外幣計價依台銀給付日即期買賣平均匯率折算"
+     ],
+     [
+      "核對虧損扣抵限額",
+      "國內可延 3 年，海外限同年度海外財產所得互抵"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Tax Prep Steps for Personal Crypto & FX Gains",
+    "items": [
+     [
+      "Keep cost records",
+      "Save exchange CSVs, bank wires & on-chain TxHashes"
+     ],
+     [
+      "Check sourcing",
+      "Route to regular tax or NT$1,000,000/NT$7,500,000 overseas AMT"
+     ],
+     [
+      "Convert to TWD",
+      "Use Bank of Taiwan spot mid-rate on payment date"
+     ],
+     [
+      "Apply loss limits",
+      "Domestic: 3-yr carryforward; overseas: same-year only"
+     ]
+    ]
+   }
+  }
+ ]
+}

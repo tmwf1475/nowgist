@@ -1,0 +1,83 @@
+{
+ "source": "7f861c09f67d745b",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "630 萬元房地產案例：生前贈與與死後繼承總稅負比較",
+    "items": [
+     [
+      "生前贈與移轉總稅負",
+      "土增稅 100 萬＋契稅 5 萬＋贈與稅 23 萬 1,000 元，當下支出 128 萬 1,000 元"
+     ],
+     [
+      "死後繼承移轉總稅負",
+      "免土增稅、免契稅，且免稅額與扣除額達 2,136 萬元，遺產稅為 0 元"
+     ]
+    ]
+   },
+   "en": {
+    "title": "NT$6,300,000 Property Case: Lifetime Gift vs. Inheritance Total Tax",
+    "items": [
+     [
+      "Lifetime gift upfront tax",
+      "LVIT NT$1,000,000 + Deed NT$50,000 + Gift tax NT$231,000 = NT$1,281,000"
+     ],
+     [
+      "Inheritance transfer tax",
+      "LVIT & Deed exempt; NT$21,360,000 deductions reduce estate tax to NT$0"
+     ]
+    ]
+   },
+   "values": [
+    1281000,
+    0
+   ]
+  },
+  {
+   "type": "flow",
+   "zh": {
+    "title": "決定不動產要生前贈與或留待繼承的四步檢核",
+    "items": [
+     [
+      "算遺產免稅門檻",
+      "先確認全戶現值是否超過 2026 年 1,333 萬／2027 年 1,492 萬加扣除額"
+     ],
+     [
+      "查土地漲價倍數",
+      "持有越久土地漲價總數額越大，生前贈與土增稅 20% 至 40% 越驚人"
+     ],
+     [
+      "對照長輩取得日",
+      "104 年底前老屋走繼承可保舊制或併計持有期，生前贈與立即變新制"
+     ],
+     [
+      "評估改贈現金",
+      "高資產族可改分年贈現金讓子女出價買房，墊高未來房地合一稅成本"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Four-Step Check: Lifetime Gift vs. Inheritance for Real Estate",
+    "items": [
+     [
+      "Check estate threshold",
+      "Compare total assessed value against 2026 NT$13,330,000 / 2027 NT$14,920,000 + deductions"
+     ],
+     [
+      "Check land appreciation",
+      "Long-held land triggers heavy 20%–40% LVIT if gifted while alive"
+     ],
+     [
+      "Check acquisition date",
+      "Homes bought by late 2015 keep old-regime or combined holding period via inheritance"
+     ],
+     [
+      "Consider gifting cash",
+      "High-net-worth families can gift cash yearly so children buy at market cost basis"
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "source": "2b5c75429ff90e0b",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "刷等值 NT$30,000 海外消費總成本比較",
+    "items": [
+     [
+      "選當地貨幣結帳",
+      "國際組織匯率 NT$30,000 ＋ 銀行手續費 1.5%（NT$450）＝ 約 NT$30,450"
+     ],
+     [
+      "選台幣 DCC 結帳（以 5% 匯差為例）",
+      "DCC 換算 NT$31,500 ＋ 銀行手續費 1.5%（NT$473）＝ 約 NT$31,973"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Total cost on an NT$30,000 overseas purchase",
+    "items": [
+     [
+      "Pay in local currency",
+      "Network rate NT$30,000 + 1.5% bank fee (NT$450) = approx. NT$30,450"
+     ],
+     [
+      "Pay in TWD via DCC (5% markup example)",
+      "DCC rate NT$31,500 + 1.5% bank fee (NT$473) = approx. NT$31,973"
+     ]
+    ]
+   },
+   "values": [
+    30450,
+    31973
+   ]
+  },
+  {
+   "type": "flow",
+   "zh": {
+    "title": "海外刷卡避開 DCC 陷阱 3 步驟",
+    "items": [
+     [
+      "看螢幕與簽單幣別",
+      "確認顯示 JPY、EUR 等當地貨幣代碼，而非 TWD"
+     ],
+     [
+      "明確拒絕台幣換算",
+      "點選「Pay in Local Currency」或請店員重刷"
+     ],
+     [
+      "遇到未告知代選保留收據",
+      "確認是否缺匯率與加價資訊，向發卡行申訴爭議款"
+     ]
+    ]
+   },
+   "en": {
+    "title": "3 steps to avoid DCC when paying abroad",
+    "items": [
+     [
+      "Check terminal & slip currency",
+      "Confirm the local currency code (e.g., JPY, EUR) rather than TWD"
+     ],
+     [
+      "Decline home-currency conversion",
+      "Select 'Pay in Local Currency' or ask staff to void and re-charge"
+     ],
+     [
+      "Keep receipts if forced",
+      "Save slips missing rate/markup disclosures to dispute via your issuer"
+     ]
+    ]
+   }
+  }
+ ]
+}

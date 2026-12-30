@@ -1,0 +1,101 @@
+{
+ "source": "bb70bb32ed70037a",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "第一包照顧及專業服務月額度",
+    "items": [
+     [
+      "第 2 級",
+      "一般戶 16% 全用完自付上限 1,603 元"
+     ],
+     [
+      "第 4 級",
+      "一般戶 16% 全用完自付上限 2,972 元"
+     ],
+     [
+      "第 6 級",
+      "一般戶 16% 全用完自付上限 4,491 元"
+     ],
+     [
+      "第 8 級",
+      "一般戶 16% 全用完自付上限 5,788 元"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Monthly Bucket 1 Quota by Level",
+    "items": [
+     [
+      "Level 2",
+      "Max Class 3 16% copay NT$1,603"
+     ],
+     [
+      "Level 4",
+      "Max Class 3 16% copay NT$2,972"
+     ],
+     [
+      "Level 6",
+      "Max Class 3 16% copay NT$4,491"
+     ],
+     [
+      "Level 8",
+      "Max Class 3 16% copay NT$5,788"
+     ]
+    ]
+   },
+   "values": [
+    10020,
+    18580,
+    28070,
+    36180
+   ]
+  },
+  {
+   "type": "flow",
+   "zh": {
+    "title": "BA 碼點選與自費計算流程",
+    "items": [
+     [
+      "核定月額度",
+      "第 2 至 8 級給 10,020 至 36,180 元"
+     ],
+     [
+      "選配 BA 碼",
+      "個管員依身體清潔備餐沐浴排入計畫"
+     ],
+     [
+      "額度內部分負擔",
+      "依身分別自付 0%、5% 或 16%"
+     ],
+     [
+      "超額或非表列",
+      "依地方核定標準 100% 全額自費"
+     ]
+    ]
+   },
+   "en": {
+    "title": "BA Code Selection & Billing Flow",
+    "items": [
+     [
+      "Confirm Quota",
+      "NT$10,020 to NT$36,180 for Levels 2–8"
+     ],
+     [
+      "Assign BA Codes",
+      "Case manager schedules cleaning, meals, bathing"
+     ],
+     [
+      "In-Quota Copay",
+      "Pay 0%, 5%, or 16% by income class"
+     ],
+     [
+      "Excess or Extras",
+      "100% self-paid at locally approved rates"
+     ]
+    ]
+   }
+  }
+ ]
+}

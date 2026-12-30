@@ -1,0 +1,79 @@
+{
+ "source": "5c81c17774b54857",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "2027 育兒請假與彈性工時方案怎麼選",
+    "items": [
+     [
+      "育兒假：每名子女 60 日",
+      "限以日請休，滿 3 歲前最多 30 日；無薪時可領 80% 津貼"
+     ],
+     [
+      "家庭照顧假：每年 7 日",
+      "可請小時或半日，併入事假無薪但不扣全勤獎金"
+     ],
+     [
+      "企業減工時：每日減 1 小時",
+      "適用 12 歲以下且須雇主同意；政府補助企業最高 4 萬 5,000 元"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Choosing 2027 Childcare Leave vs. Flexible Work Options",
+    "items": [
+     [
+      "Childcare Leave: 60 days/child",
+      "Full days only (max 30 before age 3); unpaid days earn 80% allowance"
+     ],
+     [
+      "Family Care Leave: 7 days/year",
+      "Hourly or half-day allowed; unpaid personal leave, no bonus penalty"
+     ],
+     [
+      "Reduced Hours: 1 hr less/day",
+      "For kids 12 & under with employer consent; up to NT$45,000 subsidy"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "flow",
+   "zh": {
+    "title": "2027 育兒假申請與 80% 津貼領取步驟",
+    "items": [
+     [
+      "確認資格：任職與就保滿 6 個月",
+      "子女未滿 9 歲且 2 年總額度未滿；2027 年投保上限 50,600 元"
+     ],
+     [
+      "依公司程序以日請假並附證明",
+      "採書面或通訊方式通知，檢附生病、停托或親職活動文件"
+     ],
+     [
+      "確認無薪才申請 80% 津貼",
+      "60% 就保＋20% 補助合併核發；雙親領滿 6 個月可各再領 3 個月"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Steps for 2027 Childcare Leave & 80% Allowance",
+    "items": [
+     [
+      "Check 6-month tenure & insurance",
+      "Child under 9 within 2-year cap; 2027 insured salary cap NT$50,600"
+     ],
+     [
+      "Request full days with care proof",
+      "Notify via agreed written/digital channel with illness or closure proof"
+     ],
+     [
+      "Claim 80% allowance if unpaid",
+      "60% EI + 20% subsidy paid together; 6 months each unlocks 3 more"
+     ]
+    ]
+   }
+  }
+ ]
+}

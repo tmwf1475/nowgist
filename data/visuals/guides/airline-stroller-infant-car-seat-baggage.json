@@ -1,0 +1,83 @@
+{
+ "source": "c0ba31eb3936289a",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "嬰兒推車與汽座機場動線",
+    "items": [
+     [
+      "確認票種與額度",
+      "帶汽座上機須買佔位票；多數航空給 1 件免費推車或汽座託運。"
+     ],
+     [
+      "報到櫃台貼條碼",
+      "無論機邊託運或直接託運，均須先在櫃台掛行李條。"
+     ],
+     [
+      "安檢主動申報奶水",
+      "超過 100ml 之配方奶、母乳與副食品取出單獨查驗。"
+     ],
+     [
+      "登機門交付或入艙",
+      "輕便折疊推車依置物櫃空間決定入艙或空橋託運。"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Airport Flow for Strollers and Car Seats",
+    "items": [
+     [
+      "Check fare & allowance",
+      "In-seat car seat needs a paid seat; most airlines give 1 free stroller/car seat check."
+     ],
+     [
+      "Tag at check-in",
+      "Even gate-checked strollers must be tagged at the check-in counter first."
+     ],
+     [
+      "Declare baby liquids",
+      "Remove formula, breast milk, and food over 100ml for separate security screening."
+     ],
+     [
+      "Board or gate-check",
+      "Compact foldable strollers enter cabin if bins allow, or get checked at the gate."
+     ]
+    ]
+   }
+  },
+  {
+   "type": "compare",
+   "zh": {
+    "title": "安全座椅機上安裝體重分界",
+    "items": [
+     [
+      "9 公斤以下嬰兒",
+      "兒童安全座椅須採「後向（朝機尾）」安裝。"
+     ],
+     [
+      "9 至 18 公斤幼兒",
+      "兒童安全座椅須採「前向（朝機首）」安裝，禁三點式安全帶款。"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Onboard Car Seat Weight Thresholds",
+    "items": [
+     [
+      "9 kg or under",
+      "Install the child restraint seat rear-facing (toward the tail)."
+     ],
+     [
+      "9 to 18 kg",
+      "Install forward-facing (toward the nose); 3-point belt seats not accepted."
+     ]
+    ]
+   },
+   "values": [
+    9,
+    18
+   ]
+  }
+ ]
+}

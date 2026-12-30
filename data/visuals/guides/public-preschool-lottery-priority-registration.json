@@ -1,0 +1,87 @@
+{
+ "source": "02acf8d4bff3a350",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "公幼與非營利抽籤 5 步驟",
+    "items": [
+     [
+      "1. 確認設籍與證明",
+      "如臺北市 5 月 1 日前共同設籍，備齊 6 類需要協助證明"
+     ],
+     [
+      "2. 線上查人數登記",
+      "看即時揭示系統再選 1 所公幼與 1 所非營利送出"
+     ],
+     [
+      "3. 電腦統一抽籤",
+      "優先順位先抽，再抽一般生，公布正取與備取序號"
+     ],
+     [
+      "4. 限期報到 1 園",
+      "正取須於截止前線上或現場報到，限擇 1 園確認"
+     ],
+     [
+      "5. 備取現場遞補",
+      "未報到缺額由備取依序遞補，多數縣市備取限現場報到"
+     ]
+    ]
+   },
+   "en": {
+    "title": "5 Steps for Public & Non-Profit Preschool Lottery",
+    "items": [
+     [
+      "1. Residency & proof",
+      "Meet cutoff (e.g., May 1 in Taipei) and prepare 6-tier documents"
+     ],
+     [
+      "2. Live check & apply",
+      "Check live headcounts and register up to 1 public and 1 non-profit"
+     ],
+     [
+      "3. Computerized draw",
+      "Priority tiers draw before general seats; waitlists assigned"
+     ],
+     [
+      "4. Confirm 1 seat",
+      "Admitted families confirm online or on site at only 1 school"
+     ],
+     [
+      "5. Waitlist rollover",
+      "Unclaimed seats go to waitlisted families, often on site only"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "compare",
+   "zh": {
+    "title": "法定順位 vs. 職場園所第 1 順位",
+    "items": [
+     [
+      "一般公幼與非營利",
+      "6 類需要協助幼兒優先（身障先鑑定安置，餘 5 類不排序）"
+     ],
+     [
+      "職場互助／員工園",
+      "員工子女及孫子女第 1 順位，其次才是需要協助幼兒"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Standard Priority vs. Workplace Preschool 1st Tier",
+    "items": [
+     [
+      "Standard public/non-profit",
+      "6 statutory priority categories first (disability placed first; other 5 unranked)"
+     ],
+     [
+      "Workplace / employee center",
+      "Employees' children & grandchildren 1st, then statutory priority groups"
+     ]
+    ]
+   }
+  }
+ ]
+}

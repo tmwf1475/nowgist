@@ -1,0 +1,83 @@
+{
+ "source": "b92aa6044df018d5",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "代償墊付申辦流程",
+    "items": [
+     [
+      "打 1966 評估",
+      "核定第 2 至 8 級並轉介"
+     ],
+     [
+      "甲類人員評估",
+      "出具輔具評估報告書"
+     ],
+     [
+      "特約單位購租",
+      "修繕需先確認估價圖面"
+     ],
+     [
+      "只付部分負擔",
+      "補助款由特約單位請領"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Direct Billing Application Flow",
+    "items": [
+     [
+      "Call 1966",
+      "Confirm CMS Level 2 to 8 and refer"
+     ],
+     [
+      "Type-A Evaluation",
+      "Issue assistive device assessment report"
+     ],
+     [
+      "Contracted Vendor",
+      "Confirm remodel plans and quotes first"
+     ],
+     [
+      "Pay Copay Only",
+      "Vendor bills local government directly"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "compare",
+   "zh": {
+    "title": "3 年輔具額度兩組比較",
+    "items": [
+     [
+      "第一組額度",
+      "一般輔具與修繕共用，無 20,000 元修繕上限"
+     ],
+     [
+      "第二組額度",
+      "含 5 大類智慧輔具租賃，修繕限 20,000 元"
+     ]
+    ]
+   },
+   "en": {
+    "title": "3-Year Assistive Quota Comparison",
+    "items": [
+     [
+      "Group 1 Quota",
+      "Shared by standard devices and remodeling, no NT$20,000 remodel cap"
+     ],
+     [
+      "Group 2 Quota",
+      "Includes 5 smart rental categories, remodeling capped at NT$20,000"
+     ]
+    ]
+   },
+   "values": [
+    40000,
+    60000
+   ]
+  }
+ ]
+}

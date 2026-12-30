@@ -1,0 +1,110 @@
+{
+ "source": "95ee71f052b2c64f",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "北海道一般過路費 vs. HEP 4 日／8 日 Pass（普通車）",
+    "items": [
+     [
+      "新千歲機場 → 札幌北（單程）",
+      "1,430 日圓（46.9 公里）"
+     ],
+     [
+      "新千歲機場 → 旭川（單程）",
+      "4,810 日圓（164.6 公里）"
+     ],
+     [
+      "新千歲機場 → 函館（單程）",
+      "5,530 日圓（223.1 公里）"
+     ],
+     [
+      "HEP 北海道 4 日券",
+      "7,700 日圓（4 個日曆天）"
+     ],
+     [
+      "HEP 北海道 8 日券",
+      "15,400 日圓（8 個日曆天）"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Hokkaido Sample Tolls vs. HEP 4-Day / 8-Day Pass",
+    "items": [
+     [
+      "New Chitose to Sapporo (one way)",
+      "1,430 JPY (46.9 km)"
+     ],
+     [
+      "New Chitose to Asahikawa (one way)",
+      "4,810 JPY (164.6 km)"
+     ],
+     [
+      "New Chitose to Hakodate (one way)",
+      "5,530 JPY (223.1 km)"
+     ],
+     [
+      "HEP Hokkaido 4-Day Pass",
+      "7,700 JPY (4 calendar days)"
+     ],
+     [
+      "HEP Hokkaido 8-Day Pass",
+      "15,400 JPY (8 calendar days)"
+     ]
+    ]
+   },
+   "values": [
+    1430,
+    4810,
+    5530,
+    7700,
+    15400
+   ]
+  },
+  {
+   "type": "flow",
+   "zh": {
+    "title": "日本租車加租 ETC 卡與周遊券結算 4 步驟",
+    "items": [
+     [
+      "確認區域 Pass 受理狀態",
+      "CEP 已停售、KEP 2027/3/31 停辦；先查配合租車門市"
+     ],
+     [
+      "預訂車輛並加租 ETC 卡",
+      "租金 330–1,100 日圓，用日曆天（0:00–23:59）算 Pass 天數"
+     ],
+     [
+      "時速 20 公里內過 ETC 道",
+      "看清「ETC 專用」車道，螢幕顯示原價為正常現象"
+     ],
+     [
+      "還車拔卡結算除外路段",
+      "取回 ETC 卡並於門市補繳都市高速或本四聯絡橋費"
+     ]
+    ]
+   },
+   "en": {
+    "title": "4-Step Japan Rental ETC & Pass Settlement Flow",
+    "items": [
+     [
+      "Check pass availability first",
+      "CEP closed; KEP ends March 31, 2027; verify eligible agency"
+     ],
+     [
+      "Book car + rental ETC card",
+      "Card fee 330-1,100 JPY; count 0:00-23:59 calendar days"
+     ],
+     [
+      "Pass ETC gates <= 20 km/h",
+      "Use ETC lanes; normal tolls shown on display are expected"
+     ],
+     [
+      "Remove card & settle extras",
+      "Pay any urban expressway or Honshi bridge tolls at return"
+     ]
+    ]
+   }
+  }
+ ]
+}

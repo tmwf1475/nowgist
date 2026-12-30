@@ -1,0 +1,247 @@
+{
+ "slug": "japan-icoca-pasmo-apple-pay-refund",
+ "title": "日本關西 ICOCA 與東京 PASMO 手機綁定教學：Apple Pay 儲值上限、退卡餘額與實體卡",
+ "description": "整理 iPhone Apple Pay 綁定關西 ICOCA 與東京 PASMO 教學：儲值上限 20,000 日圓、實體卡轉入與 500 日圓押金轉換、手機退卡手續費（220／210 日圓）及日本帳戶限制。",
+ "region": "日本",
+ "topic": "transport",
+ "checked": "2026-12-30",
+ "summary": [
+  "iPhone 可直接在 Apple 錢包或官方 App 免押金新增 ICOCA（關西 JR 西日本）與 PASMO（東京首都圈），最高儲值餘額上限皆為 20,000 日圓；設定為「快速交通卡」即可免解鎖感應進出閘門。",
+  "若將手邊的實體 ICOCA 或 PASMO 卡轉入 Apple Pay，原本的實體卡片會立即失效無法復原，內含的 500 日圓押金則會自動轉為手機卡的可使用乘車餘額。",
+  "最大陷阱在退費：Apple Pay 版 ICOCA（手續費 220 日圓）與 PASMO（SF 退費手續費 210 日圓）均不受理車站人工退款，餘額只能匯入日本當地金融機構帳戶；沒有日本銀行帳戶的旅客，離日前應控制儲值金額並於便利商店或機場免稅店花完。"
+ ],
+ "sections": [
+  {
+   "heading": "Apple Pay 綁定 ICOCA 與 PASMO 步驟與實體卡轉移規則",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "前往大阪、京都等關西地區常使用 JR 西日本發行的 ICOCA，東京與關東私鐵圈則常用 PASMO；兩張卡皆支援全日本互相通用的交通 IC 感應網路，差別主要在於發行機構與手機 App 退卡／會員服務。",
+     "sources": [
+      "icoca-applepay-start",
+      "pasmo-use"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "直接於手機新發行：打開 iPhone 內建「錢包（Wallet）」點選右上角「＋」→ 選擇「交通卡」→ 搜尋「ICOCA」或「PASMO」，透過綁定的信用卡儲值 1,000 日圓以上即可免實體卡開通。",
+      "轉移既有實體卡：若已有實體 ICOCA 或 PASMO，可在錢包選擇「轉出原卡」並將卡片平放於 iPhone 上方讀取；完成轉移後實體卡片會永久停用，原卡內 500 日圓押金會直接併入 Apple Pay 可用儲值餘額。",
+      "開啟快速交通卡：在「設定 → 錢包與 Apple Pay → 快速交通卡」指定一張常用卡片，過車站閘門或搭公車時無須喚醒螢幕或驗證 Face ID 即可直接感應。"
+     ],
+     "ordered": true,
+     "sources": [
+      "icoca-applepay-start",
+      "icoca-refund-guide",
+      "pasmo-use"
+     ]
+    },
+    {
+     "type": "warn",
+     "text": "切勿於 0:50 至 5:00（JR 西日本系統維護時段）或卡片處於進站未出站狀態下執行轉卡、儲值或退卡操作；若海外 Visa／Mastercard／JCB 在 Apple 錢包加值失敗，可改至日本車站儲值機（有手機放置座）或超商櫃檯以日圓現金儲值。",
+     "sources": [
+      "icoca-refund-guide",
+      "icoca-applepay-refund",
+      "pasmo-use"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "儲值上限 20,000 日圓與各版本退卡手續費總整理",
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "卡片類型",
+      "押金與儲值上限",
+      "退卡管道與手續費",
+      "外國旅客注意事項"
+     ],
+     "rows": [
+      [
+       "Apple Pay ICOCA",
+       "免押金；總餘額上限 20,000 日圓",
+       "僅限 App／會員網頁退會；扣 220 日圓，約 2–6 週退費",
+       "車站不受理；餘額僅能匯入日本銀行帳戶，WESTER 點數失效"
+      ],
+      [
+       "Apple Pay PASMO",
+       "免押金；總餘額上限 20,000 日圓",
+       "僅限 PASMO App／會員網頁退會；扣 210 日圓，約 2–4 週退費",
+       "車站不受理且無法轉回實體卡；僅匯入日本銀行帳戶，10 年未使用失效"
+      ],
+      [
+       "一般實體 ICOCA",
+       "售價 2,000 日圓（含 500 日圓押金）；上限 20,000 日圓",
+       "JR 西日本車站窗口或指定售票機退卡；扣 220 日圓＋退還 500 日圓押金",
+       "若餘額不足 220 日圓，只退還 500 日圓押金；SMART ICOCA 車站退卡於 2026/12/11–2027/3 暫停"
+      ],
+      [
+       "一般實體 PASMO",
+       "含 500 日圓押金；上限 20,000 日圓（僅現金購買）",
+       "PASMO 業者車站窗口退卡；扣 220 日圓＋退還 500 日圓押金",
+       "不能只退餘額不退押金，卡片將回收"
+      ],
+      [
+       "TOURIST PASMO（旅客專用實體卡）",
+       "無押金（售價 1,000–10,000 日圓）；上限 20,000 日圓",
+       "有效期 28 天，餘額一律不退還",
+       "羽田機場京急線、成田機場京成線販售；用不完須於到期前花光"
+      ]
+     ],
+     "sources": [
+      "icoca-purchase",
+      "icoca-refund-guide",
+      "icoca-applepay-refund",
+      "pasmo-applepay-refund",
+      "pasmo-use",
+      "pasmo-tourist"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "沒日本銀行帳戶怎麼處理手機餘額？不虧錢花光技巧",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "由於 Apple Pay 版本的 ICOCA 與 PASMO 在手機退會時必須指定日本當地金融機構帳戶接收匯款，對沒有日本帳戶的台灣與海外旅客來說，建議每次僅儲值 1,000 至 3,000 日圓，回國前最後 1 至 2 天把剩餘金額花光。",
+     "sources": [
+      "icoca-applepay-refund",
+      "pasmo-applepay-refund"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "機場與超商併用結帳：在便利商店、藥妝店或機場伴手禮店買東西時，可先告知店員「交通系 IC」，刷空手機內剩餘的幾百日圓後，差額再用現金或信用卡補齊。",
+      "先留著下次再來日本用：Apple Pay PASMO 只要自最後一次使用隔日起 10 年內再次感應或儲值就不會失效，ICOCA 也能留待下次赴日繼續使用，無須急著在無日本帳戶的情況下辦理退會。"
+     ],
+     "sources": [
+      "pasmo-applepay-refund",
+      "icoca-applepay-refund"
+     ]
+    }
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "手機已經綁定 Suica 了，還可以再同時綁定 ICOCA 或 PASMO 嗎？",
+   "a": "可以。同一支 iPhone 可以在 Apple 錢包同時持有多張日本交通卡（包含 Suica、PASMO 與 ICOCA），但只有設定為「快速交通卡」的那一張能免解鎖直接感應；進站與出站必須使用同一張卡片感應，不能 ICOCA 進站、PASMO 出站。",
+   "sources": [
+    "icoca-purchase",
+    "icoca-applepay-start"
+   ]
+  },
+  {
+   "q": "Apple Pay ICOCA 或 PASMO 離日前可以在關西機場或成田機場窗口退餘額拿現金嗎？",
+   "a": "不行。JR 西日本與 PASMO 官方均明確規定，Apple Pay 交通卡不受理車站櫃檯或自動售票機現金退費，只能在 App 或會員網站扣 220 日圓（ICOCA）或 210 日圓（PASMO）後匯回日本國內銀行帳戶。若無日本帳戶，請在機場免稅店或超商直接消費花完。",
+   "sources": [
+    "icoca-applepay-refund",
+    "icoca-refund-guide",
+    "pasmo-applepay-refund"
+   ]
+  },
+  {
+   "q": "把實體 ICOCA 或 PASMO 轉進 iPhone 後，原本那張塑膠卡還可以給家人用嗎？",
+   "a": "不能。實體卡一旦完成轉移至 Apple Pay，原有塑膠卡片內的 IC 晶片就會永久作廢無法再儲值或過閘門，而且手機內的 PASMO 與 ICOCA 也無法再轉回成實體卡片；原卡包含的 500 日圓押金則已自動轉成手機錢包裡的可用車資餘額。",
+   "sources": [
+    "icoca-refund-guide",
+    "pasmo-applepay-refund"
+   ]
+  },
+  {
+   "q": "在羽田機場或成田機場買的 TOURIST PASMO，回國前沒用完可以退 500 日圓嗎？",
+   "a": "TOURIST PASMO 本身免收 500 日圓押金，且為購買日起 28 天有效的旅客專用卡，官方規定無論任何原因，已儲值的餘額一律不予退費；如果需要離境退現金的彈性，改買一般實體 PASMO（須付 500 日圓押金，退卡扣 220 日圓手續費）或控制手機版加值額度較妥當。",
+   "sources": [
+    "pasmo-tourist",
+    "pasmo-use"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "icoca-applepay-start",
+   "name": "JR 西日本官方指南（Apple Pay ICOCA 開通與使用說明）",
+   "url": "https://www.jr-odekake.net/icoca/applepay/start/",
+   "official": true,
+   "quotes": [
+    "ベンリでおトクなApple PayのICOCAをどこでも簡単に発行いただけます。"
+   ]
+  },
+  {
+   "id": "icoca-applepay-refund",
+   "name": "JR 西日本官方說明（Apple Pay ICOCA 退卡手續費與匯款限制）",
+   "url": "https://www.jr-odekake.net/icoca/applepay/procedure/secession/",
+   "official": true,
+   "quotes": [
+    "払いもどしには所定の手数料（220円）がかかります。",
+    "払いもどし手続きは改札の中へ入場した状態ではできません。",
+    "ご指定いただいた振込先口座への返金は、目安として手続き完了から2～6週間後となります（ただしチャージ残額が手数料に満たない場合、返金はありません）。"
+   ]
+  },
+  {
+   "id": "icoca-refund-guide",
+   "name": "JR 西日本官方說明（實體 ICOCA 與 SMART ICOCA 退卡規定）",
+   "url": "https://www.jr-odekake.net/icoca/guide/refund.html",
+   "official": true,
+   "quotes": [
+    "払いもどし計算額（カードの残額を含みます）が払いもどし手数料以下の場合は、500円（デポジット）のみを返金いたします。",
+    "Apple PayのICOCAに取り込みしたICOCAカードのデポジット相当額は、Apple PayのICOCA発行時にチャージ残額としてチャージされています。",
+    "なお、2026年12月11日から2027年3月まで（予定）の間は、JR西日本の駅ではお取り扱いできません。"
+   ]
+  },
+  {
+   "id": "icoca-purchase",
+   "name": "JR 西日本官方說明（ICOCA 購買價格與 500 日圓押金）",
+   "url": "https://www.jr-odekake.net/icoca/purchase/icoca.html",
+   "official": true,
+   "quotes": [
+    "1枚2,000円で、「デポジット（カード発行預り金）」500円を含みます。",
+    "入場時に使用したICOCA以外のICOCAでの出場、精算はできません。"
+   ]
+  },
+  {
+   "id": "pasmo-applepay-refund",
+   "name": "PASMO 官方說明（Apple Pay PASMO 退會與返還手續費）",
+   "url": "https://www.pasmo.co.jp/mp/app/procedure/secession/",
+   "official": true,
+   "quotes": [
+    "この際、SF残額からSFの返金手数料210円が差し引かれます。",
+    "指定振込先口座への返金期日は、目安として払戻手続きが完了した日から2～4週間後となります。",
+    "最後の利用日の翌日から10年間使用がないと、PASMOは失効するため、SF残額の払いもどしはできません。",
+    "Apple PayのPASMOの情報をカード式のPASMOへ再発行（移行）することはできません。"
+   ]
+  },
+  {
+   "id": "pasmo-use",
+   "name": "PASMO 官方繁體中文指南（使用、儲值上限與實體退卡）",
+   "url": "https://www.pasmo.co.jp/tc/use/",
+   "official": true,
+   "quotes": [
+    "餘額不可超過20,000日圓。",
+    "在巴士內，餘額達10,001日圓以上的卡無法儲值。",
+    "無法使用信用卡購買。",
+    "退還SF餘額與定钱500日元。SF餘額为零日元时，退還定钱500日元。"
+   ]
+  },
+  {
+   "id": "pasmo-tourist",
+   "name": "PASMO 官方繁體中文指南（TOURIST PASMO 28 天效期與不退款說明）",
+   "url": "https://www.pasmo.co.jp/tc/tourist-pasmo/",
+   "official": true,
+   "quotes": [
+    "TOURIST PASMO的有效期限為購買當日起算28天內。",
+    "若不再使用TOURIST PASMO，無論任何理由，卡內已儲值的SF餘額一律不予退還。"
+   ]
+  }
+ ],
+ "related": [
+  "suica-card",
+  "japan-shinkansen-oversized-baggage-seats",
+  "japan-payment",
+  "jr-pass"
+ ]
+}

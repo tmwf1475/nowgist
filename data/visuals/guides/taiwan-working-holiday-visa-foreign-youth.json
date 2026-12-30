@@ -1,0 +1,92 @@
+{
+ "source": "e9dcbad5b834ebd5",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "打工度假入境後停留與工作流程",
+    "items": [
+     [
+      "持 WH／YM 簽證入境",
+      "簽證本身即視為最長 1 年工作許可，免辦許可"
+     ],
+     [
+      "英國案：30 天內辦 ARC",
+      "英國 YM 持居留簽證者，30 天內申辦外僑居留證"
+     ],
+     [
+      "停留簽證：15 日內延期",
+      "多數國家 180 天到期前 15 日內繳 300 元再延 180 天"
+     ],
+     [
+      "1 年屆滿前離境報稅",
+      "住滿 183 天隔年 5 月報稅，留意單一雇主月數上限"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Working Holiday Post-Arrival & Extension Flow",
+    "items": [
+     [
+      "Enter on WH/YM Visa",
+      "Visa acts as a work permit for up to 1 year automatically"
+     ],
+     [
+      "UK YM: Apply for ARC in 30 Days",
+      "UK resident visa holders apply for an ARC within 30 days"
+     ],
+     [
+      "Visitor Visa: Extend in 15 Days",
+      "Extend 180 days within 15 days before expiry (NT$300 fee)"
+     ],
+     [
+      "Depart Within 1 Year & Tax Check",
+      "183+ day stays file in May; obey per-employer month limits"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "compare",
+   "zh": {
+    "title": "代表國家申請年齡上限比較（歲）",
+    "items": [
+     [
+      "捷克",
+      "18 至 26 歲"
+     ],
+     [
+      "澳大利亞／日本／英國",
+      "18 至 30 歲"
+     ],
+     [
+      "加拿大／斯洛伐克",
+      "18 至 35 歲"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Maximum Eligible Age by Sample Country (Years)",
+    "items": [
+     [
+      "Czechia",
+      "Ages 18 to 26"
+     ],
+     [
+      "Australia / Japan / UK",
+      "Ages 18 to 30"
+     ],
+     [
+      "Canada / Slovakia",
+      "Ages 18 to 35"
+     ]
+    ]
+   },
+   "values": [
+    26,
+    30,
+    35
+   ]
+  }
+ ]
+}

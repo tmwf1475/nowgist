@@ -1,0 +1,101 @@
+{
+ "source": "7b58e09037901d6f",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "外國旅客離境前退稅 4 步驟（機場／港口）",
+    "items": [
+     [
+      "1. 購物當日開立退稅單",
+      "同日同店含稅滿 2,000 元，出示證照開立申請表"
+     ],
+     [
+      "2. 商品未開封勿先託運",
+      "90 日內帶出境，到機場提早 3 小時先留著行李"
+     ],
+     [
+      "3. Kiosk 掃描系統篩選",
+      "掃護照與發票判斷免查驗或應經海關驗貨"
+     ],
+     [
+      "4. 領取核定單再託運行李",
+      "海關核驗領現金或退信用卡後，再至櫃檯託運"
+     ]
+    ]
+   },
+   "en": {
+    "title": "4-Step Airport/Port Tax Refund Flow Before Departure",
+    "items": [
+     [
+      "1. Get Refund Form on Purchase Day",
+      "Spend NT$2,000+ at one TRS store and show passport for form"
+     ],
+     [
+      "2. Keep Sealed Before Bag Drop",
+      "Carry out within 90 days; arrive 3 hours early with items"
+     ],
+     [
+      "3. Scan at e-Tax Refund Kiosk",
+      "Scan passport and receipts to see if customs check is needed"
+     ],
+     [
+      "4. Collect Payout Then Check Bags",
+      "Finish customs check, take cash/card payout, then drop luggage"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "compare",
+   "zh": {
+    "title": "現場小額退稅累計含稅消費上限（元）",
+    "items": [
+     [
+      "單日同店門檻（起退）",
+      "須達新臺幣 2,000 元以上"
+     ],
+     [
+      "單日同店現場小額上限",
+      "新臺幣 48,000 元以下"
+     ],
+     [
+      "單次來臺旅遊累計上限",
+      "新臺幣 120,000 元"
+     ],
+     [
+      "同年度多次來臺上限",
+      "新臺幣 240,000 元"
+     ]
+    ]
+   },
+   "en": {
+    "title": "On-Site Small-Amount Refund Spending Caps (NT$)",
+    "items": [
+     [
+      "Daily Same-Store Minimum",
+      "At least NT$2,000 tax-included"
+     ],
+     [
+      "Daily Same-Store On-Site Cap",
+      "Up to NT$48,000 tax-included"
+     ],
+     [
+      "Single-Trip Cumulative Cap",
+      "NT$120,000 total per visit"
+     ],
+     [
+      "Annual Cumulative Cap",
+      "NT$240,000 across multiple visits"
+     ]
+    ]
+   },
+   "values": [
+    2000,
+    48000,
+    120000,
+    240000
+   ]
+  }
+ ]
+}

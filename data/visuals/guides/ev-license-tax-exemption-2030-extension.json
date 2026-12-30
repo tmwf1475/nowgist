@@ -1,0 +1,119 @@
+{
+ "source": "74e6b2831ccb8a6a",
+ "visuals": [
+  {
+   "type": "timeline",
+   "zh": {
+    "title": "電動車免徵牌照稅與貨物稅關鍵期程",
+    "items": [
+     [
+      "101 年 1 月 6 日",
+      "完全以電能為動力之電動汽車開始得免徵使用牌照稅"
+     ],
+     [
+      "106 年 1 月 28 日",
+      "純電動車輛貨物稅免徵啟動（小客車限完稅價 140 萬元）"
+     ],
+     [
+      "107 年 1 月 1 日",
+      "完全以電能為動力之電動機車納入免徵使用牌照稅期間"
+     ],
+     [
+      "119 年 12 月 31 日",
+      "使用牌照稅與貨物稅現行延長免徵期限屆滿（2030 年底）"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Key EV License & Commodity Tax Exemption Milestones",
+    "items": [
+     [
+      "January 6, 2012",
+      "Pure electric cars become eligible for vehicle license tax waivers"
+     ],
+     [
+      "January 28, 2017",
+      "EV commodity tax waiver begins (cars capped at NT$1,400,000 dutiable value)"
+     ],
+     [
+      "January 1, 2018",
+      "Pure electric scooters enter the vehicle license tax waiver period"
+     ],
+     [
+      "December 31, 2030",
+      "Current extended license tax and commodity tax exemptions expire at end of 2030"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "compare",
+   "zh": {
+    "title": "電動小客車法定自用年稅額代表級距（新台幣元）",
+    "items": [
+     [
+      "38 HP 以下級距",
+      "入門級距自用年稅額 1,620 元"
+     ],
+     [
+      "83.1–182 HP 級距",
+      "常見平價純電休旅自用年稅額 7,120 元"
+     ],
+     [
+      "182.1–262 HP 級距",
+      "身障免稅上限級距自用年稅額 11,230 元"
+     ],
+     [
+      "322.1–414 HP 級距",
+      "雙馬達中高階車款自用年稅額 28,220 元"
+     ],
+     [
+      "414.1–469 HP 級距",
+      "高性能純電車款自用年稅額 46,170 元"
+     ],
+     [
+      "509.1 HP 以上級距",
+      "最高馬力級距自用年稅額 117,000 元"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Representative Statutory EV Car Annual Tax Tiers (NT$)",
+    "items": [
+     [
+      "38 HP or below",
+      "Entry tier private annual tax NT$1,620"
+     ],
+     [
+      "83.1–182 HP",
+      "Common mainstream EV SUV tier NT$7,120"
+     ],
+     [
+      "182.1–262 HP",
+      "Disability exemption cap tier NT$11,230"
+     ],
+     [
+      "322.1–414 HP",
+      "Mid-high dual-motor EV tier NT$28,220"
+     ],
+     [
+      "414.1–469 HP",
+      "High-performance EV tier NT$46,170"
+     ],
+     [
+      "509.1 HP or above",
+      "Top horsepower tier private tax NT$117,000"
+     ]
+    ]
+   },
+   "values": [
+    1620,
+    7120,
+    11230,
+    28220,
+    46170,
+    117000
+   ]
+  }
+ ]
+}

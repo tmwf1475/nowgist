@@ -1,0 +1,95 @@
+{
+ "source": "01cf038724f4bdaa",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "日本成年旅客免稅限量（20 歲以上）",
+    "items": [
+     [
+      "酒類",
+      "3 瓶（每瓶約 760 ml）；未滿 20 歲無額度"
+     ],
+     [
+      "紙菸／加熱菸",
+      "紙菸 200 支或加熱菸 10 盒（混帶合計 250 公克）"
+     ],
+     [
+      "香水",
+      "2 盎司（約 56 ml）"
+     ],
+     [
+      "其他物品",
+      "合計未滿 20 萬日圓（單件逾 20 萬整件課稅）"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Japan adult duty-free allowance (age 20+)",
+    "items": [
+     [
+      "Alcohol",
+      "3 bottles (~760 ml each); zero under age 20"
+     ],
+     [
+      "Cigarettes / HnB",
+      "200 cigarettes or 10 HnB packs (250 g if mixed)"
+     ],
+     [
+      "Perfume",
+      "2 ounces (~56 ml)"
+     ],
+     [
+      "Other goods",
+      "Total under ¥200,000 (single item >¥200,000 taxed in full)"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "compare",
+   "zh": {
+    "title": "超量走紅線申報簡易稅率",
+    "items": [
+     [
+      "威士忌／白蘭地",
+      "每公升 800 日圓"
+     ],
+     [
+      "葡萄酒／啤酒／清酒",
+      "每公升 200 日圓（利口酒 400、蘭姆琴酒伏特加 500）"
+     ],
+     [
+      "紙菸與加熱菸棒",
+      "每支 15 日圓（Ploom 膠囊／菸彈每顆 50 日圓）"
+     ],
+     [
+      "其他超額一般物品",
+      "15%（課稅品總額逾 30 萬日圓須辦商業報關）"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Simplified duty rates at Red Channel",
+    "items": [
+     [
+      "Whisky / brandy",
+      "¥800 per liter"
+     ],
+     [
+      "Wine / beer / sake",
+      "¥200/L (liqueur ¥400/L; rum/gin/vodka ¥500/L)"
+     ],
+     [
+      "Cigarettes & HnB sticks",
+      "¥15 per stick (Ploom capsule/cartridge ¥50 each)"
+     ],
+     [
+      "Other excess goods",
+      "15% (commercial clearance required over ¥300,000)"
+     ]
+    ]
+   }
+  }
+ ]
+}

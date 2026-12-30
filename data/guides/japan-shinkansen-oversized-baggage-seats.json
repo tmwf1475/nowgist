@@ -1,0 +1,191 @@
+{
+ "slug": "japan-shinkansen-oversized-baggage-seats",
+ "title": "新幹線特大行李預約（160–250cm）操作步驟：免加價規則與未預約罰則 1,000 日圓",
+ "description": "搭東海道、山陽、九州與西九州新幹線注意！攜帶三邊合計 160 公分以上至 250 公分以下特大行李須免費預約附帶席，未預約上車將收 1,000 日圓手續費；另附 JR 東日本免預約路線對照。",
+ "region": "日本",
+ "topic": "transport",
+ "checked": "2026-12-30",
+ "summary": [
+  "搭乘東海道、山陽、九州與西九州新幹線時，攜帶長＋寬＋高三邊合計超過 160 公分且在 250 公分以下（約 28 吋以上大行李箱）的「特大行李」，必須事先免費預約「特大行李放置處附帶席」或「特大行李置放區付帶席」。",
+  "三邊合計 160 公分以下（多數 20–27 吋行李箱）免預約可直接放上方行李架、腳邊或免預約車廂連廊處；超過 250 公分、單件超過 30 公斤或超過 2 件則嚴禁帶上車，未預約攜帶特大行李上車會被當場收取 1,000 日圓（含稅）手續費。",
+  "重要地區差異：JR 東日本營運的東北、北海道、秋田、山形、上越與北陸新幹線不適用特大行李強制預約制，三邊合計 250 公分以內、重量 30 公斤以內（最多 2 件）可直接免費放置於車廂連廊共用行李區。"
+ ],
+ "sections": [
+  {
+   "heading": "哪些新幹線路線與行李尺寸需要預約？160 與 250 公分界線",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "日本新幹線並非全線規則相同，目前只有連接東京、名古屋、京都、新大阪、廣島、博多與鹿兒島中央／長崎的「東海道、山陽、九州、西九州新幹線」實施特大行李指定席預約制，其餘 JR 東日本路線與一般 JR 在來線均不強制預約。",
+     "sources": [
+      "jr-central-en",
+      "jr-east-media"
+     ]
+    },
+    {
+     "type": "table",
+     "head": [
+      "三邊合計尺寸（長＋寬＋高）",
+      "東海道／山陽／九州／西九州新幹線",
+      "JR 東日本（東北／北海道／上越／北陸等）",
+      "費用與處置"
+     ],
+     "rows": [
+      [
+       "160 公分以下（含登機箱與中型箱）",
+       "免預約；可放頭頂行李架、座位腳邊或試行開放的連廊免預約行李處",
+       "免預約；放頭頂行李架或連廊行李區",
+       "免費"
+      ],
+      [
+       "超過 160 公分至 250 公分（特大行李）",
+       "必須預約「特大行李放置處附帶席」或「特大行李置放區付帶席」",
+       "免預約（限單件 30 公斤、長度 2 公尺以內，最多 2 件）",
+       "東海道等線預約免費；未預約帶上車收 1,000 日圓（含稅）並由車長指定置放"
+      ],
+      [
+       "超過 250 公分、單件逾 30 公斤或逾 2 公尺",
+       "禁止攜帶進車廂",
+       "禁止攜帶進車廂",
+       "須改用宅配或車站行李寄送服務"
+      ]
+     ],
+     "sources": [
+      "jr-central-en",
+      "jr-central-zh",
+      "jr-west-luggage",
+      "jr-east-media"
+     ]
+    },
+    {
+     "type": "warn",
+     "text": "JR 東海與 JR 西日本已於部分希望號（NOZOMI）、光號（HIKARI）與回聲號（KODAMA）指定席車廂連廊試行「免預約行李存放處」，但官方提醒該免預約區主要供 160 公分以下大型行李使用；只要三邊合計超過 160 公分，仍必須預訂特大行李專屬席，否則同樣會被加收 1,000 日圓。",
+     "sources": [
+      "jr-central-en",
+      "jr-central-zh"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "特大行李附帶席 3 種預約管道與 2 種座位位置差別",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "預約特大行李座位與購買一般普通車指定席或綠色車廂（Green Car）票價完全相同，不另收任何加價；自由席車廂與部分未設置特大行李區的指定席車廂均不可攜帶特大行李上車。",
+     "sources": [
+      "jr-central-en"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "分清兩種專屬席位：「特大行李放置處附帶席」位於該車廂最後一排座椅後方（由該排 5 名乘客共用空間）；「特大行李置放區付帶席」則設於車廂連廊的雙層附鎖置物櫃，單件限制在 80 × 60 × 40 公分以下，使用時須以交通 IC 卡刷卡上鎖與解鎖。",
+      "線上購票勾選選項：於乘車日 1 個月前透過 SmartEX（Tokaido Sanyo Kyushu Shinkansen Online Reservation Service）、JR 西日本 e5489、JR 九州訂票網或 JAPAN RAIL PASS Reservation 劃位時，直接選擇「Seat with an oversized baggage area」或「Seat with an oversized baggage compartment」。",
+      "車站售票機或綠色窗口辦理：持實體 JR Pass 或現場購票時，可在指定席自動售票機點選「特大行李放置處附帶席」圖示，或向綠色窗口（みどりの窓口）站務員說明需預訂大型行李座位。"
+     ],
+     "ordered": true,
+     "sources": [
+      "jr-central-en",
+      "jr-west-luggage"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "嬰兒車、樂器免預約例外與錯過班次的處理規則",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "嬰兒車、運動器材與樂器例外：官方規定嬰兒車、運動用品（含腳踏車袋）與樂器可不強制預約直接帶上車，但若想使用「最後一排後方」或「附鎖置物櫃」的特大行李專屬空間，仍須事先預訂對應座位。",
+      "錯過已預約的指定席班次怎麼辦？依 JR 東海規則，雖然一般指定席錯過車次可改搭後續列車的自由席，但「自由席禁止攜帶特大行李」；若未搭上原班次，必須在車站窗口或售票機重新購買下一班次的特大行李附帶席特急券，不能直接拿舊票搭自由席。"
+     ],
+     "sources": [
+      "jr-central-en"
+     ]
+    }
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "28 吋或 29 吋行李箱通常超過 160 公分嗎？怎麼量才準？",
+   "a": "測量方式是將行李箱含輪子、把手與突出配件後的「長＋寬＋高」相加。市售 28 吋行李箱多半剛好落在 155 至 162 公分之間，29 至 30 吋以上則幾乎都超過 160 公分；出發前建議實際拿捲尺連同輪子測量一次，只要在 161 公分以上就一定要預約特大行李座位。",
+   "sources": [
+    "jr-central-en",
+    "jr-central-zh"
+   ]
+  },
+  {
+   "q": "如果搭東海道新幹線買不到特大行李附帶席，還可以硬帶上自由席付 1,000 日圓嗎？",
+   "a": "不建議。雖然未預約攜帶特大行李上車的規定費用是 1,000 日圓（含稅）並由車長指定放置位置，但 JR 東海明確指出自由席不提供特大行李空間；若該列車座位全滿，車長有權要求旅客改搭其他仍有空位的班次，旺季建議至少提早數天至 1 個月前線上搶訂。",
+   "sources": [
+    "jr-central-en"
+   ]
+  },
+  {
+   "q": "從東京搭新幹線去輕井澤、仙台或北海道，需要預約特大行李座位嗎？",
+   "a": "不需要。輕井澤（北陸新幹線）、仙台（東北新幹線）、函館（北海道新幹線）以及山形、秋田、上越新幹線均由 JR 東日本／JR 北海道管轄，不強制預訂特大行李座位；只要每件三邊合計在 250 公分、長度 2 公尺、重量 30 公斤以內（每人最多 2 件），均可免費放進車廂前後的共用行李區。",
+   "sources": [
+    "jr-east-media",
+    "jr-central-en"
+   ]
+  },
+  {
+   "q": "使用特大行李置放區付帶席（車廂連廊行李櫃），如果沒有 Suica 卡怎麼上鎖？",
+   "a": "東海道與山陽新幹線車廂連廊的特大行李置物櫃支援非接觸式交通 IC 卡（如 Suica、PASMO、ICOCA）感應上鎖與解鎖，部分手機錢包版 IC 卡亦可使用，但部分外國手機設定或未帶 IC 卡的旅客可能無法感應；若只攜帶 1 張一般實體交通卡最保險，或優先選擇直接放在座椅後方的「特大行李放置處附帶席」。",
+   "sources": [
+    "jr-central-en"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "jr-central-en",
+   "name": "JR 東海官方英語指南（新幹線特大行李規定、罰則與 FAQ）",
+   "url": "https://global.jr-central.co.jp/en/info/oversized-baggage/",
+   "official": true,
+   "quotes": [
+    "Passengers who intend to bring baggage with overall dimensions of more than 160 cm (63 inches) onto the Tokaido-Sanyo-Kyushu Shinkansen (Tokyo - Shin Osaka - Hakata - Kagoshima-Chuo) need to reserve a seat with an oversized baggage area.",
+    "Passengers traveling with oversized baggage without a reservation will be charged a baggage fee (1,000 yen including tax).",
+    "Baggage with a total of three dimensions exceeding 250 cm (98 inches) cannot be brought on board.",
+    "Tickets are the same price as reserved seats in ordinary cars and green cars. (Your seat reservation will not cost more even if it includes an oversized baggage area.)"
+   ]
+  },
+  {
+   "id": "jr-central-zh",
+   "name": "JR 東海官方繁體中文指南（行李分類與連廊試行存放處）",
+   "url": "https://global.jr-central.co.jp/zh-TW/tickets/oversized-baggage/",
+   "official": true,
+   "quotes": [
+    "3邊合計超過160cm且未滿250cm的「特⼤⾏李」，請使⽤特⼤⾏李放置處附帶席後⽅的⾏李放置處。",
+    "部分車廂連廊處設置的「特大行李放置區」已試行性地改為無需事先預訂的行李存放處。"
+   ]
+  },
+  {
+   "id": "jr-west-luggage",
+   "name": "JR 西日本官方指南（山陽／九州／西九州新幹線特大行李說明）",
+   "url": "https://www.westjr.co.jp/travel-information/en/train-usage-guide/luggage/",
+   "official": true,
+   "quotes": [
+    "For your safety, security, and convenience, please reserve a seat with an oversized baggage area if you wish to carry on baggage with total dimensions exceeding 160 cm and within 250 cm (oversized baggage) on the Shinkansen."
+   ]
+  },
+  {
+   "id": "jr-east-media",
+   "name": "JR 東日本官方指南（東北／上越／北陸／山形／秋田新幹線行李規定）",
+   "url": "https://media.jreast.co.jp/articles/4808",
+   "official": true,
+   "quotes": [
+    "Please note that Japan’s Shinkansen network is operated by several railway companies, and luggage rules may differ depending on the operator. This guide explains the rules and etiquette for Shinkansen services operated by JR East.Applicable lines: Tōhoku, Jōetsu, Hokuriku, Yamagata, and Akita Shinkansen."
+   ]
+  }
+ ],
+ "related": [
+  "jr-pass",
+  "japan-icoca-pasmo-apple-pay-refund",
+  "suica-card",
+  "japan-pre-departure-checklist"
+ ]
+}

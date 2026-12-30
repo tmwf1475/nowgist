@@ -1,0 +1,110 @@
+{
+ "source": "2f91239b4de4d253",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "租約公證含逕受強制執行條款收費級距",
+    "items": [
+     [
+      "標的 20 萬元以下",
+      "基本費 1,000 元，含強制執行共 1,500 元"
+     ],
+     [
+      "逾 20 萬至 50 萬元",
+      "基本費 2,000 元，含強制執行共 3,000 元"
+     ],
+     [
+      "逾 50 萬至 100 萬元",
+      "基本費 3,000 元，含強制執行共 4,500 元"
+     ],
+     [
+      "逾 100 萬至 200 萬元",
+      "基本費 4,000 元，含強制執行共 6,000 元"
+     ],
+     [
+      "逾 200 萬至 500 萬元",
+      "基本費 5,000 元，含強制執行共 7,500 元"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Lease Notarization Fee Tiers (With Direct Enforcement)",
+    "items": [
+     [
+      "Up to NT$200,000",
+      "Base NT$1,000; NT$1,500 with direct enforcement"
+     ],
+     [
+      "Over NT$200,000–500,000",
+      "Base NT$2,000; NT$3,000 with direct enforcement"
+     ],
+     [
+      "Over NT$500,000–1,000,000",
+      "Base NT$3,000; NT$4,500 with direct enforcement"
+     ],
+     [
+      "Over NT$1,000,000–2,000,000",
+      "Base NT$4,000; NT$6,000 with direct enforcement"
+     ],
+     [
+      "Over NT$2,000,000–5,000,000",
+      "Base NT$5,000; NT$7,500 with direct enforcement"
+     ]
+    ]
+   },
+   "values": [
+    1500,
+    3000,
+    4500,
+    6000,
+    7500
+   ]
+  },
+  {
+   "type": "flow",
+   "zh": {
+    "title": "免訴訟直接聲請法院強制執行判斷流程",
+    "items": [
+     [
+      "1. 租期屆滿不搬離",
+      "定有期限租約期滿未還屋，可直接持公證書聲請強制點交"
+     ],
+     [
+      "2. 租期中欠租 2 個月",
+      "可先就到期欠租金額強制執行，但提前遷讓多須另訴"
+     ],
+     [
+      "3. 退租拒還押金",
+      "點交返還房屋後，房客可持公證書直接執行房東返還押金"
+     ],
+     [
+      "4. 買賣不破租賃保障",
+      "逾 5 年或不定期租約經公證後，房東賣房仍須續租"
+     ]
+    ]
+   },
+   "en": {
+    "title": "When a Notarized Lease Enforces Without a Lawsuit",
+    "items": [
+     [
+      "1. Holdover at Lease End",
+      "Fixed-term lease expires without return: enforce handover directly"
+     ],
+     [
+      "2. Mid-Term 2-Month Arrears",
+      "Enforce overdue rent directly; mid-term eviction usually needs suit"
+     ],
+     [
+      "3. Deposit Withheld at Exit",
+      "After proper handover, tenant enforces deposit refund directly"
+     ],
+     [
+      "4. Sale Protection (>5 Yrs)",
+      "Notarization keeps >5-year or indefinite leases valid if sold"
+     ]
+    ]
+   }
+  }
+ ]
+}

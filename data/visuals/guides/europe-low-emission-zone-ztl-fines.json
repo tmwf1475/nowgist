@@ -1,0 +1,84 @@
+{
+ "source": "67dbe6430dab0635",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "歐洲三大違規罰款基準比較（未含租車公司轉寄手續費）",
+    "items": [
+     [
+      "法國 Crit'Air 未貼或違規（一般定額）",
+      "€68 起（最高可罰至 €450）"
+     ],
+     [
+      "義大利羅馬 ZTL 未授權闖入",
+      "€83（逆向避拍另加 €327）"
+     ],
+     [
+      "英國倫敦 ULEZ 未達標未繳日費（14 日內／逾期）",
+      "14 日內減半 £90／全額 £180"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Baseline European city zone fines (excl. rental admin fees)",
+    "items": [
+     [
+      "France Crit'Air violation (standard)",
+      "From €68 lump sum (up to €450 max)"
+     ],
+     [
+      "Rome ZTL unauthorized entry",
+      "€83 (+€327 for wrong-way evasion)"
+     ],
+     [
+      "London ULEZ PCN (14-day / full)",
+      "£90 within 14 days / £180 full"
+     ]
+    ]
+   },
+   "values": [
+    68,
+    83,
+    180
+   ]
+  },
+  {
+   "type": "flow",
+   "zh": {
+    "title": "收到歐洲租車罰單扣款後處理 3 步驟",
+    "items": [
+     [
+      "向車行索取違規明細",
+      "確認該筆為車行行政費，並取得時間地點與罰單影本"
+     ],
+     [
+      "依官方單號查詢與比對",
+      "透過政府官網核對是否屬實（如 TfL PCN 申訴程序）"
+     ],
+     [
+      "期限內繳費或提出申訴",
+      "把握 14 日內減半（£90）等優惠，勿放任逾期加罰"
+     ]
+    ]
+   },
+   "en": {
+    "title": "3 steps when your rental car flags a European fine",
+    "items": [
+     [
+      "Request notice details",
+      "Confirm rental charge is admin-only and get date, location, and copy"
+     ],
+     [
+      "Verify on official portal",
+      "Check the ticket directly (e.g., TfL PCN or municipal portal)"
+     ],
+     [
+      "Pay early or appeal",
+      "Use 14-day discounts (e.g., £90) or file a formal challenge before expiry"
+     ]
+    ]
+   }
+  }
+ ]
+}

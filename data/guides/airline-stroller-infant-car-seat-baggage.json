@@ -1,0 +1,214 @@
+{
+ "slug": "airline-stroller-infant-car-seat-baggage",
+ "title": "帶嬰兒出國推車、汽座怎麼託運？機邊託運門檻、免費件數與液體奶水安檢",
+ "description": "親子搭機攜帶嬰兒推車與兒童安全座椅規範：折疊式輕便推車可依空間進客艙或於登機門機邊託運，多數航空免費不計入行李額度；機上使用汽座須另購佔位機票，嬰兒奶水與副食品通過安檢享 100ml 豁免。",
+ "region": "行李規定",
+ "topic": "rights",
+ "checked": "2026-12-30",
+ "summary": [
+  "嬰兒推車大多可於報到櫃台免費託運，若希望推到登機門再「機邊託運」或折疊放進客艙頭頂置物櫃，須依航空公司對折疊尺寸及客艙剩餘空間之規範辦理。",
+  "新加坡航空、立榮航空等明確給予每位嬰幼兒 1 件免費嬰兒推車或安全座椅託運額度（不計入原本免費行李額度），但廉價航空可能一律於空橋收走機邊託運。",
+  "若要在飛行途中讓 2 歲以下嬰兒使用兒童安全座椅（CRS）或經 FAA 認證安全帶，必須為嬰兒購買佔位機票，且座椅須符合飛機座椅寬度並禁使用三點式汽車安全帶款。",
+  "通過機場安檢時，嬰兒牛奶、母乳、配方奶、飲用水與副食品可豁免 100ml 上限，於安檢線主動向人員申報並單獨受檢即可攜帶上機。"
+ ],
+ "sections": [
+  {
+   "heading": "嬰兒推車：進客艙、機邊託運與櫃台託運怎麼選",
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "方式",
+      "適用推車類型",
+      "取回地點",
+      "實務提醒"
+     ],
+     "rows": [
+      [
+       "帶進客艙（手提）",
+       "符合登機箱尺寸的緊湊型折疊輕便推車",
+       "下機隨身帶走",
+       "如新加坡航空允許符合規格的輕便折疊推車入客艙；若機上置物櫃已滿仍須改機邊託運"
+      ],
+      [
+       "機邊託運（Gate Check）",
+       "一般可折疊推車",
+       "依機場規定於空橋門邊或行李轉盤領取",
+       "報到時須先向櫃台領取託運條；立榮航空等亦提供櫃台先辦手續、登機前交付人員"
+      ],
+      [
+       "報到櫃台直接託運",
+       "大型戰車型或不可折疊推車",
+       "目的地行李轉盤",
+       "建議使用專屬收納袋或防撞套保護輪組與車架"
+      ]
+     ],
+     "sources": [
+      "sq-child",
+      "uniair"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "免費行李額度與安全座椅佔位規定",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "推車與汽座免費額度：立榮航空規定每位嬰幼兒可享 1 件免費託運且不計入原免費額度；新加坡航空則允許隨嬰兒託運行李額度外，再加帶 1 台完全折疊推車與安全座椅；星宇航空不佔位嬰兒亦可帶 1 件行李（限重同成人艙等）與額外 5 公斤機上嬰兒必需品。",
+      "在機上使用安全座椅須另購座位：美國 FAA 明確指出，為未滿 2 歲幼兒購買機票佔位，是確保能在航班全程使用兒童安全座椅（CRS）的唯一方式；星宇與立榮航空均規定，2 歲以下若要於座位擺放安全座椅須購買兒童／佔位機票。",
+      "安全座椅安裝限制：依星宇航空客艙規範，體重 9 公斤以下須朝機尾後向安裝、9 至 18 公斤須朝機首前向安裝，且不接受須以汽車三點式安全帶固定之座椅；購買座椅前應確認具航空認證標章。"
+     ],
+     "sources": [
+      "uniair",
+      "sq-child",
+      "jx-infant",
+      "jx-cabin",
+      "faa-kids"
+     ]
+    },
+    {
+     "type": "warn",
+     "text": "多數全服務航空對轉乘廉價航空（如酷航）或支線小飛機時，即使推車尺寸可折疊，客艙若無空間仍會強制於空橋辦理機邊託運，下機後也不一定能在登機門直接取回，建議備妥背巾因應轉機或提領行李空檔。",
+     "sources": [
+      "sq-child"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "嬰兒奶水、母乳與副食品的 100ml 安檢豁免",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "帶嬰幼兒搭機最常見的誤會是擔心配方奶或水壺超過 100ml 被丟掉。無論在我國航空警察局、美國 TSA 或英國機場規定中，機上必需的嬰兒奶水、母乳、沖泡用飲用水及副食品皆屬 100ml 液體管制之豁免項目。",
+     "sources": [
+      "apb",
+      "tsa-baby",
+      "uk-baby"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "台灣機場（航警局規定）：必需但超過 100ml 的嬰兒牛奶／食品，應先向航空公司洽詢並於安檢線主動申報，經同意後不受 100ml 限制。",
+      "美國 TSA 規定：超過 3.4 盎司（100ml）的配方奶、母乳與果汁免裝入 1 夸脫透明袋，須自隨身包取出單獨檢查；即使未與嬰兒同行亦可攜帶母乳，搭配冷卻用冰寶／冷凝膠袋同樣允許隨身。",
+      "英國機場規定：隨嬰兒同行可攜帶旅程所需的嬰兒食品、牛奶與滅菌水（單一母乳容器上限 2,000ml），安檢人員可能會開瓶檢查，且手提行李禁止攜帶「冷凍結冰狀態」的母乳。"
+     ],
+     "sources": [
+      "apb",
+      "tsa-baby",
+      "uk-baby"
+     ]
+    }
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "沒有帶寶寶一起搭機，媽媽單獨搭機可以把擠好的母乳帶上飛機嗎？",
+   "a": "依美國 TSA 與英國 GOV.UK 規定，即使未與嬰兒同行，仍可將液態母乳作為醫療必要液體隨身攜帶通過安檢（英國限單一容器 2,000ml 以下且不可為結冰冷凍狀態）；不過實際仍須配合安檢單獨查驗並事先確認轉機國規定。",
+   "sources": [
+    "tsa-baby",
+    "uk-baby"
+   ]
+  },
+  {
+   "q": "2 歲以下不佔位嬰兒已經買了成人抱著搭機，安全座椅可以免費託運嗎？",
+   "a": "多數全服務航空（如新加坡航空、立榮航空）提供不佔位嬰兒至少 1 件免費嬰兒用品（推車或安全座椅）託運，但是否同時允許「推車＋汽座各 1 件」免費，依票種與航線不同，出發前應依承運航空官網為準。",
+   "sources": [
+    "sq-child",
+    "uniair"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "sq-child",
+   "name": "新加坡航空（Singapore Airlines）：與兒童同行旅客須知",
+   "url": "https://www.singaporeair.com/en_UK/sg/travel-info/special-assistance/travelling-with-children/",
+   "official": true,
+   "quotes": [
+    "along with a fully-collapsible stroller and car seat. Alternatively, you can carry a compact, foldable lightweight stroller on board the cabin.",
+    "all Scoot flights will require the stroller to be checked in at the aerobridge if there is no space in the cabin compartment."
+   ]
+  },
+  {
+   "id": "jx-infant",
+   "name": "星宇航空：嬰兒與兒童旅客搭機及行李額度說明",
+   "url": "https://www.starlux-airlines.com/zh-TW/booking/passenger/infants-and-children",
+   "official": true,
+   "quotes": [
+    "星宇航空接受出生7天以上未滿2歲之嬰兒旅客搭機可適用不佔位嬰兒票價，但須由其父母、法定監護人或16歲以上之同行人陪同。",
+    "不論搭乘艙等，每位行李額度皆為一件，而行李限重則與同艙等之成人額度相同。"
+   ]
+  },
+  {
+   "id": "jx-cabin",
+   "name": "星宇航空：可攜至客艙的特殊物品（兒童安全座椅規範）",
+   "url": "https://www.starlux-airlines.com/zh-TW/check-in-fly/baggage-information/general/carry-on-baggage/special-items-in-the-cabin",
+   "official": true,
+   "quotes": [
+    "體重9公斤（20磅）以下：兒童安全座椅須後向（朝機尾） 安裝。",
+    "體重9~18公斤（20–40 磅）：兒童安全座椅須前向（朝機首） 安裝。",
+    "需以三點式安全帶固定於機上座椅之安全座椅，恕不接受。"
+   ]
+  },
+  {
+   "id": "uniair",
+   "name": "立榮航空：行李須知（嬰兒推車、安全座椅與免費額度）",
+   "url": "https://www.uniair.com.tw/rwd/CMS/service/luggage_information",
+   "official": true,
+   "quotes": [
+    "可於行李櫃檯先辦理自備輪椅或嬰兒推車託運，並於登機前交付機場人員。",
+    "每位嬰幼兒可享有1件免費託運，且不計入免費託運額度中。",
+    "使用安全座椅，須另外購買座位擺放。"
+   ]
+  },
+  {
+   "id": "faa-kids",
+   "name": "美國聯邦航空總署（FAA）：兒童搭機安全座椅指引",
+   "url": "https://www.faa.gov/travelers/kids-corner",
+   "official": true,
+   "quotes": [
+    "Purchasing a ticket for your child under two is the only way to guarantee that your child can be secured in a CRS for that flight."
+   ]
+  },
+  {
+   "id": "apb",
+   "name": "內政部警政署航空警察局：轉機 LAGs 物品管制措施（嬰兒奶品例外）",
+   "url": "https://www.apb.npa.gov.tw/ch/app/artwebsite/view?module=artwebsite&id=1607&serno=9b78befc-87d2-49bc-bba1-a1cc1aa3de6f",
+   "official": true,
+   "quotes": [
+    "旅客攜帶搭機時所必要但未符合前述限量規定之嬰兒牛奶/食品、藥物或其他醫療所需之液體、膠狀及噴霧類物品，應先向航空公司洽詢，並於通過安檢線時，向安全檢查人員申報，於獲得同意後，可不受前揭規定之限制。"
+   ]
+  },
+  {
+   "id": "tsa-baby",
+   "name": "美國運輸安全管理局（TSA）：母乳、配方奶與果汁 3-1-1 豁免規定",
+   "url": "https://www.tsa.gov/travel/frequently-asked-questions/breast-milk-formula-and-juice-exempt-3-1-1-liquids-rule",
+   "official": true,
+   "quotes": [
+    "Formula, breast milk, juice in quantities greater than 3.4 ounces or 100 milliliters are allowed in carry-on baggage and do not need to fit within a quart-sized bag.",
+    "You do not need to travel with your child to bring breast milk.",
+    "Ice packs, freezer packs, frozen gel packs and other accessories required to cool formula, breast milk and juice - regardless of the presence of breast milk - are allowed in carry-on."
+   ]
+  },
+  {
+   "id": "uk-baby",
+   "name": "英國政府 GOV.UK：機場隨身行李嬰兒食品與奶水規定",
+   "url": "https://www.gov.uk/hand-luggage-restrictions/baby-food-and-baby-milk",
+   "official": true,
+   "quotes": [
+    "When travelling with a baby you’re allowed to take enough baby food, baby milk and sterilised water for the journey.",
+    "You can carry breast milk in hand luggage even if you’re not travelling with a baby. You cannot carry frozen breast milk in hand luggage. Individual containers of breast milk must hold no more than 2,000ml."
+   ]
+  }
+ ],
+ "related": [
+  "power-bank-on-planes",
+  "taiwan-domestic-flight-checked-baggage-per-passenger",
+  "baggage-lost-damaged"
+ ]
+}

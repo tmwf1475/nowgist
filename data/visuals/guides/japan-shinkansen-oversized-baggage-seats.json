@@ -1,0 +1,87 @@
+{
+ "source": "65bbab71768257fc",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "東海道新幹線行李尺寸分界與超標罰則",
+    "items": [
+     [
+      "160 公分以下（免預約）",
+      "免費；放頭頂架、腳邊或連廊區"
+     ],
+     [
+      "161–250 公分（已預約專屬席）",
+      "免加價；與一般指定席同價"
+     ],
+     [
+      "161–250 公分（未預約帶上車）",
+      "1,000 日圓（含稅）現場手續費"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Tokaido Shinkansen Size Thresholds & Fee",
+    "items": [
+     [
+      "160 cm or less (no booking)",
+      "Free; racks, footwell, or deck area"
+     ],
+     [
+      "161-250 cm (seat booked)",
+      "No extra fee; standard reserved price"
+     ],
+     [
+      "161-250 cm (unreserved onboard)",
+      "1,000 JPY (tax incl.) onboard fee"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "flow",
+   "zh": {
+    "title": "新幹線特大行李上車前檢查步驟",
+    "items": [
+     [
+      "測量長＋寬＋高",
+      "含輪子與手把：超過 160 公分即須預約，逾 250 公分禁帶"
+     ],
+     [
+      "確認搭乘路線",
+      "東海道／山陽／九州須預約；JR 東日本東北／北陸等免預約"
+     ],
+     [
+      "1 個月前選專屬席",
+      "訂票選「特大行李放置處附帶席」或連廊附鎖置物櫃"
+     ],
+     [
+      "準時搭上原班次",
+      "錯過列車不可改搭自由席，須重購下一班特大行李票"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Pre-Boarding Check for Oversized Bags",
+    "items": [
+     [
+      "Measure L + W + H",
+      "Include wheels/handles: >160 cm needs booking; >250 cm banned"
+     ],
+     [
+      "Check your Shinkansen line",
+      "Tokaido/Sanyo/Kyushu require booking; JR East lines do not"
+     ],
+     [
+      "Reserve 1 month ahead",
+      "Pick 'Oversized Baggage Area' or IC-lock 'Compartment' seat"
+     ],
+     [
+      "Do not miss your train",
+      "Cannot board non-reserved cars if missed; buy a new seat"
+     ]
+    ]
+   }
+  }
+ ]
+}

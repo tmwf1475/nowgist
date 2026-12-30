@@ -1,0 +1,79 @@
+{
+ "source": "454dc9ded8682e8a",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "減班休息兩大政府補貼與最低工資底線",
+    "items": [
+     [
+      "最低工資保障：30,900 元",
+      "2027 年起全時月薪底線，減班休息不得低於此數額"
+     ],
+     [
+      "僱用安定措施：補差額 70%",
+      "3 大製造業減班達 30 日可領，最長 6 個月至 2027/4/30"
+     ],
+     [
+      "再充電訓練：每月最高 16,300 元",
+      "不限行業自行參訓可領，與安定補貼合計不逾薪資差額"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Furlough Wage Floor & Two Government Subsidies",
+    "items": [
+     [
+      "Minimum wage floor: NT$30,900",
+      "2027 full-time monthly minimum; furlough pay cannot drop below"
+     ],
+     [
+      "Stabilization: 70% of wage gap",
+      "3 manufacturing sectors with 30+ days; up to 6 mos thru 2027/4/30"
+     ],
+     [
+      "Recharge training: up to NT$16,300",
+      "Any reported sector; combinable up to the total furlough wage gap"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "flow",
+   "zh": {
+    "title": "遇到減班休息或跨區調職的正確應對順序",
+    "items": [
+     [
+      "要求書面協議或核對調職五原則",
+      "減班須個別書面同意且不逾 3 個月；調職須符第 10-1 條"
+     ],
+     [
+      "不可無故曠職，先留書面異議",
+      "對片面減薪或遠距未補助調職提出書面異議，並打 1955 諮詢"
+     ],
+     [
+      "通報領補貼或 30 日內第 14 條終止",
+      "同意減班確認列冊領 70% 或訓津；違法不改 30 日內求償資遣費"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Step-by-Step Response to Furloughs or Transfers",
+    "items": [
+     [
+      "Check written consent / 5 rules",
+      "Furlough needs written consent & <=3 mos; transfer needs Art. 10-1"
+     ],
+     [
+      "Keep working & object in writing",
+      "Avoid unexcused-absence claims; send written objection & call 1955"
+     ],
+     [
+      "Subsidies or 30-day Art. 14 quit",
+      "Verify reporting for 70% / training aid, or quit in 30d for severance"
+     ]
+    ]
+   }
+  }
+ ]
+}

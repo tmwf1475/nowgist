@@ -1,0 +1,277 @@
+{
+ "slug": "japan-prescription-yakkan-shoumei",
+ "title": "帶處方藥或醫療器材去日本要申請藥監證明嗎？1 個月用量上限與線上申辦",
+ "description": "台灣旅客赴日攜帶處方藥、胰島素針劑、隱形眼鏡的免申請上限，以及何時須線上申辦「輸入確認書」與管制藥品事前許可。",
+ "region": "日本",
+ "topic": "customs",
+ "checked": "2026-12-30",
+ "summary": [
+  "舊稱「藥監證明」自 2020 年 9 月起已更名為「輸入確認書（Yunyu Kakunin-sho）」，自 2025 年 7 月起原則採線上免費申請。",
+  "處方藥、毒藥、劇藥及預充式或自用注射組件（含藥物與針具），隨身攜帶 1 個月份以內免事先申請；但若單獨攜帶空針筒，即使只有 1 支也要申請。",
+  "一般成藥、指定醫藥部外品與拋棄式隱形眼鏡可帶 2 個月份以內，外用藥（非處方）與化妝品每品項 24 個以內免申請。",
+  "含麻藥（如嗎啡、吩坦尼、可待因）或覺醒劑原料（如 Lisdexamfetamine、偽麻黃鹼）須提前至少 14 天向麻藥取締部申請許可；安非他命與甲基安非他命全面禁止攜帶。"
+ ],
+ "sections": [
+  {
+   "heading": "免申請上限：處方藥、針劑與醫療器材怎麼算",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "日本對台灣等海外旅客攜帶個人自用藥品與醫療器材設有多項「特例免申請上限」。在標準範圍內，旅客無須事前辦理任何文件即可直接通關；但只要超過數量、或屬於醫師專用醫療器材，就必須依日本《藥機法》事先取得「輸入確認書（Yunyu Kakunin-sho）」或禁止攜入。",
+     "sources": [
+      "mhlw-en",
+      "mhlw-jp"
+     ]
+    },
+    {
+     "type": "table",
+     "head": [
+      "品項類別",
+      "免申請自用上限",
+      "實務計算與注意事項"
+     ],
+     "rows": [
+      [
+       "處方藥、毒藥、劇藥",
+       "1 個月份以內",
+       "依醫師處方每日用法用量計算，僅限本人自用"
+      ],
+      [
+       "自用注射藥劑與專用針具",
+       "1 個月份以內",
+       "僅限「預充式注射筆」或「自我注射套組」（如胰島素），須藥與針併帶"
+      ],
+      [
+       "一般成藥、指定醫藥部外品",
+       "2 個月份以內",
+       "按內容總顆數換算，例如 1 天 6 錠即 360 錠為 2 個月"
+      ],
+      [
+       "外用藥（非處方/毒劇藥）",
+       "每品項 24 個以內",
+       "含軟膏、貼布、眼藥水等標準包裝"
+      ],
+      [
+       "化妝品",
+       "每品項 24 個以內",
+       "同品項不論品牌、色號合計 24 個（如口紅合計 24 支）"
+      ],
+      [
+       "拋棄式隱形眼鏡",
+       "2 個月份以內",
+       "雙週拋約 8 副、日拋約 60 對；家用醫療器材（如按摩器）限 1 組"
+      ]
+     ],
+     "sources": [
+      "mhlw-en",
+      "mhlw-jp"
+     ]
+    },
+    {
+     "type": "warn",
+     "text": "根據厚生勞動省問答集，若未同時攜帶藥液而單獨攜帶空針筒或空針具，即屬於「醫療器材」單獨輸入，哪怕只帶 1 支也必須事先申辦輸入確認書；此外一般個人完全不得輸入供醫療院所醫師使用的專業級醫療器材。",
+     "sources": [
+      "mhlw-qa",
+      "mhlw-jp"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "成分紅線：麻藥、向精神藥與禁止攜帶藥品",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "藥量在 1 個月份以內並不代表一定免申請！日本厚生勞動省麻藥取締部將精神科、止痛與感冒常見成分區分為不同管制層級，出發前務必請開立處方的醫師或藥師核對藥袋上的英文學名。",
+     "sources": [
+      "ncd",
+      "mhlw-en"
+     ]
+    },
+    {
+     "type": "table",
+     "head": [
+      "管制分類",
+      "常見成分舉例",
+      "台灣旅客攜帶規定"
+     ],
+     "rows": [
+      [
+       "全面禁止（嚴禁任何數量）",
+       "甲基安非他命、安非他命（含美國 ADHD 藥物 Adderall）、海洛因、鴉片粉、大麻製品",
+       "就算持有台灣或外國合法處方箋，也絕對禁止帶入或帶出日本"
+      ],
+      [
+       "麻藥（Narcotics）",
+       "嗎啡、吩坦尼、羥考酮（Oxycodone）、可待因（Codeine）、Tapentadol",
+       "不論攜帶天數多少，均須事前向麻藥取締部取得輸入／輸出許可"
+      ],
+      [
+       "覺醒劑原料",
+       "Lisdexamfetamine（Vyvanse）、偽麻黃鹼（Pseudoephedrine）",
+       "須事前向麻藥取締部取得許可；提醒台灣常見複方鼻塞感冒藥常含偽麻黃鹼"
+      ],
+      [
+       "向精神藥（Psychotropics）",
+       "Zolpidem（史蒂諾斯）、Alprazolam、Clonazepam、Diazepam、Methylphenidate（利他能）",
+       "非針劑且未超過官方限量表通常免麻藥部許可；超量或超過 1 個月份須附英文診斷書或洽地方厚生局"
+      ]
+     ],
+     "sources": [
+      "ncd",
+      "mhlw-jp"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "所有受管制藥品都必須由患者本人隨身攜帶入境，不能委託同團親友代帶，也不得以國際郵寄或快遞寄往日本。",
+      "含麻藥或覺醒劑原料的剩餘藥品若打算於離境時帶回台灣，申請時必須同時勾選提交「輸出申請書（EXPORT）」，離境方向欄位建議填寫「To return home」。",
+      "中藥或漢方藥品若含有犀角、麝香、虎骨、熊膽等《華盛頓公約（CITES）》列管瀕危動植物成分，亦受輸出入管制限制。"
+     ],
+     "sources": [
+      "ncd",
+      "mhlw-jp"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "線上申請「輸入確認書」與管制藥品許可流程",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "超過免申請上限的處方藥（超過 1 個月份）或超量隱形眼鏡等一般藥品器材，須透過「醫藥品等輸入確認情報系統」申辦輸入確認書；含麻藥或覺醒劑原料者，則須另外寄送申請文件給入境機場對應區域的麻藥取締部（NCD）。",
+     "sources": [
+      "impconf",
+      "mhlw-sys",
+      "ncd"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "確認申請管道：一般藥品超量請至 impconf.mhlw.go.jp 註冊帳號線上申請（2025 年 7 月 1 日起原則全面改為線上辦理）；麻藥或覺醒劑原料則下載 Word 申請書寄至入境機場轄區 NCD 信箱。",
+      "準備應備文件：效期內處方箋或 3 個月內開立之英文醫師診斷書（須載明病患姓名、現居地址、具體病名與治療理由、藥品劑量與強度、醫師簽名及開立日期），以及藥品外盒或說明書清晰照片（NCD 系統不支援 HEIC 檔，請轉為 JPEG 或 PDF）。",
+      "掌握申請時程：向麻藥取締部申請許可須於出發前至少 14 天送件（東京 NCD 明確公告不受理任何急件或臨時申請；遇日本年末年始假期如 12 月 29 日至 1 月 3 日更有提前截止日）。",
+      "機場通關出示：審核通過後可於系統下載電子版輸入確認書（PDF）或攜帶 NCD 核發的輸入／輸出許可證，入境日本時主動向海關人員出示查驗。"
+     ],
+     "ordered": true,
+     "sources": [
+      "impconf",
+      "mhlw-sys",
+      "ncd",
+      "mhlw-qa"
+     ]
+    }
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "以前說的「藥監證明」現在還是一樣的嗎？",
+   "a": "名稱已經更改但用途相同。日本厚生勞動省自 2020 年 9 月 1 日（令和 2 年 9 月 1 日）起將原本的「藥監證明」正式改名為「輸入確認書（Yunyu Kakunin-sho）」，且自 2025 年 7 月 1 日起原則上改採線上系統免費申辦，無須再跨海郵寄紙本。",
+   "sources": [
+    "mhlw-jp",
+    "mhlw-sys",
+    "impconf"
+   ]
+  },
+  {
+   "q": "帶胰島素筆針或自費減重注射筆去日本，超過幾支才要申請？",
+   "a": "不是單看支數，而是看「是否為 1 個月份以內」且「是否同時包含藥劑與注射器」。只要是醫師指示自用的預充式注射筆或自我注射套組，合計用量在 1 個月份以內即免申請；但超過 1 個月份，或只單獨帶空針具而無藥劑（哪怕只有 1 支），就一定要事前線上申辦輸入確認書。",
+   "sources": [
+    "mhlw-en",
+    "mhlw-qa"
+   ]
+  },
+  {
+   "q": "台灣常見含偽麻黃鹼（Pseudoephedrine）的感冒藥能直接帶去日本嗎？",
+   "a": "請先核對藥盒或藥單成分！日本麻藥取締部將 Pseudoephedrine 列為「覺醒劑原料（Stimulants' Raw Materials）」管制，依規定攜帶入境須事先取得許可；若只是短期旅遊備用感冒藥，建議改選不含偽麻黃鹼或可待因成分的常備藥品，以免誤觸法規。",
+   "sources": [
+    "ncd"
+   ]
+  },
+  {
+   "q": "處方安眠藥或過動症藥品（如史蒂諾斯、利他能）要辦麻藥取締部許可嗎？",
+   "a": "Zolpidem（史蒂諾斯）與 Methylphenidate（利他能）在日本屬於「向精神藥（Psychotropics）」。若是口服劑型且攜帶量在厚生勞動省限量表以下，無須辦理麻藥取締部許可；但若屬注射劑型或超過限量表／超過 1 個月份，仍須準備英文診斷書並洽地方厚生局辦理確認。",
+   "sources": [
+    "ncd",
+    "mhlw-jp"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "mhlw-en",
+   "name": "厚生勞動省：個人自用攜帶醫藥品入境日本須知（英文版）",
+   "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iyakuhin/kojinyunyu/topics/tp010401-1_00001.html",
+   "official": true,
+   "quotes": [
+    "◆ Poison, Deadly poison, Prescription drug : Up to 1 month supply",
+    "◆ Drug for external use (excluding Poison, Deadly poison, Prescription drug) : Up to 24 per one item",
+    "◆ Injectable drug and Syringe for the drug: Up to 1 month supply * Only \"Pre-filled Syringe\" or \"Self-injection Kit\"",
+    "◆ Other Drugs, Quasi drugs : Up to 2 month supply",
+    "◆ Medical device for household use (e.g. electric massaging tools): 1 set",
+    "◆ Disposable contact lens: Up to 2 month supply"
+   ]
+  },
+  {
+   "id": "mhlw-jp",
+   "name": "厚生勞動省：醫藥品等個人輸入規定（日文版）",
+   "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iyakuhin/kojinyunyu/topics/tp010401-1.html",
+   "official": true,
+   "quotes": [
+    "令和2年9月1日以降、薬監証明に代えて輸入確認証を取得していただくことになりました。",
+    "一般の個人が、医家向けの医療機器の輸入はできません。"
+   ]
+  },
+  {
+   "id": "mhlw-sys",
+   "name": "厚生勞動省：醫藥品等輸入確認情報系統線上化通知",
+   "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iyakuhin/kojinyunyu/topics/index_00021.html",
+   "official": true,
+   "quotes": [
+    "令和７年７月１日より上記の申請区分についてはオンライン申請が原則となっております。"
+   ]
+  },
+  {
+   "id": "impconf",
+   "name": "厚生勞動省：輸入確認線上申請系統（Application for Import Confirmation）",
+   "url": "https://impconf.mhlw.go.jp/about_en.htm",
+   "official": true,
+   "quotes": [
+    "The Application for Import Confirmation enables you to conduct processing online for the Yunyu Kakunin-sho/Import Certificate, which is necessary to import pharmaceuticals, etc. for personal use.",
+    "The electronic file of the Yunyu Kakunin-sho/Import Certificate will be sent to the email address registered when creating an account and the email address registered as delivery at the time of application."
+   ]
+  },
+  {
+   "id": "ncd",
+   "name": "厚生勞動省麻藥取締部：攜帶管制成分藥品出入境日本申請指南",
+   "url": "https://www.ncd.mhlw.go.jp/en/application2.html",
+   "official": true,
+   "quotes": [
+    "If your medicine is in “Narcotics” and/or “Stimulants' Raw Materials”, you need to get a permission before you enter/leave Japan.",
+    "You should apply at least 14 days prior to your travel.",
+    "No individual travelers can import/export medicines including the following substances, even if they are prescribed medicines in yourcountry;",
+    "・Methamphetamine and Amphetamine(INN:Dexamphetamine, Levamfetamine)",
+    "・Srimulants Raw Materisls:Lisdexamfetamine(Vyvanse, Elvanse...), Pseudoephedrine..."
+   ]
+  },
+  {
+   "id": "mhlw-qa",
+   "name": "厚生勞動省：海外旅客攜帶藥品入境問答（PDF）",
+   "url": "https://www.mhlw.go.jp/content/001686827.pdf",
+   "official": true,
+   "quotes": [
+    "If you bring/send medicines with syringes for them (permissive self-injection like insulin) at the same time for less than 1 month supply, Certificate for Import Confirmation is not required.",
+    "However, if you import syringe only (without medicines), you need to apply for Import Confirmation as medical devices even if you import 1 piece."
+   ]
+  }
+ ],
+ "related": [
+  "japan-customs-limits",
+  "japan-pre-departure-checklist",
+  "visit-japan-web"
+ ]
+}

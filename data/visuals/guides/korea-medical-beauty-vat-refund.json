@@ -1,0 +1,95 @@
+{
+ "source": "b8b6b7f1a92f77af",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "韓國醫美療程 vs. 一般購物退稅（2026–2027）",
+    "items": [
+     [
+      "醫美／皮膚科美容療程",
+      "2025 年 12 月 31 日已落日，2026–2027 無 10% 退稅"
+     ],
+     [
+      "藥妝／百貨實體商品",
+      "照常退稅；單筆未滿 100 萬韓元可即時退稅"
+     ],
+     [
+      "市區預先／機場事後退稅",
+      "市區單筆 600 萬韓元內；機場退稅無上限"
+     ],
+     [
+      "一般疾病治療診療費",
+      "依法免徵 10% VAT（原本就無稅可退）"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Korea medical-beauty vs. retail Tax-Free (2026–2027)",
+    "items": [
+     [
+      "Cosmetic / dermatology care",
+      "Ended December 31, 2025; no 10% refund in 2026–2027"
+     ],
+     [
+      "Retail cosmetics / apparel",
+      "Active; immediate refund under KRW 1,000,000/receipt"
+     ],
+     [
+      "Downtown / airport retail refund",
+      "Downtown <= KRW 6,000,000; airport unlimited"
+     ],
+     [
+      "Disease-treatment clinic care",
+      "VAT-exempt by law (no 10% VAT charged)"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "timeline",
+   "zh": {
+    "title": "韓國外國人醫美 10% VAT 退稅制度時間軸",
+    "items": [
+     [
+      "2016 年 4 月 1 日",
+      "開辦外國人美容整形 10% VAT 限時退稅"
+     ],
+     [
+      "2025 年 7 月 31 日",
+      "企劃財政部《2025 稅制改編案》拍板到期結束"
+     ],
+     [
+      "2025 年 12 月 31 日",
+      "《租稅特例限制法》第 107 條之 3 最後適用日"
+     ],
+     [
+      "2026 年 9 月至 2027 年",
+      "現行法仍鎖定 2025 年底截止，赴韓醫美不退稅"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Timeline of Korea's foreign 10% medical VAT refund",
+    "items": [
+     [
+      "April 1, 2016",
+      "Temporary 10% cosmetic medical VAT refund launched"
+     ],
+     [
+      "July 31, 2025",
+      "MOEF 2025 Tax Reform confirmed sunset termination"
+     ],
+     [
+      "December 31, 2025",
+      "Final eligible supply date under Art. 107-3"
+     ],
+     [
+      "September 2026 – 2027",
+      "Active law keeps Dec 2025 cutoff; no clinic VAT refund"
+     ]
+    ]
+   }
+  }
+ ]
+}

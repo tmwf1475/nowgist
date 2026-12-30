@@ -1,0 +1,101 @@
+{
+ "source": "143e1a6ffb04b68f",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "四都敬老卡一般長輩月均點數（1 點＝1 元）",
+    "items": [
+     [
+      "臺北市（月發）",
+      "計程車單趟 85 點，聯醫掛號 50 點"
+     ],
+     [
+      "新北市（月發）",
+      "計程車單趟 85 點，YouBike 前 30 分免費"
+     ],
+     [
+      "臺中市（月發）",
+      "計程車單趟 100 點（原住民每月 1,500 點）"
+     ],
+     [
+      "高雄市（季發 1,800 點）",
+      "月均 600 點，輕軌與公車式小黃免費"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Monthly Avg. Senior Card Points in 4 Cities (1 pt = NT$1)",
+    "items": [
+     [
+      "Taipei (Monthly)",
+      "85 pts/taxi trip, 50 pts City Hospital fee"
+     ],
+     [
+      "New Taipei (Monthly)",
+      "85 pts/taxi trip, first 30 min YouBike free"
+     ],
+     [
+      "Taichung (Monthly)",
+      "100 pts/taxi trip (1,500/mo for Indigenous)"
+     ],
+     [
+      "Kaohsiung (1,800/Quarter)",
+      "600 pts/mo avg., free light rail & taxi-bus"
+     ]
+    ]
+   },
+   "values": [
+    600,
+    600,
+    1000,
+    600
+   ]
+  },
+  {
+   "type": "timeline",
+   "zh": {
+    "title": "2026–2027 長者疫苗與敬老卡升級時程",
+    "items": [
+     [
+      "2026 年 1 月",
+      "公費 PCV20 上路；臺北一般長輩聯醫扣 50 點"
+     ],
+     [
+      "2026 年 7–8 月",
+      "雙北敬老卡升至 600 點；8 月 1 日臺北擴大 50 歲低收帶狀疱疹、8 月 10 日新增 PCV21"
+     ],
+     [
+      "2026 年 10 月",
+      "高雄敬老卡改每季 1,800 點；臺中計程車折抵升至 100 元"
+     ],
+     [
+      "2027 年 1 月 5 日",
+      "公費加強型流感疫苗擴大至全國 65 歲以上未接種長者"
+     ]
+    ]
+   },
+   "en": {
+    "title": "2026–2027 Senior Vaccine & Card Upgrade Timeline",
+    "items": [
+     [
+      "January 2026",
+      "Free PCV20 launches; Taipei City Hospital 50-pt copay"
+     ],
+     [
+      "July–August 2026",
+      "Taipei/New Taipei 600 pts; Taipei 50+ low-income shingles (August 1) & PCV21 (August 10)"
+     ],
+     [
+      "October 2026",
+      "Kaohsiung 1,800 pts/quarter; Taichung taxi deduction NT$100"
+     ],
+     [
+      "January 5, 2027",
+      "Free enhanced flu vaccine expands to all unvaccinated 65+ seniors nationwide"
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,93 @@
+{
+ "source": "b3cd513e77ac1f74",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "歐鐵主要高速列車二等座參考訂位費（歐元）",
+    "items": [
+     [
+      "德國 ICE 國內線（選配）",
+      "€5.50（跨荷德 6/26～8/31 改強制）"
+     ],
+     [
+      "義大利 Frecciarossa 國內段",
+      "€10（一等座 €13）"
+     ],
+     [
+      "法國 TGV 巴黎—里昂—馬賽",
+      "€10（一等座 €20）"
+     ],
+     [
+      "Eurostar 巴黎—倫敦",
+      "€35（Plus 艙 €40）"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Eurail 2nd-class seat reservation fees across top routes (EUR)",
+    "items": [
+     [
+      "German ICE domestic (optional)",
+      "€5.50 (NL–DE mandatory June 26–August 31)"
+     ],
+     [
+      "Italian Frecciarossa domestic",
+      "€10 (€13 in 1st class)"
+     ],
+     [
+      "French TGV Paris–Lyon–Marseille",
+      "€10 (€20 in 1st class)"
+     ],
+     [
+      "Eurostar Paris–London",
+      "€35 (€40 in Eurostar Plus)"
+     ]
+    ]
+   },
+   "values": [
+    5.5,
+    10,
+    10,
+    35
+   ]
+  },
+  {
+   "type": "timeline",
+   "zh": {
+    "title": "搭乘 Eurostar 歐鐵通行證時間規劃",
+    "items": [
+     [
+      "出發前 2～3 個月",
+      "先搶倫敦線通行證強制訂位（€35～€43 ＋ €2 系統費）"
+     ],
+     [
+      "出發前 1 天",
+      "確認 2 件大行李最長邊不超過 85 cm 與手提袋尺寸"
+     ],
+     [
+      "開車前 30 分鐘以上",
+      "抵達聖潘克拉斯／巴黎北站完成安檢與邊境證照查驗"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Eurostar timing checklist for Eurail Pass holders",
+    "items": [
+     [
+      "2–3 months before travel",
+      "Book capped London passholder seats (€35–€43 + €2 fee)"
+     ],
+     [
+      "1 day before travel",
+      "Verify your 2 large bags are within 85 cm plus hand luggage"
+     ],
+     [
+      "At least 30 min prior",
+      "Arrive at St Pancras or Gare du Nord for security and passport control"
+     ]
+    ]
+   }
+  }
+ ]
+}

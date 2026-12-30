@@ -1,0 +1,84 @@
+{
+ "source": "80b9072dda11dffd",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "115 年度 6 歲以下子女免稅額＋幼兒學前扣除額合計",
+    "items": [
+     [
+      "1 名 6 歲以下子女",
+      "免稅額 15.15 萬＋第 1 名 15 萬＝30.15 萬"
+     ],
+     [
+      "2 名 6 歲以下子女",
+      "免稅額 30.3 萬＋幼兒扣除 37.5 萬＝67.8 萬"
+     ],
+     [
+      "3 名 6 歲以下子女",
+      "免稅額 45.45 萬＋幼兒扣除 60 萬＝105.45 萬"
+     ]
+    ]
+   },
+   "en": {
+    "title": "ROC 115 Age 6 & Under Exemption + Preschool Deduction",
+    "items": [
+     [
+      "1 child aged 6 or under",
+      "NT$151,500 exemption + NT$150,000 = NT$301,500"
+     ],
+     [
+      "2 children aged 6 or under",
+      "NT$303,000 exemption + NT$375,000 = NT$678,000"
+     ],
+     [
+      "3 children aged 6 or under",
+      "NT$454,500 exemption + NT$600,000 = NT$1,054,500"
+     ]
+    ]
+   },
+   "values": [
+    301500,
+    678000,
+    1054500
+   ]
+  },
+  {
+   "type": "flow",
+   "zh": {
+    "title": "多子女家庭幼兒學前特別扣除額排行判定步驟",
+    "items": [
+     [
+      "1. 先篩選 6 歲以下子女",
+      "115 年度為民國 109 年（2020 年）含該年以後出生"
+     ],
+     [
+      "2. 排除 7 歲以上兄姊",
+      "已滿 7 歲子女僅列報免稅額，不計入幼兒扣除排行"
+     ],
+     [
+      "3. 按合格人數依序加總",
+      "第 1 名 15 萬，第 2 名起每人 22.5 萬（無排富）"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Multi-Child Preschool Tier Counting Steps",
+    "items": [
+     [
+      "1. Filter children aged <=6",
+      "Born in or after 2020 (ROC 109) for ROC 115 filings"
+     ],
+     [
+      "2. Exclude siblings aged 7+",
+      "Children aged 7+ claim exemption only and do not count"
+     ],
+     [
+      "3. Sum tiered deductions",
+      "NT$150,000 for 1st, NT$225,000 each from 2nd+ (no wealth bar)"
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "source": "38dcb2d3fc1b9f59",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "外國人在台駕車兩大途徑",
+    "items": [
+     [
+      "國際駕照（IDP）",
+      "30 天內免簽證；超過須辦簽證，最長 1 年"
+     ],
+     [
+      "免考換領台灣駕照",
+      "6 個月以上居留＋驗證體檢，規費 200 元"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Two ways foreigners drive in Taiwan",
+    "items": [
+     [
+      "International Driving Permit",
+      "30 days without endorsement; max 1 year with endorsement"
+     ],
+     [
+      "Taiwan license conversion",
+      "6+ months stay + auth & exam, NT$200 fee"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "flow",
+   "zh": {
+    "title": "外國駕照免考換發流程",
+    "items": [
+     [
+      "查核互惠名單",
+      "確認發照國／州條件與 6 個月居留規定"
+     ],
+     [
+      "驗證與翻譯",
+      "驗證正本，非英文駕照附驗證中文譯本"
+     ],
+     [
+      "指定醫院體檢",
+      "視力與體檢合格表 1 年內有效"
+     ],
+     [
+      "監理所換領",
+      "帶 3 張 1 吋照片與 200 元領照，每 6 年換發"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Foreign license conversion steps",
+    "items": [
+     [
+      "Check reciprocity",
+      "Verify country/state rules and 6-month residency"
+     ],
+     [
+      "Authenticate & translate",
+      "Verify original; translate non-English licenses"
+     ],
+     [
+      "Medical exam",
+      "Designated clinic checkup, valid 1 year"
+     ],
+     [
+      "Apply at MVO",
+      "Three 1-inch photos + NT$200; renew every 6 years"
+     ]
+    ]
+   }
+  }
+ ]
+}

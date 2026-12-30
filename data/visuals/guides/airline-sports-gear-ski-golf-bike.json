@@ -1,0 +1,92 @@
+{
+ "source": "838e9968dfd323f4",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "託運運動器材三道尺寸上限（公分）",
+    "items": [
+     [
+      "標準免超尺寸線",
+      "長寬高合計 158 公分，超過可能收超尺寸費。"
+     ],
+     [
+      "需事前通報線",
+      "合計 203 公分以上須起飛前 24 小時聯絡客服。"
+     ],
+     [
+      "客機託運上限線",
+      "合計 292 公分以上原則改走貨運（預先申請除外）。"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Three Linear Size Caps for Checked Sports Gear (cm)",
+    "items": [
+     [
+      "Standard size cap",
+      "158 cm total; larger bags may trigger oversize charges."
+     ],
+     [
+      "Advance notice cap",
+      "Over 203 cm requires contacting support 24 hours ahead."
+     ],
+     [
+      "Checked cargo cutoff",
+      "Over 292 cm typically ships as cargo unless pre-approved."
+     ]
+    ]
+   },
+   "values": [
+    158,
+    203,
+    292
+   ]
+  },
+  {
+   "type": "flow",
+   "zh": {
+    "title": "自行車／雪板防損打包四步驟",
+    "items": [
+     [
+      "事前通報尺寸重量",
+      "起飛前 24 小時（或 5 工作日）通報，確認不超 32 公斤上限。"
+     ],
+     [
+      "拆卸並固定突出物",
+      "自行車輪胎洩氣、把手轉 90 度、卸下或內收踏板。"
+     ],
+     [
+      "選用硬殼箱或專用箱",
+      "勿用塑膠袋或無墊軟袋，也不塞入衣物雜物。"
+     ],
+     [
+      "至超大櫃台交運存證",
+      "提早赴特殊行李櫃台交運，託運前後拍照留存。"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Four-Step Packing Flow for Bikes and Skis",
+    "items": [
+     [
+      "Notify airline early",
+      "Give 24-hour (or 5-day) notice and keep weight under 32 kg."
+     ],
+     [
+      "Disassemble & secure",
+      "Deflate bike tyres, turn handlebars 90 degrees, remove or invert pedals."
+     ],
+     [
+      "Use a hard-shell case",
+      "Never use plastic or unpadded bags; do not pack clothes inside."
+     ],
+     [
+      "Check at odd-sized desk",
+      "Arrive early for odd-sized drop-off and take condition photos."
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,206 @@
+{
+ "slug": "europe-low-emission-zone-ztl-fines",
+ "title": "歐洲自駕低排放區（LEZ）與義大利 ZTL 禁行區罰單怎麼辦？事前登記與租車代繳費",
+ "description": "歐洲自駕最怕跨國罰單！整理法國 Crit'Air 環保標籤（€3.85／罰 €68～€450）、倫敦 ULEZ（每日 £12.50／罰單 £180）、羅馬 ZTL（€83）規定，以及租車收罰單與申訴提醒。",
+ "region": "歐洲",
+ "topic": "transport",
+ "checked": "2026-12-30",
+ "summary": [
+  "法國城市低排放區（ZFE-m，如大巴黎區平日 08:00～20:00 限制未分級或 Crit'Air 3、4、5 級車）須貼官方 Crit'Air 環保標籤，唯一官網申請價（寄法國境內）為 €3.85，未貼或違規一般定額罰款 €68 起、最高可達 €450。",
+  "英國大倫敦全區（1,500 平方公里）實施 ULEZ，汽車須達汽油 Euro 4、柴油 Euro 6 排放標準；未達標車輛每日須繳 £12.50，未繳者將被攝影開罰 £180（14 日內繳納減半為 £90）。",
+  "義大利羅馬等古城設有攝影監控的交通限制區（ZTL），未獲授權誤闖標準罰鍰為 €83（逆向躲避攝影機更重罰 €327 並吊扣駕照與記點）；就算開電動車或住區內飯店，也須依當地規定事先登錄車牌。",
+  "歐洲交通罰則普遍較台灣嚴格，且外交部領事事務局明文提醒外館無法代墊罰金或代理訴訟；租車時應確認合約的罰單轉寄與行政手續費條款，收到官方通知應在期限內繳納或依規定申訴。"
+ ],
+ "sections": [
+  {
+   "heading": "歐洲三大常見都會區管制：法國 Crit'Air、倫敦 ULEZ 與義大利 ZTL",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "歐洲多數主要城市已全面用電子攝影機自動辨識車牌，判斷車輛是否符合低排放標準（LEZ）或具備交通限制區（ZTL）通行許可。自駕旅客常在毫無攔檢的狀況下經過閘門，回台灣才透過租車公司收到跨國罰單。",
+     "sources": [
+      "fr-critair",
+      "tfl-ulez",
+      "roma-fine"
+     ]
+    },
+    {
+     "type": "table",
+     "head": [
+      "國家／區域",
+      "管制制度與標準",
+      "事前申請／每日規費",
+      "違規罰則（官方公告）"
+     ],
+     "rows": [
+      [
+       "法國（巴黎等 ZFE-m 低排放區）",
+       "依車齡與排放分 6 級 Crit'Air 貼紙；例如大巴黎區平日 8:00～20:00 禁止未分級及 Crit'Air 3/4/5 輕型車（3.5 噸以下）進入",
+       "唯一官網 certificat-air.gouv.fr 申請，寄送法國境內含郵資 €3.85（寄海外另計郵資）",
+       "一般定額罰款 €68 起，最高可罰至 €450"
+      ],
+      [
+       "英國（大倫敦全區 1,500 平方公里 ULEZ）",
+       "3.5 噸以下汽車與廂型車須達汽油 Euro 4（NOx）、柴油 Euro 6（NOx & PM）；機車為 Euro 3",
+       "未達標準車輛須線上繳納每日 £12.50（多數近期租車皆已達標，取車前仍須向車行確認）",
+       "未達標又未繳費開立 PCN 罰單 £180；14 天內繳納減半為 £90"
+      ],
+      [
+       "義大利（羅馬 Centro Storico / Tridente / Fascia Verde）",
+       "ZTL 攝影閘門限授權車牌進入；羅馬 Fascia Verde 另禁 Euro 0/1/2 汽柴油及 Euro 3 柴油車於週一至週六行駛",
+       "若入住 ZTL 區內旅館，須事先請飯店協助將租車車牌登錄系統；電動／氫能車亦須依新規辦理登記",
+       "未授權闖入 ZTL 罰鍰 €83；若逆向企圖規避攝影機另罰 €327、吊扣駕照 1 至 3 個月並記 10 點"
+      ]
+     ],
+     "sources": [
+      "fr-critair",
+      "tfl-ulez",
+      "roma-fine",
+      "roma-ztl"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "取車前與入住 ZTL 區飯店必做 3 件事",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "確認租車是否已貼有當地環保標籤：跨國取車（例如在德國或瑞士租車開進法國巴黎、里昂等 ZFE-m）最容易沒有法國 Crit'Air 貼紙；若開自有或跨國車，須提前上法國唯一官網 certificat-air.gouv.fr 線上申請（國外註冊車輛僅限線上申辦）。",
+      "看到「ZTL Attiva / Zona a Traffico Limitato」紅圈標誌立刻停看：即使導航指示直行，也絕不可硬闖或企圖倒車、逆向閃躲鏡頭；羅馬警方曾針對逆向避拍開出 €327 加 €83 併罰並吊扣駕照。",
+      "訂到 ZTL 內飯店先傳車牌給櫃檯：抵達後務必提供完整租車車牌請旅館登錄白名單，或直接把車停在 ZTL 外圍停車場再步行進城。"
+     ],
+     "ordered": true,
+     "sources": [
+      "fr-critair",
+      "roma-fine",
+      "roma-ztl"
+     ]
+    },
+    {
+     "type": "warn",
+     "text": "切勿誤信 Google 搜尋出現的 Crit'Air 高價代辦網站：法國公共服務網（Service-Public）明確警告 certificat-air.gouv.fr 才是唯一官方核發網站，且車窗前緣貼紙必須正面朝外清晰可見。",
+     "sources": [
+      "fr-critair"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "收到租車公司行政費與跨國罰單怎麼處理？",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "當歐洲攝影系統開罰時，罰單會先寄到租車公司登記地址，租車公司依法提供承租人資料給當地執法機關，並依租車契約另行從信用卡扣取一筆「罰單資料轉交行政處理費」（此費用僅為租車公司作業費，並非已代繳政府罰款）。",
+     "sources": [
+      "boca-drive",
+      "tfl-ulez"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "區分「租車公司行政費」與「政府正式罰單」：收到車行扣款通知後，請索取租車公司提供的違規日期、地點與原件影像，並等待當地警方或交通局（如 TfL PCN）正式罰單寄達或依指示線上查詢繳費。",
+      "把握早期減半繳費期或申訴權：以英國倫敦 ULEZ 為例，PCN 罰單 £180 若於 14 日內繳納可減半為 £90；若認為開罰有誤，亦可依罰單載明程序提出陳述（Representation）及向獨立機關（London Tribunals）申訴。",
+      "勿置之不理並留意返台求助界線：外交部領事事務局提醒，先進國家交通違規罰則普遍嚴格，且駐外館處依法「無法」替當事人報案、代墊罰金、代聘律師或代理出庭，若不處理除產生滯納金或加倍罰鍰外，也可能影響未來入境或租車信用。"
+     ],
+     "sources": [
+      "tfl-ulez",
+      "boca-drive"
+     ]
+    }
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "我在德國租車直接開進法國巴黎市區，車行說這台是新車，還需要貼 Crit'Air 嗎？",
+   "a": "需要。法國 Service-Public 規定不論車輛在法國境內或國外註冊，進入實施 ZFE-m 的低排放區都須取得並張貼 Crit'Air 環保標籤（共有 6 個等級），否則可能面臨 €68 起（最高 €450）罰鍰；國外註冊車輛必須透過官方網站 certificat-air.gouv.fr 線上申請。",
+   "sources": [
+    "fr-critair"
+   ]
+  },
+  {
+   "q": "租車公司已經從我信用卡扣了一筆手續費，代表歐洲罰單已經繳清了嗎？",
+   "a": "通常不是。該筆扣款多為租車公司依合約收取的「承租人資料轉交／行政處理費」，不包含政府開出的罰鍰本身；您仍須取得正式罰單編號（例如倫敦 ULEZ PCN 或義大利 ZTL 違規通知）完成繳費或提出申訴。",
+   "sources": [
+    "tfl-ulez",
+    "boca-drive"
+   ]
+  },
+  {
+   "q": "在義大利羅馬租電動車（EV），就可以直接開進 ZTL 禁行區不用登記嗎？",
+   "a": "不可未登記就直闖。羅馬交通局（Roma Servizi per la Mobilità）特別公告電動車或氫能車進入 ZTL 亦有專屬申請與登錄規範，先前即有電動車駕駛未依規定登錄又誤以為可免罰或企圖規避攝影機而遭攔查開罰。",
+   "sources": [
+    "roma-fine",
+    "roma-ztl"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "fr-critair",
+   "name": "法國政府公共服務網 Service-Public（Crit'Air 空氣品質標籤官方規定，2026 年 12 月 4 日查核）",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F33371?lang=en",
+   "official": true,
+   "quotes": [
+    "Verified 04 December 2026 - Public Service / (Prime Minister)",
+    "There is 6 thumbnails : the higher the number of the sticker, the higher the level of pollution.",
+    "The price of the Crit'Air vignette is €3.85 postage, including postage, for a shipment to France.",
+    "The site certificat-air.gouv.fr is the only official website for issuing Crit'Air stickers .",
+    "In the ZFE-m of the Greater Paris Metropolis , light vehicles ( PTAC : titleContent 3.5 tons) not classified or bearing the Crit'Air 5, Crit'Air 4 or Crit'Air 3 sticker may not operate from Monday to Friday, from 8 am to 8 pm, excluding public holidays.",
+    "Crit'Air is sanctioned by a fine up to €450 . In general, it is a lump sum fine from €68 ."
+   ]
+  },
+  {
+   "id": "tfl-ulez",
+   "name": "倫敦交通局 TfL 官方事實表（ULEZ Key Fact Sheet: 01 July 2026 to 30 Sept 2026）",
+   "url": "https://content.tfl.gov.uk/ulez-online-factsheet-jul-sep2026.pdf",
+   "official": true,
+   "quotes": [
+    "Current Zone SizeExpanded London-wide 1,500 sq km",
+    "Cars, private hire vehicles, vans and specialist vehiclup to 3.5 tonnes and minibuses up to 5 tonnes Euro 4 Petrol NOx, Euro 6 Diesel NOx & PM",
+    "The daily charge for motorcycles, cars, vans and minibuses that do not meet the ULEZ emission standards is £12.50.",
+    "The penalty charge for motorcycles, cars, vans and minibuses that do not meet the ULEZ emission standards and do not pay to travel in the zone is £180 reduced to £90 if paid within 14 days.",
+    "Should you receive a PCN you have a right to contest it. This may be done through the Representation and Appeals process."
+   ]
+  },
+  {
+   "id": "roma-fine",
+   "name": "羅馬市政府交通局 Roma Mobilità（ZTL 無授權闖入 €83 與逆向規避 €327 執法公告）",
+   "url": "https://romamobilita.it/primo-piano/ztl-accesso-inganno-sessanta-multati-dalla-polizia-locale/",
+   "official": true,
+   "quotes": [
+    "Ad ogni automobilista sorpreso contromano é stata applicata una sanzione di 327 euro, con la sospensione della patente da 1 a 3 mesi e relativa decurtazione di 10 punti, oltre alla sanzione prevista per accesso nella Ztl senza autorizzazione, pari a 83 euro.",
+    "il conducente di un veicolo elettrico che ignorava la possibilità di accedere all Ztl senza trucchi. Entrambi sono stati fermati e sanzionati."
+   ]
+  },
+  {
+   "id": "roma-ztl",
+   "name": "羅馬市政府交通局 Roma Mobilità（ZTL 許可、Fascia Verde 排放限制與電動車規定）",
+   "url": "https://romamobilita.it/servizi-al-pubblico/ztl/",
+   "official": true,
+   "quotes": [
+    "i veicoli dei residenti Euro 0, 1 e 2 (benzina e diesel) e Euro 3 (diesel) dal lunedì al sabato NON POSSONO accedere, circolare o sostare all’interno della Fascia Verde",
+    "nuove regole per l’accesso in ZTL dei veicoli elettrici o a idrogeno",
+    "Dal 7 dicembre al 26 dicembre, le ZTL “Centro Storico” e “Tridente” sono attive tutti i giorni (inclusi festivi e domeniche) dalle 6:30 alle 20:00."
+   ]
+  },
+  {
+   "id": "boca-drive",
+   "name": "外交部領事事務局（國人赴國外駕車應行注意事項）",
+   "url": "https://www.boca.gov.tw/fp-97-68-f7c6c-1.html",
+   "official": true,
+   "quotes": [
+    "先進國家之交通違規罰則普遍較我國嚴格，造成他人死亡或傷害事故，須受刑事處分並負擔高額賠償。",
+    "外館無法「代替」事故當事人報案、代墊罰金、代聘律師、代替出庭、擔任保證人、介入民事糾紛、提供涉及司法事件之法律意見，以上都是當事人必須自行處理之事項。"
+   ]
+  }
+ ],
+ "related": [
+  "car-rental-abroad",
+  "eurail-seat-reservation-baggage-check",
+  "europe-vat-refund"
+ ]
+}

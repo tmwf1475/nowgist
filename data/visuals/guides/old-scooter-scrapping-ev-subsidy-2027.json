@@ -1,0 +1,119 @@
+{
+ "source": "4cd78214a34dc315",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "汰舊換購電動機車三層補助辦理順序",
+    "items": [
+     [
+      "確認設籍與車齡條件",
+      "舊車須出廠滿 10 年；地方加碼須確認設籍滿 1 年與車籍地。"
+     ],
+     [
+      "購車開發票與車行送件",
+      "發票載明姓名與車牌，由經銷商代辦經濟部及地方環保局補助。"
+     ],
+     [
+      "舊車回收與監理報廢",
+      "依期限完成廢車體回收與報廢，取得聯單並請領 300 元獎勵。"
+     ],
+     [
+      "環境部平臺登錄與電匯",
+      "選擇直接領補助或減碳媒合（不同車主須附共同簽署保證書）。"
+     ]
+    ]
+   },
+   "en": {
+    "title": "3-Tier EV Scooter Trade-In Filing Sequence",
+    "items": [
+     [
+      "Verify residency & age",
+      "Old scooter must be 10+ years old; check 1-year local residency rules."
+     ],
+     [
+      "Purchase & dealer filing",
+      "List buyer name and plate on invoice; dealer files MOEA and city grants."
+     ],
+     [
+      "Recycle body & scrap reg",
+      "Complete recycling manifest and MVO scrapping to claim NT$300 reward."
+     ],
+     [
+      "MOENV platform payout",
+      "Pick fixed grant or carbon matching (attach joint guarantee if owners differ)."
+     ]
+    ]
+   }
+  },
+  {
+   "type": "compare",
+   "zh": {
+    "title": "2026 基準各項補助金額對照（新台幣元）",
+    "items": [
+     [
+      "環境部車體回收獎勵金",
+      "廢機車車體回收每輛 300 元"
+     ],
+     [
+      "環境部減空污補助金",
+      "歸屬空氣污染物減量效益 1,000 元"
+     ],
+     [
+      "南科減碳媒合收購價",
+      "平臺單輛減碳效益收購最高 2,100 元"
+     ],
+     [
+      "經濟部重輕型購車補助",
+      "115 年一般電動機車每輛 7,000 元"
+     ],
+     [
+      "新北基本汰舊或早鳥加碼",
+      "115 年基本汰舊與早鳥各 10,000 元"
+     ],
+     [
+      "新北雙汰舊合併最高額",
+      "含中央及雙汰舊早鳥合計 39,600 元"
+     ]
+    ]
+   },
+   "en": {
+    "title": "2026 Baseline Subsidy Amounts (NT$)",
+    "items": [
+     [
+      "MOENV body recycling reward",
+      "NT$300 per recycled fuel scooter"
+     ],
+     [
+      "MOENV air-pollutant grant",
+      "NT$1,000 for air emission reduction credit"
+     ],
+     [
+      "STSP carbon credit buyback",
+      "Up to NT$2,100 per scooter on matching platform"
+     ],
+     [
+      "MOEA standard EV grant",
+      "NT$7,000 per heavy or light EV scooter in 2026 (ROC 115)"
+     ],
+     [
+      "New Taipei trade-in / early-bird",
+      "NT$10,000 each for 2026 (ROC 115) base trade-in and early-bird"
+     ],
+     [
+      "New Taipei double-scrap max",
+      "NT$39,600 combined with central & early-bird"
+     ]
+    ]
+   },
+   "values": [
+    300,
+    1000,
+    2100,
+    7000,
+    10000,
+    39600
+   ]
+  }
+ ]
+}

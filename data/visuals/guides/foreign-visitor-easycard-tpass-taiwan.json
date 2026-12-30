@@ -1,0 +1,98 @@
+{
+ "source": "5a7e12a5c94d0a41",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "來台常用交通票卡售價比較",
+    "items": [
+     [
+      "悠遊卡普通卡（空卡）",
+      "120 元（儲值上限 10,000 元）"
+     ],
+     [
+      "TPASS 基北北桃都會通",
+      "1,200 元（30 日通勤）"
+     ],
+     [
+      "Taiwan PASS 台鐵版",
+      "2,500 元（含台鐵 3 日券）"
+     ],
+     [
+      "Taiwan PASS 高鐵版",
+      "2,800 元（國際旅客限定）"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Taiwan visitor transit pass prices",
+    "items": [
+     [
+      "EasyCard Adult (empty card)",
+      "NT$120 (max NT$10,000 balance)"
+     ],
+     [
+      "TPASS Greater Taipei–Taoyuan",
+      "NT$1,200 (30-day commuter)"
+     ],
+     [
+      "Taiwan PASS TRA Edition",
+      "NT$2,500 (incl. 3-day TRA)"
+     ],
+     [
+      "Taiwan PASS HSR Edition",
+      "NT$2,800 (foreign visitors only)"
+     ]
+    ]
+   },
+   "values": [
+    120,
+    1200,
+    2500,
+    2800
+   ]
+  },
+  {
+   "type": "compare",
+   "zh": {
+    "title": "中華電信 5G 觀光預付卡價格",
+    "items": [
+     [
+      "5G 3 日型（72 小時）",
+      "500 元（熱點 3GB）"
+     ],
+     [
+      "5G 5 日型（120 小時）",
+      "600 元（熱點 5GB）"
+     ],
+     [
+      "5G 7 日型（168 小時）",
+      "800 元（熱點 7GB）"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Chunghwa Telecom 5G visitor SIM prices",
+    "items": [
+     [
+      "5G 3-day (72 hours)",
+      "NT$500 (3GB hotspot)"
+     ],
+     [
+      "5G 5-day (120 hours)",
+      "NT$600 (5GB hotspot)"
+     ],
+     [
+      "5G 7-day (168 hours)",
+      "NT$800 (7GB hotspot)"
+     ]
+    ]
+   },
+   "values": [
+    500,
+    600,
+    800
+   ]
+  }
+ ]
+}

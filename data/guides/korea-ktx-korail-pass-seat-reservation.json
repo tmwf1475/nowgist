@@ -1,0 +1,213 @@
+{
+ "slug": "korea-ktx-korail-pass-seat-reservation",
+ "title": "韓國高鐵 KTX 訂票與 Korail Pass 劃位教學：官網搶票、無座站票與行李區規定",
+ "description": "2026 年 9 月 KTX 與 SRT 整合、10 月起開放出發前 2 個月訂票！整理 KORAIL 官網購票、Korail Pass 彈性券價格與每日 2 次劃位、無座站票及大型行李規則。",
+ "region": "韓國",
+ "topic": "transport",
+ "checked": "2026-12-30",
+ "summary": [
+  "2026 年 9 月 1 日起韓國高鐵 KTX 與 SRT 正式整合為 KTX 統一運行，票價平均調降約 10% 至原 SRT 水準並增加座位供給；10 月 1 日起 KTX 一般車票與 Korail Pass 劃位均擴大為「出發前 2 個月」開放預訂。",
+  "外國旅客專用 KORAIL PASS 分為 10 天內任選 2、3、4、5 日券（成人 131,000 至 275,000 韓元，13 歲以上適用），每人每天最多可免費劃位 2 次普通席（Economy Class）；升等特室（First Class）須加付該區間特室票價的 50%。",
+  "遇熱門時段座位售罄時，持有效 KORAIL PASS 與護照可搭乘無座站票；KTX 攜帶大件行李無須預訂或加價，可置於車廂前後的共用行李架或頭頂置物架，不可佔用座位或阻塞走道。"
+ ],
+ "sections": [
+  {
+   "heading": "2026 年 KTX 與 SRT 整合及提前 2 個月訂票新制",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "韓國國土交通部於 2026 年 9 月 1 日完成韓國鐵道公社（KORAIL）與 SR 的機構整併，將 KTX 與 SRT 統一以 KTX 運行，並透過整合應用程式「코레일+」一次查詢所有班次；平日每日增加約 15,000 個座位（週末最多增加約 17,000 個），KTX 運費也配合調降至 SRT 水準，平均降幅約 10%。",
+     "sources": [
+      "korea-policy-merge"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "此外，自 2026 年 10 月 1 日起，KTX 預訂開放時間從原本出發前 1 個月擴大為「出發前 2 個月」，方便海外旅客配合機票與住宿提早搶訂釜山、慶州或全州車票；若透過合作航空或旅行社購買「Rail&Air」聯運方案，也能將機票、機場鐵道與 KTX 車票一次開立。",
+     "sources": [
+      "korea-policy-2m"
+     ]
+    },
+    {
+     "type": "warn",
+     "text": "依 KORAIL 官方外國人周遊券規範，KORAIL PASS 仍明定不適用於首都圈地鐵（廣域電鐵）、SRT 以及觀光專用列車；跨城移動與仁川機場轉乘首爾站前，請務必確認班次車種是否為可兌換的 KTX 或一般鐵道列車。",
+     "sources": [
+      "korail-pass"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "KORAIL PASS 票價、劃位次數與特室／無座站票規則",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "KORAIL PASS 採用在啟用起始日起連續 10 天內任選 2、3、4 或 5 個搭乘日的彈性方案（Select Pass），13 歲以上適用成人票，兒童票為 6 至 12 歲適用：",
+     "sources": [
+      "korail-pass",
+      "korail-notice"
+     ]
+    },
+    {
+     "type": "table",
+     "head": [
+      "彈性票券天數（10 天內任選）",
+      "成人票價（13 歲以上）",
+      "兒童票價",
+      "劃位與升等規則"
+     ],
+     "rows": [
+      [
+       "2 日彈性券（2-Day Select）",
+       "131,000 韓元",
+       "66,000 韓元",
+       "每日最多劃位 2 次普通席（出發前 2 個月開放）"
+      ],
+      [
+       "3 日彈性券（3-Day Select）",
+       "186,000 韓元",
+       "93,000 韓元",
+       "每日最多劃位 2 次普通席（出發前 2 個月開放）"
+      ],
+      [
+       "4 日彈性券（4-Day Select）",
+       "234,000 韓元",
+       "117,000 韓元",
+       "每日最多劃位 2 次普通席；特室須另付 50% 票價"
+      ],
+      [
+       "5 日彈性券（5-Day Select）",
+       "275,000 韓元",
+       "138,000 韓元",
+       "每日最多劃位 2 次普通席；特室須另付 50% 票價"
+      ]
+     ],
+     "sources": [
+      "korail-pass",
+      "korail-notice"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "官網購票或兌換 Pass：在 KORAIL 外國人英文官網購票後，無須到車站排隊換紙本，只要將電子 Pass 畫面或乘車憑證存於手機，並於出發前 2 個月起線上選填日期與車次劃位。",
+      "當日第 3 趟與無座站票：每天第 3 趟起或熱門時段車廂座位已售罄時，持有效的 KORAIL PASS 憑證與護照正本即可上車搭乘無座站票（建議站於車廂連接處，避免擋住通道）。",
+      "特室升等計算：若想搭乘較寬敞的特室（First Class），須在劃位時額外支付該區間特室全額票價的 50%。"
+     ],
+     "ordered": true,
+     "sources": [
+      "korail-pass",
+      "korail-notice"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "KTX 大件行李放置規定與車廂乘車注意",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "與日本東海道新幹線不同，韓國 KTX 攜帶 28 吋以上大件行李目前「不需事先預約特定座位」也不另外收費，但車廂連接處的共用大型行李架空間有限，旺季建議提早 10 至 15 分鐘月台候車。",
+     "sources": [
+      "korail-pass",
+      "korea-policy-2m"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "行李放置位置：背包與登機箱可放頭頂上方置物架或座位前方；大型行李箱須放入車廂前後兩端或玄關附近的共用行李架，先到先放。",
+      "安全與防盜提醒：行李不得佔用鄰座或阻塞走道，貴重物品務必隨身攜帶；部分 KTX 車次僅部分車廂配置大型行李架，建議將 28 吋以上行李箱集中放置並加上密碼鎖或行李繩固定。"
+     ],
+     "sources": [
+      "korail-pass",
+      "korea-policy-merge"
+     ]
+    }
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "從首爾來回釜山一趟，買 KORAIL PASS 2 日券比單買來回票划算嗎？",
+   "a": "2026 年 9 月 KTX 調降約 10% 票價後，若僅單純首爾—釜山來回各 1 趟，單買來回一般票通常已低於或接近 2 日彈性券 131,000 韓元；若會在 10 天內再加排大邱、慶州、全州或江陵等第 3 趟以上長途 KTX 移動，購買 2 至 5 日券才會有明顯價差優勢。",
+   "sources": [
+    "korail-pass",
+    "korea-policy-merge"
+   ]
+  },
+  {
+   "q": "KTX 在 KORAIL 官網搶票可以提早幾天開搶？支援外國信用卡嗎？",
+   "a": "自 2026 年 10 月 1 日起，KTX 一般乘車券與 KORAIL PASS 劃位都改為「乘車日 2 個月前」開放預訂；KORAIL 外國人英文官網支援國際信用卡（Visa、Mastercard、JCB）線上刷卡，完成付款即可取得電子乘車票。",
+   "sources": [
+    "korea-policy-2m",
+    "korail-notice"
+   ]
+  },
+  {
+   "q": "持有 KORAIL PASS 遇到全車客滿，可以直接買站票或上車嗎？",
+   "a": "可以。依 KORAIL 官方說明，若目標班次普通席已售罄，持有效期間內的 KORAIL PASS 與護照正本即可直接進站並於站票區搭乘（Standing），無須再額外付費，但請避免在未持有對號座車票時佔用空位。",
+   "sources": [
+    "korail-pass"
+   ]
+  },
+  {
+   "q": "2026 年 KTX 與 SRT 整合後，搭車前還需要去人工櫃檯換紙本票嗎？",
+   "a": "不需要。無論是線上單買 KTX 電子票或使用 KORAIL PASS 完成線上劃位，皆可在手機出示含 QR Code 的電子票證直接進站搭車，韓國高鐵多數車站閘門亦不強制插卡驗票，但乘務員查票時須連同護照正本一併出示。",
+   "sources": [
+    "korail-pass",
+    "korea-policy-merge"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "korea-policy-merge",
+   "name": "韓國政府政策簡報（2026 年 9 月 KTX 與 SRT 整合運行公告）",
+   "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148970889",
+   "official": true,
+   "quotes": [
+    "국토교통부는 한국철도공사(코레일)와 에스알의 기관 통합을 완료하고 9월 1일부터 KTX와 SRT는 KTX로 통합해 본격적으로 운행을 시작한다고 31일 밝혔다.",
+    "이에 따라 9월 1일부터는 주중 하루 약 1만 5000석, 주말 최대 약 1만 7000석이 추가 공급되며 수서축 좌석이 약 30% 확대된다.",
+    "KTX 운임을 기존 SRT 수준으로 조정하여 평균 10% 인하하고, 수서축 노선에도 결제금액 5%를 마일리지 적립한다."
+   ]
+  },
+  {
+   "id": "korea-policy-2m",
+   "name": "韓國政府政策簡報（2026 年 KTX 出發前 2 個月預訂與 Rail&Air 聯運說明）",
+   "url": "https://www.korea.kr/news/reporterView.do?newsId=148973714",
+   "official": true,
+   "quotes": [
+    "기존 '출발 1개월 전'이던 승차권 예매 개시 시점을 '출발 2개월 전'으로 확대하고, 항공권 구매 시 철도 승차권을 함께 예매할 수 있는 원스톱 연계 서비스와 외국인 관광객 결제·언어 편의 기능까지 강화했다."
+   ]
+  },
+  {
+   "id": "korail-pass",
+   "name": "韓國鐵道公社 KORAIL 官方英語網站（KORAIL PASS 票價與使用規定）",
+   "url": "https://www.korail.com/global/eng/passengerGuide/ticketTypes/korailpass",
+   "official": true,
+   "quotes": [
+    "KRW 131,000 KRW 66,000 3-Day Select Pass KRW 186,000 KRW 93,000",
+    "If seats are sold out, please board the train on a standing seat with a valid KORAIL PASS and passport.",
+    "When booking a first-class seat, KORAIL PASS holders are charged 50% of the first-class seat price for the respective route.",
+    "You cannot board SRT trains, metropolitan subway trains, and special tourist trains with a KORAIL PASS."
+   ]
+  },
+  {
+   "id": "korail-notice",
+   "name": "韓國鐵道公社 KORAIL 官方公告（How to Use KORAIL PASS）",
+   "url": "https://www.korail.com/global/eng/siteInfo/notice/26862",
+   "official": true,
+   "quotes": [
+    "Those who purchased KORAIL PASS must select the departure date within 10 days from the pass's starting date.",
+    "Seat reservations become available two months before the departure date (can select up to two tickets for one person per day)."
+   ]
+  }
+ ],
+ "related": [
+  "korea-tmoney-climate-card-wowpass",
+  "korea-transport-card",
+  "korea-e-arrival",
+  "korea-customs"
+ ]
+}

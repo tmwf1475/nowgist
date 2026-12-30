@@ -1,0 +1,93 @@
+{
+ "source": "8112c8ebf64e2521",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "第 1 胎每月幼兒園繳費上限（2027）",
+    "items": [
+     [
+      "公立幼兒園",
+      "最多繳 1,000 元／月"
+     ],
+     [
+      "非營利／職場中心",
+      "最多繳 2,000 元／月"
+     ],
+     [
+      "準公共幼兒園",
+      "最多繳 3,000 元／月"
+     ],
+     [
+      "一般私幼實付舉例",
+      "13,000 扣 5,000＝8,000 元"
+     ]
+    ]
+   },
+   "en": {
+    "title": "1st-Child Monthly Preschool Cost Comparison (2027)",
+    "items": [
+     [
+      "Public preschool",
+      "Max NT$1,000 / mo"
+     ],
+     [
+      "Non-profit / workplace",
+      "Max NT$2,000 / mo"
+     ],
+     [
+      "Quasi-public preschool",
+      "Max NT$3,000 / mo"
+     ],
+     [
+      "Private example net",
+      "13,000 minus 5,000 = NT$8,000"
+     ]
+    ]
+   },
+   "values": [
+    1000,
+    2000,
+    3000,
+    8000
+   ]
+  },
+  {
+   "type": "flow",
+   "zh": {
+    "title": "平價減免 vs. 津貼申領兩軌制",
+    "items": [
+     [
+      "公幼／非營利／準公共",
+      "入學即直接定額減免，不需家長另行申請"
+     ],
+     [
+      "一般私幼／自行照顧",
+      "至教育部系統或戶籍地公所申請 5,000 至 7,000 元"
+     ],
+     [
+      "公立延長照顧",
+      "平日 35 元／時（半小時 20 元），寒暑假 2,000 元／月"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Automatic Reductions vs. Cash Allowance Tracks",
+    "items": [
+     [
+      "Public / Non-Profit / Quasi",
+      "Automatic fee cap applied at enrollment; no filing needed"
+     ],
+     [
+      "Private / Home Care",
+      "Apply online or at township office for NT$5,000 to NT$7,000"
+     ],
+     [
+      "Public Extended Care",
+      "NT$35/hr (NT$20/30m) weekdays; NT$2,000/mo on breaks"
+     ]
+    ]
+   }
+  }
+ ]
+}

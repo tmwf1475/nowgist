@@ -1,0 +1,84 @@
+{
+ "source": "04f1f28d36d20da1",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "歐洲各國台灣人 E-Gate 年齡與費用比較",
+    "items": [
+     [
+      "德國 EasyPASS-RTP 最低年齡",
+      "12 歲以上免費註冊，8 座機場共 255 座閘門"
+     ],
+     [
+      "義大利 E-Gate（免費免註冊）",
+      "移民署標準 14 歲（羅馬 ADR 12 歲），6 座機場直接用"
+     ],
+     [
+      "英國 Registered Traveller",
+      "須 18 歲以上，年費 70 英鎊（24 個月訪英 4 次）"
+     ]
+    ]
+   },
+   "en": {
+    "title": "European e-Gate minimum age & fees",
+    "items": [
+     [
+      "Germany EasyPASS-RTP min age",
+      "Age 12+, free registration across 8 airports (255 lanes)"
+     ],
+     [
+      "Italy eGate (free, no reg.)",
+      "Age 14 per NIA (12 per Rome ADR), 6 airports"
+     ],
+     [
+      "UK Registered Traveller",
+      "Age 18+, £70/year (requires 4 UK visits in 24 months)"
+     ]
+    ]
+   },
+   "values": [
+    12,
+    14,
+    18
+   ]
+  },
+  {
+   "type": "flow",
+   "zh": {
+    "title": "2026 EES 上線後申根機場通關流程",
+    "items": [
+     [
+      "確認所在國 E-Gate 資格",
+      "義大利 6 機場免註冊；德國 8 機場先辦 EasyPASS-RTP；法國僅限離境"
+     ],
+     [
+      "完成 EES 數位登錄",
+      "2026 年 4 月 10 日起全面以臉部影像與指紋紀錄取代護照蓋章"
+     ],
+     [
+      "依指示走閘門或人工櫃檯",
+      "德國 EasyPASS 過閘後須再經後方官員櫃檯簡短核對"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Post-EES 2026 Schengen airport arrival flow",
+    "items": [
+     [
+      "Check country eGate rules",
+      "Italy 6 airports direct; Germany 8 airports via EasyPASS-RTP; France exit-only"
+     ],
+     [
+      "Complete EES digital log",
+      "From April 10, 2026, face & fingerprint records replace passport ink stamps"
+     ],
+     [
+      "Follow gate or desk signs",
+      "Germany EasyPASS users still check briefly at the desk behind the eGates"
+     ]
+    ]
+   }
+  }
+ ]
+}

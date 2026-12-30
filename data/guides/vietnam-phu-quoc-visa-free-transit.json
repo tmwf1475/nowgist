@@ -1,0 +1,179 @@
+{
+ "slug": "vietnam-phu-quoc-visa-free-transit",
+ "title": "富國島免簽 30 天條件與胡志明轉機限制：直飛、海空口岸與護照效期",
+ "description": "台灣旅客去富國島免簽 30 天有哪些條件？整理直飛與胡志明／河內國際轉機管制區限制、護照 6 個月效期，以及為何不可到富國島才辦電子簽飛往越南本島。",
+ "region": "東南亞",
+ "topic": "entry",
+ "checked": "2026-12-30",
+ "summary": [
+  "外國旅客（含持台灣護照者）直飛富國島國際機場或經越南其他國際機場「國際轉機管制區」當天轉赴富國島，且僅停留富國島者，享有最長 30 天免簽證待遇。",
+  "護照須自入境日起至少有 6 個月以上效期並保留至少 2 頁空白頁；計畫去完富國島再飛胡志明市、河內或峴港者，務必在出發前就先辦妥越南簽證。",
+  "駐胡志明市辦事處明確提醒：入境富國島後才核准或才申請的越南電子簽證，不能直接拿來搭國內線前往越南其他城市，必須先離境再重新入境。",
+  "事先辦好電子簽證卻打算先玩富國島再去本島時，申請表「預計入境日期」一定要填抵達富國島當天，否則到達富國島時簽證尚未生效會被算成免簽入境。"
+ ],
+ "sections": [
+  {
+   "heading": "富國島 30 天免簽怎麼算？直飛與轉機的關鍵差異",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "依越南政府第 80/2013/QD-TTg 號決定及越南國家旅遊局說明，外國人前往堅江省富國島（Phu Quoc Island）作為最終目的地時，可享最長 30 天免簽證入境，且護照自入境日起須有至少 6 個月效期、至少 2 頁空白頁。",
+     "sources": [
+      "teco-hcmc",
+      "vietnam-travel"
+     ]
+    },
+    {
+     "type": "table",
+     "head": [
+      "行程動線",
+      "是否適用 30 天免簽",
+      "出發前必做與現場注意"
+     ],
+     "rows": [
+      [
+       "台灣直飛富國島（PQC），原島進出",
+       "適用",
+       "免辦越簽；準備效期 6 個月以上護照與回程／離境機票"
+      ],
+      [
+       "經胡志明（SGN）／河內（HAN）轉機赴富國島",
+       "有條件適用（實務不建議）",
+       "須符合當天轉機機票且在國際機場管制區內轉機；若行李未直掛或廉航無轉機櫃檯需入境領行李，則須事先辦越簽"
+      ],
+      [
+       "富國島 ＋ 越南本島（胡志明／河內／峴港）",
+       "不適用免簽延伸",
+       "出發前須先辦妥越南電子簽證（單次 25 美元／多次 50 美元），且生效日須涵蓋抵達富國島當天"
+      ]
+     ],
+     "sources": [
+      "teco-hcmc",
+      "boca-vn",
+      "vietnam-travel",
+      "evisa"
+     ]
+    },
+    {
+     "type": "warn",
+     "text": "外交部領事事務局與駐胡志明市辦事處均提醒：部分廉價航空在越南境內機場未提供免入境轉機服務，且經由胡志明或河內轉赴富國島涉及不同航廈動線與證照查驗，若無事先辦理越簽，實務上極易遭拒絕登機或轉機失敗。",
+     "sources": [
+      "teco-hcmc",
+      "boca-vn"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "常見踩雷：到富國島後才辦電子簽，能飛胡志明嗎？",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "人已在富國島不能新辦電子簽飛本島：依越南第 22/2023/TT-BCA 號通知及 NA1a 表格規定，電子簽證僅核發給「在越南境外」擬入境越南之外國人，不核發給已在越南境內者。",
+      "出國前送件但抵達富國島後才核准也不算：依第 75/2020/ND-CP 號法令第 3 條，以免簽身分踏入富國島後才取得電子簽證者，不可直接憑該簽證轉往越南其他城市，必須先離開越南國境再以電子簽證重新入境。",
+      "先辦好簽證卻填錯生效日同樣失效：若您打算先玩富國島再去胡志明市，電子簽證申請表上的「預計入境日期」必須填「抵達富國島當天」，並於富國島機場出示該電子簽證查驗；若填成進入胡志明市的日期，抵達富國島時會因簽證尚未生效而被認定為免簽入境，後續仍無法飛往本島。"
+     ],
+     "sources": [
+      "teco-hcmc"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "海空口岸與緊急就醫例外規定",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "富國島國際機場（Phu Quoc Airport Border Gate）已納入越南電子簽證核准口岸；免簽入境者原則上須於 30 天停留期限內直接從富國島國際機場或海港離境越南，不可任意經陸路或國內航線進入越南本土。",
+     "sources": [
+      "evisa",
+      "teco-hcmc",
+      "vietnam-travel"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "若以免簽身分在富國島旅遊期間發生人身意外或緊急醫療需求，必須轉往越南其他城市就醫時，可依越南第 47/2014/QH13 號法規第 18 條第 1 款，逕向富國島國際機場口岸公安提出申請，經越南公安部出入境管理局審核核准後，於機場另行核發適當簽證與停留證明。",
+     "sources": [
+      "teco-hcmc"
+     ]
+    }
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "買台北飛胡志明市再自己買一段越南國內線去富國島，可以免簽嗎？",
+   "a": "不行。兩段分開購買且須提領行李、從國際航廈走到國內航廈的行程，等同先入境越南本島再搭國內線，必須事先在出發前辦妥越南電子簽證（單次 25 美元起），否則在台北報到時就會被拒絕登機。",
+   "sources": [
+    "teco-hcmc",
+    "boca-vn"
+   ]
+  },
+  {
+   "q": "訂了直飛富國島來回機票，臨時想多排 2 天飛胡志明市再回台灣，來得及嗎？",
+   "a": "只要您已經以免簽身分入境富國島，就不能在島上申請電子簽證或用抵達後才核准的電子簽證直接飛往胡志明市；若未事先辦妥涵蓋抵達富國島當日生效的簽證，只能先飛離越南再持電子簽證重新入境。",
+   "sources": [
+    "teco-hcmc"
+   ]
+  },
+  {
+   "q": "台灣護照去富國島免簽，護照效期不足 6 個月但超過 30 天可以嗎？",
+   "a": "不建議冒險。越南國家旅遊局官方規定所有外國旅客入境越南（含免簽）護照須自入境日起有至少 6 個月以上效期及至少 2 頁空白頁，航空公司報到櫃檯通常會依此標準拒絕未滿 6 個月效期旅客登機。",
+   "sources": [
+    "vietnam-travel"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "teco-hcmc",
+   "name": "駐胡志明市台北經濟文化辦事處（富國島免簽入出境實施規定）",
+   "url": "https://www.roc-taiwan.org/vnsgn/post/45474.html",
+   "official": true,
+   "quotes": [
+    "本處提醒國人以免簽證方式入境富國島者，原則上均應在免簽證停留期限30天內自富國島離境越南，如有意從富國島繼續前往越南其他城市旅遊或轉機者，應事先在入境富國島前辦妥越南簽證。",
+    "「電子簽證核發給在越南境外有需求入境越南之外國人」，亦即越南電子簽證核發對象並非已在越南境內之外國人。",
+    "對於外國人以免簽證方式入境富國島之後始取得電子簽證，倘以該電子簽證前往越南其他城市者，必須先行離境並以取得之電子簽證重新進入越南。",
+    "您在申請簽證時，預計入境越南的日期應該填寫入境富國島的日期，如此才能在抵達富國島機場時出示簽證持憑通過證照查驗。"
+   ]
+  },
+  {
+   "id": "boca-vn",
+   "name": "外交部領事事務局（越南簽證及入境須知）",
+   "url": "https://www.boca.gov.tw/sp-foof-countrycp-03-9-6b662-02-1.html",
+   "official": true,
+   "quotes": [
+    "惟因部分廉價航空在越南境內機場未提供轉機服務，旅客須先入境再出境。建議國人在購買於越南轉機之機票時，應詢問航空公司需否事先申辦簽證。"
+   ]
+  },
+  {
+   "id": "vietnam-travel",
+   "name": "越南國家旅遊局官方網站（Vietnam Visa Requirements）",
+   "url": "https://vietnam.travel/plan-your-trip/visa-requirements/",
+   "official": true,
+   "quotes": [
+    "All foreign travelers entering Vietnam must hold a passport valid for at least six (6) months beyond their date of entry, with at least two (2) blank pages remaining for entry and exit stamps.",
+    "Foreigners flying directly into Phu Quoc International Airport from an international origin (or transiting through an international transit lounge at a Vietnamese international airport to reach Phu Quoc) are exempt from visa requirements for stays up to 30 days on Phu Quoc Island.",
+    "Note: If travelers leave Phu Quoc to visit other parts of Vietnam, they must hold a valid Visa or E-Visa."
+   ]
+  },
+  {
+   "id": "evisa",
+   "name": "越南公安部出入境管理局電子簽證官網（evisa.gov.vn）",
+   "url": "https://evisa.gov.vn/",
+   "official": true,
+   "quotes": [
+    "Phu Quoc Airport Border Gate.",
+    "25 USD",
+    "50 USD"
+   ]
+  }
+ ],
+ "related": [
+  "vietnam-evisa-rejection-fix",
+  "southeast-asia-visas",
+  "taiwan-passport-visa-free"
+ ]
+}

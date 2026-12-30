@@ -1,0 +1,95 @@
+{
+ "source": "54d4c9b418f8bbc3",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "手機報稅 5 步驟操作流程",
+    "items": [
+     [
+      "1. 身分驗證三選一",
+      "行動電話認證（關 Wi-Fi）、戶口名簿戶號＋查詢碼、行動自然人憑證"
+     ],
+     [
+      "2. 稅額估算表分流",
+      "無誤點同意快速確認；要增減扶養或扣除額點不同意進編修模式"
+     ],
+     [
+      "3. 確認稅額與編修",
+      "檢視或編輯配偶、扶養親屬、各類所得與扣除額"
+     ],
+     [
+      "4. 選擇繳稅或退稅",
+      "依需求選 6 種繳稅管道或直撥轉帳退稅"
+     ],
+     [
+      "5. 下載收執聯與補件",
+      "保存收執聯 PDF，單據可於 15MB/戶附件上傳服務補傳"
+     ]
+    ]
+   },
+   "en": {
+    "title": "5-step mobile tax filing workflow",
+    "items": [
+     [
+      "1. Pick 1 of 3 logins",
+      "Mobile auth (no Wi-Fi), Household No. + Query Code, or Mobile CDC"
+     ],
+     [
+      "2. Tax Estimate Table",
+      "Tap Agree to confirm quickly, or Disagree to open edit mode"
+     ],
+     [
+      "3. Edit & verify tax",
+      "Adjust spouse, dependents, income, and deductions"
+     ],
+     [
+      "4. Pay or set refund",
+      "Select from 6 payment methods or direct-deposit refund"
+     ],
+     [
+      "5. Save receipt & upload",
+      "Download receipt PDF; upload docs via 15MB/household service"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "compare",
+   "zh": {
+    "title": "報稅後更正與重傳規則對照",
+    "items": [
+     [
+      "5 月申報期限內",
+      "直接線上編修重傳覆蓋，身分證＋戶號單日上限 5 次"
+     ],
+     [
+      "超過申報期限後",
+      "不可線上重傳，須填完整紙本加註更正後與檔案編號臨櫃辦理"
+     ],
+     [
+      "補充證明文件上傳",
+      "透過附件上傳系統辦理，每戶容量上限 15MB（如開放至 6 月 11 日）"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Post-filing corrections & attachment rules",
+    "items": [
+     [
+      "Within May filing period",
+      "Edit & re-upload to overwrite; ID + household no. max 5 uploads/day"
+     ],
+     [
+      "After filing deadline",
+      "No online re-upload; file full paper return marked Corrected with file no."
+     ],
+     [
+      "Supporting documents",
+      "Submit via attachment upload portal, up to 15MB/household (e.g., to June 11)"
+     ]
+    ]
+   }
+  }
+ ]
+}

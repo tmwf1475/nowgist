@@ -1,0 +1,95 @@
+{
+ "source": "1c5596665341a364",
+ "visuals": [
+  {
+   "type": "timeline",
+   "zh": {
+    "title": "未辦繼承登記罰鍰、列冊管理 15 年與標售領款時間表",
+    "items": [
+     [
+      "6 個月內免罰",
+      "正常辦理繼承登記，僅繳申報地價或權利價值千分之一登記費"
+     ],
+     [
+      "滿 6 個月起罰鍰",
+      "每月罰 1 倍登記費（最高 20 倍），不可歸責審查期間可扣除"
+     ],
+     [
+      "滿 1 年列冊 15 年",
+      "通知 3 個月未補辦即列冊管理 15 年，期滿移送國產署標售"
+     ],
+     [
+      "5 次標售與 10 年領款",
+      "決標 30 日內優先購買；價款或 5 次流標國有後 10 年內領回"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Unregistered Inheritance Timeline: Fines, 15-Year Listing & Auction",
+    "items": [
+     [
+      "Within 6 months: no fine",
+      "Normal inheritance registration with only a 0.1% registration fee"
+     ],
+     [
+      "Past 6 months: 1x–20x fine",
+      "1x registration fee per month overdue (max 20x); agency delays deducted"
+     ],
+     [
+      "Past 1 year: 15-year listing",
+      "3-month warning then 15-year listed management before NPA auction"
+     ],
+     [
+      "5 auctions & 10-year claim",
+      "30-day priority purchase; 10 years to claim proceeds after sale or 5 failed bids"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "flow",
+   "zh": {
+    "title": "避免老屋被列冊標售或已進入程序時的補救步驟",
+    "items": [
+     [
+      "辦遺產稅與戶籍",
+      "先申報遺產稅取繳（免）稅證明，並保留收件日申請扣除逾期"
+     ],
+     [
+      "單獨辦公同共有",
+      "親戚失聯或拒印章時，由 1 位繼承人依第 120 條先行辦理登記"
+     ],
+     [
+      "解除列冊或停標",
+      "在 15 年列冊期間或尚未標出前完成補登記即可撤銷標售"
+     ],
+     [
+      "30 日優先購或領款",
+      "若已標出，繼承人 30 日內主張優先購買或 10 年內向國庫領價金"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Steps to Prevent or Rescue Listed Inherited Property From Auction",
+    "items": [
+     [
+      "Clear tax & household files",
+      "Obtain estate tax certificate and keep filing dates to deduct delay"
+     ],
+     [
+      "File joint-ownership alone",
+      "If co-heirs vanish, 1 heir files under Art. 120 for all co-heirs"
+     ],
+     [
+      "Halt listing or auction",
+      "Late registration anytime during the 15 years or before sale cancels auction"
+     ],
+     [
+      "30-day buy or 10-year claim",
+      "Exercise 30-day priority purchase after award or claim proceeds within 10 years"
+     ]
+    ]
+   }
+  }
+ ]
+}

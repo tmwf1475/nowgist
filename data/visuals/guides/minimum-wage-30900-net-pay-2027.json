@@ -1,0 +1,84 @@
+{
+ "source": "dd69fd6ac033c06a",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "2027 月薪 30,900 元實領 vs 雇主總成本（未含職災）",
+    "items": [
+     [
+      "勞工實領（未自提、無眷屬）",
+      "扣勞就保 804 元與健保草案 479 元"
+     ],
+     [
+      "勞工實領（自提 6%、無眷屬）",
+      "另扣自提勞退 1,854 元"
+     ],
+     [
+      "雇主總支出（含月薪與固定提撥）",
+      "月薪 30,900 元＋勞就保 2,812 元＋健保 1,495 元＋勞退 1,854 元"
+     ]
+    ]
+   },
+   "en": {
+    "title": "2027 NT$30,900 Net Pay vs. Total Employer Cost (Excl. OIA)",
+    "items": [
+     [
+      "Employee net (no vol. pension, 0 dep.)",
+      "Deducts NT$804 LI+EI and NT$479 draft NHI"
+     ],
+     [
+      "Employee net (6% vol. pension, 0 dep.)",
+      "Also deducts NT$1,854 voluntary pension"
+     ],
+     [
+      "Employer total (salary + fixed shares)",
+      "NT$30,900 wage + NT$2,812 LI+EI + NT$1,495 NHI + NT$1,854 LP"
+     ]
+    ]
+   },
+   "values": [
+    29617,
+    27763,
+    37061
+   ]
+  },
+  {
+   "type": "flow",
+   "zh": {
+    "title": "最低工資 30,900 元薪資單核對 3 步驟",
+    "items": [
+     [
+      "第 1 步：確認月薪總額",
+      "底薪加經常性津貼滿 30,900 元以上"
+     ],
+     [
+      "第 2 步：核對自付兩項",
+      "勞就保 804 元、健保草案 479 元（每加 1 眷屬加 479 元）"
+     ],
+     [
+      "第 3 步：排除違法扣項",
+      "職災保費與雇主 6% 勞退 1,854 元不得自薪資扣除"
+     ]
+    ]
+   },
+   "en": {
+    "title": "3-Step Payslip Check for NT$30,900 Minimum Wage",
+    "items": [
+     [
+      "Step 1: Verify gross wage",
+      "Base pay plus recurring allowances must be at least NT$30,900"
+     ],
+     [
+      "Step 2: Check two deductions",
+      "LI+EI NT$804 and draft NHI NT$479 (+NT$479 per dependent)"
+     ],
+     [
+      "Step 3: Reject illegal deductions",
+      "OIA and employer 6% pension (NT$1,854) must never be deducted"
+     ]
+    ]
+   }
+  }
+ ]
+}

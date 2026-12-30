@@ -1,0 +1,89 @@
+{
+ "source": "0be1187f0b79bab8",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "網路賣家月營業額三大課稅分水嶺",
+    "items": [
+     [
+      "未達 10 萬（勞務 5 萬）",
+      "免辦稅籍與營業稅；仍須按純益率申報個人綜所稅營利所得"
+     ],
+     [
+      "10 萬（勞務 5 萬）至 20 萬未滿",
+      "須辦稅籍登記；國稅局按季以 1% 稅率發單查定課徵"
+     ],
+     [
+      "達 20 萬元以上",
+      "每 2 個月開立統一發票按 5% 報繳，合法進項可全額扣抵"
+     ]
+    ],
+    "values": [
+     10,
+     1,
+     20
+    ]
+   },
+   "en": {
+    "title": "3 monthly revenue tiers for online sellers",
+    "items": [
+     [
+      "Under NT$100,000 (services NT$50,000)",
+      "No VAT registration; still report profit-rate business income on income tax"
+     ],
+     [
+      "NT$100,000 (50,000 services) to < NT$200,000",
+      "Register for tax; quarterly 1% assessed VAT billed by tax bureau"
+     ],
+     [
+      "NT$200,000 or more",
+      "Issue uniform invoices at 5% VAT every 2 months with full input tax offset"
+     ]
+    ],
+    "values": [
+     10,
+     1,
+     20
+    ]
+   }
+  },
+  {
+   "type": "flow",
+   "zh": {
+    "title": "網拍賣家辦稅籍與揭露步驟",
+    "items": [
+     [
+      "1. 檢視單月銷售額",
+      "銷售貨物達 10 萬元或勞務達 5 萬元當月即須辦理登記"
+     ],
+     [
+      "2. 填報網址與帳號",
+      "向國稅局申報網域名稱、網路位址及各賣場會員帳號"
+     ],
+     [
+      "3. 賣場揭露統編",
+      "於網頁或 App 明顯處寫明營業人名稱與統一編號（異動 15 日內變更）"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Online seller tax registration & disclosure flow",
+    "items": [
+     [
+      "1. Check monthly sales",
+      "Register in the month goods hit NT$100,000 or services hit NT$50,000"
+     ],
+     [
+      "2. Register URLs & IDs",
+      "Submit domain names, storefront URLs, and platform member IDs"
+     ],
+     [
+      "3. Display tax ID",
+      "Show business name and tax ID on storefront (update changes within 15 days)"
+     ]
+    ]
+   }
+  }
+ ]
+}

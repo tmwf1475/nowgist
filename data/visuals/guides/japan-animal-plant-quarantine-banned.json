@@ -1,0 +1,103 @@
+{
+ "source": "664650fdffa34902",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "台灣出發赴日常見食品檢疫清單",
+    "items": [
+     [
+      "肉乾／肉鬆／火腿／含肉泡麵",
+      "禁止帶入（真空、熟食或免稅店買也不行）"
+     ],
+     [
+      "蛋類（含蛋殼）與鴯鶓製品",
+      "動物檢疫管制（鴯鶓 2026 年 10 月起納管）"
+     ],
+     [
+      "芒果／芭樂／蓮霧／荔枝／土壤",
+      "植物檢疫全面禁止（含任何國家土壤）"
+     ],
+     [
+      "鳳梨／大蒜／白米",
+      "須先辦台灣官方檢疫證明並於機場受檢"
+     ],
+     [
+      "台灣烏龍茶／綠茶／紅茶／純魚乾",
+      "免檢可直接帶入（自用乳品未滿 10 公斤亦免）"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Japan quarantine checklist for travelers from Taiwan",
+    "items": [
+     [
+      "Jerky / meat floss / ham / meat noodles",
+      "Prohibited (even vacuum-packed, cooked, or duty-free)"
+     ],
+     [
+      "Eggs (with shells) & emu products",
+      "Animal quarantine (emus covered from October 1, 2026)"
+     ],
+     [
+      "Mango / guava / wax apple / lychee / soil",
+      "Strictly banned (soil banned from all countries)"
+     ],
+     [
+      "Pineapple / garlic / polished rice",
+      "Requires Taiwan phytosanitary certificate & inspection"
+     ],
+     [
+      "Taiwanese tea leaves & pure dried fish",
+      "Allowed without inspection (personal dairy <10 kg exempt)"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "flow",
+   "zh": {
+    "title": "發現行李有禁帶動植物怎麼辦",
+    "items": [
+     [
+      "下機前檢查機上餐點",
+      "未吃完的含肉三明治或飛機餐留在機上"
+     ],
+     [
+      "提領行李後、過海關前",
+      "切勿直接走綠色通道心存僥倖"
+     ],
+     [
+      "主動找行李區檢疫櫃台",
+      "申報棄置或出示官方植物檢疫證書蓋章"
+     ],
+     [
+      "避開違法重罰",
+      "未報查獲最高處 3 年拘禁或 300 萬日圓罰金"
+     ]
+    ]
+   },
+   "en": {
+    "title": "What to do if you packed restricted food",
+    "items": [
+     [
+      "Check before landing",
+      "Leave leftover in-flight meat meals on the plane"
+     ],
+     [
+      "After baggage claim, before customs",
+      "Do not walk through the Green Channel hoping to pass"
+     ],
+     [
+      "Visit AQS / PPS counter proactively",
+      "Surrender restricted items or present certificates for stamping"
+     ],
+     [
+      "Avoid criminal penalties",
+      "Undeclared finds carry up to 3 years or ¥3,000,000 fine"
+     ]
+    ]
+   }
+  }
+ ]
+}

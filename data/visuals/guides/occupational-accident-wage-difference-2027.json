@@ -1,0 +1,79 @@
+{
+ "source": "5cffd0aeb65f3548",
+ "visuals": [
+  {
+   "type": "timeline",
+   "zh": {
+    "title": "職災不能工作各階段薪資與 40 個月補償時程",
+    "items": [
+     [
+      "第 1 至 3 日：雇主付 100%",
+      "災保傷病給付第 4 日起算，前 3 日由雇主全額給原領工資"
+     ],
+     [
+      "第 4 日至滿 2 個月：災保 100%",
+      "勞保局付投保薪資 100%，若低於實際薪資由雇主補差額"
+     ],
+     [
+      "第 3 個月起至滿 2 年：70%＋30%",
+      "勞保局付投保薪資 70%，雇主依法補足其餘原領工資差額"
+     ],
+     [
+      "滿 2 年未癒：40 個月終結選項",
+      "指定醫院審定喪失原有工作能力且不合失能標準，可一次付清"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Timeline of Work-Injury Wage Makeup & 40-Month Settlement",
+    "items": [
+     [
+      "Days 1–3: Employer pays 100%",
+      "BLI benefit starts on day 4, so employer pays 100% for first 3 days"
+     ],
+     [
+      "Day 4–Month 2: BLI pays 100%",
+      "BLI pays 100% insured wage; employer covers any actual-pay gap"
+     ],
+     [
+      "Month 3–Year 2: 70% + 30% makeup",
+      "BLI pays 70% insured wage; employer tops up the remaining original pay"
+     ],
+     [
+      "After 2 years: 40-month option",
+      "If certified incapable & ineligible for disability, lump sum ends pay"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "compare",
+   "zh": {
+    "title": "災保法傷病給付 vs. 勞基法原領工資請求保障",
+    "items": [
+     [
+      "災保給付請求權：5 年",
+      "向勞保局請領，每半個月發給 1 次，最長給付 2 年"
+     ],
+     [
+      "勞基法差額請求權：2 年",
+      "向雇主請求補償原領工資，權利不因勞工離職而受影響"
+     ]
+    ]
+   },
+   "en": {
+    "title": "LAAIPA Insurance Benefit vs. LSA Employer Compensation Rights",
+    "items": [
+     [
+      "LAAIPA claim window: 5 years",
+      "Claimed from BLI; paid semi-monthly for up to 2 years"
+     ],
+     [
+      "LSA makeup claim window: 2 years",
+      "Claimed from employer; protected even if the worker resigns"
+     ]
+    ]
+   }
+  }
+ ]
+}

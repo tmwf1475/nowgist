@@ -1,0 +1,107 @@
+{
+ "source": "b826c3fc56fd7f90",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "一般身分急診定額部分負擔比較（新台幣元）",
+    "items": [
+     [
+      "基層診所急診",
+      "定額收取 150 元"
+     ],
+     [
+      "地區醫院急診",
+      "定額收取 150 元"
+     ],
+     [
+      "區域醫院急診",
+      "定額收取 400 元"
+     ],
+     [
+      "醫學中心急診",
+      "定額收取 750 元"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Standard Emergency Room Fixed Copayments (NT$)",
+    "items": [
+     [
+      "Local clinic ER",
+      "Fixed NT$150 copayment"
+     ],
+     [
+      "District hospital ER",
+      "Fixed NT$150 copayment"
+     ],
+     [
+      "Regional hospital ER",
+      "Fixed NT$400 copayment"
+     ],
+     [
+      "Medical center ER",
+      "Fixed NT$750 copayment"
+     ]
+    ]
+   },
+   "values": [
+    150,
+    150,
+    400,
+    750
+   ]
+  },
+  {
+   "type": "compare",
+   "zh": {
+    "title": "2026 與 2027 年健保住院部分負擔上限對照（新台幣元）",
+    "items": [
+     [
+      "2026 年每次住院上限",
+      "同一疾病單次上限 57,000 元"
+     ],
+     [
+      "2027 年每次住院上限",
+      "116 年 1 月 1 日起調高為 63,000 元"
+     ],
+     [
+      "2026 年全年累計上限",
+      "全年累計上限 95,000 元（2027 年 6 月 30 日前退）"
+     ],
+     [
+      "2027 年全年累計上限",
+      "116 年 1 月 1 日起調高為 105,000 元"
+     ]
+    ]
+   },
+   "en": {
+    "title": "2026 vs. 2027 NHI Inpatient Copayment Caps (NT$)",
+    "items": [
+     [
+      "2026 per-stay cap",
+      "NT$57,000 per stay for same illness"
+     ],
+     [
+      "2027 per-stay cap",
+      "Raised to NT$63,000 from Jan 1, 2027"
+     ],
+     [
+      "2026 annual cap",
+      "NT$95,000 annual cap (refund due June 30, 2027)"
+     ],
+     [
+      "2027 annual cap",
+      "Raised to NT$105,000 from Jan 1, 2027"
+     ]
+    ]
+   },
+   "values": [
+    57000,
+    63000,
+    95000,
+    105000
+   ]
+  }
+ ]
+}

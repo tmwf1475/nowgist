@@ -1,0 +1,89 @@
+{
+ "source": "f11f7298d1e1bf0c",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "115 年度打工族單身免稅與起扣門檻",
+    "items": [
+     [
+      "單次兼職 5% 起扣點",
+      "未達 90,501 元免先扣繳；達標遭預扣 5% 可報稅退回"
+     ],
+     [
+      "免辦申報所得門檻",
+      "免稅額 10.1 萬加標扣 13.6 萬＝23.7 萬（有退稅須報）"
+     ],
+     [
+      "純薪資 0 稅額上限",
+      "再加薪資扣除額 22.7 萬＝46.4 萬元以下應納稅額 0 元"
+     ]
+    ],
+    "values": [
+     90501,
+     237000,
+     464000
+    ]
+   },
+   "en": {
+    "title": "2026 (ROC 115) single part-timer tax thresholds",
+    "items": [
+     [
+      "5% withholding threshold",
+      "Below NT$90,501 per pay exempt; 5% withheld above is refundable via filing"
+     ],
+     [
+      "No-filing income limit",
+      "NT$101,000 + NT$136,000 = NT$237,000 (must file if seeking refund)"
+     ],
+     [
+      "NT$0 tax salary ceiling",
+      "Adding NT$227,000 salary deduction = NT$464,000 total at NT$0 tax"
+     ]
+    ],
+    "values": [
+     90501,
+     237000,
+     464000
+    ]
+   }
+  },
+  {
+   "type": "flow",
+   "zh": {
+    "title": "學生領回預扣 5% 稅款判斷流程",
+    "items": [
+     [
+      "先查扣繳憑單稅額",
+      "看扣繳稅額欄是否大於 0 元，無預扣且低於 23.7 萬免報"
+     ],
+     [
+      "比對父母列報扶養",
+      "試算學生單報 46.4 萬免稅 vs. 父母加計 25,000 元學費扣除"
+     ],
+     [
+      "單報並填本人帳戶",
+      "父母移除扶養後，由學生報稅填帳戶即可直撥退稅"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Decision flow to refund 5% withheld tax for students",
+    "items": [
+     [
+      "Check tax withheld",
+      "Check if withheld > NT$0; if NT$0 and income <= NT$237,000, skip"
+     ],
+     [
+      "Compare with parents",
+      "Test student NT$464,000 buffer vs. parents' NT$25,000 tuition"
+     ],
+     [
+      "File & set bank account",
+      "Remove from parents' return; student files with own bank account for refund"
+     ]
+    ]
+   }
+  }
+ ]
+}

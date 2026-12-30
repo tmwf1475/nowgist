@@ -1,0 +1,101 @@
+{
+ "source": "225a648c1f75953f",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "各版本 ICOCA／PASMO 退卡手續費與門檻比較",
+    "items": [
+     [
+      "Apple Pay ICOCA（匯日本帳戶）",
+      "扣 220 日圓，約 2–6 週入帳"
+     ],
+     [
+      "Apple Pay PASMO（匯日本帳戶）",
+      "扣 210 日圓，約 2–4 週入帳"
+     ],
+     [
+      "一般實體 ICOCA／PASMO（車站退）",
+      "扣 220 日圓＋退還 500 日圓押金"
+     ],
+     [
+      "TOURIST PASMO（28 天旅客卡）",
+      "0 元押金，餘額一律不退還"
+     ]
+    ]
+   },
+   "en": {
+    "title": "ICOCA & PASMO Refund Fees by Version",
+    "items": [
+     [
+      "Apple Pay ICOCA (JP bank only)",
+      "220 JPY fee, ~2-6 weeks payout"
+     ],
+     [
+      "Apple Pay PASMO (JP bank only)",
+      "210 JPY fee, ~2-4 weeks payout"
+     ],
+     [
+      "Physical ICOCA / PASMO (station)",
+      "220 JPY fee + 500 JPY deposit back"
+     ],
+     [
+      "TOURIST PASMO (28-day tourist)",
+      "0 deposit; balance non-refundable"
+     ]
+    ]
+   },
+   "values": [
+    220,
+    210,
+    220,
+    0
+   ]
+  },
+  {
+   "type": "flow",
+   "zh": {
+    "title": "Apple Pay ICOCA／PASMO 開通與花光流程",
+    "items": [
+     [
+      "錢包新增或轉入實體卡",
+      "免押金開卡；轉入實體卡則 500 日圓押金轉為車資"
+     ],
+     [
+      "設定快速交通卡",
+      "免按電源或 Face ID 感應過閘，儲值上限 20,000 日圓"
+     ],
+     [
+      "小額分次儲值",
+      "海外旅客建議每次儲 1,000–3,000 日圓避免餘額過多"
+     ],
+     [
+      "離境前於商店刷完",
+      "無日本銀行帳戶不能車站退費，可在超商機場併用刷光"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Apple Pay ICOCA/PASMO Setup & Spend-Down Flow",
+    "items": [
+     [
+      "Add or import in Wallet",
+      "0 deposit new card; physical import converts 500 JPY deposit"
+     ],
+     [
+      "Enable Express Transit",
+      "Tap gates without Face ID; 20,000 JPY max balance"
+     ],
+     [
+      "Top up in small steps",
+      "Load 1,000-3,000 JPY at a time to limit leftovers"
+     ],
+     [
+      "Spend down before flying",
+      "No station cash refunds; clear balance at airport shops"
+     ]
+    ]
+   }
+  }
+ ]
+}

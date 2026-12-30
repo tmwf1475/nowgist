@@ -1,0 +1,79 @@
+{
+ "source": "f7d19af6113151e2",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "入境藥品與維他命免申請上限",
+    "items": [
+     [
+      "非處方藥：每種 12／合計 36",
+      "須原包裝，瓶盒罐條支皆合併計算"
+     ],
+     [
+      "錠狀膠囊食品：每種 12／合計 36",
+      "維他命與膠囊保健品同此規格；一般食品限 6 公斤"
+     ],
+     [
+      "處方藥無證明：2 個月用量",
+      "附醫師處方箋最多 6 個月；針劑與管制藥必附處方"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Permit-Free Drug & Vitamin Caps",
+    "items": [
+     [
+      "OTC meds: 12 per kind / 36 total",
+      "Original packaging only; all containers count together"
+     ],
+     [
+      "Tablets & capsules: 12 / 36 max",
+      "Applies to vitamin pills; general food max 6 kg"
+     ],
+     [
+      "Rx (no note): 2 months' supply",
+      "Up to 6 months with Rx; injectables & controlled require Rx"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "compare",
+   "zh": {
+    "title": "每半年 1 次免申請醫療器材上限",
+    "items": [
+     [
+      "日拋隱形眼鏡：單度數 60 片",
+      "限 1 品牌、最多 2 種度數（合計最多 120 片）"
+     ],
+     [
+      "OK 繃：60 片／液體：4 條",
+      "棉棒 200 支、衛生套 60 個、衛生棉條 120 個"
+     ],
+     [
+      "醫用口罩：250 片／鏡片：1 副",
+      "超量須先繳 2,000 元辦專案並走紅線申報"
+     ]
+    ]
+   },
+   "en": {
+    "title": "6-Month Exempt Medical Device Caps",
+    "items": [
+     [
+      "Daily contacts: 60 per power",
+      "1 brand, up to 2 powers max (120 lenses total)"
+     ],
+     [
+      "Bandages: 60 / Liquid: 4 tubes",
+      "200 cotton swabs, 60 condoms, 120 tampons"
+     ],
+     [
+      "Medical masks: 250 / Lenses: 1",
+      "Excess needs NT$2,000 permit + red channel"
+     ]
+    ]
+   }
+  }
+ ]
+}

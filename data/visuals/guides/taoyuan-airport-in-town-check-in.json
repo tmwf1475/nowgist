@@ -1,0 +1,87 @@
+{
+ "source": "dc1785e8bb0b9d97",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "A1 台北車站 vs. A3 新北產業園區",
+    "items": [
+     [
+      "A1 台北車站（06:00–21:30）",
+      "支援華航、華信、長榮、立榮、國泰、星宇；有退稅"
+     ],
+     [
+      "A3 新北產業園區（09:00–16:00）",
+      "支援華航、華信、長榮、立榮、台灣虎航、星宇；無退稅"
+     ],
+     [
+      "兩站共同截止：起飛前 3 小時",
+      "僅限當日班機，行李總和逾 158 或最長邊逾 70 公分不受理"
+     ]
+    ]
+   },
+   "en": {
+    "title": "A1 Taipei vs. A3 New Taipei ITCI",
+    "items": [
+     [
+      "A1 Taipei (06:00–21:30)",
+      "CI, AE, BR, B7, CX, JX; offers tax refunds up to NT$48,000"
+     ],
+     [
+      "A3 New Taipei (09:00–16:00)",
+      "CI, AE, BR, B7, IT, JX; no customs or tax refund desk"
+     ],
+     [
+      "Shared cutoff: 3 hours prior",
+      "Same-day flights only; max 158 cm total / 70 cm longest side"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "flow",
+   "zh": {
+    "title": "機捷市區預辦登機流程",
+    "items": [
+     [
+      "抵站時間：起飛前 3 小時外",
+      "本人帶護照前往 A1（B1）或 A3（1 樓）"
+     ],
+     [
+      "自助報到印登機證",
+      "先用 APP、官網或現場機台領取紙本或 QR 登機證"
+     ],
+     [
+      "自助託運並等 X 光過檢",
+      "貼牢行李條送入輸送帶，務必確認通過安檢再離開"
+     ],
+     [
+      "輕裝直奔機場登機門",
+      "行李由直達車送至 A13 分揀，抵機場可直接過安檢"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Airport MRT ITCI Flow",
+    "items": [
+     [
+      "Arrive 3+ hours before flight",
+      "Go in person with passport to A1 (B1) or A3 (1F)"
+     ],
+     [
+      "Print boarding pass",
+      "Check in via app, web, or on-site kiosk first"
+     ],
+     [
+      "Drop bag & clear X-ray",
+      "Attach tag and wait for X-ray security clearance"
+     ],
+     [
+      "Head hands-free to TPE",
+      "Express train sends bags to A13; go straight to security"
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "source": "e2c1346bd0b7e728",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "小屋換大屋 vs 大屋換小屋退稅試算（舊稅 120 萬）",
+    "items": [
+     [
+      "賣 1,500 萬買 2,000 萬",
+      "比率 100%，全額退回 120 萬元"
+     ],
+     [
+      "賣 2,000 萬買 1,500 萬",
+      "比率 75%，按比例退回 90 萬元"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Upgrade vs. Downsize Refund Example (Tax Paid: NT$1,200,000)",
+    "items": [
+     [
+      "Sell NT$15,000,000, Buy NT$20,000,000",
+      "100% ratio: full NT$1,200,000 refunded"
+     ],
+     [
+      "Sell NT$20,000,000, Buy NT$15,000,000",
+      "75% ratio: NT$900,000 prorated refund"
+     ]
+    ]
+   },
+   "values": [
+    120,
+    90
+   ]
+  },
+  {
+   "type": "timeline",
+   "zh": {
+    "title": "房地合一重購退稅關鍵時間軸",
+    "items": [
+     [
+      "舊屋出售前 1 年內",
+      "無出租、無營業或執行業務使用且有設籍居住"
+     ],
+     [
+      "2 年內完成兩邊過戶",
+      "新舊屋「所有權移轉登記日」相距在 2 年以內"
+     ],
+     [
+      "過戶次日起 5 年內申請",
+      "先賣後買者於新屋過戶次日起 5 年內申退"
+     ],
+     [
+      "重購後 5 年閉鎖期",
+      "不得遷出無人設籍、出租、營業或再行移轉"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Repurchase Refund Key Timeline",
+    "items": [
+     [
+      "1 year before old sale",
+      "No rental or business use, with household registration"
+     ],
+     [
+      "Within 2 years",
+      "Old and new ownership transfer dates within 2 years"
+     ],
+     [
+      "Within 5 yrs after new transfer",
+      "Sell-first buyers file refund claim within 5 years"
+     ],
+     [
+      "5-year post-buy lock-in",
+      "Keep registration and self-use; no rental or resale"
+     ]
+    ]
+   }
+  }
+ ]
+}

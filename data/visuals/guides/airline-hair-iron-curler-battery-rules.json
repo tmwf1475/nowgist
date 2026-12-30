@@ -1,0 +1,87 @@
+{
+ "source": "14d33765cd71cc31",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "離子夾／電捲棒三種供電搭機可行性",
+    "items": [
+     [
+      "插電／無電池 USB 款",
+      "非危險品，日韓台皆可隨身或託運（尖銳款改託運）。"
+     ],
+     [
+      "電池可拆無線款",
+      "拆下電池並做絕緣後隨身帶，本體可託運；不可拆則禁運。"
+     ],
+     [
+      "瓦斯氣罐無線款",
+      "限 1 支且須裝安全蓋，備用瓦斯罐一律禁帶。"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Hair Iron Rules Across Three Power Types",
+    "items": [
+     [
+      "Corded / battery-free USB",
+      "Non-dangerous goods; allowed in carry-on or checked bags (check sharp tips)."
+     ],
+     [
+      "Removable-battery cordless",
+      "Remove and insulate battery for cabin, check body; non-removable is banned."
+     ],
+     [
+      "Hydrocarbon gas type",
+      "Max 1 with safety cover fitted; spare gas refills are strictly banned."
+     ]
+    ]
+   }
+  },
+  {
+   "type": "flow",
+   "zh": {
+    "title": "出國帶無線電捲棒檢查步驟",
+    "items": [
+     [
+      "檢查電池是否可拆",
+      "無法拔出電池且無斷電開關者，飛日韓切勿攜帶。"
+     ],
+     [
+      "拆電池做短路防護",
+      "電池貼絕緣膠帶或裝保護袋，放在手提行李。"
+     ],
+     [
+      "確認電容量與標示",
+      "須在 160Wh 以下並有清楚瓦時標示。"
+     ],
+     [
+      "瓦斯款勿帶補充罐",
+      "確認安全蓋扣緊，限帶 1 支且不可帶備用氣罐。"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Pre-Trip Check for Cordless Hair Curlers",
+    "items": [
+     [
+      "Check removability",
+      "Do not pack non-removable battery units for trips to Japan or Korea."
+     ],
+     [
+      "Remove & insulate",
+      "Tape battery terminals or use a protective pouch in carry-on baggage."
+     ],
+     [
+      "Verify Wh label",
+      "Ensure battery is 160Wh or under with clear markings."
+     ],
+     [
+      "Gas model check",
+      "Limit to 1 unit with safety cover secured; pack no spare gas cartridges."
+     ]
+    ]
+   }
+  }
+ ]
+}

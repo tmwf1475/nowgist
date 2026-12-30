@@ -1,0 +1,84 @@
+{
+ "source": "7496057cc8ac72ef",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "115 年度 4 口之家基本生活費總額與比較項目差額試算",
+    "items": [
+     [
+      "基本生活費總額（4 人）",
+      "每人 22 萬元 × 4 人＝88 萬元"
+     ],
+     [
+      "夫妻＋2 名 65 歲父母比較項目",
+      "免稅額 101,000×4＋標準 272,000＝676,000（差額 204,000）"
+     ],
+     [
+      "夫妻＋2 名大學子女比較項目",
+      "676,000 元＋學費 50,000 元＝726,000 元（差額 154,000 元）"
+     ]
+    ]
+   },
+   "en": {
+    "title": "ROC 115 4-Person Basic Expense vs. Comparison Base",
+    "items": [
+     [
+      "Total basic expense (4 people)",
+      "NT$220,000 x 4 = NT$880,000"
+     ],
+     [
+      "Couple + 2 parents aged 65",
+      "NT$101,000 x 4 + NT$272,000 = NT$676,000 (diff NT$204,000)"
+     ],
+     [
+      "Couple + 2 college children",
+      "NT$676,000 + NT$50,000 tuition = NT$726,000 (diff NT$154,000)"
+     ]
+    ]
+   },
+   "values": [
+    880000,
+    676000,
+    726000
+   ]
+  },
+  {
+   "type": "flow",
+   "zh": {
+    "title": "基本生活費差額 3 步驟試算流程（115 年度）",
+    "items": [
+     [
+      "1. 算人頭總額",
+      "22 萬元 × 納稅人、配偶與受扶養親屬總人數"
+     ],
+     [
+      "2. 加總比較項目",
+      "免稅額＋標準/列舉＋6 項特扣（不含薪資與財交損失）"
+     ],
+     [
+      "3. 相減取正差額",
+      "人頭總額減去比較項目合計，大於 0 即可額外扣減"
+     ]
+    ]
+   },
+   "en": {
+    "title": "3-Step Basic Living Expense Difference Formula (ROC 115)",
+    "items": [
+     [
+      "1. Compute household floor",
+      "NT$220,000 x total taxpayer, spouse, and dependents"
+     ],
+     [
+      "2. Sum comparison base",
+      "Exemptions + std/itemized + 6 specials (no salary/loss)"
+     ],
+     [
+      "3. Subtract for positive gap",
+      "Any excess > 0 over the comparison base is deducted automatically"
+     ]
+    ]
+   }
+  }
+ ]
+}

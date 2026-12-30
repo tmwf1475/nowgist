@@ -1,0 +1,95 @@
+{
+ "source": "3c08c2e51abbcdcf",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "韓國入境免稅額度一覽（每人）",
+    "items": [
+     [
+      "一般物品",
+      "800 美元以下（含韓境內外免稅店及農漁品）"
+     ],
+     [
+      "酒類（另計）",
+      "合計 2 公升以下且 400 美元以下，不限瓶數"
+     ],
+     [
+      "菸品（另計）",
+      "紙菸 200 支或電子煙液 20 ml（未滿 1% 尼古丁）"
+     ],
+     [
+      "香水／年齡限制",
+      "香水 100 ml；未滿 19 歲沒有菸酒免稅額"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Korea duty-free allowance per person",
+    "items": [
+     [
+      "General goods",
+      "Up to US$800 (incl. duty-free & agri/seafood)"
+     ],
+     [
+      "Alcohol (separate)",
+      "Up to 2L & US$400 total; no bottle limit"
+     ],
+     [
+      "Tobacco (separate)",
+      "200 cigarettes or 20 ml e-liquid (<1% nicotine)"
+     ],
+     [
+      "Perfume / age rule",
+      "100 ml perfume; zero alcohol/tobacco under age 19"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "compare",
+   "zh": {
+    "title": "主動申報 vs. 未申報遭查獲差異",
+    "items": [
+     [
+      "主動申報（App 或紙本）",
+      "關稅減徵 30%（單次上限 20 萬韓元）"
+     ],
+     [
+      "未申報遭查獲（初犯）",
+      "補稅並加徵應納稅額 40% 加算稅"
+     ],
+     [
+      "未申報 2 年內第 2 次以上",
+      "加徵 60% 加算稅，限制延後繳納與退貨"
+     ],
+     [
+      "高價精品／酒類參考稅率",
+      "精品包錶逾 192.3 萬韓元部分 45%；威士忌 156%"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Voluntary declaration vs. caught undeclared",
+    "items": [
+     [
+      "Voluntary declaration",
+      "30% customs duty reduction (max KRW 200,000)"
+     ],
+     [
+      "Caught undeclared (1st time)",
+      "Regular tax + 40% additional surtax"
+     ],
+     [
+      "Repeat (>=2x in 2 years)",
+      "Regular tax + 60% surtax; return limits"
+     ],
+     [
+      "Luxury & liquor tax rates",
+      "Luxury bags/watches 45% over KRW 1,923,000; whisky 156%"
+     ]
+    ]
+   }
+  }
+ ]
+}
