@@ -1,0 +1,79 @@
+{
+ "source": "8229899422154286",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "托嬰契約停托與請假最低退費比例",
+    "items": [
+     [
+      "腸病毒等傳染病停托",
+      "退還平均月費至少 40%"
+     ],
+     [
+      "天災等不可抗力停托",
+      "退還平均月費至少 50%"
+     ],
+     [
+      "開托前家長終止契約",
+      "7 日內全數退還註冊費"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Minimum Daycare Refund Ratios by Suspension Type",
+    "items": [
+     [
+      "Enterovirus / disease leave",
+      "At least 40% of avg monthly fee"
+     ],
+     [
+      "Force majeure closure",
+      "At least 50% of avg monthly fee"
+     ],
+     [
+      "Cancel before start date",
+      "Full registration fee within 7 days"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "timeline",
+   "zh": {
+    "title": "托嬰中心簽約與終止退費關鍵天數",
+    "items": [
+     [
+      "簽約前 5 日+",
+      "法定契約審閱期，不得記載拋棄審閱權"
+     ],
+     [
+      "收托起 5 日+",
+      "適應期內得隨時終止並按實際日數退費"
+     ],
+     [
+      "終止日起 7 日內",
+      "業者須完成註冊費、月費與餐點費退還作業"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Key Daycare Contract & Refund Timelines",
+    "items": [
+     [
+      "5+ days before signing",
+      "Mandatory contract review period; cannot be waived"
+     ],
+     [
+      "First 5+ days in care",
+      "Adaptation period allows termination with pro-rata refund"
+     ],
+     [
+      "Within 7 days of exit",
+      "Center must complete registration, monthly, and meal refunds"
+     ]
+    ]
+   }
+  }
+ ]
+}

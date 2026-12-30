@@ -1,0 +1,92 @@
+{
+ "source": "4c6716072ec2c91e",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "越南電子簽證補件與核對流程",
+    "items": [
+     [
+      "查詢案件狀態",
+      "至 evisa.gov.vn 輸入申請碼、Email 與生日確認是否顯示 Amendment required"
+     ],
+     [
+      "修正姓名與照片",
+      "姓名比照護照 ICAO 機讀碼全大寫；補傳 4x6 cm 白底照與無缺角護照頁"
+     ],
+     [
+      "等候重新審核",
+      "官方表定處理約 3 個工作天（實務建議預留 3 至 7 個工作天）"
+     ],
+     [
+      "逐字核對 PDF",
+      "核准後確認姓名、護照號碼與生效日，若已核准有誤須重新繳費申辦"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Vietnam e-visa amendment & check flow",
+    "items": [
+     [
+      "Check application status",
+      "Enter App no., email, and birth date on evisa.gov.vn to see if Amendment required"
+     ],
+     [
+      "Fix name & photos",
+      "Match uppercase ICAO name; upload 4x6 cm white-bg photo & full passport page"
+     ],
+     [
+      "Wait for re-review",
+      "Standard processing is 3 working days (allow 3 to 7 working days in practice)"
+     ],
+     [
+      "Verify approved PDF",
+      "Confirm name, passport number, and start date; approved errors require a new paid filing"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "compare",
+   "zh": {
+    "title": "電子簽證費用與時間對照",
+    "items": [
+     [
+      "單次入境電子簽證",
+      "官方規費 25 美元，最長停留 90 天，拒簽不退費"
+     ],
+     [
+      "多次入境電子簽證",
+      "官方規費 50 美元，最長效期 90 天，拒簽不退費"
+     ],
+     [
+      "官方表定審核",
+      "3 個工作天（實務建議提早送件避開假期）"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Vietnam e-visa fees & timing",
+    "items": [
+     [
+      "Single-entry e-visa",
+      "Official fee USD 25, up to 90 days, non-refundable if denied"
+     ],
+     [
+      "Multiple-entry e-visa",
+      "Official fee USD 50, up to 90 days, non-refundable if denied"
+     ],
+     [
+      "Official processing",
+      "3 working days (apply early to avoid holiday delays)"
+     ]
+    ]
+   },
+   "values": [
+    25,
+    50,
+    3
+   ]
+  }
+ ]
+}

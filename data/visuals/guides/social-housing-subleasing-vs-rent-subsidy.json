@@ -1,0 +1,101 @@
+{
+ "source": "5c5bfc45bcea2091",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "包租代管第 5 期各區市價月租上限",
+    "items": [
+     [
+      "臺北市",
+      "每月市價租金上限 39,000 元"
+     ],
+     [
+      "新北／桃園／臺中／新竹縣市",
+      "每月市價租金上限 35,000 元"
+     ],
+     [
+      "臺南市／高雄市",
+      "每月市價租金上限 29,000 元"
+     ],
+     [
+      "其他縣市",
+      "每月市價租金上限 22,000 元"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Phase 5 Social Housing Subleasing Monthly Market Rent Caps",
+    "items": [
+     [
+      "Taipei City",
+      "Monthly market rent cap NT$39,000"
+     ],
+     [
+      "New Taipei / Taoyuan / Taichung / Hsinchu",
+      "Monthly market rent cap NT$35,000"
+     ],
+     [
+      "Tainan / Kaohsiung",
+      "Monthly market rent cap NT$29,000"
+     ],
+     [
+      "Other Counties & Cities",
+      "Monthly market rent cap NT$22,000"
+     ]
+    ]
+   },
+   "values": [
+    39000,
+    35000,
+    29000,
+    22000
+   ]
+  },
+  {
+   "type": "flow",
+   "zh": {
+    "title": "3 種租屋方案與三百億元補貼能否並領判斷",
+    "items": [
+     [
+      "一般民間租屋",
+      "可申請三百億元補貼，月租上限 39,000 至 55,000 元"
+     ],
+     [
+      "社宅包租代管（第 5 期）",
+      "可領三百億元補貼，另享公證費補助與代租急難代墊 3 個月"
+     ],
+     [
+      "公辦社會住宅",
+      "已享分級優惠租金，禁止同時領取三百億元租金補貼"
+     ],
+     [
+      "跨方案銜接原則",
+      "正領補貼或住社宅者須切結自起租日起放棄原協助"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Can the 3 Housing Options Combine With the NT$30B Rent Subsidy?",
+    "items": [
+     [
+      "Private Rental",
+      "Eligible for NT$30B subsidy with NT$39,000–NT$55,000 rent caps"
+     ],
+     [
+      "Social Housing Subleasing (Phase 5)",
+      "Eligible for NT$30B subsidy plus notarization grant and 3-mo rent advance"
+     ],
+     [
+      "Public Social Housing",
+      "Already uses tiered discounted rents; barred from NT$30B rent subsidy"
+     ],
+     [
+      "Program Switching Rule",
+      "Existing recipients must waive prior grants from the new lease start date"
+     ]
+    ]
+   }
+  }
+ ]
+}

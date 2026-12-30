@@ -1,0 +1,50 @@
+{
+ "source": "b506ecbf5833ca07",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "遇到違法租約條款或漲租威脅的 4 步自保流程",
+    "items": [
+     [
+      "拍照與對話蒐證",
+      "保留租約無效條文、繳租證明與房東要求加租之簡訊截圖"
+     ],
+     [
+      "直接申請或報稅",
+      "依消保法第 17 條無效條款不具效力，免房東同意書即可申辦"
+     ],
+     [
+      "溝通公益出租人",
+      "說明每月 15,000 元免稅額與租約不得作為查核所得依據"
+     ],
+     [
+      "1950 或地政檢舉",
+      "拒不改正者依消保法第 56 條之 1 最高可按次罰 50 萬元"
+     ]
+    ]
+   },
+   "en": {
+    "title": "4-Step Tenant Response to Illegal Lease Bans or Rent Threats",
+    "items": [
+     [
+      "Collect evidence",
+      "Save photos of void clauses, payment receipts, and threat screenshots"
+     ],
+     [
+      "Apply or file directly",
+      "Void clauses under CPA Art. 17 cannot block subsidy or tax filings"
+     ],
+     [
+      "Share tax incentives",
+      "Explain the NT$15,000/month tax exemption and audit-shield rule"
+     ],
+     [
+      "Report to 1950 / Land",
+      "Uncorrected violations face fines up to NT$500,000 under CPA Art. 56-1"
+     ]
+    ]
+   }
+  }
+ ]
+}

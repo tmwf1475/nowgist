@@ -1,0 +1,75 @@
+{
+ "source": "66e8af78d367a0c5",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "年度終結未休特休處理 3 步驟",
+    "items": [
+     [
+      "1. 個別協商是否遞延",
+      "未經個別勞工同意，雇主須於 30 日內按 1 日工資（月薪 ÷ 30）折現"
+     ],
+     [
+      "2. 合意遞延至多 1 年",
+      "次年度請休時優先扣除遞延假；最短可約定數月，但最晚不逾次年度末日"
+     ],
+     [
+      "3. 屆期或離職強制結算",
+      "仍未休完須按「原年度」工資基準發給工資，離職另須依週年制核對總天數"
+     ]
+    ]
+   },
+   "en": {
+    "title": "3-Step Process for Unused Year-End Annual Leave",
+    "items": [
+     [
+      "1. Individual consent check",
+      "Without individual agreement, pay out within 30 days at monthly wage / 30"
+     ],
+     [
+      "2. Defer up to 1 year max",
+      "Used first in the next year; cannot extend past the next annual period's end"
+     ],
+     [
+      "3. Final cash-out at expiry or exit",
+      "Unclaimed days settle at the original year-end wage; exit reconciles to anniversary system"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "compare",
+   "zh": {
+    "title": "2027 年折現基準差異：原年度基準 vs 新年度基準（4 日未休）",
+    "items": [
+     [
+      "2026（29,500 元）遞延至 2027 未休",
+      "按原年度 983 元/日計發"
+     ],
+     [
+      "2027 新年度（30,900 元）未休",
+      "按新年度 1,030 元/日計發"
+     ]
+    ]
+   },
+   "en": {
+    "title": "2027 Cash-Out Rate Gap: Original vs. New Year Wage (4 Days)",
+    "items": [
+     [
+      "2026 (NT$29,500) deferred & unused in 2027",
+      "Paid at original NT$983/day rate"
+     ],
+     [
+      "2027 new allotment (NT$30,900) unused",
+      "Paid at new NT$1,030/day rate"
+     ]
+    ]
+   },
+   "values": [
+    3933,
+    4120
+   ]
+  }
+ ]
+}

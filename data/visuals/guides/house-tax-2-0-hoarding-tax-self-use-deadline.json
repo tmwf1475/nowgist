@@ -1,0 +1,93 @@
+{
+ "source": "f6e525e7799ae761",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "房屋稅 2.0 住家用稅率最高門檻對照",
+    "items": [
+     [
+      "全國單一自住（1 戶）",
+      "1%（現值在當地一定金額以下）"
+     ],
+     [
+      "一般自住（3 戶內）",
+      "1.2%（須設籍＋無出租營業）"
+     ],
+     [
+      "達標出租／繼承共有",
+      "1.5%～2.4%（較低差別稅率）"
+     ],
+     [
+      "其他非自住（囤房上限）",
+      "2%～4.8%（全國歸戶全數累進）"
+     ]
+    ]
+   },
+   "en": {
+    "title": "House Tax 2.0 Residential Rate Ceilings",
+    "items": [
+     [
+      "Single Self-Use (1 unit)",
+      "1% (assessed value below local cap)"
+     ],
+     [
+      "Standard Self-Use (up to 3)",
+      "1.2% (household reg + no rent/business)"
+     ],
+     [
+      "Reported Rent / Inherited Share",
+      "1.5%–2.4% (lower differential tiers)"
+     ],
+     [
+      "Other Non-Self-Use (Hoarding)",
+      "2%–4.8% (nationwide full progression)"
+     ]
+    ]
+   },
+   "values": [
+    1,
+    1.2,
+    2.4,
+    4.8
+   ]
+  },
+  {
+   "type": "timeline",
+   "zh": {
+    "title": "房屋稅 2.0 年度關鍵時程",
+    "items": [
+     [
+      "2 月末日",
+      "納稅義務基準日：決定當年度誰是納稅人"
+     ],
+     [
+      "3 月 22 日前（開徵前 40 日）",
+      "設籍與減稅優惠申報期限（遇假日順延如 2026 年 3 月 23 日）"
+     ],
+     [
+      "5 月 1 日至 31 日",
+      "每年一次開徵（課稅期間前年 7/1 至當年 6/30）"
+     ]
+    ]
+   },
+   "en": {
+    "title": "House Tax 2.0 Annual Key Timeline",
+    "items": [
+     [
+      "Last Day of February",
+      "Record date: determines who owes the year's tax"
+     ],
+     [
+      "By March 22 (40 days prior)",
+      "Household reg & relief deadline (March 23 in 2026)"
+     ],
+     [
+      "May 1 to May 31",
+      "Annual billing (covers prior July 1 to June 30)"
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,92 @@
+{
+ "source": "2441e2156846cec0",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "澳紐生物安全申報與戶外裝備準備流程",
+    "items": [
+     [
+      "行前刷洗戶外鞋與帳篷",
+      "徹底清除鞋底與裝備泥土砂礫並風乾，集中放於行李上層"
+     ],
+     [
+      "檢視藥品與 CITES 中藥",
+      "避開西洋參、石斛、木香；紐西蘭偽麻黃鹼限 1 個月放手提"
+     ],
+     [
+      "出發前 24 小時填 NZTD",
+      "紐國改線上或 App 申報，澳洲於機上以英文填妥紙本 IPC"
+     ],
+     [
+      "走紅色申報通道查驗",
+      "主動申報不罰款；未申報紐國當場罰 400 紐幣起"
+     ]
+    ]
+   },
+   "en": {
+    "title": "AU & NZ biosecurity prep & declaration flow",
+    "items": [
+     [
+      "Scrub & dry outdoor gear",
+      "Clean all soil from boots and tents; pack near top of luggage"
+     ],
+     [
+      "Screen meds & CITES herbs",
+      "Avoid American ginseng, dendrobium, saussurea costus; NZ pseudoephedrine 1-mo carry-on"
+     ],
+     [
+      "Submit NZTD 24h prior / AU IPC",
+      "File NZTD online/app within 24 hours before trip, or paper English IPC for Australia"
+     ],
+     [
+      "Use red declare lane",
+      "Honest declaration brings zero fine; undeclared NZ risks NZD 400 instant fine"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "compare",
+   "zh": {
+    "title": "澳紐入關與罰則關鍵數字對照",
+    "items": [
+     [
+      "紐西蘭 e-Gate 最低年齡",
+      "10 歲以上持 6 個月效期台灣晶片護照（4 座機場）"
+     ],
+     [
+      "澳洲 SmartGate 最低年齡",
+      "16 歲以上持有效簽證與台灣晶片護照"
+     ],
+     [
+      "紐西蘭未申報即時罰款",
+      "當場開罰 400 紐幣（拒解鎖手機最高罰 5,000 紐幣）"
+     ]
+    ]
+   },
+   "en": {
+    "title": "AU & NZ e-Gate age & penalty figures",
+    "items": [
+     [
+      "NZ e-Gate minimum age",
+      "Age 10+ with 6+ month Taiwan e-passport (4 airports)"
+     ],
+     [
+      "Australia SmartGate min age",
+      "Age 16+ with valid visa and Taiwan e-passport"
+     ],
+     [
+      "NZ undeclared instant fine",
+      "NZD 400 on the spot (up to NZD 5,000 for device refusal)"
+     ]
+    ]
+   },
+   "values": [
+    10,
+    16,
+    400
+   ]
+  }
+ ]
+}

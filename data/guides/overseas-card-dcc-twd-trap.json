@@ -1,0 +1,181 @@
+{
+ "slug": "overseas-card-dcc-twd-trap",
+ "title": "出國刷卡選當地貨幣還是台幣？DCC 動態貨幣轉換匯差與 1.5% 國外交易手續費試算",
+ "description": "海外實體店或跨境網購刷卡跳出新台幣結帳（DCC）划算嗎？對照金管會規範、Visa DCC 揭露規定與銀行費率，一次算清雙重匯差與刷退風險。",
+ "region": "通用",
+ "topic": "money",
+ "checked": "2026-12-30",
+ "summary": [
+  "在海外刷卡或 ATM 遇到商店詢問要付當地貨幣還是新台幣，這就是 DCC（動態貨幣轉換），由商店或收單端依自訂匯率加計加價費換算成新台幣，往往比發卡國際組織匯率貴上數個百分點。",
+  "依台灣發卡銀行常見費率（如玉山銀行公告），即使國外商店以 DCC 轉換成新台幣結帳，只要收單行設於國外，發卡銀行仍會再收 1.5% 國外交易服務費，等於「高匯差＋1.5%」雙重扣款。",
+  "依金管會信用卡定型化契約應記載事項，發卡機構除國際組織費用外每筆手續費不得逾 0.5% 且不得賺取差價，在非美元區刷當地貨幣應直接換算為新台幣或約定外幣。",
+  "若後續辦理刷退或取消交易，玉山銀行公告明確指出 VISA 信用卡不會退回原本正向交易產生的國外交易服務費，Mastercard 與 JCB 才會依刷退金額退回。"
+ ],
+ "sections": [
+  {
+   "heading": "什麼是 DCC 動態貨幣轉換？為什麼比選當地貨幣貴",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "根據 Visa 官方說明，持卡人在海外商店刷卡或 ATM 提款時，店家有時會透過 DCC（Dynamic Currency Conversion）提供「以本國貨幣（例如新台幣）結帳」的選項。表面上看似當場鎖定台幣金額不用猜匯率，實際上該金額已包含收單機構或商店設定的即時換算匯率與額外加價費用（markup）。",
+     "sources": [
+      "visa-dcc"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "更關鍵的誤區在於手續費：許多旅客以為畫面顯示新台幣就算「國內刷卡」，但依玉山銀行信用卡國外消費常見問題說明，只要屬於國外交易或收單行設於國外之特約商店，即使商店使用 DCC 機制以新台幣結帳，持卡人仍須加付 1.5% 之國外交易服務費。",
+     "sources": [
+      "esun-dcc",
+      "fsc-fl049905"
+     ]
+    },
+    {
+     "type": "table",
+     "head": [
+      "結帳選擇",
+      "匯率決定方",
+      "台灣發卡行 1.5% 服務費",
+      "實際總成本試算（以等值 NT$30,000 消費為例）"
+     ],
+     "rows": [
+      [
+       "當地貨幣（日圓／歐元／韓元等）",
+       "依 Visa／Mastercard／JCB 國際組織結匯日匯率直接換算（不得賺取差價）",
+       "加收 1.5%（國際組織費＋發卡行最高 0.5%）",
+       "基準匯率 NT$30,000 ＋ 服務費 NT$450 ＝ 約 NT$30,450"
+      ],
+      [
+       "新台幣（DCC 動態貨幣轉換）",
+       "由海外商店或收單機構依其匯率加計 DCC 加價費換算（常見加價約 3%～10% 視各特約商店報價而定）",
+       "只要收單行在國外，依然照收 1.5%",
+       "假設 DCC 報價多加 5% 匯差即 NT$31,500，再加 1.5% 服務費 NT$473 ＝ 約 NT$31,973（單筆多付約 NT$1,523）"
+      ]
+     ],
+     "sources": [
+      "visa-dcc",
+      "esun-dcc",
+      "fsc-fl049905"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "金管會與國際組織規定：現場一定要看到的 4 項資訊",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "針對跨幣別結算，金管會《信用卡定型化契約應記載及不得記載事項》第 6 條規定，持卡人在非美元貨幣區域刷卡時，消費金額應直接兌換為新台幣或約定結付外幣，不得先轉美元再轉台幣收取兩次手續費；發卡機構如收取國外交易服務費，除國際組織費用外每筆不得超過消費金額 0.5%。",
+     "sources": [
+      "fsc-fl049905"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "同時標示「當地貨幣」與「持卡人本國貨幣」兩邊金額，並附有兩種貨幣符號。",
+      "明確顯示本次換算所使用的匯率。",
+      "清楚列出加收的額外費用或加價（markup）。",
+      "必須給予持卡人自由接受或拒絕的選擇權，不可替持卡人代選，也不得以不同字體大小或顏色誘導選項。"
+     ],
+     "sources": [
+      "visa-dcc"
+     ]
+    },
+    {
+     "type": "warn",
+     "text": "Visa 官方建議：若刷卡機螢幕或收據未顯示上述資訊，或店員施壓要求選台幣結帳，應直接拒絕貨幣轉換（選擇當地貨幣）並向發卡銀行回報；拒絕 DCC 不會影響正常刷卡或提款。",
+     "sources": [
+      "visa-dcc"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "刷卡遇上未經同意就切台幣或後續刷退怎麼辦？",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "簽名或輸入密碼前核對紙本簽單與螢幕幣別：務必確認最終顯示為當地貨幣代碼（如 JPY、EUR、USD），不要只看台幣數字就確認。",
+      "店員未詢問逕自代選 TWD：當場請店員作廢重刷當地貨幣；若已離店，保留未顯示匯率與加價資訊的簽單收據，依 Visa 規範向發卡行提出爭議處理。",
+      "留意退貨／取消時的 1.5% 服務費規則：依玉山銀行現行公告，VISA 刷退不退還原交易 1.5% 國外交易服務費，Mastercard 與 JCB 才會退還刷退金額對應的服務費。"
+     ],
+     "ordered": true,
+     "sources": [
+      "visa-dcc",
+      "esun-dcc"
+     ]
+    }
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "國外網購（例如訂房網或海外電商）看到台幣價格結帳，也會中 DCC 嗎？",
+   "a": "會。玉山銀行明確提醒，DCC 機制不僅出現在海外實體商店，網路購物時若海外網站提供即時轉換為新台幣結帳，除了可能內含較差匯率與轉換加價外，因收單行設於國外，發卡行仍會依約加收 1.5% 國外交易服務費。",
+   "sources": [
+    "esun-dcc",
+    "visa-dcc"
+   ]
+  },
+  {
+   "q": "海外刷卡後辦理退貨或取消訂房，1.5% 國外交易服務費會一起退回來嗎？",
+   "a": "視發卡國際組織與銀行規定而定。以玉山銀行為例，使用 VISA 信用卡辦理刷退或取消交易，不會退回原正向交易產生的 1.5% 國外交易服務費；使用 Mastercard 或 JCB 信用卡則會退回刷退金額產生的服務費。",
+   "sources": [
+    "esun-dcc"
+   ]
+  },
+  {
+   "q": "店員說不選台幣不能刷卡，這是真的嗎？",
+   "a": "不是。Visa 官方規範明確指出，選擇接受或拒絕 DCC 不會影響持卡人在海外消費或提款的能力，商家與 ATM 必須讓持卡人自行選擇，且不得代為點選。",
+   "sources": [
+    "visa-dcc"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "visa-dcc",
+   "name": "Visa 官方網站（Dynamic Currency Conversion 動態貨幣轉換規範）",
+   "url": "https://usa.visa.com/travel-with-visa/dynamic-currency-conversion.html",
+   "official": true,
+   "quotes": [
+    "Purchase/withdrawal amount in the local and cardholder’s currency",
+    "Amounts with both currency symbols",
+    "Exchange rate used for the currency conversion",
+    "Additional fees or markup assessed",
+    "Merchants and ATMs should give you a choice to accept or decline currency conversion and must not choose on your behalf.",
+    "Additionally, providers should not use language or procedures such as different font size or color to influence your decision.",
+    "Visa recommends that you decline the currency conversion offer and report the incident to your card issuer.",
+    "Opting to accept or decline DCC will not impact your ability to make purchases or withdraw cash internationally."
+   ]
+  },
+  {
+   "id": "esun-dcc",
+   "name": "玉山銀行常見問題（持信用卡在國外消費會收取什麼費用）",
+   "url": "https://www.esunbank.com/zh-tw/about/faq/content?q=credit_card%2F018",
+   "official": true,
+   "quotes": [
+    "若商店使用刷卡當下匯率轉換為新臺幣結帳 「DCC (動態貨幣轉換) 機制」，您仍須加付1.5%之國外交易服務費。",
+    "使用VISA信用卡，將不會退回原本正向交易產生的國外交易服務費。",
+    "使用Mastercard、JCB信用卡，將會退回刷退金額產生的國外交易服務費。"
+   ]
+  },
+  {
+   "id": "fsc-fl049905",
+   "name": "金管會主管法規查詢系統（信用卡定型化契約應記載及不得記載事項）",
+   "url": "https://law.fsc.gov.tw/LawContent.aspx?id=FL049905",
+   "official": true,
+   "quotes": [
+    "持卡人在非美元之貨幣區域刷卡時，其消費金額應直接兌換為新臺幣或約定結付外幣。",
+    "發卡機構得不收取第一項國外交易服務費，如收取者，除各信用卡國際組織收取之費用外，每筆按消費金額百分之＿＿計收（不得逾百分之○‧五），不得賺取任何差價。"
+   ]
+  }
+ ],
+ "related": [
+  "atm-abroad-fees",
+  "credit-card-foreign-transaction-fee-twd-overseas-merchant",
+  "japan-payment"
+ ]
+}

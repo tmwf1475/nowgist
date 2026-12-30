@@ -1,0 +1,95 @@
+{
+ "source": "a2edda1bd2b14d8f",
+ "visuals": [
+  {
+   "type": "timeline",
+   "zh": {
+    "title": "遺產稅繳納期限、延期與 18 期分期時程",
+    "items": [
+     [
+      "送達次日起 2 個月",
+      "收到核定通知書後之基本繳納期限，應於限期內提出救濟申請"
+     ],
+     [
+      "延期 2 個月",
+      "必要時於原限期內申請延期 2 個月，不額外加計分期利息"
+     ],
+     [
+      "分 18 期（每期 2 個月）",
+      "不限 30 萬元以上即可申請現金分期，按日計郵政 1 年期定存息"
+     ],
+     [
+      "30 日內核定抵繳",
+      "稅額 30 萬元以上現金不足可申請實物抵繳，駁回後 10 日內繳納"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Estate Tax Payment, Extension, 18 Installments & In-Kind Timeline",
+    "items": [
+     [
+      "2 months from notice delivery",
+      "Standard payment window; file all relief requests before expiry"
+     ],
+     [
+      "2-month extension",
+      "Optional 2-month extension requested before deadline without installment interest"
+     ],
+     [
+      "Up to 18 installments (2-mo gap)",
+      "No NT$300,000 floor; daily interest at postal 1-year fixed deposit rate"
+     ],
+     [
+      "30-day in-kind review",
+      "Tax of NT$300,000+ eligible for in-kind offer; 10 days to pay if rejected"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "flow",
+   "zh": {
+    "title": "繼承人缺現金繳遺產稅的優先選擇與執行步驟",
+    "items": [
+     [
+      "先查亡者銀行存款",
+      "取得過半數及應繼分過半（或逾三分之二）多數決同意轉帳繳稅"
+     ],
+     [
+      "再評估延期與分期",
+      "115 年 8 月修法後不限 30 萬元，最多可分 18 期、每期不逾 2 個月"
+     ],
+     [
+      "設抵押先賣屋變現",
+      "依第 41 條提擔保或設抵押取同意移轉證明書，市價售屋再清稅"
+     ],
+     [
+      "最後才用實物抵繳",
+      "稅額達 30 萬元以上始得申請，注意不易變價及跌價之比例抵繳限制"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Priority Steps When Lacking Cash to Pay Estate Tax",
+    "items": [
+     [
+      "Tap decedent deposits",
+      "Use majority heir consent (over half + shares, or over two-thirds) to pay"
+     ],
+     [
+      "Extension or 18 installments",
+      "Post-August 2026 rule removes NT$300,000 floor for 18 installments (max 2-mo gap)"
+     ],
+     [
+      "Mortgage to sell at market",
+      "Use Art. 41 guarantee/mortgage for early transfer approval to sell property"
+     ],
+     [
+      "Payment in kind as last resort",
+      "Requires NT$300,000+ tax; watch proportional limits on illiquid assets"
+     ]
+    ]
+   }
+  }
+ ]
+}

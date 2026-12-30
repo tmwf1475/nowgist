@@ -1,0 +1,95 @@
+{
+ "source": "d2881aacb5ab02ac",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "台灣投資人持有美股與美債的四大稅務數字",
+    "items": [
+     [
+      "美股股息預扣稅",
+      "台美無協定，一律就源預扣 30%"
+     ],
+     [
+      "在美居留天數門檻",
+      "未滿 183 天買賣資本利得免繳美國稅"
+     ],
+     [
+      "美國遺產稅免稅額",
+      "美國註冊股票與 ETF 超過 6 萬美元須申報"
+     ],
+     [
+      "台灣海外所得門檻",
+      "全戶達 100 萬計入，逾 750 萬才課 20%"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Four Key US & Taiwan Tax Numbers for US Investments",
+    "items": [
+     [
+      "US dividend withholding",
+      "Flat 30% withheld at source without a tax treaty"
+     ],
+     [
+      "US presence threshold",
+      "Under 183 days keeps US capital gains tax-free"
+     ],
+     [
+      "US estate tax limit",
+      "US stocks & ETFs over US$60,000 require Form 706-NA"
+     ],
+     [
+      "Taiwan AMT thresholds",
+      "Include at NT$1,000,000; 20% AMT applies only over NT$7,500,000"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "flow",
+   "zh": {
+    "title": "美股投資稅務檢核順序",
+    "items": [
+     [
+      "確認 W-8BEN 身分",
+      "享美國資本利得免稅與公債 Portfolio Interest 豁免"
+     ],
+     [
+      "區分股息與 QII 債息",
+      "美股股息扣 30%，合資格美債 ETF 享免扣或退稅"
+     ],
+     [
+      "彙整台灣海外所得",
+      "複委託與海外券商合計達 100 萬計入 750 萬 AMT 檢核"
+     ],
+     [
+      "盤點美國資產 6 萬美元",
+      "美國註冊股票與 ETF 逾 6 萬美元留意遺產稅風險"
+     ]
+    ]
+   },
+   "en": {
+    "title": "US Investment Tax Checklist Sequence",
+    "items": [
+     [
+      "Verify Form W-8BEN",
+      "Secures US capital gain and Portfolio Interest exemptions"
+     ],
+     [
+      "Split dividends vs QII",
+      "Stock dividends face 30%; qualifying Treasury ETFs get relief"
+     ],
+     [
+      "Sum Taiwan overseas income",
+      "Combine all brokers against NT$1,000,000 and NT$7,500,000 AMT gates"
+     ],
+     [
+      "Track US$60,000 estate limit",
+      "Monitor US-domiciled stocks and ETFs above US$60,000"
+     ]
+    ]
+   }
+  }
+ ]
+}

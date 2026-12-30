@@ -1,0 +1,92 @@
+{
+ "source": "943a34f814eb693e",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "智慧／電動行李箱託運前檢查流程",
+    "items": [
+     [
+      "確認電池能否拆卸",
+      "不可拆卸且超過 2.7Wh 者禁止託運，多數航空亦依 IATA 禁帶上機。"
+     ],
+     [
+      "確認 Wh 容量標示",
+      "須清楚標示 Wh 與電壓；100Wh 以下免核准，100–160Wh 須事先同意。"
+     ],
+     [
+      "拆電池並做絕緣",
+      "託運箱體前拆下電池，貼絕緣膠帶或裝袋防短路，電池全程手提。"
+     ],
+     [
+      "進航廈下車推行",
+      "羽田、仁川等機場禁止在航廈內騎乘電動行李箱，報到後須推行。"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Pre-Flight Check Flow for Smart & Electric Luggage",
+    "items": [
+     [
+      "Check if removable",
+      "Non-removable batteries over 2.7Wh cannot be checked and are banned by most airlines under IATA rules."
+     ],
+     [
+      "Verify Wh rating",
+      "Must show Wh and voltage; 100Wh or less needs no approval, 100-160Wh needs airline approval."
+     ],
+     [
+      "Remove and insulate",
+      "Remove battery before check-in, insulate terminals or pouch it, and carry it in the cabin."
+     ],
+     [
+      "Push inside terminals",
+      "Do not ride inside terminals at airports like Haneda or Incheon; push it on foot."
+     ]
+    ]
+   }
+  },
+  {
+   "type": "compare",
+   "zh": {
+    "title": "鋰電池容量門檻（Wh）管制分界",
+    "items": [
+     [
+      "免拆電池可託運上限",
+      "2.7Wh（鈕扣或防丟器等級），超過即須拆電池手提。"
+     ],
+     [
+      "一般免核准上限",
+      "100Wh 以下手提免事先申請，多數航空最安全標準。"
+     ],
+     [
+      "核准攜帶絕對上限",
+      "160Wh（須航空同意），超過 160Wh 全面禁止客機載運。"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Lithium Battery Capacity Thresholds (Wh)",
+    "items": [
+     [
+      "Checked without removal",
+      "2.7Wh (coin-cell tracker level); anything higher must be removed for cabin."
+     ],
+     [
+      "Standard no-approval cap",
+      "100Wh or below requires no prior airline approval on most carriers."
+     ],
+     [
+      "Absolute passenger cap",
+      "160Wh (with airline approval); anything over 160Wh is strictly forbidden."
+     ]
+    ]
+   },
+   "values": [
+    2.7,
+    100,
+    160
+   ]
+  }
+ ]
+}

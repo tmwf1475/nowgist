@@ -1,0 +1,226 @@
+{
+ "slug": "us-stock-sub-brokerage-tax-dividend-30-percent",
+ "title": "複委託買美股 vs 海外券商稅務比較：30% 股息預扣稅、美國國債免稅與遺產稅 6 萬美元",
+ "description": "比較台灣投資人透過國內複委託與美國海外券商投資美股與美債 ETF 的稅負差異：30% 股息預扣稅、資本利得免稅、公債免稅及美國遺產稅 6 萬美元門檻。",
+ "region": "台灣",
+ "topic": "finance",
+ "checked": "2026-12-30",
+ "summary": [
+  "台灣投資人屬於美國非居住者外國人（NRA），領取美國公司股息原則一律就源預扣 30%，複委託與海外券商稅率相同。",
+  "美國政府公債直接持有屬投資組合利息（Portfolio Interest）免預扣，合資格美國公債 ETF 的利息相關股利（QII）也可享免預扣或退稅。",
+  "非美國居住者且當年度在美停留未滿 183 天時，買賣美股與美債的資本利得免繳美國稅，但台灣端仍須計入海外所得 100 萬與 750 萬門檻。",
+  "無論透過複委託或海外券商，只要直接持有美國註冊股票或美國註冊 ETF，身故時美國境內資產超過 6 萬美元就須申報美國遺產稅（Form 706-NA）。"
+ ],
+ "sections": [
+  {
+   "heading": "複委託 vs 海外券商：五項稅務規則一次對照",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "許多投資人誤以為用國內券商「複委託」買美股就算國內所得，或以為海外券商比較省稅。事實上，對美國國稅局（IRS）與台灣國稅局而言，決定稅負的是「標的註冊地」與「投資人身分」，而非下單通路。只要你是以台灣稅務居民身分完成 W-8BEN 聲明，兩者在美國稅與台灣海外所得上的法定規則幾乎一致。",
+     "sources": [
+      "irs-fdap",
+      "etax-amt"
+     ]
+    },
+    {
+     "type": "table",
+     "head": [
+      "稅務項目",
+      "國內券商複委託",
+      "美國海外券商",
+      "核心法規依據"
+     ],
+     "rows": [
+      [
+       "美股現金股息預扣",
+       "30%（給付時自動預扣）",
+       "30%（給付時自動預扣）",
+       "台美無租稅協定，適用 IRS FDAP 30% 法定稅率"
+      ],
+      [
+       "美股賣出資本利得",
+       "美國端免稅（未居美滿 183 天）",
+       "美國端免稅（未居美滿 183 天）",
+       "計入台灣海外所得（100 萬 / 750 萬門檻）"
+      ],
+      [
+       "美國公債／符合 QII 債券 ETF",
+       "公債利息免扣；部分券商退 QII 預扣",
+       "公債利息免扣；視券商自動免扣或退稅",
+       "Portfolio Interest 與 RIC 利息相關股利免扣規定"
+      ],
+      [
+       "美國遺產稅風險",
+       "美國資產逾 6 萬美元須申報",
+       "美國資產逾 6 萬美元須申報",
+       "複委託仍屬美國 situs 資產，門檻同為 6 萬美元"
+      ],
+      [
+       "台灣繼承報稅",
+       "併入台灣全球遺產總額申報",
+       "併入台灣全球遺產總額申報",
+       "台灣遺產稅可於限額內扣抵已繳美國遺產稅"
+      ]
+     ],
+     "sources": [
+      "irs-fdap",
+      "irs-p515",
+      "irs-p519",
+      "irs-estate",
+      "ntbt-estate",
+      "etax-amt"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "為什麼股息扣 30%、公債與部分債券 ETF 卻不用？",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "美股股息 30% 預扣：依 IRS 對非居住者（NRA）FDAP 所得規定，美國來源股息採總額 30% 就源扣繳，不得減除費用或用虧損扣抵；因台美尚未生效全面租稅協定，無法降至 15%。",
+      "直接買美國公債：記名式美國公債利息通常符合 IRS「投資組合利息（Portfolio Interest）」豁免要件，免適用 30% 預扣稅。",
+      "美國註冊債券 ETF（RIC）：依 IRS Publication 515，共同基金或受監管投資公司（RIC）發放之「利息相關股利（Interest-Related Dividends，俗稱 QII）」與短期資本利得股利免扣 30% 預扣稅；實務上部分券商會先扣 30% 再於隔年初退稅，也有券商對全公債 ETF 直接免預扣。",
+      "高股息美股 vs 市值成長股：股息殖利率越高的美國公司或美股 ETF，每年被實質預扣 30% 的稅損越明顯；不配息或低配息、主要靠資本利得成長的標的，對台灣 NRA 反而具美國稅負優勢。"
+     ],
+     "sources": [
+      "irs-fdap",
+      "irs-p515"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "資本利得免美國稅，但台灣仍看 100 萬與 750 萬",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "依 IRS Publication 519，非美國稅務居民在課稅年度內於美國實際停留未達 183 天時，買賣美國股票或 ETF 的資本利得免繳美國所得稅；只有當年度在美居留達 183 天以上（例如部分長期滯美持特定簽證者），美國來源資本利得才可能被課 30%。",
+     "sources": [
+      "irs-p519"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "回到台灣報稅時，無論複委託或海外券商實現的美股價差、股息與債息，皆屬「海外所得」。同一申報戶全年合計未達新臺幣 100 萬元免計入；達 100 萬元以上則併入基本所得額，基本所得額超過 750 萬元時才可能產生 20% 最低稅負。若須計算美國股息 30% 預扣稅的海外稅額扣抵，複委託券商通常較容易開立年度明細，海外券商則須保留 Form 1042-S 並留意驗證程序。",
+     "sources": [
+      "etax-amt"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "容易被忽略的地雷：美國遺產稅 6 萬美元門檻",
+   "blocks": [
+    {
+     "type": "warn",
+     "text": "IRS 規定非美國公民且非居住者過世時，只要「美國境內資產（U.S.-situated assets）」死亡日市價超過 60,000 美元，遺產管理人就必須申報美國遺產稅申報書 Form 706-NA。實務上複委託只是國內券商受託代買，標的仍是美國公司股票或美國註冊 ETF，一樣計入 6 萬美元美國境內資產範圍。",
+     "sources": [
+      "irs-estate"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "若台灣經常居住境內國民身故時遺有美國資產，台灣端也須依遺產及贈與稅法將美國財產併入全球遺產總額，於死亡之日起 6 個月內申報台灣遺產稅。已依美國法律繳納之美國遺產稅，可提出美國稅務機關納稅憑證，在不超過因加計美國遺產而增加之國內遺產稅額限度內扣抵。",
+     "sources": [
+      "ntbt-estate"
+     ]
+    }
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "透過國內券商複委託買愛爾蘭註冊（UCITS）美股 ETF，還會被扣 30% 或課美國遺產稅嗎？",
+   "a": "愛爾蘭註冊 ETF 屬於非美國註冊的海外資產，在身故時通常不屬美國遺產稅 6 萬美元申報範圍；至於股息稅負則會先在愛爾蘭基金層級依美愛租稅協定預扣 15%，再依該 ETF 註冊地規定配發給台灣投資人（相關配息與賣出利得在台灣端仍屬海外所得）。",
+   "sources": [
+    "irs-estate",
+    "etax-amt"
+   ]
+  },
+  {
+   "q": "海外券商帳戶內只放美元現金或買貨幣市場基金，也會算美國遺產稅 6 萬美元嗎？",
+   "a": "一般非美國營業用之美國銀行個人存款通常不計入非居住者美國遺產總額，但美國券商交割現金是否屬銀行存款與美國註冊貨幣市場基金股份性質不同，資產規模超過 6 萬美元者應在申報 Form 706-NA 前向跨境稅務專業人士確認資產 situs 認定。",
+   "sources": [
+    "irs-estate"
+   ]
+  },
+  {
+   "q": "買美股被預扣的 30% 股息稅，可以在台灣報綜合所得稅時直接全額退稅嗎？",
+   "a": "不行。預扣的 30% 只能用來扣抵「因計入海外所得而增加的台灣基本稅額（AMT）」，且須有 Form 1042-S 等納稅憑證與驗證；如果你原本基本所得額不到 750 萬元、在台灣根本沒繳基本稅額，就沒有可扣抵或退還的稅額空間。",
+   "sources": [
+    "etax-amt",
+    "irs-fdap"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "irs-fdap",
+   "name": "IRS: Fixed, Determinable, Annual, or Periodical (FDAP) Income",
+   "url": "https://www.irs.gov/individuals/international-taxpayers/fixed-determinable-annual-or-periodical-fdap-income",
+   "official": true,
+   "quotes": [
+    "U.S. source FDAP income received by NRAs is generally subject to the statutory tax rate of 30% (or lower treaty rate) if the income is not effectively connected with your U.S. trade or business.",
+    "Deductions and netting are not allowed against FDAP income."
+   ]
+  },
+  {
+   "id": "irs-p515",
+   "name": "IRS Publication 515: Withholding of Tax on Nonresident Aliens and Foreign Entities",
+   "url": "https://www.irs.gov/publications/p515",
+   "official": true,
+   "quotes": [
+    "Interest and original issue discount that qualifies as portfolio interest is exempt from chapter 3 withholding.",
+    "Certain interest-related dividends and short-term capital gain dividends paid by a mutual fund or other RIC are exempt from chapter 3 withholding."
+   ]
+  },
+  {
+   "id": "irs-p519",
+   "name": "IRS Publication 519: U.S. Tax Guide for Aliens",
+   "url": "https://www.irs.gov/publications/p519",
+   "official": true,
+   "quotes": [
+    "If you were in the United States for 183 days or more during the tax year, your net gain from sales or exchanges of capital assets is taxed at a 30% (or lower treaty) rate."
+   ]
+  },
+  {
+   "id": "irs-estate",
+   "name": "IRS: Some Nonresidents with U.S. Assets Must File Estate Tax Returns",
+   "url": "https://www.irs.gov/individuals/international-taxpayers/some-nonresidents-with-us-assets-must-file-estate-tax-returns",
+   "official": true,
+   "quotes": [
+    "if the fair market value at death of the decedent's U.S.-situated assets exceeds $60,000.",
+    "Form 706-NA, United States Estate (and Generation-Skipping) Tax Return, Estate of a nonresident not a citizen of the United States"
+   ]
+  },
+  {
+   "id": "ntbt-estate",
+   "name": "財政部臺北國稅局：經常居住境內國民遺有美國財產之遺產稅申報",
+   "url": "https://www.ntbt.gov.tw/singlehtml/41ae3594197f4f69b47753ce08188516?cntId=9b556e08c9c14b24bf51fbf0a9f38d05",
+   "official": true,
+   "quotes": [
+    "凡經常居住中華民國境內之中華民國國民死亡時遺有財產者，應就其在中華民國境內境外全部遺產，依該法規定，課徵遺產稅",
+    "若被繼承人美國遺產已依美國法律繳納該國遺產稅者，得由納稅義務人提出美國稅務機關發給之納稅憑證，自其應納遺產稅額中扣抵。"
+   ]
+  },
+  {
+   "id": "etax-amt",
+   "name": "財政部稅務入口網：個人所得基本稅額說明",
+   "url": "https://www.etax.nat.gov.tw/etwmain/tax-info/understanding/tax-saving-manual/national/individual-income-tax/6xKrvGR",
+   "official": true,
+   "quotes": [
+    "一申報戶全年合計數未達新臺幣100萬元者，免予計入；在新臺幣100萬元以上者，應全數計入。",
+    "雖有應計入基本所得額之項目，但基本所得額在新臺幣750萬元以下者。"
+   ]
+  }
+ ],
+ "related": [
+  "overseas-income-750m-amt-reporting-2027",
+  "estate-tax-filing",
+  "etf-basics-regular-investing-twse",
+  "dividend-tax-choice"
+ ]
+}

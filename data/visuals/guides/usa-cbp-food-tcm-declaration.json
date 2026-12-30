@@ -1,0 +1,101 @@
+{
+ "source": "ae778ed768c7e497",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "美國海關食品與中藥申報步驟",
+    "items": [
+     [
+      "行前盤點食材成分",
+      "避開肉鬆、含肉高湯包與燕窩；藥品保留原廠包裝不超過 90 天量"
+     ],
+     [
+      "填寫 Form 6059B",
+      "第 11 題攜帶食品、植物或曾赴農場一律勾選 Yes（或於 MPC 填報）"
+     ],
+     [
+      "主動交由農業專員",
+      "誠實申報即使不可攜入僅沒收銷毀，不會罰款（0 美元）"
+     ],
+     [
+      "未申報查獲後果",
+      "初犯罰 300 美元、再犯 500 美元，特定違禁農產品最高 1,000 美元"
+     ]
+    ]
+   },
+   "en": {
+    "title": "U.S. CBP food & TCM declaration flow",
+    "items": [
+     [
+      "Check ingredients before packing",
+      "Skip meat floss, meat broth packets, and bird's nest; keep meds under 90-day supply"
+     ],
+     [
+      "Complete Form 6059B",
+      "Check Yes on Question 11 for any food, plants, or farm visits (or report in MPC)"
+     ],
+     [
+      "Present for ag inspection",
+      "Honest declaration incurs $0 fine even if items are confiscated"
+     ],
+     [
+      "Consequence of non-declaration",
+      "First offense $300, second $500, and up to $1,000 for certain prohibited ag goods"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "compare",
+   "zh": {
+    "title": "美國海關申報與罰金標準對照",
+    "items": [
+     [
+      "誠實申報（含違禁品）",
+      "主動申報僅會現場銷毀，罰金 0 美元"
+     ],
+     [
+      "未申報一般農產品初犯",
+      "CBP 民事罰鍰 300 美元"
+     ],
+     [
+      "未申報一般農產品再犯",
+      "CBP 民事罰鍰最高 500 美元"
+     ],
+     [
+      "特定違禁農產品首犯上限",
+      "非商業數量最高處 1,000 美元"
+     ]
+    ]
+   },
+   "en": {
+    "title": "U.S. CBP declaration vs. fine tiers",
+    "items": [
+     [
+      "Declared (even if banned)",
+      "Voluntary declaration leads to disposal with a $0 fine"
+     ],
+     [
+      "Undeclared ag item (1st)",
+      "CBP civil penalty of USD 300"
+     ],
+     [
+      "Undeclared ag item (2nd)",
+      "CBP civil penalty up to USD 500"
+     ],
+     [
+      "Prohibited ag item max (1st)",
+      "Up to USD 1,000 for non-commercial quantities"
+     ]
+    ]
+   },
+   "values": [
+    0,
+    300,
+    500,
+    1000
+   ]
+  }
+ ]
+}

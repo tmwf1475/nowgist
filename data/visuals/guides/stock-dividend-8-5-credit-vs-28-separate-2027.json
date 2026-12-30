@@ -1,0 +1,87 @@
+{
+ "source": "4ea4a2192af09f9b",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "股利 8.5% 合併計稅與 28% 分開計稅關鍵差異",
+    "items": [
+     [
+      "8.5% 合併計稅",
+      "上限 8 萬元（約 94 萬元股利滿額），可退稅"
+     ],
+     [
+      "28% 分開計稅",
+      "主要利於 30% 與 40% 高股利族，但失去房租與長照扣除"
+     ],
+     [
+      "基本所得額影響",
+      "選 28% 股利須加計入 750 萬 AMT 檢核"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Key Differences: 8.5% Combined vs. 28% Separate Dividend Tax",
+    "items": [
+     [
+      "8.5% combined credit",
+      "Capped at NT$80,000 (~NT$940,000 dividends); excess refundable"
+     ],
+     [
+      "28% separate flat tax",
+      "Helps 30%/40% brackets with large dividends; loses rent/LTC"
+     ],
+     [
+      "AMT add-back impact",
+      "28% separate dividends count toward the NT$7,500,000 AMT limit"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "flow",
+   "zh": {
+    "title": "2027 報稅股利二擇一試算檢核步驟",
+    "items": [
+     [
+      "先看綜所稅級距",
+      "5%、12% 與多數 20% 級距直接受惠 8.5% 抵減"
+     ],
+     [
+      "檢視 94 萬元上限",
+      "股利逾 941,176 元後，多出部分不再享 8.5% 抵減"
+     ],
+     [
+      "確認房租與長照扣除",
+      "有申報 18 萬房租或長照特扣者先算損失金額"
+     ],
+     [
+      "用報稅軟體雙算",
+      "比對一般稅額與 750 萬 AMT 後選應繳最少者"
+     ]
+    ]
+   },
+   "en": {
+    "title": "2027 Dividend Tax Option Check Sequence",
+    "items": [
+     [
+      "Check tax bracket",
+      "5%, 12% & most 20% filers benefit from the 8.5% credit"
+     ],
+     [
+      "Check NT$940,000 cap",
+      "Dividends above NT$941,176 earn zero extra 8.5% credit"
+     ],
+     [
+      "Check rent & LTC claims",
+      "Factor in losing NT$180,000 rent or LTC deduction under 28%"
+     ],
+     [
+      "Compare in e-filing",
+      "Pick lower tax after checking regular tax and NT$7,500,000 AMT"
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,304 @@
+{
+ "slug": "japan-highway-etc-cep-hep-pass",
+ "title": "日本租車高速公路 ETC 卡與區域 Pass（CEP/HEP/KEP）怎麼選？過路費試算與歸還結算",
+ "description": "2026–2027 日本自駕租借 ETC 卡與 Expressway Pass 最新狀態：整理 Toyota／Nippon／Times ETC 租金、CEP 停售／KEP 至 2027/3 停辦、HEP／TEP／SEP 價格與回本試算。",
+ "region": "日本",
+ "topic": "transport",
+ "checked": "2026-12-30",
+ "summary": [
+  "日本主流租車多已標配 ETC 車載器（部分離島除外），外國旅客租車時可加租 ETC 卡（Toyota 每次 550 日圓、Times 330 日圓、Nippon 7 天內 330 日圓／8 天至 1 個月 1,100 日圓），過路費於還車門市一併結算。",
+  "2026–2027 年區域高速公路 Pass 變動極大：中部 CEP 已關閉新預約、九州 KEP 將於 2027 年 3 月 31 日停售（2027/3/22 起陸續截止申請，且 Toyota／ORIX／Nippon／Budget 目前未受理）；北海道 HEP（4–8 日 7,700–15,400 日圓）、東北 TEP（受理至 2027/3/31）與山陰四國 SEP（3–10 日 10,700–17,700 日圓）則須評估長途公里數是否回本。",
+  "周遊券以「日曆天（0:00–23:59）」計算而非 24 小時制，且首都高、阪神高速、本州四國聯絡橋（瀨戶中央道等）等路線不涵蓋；通過收費站螢幕仍會顯示原價，實際僅對區間外路段於還車時補收差額。"
+ ],
+ "sections": [
+  {
+   "heading": "只租 ETC 卡還是要買 Expressway Pass？各大租車 ETC 費用比較",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "日本高速公路部分交流道（智慧 IC 與首都高等）已改為「ETC 專用」不收現金或信用卡，因此即使不買吃到飽周遊券，自駕旅客仍強烈建議在訂車時同步預約實體 ETC 卡；外國旅客申請周遊券時，亦須持有非日本護照（或海外永久居留身分）與日本有效駕照譯本。",
+     "sources": [
+      "nippon-etc",
+      "toyota-etc",
+      "hep-pass"
+     ]
+    },
+    {
+     "type": "table",
+     "head": [
+      "租車品牌",
+      "ETC 讀卡機",
+      "ETC 卡租借費（含稅）",
+      "過路費結算方式"
+     ],
+     "rows": [
+      [
+       "TOYOTA Rent a Car",
+       "乘用車與 SUV 全車系免費標配（部分離島除外）",
+       "550 日圓／次（不限天數）",
+       "還車時於門市以現金或信用卡一併結算通行費"
+      ],
+      [
+       "NIPPON Rent-A-Car",
+       "乘用車、休旅與箱型車標配（部分離島除外）",
+       "7 天以內 330 日圓；8 天至 1 個月 1,100 日圓",
+       "還車時讀取 IC 晶片印出明細，現場現金或刷卡支付"
+      ],
+      [
+       "Times CAR RENTAL",
+       "一般出租車輛配備車載器",
+       "330 日圓（加購區域 Pass 須另付 Pass 費用）",
+       "與租車及 Pass 費用依實際使用於門市結算"
+      ]
+     ],
+     "sources": [
+      "toyota-etc",
+      "nippon-etc",
+      "times-etc"
+     ]
+    },
+    {
+     "type": "warn",
+     "text": "通過收費站「ETC 專用」或「ETC・一般」車道時，車速務必降至時速 20 公里以下再通過柵欄，並於取車時確認 ETC 卡片有效期限與正反面方向；還車前切記將 ETC 卡從車載機取出，但不可在剛通過閘門當下拔卡以免紀錄異常。",
+     "sources": [
+      "toyota-etc",
+      "hep-pass"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "2026–2027 各區域高速公路 Pass 最新狀態、天數與價格",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "各區域 NEXCO 針對外國旅客發行的 Expressway Pass 政策在 2026 至 2027 年陸續調整或退場，預訂租車前務必先核對該區周遊券是否仍受理申辦及配合的租車公司門市：",
+     "sources": [
+      "cep-pass",
+      "kep-pass",
+      "hep-pass",
+      "tep-pass",
+      "sep-pass",
+      "jep-pdf"
+     ]
+    },
+    {
+     "type": "table",
+     "head": [
+      "周遊券名稱",
+      "目前受理狀態（2026 年底）",
+      "普通車價格區間",
+      "關鍵除外路段／限制"
+     ],
+     "rows": [
+      [
+       "CEP（中部）",
+       "已關閉新預約（Closed）",
+       "暫停新受理",
+       "改採單純租 ETC 卡按實際里程計費"
+      ],
+      [
+       "KEP（九州）",
+       "銷售至 2027/3/31 止（2027/3/22 起陸續截止申請）",
+       "2–10 日：6,200–23,800 日圓",
+       "都市高速除外；Toyota／Budget／ORIX／Nippon 目前不受理，須向 Times／Nissan 等訂購"
+      ],
+      [
+       "HEP（北海道）",
+       "販售中（暫停新增租車業者申請）",
+       "4–8 日：7,700–15,400 日圓（輕型車 6,200–12,300 日圓）",
+       "須於有配合之租車門市預訂，中途不可延長天數"
+      ],
+      [
+       "TEP（東北）",
+       "受理申請至 2027/3/31 止",
+       "4–8 日：8,500–17,000 日圓（輕型車 6,800–13,600 日圓）",
+       "僅限非日本護照或海外永住者與配合租車門市"
+      ],
+      [
+       "SEP（山陰・瀨戶內・四國）",
+       "販售中",
+       "3–10 日：10,700–17,700 日圓",
+       "不含本州四國聯絡橋（如瀨戶中央道平日 2,310／假日 1,990 日圓）與都市高速"
+      ],
+      [
+       "JEP（全日本）",
+       "販售中",
+       "7 日 20,000 日圓／14 日 34,000 日圓",
+       "不含北海道、首都高、阪神高速、關門隧道與本四聯絡橋"
+      ]
+     ],
+     "sources": [
+      "cep-pass",
+      "kep-pass",
+      "hep-pass",
+      "tep-pass",
+      "sep-pass",
+      "jep-pdf"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "過路費回本試算與 3 大常見結算地雷",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "以北海道為例，普通車一般高速過路費約為每公里 25 日圓加 150 日圓固定費：新千歲機場至札幌約 1,430 日圓（46.9 公里）、至小樽約 2,250 日圓（77.6 公里）、至旭川約 4,810 日圓（164.6 公里）、至函館大沼公園約 5,530 日圓（223.1 公里）。若僅玩札幌與小樽周邊，單刷 ETC 卡遠比買 4 日 HEP（7,700 日圓）省錢；只有當行程橫跨函館、道東或旭川、總過路費推估突破 10,000 至 15,000 日圓以上時，Pass 才真正划算。",
+     "sources": [
+      "hep-pass"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "天數按「日曆天」算而非 72 小時：例如 4 月 1 日 13:00 取車至 4 月 4 日 13:00 還車，租車算 3 天（72 小時），但 SEP／Pass 會跨到 4 個日曆天（0:00–23:59），必須購買 4 日券。",
+      "駛入／駛出都在範圍外會「整段全額收費」：在 KEP 或 SEP 規定中，若上交流道與下交流道皆位於周遊券範圍外，整趟通行費都不適用 Pass 折扣；若一端在範圍內、一端在範圍外，僅針對範圍外區間另行計費。",
+      "通過閘門看到顯示金額別驚慌：使用 Pass 通過收費站時，路側看板與車用導航仍會顯示未折扣的標準通行費，只要符合所有使用條件，還車結算時並不會被收取該筆涵蓋費用。"
+     ],
+     "sources": [
+      "sep-pass",
+      "kep-pass"
+     ]
+    }
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "為什麼在收費站開過 ETC 車道，導航跟電子看板還是顯示 3,000 多日圓？是不是沒套用到 Pass？",
+   "a": "這是正常現象。NEXCO 西日本等官網明確說明，使用 KEP 或 SEP 等周遊券通過 ETC 閘門時，看板與導航仍會顯示一般計費金額，系統會在後端與還車門市結算時自動抵免符合條件的費用，只收取範圍外路段或跨橋通行費。",
+   "sources": [
+    "kep-pass",
+    "sep-pass"
+   ]
+  },
+  {
+   "q": "從本州開跨海大橋進四國，買 SEP 就可以免費通過瀨戶大橋或明石海峽大橋嗎？",
+   "a": "不行。SEP 僅涵蓋 NEXCO 西日本與兵庫縣道路公社指定路線，不包含「本州四國聯絡高速道路（本四高速）」。例如神戶淡路鳴門道（平日 3,340／假日 2,670 日圓）、瀨戶中央道（平日 2,310／假日 1,990 日圓）與西瀨戶道（平日 2,950／假日 2,310 日圓）皆須另外計費，還車時一併扣款。",
+   "sources": [
+    "sep-pass"
+   ]
+  },
+  {
+   "q": "在九州租 Toyota 或 Nippon Rent-A-Car，為什麼預約不到 KEP 九州高速公路 Pass？",
+   "a": "依 NEXCO 西日本公告，目前 Toyota Rent a Car、Budget、ORIX 與 Nippon Rent-A-Car 均暫停受理 KEP 預約，且 KEP 整體服務已確定將於 2027 年 3 月 31 日停售（2027/3/22 起依方案陸續截止申請）；若仍需使用 KEP，須改向 Times Car RENTAL 或 Nissan Rent a Car 等受理業者預訂。",
+   "sources": [
+    "kep-pass"
+   ]
+  },
+  {
+   "q": "沒有預約租 ETC 卡直接走一般車道抽通行券付現金，會比較貴嗎？",
+   "a": "會明顯比較貴且容易卡關。日本高速多項假日 30% 優惠或深夜折扣僅限使用 ETC 感應才能套用，且越來越多都市高速入口與智慧交流道（Smart IC）改為 ETC 專用，走現金車道無法通行；加上部分人工收費站不收信用卡，建議花 330 至 550 日圓加租 ETC 卡最穩妥。",
+   "sources": [
+    "nippon-etc",
+    "toyota-etc"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "toyota-etc",
+   "name": "TOYOTA Rent a Car 官方英文網站（ETC 設備與 ETC 卡租借規定）",
+   "url": "https://rent.toyota.co.jp/global_eng/service/option.html",
+   "official": true,
+   "quotes": [
+    "ETC Card Rentals JPY 550/rental",
+    "You can use expressways hassle-free with the ETC system.You can rent ETC cards at our shop (card rental fee of 550 JPY per rental; includes 10% tax).When renting an ETC card, please pay the expressway toll amounts when returning your rental car.",
+    "Lower your speed to 20 km/h or less, and slowly pass through."
+   ]
+  },
+  {
+   "id": "nippon-etc",
+   "name": "NIPPON Rent-A-Car 官方 ETC 租借說明",
+   "url": "https://www.nipponrentacar.co.jp/zh-CHT/service/etc/",
+   "official": true,
+   "quotes": [
+    "7日間まで：330円（税込） 8日間～1ヶ月まで：1,100円（税込）",
+    "首都高やスマートICでは、ETC専用の出入口があります。ETC専用入口では現金やクレジットカード等はご利用いただけません。"
+   ]
+  },
+  {
+   "id": "times-etc",
+   "name": "Times CAR RENTAL 官方 ETC 服務指南",
+   "url": "https://www.timescar-rental.com/en/japan/etc_service.html",
+   "official": true,
+   "quotes": [
+    "It lists a 330 yen fee for the ETC card, which covers tax, plus the flat-rate pass fee for any expressway pass you reserve."
+   ]
+  },
+  {
+   "id": "cep-pass",
+   "name": "NEXCO 中日本官網（Central Nippon Expressway Pass 停售公告）",
+   "url": "https://hayatabi.c-nexco.co.jp/cep/en/",
+   "official": true,
+   "quotes": [
+    "We have closed our new bookings."
+   ]
+  },
+  {
+   "id": "kep-pass",
+   "name": "NEXCO 西日本官網（Kyushu Expressway Pass 價格與 2027 年停售公告）",
+   "url": "https://global.w-nexco.co.jp/en/kep/",
+   "official": true,
+   "quotes": [
+    "Sales of the Kyushu Expressway Pass (KEP) will be discontinued on March 31, 2027.",
+    "Choose your preferred plan from options ranging from 2 to a maximum of 10 days.",
+    "2day 6,200yen",
+    "10day 23,800yen",
+    "Applications will begin closing for each plan on March 22, 2027.",
+    "When passing through a tollbooth the fees for those not using KEP will be displayed on the roadside displays and car navigation. If you have fulfilled the conditions of use for KEP, you will not be billed for the displayed fees."
+   ]
+  },
+  {
+   "id": "hep-pass",
+   "name": "NEXCO 東日本官網（Hokkaido Expressway Pass 價格與參考過路費）",
+   "url": "https://en.driveplaza.com/drawari/hokkaido_expass/",
+   "official": true,
+   "quotes": [
+    "The service is only available to foreign visitors to Japan (those with non-Japanese passports), although Japanese nationals with permanent overseas residency status also qualify.",
+    "4days ¥7,700 ¥6,200",
+    "8days ¥15,400 ¥12,300",
+    "Normal tolls on expressways in Hokkaido are calculated at approximately 25 yen per kilometer, plus a 150 yen terminal charge",
+    "We are currently suspending new applications from car rental companies."
+   ]
+  },
+  {
+   "id": "tep-pass",
+   "name": "NEXCO 東日本官網（Tohoku Expressway Pass 受理至 2027 年 3 月底）",
+   "url": "https://en.driveplaza.com/drawari/tohoku_expass/",
+   "official": true,
+   "quotes": [
+    "Accepting applications until March 31, 2027",
+    "4days ¥8,500 ¥6,800",
+    "8days ¥17,000 ¥13,600"
+   ]
+  },
+  {
+   "id": "sep-pass",
+   "name": "NEXCO 西日本官網（San'in-Setouchi-Shikoku Expressway Pass 規則與日曆天數計算）",
+   "url": "https://global.w-nexco.co.jp/en/sep/",
+   "official": true,
+   "quotes": [
+    "Under the SEP scheme, \"1 day\" means 0:00-23:59. For example if you were to use the service from 13:00 on April 1 to 13:00 on April 4, this would count as three days (72 hours) use for the car rental, but \"4 days\" use for the SEP.",
+    "3day 10,700yen",
+    "10day 17,700yen"
+   ]
+  },
+  {
+   "id": "jep-pdf",
+   "name": "DrivePlaza 官方指南（Japan Expressway Pass 價格與除外路線）",
+   "url": "https://www.driveplaza.com/trip/drawari/japan_expass/pdf/japanexpresswaypass_en_2.pdf",
+   "official": true,
+   "quotes": [
+    "7-day pass: 20,000 yen 14-day pass: 34,000 yen"
+   ]
+  }
+ ],
+ "related": [
+  "japan-driving-license",
+  "japan-payment",
+  "japan-shinkansen-oversized-baggage-seats",
+  "japan-pre-departure-checklist"
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "source": "63674d66def18a82",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "婚姻變動與分居報稅路徑判斷",
+    "items": [
+     [
+      "年度中結婚或離婚",
+      "當年度可自由選合併或各自單獨申報，次年起恢復一般規則"
+     ],
+     [
+      "分居有裁定或保護令",
+      "持民法分別財產/監護裁定或家暴保護令影本，可各自申報計稅"
+     ],
+     [
+      "一般分居無法院文件",
+      "須填配偶資料並勾選無法合併欄位，可勾選分別開單由國稅局合算"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Filing paths for marriage, divorce, or separation",
+    "items": [
+     [
+      "Married or divorced mid-year",
+      "Choose joint or separate filing for that year; standard rules resume next year"
+     ],
+     [
+      "Court order or protection order",
+      "Attach ruling or protection order copy to file and compute tax independently"
+     ],
+     [
+      "Informal separation only",
+      "List spouse info, mark unable-to-file-jointly, and opt for separate tax bills"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "compare",
+   "zh": {
+    "title": "重複列報子女免稅額 4 順位",
+    "items": [
+     [
+      "第 1 順位：書面協議",
+      "雙方簽署年度協議書約定由誰列報（有多名子女可拆開列報）"
+     ],
+     [
+      "第 2 順位：監護登記",
+      "戶籍資料之監護人或未成年子女權利義務行使負擔登記者"
+     ],
+     [
+      "第 3 順位：同居天數",
+      "課稅年度實際與該子女共同居住天數較長之一方"
+     ],
+     [
+      "第 4 順位：扶養事實",
+      "起居照顧、學費與主要扶養費支付證明等實質證據認定"
+     ]
+    ]
+   },
+   "en": {
+    "title": "4-tier tie-breaker for duplicate child claims",
+    "items": [
+     [
+      "Tier 1: Written agreement",
+      "Signed annual agreement specifying who claims the child (or splits children)"
+     ],
+     [
+      "Tier 2: Registered custody",
+      "Parent registered as guardian or holder of parental rights and duties"
+     ],
+     [
+      "Tier 3: Cohabitation days",
+      "Parent who lived with the child for more days during the tax year"
+     ],
+     [
+      "Tier 4: Support evidence",
+      "Proof of daily care, tuition payments, and majority living expenses"
+     ]
+    ]
+   }
+  }
+ ]
+}

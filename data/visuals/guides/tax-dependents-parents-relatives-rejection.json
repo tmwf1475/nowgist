@@ -1,0 +1,95 @@
+{
+ "source": "e63c81897f82199e",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "報稅列報成年或不常見親屬前 4 步自檢",
+    "items": [
+     [
+      "1. 先對身分與年齡門檻",
+      "父母 60 歲以上直接過；子女與弟妹滿 18 歲須具在學或失能資格"
+     ],
+     [
+      "2. 核對學籍或無謀生能力證明",
+      "限立案正式學籍（不含補習班/暑修）；低所得限未滿 60 歲父母"
+     ],
+     [
+      "3. 其他親屬加查「同居一家」",
+      "須以永久共同生活為目的同住，非同戶籍附切結書與同住佐證"
+     ],
+     [
+      "4. 重複申報先取得書面或協議",
+      "父母由長輩書面意思優先；子女依協議、監護登記與同居天數判定"
+     ]
+    ]
+   },
+   "en": {
+    "title": "4-Step Self-Check Before Claiming Dependents",
+    "items": [
+     [
+      "1. Check relation & age cutoff",
+      "Parents 60+ pass; children/siblings 18+ need student or incapacity proof"
+     ],
+     [
+      "2. Verify formal student/medical proof",
+      "Accredited status only (no cram schools); low-income test for parents <60"
+     ],
+     [
+      "3. Check cohabitation for other relatives",
+      "Must share a home permanently; attach affidavit if on separate registry"
+     ],
+     [
+      "4. Prevent duplicate-claim audits",
+      "Parent's written choice ranks 1st; children follow agreement/custody/days"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "timeline",
+   "zh": {
+    "title": "重複申報扶養子女免稅額 4 順位認定順序",
+    "items": [
+     [
+      "第 1 順位：雙方協議",
+      "由離婚或分居父母協議其中一方申報"
+     ],
+     [
+      "第 2 順位：監護或親權登記",
+      "依戶籍監護登記或未成年子女權利義務行使負擔登記"
+     ],
+     [
+      "第 3 順位：實際同居天數",
+      "由課稅年度與該子女實際同居天數較長之一方列報"
+     ],
+     [
+      "第 4 順位：實際扶養事實",
+      "依生活照顧、教育學費與主要扶養支出等事證核實認定"
+     ]
+    ]
+   },
+   "en": {
+    "title": "4-Tier Tie-Breaker for Duplicate Child Claims",
+    "items": [
+     [
+      "Priority 1: Mutual agreement",
+      "Divorced or separated parents agree which party claims the child"
+     ],
+     [
+      "Priority 2: Custody registration",
+      "Registered guardian or custodian exercising parental rights"
+     ],
+     [
+      "Priority 3: Cohabitation days",
+      "Parent who lived with the child for more days in the tax year"
+     ],
+     [
+      "Priority 4: Actual support facts",
+      "Assessed via daily care, tuition receipts, and primary financial support"
+     ]
+    ]
+   }
+  }
+ ]
+}

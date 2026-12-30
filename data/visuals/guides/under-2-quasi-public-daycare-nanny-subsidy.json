@@ -1,0 +1,111 @@
+{
+ "source": "11f8d97714510c64",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "未滿 2 歲一般家庭每月托育補助",
+    "items": [
+     [
+      "公共化第 1 胎",
+      "7,000 元／月"
+     ],
+     [
+      "公共化第 2 胎",
+      "8,000 元／月"
+     ],
+     [
+      "公共化第 3 胎+",
+      "9,000 元／月"
+     ],
+     [
+      "準公共第 1 胎",
+      "13,000 元／月"
+     ],
+     [
+      "準公共第 2 胎",
+      "14,000 元／月"
+     ],
+     [
+      "準公共第 3 胎+",
+      "15,000 元／月"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Under-2 Monthly Daycare Subsidy (General)",
+    "items": [
+     [
+      "Public 1st child",
+      "NT$7,000 / mo"
+     ],
+     [
+      "Public 2nd child",
+      "NT$8,000 / mo"
+     ],
+     [
+      "Public 3rd+ child",
+      "NT$9,000 / mo"
+     ],
+     [
+      "Quasi-public 1st child",
+      "NT$13,000 / mo"
+     ],
+     [
+      "Quasi-public 2nd child",
+      "NT$14,000 / mo"
+     ],
+     [
+      "Quasi-public 3rd+ child",
+      "NT$15,000 / mo"
+     ]
+    ]
+   },
+   "values": [
+    7000,
+    8000,
+    9000,
+    13000,
+    14000,
+    15000
+   ]
+  },
+  {
+   "type": "timeline",
+   "zh": {
+    "title": "托育補助申請與銜接關鍵時點",
+    "items": [
+     [
+      "送托起 15 日內",
+      "備齊契約與戶籍資料送托嬰中心或居托中心，可追溯自送托日計發"
+     ],
+     [
+      "每週 30 小時+",
+      "須送托日托、全日托或夜托且每週達 30 小時，不可與育兒津貼併用"
+     ],
+     [
+      "滿 2 歲銜接期",
+      "尚未入幼兒園且續留原準公共保母或中心，延長補助至未滿 3 歲"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Key Milestones for Daycare Subsidy",
+    "items": [
+     [
+      "Within 15 days",
+      "Submit contract and household records via center or service hub for start-date pay"
+     ],
+     [
+      "30+ hours/week",
+      "Daytime, full-day, or night care 30+ hrs/wk required; no overlap with child allowance"
+     ],
+     [
+      "Age 2 to under 3",
+      "Extended subsidy continues up to age 3 if staying with quasi-public provider"
+     ]
+    ]
+   }
+  }
+ ]
+}

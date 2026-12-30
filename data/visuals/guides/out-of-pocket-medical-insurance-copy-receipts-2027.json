@@ -1,0 +1,87 @@
+{
+ "source": "171b7dd7cd971ece",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "多張新制正本實支實付與差額證明理賠流程",
+    "items": [
+     [
+      "自選第 1 家送件",
+      "由保戶自選第 1 家保險公司，檢附醫療收據正本申請"
+     ],
+     [
+      "限額內理賠與開立證明",
+      "第 1 家依限額給付並開立已理賠金額與類型證明（差額證明）"
+     ],
+     [
+      "向第 2 家申請不足差額",
+      "憑差額證明向第 2 家請領不足額，合計不超實際醫療費"
+     ],
+     [
+      "遇推託可向保險局申訴",
+      "業者不得要求先找他家理賠，違者可檢據向保險局申訴"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Original-Receipt Multi-Policy & Shortfall Claim Flow",
+    "items": [
+     [
+      "Pick Insurer 1 freely",
+      "Submit original medical receipt to your chosen 1st insurer"
+     ],
+     [
+      "Payout & shortfall certificate",
+      "Insurer 1 pays within its limit and issues a payout certificate"
+     ],
+     [
+      "Claim shortfall at Insurer 2",
+      "Use certificate at Insurer 2; total stays within actual bill"
+     ],
+     [
+      "Report stalling to FSC",
+      "Insurers cannot push you elsewhere first; report violations"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "timeline",
+   "zh": {
+    "title": "實支實付控管與正本理賠制度演進關鍵時點",
+    "items": [
+     [
+      "民國 108 年",
+      "金管會函釋每人 3 張上限，團保與同公司 1 張自負額除外"
+     ],
+     [
+      "113 年 6 月 27 日",
+      "發布修正審查應注意事項第 48 與 57 點並明定不溯及既往"
+     ],
+     [
+      "113 年 7 月 1 日",
+      "新契約全面採正本理賠與損害填補，須簽特別提醒聲明書"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Key Milestones in Taiwan's Out-of-Pocket Medical Rules",
+    "items": [
+     [
+      "2019 (ROC 108)",
+      "3-policy cap issued; group plans and 1 deductible rider exempt"
+     ],
+     [
+      "June 27, 2024",
+      "Points 48 and 57 amended with non-retroactivity order"
+     ],
+     [
+      "July 1, 2024",
+      "Original-receipt indemnity & signed declaration mandatory for new sales"
+     ]
+    ]
+   }
+  }
+ ]
+}

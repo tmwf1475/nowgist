@@ -1,0 +1,95 @@
+{
+ "source": "9ab5a0137ef6db89",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "重大傷病證明申請與 App 領證流程",
+    "items": [
+     [
+      "1. 開立診斷證明書",
+      "由特約醫院或診所開立，自開立日起 30 日內有效"
+     ],
+     [
+      "2. 醫院代辦或自行送件",
+      "院所代辦可先造冊並於 1 個月內補齊病歷與報告"
+     ],
+     [
+      "3. 健保署審查核定",
+      "收件起 14 日內（不含例假日）完成核定並通知"
+     ],
+     [
+      "4. 註記健保卡或發書面",
+      "一般註記健保卡；第 6 類慢性精神病發給書面證明"
+     ],
+     [
+      "5. App 下載核定通知書",
+      "健保快易通 App 申請後約 10 分鐘可下載 PDF 列印"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Catastrophic Illness Filing & App Download Flow",
+    "items": [
+     [
+      "1. Obtain diagnosis certificate",
+      "Issued by a contracted hospital or clinic; valid for 30 days"
+     ],
+     [
+      "2. Proxy or self-filing",
+      "Hospitals can register first and send records within 1 month"
+     ],
+     [
+      "3. NHIA review & decision",
+      "Approved and notified within 14 days excluding holidays"
+     ],
+     [
+      "4. Card encoding or paper",
+      "Encoded on NHI card; Category 6 gets a paper certificate"
+     ],
+     [
+      "5. Download PDF in App",
+      "Request in NHI Express App and download PDF in 10 minutes"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "timeline",
+   "zh": {
+    "title": "效期屆滿前重新申請續期時間表",
+    "items": [
+     [
+      "效期 2 年以上",
+      "須於效期屆滿 3 個月前提出重新申請，方能銜接效期"
+     ],
+     [
+      "效期 1 年或 6 個月",
+      "須於效期屆滿 1 個月前提出重新申請，避免空窗期"
+     ],
+     [
+      "效期 3 個月以下",
+      "須於效期屆滿 14 日前重新申請，維持免部分負擔銜接"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Pre-Expiry Renewal Filing Windows",
+    "items": [
+     [
+      "2 years or longer",
+      "Reapply starting 3 months before expiry to bridge coverage"
+     ],
+     [
+      "1 year or 6 months",
+      "Reapply starting 1 month before expiry to avoid a gap"
+     ],
+     [
+      "3 months or shorter",
+      "Reapply starting 14 days before expiry for continuous exemption"
+     ]
+    ]
+   }
+  }
+ ]
+}

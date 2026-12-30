@@ -1,0 +1,71 @@
+{
+ "source": "eaecb1907f898b32",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "入境印尼行前必備 3 步驟",
+    "items": [
+     [
+      "辦妥 e-VOA（可先辦）",
+      "於 evisa.imigrasi.go.id 線上付 500,000 印尼盾，90 天內入境"
+     ],
+     [
+      "填 All Indonesia（3 天內）",
+      "抵達前 3 天內免費整合移民、海關（ECD）與健康（SSHP）取得 QR Code"
+     ],
+     [
+      "赴峇里島另繳觀光稅",
+      "於 Love Bali 或機場繳納 150,000 印尼盾觀光稅（停留未滿 90 天免辦 IMEI）"
+     ]
+    ]
+   },
+   "en": {
+    "title": "3 pre-trip steps for Indonesia",
+    "items": [
+     [
+      "Get e-VOA (optional early)",
+      "Pay IDR 500,000 on evisa.imigrasi.go.id; enter within 90 days"
+     ],
+     [
+      "File All Indonesia (within 3 days)",
+      "Submit free immigration, customs (ECD) & health (SSHP) within 3 days before arrival"
+     ],
+     [
+      "Pay Bali levy if visiting",
+      "Pay IDR 150,000 via Love Bali or on arrival (no IMEI needed under 90 days)"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "compare",
+   "zh": {
+    "title": "雙國免申報現金上限對照",
+    "items": [
+     [
+      "馬來西亞（外幣／無記名票據）",
+      "等值 10,000 美元（攜帶令吉超額須先經國家銀行核准）"
+     ],
+     [
+      "印尼（印尼盾或等值外幣）",
+      "100,000,000 印尼盾（1 億）以上須於海關申報"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Cash declaration thresholds",
+    "items": [
+     [
+      "Malaysia (cash / instruments)",
+      "Over USD 10,000 equivalent (Ringgit excess needs Bank Negara approval)"
+     ],
+     [
+      "Indonesia (IDR or foreign cash)",
+      "IDR 100,000,000 or more must be declared at customs"
+     ]
+    ]
+   }
+  }
+ ]
+}

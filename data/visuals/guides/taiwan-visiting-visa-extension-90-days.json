@@ -1,0 +1,102 @@
+{
+ "source": "3b4281bbc24b9e7f",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "逾期停留罰鍰分級比較（新臺幣元）",
+    "items": [
+     [
+      "逾期 10 日以下",
+      "10,000 元（自行到案減半為 5,000 元）"
+     ],
+     [
+      "逾期 11–30 日",
+      "20,000 元（自行到案減半為 10,000 元）"
+     ],
+     [
+      "逾期 31–60 日",
+      "30,000 元（自行到案減半為 15,000 元）"
+     ],
+     [
+      "逾期 61–90 日",
+      "40,000 元（自行到案減半為 20,000 元）"
+     ],
+     [
+      "逾期 91 日以上",
+      "50,000 元（須先赴專勤隊做筆錄，自行到案減半為 25,000 元）"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Overstay Fine Tiers by Days Overdue (NT$)",
+    "items": [
+     [
+      "Up to 10 days",
+      "NT$10,000 (NT$5,000 on voluntary surrender)"
+     ],
+     [
+      "11 to 30 days",
+      "NT$20,000 (NT$10,000 on voluntary surrender)"
+     ],
+     [
+      "31 to 60 days",
+      "NT$30,000 (NT$15,000 on voluntary surrender)"
+     ],
+     [
+      "61 to 90 days",
+      "NT$40,000 (NT$20,000 on voluntary surrender)"
+     ],
+     [
+      "91 days or more",
+      "NT$50,000 (Operation Brigade interview first; NT$25,000 voluntary)"
+     ]
+    ]
+   },
+   "values": [
+    10000,
+    20000,
+    30000,
+    40000,
+    50000
+   ]
+  },
+  {
+   "type": "flow",
+   "zh": {
+    "title": "想停留超過 90 天的正確簽證路徑",
+    "items": [
+     [
+      "免簽入境（14/30/90 天）",
+      "除英加 180 天或急病天災專案外，期滿一律須出境"
+     ],
+     [
+      "事先辦 60 日＋停留簽證",
+      "出發前向駐外館處申辦未加註限制延期之停留簽證"
+     ],
+     [
+      "期滿前 15 日內辦延期",
+      "帶親屬證明等文件至移民署繳 300 元，累計最長 180 天"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Right Path to Stay Beyond 90 Days in Taiwan",
+    "items": [
+     [
+      "Visa-Exempt (14/30/90 Days)",
+      "Must exit at expiry (except UK/Canada 180-day or emergencies)"
+     ],
+     [
+      "Pre-Apply 60+ Day Visitor Visa",
+      "Get an unrestricted 60+ day visitor visa at an ROC mission first"
+     ],
+     [
+      "Extend Within 15 Days",
+      "File kinship proof at NIA (NT$300 fee) up to 180 days max"
+     ]
+    ]
+   }
+  }
+ ]
+}

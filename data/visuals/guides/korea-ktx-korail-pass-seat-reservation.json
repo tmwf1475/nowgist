@@ -1,0 +1,101 @@
+{
+ "source": "c529bc77be063291",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "KORAIL PASS 成人彈性券票價（10 天內任選）",
+    "items": [
+     [
+      "2 日彈性券（13 歲以上成人）",
+      "131,000 韓元（兒童 66,000 韓元）"
+     ],
+     [
+      "3 日彈性券（13 歲以上成人）",
+      "186,000 韓元（兒童 93,000 韓元）"
+     ],
+     [
+      "4 日彈性券（13 歲以上成人）",
+      "234,000 韓元（兒童 117,000 韓元）"
+     ],
+     [
+      "5 日彈性券（13 歲以上成人）",
+      "275,000 韓元（兒童 138,000 韓元）"
+     ]
+    ]
+   },
+   "en": {
+    "title": "KORAIL PASS Adult Select Fares (Within 10 Days)",
+    "items": [
+     [
+      "2-Day Select (Adult 13+)",
+      "131,000 KRW (Child 66,000 KRW)"
+     ],
+     [
+      "3-Day Select (Adult 13+)",
+      "186,000 KRW (Child 93,000 KRW)"
+     ],
+     [
+      "4-Day Select (Adult 13+)",
+      "234,000 KRW (Child 117,000 KRW)"
+     ],
+     [
+      "5-Day Select (Adult 13+)",
+      "275,000 KRW (Child 138,000 KRW)"
+     ]
+    ]
+   },
+   "values": [
+    131000,
+    186000,
+    234000,
+    275000
+   ]
+  },
+  {
+   "type": "flow",
+   "zh": {
+    "title": "KORAIL PASS 線上訂位與 KTX 搭車流程",
+    "items": [
+     [
+      "出發前 2 個月起線上劃位",
+      "於官網選訂乘車日（10 天內），每日免費劃 2 趟普通席"
+     ],
+     [
+      "升等或滿座替代方案",
+      "特室須付 50% 票價；客滿持 Pass 與護照搭站票"
+     ],
+     [
+      "提早 10–15 分鐘抵月台",
+      "28 吋大行李放車廂共用架，免預約免額外付費"
+     ],
+     [
+      "手機 QR 憑證查驗",
+      "持電子票證與護照正本備查，不須換紙本票"
+     ]
+    ]
+   },
+   "en": {
+    "title": "KORAIL PASS Booking & KTX Boarding Steps",
+    "items": [
+     [
+      "Reserve seats 2 months ahead",
+      "Pick travel days within 10 days; up to 2 Economy seats/day"
+     ],
+     [
+      "First Class or sold-out trains",
+      "Pay 50% fare for First Class, or board standing with passport"
+     ],
+     [
+      "Arrive 10-15 mins early",
+      "Stow 28-inch bags in shared vestibule racks free of charge"
+     ],
+     [
+      "Mobile QR & passport check",
+      "Show phone pass and original passport onboard; no paper ticket"
+     ]
+    ]
+   }
+  }
+ ]
+}

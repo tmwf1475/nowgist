@@ -1,0 +1,206 @@
+{
+ "slug": "airline-smart-luggage-lithium-battery",
+ "title": "電動行李箱與智慧型行李箱能上飛機嗎？電池不可拆卸禁令與容量上限規定",
+ "description": "可騎乘電動行李箱與內建充電座的智慧行李箱搭機規定：鋰電池超過 2.7Wh 須可拆卸且託運前拔除隨身攜帶、上限 160Wh（部分航空限 100Wh），並留意羽田與仁川機場航廈禁騎規定。",
+ "region": "行李規定",
+ "topic": "customs",
+ "checked": "2026-12-30",
+ "summary": [
+  "依民航局與 IATA 規範，內建鋰電池超過 2.7Wh（或鋰金屬含量超過 0.3g）的智慧型或電動行李箱，託運時必須拆下電池並隨身手提上機。",
+  "電池不可拆卸的智慧型行李箱依 IATA 指引原則禁止上機，部分航空公司即使允許手提亦會依隨身行李尺寸與重量限制拒絕超標箱體。",
+  "鋰離子電池容量上限一般為 100Wh（超過 100Wh 至 160Wh 須事先獲航空公司同意，超過 160Wh 全面禁止客機載運），且須清楚標示 Wh 與電壓。",
+  "東京羽田機場與韓國仁川機場均禁止在航廈內騎乘電動行李箱，必須下車推行。"
+ ],
+ "sections": [
+  {
+   "heading": "什麼是智慧型與電動行李箱？為何受鋰電池管制",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "智慧型行李箱（Smart Luggage）是指內建鋰電池以提供 USB 充電孔、電子秤、電子鎖、GPS／藍牙追蹤，或具備馬達與輪組可自行騎乘移動的行李箱。由於高容量鋰電池若在貨艙受擠壓或短路可能引發起火風險，國際航空運輸協會（IATA）與我國民航局均將其列為危險物品管制重點。",
+     "sources": [
+      "iata",
+      "caa-dg"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "電池可拆卸與不可拆卸：隨身或託運對照",
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "行李箱類型與電池規格",
+      "手提上機",
+      "辦理託運",
+      "必要條件"
+     ],
+     "rows": [
+      [
+       "電池可拆卸（2.7Wh 至 100Wh）",
+       "可以",
+       "拆下電池後可託運箱體",
+       "電池須拔除、電極做絕緣防短路保護並隨身攜帶"
+      ],
+      [
+       "電池可拆卸（超過 100Wh 至 160Wh）",
+       "須航空公司同意",
+       "拆下電池後可託運箱體",
+       "須事先獲航空公司核准，拆下之電池僅限手提"
+      ],
+      [
+       "電池超過 160Wh 或無 Wh 標示",
+       "禁止",
+       "禁止",
+       "不得以手提或託運方式搭機，僅能依危險品貨運"
+      ],
+      [
+       "電池不可拆卸（超過 2.7Wh）",
+       "依 IATA 指引禁止；少數航空限手提",
+       "全面禁止",
+       "無法拆電池者多數航空直接拒載；即便部分航司允許手提仍須符合登機箱尺寸重量"
+      ],
+      [
+       "微型追蹤電池（2.7Wh 以下或 0.3g 以下）",
+       "可以",
+       "可以",
+       "藍牙防丟器或極小電子鎖可留在箱內，裝置須完全關機防誤觸"
+      ]
+     ],
+     "sources": [
+      "caa-dg",
+      "iata",
+      "faa",
+      "trinity"
+     ]
+    },
+    {
+     "type": "warn",
+     "text": "可騎乘電動行李箱常見電池重量與箱體總重多已接近或超過一般 7 公斤手提上限，且馬達輪組占空間；若電池又設計為不可拆卸，在報到櫃台被拒絕託運且無法手提的風險極高。",
+     "sources": [
+      "iata",
+      "trinity"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "鋰電池容量門檻：100Wh 與 160Wh 上限",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "2.7Wh 以下（或鋰金屬 0.3g 以下）：多屬防丟器或簡易電子鎖用鈕扣／微型電池，可隨箱託運或手提。",
+      "超過 2.7Wh 至 100Wh：免事先核准但不得隨箱託運；拆下後的電池比照備用鋰電池，須個別用絕緣膠帶封住電極或放入保護袋後手提上機。",
+      "超過 100Wh 至 160Wh：必須事先取得航空公司同意；近年已有航空業者對大容量鋰電池與行動電源採更嚴格的 100Wh 上限，搭機前務必向承運航空確認。",
+      "超過 160Wh 或外殼未標示瓦特小時（Wh）：一律禁止攜帶上機或託運。"
+     ],
+     "sources": [
+      "caa-dg",
+      "faa",
+      "trinity"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "機場航廈禁騎規定：羽田與仁川等機場明文禁止",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "即使電動行李箱符合航空公司的電池規定並順利攜帶至機場，也不代表能在航廈大廳騎乘。東京羽田機場公告為防止與其他旅客發生碰撞事故，請旅客勿在航廈內使用電動行李箱；韓國仁川機場亦明文禁止在航廈內騎乘電動行李箱（전동 캐리어）、滑板車或自行車等個人移動載具，違規可能遭保全人員制止或勸導。",
+     "sources": [
+      "hnd",
+      "icn"
+     ]
+    }
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "把智慧型行李箱的電源完全關掉，可以不拆電池直接託運嗎？",
+   "a": "不行。只要電池容量超過 2.7Wh（或鋰金屬超過 0.3g），民航局與美國 FAA 均規定除非將電池從行李箱移除並改以手提攜帶，否則行李箱本身就只能手提、不得託運。",
+   "sources": [
+    "caa-dg",
+    "faa"
+   ]
+  },
+  {
+   "q": "行李箱掛著 AirTag 或藍牙防丟器可以放託運行李嗎？",
+   "a": "可以。這類行李追蹤裝置多使用鋰金屬鈕扣電池（鋰含量不超過 0.3g）或 2.7Wh 以下小電池，符合 FAA 與民航局免拆電池託運的微型門檻，但仍建議確認航空公司最新規定。",
+   "sources": [
+    "faa",
+    "caa-dg"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "caa-dg",
+   "name": "交通部民用航空局：旅客及組員可攜帶或託運上機之危險物品表",
+   "url": "https://www.caa.gov.tw/FileAtt.ashx?lang=1&id=40793",
+   "official": true,
+   "quotes": [
+    "每個鋰離子電池 之功率大於 100 瓦特小時但不超過 160 瓦特小時者，須經航空公司同意",
+    "配備有鋰電池且電池超過以下規定之行李箱，應以手提行李方式攜帶，除非鋰電池已從行李箱移除並依據限制第 8 點規定攜帶：",
+    "備用鋰電池： (1) 應以手提行李方式攜帶；和 (2) 備用電池應個別保護避免短路"
+   ]
+  },
+  {
+   "id": "iata",
+   "name": "IATA：旅客攜帶鋰電池指引（2026 年第 67 版 DGR）",
+   "url": "https://www.iata.org/contentassets/05e6d8742b0047259bf3a700bc9d42b9/lithium-battery-guidance-document.pdf",
+   "official": true,
+   "quotes": [
+    "Non-removable battery installed in smart luggage Forbidden",
+    "If the baggage is to be checked in, the lithium battery must be removed and the removed battery must be carried in the cabin.",
+    "Depending on the model, smart luggage may include power banks with USB charging ports, weight sensors to prevent overpacking, electronic locking systems, GPS tracking devices with or without GSM capability or Bluetooth, RFID and Wi-Fi technology or even motorized/self-propelled functions, powered by lithium batteries."
+   ]
+  },
+  {
+   "id": "faa",
+   "name": "美國聯邦航空總署（FAA）：配備鋰電池之行李（智慧行李箱）",
+   "url": "https://www.faa.gov/hazmat/packsafe/baggage-with-lithium-batteries",
+   "official": true,
+   "quotes": [
+    "Baggage equipped with lithium batteries must be carried as carry-on baggage unless the batteries are removed from the baggage.",
+    "Baggage equipped with lithium batteries are only allowed in checked baggage when containing lithium metal batteries with a lithium content not exceeding 0.3 grams, or lithium ion batteries with a Watt-hour rating not exceeding 2.7 Wh."
+   ]
+  },
+  {
+   "id": "hnd",
+   "name": "東京羽田機場：關於電動行李箱使用注意事項",
+   "url": "https://tokyo-haneda.com/en/information/2025/detail_00045.html",
+   "official": true,
+   "quotes": [
+    "To prevent accidents from coming into contact with other passengers, please refrain from using electric suitcases inside Haneda Airport Terminal."
+   ]
+  },
+  {
+   "id": "icn",
+   "name": "韓國仁川國際機場：禁止在航廈內騎乘電動行李箱等載具規定",
+   "url": "https://www.airport.kr/ap_ko/6531/subview.do",
+   "official": true,
+   "quotes": [
+    "공항 여객터미널 내에서 자전거, 롤러스케이트, 스케이트보드, 킥보드, 전동 캐리어 또는 기타 유사한 개인형 이동수단을 타고 이동하는 행위는 금지되어 있습니다."
+   ]
+  },
+  {
+   "id": "trinity",
+   "name": "德威航空（Trinity Airways）：智慧型行李箱運送規定",
+   "url": "https://www.trinityairways.com/app/serviceInfo/contents/150",
+   "official": true,
+   "quotes": [
+    "배터리는 반드시 분리하여 기내 휴대해야 함",
+    "스마트 가방의 리튬배터리 용량이 160Wh 초과 및 전력량 확인이 불가 시에는 기내 휴대 및 위탁 모두 불가합니다."
+   ]
+  }
+ ],
+ "related": [
+  "power-bank-on-planes",
+  "baggage-lost-damaged",
+  "korea-customs"
+ ]
+}

@@ -1,0 +1,92 @@
+{
+ "source": "44b741c7b3acd230",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "台灣人申請 Global Entry 流程",
+    "items": [
+     [
+      "申請台灣良民證",
+      "向當地警局申辦 12 個月內有效之警察刑事紀錄證明"
+     ],
+     [
+      "TTP 送件繳費",
+      "輸入良民證號碼並繳 120 美元（符合條件之 18 歲以下 0 美元）"
+     ],
+     [
+      "有條件核准與 EoA 面試",
+      "飛抵美國機場時免預約走 EoA 通道，或預約面試中心驗身分"
+     ],
+     [
+      "享 5 年通關與 PreCheck",
+      "效期 5 年，訂位填入 PASSID 即可走美國國內線快速安檢"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Global Entry process for Taiwan passport holders",
+    "items": [
+     [
+      "Get Taiwan police certificate",
+      "Obtain a Police Criminal Record Certificate issued within 12 months"
+     ],
+     [
+      "Apply & pay on TTP",
+      "Enter certificate number and pay $120 ($0 for eligible minors under 18)"
+     ],
+     [
+      "Conditional approval & EoA",
+      "Use no-appointment Enrollment on Arrival (EoA) or book an Enrollment Center"
+     ],
+     [
+      "5-year GE & TSA PreCheck",
+      "Valid 5 years; add PASSID to airline bookings for U.S. domestic PreCheck"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "compare",
+   "zh": {
+    "title": "美國快速通關費用與覆蓋規模對照",
+    "items": [
+     [
+      "GE 成人 5 年申請費",
+      "120 美元（含 TSA PreCheck，無實體卡）"
+     ],
+     [
+      "GE 符合資格未成年人",
+      "0 美元（父母已加入或審查中免規費）"
+     ],
+     [
+      "MPC 官方 App 規費",
+      "0 美元免費（支援 64 個口岸含 38 座美國機場）"
+     ]
+    ]
+   },
+   "en": {
+    "title": "U.S. expedited entry fees & scale",
+    "items": [
+     [
+      "GE adult 5-year fee",
+      "USD 120 (includes TSA PreCheck, no physical card)"
+     ],
+     [
+      "GE eligible minor fee",
+      "USD 0 (waived when parent is enrolled or pending)"
+     ],
+     [
+      "MPC official app fee",
+      "USD 0 free (available at 64 sites including 38 U.S. airports)"
+     ]
+    ]
+   },
+   "values": [
+    120,
+    0,
+    0
+   ]
+  }
+ ]
+}

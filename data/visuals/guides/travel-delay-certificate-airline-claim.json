@@ -1,0 +1,87 @@
+{
+ "source": "6669a2975bdd3bcf",
+ "visuals": [
+  {
+   "type": "timeline",
+   "zh": {
+    "title": "班機延誤關鍵時間軸（民航法規 vs. 不便險）",
+    "items": [
+     [
+      "延誤 15 分／30 分",
+      "國內線 15 分、國際線 30 分起航空公司須說明原因並提供必要照護"
+     ],
+     [
+      "延誤晚於 4 小時",
+      "2026 年 4 月新版不便險起賠門檻，定額單次上限 NT$6,000"
+     ],
+     [
+      "延誤逾 5 小時",
+      "未接受航空公司安排可向原售票單位免手續費退票"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Key flight delay thresholds (CAA rules vs. insurance)",
+    "items": [
+     [
+      "15 min / 30 min delay",
+      "Airlines must explain delays (15 min domestic, 30 min intl) and provide care"
+     ],
+     [
+      "Over 4 hours late",
+      "April 2026 insurance payout trigger; fixed single payout capped at NT$6,000"
+     ],
+     [
+      "Over 5 hours late",
+      "May request a fee-free ticket refund if carrier rebooking is declined"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "flow",
+   "zh": {
+    "title": "機場現場與返國理賠取證 4 步驟",
+    "items": [
+     [
+      "拍下航班異動畫面",
+      "記錄看板公告時間與原定／實際起降班號"
+     ],
+     [
+      "索取延誤／取消證明",
+      "當場向櫃檯領紙本，或事後上官網申請電子 PDF"
+     ],
+     [
+      "留存舊新登機證",
+      "保留原班機與改簽新班機登機證證明實際行程"
+     ],
+     [
+      "收集正本明細收據",
+      "餐宿與替代交通須具日期、品項、金額正本收據"
+     ]
+    ]
+   },
+   "en": {
+    "title": "4 steps to gather claim proof on-site and online",
+    "items": [
+     [
+      "Photograph departure boards",
+      "Record announced times and original/revised flight numbers"
+     ],
+     [
+      "Get delay/cancellation proof",
+      "Request paper proof at the gate or an online PDF later"
+     ],
+     [
+      "Keep old & new boarding passes",
+      "Save both disrupted and rebooked passes to prove travel"
+     ],
+     [
+      "Collect itemized receipts",
+      "Keep dated, itemized originals for extra meals, lodging, or transit"
+     ]
+    ]
+   }
+  }
+ ]
+}

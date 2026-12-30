@@ -1,0 +1,84 @@
+{
+ "source": "cd894aa27f77a4ba",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "液體與噴霧三種容量門檻",
+    "items": [
+     [
+      "隨身單瓶容積上限",
+      "100ml 以下（看容器標示，含泡菜、牙膏與噴霧）。"
+     ],
+     [
+      "隨身密封袋上限",
+      "1 公升（約 20×20 公分）透明袋，每人限 1 袋。"
+     ],
+     [
+      "託運噴霧單瓶上限",
+      "500ml（0.5 公斤）以下，每人合計限 2 公升。"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Three Liquid & Aerosol Volume Thresholds",
+    "items": [
+     [
+      "Carry-on container cap",
+      "100ml or less by label (includes kimchi, toothpaste, sprays)."
+     ],
+     [
+      "Carry-on bag cap",
+      "1L transparent resealable bag (approx. 20x20 cm), 1 per person."
+     ],
+     [
+      "Checked aerosol cap",
+      "500ml (0.5 kg) per item, 2L total per person."
+     ]
+    ]
+   },
+   "values": [
+    100,
+    1,
+    500
+   ]
+  },
+  {
+   "type": "flow",
+   "zh": {
+    "title": "超 100ml 豁免液體與免稅品過安檢流程",
+    "items": [
+     [
+      "區分豁免與一般品",
+      "處方藥水、隱眼液、母乳與配方奶可豁免，其餘裝 1 公升袋。"
+     ],
+     [
+      "安檢前主動取出申報",
+      "將豁免液體與 1 公升袋自包中取出，向安檢員說明用途。"
+     ],
+     [
+      "確認轉機 STEB 規範",
+      "赴美須完整防拆封袋配 48 小時內收據；經台轉機禁帶逾 100ml 免稅液。"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Security Flow for Over-100ml Exempt Liquids & Duty-Free",
+    "items": [
+     [
+      "Separate exempt items",
+      "Prescription meds, lens solution, breast milk & formula are exempt; bag the rest in 1L."
+     ],
+     [
+      "Declare before screening",
+      "Take exempt liquids and your 1L bag out and inform security officers."
+     ],
+     [
+      "Check transit STEB rules",
+      "US inbound requires intact STEB + 48-hour receipt; Taiwan transit bans >100ml duty-free."
+     ]
+    ]
+   }
+  }
+ ]
+}

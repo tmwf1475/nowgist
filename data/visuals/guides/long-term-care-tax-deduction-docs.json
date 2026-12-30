@@ -1,0 +1,92 @@
+{
+ "source": "288f1227b34b4595",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "長照特別扣除額 18 萬元申報檢查順序",
+    "items": [
+     [
+      "1. 先過 3 項排富條款",
+      "扣除後稅率未達 20%、未選股利 28% 分開計稅、基本所得未逾 750 萬"
+     ],
+     [
+      "2. 核對 3 類身心失能資格",
+      "聘僱外籍看護（不含 80 歲免評）、長照 2–8 級服務、機構入住 90 日"
+     ],
+     [
+      "3. 查調有列示即免附文件",
+      "網路報稅未帶出資料者，再補附許可函、診斷書或繳費收據"
+     ],
+     [
+      "4. 確認可併計身障扣除額",
+      "領有身障證明者 115 年度可併扣 22.7 萬＋長照 18 萬共 40.7 萬"
+     ]
+    ]
+   },
+   "en": {
+    "title": "NT$180,000 LTC Deduction Verification Flow",
+    "items": [
+     [
+      "1. Pass 3 wealth-bar tests",
+      "Post-deduction rate <20%, no 28% dividend tax, AMT <= NT$7,500,000"
+     ],
+     [
+      "2. Verify 3 disability tiers",
+      "Caregiver qualification (no age-80 waiver), LTC levels 2–8, or 90-day stay"
+     ],
+     [
+      "3. Check auto-loaded tax data",
+      "Skip paper if pre-filled; otherwise upload permit, medical cert, or receipt"
+     ],
+     [
+      "4. Stack disability deduction",
+      "Combine NT$227,000 disability + NT$180,000 LTC = NT$407,000 for ROC 115"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "compare",
+   "zh": {
+    "title": "長照扣除額與身心障礙扣除額併計金額比較（115 年度）",
+    "items": [
+     [
+      "僅符長照身心失能資格",
+      "可列報長照特別扣除額 18 萬元"
+     ],
+     [
+      "僅領有身心障礙證明",
+      "可列報身心障礙特別扣除額 22.7 萬元"
+     ],
+     [
+      "同時符合長照與身障資格",
+      "兩項併計共可扣除 40.7 萬元"
+     ]
+    ]
+   },
+   "en": {
+    "title": "LTC + Disability Deductions Combined (ROC 115)",
+    "items": [
+     [
+      "LTC disability qualification only",
+      "Deduct NT$180,000 LTC special deduction"
+     ],
+     [
+      "Disability certificate only",
+      "Deduct NT$227,000 disability special deduction"
+     ],
+     [
+      "Both LTC and disability qualified",
+      "Combine both for NT$407,000 total deduction"
+     ]
+    ]
+   },
+   "values": [
+    180000,
+    227000,
+    407000
+   ]
+  }
+ ]
+}

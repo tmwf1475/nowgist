@@ -1,0 +1,92 @@
+{
+ "source": "2499df5b6afe05df",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "房租特別扣除額 18 萬元四關檢查流程",
+    "items": [
+     [
+      "第 1 關：檢查 3 項排富條款",
+      "減除後稅率未達 20%、未採股利 28% 計稅、基本所得未逾 750 萬"
+     ],
+     [
+      "第 2 關：核對境內無自有屋原則",
+      "名下無屋或符合拆遷、毀損 5 成、繼承共有、僅 1 屋異地租等例外"
+     ],
+     [
+      "第 3 關：計算扣除租金補貼淨額",
+      "實付年租金減除政府租金補貼後，每申報戶上限 18 萬元"
+     ],
+     [
+      "第 4 關：自行備妥 3 類文件申報",
+      "租賃契約、付款證明，加設籍證明或自住切結書（不需房東同意）"
+     ]
+    ]
+   },
+   "en": {
+    "title": "4-Step Check for NT$180,000 Rent Deduction",
+    "items": [
+     [
+      "Step 1: Clear 3 wealth-bar tests",
+      "Rate below 20% after deduction, no 28% dividend tax, AMT <= NT$7,500,000"
+     ],
+     [
+      "Step 2: Check non-owned home rule",
+      "No home owned, or qualify under the 5 MOF exceptions (e.g. 1-home away)"
+     ],
+     [
+      "Step 3: Compute net rent after subsidy",
+      "Actual annual rent minus subsidies, capped at NT$180,000 per household"
+     ],
+     [
+      "Step 4: Attach 3 filing documents",
+      "Lease, payment proof, plus registration or affidavit (no landlord OK)"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "compare",
+   "zh": {
+    "title": "領取租金補貼後實際可扣金額試算",
+    "items": [
+     [
+      "最高扣除額上限",
+      "每申報戶全年最高減除 18 萬元"
+     ],
+     [
+      "年租 24 萬領補貼 4.8 萬",
+      "實付 19.2 萬元仍可扣滿 18 萬元"
+     ],
+     [
+      "年租 18 萬領補貼 3.6 萬",
+      "減除補貼後實付 14.4 萬元全額可扣"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Net Deductible Rent After Subsidies",
+    "items": [
+     [
+      "Maximum household cap",
+      "Capped at NT$180,000 per filing household annually"
+     ],
+     [
+      "NT$240,000 rent - NT$48,000 subsidy",
+      "Net NT$192,000 paid still claims full NT$180,000"
+     ],
+     [
+      "NT$180,000 rent - NT$36,000 subsidy",
+      "Net NT$144,000 paid is deductible in full"
+     ]
+    ]
+   },
+   "values": [
+    180000,
+    180000,
+    144000
+   ]
+  }
+ ]
+}

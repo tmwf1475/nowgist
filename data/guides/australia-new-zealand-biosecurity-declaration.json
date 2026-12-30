@@ -1,0 +1,208 @@
+{
+ "slug": "australia-new-zealand-biosecurity-declaration",
+ "title": "澳洲、紐西蘭入境哪些食品與戶外裝備必申報？登山鞋泥土、藥品與即時罰款標準",
+ "description": "整理澳洲入境旅客卡（IPC）與紐西蘭 NZTD 電子申報規定：堅果、茶葉、中藥（西洋參、木香、石斛）與含偽麻黃鹼感冒藥、登山鞋泥土檢疫，以及 400 紐幣即時罰款與澳洲重罰標準。",
+ "region": "紐澳",
+ "topic": "customs",
+ "checked": "2026-12-30",
+ "summary": [
+  "澳洲與紐西蘭對生物安全採取「有疑問就申報」原則：只要誠實申報攜帶物品，即使現場被檢疫官認定不能入境而銷毀，也不會被開罰；反之若未申報或虛假申報，紐西蘭當場即時罰款 400 紐幣起，澳洲嚴重違規起訴最高可處超過 420,000 澳元罰款或 10 年監禁並可能取消簽證。",
+  "所有入境紐西蘭旅客（含嬰幼兒）皆須於出發前 24 小時內免費線上或透過 NZTD App 填寫「紐西蘭旅客申報（NZTD）」；入境澳洲則須以英文填妥紙本「入境旅客卡（IPC）」，年滿 16 歲持有效澳洲簽證與台灣晶片護照可走澳洲 SmartGate（紐西蘭自 2025 年 10 月 13 日起開放 10 歲以上走 4 大機場 e-Gate）。",
+  "使用過的登山鞋、露營帳篷、高爾夫球具或自行車只要曾接觸泥土、草籽或水域，兩國均列為必申報風險裝備，建議出發前徹底刷洗鞋底泥垢並晾乾主動申報供檢查。",
+  "中藥材與藥品管制嚴格：赴澳所有藥品（含中藥、草藥與維他命）一律須申報；赴紐若含「偽麻黃鹼（pseudoephedrine）」之感冒藥屬管制藥品，僅限本人自用 1 個月用量、放於隨身手提行李並主動申報附英文醫師證明；含西洋參（American ginseng root）、石斛（dendrobium）或木香（saussurea costus）之中藥未持保育許可證將遭查扣。"
+ ],
+ "sections": [
+  {
+   "heading": "入境申報門檻與罰則比較：澳洲 IPC vs 紐西蘭 NZTD",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "澳洲與紐西蘭皆以極度嚴格的生物安全（Biosecurity）檢疫聞名，任何在一般國家看似無害的零食、堅果、茶包或沾染泥土的戶外鞋具，都可能因夾帶外來害蟲或植物疫病而破壞當地農牧生態。",
+     "sources": [
+      "au-rep",
+      "boca-au",
+      "nztd",
+      "nz-customs",
+      "boca-nz"
+     ]
+    },
+    {
+     "type": "table",
+     "head": [
+      "比較項目",
+      "澳洲（Australia）",
+      "紐西蘭（New Zealand）"
+     ],
+     "rows": [
+      [
+       "入境申報方式",
+       "填寫紙本「入境旅客卡（IPC）」並以英文勾選 YES／NO",
+       "免費填寫數位「紐西蘭旅客申報（NZTD）」或 NZTD App（出發前 24 小時內送出，最晚抵護照查驗前完成）"
+      ],
+      [
+       "台灣晶片護照 e-Gate",
+       "年滿 16 歲且已取得澳洲簽證（如 ETA）可使用主要國際機場 SmartGate",
+       "2025 年 10 月 13 日起開放年滿 10 歲、效期 6 個月以上台灣晶片護照使用奧克蘭、威靈頓、基督城及皇后鎮 e-Gate"
+      ],
+      [
+       "誠實申報原則",
+       "全部申報即不受《2015 年生物安全法》處罰，不准攜入僅沒收或處理",
+       "不確定就申報或丟棄置箱；若需檢疫處理（treat）可能由旅客負擔處理費但不罰款"
+      ],
+      [
+       "未申報／虛假申報罰則",
+       "遭查扣、民事處罰，情節重大起訴可處 420,000 澳元以上罰金或最高 10 年監禁並可能取消簽證",
+       "海關或 MPI 檢疫官可當場處以 400 紐幣即時罰款，嚴重者起訴；另拒絕解鎖手機等電子裝置最高可處 5,000 紐幣罰款"
+      ]
+     ],
+     "sources": [
+      "boca-au",
+      "nztd",
+      "nz-customs",
+      "boca-nz"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "食品、茶葉、中藥與個人藥品必申報清單",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "食品與伴手禮：兩國皆要求申報所有攜帶食品，包括航空機上零食、泡麵、乾果乾菜、生堅果、種子、含果皮或花葉之茶葉、蜂蜜及其他蜂產品、乳蛋製品與所有肉類（新鮮、脫水、醃製肉鬆肉乾皆極易被禁止）。",
+      "澳洲藥品全申報原則：依外交部澳洲入境須知，個人攜帶的成藥、處方藥、替代藥品、中藥、草藥、維他命或礦物配方，一律必須向澳洲海關申報。",
+      "紐西蘭藥品 3 個月／1 個月與偽麻黃鹼紅線：境外處方藥若超過 3 個月用量（口服避孕藥為 6 個月）、或非本人處方／幫他人代帶，均須申報。凡含「偽麻黃鹼（pseudoephedrine）」的感冒藥在紐西蘭列為管制藥品，必須在 NZTD 申報、保持原廠包裝、上限 1 個月用量、隨附英文處方箋或醫師信（載明治療需求與藥名劑量），且「必須放於隨身手提行李」，嚴禁幫親友攜帶。",
+      "瀕危物種中藥材（CITES）：紐西蘭海關點名最常被查扣的受國際法保護品項包含「花旗參／西洋參根（American ginseng root）」以及含有「石斛（dendrobium）」或「木香（saussurea costus）」的傳統中藥（含象牙、珊瑚、貝殼或動物皮革骨角製品亦同），未事前取得保育主管機關許可證（permit）均不得攜帶。"
+     ],
+     "sources": [
+      "boca-au",
+      "nz-customs",
+      "boca-nz"
+     ]
+    },
+    {
+     "type": "warn",
+     "text": "切勿把沒吃完的飛機餐水果、起司三明治或飲料帶下飛機忘記申報；即使只是一顆蘋果或一小包肉鬆蛋捲，未申報直接走出綠色無申報通道一旦被 X 光機或檢疫犬查獲，就會觸發即時罰款。",
+     "sources": [
+      "boca-au",
+      "boca-nz"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "登山鞋泥土、露營帳篷與戶外運動裝備怎麼處理？",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "前往紐澳自駕健行或露營的旅客最常忽略「戶外裝備」也要申報。澳洲與紐西蘭均明確規定，凡「使用過的」登山鞋、運動鞋、帳篷、睡袋墊、高爾夫球具、自行車、釣魚竿與涉水膠鞋，因為可能夾帶土壤、植物種子、真菌孢子或淡水寄生生物，入境時都必須申報接受檢查。",
+     "sources": [
+      "boca-au",
+      "nz-customs"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "出發前徹底清洗乾燥：在家用硬毛刷清除鞋底溝槽、登山杖尖端、帳篷營釘與腳踏車輪胎的所有泥土、草屑與砂礫，並完全風乾。",
+      "集中打包方便取檢：將戶外鞋具與露營裝備放在行李箱最上層或獨立防水袋中，方便海關人員 1 分鐘內目視確認乾淨程度。",
+      "申報卡勾選「YES」並告知已清潔：走紅色申報通道時主動出示說明「已清洗乾淨（Cleaned before travel）」，多數乾淨乾燥裝備檢查後即可立即放行，或由檢疫人員現場簡單消毒處理。"
+     ],
+     "ordered": true,
+     "sources": [
+      "boca-au",
+      "nz-customs"
+     ]
+    }
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "新買、完全沒穿過的全新登山鞋或全新帳篷，也要申報嗎？",
+   "a": "紐西蘭海關說明重點在於「使用過的鞋具、運動或戶外裝備（any shoes, sports or outdoor equipment you've used）」，澳洲亦指明檢查「使用過的運動和野營設備」。若為從未落地且附原包裝的全新裝備通常不會沾土，但只要曾在台灣或他國踩過泥地、草地或山徑就一定要申報。",
+   "sources": [
+    "boca-au",
+    "nz-customs"
+   ]
+  },
+  {
+   "q": "帶一般無肉泡麵、餅乾或烘焙茶葉去紐澳，只要申報就一定沒事嗎？",
+   "a": "只要誠實申報，就算現場檢疫官認定某樣食品（例如含蛋奶肉成分的調味粉或未標示清楚的乾貨）不符檢疫標準，後果也只是當場沒收銷毀，不會處以 400 紐幣或澳洲生物安全罰款。千萬不要因為不確定成分而選擇不申報。",
+   "sources": [
+    "boca-au",
+    "nz-customs",
+    "boca-nz"
+   ]
+  },
+  {
+   "q": "紐西蘭海關有權要求解鎖我的手機嗎？",
+   "a": "有的。依據紐西蘭自 2018 年 10 月 1 日實施的《海關與消費稅法》（Customs and Excise Act 2018），海關官員在邊境有權要求旅客提供隨身電子裝置（含手機與筆電）密碼並解鎖檢查，若拒絕配合依法可沒收裝置、起訴並最高併科 5,000 紐幣罰款。",
+   "sources": [
+    "boca-nz"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "au-rep",
+   "name": "澳洲駐台辦事處（旅遊澳洲：關稅與生物安全說明）",
+   "url": "https://www.australia.org.tw/tpeichinese/visiting_australia.html",
+   "official": true,
+   "quotes": [
+    "澳洲獨特的環境是農業與觀光業的基礎，因此澳洲對於旅客攜帶入境的物品有嚴格的規定。",
+    "澳洲生物安全體系乃藉由降低外來害蟲疫病可能侵入的風險，保障當地居民、動物與植物的健康福祉。"
+   ]
+  },
+  {
+   "id": "boca-au",
+   "name": "外交部領事事務局（澳大利亞簽證及入境須知）",
+   "url": "https://www.boca.gov.tw/sp-foof-countrycp-01-16-9b625-1.html",
+   "official": true,
+   "quotes": [
+    "個人所攜帶的各種藥品，包括成藥、處方藥、替代藥品、中藥、草藥、維他命或礦物配方等，都必須向澳洲海關申報。",
+    "如果您未在入境旅客登記卡上進行申報或做了虛假申報，則：• 您將被查扣 • 您可能會受到民事處罰 • 您可能被起訴、處以 420,000 澳元以上的處罰甚至 10 年的監禁並留下犯罪記錄。",
+    "使用過的運動和野營設備，包括帳篷、鞋、旅行靴、高爾夫設備及腳踏車 (需要檢查以確保這些設備乾淨且不帶有土壤汙物)"
+   ]
+  },
+  {
+   "id": "nztd",
+   "name": "紐西蘭政府旅客申報官網（New Zealand Traveller Declaration）",
+   "url": "https://www.travellerdeclaration.govt.nz/",
+   "official": true,
+   "quotes": [
+    "Everyone travelling into New Zealand must complete a declaration, including New Zealand passport holders.",
+    "The earliest you can submit your declaration is 24 hours before you start your trip to New Zealand. It needs to be submitted by the time you reach passport control in New Zealand."
+   ]
+  },
+  {
+   "id": "nz-customs",
+   "name": "紐西蘭海關總署（New Zealand Customs Service：禁止與限制物品）",
+   "url": "https://www.customs.govt.nz/personal/prohibited-and-restricted-items/",
+   "official": true,
+   "quotes": [
+    "the prescription medicine was obtained outside of New Zealand and you have more than three months supply (or six months of oral contraceptives)",
+    "All controlled drugs must be declared on your New Zealand Traveller Declaration.",
+    "All medicines containing pseudoephedrine are controlled drugs.",
+    "American ginseng root and traditional medicines containing dendrobium and saussurea costus"
+   ]
+  },
+  {
+   "id": "boca-nz",
+   "name": "外交部領事事務局（紐西蘭簽證及入境須知）",
+   "url": "https://www.boca.gov.tw/sp-foof-countrycp-01-20-852ac-1.html",
+   "official": true,
+   "quotes": [
+    "紐西蘭對於旅客攜帶進口之各項物品，尤其草藥/傳統藥品、肉類製品、種子與植物、水果、蜂蜜等均有嚴格規定，違規者可被當場處以紐幣400元之高額罰金。",
+    "紐西蘭政府自2018年10月1日正式實施《Customs and Excise Act 2018》，依據該法，紐西蘭海關官員可於旅客抵紐時要求隨身電子裝置(包含手機)解鎖、提供密碼，倘若旅客拒檢，依據相關法規可沒收電子、起訴旅客及最高併科5,000紐幣之罰款。",
+    "紐西蘭政府宣布自2025年10月13日起開放持我國效期六個月以上的晶片護照、年滿10歲的旅客出入奧克蘭、威靈頓、基督城及皇后鎮4個國際機場時可使用「自動查驗通關系統」（e-Gate）。"
+   ]
+  }
+ ],
+ "related": [
+  "australia-eta",
+  "taiwan-egate",
+  "taiwan-duty-free"
+ ]
+}

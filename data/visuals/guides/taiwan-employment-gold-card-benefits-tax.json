@@ -1,0 +1,92 @@
+{
+ "source": "6a340b30f03ea8b8",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "金卡永久居留年限比較（年）",
+    "items": [
+     [
+      "一般外國人途徑",
+      "須合法連續居留 5 年，平均每年 183 日以上"
+     ],
+     [
+      "就業金卡一般途徑",
+      "縮短為合法連續居留 3 年，平均每年 183 日以上"
+     ],
+     [
+      "高階特定條件途徑",
+      "符合內政部公告條件，居留 1 年且住滿 183 日即可申請"
+     ]
+    ]
+   },
+   "en": {
+    "title": "APRC Residency Requirement Comparison (Years)",
+    "items": [
+     [
+      "Standard Foreigner Route",
+      "5 continuous legal years averaging 183+ days/year"
+     ],
+     [
+      "Standard Gold Card Route",
+      "Shortened to 3 continuous years averaging 183+ days/year"
+     ],
+     [
+      "High-Standard Express Route",
+      "1 year of legal stay with 183+ days if meeting MOI criteria"
+     ]
+    ]
+   },
+   "values": [
+    5,
+    3,
+    1
+   ]
+  },
+  {
+   "type": "flow",
+   "zh": {
+    "title": "年薪逾 300 萬元減半課稅 5 年計算步驟",
+    "items": [
+     [
+      "確認前 5 年資格",
+      "首次工作居留且前 5 年無戶籍、非稅法居住者（就學天數不計）"
+     ],
+     [
+      "起算點：183 日＋300 萬",
+      "首個同時居留滿 183 日且薪資逾 300 萬元的年度起算 5 年"
+     ],
+     [
+      "減半與海外免稅",
+      "超過 300 萬元部分之 50% 免稅，海外基本所得亦免計 AMT"
+     ],
+     [
+      "5 月報稅按格式申請",
+      "每年結算申報檢附金卡、居留與合約文件，未申請不得適用"
+     ]
+    ]
+   },
+   "en": {
+    "title": "5-Year 50% Tax Exemption Steps Above NT$3,000,000",
+    "items": [
+     [
+      "Verify 5-Year Prior Status",
+      "First work residency; no household reg or tax residency in prior 5 years"
+     ],
+     [
+      "Trigger: 183 Days + NT$3,000,000",
+      "5-year clock starts in first year with 183+ days and salary > NT$3,000,000"
+     ],
+     [
+      "50% Salary & AMT Exclusion",
+      "50% of salary above NT$3,000,000 and overseas AMT income are tax-exempt"
+     ],
+     [
+      "File in May with Prescribed Form",
+      "Submit Gold Card, residency proof, and contract during annual May filing"
+     ]
+    ]
+   }
+  }
+ ]
+}

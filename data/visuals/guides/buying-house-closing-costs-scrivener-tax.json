@@ -1,0 +1,95 @@
+{
+ "source": "b6b2a492c229f341",
+ "visuals": [
+  {
+   "type": "timeline",
+   "zh": {
+    "title": "買房簽約到交屋現金支出時程",
+    "items": [
+     [
+      "1. 簽約日",
+      "簽約金入履保專戶，議定代書費與仲介費比率"
+     ],
+     [
+      "2. 用印（30 日內）",
+      "繳公契千分之 1 印花稅並申報契稅"
+     ],
+     [
+      "3. 完稅對保（第 3–4 週）",
+      "繳契價 6% 契稅、銀行開辦費及火險地震險"
+     ],
+     [
+      "4. 過戶交屋（第 5–6 週）",
+      "付千分之 1 登記規費、80 元權狀、代書仲介尾款及日算費"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Closing Cash Timeline from Signing to Handover",
+    "items": [
+     [
+      "1. Signing Day",
+      "Deposit into escrow; lock in scrivener & broker fee terms"
+     ],
+     [
+      "2. Sealing (Within 30 Days)",
+      "Pay 0.1% official-contract stamp duty & file deed tax"
+     ],
+     [
+      "3. Tax & Loan Signing (Wks 3–4)",
+      "Pay 6% deed tax, bank loan setup fee & fire/quake insurance"
+     ],
+     [
+      "4. Transfer & Handover (Wks 5–6)",
+      "Pay 0.1% reg fees, NT$80 certs, service balances & prorations"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "flow",
+   "zh": {
+    "title": "交屋前 3% 至 5% 雜支現金盤點結構",
+    "items": [
+     [
+      "法定稅費（實報實銷）",
+      "契價 6% 契稅 ＋ 公契千分之 1 印花稅"
+     ],
+     [
+      "地政規費（實報實銷）",
+      "移轉與設定各千分之 1 登記費 ＋ 每張 80 元書狀費"
+     ],
+     [
+      "代書與履保（約定分攤）",
+      "移轉 12,000–15,000 元、設定 4,000–5,000 元 ＋ 履保萬分之 6 分攤"
+     ],
+     [
+      "房仲與銀行交屋款",
+      "仲介費（買賣合計上限 6%）＋ 開辦保險及日算管理費"
+     ]
+    ]
+   },
+   "en": {
+    "title": "3%–5% Pre-Handover Closing Cash Breakdown",
+    "items": [
+     [
+      "Statutory Taxes (Exact Cost)",
+      "6% deed tax on assessed value + 0.1% stamp duty"
+     ],
+     [
+      "Land Fees (Exact Cost)",
+      "0.1% transfer & mortgage reg fees + NT$80 per certificate"
+     ],
+     [
+      "Scrivener & Escrow (Agreed)",
+      "NT$12,000–NT$15,000 transfer, NT$4,000–NT$5,000 mortgage + 0.06% (6 per 10,000) escrow"
+     ],
+     [
+      "Broker & Bank Prorations",
+      "Broker fee (6% combined cap) + bank/insurance & prorations"
+     ]
+    ]
+   }
+  }
+ ]
+}

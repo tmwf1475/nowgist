@@ -1,0 +1,110 @@
+{
+ "source": "ba3d6e1f35d116fd",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "房地合一稅 2.0 個人稅率比較",
+    "items": [
+     [
+      "持有 2 年以內",
+      "一般稅率 45%（無免稅額）"
+     ],
+     [
+      "持有 2 至 5 年",
+      "一般稅率 35%（無免稅額）"
+     ],
+     [
+      "持有 5 至 10 年／非自願",
+      "稅率 20%（無免稅額）"
+     ],
+     [
+      "持有超過 10 年",
+      "稅率 15%（無免稅額）"
+     ],
+     [
+      "自住連續滿 6 年",
+      "400 萬內免稅、超過部分 10%"
+     ]
+    ]
+   },
+   "en": {
+    "title": "House & Land Tax 2.0 Individual Rates",
+    "items": [
+     [
+      "Held 2 years or less",
+      "Standard 45% rate (no exemption)"
+     ],
+     [
+      "Held 2 to 5 years",
+      "Standard 35% rate (no exemption)"
+     ],
+     [
+      "Held 5 to 10 yrs / Involuntary",
+      "20% rate (no exemption)"
+     ],
+     [
+      "Held over 10 years",
+      "15% rate (no exemption)"
+     ],
+     [
+      "Self-use 6 straight years",
+      "NT$4,000,000 exempt, 10% on excess"
+     ]
+    ]
+   },
+   "values": [
+    45,
+    35,
+    20,
+    15,
+    10
+   ]
+  },
+  {
+   "type": "flow",
+   "zh": {
+    "title": "400 萬自住優惠檢核順序",
+    "items": [
+     [
+      "步驟一：確認設籍對象",
+      "本人、配偶或未成年子女設籍並居住滿 6 年"
+     ],
+     [
+      "步驟二：排查使用與次數",
+      "6 年內無出租營業，且家戶 6 年內未用過"
+     ],
+     [
+      "步驟三：計算 400 萬免稅額",
+      "課稅所得 400 萬內免稅，超過部分按 10%"
+     ],
+     [
+      "步驟四：過戶次日起 30 日申報",
+      "免繳稅仍須附契約與戶口名簿向國稅局申報"
+     ]
+    ]
+   },
+   "en": {
+    "title": "NT$4,000,000 Self-Use Relief Checklist",
+    "items": [
+     [
+      "Check registrants",
+      "Owner, spouse, or minor child registered & lived 6 yrs"
+     ],
+     [
+      "Check use & prior claims",
+      "No rental/business for 6 yrs & no claim in 6 yrs"
+     ],
+     [
+      "Apply NT$4,000,000 allowance",
+      "NT$4,000,000 taxable gain exempt; 10% on excess"
+     ],
+     [
+      "File within 30 days",
+      "Must file even if NT$0 tax is owed"
+     ]
+    ]
+   }
+  }
+ ]
+}

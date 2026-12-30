@@ -1,0 +1,247 @@
+{
+ "slug": "japan-alcohol-tobacco-perfume-duty",
+ "title": "日本入境酒類、加熱菸與香水免稅額度怎麼算？超量申報稅率與年齡限制",
+ "description": "台灣成年旅客入境日本攜帶酒類 3 瓶、紙菸與加熱菸 10 條/盒、香水 2 盎司免稅算法，以及超量簡易稅率、20 歲年齡限制與申報門檻。",
+ "region": "日本",
+ "topic": "customs",
+ "checked": "2026-12-30",
+ "summary": [
+  "未滿 20 歲入境日本沒有任何酒類與菸品免稅額度；未滿 6 歲兒童的「其他物品」僅限玩具等明顯兒童自用品。",
+  "成年人（滿 20 歲）免稅額為酒類 3 瓶（每瓶約 760 ml）、紙菸 200 支或加熱菸 10 盒／小包裝（例如 IQOS 200 支、Ploom TECH 50 膠囊；混帶合計限重 250 公克）、香水 2 盎司（約 56 ml）。",
+  "其他一般物品合計海外市價須低於 20 萬日圓；單項海外市價 1 萬日圓以下免稅且不計入 20 萬日圓總額，但單一物品超過 20 萬日圓則「整件全額課稅」。",
+  "超量走紅線櫃台採「簡易稅率」課稅：威士忌／白蘭地每公升 800 日圓、葡萄酒／啤酒每公升 200 日圓、紙菸與加熱菸菸草棒每支 15 日圓；課稅物品總額超過 30 萬日圓須改走商業貨物報關。"
+ ],
+ "sections": [
+  {
+   "heading": "成年人免稅限量與 20 歲、6 歲年齡限制",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "日本財務省稅關對台灣等海外入境旅客的個人免稅額，會區分隨身行李與 6 個月內後送（分運行李）合併計算。即使日本國內民法成年年齡已下修至 18 歲，日本海關與《菸酒相關法規》仍明文規定「未滿 20 歲者不享有酒類與菸品免稅額」。",
+     "sources": [
+      "jp-pass",
+      "jp-7105"
+     ]
+    },
+    {
+     "type": "table",
+     "head": [
+      "品項",
+      "成年人（20 歲以上）免稅額",
+      "換算與補充說明"
+     ],
+     "rows": [
+      [
+       "酒類",
+       "3 瓶（每瓶約 760 ml）",
+       "合計約 2,280 ml；不論台灣免稅店或他國購入皆合併計算"
+      ],
+      [
+       "紙菸（只帶紙菸）",
+       "200 支（1 條）",
+       "不論日本製或外國製均相同；未滿 20 歲無額度"
+      ],
+      [
+       "加熱菸（只帶加熱菸）",
+       "10 個獨立小包裝（約 1 條）",
+       "官方舉例：IQOS 200 支、glo 200 支、Ploom TECH 50 個菸草膠囊"
+      ],
+      [
+       "雪茄／其他菸草／混帶",
+       "雪茄 50 支／菸絲 250 公克",
+       "同時攜帶兩種以上菸品時，合計免稅上限換算為總重 250 公克"
+      ],
+      [
+       "香水",
+       "2 盎司（約 56 ml）",
+       "1 盎司約 28 ml（注意古龍水或淡香水在分類上可能歸入一般化妝品）"
+      ],
+      [
+       "其他物品（精品、電器等）",
+       "海外市價合計未滿 20 萬日圓",
+       "單項市價 1 萬日圓以下不計入總額；單件超過 20 萬日圓整件課稅"
+      ]
+     ],
+     "sources": [
+      "jp-pass",
+      "jp-7105",
+      "jp-7104-2"
+     ]
+    },
+    {
+     "type": "warn",
+     "text": "未滿 6 歲的同行幼童除了玩具等明顯供兒童自用的物品外，不適用一般成人 20 萬日圓免稅額，家長不能把成人名牌包或相機拆算進 6 歲以下幼童額度；另外日本境內免稅店購買的商品，在出境前不得拆封消費。",
+     "sources": [
+      "jp-7105"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "其他物品「1 萬與 20 萬日圓」算法陷阱",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "許多台灣旅客常誤以為「所有帶進日本的東西加起來沒超過 20 萬日圓就免稅」，但日本海關其實同時看「單品 1 萬日圓門檻」與「單件 20 萬日圓紅線」，且計價基準是商品在購買國的一般零售價（海外市價）。",
+     "sources": [
+      "jp-pass",
+      "jp-7104-2"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "單品 1 萬日圓以下自動排除：若伴手禮、衣服每項海外市價都不超過 1 萬日圓，免稅且不占去 20 萬日圓額度（但酒類與菸品不適用 1 萬日圓免稅）。",
+      "總額超過 20 萬日圓時「擇優課稅」：若帶了多件 1 萬至 20 萬日圓間的商品且加總超過 20 萬日圓，海關會挑出對旅客最有利（稅率最高或可湊滿 20 萬日圓）的商品免稅，僅就其餘超過部分課稅。",
+      "單件超過 20 萬日圓「全額課稅」：若單一只精品包或名錶海外市價為 25 萬日圓，依規定完全不能扣減 20 萬日圓免稅額，整筆 25 萬日圓都要課稅。",
+      "課稅物品總價超過 30 萬日圓：無法使用一般旅客簡易口頭／櫃台申報，須依規定辦理商業貨物報關手續。"
+     ],
+     "sources": [
+      "jp-pass",
+      "jp-7104-2"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "超量走紅線申報：日本海關簡易稅率表",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "只要確認攜帶的菸酒、香水或高價物品超過免稅額，下機後應透過 Visit Japan Web 電子申報（或填寫紙本申報單），在海關檢查區選擇「紅色通道（Red Channel）」主動申報並於現場銀行櫃台繳納簡易稅款。針對超量部分，多數個人自用物品適用以下簡易稅率（含關稅、酒稅／菸稅與消費稅）。",
+     "sources": [
+      "jp-pass"
+     ]
+    },
+    {
+     "type": "table",
+     "head": [
+      "超量品項",
+      "日本海關簡易稅率",
+      "試算備註"
+     ],
+     "rows": [
+      [
+       "威士忌、白蘭地",
+       "每公升 800 日圓",
+       "例如超帶 1 瓶 700 ml 白蘭地：800 × 0.7 = 560，尾數未滿 100 日圓捨去為 500 日圓"
+      ],
+      [
+       "蘭姆酒、琴酒、伏特加",
+       "每公升 500 日圓",
+       "僅就超出 3 瓶以外的公升數計稅，海關會將較低稅額品項列為超帶課稅"
+      ],
+      [
+       "利口酒（Liqueur）",
+       "每公升 400 日圓",
+       "常見水果酒、梅酒若歸為利口酒適用此級距"
+      ],
+      [
+       "蒸餾酒（Distilled）",
+       "每公升 300 日圓",
+       "如燒酎等非上述洋酒之蒸餾酒類"
+      ],
+      [
+       "葡萄酒、啤酒及其他酒類",
+       "每公升 200 日圓",
+       "清酒、啤酒、紅白酒均為此最低酒類級距"
+      ],
+      [
+       "紙菸／加熱菸菸草棒（IQOS、glo 等）",
+       "每支 15 日圓",
+       "超帶 1 條（200 支）稅金為 3,000 日圓"
+      ],
+      [
+       "加熱菸膠囊／液體菸彈（Ploom TECH 等）",
+       "每顆膠囊 50 日圓／每支菸彈 50 日圓",
+       "依包裝內含膠囊與菸彈顆數分別計徵"
+      ],
+      [
+       "其他一般物品（免關稅品項除外）",
+       "15%",
+       "針對扣除免稅項目後之超額海外市價課徵"
+      ]
+     ],
+     "sources": [
+      "jp-pass"
+     ]
+    }
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "18 歲或 19 歲在台灣或日本已經算成年，入境日本可以帶免稅菸酒嗎？",
+   "a": "不可以。雖然日本民法成年年齡為 18 歲，但日本財務省稅關明確規定，未滿 20 歲者入境日本沒有酒類與菸品的免稅額度，即使只帶 1 瓶酒或 1 包菸也不能享有免稅，且日本法律亦禁止未滿 20 歲飲酒與吸菸。",
+   "sources": [
+    "jp-7105"
+   ]
+  },
+  {
+   "q": "同時帶 1 條紙菸（200 支）又帶 1 條加熱菸，入境日本都會免稅嗎？",
+   "a": "不會。單帶紙菸上限為 200 支、單帶加熱菸上限為 10 小盒；但一旦同時攜帶兩種以上菸品，免稅總額度就會合併改為「合計換算總重 250 公克以內」，多出的部分需走紅線申報，紙菸或加熱菸棒超量每支課稅 15 日圓。",
+   "sources": [
+    "jp-pass",
+    "jp-7105"
+   ]
+  },
+  {
+   "q": "帶進日本的伴手禮或精品超過 20 萬日圓，要主動報稅還是會被全額沒收？",
+   "a": "個人自用物品只要於入境時填妥申報單（或使用 Visit Japan Web）走紅色通道主動申報，並依簡易稅率繳稅（一般物品多為 15%，且 1 萬日圓以下單品不計入、僅單件超過 20 萬日圓才整件計稅），即可正常攜帶入境；但若課稅品總價超過 30 萬日圓則須辦商業報關。",
+   "sources": [
+    "jp-pass",
+    "jp-7104-2"
+   ]
+  },
+  {
+   "q": "為什麼從台灣買酒帶進日本，在桃園免稅店買的也要算進 3 瓶裡？",
+   "a": "日本海關看的是「入境時隨身加上分運行李帶入日本境內的總數量」，不論是在台灣市區購買、機場免稅店購買、機上免稅品或第三國轉機購入，只要帶進日本就要合併計入 3 瓶（每瓶約 760 ml）免稅額。",
+   "sources": [
+    "jp-7105"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "jp-pass",
+   "name": "日本財務省稅關：旅客通關程序與簡易稅率表",
+   "url": "https://www.customs.go.jp/english/summary/passenger.htm",
+   "official": true,
+   "quotes": [
+    "If a visitor brings in more than one kind of tobacco product, the total allowance is equivalent to 250 grams.",
+    "The total overseas market value of all articles other than the above items must be under 200,000yen. Any item whose overseas market value is under 10,000yen is free of duty and/or tax and is not included in the calculation of the total overseas market value of all articles.There is no duty-free allowance for articles having a market value of more than 200,000yen each or each set.",
+    "When the value of the dutiable goods exceeds three hundred thousand yen (300,000yen), Customs procedures for commercial cargo are required.",
+    "When your belongings exceed the limit of the allowances, the following simplified Customs duty and tax rates will be applied, in most cases, to that amount which is in excess."
+   ]
+  },
+  {
+   "id": "jp-7105",
+   "name": "日本財務省稅關 FAQ 7105：海外旅客隨身物品免稅額",
+   "url": "https://www.customs.go.jp/english/c-answer_e/keitaibetsuso/7105_e.htm",
+   "official": true,
+   "quotes": [
+    "Alcoholic beverages: Up to three bottles (760ml as a bottle)",
+    "Tobacco products: Up to 200 cigarettes, 50 cigars, 10 individual packages of Heat-not-Burn tobacco and 250 g of other tobacco products.",
+    "Perfume: Up to 2 ounces (approximately 56ml).",
+    "Persons under 20 years old are not granted allowances of alcoholic beverages and tobacco products.",
+    "Children under 6 years old are not granted allowances except for items that are clearly regarded as for children, such as toys."
+   ]
+  },
+  {
+   "id": "jp-7104-2",
+   "name": "日本財務省稅關 FAQ 7104-2：免稅額參考表與 20 萬日圓計算原則",
+   "url": "https://www.customs.go.jp/english/c-answer_e/keitaibetsuso/7104-2_e.htm",
+   "official": true,
+   "quotes": [
+    "When the total value exceeds ¥200,000, the articles within the value of ¥200,000 are free of duty and duty is imposed on the rest. Customs selects the duty-free items in the travelers’ favor and then imposes duties on the rest.",
+    "There is no duty-free allowance for articles worth more than ¥200,000 each, for example, a bag worth ¥250,000, the duty will be imposed on the entire sum of ¥250,000."
+   ]
+  }
+ ],
+ "related": [
+  "japan-customs-limits",
+  "visit-japan-web",
+  "japan-tax-free-refund",
+  "taiwan-duty-free"
+ ]
+}

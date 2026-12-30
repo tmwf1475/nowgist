@@ -1,0 +1,79 @@
+{
+ "source": "051e172a64a47201",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "職災門診住院減免與事後核退三階段流程",
+    "items": [
+     [
+      "就診前：領取蓋章醫療書單",
+      "向公司領門診單或住院申請書；公司不發可逕向勞保局請領"
+     ],
+     [
+      "10 日內或出院前：原院所退費",
+      "急診先刷健保，10 日內不含例假日帶書單與收據正本退部分負擔"
+     ],
+     [
+      "6 個月內（特殊 5 年）：勞保局核退",
+      "逾 10 日或選用健保自付差額特材，備妥同意書與收據送勞保局"
+     ]
+    ]
+   },
+   "en": {
+    "title": "3-Stage Flow for Work-Injury Fee Waivers & Refunds",
+    "items": [
+     [
+      "Before visit: Get stamped form",
+      "Obtain form from employer, or request directly from BLI if refused"
+     ],
+     [
+      "Within 10 days / pre-discharge",
+      "Refund ER copayment within 10 days with form and original receipt"
+     ],
+     [
+      "Within 6 months (5 yrs special)",
+      "After 10 days or for NHI self-pay difference items, submit consent & bills"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "compare",
+   "zh": {
+    "title": "職災醫療費用：可減免核退 vs. 須自行負擔項目",
+    "items": [
+     [
+      "健保部分負擔與 30 日膳食",
+      "持醫療書單免部分負擔（例：省 750 元）並享 30 日住院膳食補助"
+     ],
+     [
+      "健保自付差額特材",
+      "衛福部公告品項且醫師認有需要，附同意書可向勞保局核退差額"
+     ],
+     [
+      "掛號費與全額自費醫材",
+      "掛號費（如 250 元）與健保未給付之全自費醫材，須自行負擔"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Covered Waivers/Refunds vs. Out-of-Pocket Items",
+    "items": [
+     [
+      "NHI copayments & 30-day meals",
+      "Waived with form (e.g. NT$750 saved) plus 30-day meal subsidy"
+     ],
+     [
+      "NHI self-pay difference items",
+      "Listed special materials with medical need & consent form refunded"
+     ],
+     [
+      "Registration & full self-pay",
+      "Registration fees (e.g. NT$250) and non-NHI materials remain self-paid"
+     ]
+    ]
+   }
+  }
+ ]
+}

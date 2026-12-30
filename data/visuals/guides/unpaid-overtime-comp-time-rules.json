@@ -1,0 +1,84 @@
+{
+ "source": "fbcb948d65c3d31d",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "加班換補休與責任制合法性 3 關檢核",
+    "items": [
+     [
+      "第 1 關：責任制查 3 要件",
+      "須屬公告職類＋簽書面約定＋送地方勞工局核備，缺一無效"
+     ],
+     [
+      "第 2 關：加班後誰決定補休",
+      "選擇權在勞工；公司強迫一律換補休可罰 20,000 至 1,000,000 元"
+     ],
+     [
+      "第 3 關：未補休怎麼折現",
+      "不逾特休年度末日，屆期或離職須按原加班倍率（4/3 或 5/3）發給"
+     ]
+    ]
+   },
+   "en": {
+    "title": "3-Gate Legality Check for Comp Time & Art. 84-1",
+    "items": [
+     [
+      "Gate 1: Check 3 Art. 84-1 rules",
+      "Needs designated role + written contract + local bureau approval"
+     ],
+     [
+      "Gate 2: Worker holds comp choice",
+      "Mandatory comp-time-only violates Art. 24 (fines NT$20,000-NT$1,000,000)"
+     ],
+     [
+      "Gate 3: Original-rate cash-out",
+      "Expires at annual-leave year-end; unclaimed hours pay 4/3x or 5/3x"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "compare",
+   "zh": {
+    "title": "平日加班 3 小時（時薪 200 元）：違法折算 vs 合法折現（元）",
+    "items": [
+     [
+      "違法作法：屆期歸零不發薪",
+      "實領 0 元，違反勞基法第 32-1 條"
+     ],
+     [
+      "違法作法：僅退 1 倍本薪",
+      "只給 200 × 3 ＝ 600 元，短少加班倍率"
+     ],
+     [
+      "法定標準：依原加班倍率折現",
+      "前 2 小時 4/3 倍＋第 3 小時 5/3 倍（共 867 元）"
+     ]
+    ]
+   },
+   "en": {
+    "title": "3 Weekday Overtime Hours (NT$200/hr): Illegal vs. Legal Cash-Out (NT$)",
+    "items": [
+     [
+      "Illegal: expire to zero",
+      "Pays NT$0, violating LSA Art. 32-1"
+     ],
+     [
+      "Illegal: 1x base pay only",
+      "Pays NT$600 (NT$200 x 3), missing overtime multipliers"
+     ],
+     [
+      "Legal standard: original multiplier",
+      "First 2h at 4/3 + 3rd h at 5/3 = NT$867"
+     ]
+    ]
+   },
+   "values": [
+    0,
+    600,
+    867
+   ]
+  }
+ ]
+}

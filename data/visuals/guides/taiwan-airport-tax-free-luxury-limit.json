@@ -1,0 +1,79 @@
+{
+ "source": "a802db97043a4cda",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "入境免稅額與應稅總額門檻對照",
+    "items": [
+     [
+      "一般自用新品：35,000 元",
+      "每人單獨計算不共用，不含菸酒與營利貨品"
+     ],
+     [
+      "國外已用舊物：10,000 元",
+      "單件或一組完稅價內，品目數量合理可另免稅"
+     ],
+     [
+      "應稅行李總上限：20,000 美元",
+      "超過須辦輸入許可（單件自用准許品除外）"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Taiwan Inbound Duty-Free & Value Caps",
+    "items": [
+     [
+      "New personal goods: NT$35,000",
+      "Per person, cannot pool; excludes alcohol & tobacco"
+     ],
+     [
+      "Used belongings: NT$10,000",
+      "Per item/set owned & used abroad in reasonable amount"
+     ],
+     [
+      "Max dutiable cap: US$20,000",
+      "Over limit needs import permit (single item excepted)"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "flow",
+   "zh": {
+    "title": "入境海關紅線 vs. 綠線決策流程",
+    "items": [
+     [
+      "1. 合計隨身與託運戰利品",
+      "新品總值逾 35,000 元或酒逾 1.5 公升即須申報"
+     ],
+     [
+      "2. 未超限且無禁品：走綠線檯",
+      "免填申報單直接通關；有疑慮時改走紅線詢問"
+     ],
+     [
+      "3. 超額主動填單：走紅線檯",
+      "僅就超額部分徵稅，14 日內繳清稅款即可提領"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Red vs. Green Channel Decision Flow",
+    "items": [
+     [
+      "1. Sum carry-on & checked goods",
+      "Over NT$35,000 or 1.5 L alcohol requires declaration"
+     ],
+     [
+      "2. Within all limits: Green Channel",
+      "No form needed; if unsure, step into the red channel"
+     ],
+     [
+      "3. Over limit: Red Channel form",
+      "Pay duty only on excess amount within 14 days"
+     ]
+    ]
+   }
+  }
+ ]
+}

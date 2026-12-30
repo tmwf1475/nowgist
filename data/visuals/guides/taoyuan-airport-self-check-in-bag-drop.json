@@ -1,0 +1,87 @@
+{
+ "source": "6510ebc071f8a60b",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "桃園機場自助報到與 SBD 託運流程",
+    "items": [
+     [
+      "先完成報到取得登機證",
+      "手機 APP、官網或 T1 1 樓、T2 3 樓 CUSS 機台印票"
+     ],
+     [
+      "至 SBD 櫃檯放置標準行李",
+      "T1 2–11 號、T2 10–11 與 16–17 號，每日 05:00–23:00"
+     ],
+     [
+      "掃描登機證並貼牢行李條",
+      "確認安全宣告不含行動電源，並於起飛前 1 小時內完成"
+     ],
+     [
+      "拿收據並確認通過 X 光機",
+      "目視行李通過安檢無異常後，再前往出境安檢與查驗"
+     ]
+    ]
+   },
+   "en": {
+    "title": "TPE Self Check-In & SBD Drop Flow",
+    "items": [
+     [
+      "Check in for boarding pass",
+      "Use airline app, web, or CUSS kiosks at T1 1F / T2 3F"
+     ],
+     [
+      "Drop standard bag at SBD",
+      "T1 2–11 or T2 10–11 & 16–17, open daily 05:00–23:00"
+     ],
+     [
+      "Scan pass & attach bag tag",
+      "Confirm no power banks inside; finish at least 1 hour prior"
+     ],
+     [
+      "Keep receipt & clear X-ray",
+      "Wait until your bag passes X-ray before going to security"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "compare",
+   "zh": {
+    "title": "SBD 自助託運 vs. 人工櫃檯門檻對照",
+    "items": [
+     [
+      "截止時間：起飛前 1 小時",
+      "SBD 僅限當日航班且不收隔夜件，最晚起飛前 1 小時"
+     ],
+     [
+      "最大總尺寸：158 公分",
+      "長寬高總和逾 158 公分須改至人工或超大行李櫃檯"
+     ],
+     [
+      "最長單邊上限：70 公分",
+      "任一邊超過 70 公分或為紙箱軟包推車，皆須人工託運"
+     ]
+    ]
+   },
+   "en": {
+    "title": "SBD Limits vs. Staffed Counter Rules",
+    "items": [
+     [
+      "Cutoff: 1 hour before flight",
+      "Same-day flights only; no overnight bag drops accepted"
+     ],
+     [
+      "Max total size: 158 cm",
+      "Bags over 158 cm L+W+H must go to staffed or oversized drop"
+     ],
+     [
+      "Max single side: 70 cm",
+      "Over 70 cm, cartons, soft bags, or strollers need counters"
+     ]
+    ]
+   }
+  }
+ ]
+}

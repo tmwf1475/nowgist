@@ -1,0 +1,110 @@
+{
+ "source": "e6a0ecbfba439a02",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "氣候同行卡短期券價格比較（不含空卡 3,000 韓元）",
+    "items": [
+     [
+      "1 日券（4 趟地鐵回本）",
+      "5,000 韓元（約首爾市區密集一日遊）"
+     ],
+     [
+      "2 日券（6 趟地鐵回本）",
+      "8,000 韓元（週末兩天市區快閃）"
+     ],
+     [
+      "3 日券（7 趟地鐵回本）",
+      "10,000 韓元（每日約 2.3 趟即回本）"
+     ],
+     [
+      "5 日券（10 趟地鐵回本）",
+      "15,000 韓元（每日 2 趟地鐵即可）"
+     ],
+     [
+      "7 日券（13 趟地鐵回本）",
+      "20,000 韓元（長天數首爾深度行程）"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Climate Card Short-Term Pass Prices (Excluding 3,000 KRW Card)",
+    "items": [
+     [
+      "1-Day Pass (breaks even at 4 subway rides)",
+      "5,000 KRW for intensive 1-day Seoul sightseeing"
+     ],
+     [
+      "2-Day Pass (breaks even at 6 subway rides)",
+      "8,000 KRW for a 2-day weekend city trip"
+     ],
+     [
+      "3-Day Pass (breaks even at 7 subway rides)",
+      "10,000 KRW (~2.3 rides per day to break even)"
+     ],
+     [
+      "5-Day Pass (breaks even at 10 subway rides)",
+      "15,000 KRW (2 subway rides per day)"
+     ],
+     [
+      "7-Day Pass (breaks even at 13 subway rides)",
+      "20,000 KRW for week-long Seoul stays"
+     ]
+    ]
+   },
+   "values": [
+    5000,
+    8000,
+    10000,
+    15000,
+    20000
+   ]
+  },
+  {
+   "type": "flow",
+   "zh": {
+    "title": "首爾交通卡怎麼挑與離境退費路徑",
+    "items": [
+     [
+      "首爾市區每日 3 趟以上",
+      "買 3,000 韓元氣候同行卡儲短期券（仁川機場僅限下車）"
+     ],
+     [
+      "跨京畿／釜山或少搭車",
+      "用 T-money（上限 500,000 韓元）享公車地鐵轉乘優惠"
+     ],
+     [
+      "不想帶太多韓元現金換匯",
+      "用 WOWPASS 機台存外幣刷卡，另儲韓元進 T-money 搭車"
+     ],
+     [
+      "離境前 T-money 退費",
+      "餘額 30,000 韓元內赴 CU／emart24 扣 500 韓元退現"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Choosing Your Seoul Transit Card & Pre-Departure Refund Path",
+    "items": [
+     [
+      "3+ Seoul rides per day",
+      "Buy 3,000 KRW Climate Card & load short-term pass (Incheon exit only)"
+     ],
+     [
+      "Cross-city trips or light transit use",
+      "Use T-money (500,000 KRW cap) with bus-subway transfer discounts"
+     ],
+     [
+      "Cashless spending + transit in one",
+      "Load foreign cash into WOWPASS, plus KRW into its T-money wallet"
+     ],
+     [
+      "Pre-departure T-money refund",
+      "Refund up to 30,000 KRW at CU/emart24 minus a 500 KRW fee"
+     ]
+    ]
+   }
+  }
+ ]
+}

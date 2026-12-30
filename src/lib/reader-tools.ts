@@ -39,15 +39,22 @@ export function toolEntries(locale: Locale, planIds: readonly string[]): SearchE
 /** Only suggest actions that apply to the current topic. */
 export function nextSteps(slug: string, subsidy = false): string[] {
   if (/birth-subsidy|birth-grant|newborn|childcare-|childrearing|maternity|parental-leave|pregnancy-work/.test(slug)) return ['birth', 'family-budget', 'birth-compare', 'maternity-benefits', 'check'];
-  if (/rent-subsidy|central-rent|low-income-housing/.test(slug)) return ['rent-support','check'];
-  if (/take-home-pay|minimum-wage|labor-insurance-deduction|nhi-premium-share|bonus-wage/.test(slug)) return ['paycheck','overtime'];
+  if (/under-2-quasi-public|preschool-|nanny-daycare-contract|early-intervention|basic-living-expense/.test(slug)) return ['family-budget', 'check'];
+  if (/rent-subsidy|central-rent|low-income-housing|landlord-forbids-rent-subsidy|social-housing-subleasing|tenant-repair-responsibility|rent-tax-deduction/.test(slug)) return ['rent-support','check'];
+  if (/part-time-labor-insurance-severance/.test(slug)) return ['paycheck', 'severance', 'unemployment-benefit', 'annual-leave'];
+  if (/take-home-pay|minimum-wage|labor-insurance-deduction|nhi-premium-share|bonus-wage|salary-40k-50k|part-time-student-tax-refund|furlough-reduced-hours|occupational-accident-wage/.test(slug)) return ['paycheck','overtime'];
   if (/holidays-2027|leave-planning|holiday-japan/.test(slug)) return ['leave-planner','annual-leave','trip-planner'];
-  if (/japan-tax-free|visit-japan|japan-pre-departure/.test(slug)) return ['japan-refund','taiwan-customs','trip-planner'];
-  if (/atm-abroad|japan-payment|credit-card-foreign/.test(slug)) return ['atm-fees','japan-refund'];
-  if (/taiwan-duty-free|taiwan-egate|taiwan-cash-limit|customs|power-bank-on-planes|taiwan-passport|lost-passport-abroad|thailand-arrival|korea-e-arrival|southeast-asia-visas|europe-ees|travel-insurance-types|china-travel-permit|bali-rules|europe-vat|china-mobile-pay/.test(slug)) return ['trip-planner','taiwan-customs'];
+  if (/japan-tax-free|visit-japan|japan-pre-departure|japan-alcohol-tobacco/.test(slug)) return ['japan-refund','taiwan-customs','trip-planner'];
+  if (/atm-abroad|japan-payment|credit-card-foreign|overseas-card-dcc/.test(slug)) return ['atm-fees','japan-refund'];
+  if (/korea-tmoney|korea-ktx|japan-icoca|japan-shinkansen|japan-highway|travel-delay-certificate|airport-lounge|eurail-|europe-low-emission/.test(slug)) return ['trip-planner'];
+  if (/foreign-visitor-taiwan-trs/.test(slug)) return ['taiwan-customs'];
+  if (/taiwan-duty-free|taiwan-egate|taiwan-cash-limit|customs|power-bank-on-planes|taiwan-passport|lost-passport-abroad|thailand-arrival|korea-e-arrival|southeast-asia-visas|europe-ees|travel-insurance-types|china-travel-permit|bali-rules|europe-vat|china-mobile-pay|vietnam-|singapore-sgac|malaysia-mdac|japan-prescription|japan-animal-plant|korea-duty-free|korea-medical-beauty|usa-cbp|usa-global-entry|schengen-|australia-new-zealand|taoyuan-airport|taiwan-entry-|taiwan-return-|taiwan-airport-|airline-|dual-citizenship-taiwan/.test(slug)) return ['trip-planner','taiwan-customs'];
   if (/unemploy|laid-off|reemployment|severance|dismissal|resign-notice|unpaid-wage/.test(slug)) return ['severance', 'unemployment-benefit', 'laid-off', 'annual-leave'];
-  if (/overtime|leave-planning|taiwan-leave-days|holidays-2027/.test(slug)) return ['annual-leave', 'overtime'];
-  if (/home-loan|housing-loan/.test(slug)) return ['loan', 'check'];
-  if (subsidy || /rent-subsidy|long-term-care|sickness-benefit/.test(slug)) return ['check'];
+  if (/overtime|leave-planning|taiwan-leave-days|holidays-2027|annual-leave-deferral/.test(slug)) return ['annual-leave', 'overtime'];
+  if (/home-loan|housing-loan|house-land-tax-|presale-contract-transfer|buying-house-closing-costs|old-house-sale|real-estate-inheritance-vs-gift/.test(slug)) return ['loan', 'check'];
+  if (subsidy || /rent-subsidy|long-term-care|sickness-benefit|foreign-caregiver-respite|nhi-catastrophic-illness|nhi-outpatient-er|old-scooter-scrapping|occupational-accident-medical/.test(slug)) return ['check'];
+  if (/ev-license-tax|rent-contract-notarization|etf-dividend|stock-dividend|overseas-income-750m|us-stock-sub|crypto-nft|house-tax-2-0|divorce-separation|online-seller-vat|parents-buying-house|out-of-pocket-medical|tax-dependents|taiwan-employment-gold-card/.test(slug)) return ['calculator'];
+  if (/mobile-tax-filing|inheritance-inventory|unclaimed-inheritance|estate-tax-installment|foreigner-taiwan-arc|foreign-driver-license|foreigner-taiwan-nhi|taiwan-working-holiday|taiwan-visiting-visa/.test(slug)) return ['date-calc'];
+  if (/foreign-visitor-easycard/.test(slug)) return ['shuttle-compare', 'trip-planner'];
   return [];
 }

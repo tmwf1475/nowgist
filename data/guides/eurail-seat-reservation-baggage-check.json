@@ -1,0 +1,185 @@
+{
+ "slug": "eurail-seat-reservation-baggage-check",
+ "title": "歐洲跨國火車（歐鐵 Eurail / 歐洲之星）強制訂位費、行李尺寸與安檢通關時間",
+ "description": "買了歐鐵 Eurail 通行證就能直接上車嗎？整理 Eurostar、TGV、Frecciarossa 與德國 ICE 最新強制訂位費與 €2 預訂手續費、歐洲之星 30 分鐘報到門檻與 85 cm 行李規範。",
+ "region": "歐洲",
+ "topic": "transport",
+ "checked": "2026-12-30",
+ "summary": [
+  "持歐鐵／Interrail 通行證搭乘絕大多數歐洲高速列車與跨國列車仍須額外購買座位預訂，透過官方預訂系統下單每名乘客每段列車另加收 €2 預訂手續費（booking fee）。",
+  "依 Eurail 官方最新訂位費表：倫敦往返巴黎／布魯塞爾 Eurostar 強制訂位費為 Standard €35、Plus €40（倫敦—阿姆斯特丹為 €35／€43），巴黎—里昂—馬賽 TGV 為 €10／€20，義大利 Frecciarossa 國內段為 €10／€13。",
+  "德國 ICE 平日多為選配訂位（€5.50／€6.90），但官方明訂每年 6 月 26 日至 8 月 31 日期間搭乘阿姆斯特丹往返法蘭克福或柏林之 ICE 國際線改為「強制訂位」。",
+  "搭乘往返倫敦之歐洲之星（Eurostar）須經過英法／申根邊境查驗與行李安檢，官方提醒務必提前至少 30 分鐘抵達車站辦理登車程序，且隨車行李通常限 2 件大行李（最長邊 85 cm）加 1 件隨身手提包。"
+ ],
+ "sections": [
+  {
+   "heading": "為什麼有通行證還要付訂位費？各國高鐵強制訂位費一覽",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "歐鐵通行證代表車資本身，但歐洲多數高速鐵路（尤其法國、義大利、西班牙與跨海峽之 Eurostar）採取全車對號且配額制，因此持證旅客必須另外購買座位預訂；且透過官方系統預訂時，每名乘客每趟列車會加收 €2 手續費。",
+     "sources": [
+      "eurail-intl",
+      "eurail-dom"
+     ]
+    },
+    {
+     "type": "table",
+     "head": [
+      "熱門路線／車種",
+      "訂位規定",
+      "官方參考訂位費（2等／1等，未含 €2 系統費）"
+     ],
+     "rows": [
+      [
+       "Eurostar（巴黎／布魯塞爾 ↔ 倫敦）",
+       "強制訂位（通行證名額有限）",
+       "€35（Standard）／€40（Plus）；倫敦—阿姆斯特丹為 €35／€43"
+      ],
+      [
+       "Eurostar（巴黎 ↔ 布魯塞爾／阿姆斯特丹）",
+       "強制訂位",
+       "巴黎—布魯塞爾 €27／€32；巴黎—阿姆斯特丹 €32／€37"
+      ],
+      [
+       "法國 TGV（巴黎—里昂—馬賽／巴黎—巴塞隆納）",
+       "強制訂位",
+       "法國國內 TGV €10／€20；巴黎—巴塞隆納 €35"
+      ],
+      [
+       "義大利 Frecciarossa（羅馬—佛羅倫斯—米蘭／巴黎—米蘭）",
+       "強制訂位",
+       "義大利國內段 €10／€13；巴黎—米蘭跨國段 €13／€13"
+      ],
+      [
+       "德國 ICE（阿姆斯特丹 ↔ 法蘭克福／柏林／德國國內）",
+       "國內選配；荷德跨國每年 6/26～8/31 強制訂位",
+       "€5.50／€6.90（巴黎—法蘭克福／慕尼黑 TGV/ICE 為 €19）"
+      ]
+     ],
+     "sources": [
+      "eurail-intl",
+      "eurail-dom"
+     ]
+    },
+    {
+     "type": "warn",
+     "text": "注意季節性強制訂位與路線附加費：除了每年 6 月 26 日至 8 月 31 日荷蘭—德國 ICE 跨國列車須強制訂位外，漢堡—哥本哈根 ECE/RJ 於 6 月 26 日至 8 月 16 日亦為強制訂位；慕尼黑—布倫納—義大利 Railjet 另有強制附加費。",
+     "sources": [
+      "eurail-intl"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "歐洲之星 Eurostar 報到通關時間與行李尺寸限制",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "不同於申根區內火車「發車前 2 分鐘直接上車」的乘車習慣，往返英國倫敦聖潘克拉斯（St Pancras）與巴黎北站、布魯塞爾或阿姆斯特丹的 Eurostar 必須經過安檢與邊境證照查驗。",
+     "sources": [
+      "eurail-lon-par"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "提前至少 30 分鐘到站：Eurail 倫敦—巴黎路線指南明確指出，搭乘 Eurostar 最晚須於開車前 30 分鐘抵達車站辦理登車與邊檢安檢手續（旺季與週末建議預留更多排隊時間），逾期閘門關閉即無法登車。",
+      "一般行李額度（2 件大件＋手提）：Eurail 官方車上設施說明 Eurostar 提供每人 2 件行李加上 1 件手提行李額度；依 Eurostar 行李協助中心規範，每件標準大件行李最長邊不得超過 85 cm。",
+      "預留搶票期：Eurostar 給通行證旅客的專屬配額有限，官方建議提前 2 至 3 個月完成預訂。"
+     ],
+     "sources": [
+      "eurail-lon-par",
+      "eurail-intl"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "訂不到強制訂位怎麼辦？通行證省錢替代解法",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "跨國熱門線先鎖 Eurostar 與 TGV 巴黎—巴塞隆納（€35）：這幾段通行證配額最容易額滿，建議行程確認後第一時間先訂。",
+      "德國與奧地利善用國內／區域列車：德國國內 ICE 與奧地利 Railjet（€3）平時不強制訂位，可搭配區域快車省下訂位費。",
+      "留意巴黎—布魯塞爾替代車種：同路線除了 Eurostar（€27／€32），官方表亦列出 OUIGO Train Classique（€10／€15），可視時間彈性比較。"
+     ],
+     "ordered": true,
+     "sources": [
+      "eurail-intl",
+      "eurail-dom"
+     ]
+    }
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "為什麼在 Eurail 官網查法國或德國訂位費，結帳時每張多出 €2？",
+   "a": "這是官方預訂系統的處理費。Eurail／Interrail 官網明確公告，透過其預訂系統購買座位預訂時，訂單會依每名乘客、每趟列車加收 €2 預訂手續費（booking fee）。",
+   "sources": [
+    "eurail-intl"
+   ]
+  },
+  {
+   "q": "持有歐鐵通行證搭德國 ICE 去阿姆斯特丹，可以不付訂位費直接上車找空位嗎？",
+   "a": "要看季節。德國國內 ICE 屬於選配訂位（€5.50／€6.90），但依 Eurail 國際列車訂位表，阿姆斯特丹往返法蘭克福或柏林的 ICE 在每年 6 月 26 日至 8 月 31 日旅遊旺季期間為「強制訂位」（Required），這段期間未訂位不得直接搭乘。",
+   "sources": [
+    "eurail-intl",
+    "eurail-dom"
+   ]
+  },
+  {
+   "q": "搭 Eurostar 帶 29 吋大型行李箱會超過 85 cm 限制嗎？",
+   "a": "大多數 28～29 吋標準行李箱含輪子高度約 75～80 cm，仍在 85 cm 上限內；但若為 30 吋以上超大箱、硬殼樂器盒或超過 85 cm 的運動器材，即屬於超大件行李，無法直接隨一般 2 件額度攜帶上車。",
+   "sources": [
+    "eurail-lon-par"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "eurail-intl",
+   "name": "Eurail / Interrail 官網（國際列車強制訂位費表與 €2 預訂手續費）",
+   "url": "https://www.eurail.com/en/plan-your-trip/about-reservations/reservation-fees/international-train-reservation-fees",
+   "official": true,
+   "quotes": [
+    "a €2 booking fee per passenger per train is added to your order.",
+    "Amsterdam – Frankfurt ICE Optional (Required from 26 June until 31 August) €5,50 / €6,90",
+    "Paris – Barcelona TGV Mandatory €35",
+    "Paris – Turin/Milan TGV Mandatory €31 / €45 Frecciarossa (FR) Mandatory €13 / €13",
+    "Paris – London Eurostar (ES) Mandatory €35 / €40",
+    "London – Amsterdam Eurostar (ES) Mandatory €35 / €43",
+    "Paris – Brussels Eurostar (ES) OUIGO Train Classique (OTC) Mandatory Mandatory €27 / €32 €10 / €15"
+   ]
+  },
+  {
+   "id": "eurail-dom",
+   "name": "Eurail / Interrail 官網（歐洲各國國內高鐵訂位費表）",
+   "url": "https://www.eurail.com/en/plan-your-trip/about-reservations/reservation-fees/domestic-train-reservation-fees",
+   "official": true,
+   "quotes": [
+    "Rome – Florence – Milan Italy Frecciarossa Mandatory €10 / €13",
+    "Paris – Lyon – Marseille France TGV OUIGO Frecciarossa Mandatory Mandatory Mandatory €10 / €20 €10 / €20 €10 / €10",
+    "Berlin – Cologne Berlin - Munich Germany ICE Optional €5,50 / €6,90"
+   ]
+  },
+  {
+   "id": "eurail-lon-par",
+   "name": "Eurail / Interrail 官網（倫敦—巴黎 Eurostar 搭車報到與行李規範）",
+   "url": "https://www.eurail.com/en/plan-your-trip/trip-ideas/popular-routes/how-get-london-paris-train",
+   "official": true,
+   "quotes": [
+    "You need to turn up at the railway station 30 minutes in advance, for boarding procedures.",
+    "We recommend reserving your seat 2 to 3 months in advance.",
+    "A generous 2 bag luggage allowance, plus hand luggage"
+   ]
+  }
+ ],
+ "related": [
+  "car-rental-abroad",
+  "europe-ees-etias",
+  "europe-low-emission-zone-ztl-fines"
+ ]
+}

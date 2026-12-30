@@ -1,0 +1,93 @@
+{
+ "source": "2cab00cf4e2a3d7b",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "2027 月薪 40,000 元 vs 50,000 元實領對比（無眷屬）",
+    "items": [
+     [
+      "40,000 元未自提實領",
+      "扣勞就保 1,042 元＋健保草案 622 元"
+     ],
+     [
+      "40,000 元自提 6% 實領",
+      "另存勞退 2,406 元（年省稅約 1,444 元起）"
+     ],
+     [
+      "50,000 元未自提實領",
+      "扣勞就保 1,200 元＋健保草案 785 元"
+     ],
+     [
+      "50,000 元自提 6% 實領",
+      "另存勞退 3,036 元（12% 稅率年省約 4,372 元）"
+     ]
+    ]
+   },
+   "en": {
+    "title": "2027 NT$40,000 vs. NT$50,000 Net Pay (0 Dependants)",
+    "items": [
+     [
+      "NT$40,000 net (no vol. pension)",
+      "Deducts NT$1,042 LI+EI + NT$622 draft NHI"
+     ],
+     [
+      "NT$40,000 net (6% vol. pension)",
+      "Saves NT$2,406/mo pension (from ~NT$1,444/yr tax saved)"
+     ],
+     [
+      "NT$50,000 net (no vol. pension)",
+      "Deducts NT$1,200 LI+EI + NT$785 draft NHI"
+     ],
+     [
+      "NT$50,000 net (6% vol. pension)",
+      "Saves NT$3,036/mo pension (~NT$4,372/yr tax saved at 12%)"
+     ]
+    ]
+   },
+   "values": [
+    38336,
+    35930,
+    48015,
+    44979
+   ]
+  },
+  {
+   "type": "flow",
+   "zh": {
+    "title": "伙食津貼 3,000 元與勞退自提 6% 合規節稅順序",
+    "items": [
+     [
+      "步驟一：伙食費 3,000 元免所得稅",
+      "每月 3,000 元不計入個人薪資所得，但仍算勞健保工資"
+     ],
+     [
+      "步驟二：勞退自提最高 6% 遞延",
+      "依 40,100 元或 50,600 元級距計提，年降課稅所得"
+     ],
+     [
+      "步驟三：確認級距無以多報少",
+      "月薪 40,000 元應報 40,100 元，50,000 元就保報 50,600 元"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Compliant Tax-Saving Order: NT$3,000 Meal + 6% Pension",
+    "items": [
+     [
+      "First: NT$3,000 meal tax-free",
+      "NT$3,000/month is exempt from income tax, yet still counted in LI/NHI wages"
+     ],
+     [
+      "Second: Up to 6% voluntary pension",
+      "Calculated on NT$40,100 or NT$50,600 tier to cut taxable income"
+     ],
+     [
+      "Third: Verify no underreporting",
+      "NT$40,000 maps to NT$40,100; NT$50,000 maps to NT$50,600 for EI"
+     ]
+    ]
+   }
+  }
+ ]
+}

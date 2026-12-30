@@ -1,0 +1,95 @@
+{
+ "source": "9b4a1d4ccc18e312",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "白領來台工作與居留流程",
+    "items": [
+     [
+      "工作許可",
+      "雇主線上申請，效期最長 3 年"
+     ],
+     [
+      "居留簽證",
+      "剩餘聘期滿 6 個月辦簽證"
+     ],
+     [
+      "申領 ARC",
+      "入境翌日起 30 日內辦證"
+     ],
+     [
+      "異動與轉職",
+      "搬家 30 日變更、離職 3 日通報"
+     ]
+    ]
+   },
+   "en": {
+    "title": "White-collar work and ARC flow",
+    "items": [
+     [
+      "Work permit",
+      "Employer files online, max 3 years"
+     ],
+     [
+      "Resident visa",
+      "Needs 6+ months remaining permit"
+     ],
+     [
+      "Get ARC",
+      "Apply within 30 days after entry"
+     ],
+     [
+      "Updates & exit",
+      "30-day address update, 3-day notice"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "compare",
+   "zh": {
+    "title": "ARC 規費與延長期限對照",
+    "items": [
+     [
+      "一般 ARC 年費",
+      "1,000 元"
+     ],
+     [
+      "免簽／停留轉居留加收",
+      "2,200 元"
+     ],
+     [
+      "永久居留證規費",
+      "10,000 元"
+     ],
+     [
+      "專業人才覓職延長上限",
+      "1 年（6 個月可延 1 次）"
+     ]
+    ]
+   },
+   "en": {
+    "title": "ARC fees and extension limits",
+    "items": [
+     [
+      "Standard ARC annual fee",
+      "NT$1,000"
+     ],
+     [
+      "Visa-exempt / visitor surcharge",
+      "NT$2,200"
+     ],
+     [
+      "APRC application fee",
+      "NT$10,000"
+     ],
+     [
+      "Professional job-seeking cap",
+      "1 year (6 months, 1 renewal)"
+     ]
+    ]
+   }
+  }
+ ]
+}

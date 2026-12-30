@@ -1,0 +1,194 @@
+{
+ "slug": "usa-global-entry-mpc-arrival",
+ "title": "美國入境免排隊實測：台灣人申請 Global Entry 流程與免費 MPC App 通關比較",
+ "description": "比較台灣護照持有人申請付費 Global Entry（含 TSA PreCheck 與良民證步驟）與免費 CBP Mobile Passport Control（MPC）App 快速通關資格、有效時間與機場覆蓋率。",
+ "region": "美國",
+ "topic": "entry",
+ "checked": "2026-12-30",
+ "summary": [
+  "台灣是美國「全球入境計畫（Global Entry）」正式夥伴國，年滿 18 歲成人申請費為 120 美元（效期 5 年），父母若已核准或審查中，18 歲以下未成年人免申請費（0 美元）；台灣申請人必先向台灣警政單位取得 12 個月內核發的「警察刑事紀錄證明（良民證）」，否則案件不會受理。",
+  "Global Entry 獲准後自動附帶美國國內線 TSA PreCheck 快速安檢資格，台灣成員不會收到實體卡片，須於訂位時填入 PASSID 會員編號；面試可於飛抵美國時免預約使用「抵達時面試（EoA）」完成。",
+  "若不想花 120 美元或偶爾赴美，曾持有效 ESTA 入境美國過的免簽回訪旅客（Returning VWP travelers），可免費使用 CBP 官方 Mobile Passport Control（MPC）App 走專屬通道，單一裝置最多可一次為 12 位同行家人親友送出申報。",
+  "截至 2026 年，MPC 已覆蓋 64 個據點（含 38 座美國國際機場、15 個境外預先清關點與 2026 年新增的陸路邊境及通用航空站），送出後於航空口岸有效 4 小時、陸路口岸有效 8 小時，但不包含 TSA PreCheck。"
+ ],
+ "sections": [
+  {
+   "heading": "台灣人申請 Global Entry 五步驟：良民證前置條件是關鍵",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "美國海關及邊境保衛局（CBP）規定，台灣護照持有人申請 Global Entry（GE）前，必須先向台灣當地警察局申請「警察刑事紀錄證明書」（良民證），再至 Trusted Traveler Programs（TTP）網站填表繳費。若未先取得良民證就送件，申請將不會被處理；該證明須在提交 GE 申請日前 12 個月內核發，並將文件編號填入線上表單。",
+     "sources": [
+      "cbp-ge-tw",
+      "cbp-ge-elig"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "申請台灣良民證：準備身分證與護照向各縣市警局外事科或線上預約申辦，取得 12 個月內有效之英文版警察刑事紀錄證明書編號。",
+      "註冊 TTP 帳號並繳費 120 美元：透過 Login.gov 登入 TTP 官網提交 Global Entry 申請、填入良民證編號並繳交 120 美元不可退還之規費（18 歲以下未成年人若父母或法定監護人已加入或申請審核中，規費為 0 美元）。",
+      "等待審查至 Conditionally Approved：美方與台方完成背景查核後，TTP 儀表板會更新為有條件核准（Conditionally Approved）。",
+      "完成面試（推薦使用 EoA 抵達時面試）：可線上預約美國或境外 Global Entry 面試中心，或於下次搭機抵達參與 Enrollment on Arrival（EoA）的美國機場時直接排 EoA 櫃檯免預約面試，須攜帶有效護照及載有現居地址的附照證件（如駕照或地址證明文件；未成年人免附居住證明）。",
+      "啟用 5 年會籍與 TSA PreCheck：面試通過後效期立即生效 5 年，到期前 364 天內可申請續期（須重新申請良民證）；在航空訂位填入會員編號（PASSID）即可享有美國國內線 TSA PreCheck，但台灣成員不發給實體 GE 卡。"
+     ],
+     "ordered": true,
+     "sources": [
+      "cbp-ge-tw",
+      "cbp-ttp-faq",
+      "cbp-ge-elig"
+     ]
+    },
+    {
+     "type": "warn",
+     "text": "取得 Global Entry 仍須持有效台灣護照與核准的 ESTA 或美國簽證才能入境；若更換新簽證或改名，須親自前往 Global Entry 面試中心更新資料（免預約），僅換發新護照則可直接在 TTP 網站更新。",
+     "sources": [
+      "cbp-ge-tw"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "免費替代方案：CBP Mobile Passport Control（MPC）App 怎麼用？",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "若不想支付 120 美元申請費或來不及排面試，CBP 提供的免費官方 App「Mobile Passport Control（MPC）」已支援符合資格的免簽證計畫回訪旅客（Returning Visa Waiver Program travelers with approved ESTA），包含曾持 ESTA 成功入境過美國的台灣旅客。目前 MPC 覆蓋全球 64 個口岸（含 38 座美國國際機場、15 個境外預先清關機場、4 座陸路邊境、4 座海港與 3 個離境點），並於 2026 年 4 月 20 日與 9 月 28 日陸續擴展至陸路行人關口與通用航空設施。",
+     "sources": [
+      "cbp-mpc"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "行前下載掃描：出發前下載 Apple 或 Android 版 CBP MPC App，掃描護照資料頁並建立個人檔案（單一手機最多可合併加入 12 位同行旅客一起報關）。",
+      "落地或抵達前送出申報：最早可於班機降落前 4 小時內（或陸路口岸抵達前 8 小時內）自拍大頭照並回答電子海關申報問題。",
+      "走 MPC 專屬通道：下機後持護照走向標示「MPC」的專屬通道，向海關官員出示手機回執與護照完成最終拍照及查驗，免填紙本申報單。"
+     ],
+     "ordered": true,
+     "sources": [
+      "cbp-mpc"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Global Entry vs MPC 快速通關完整比較表",
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "比較項目",
+      "Global Entry（GE）",
+      "Mobile Passport Control（MPC）"
+     ],
+     "rows": [
+      [
+       "官方規費與效期",
+       "成人 120 美元／5 年（18 歲以下符合條件 0 美元）",
+       "0 美元（完全免費、無會籍期限）"
+      ],
+      [
+       "事前申請與背景審查",
+       "須申請良民證、TTP 線上審查與按指紋面試",
+       "免事前申請、免背景審查、免壓指紋"
+      ],
+      [
+       "台灣免簽旅客資格",
+       "持台灣晶片護照＋有效 ESTA 或美簽（含首次赴美）",
+       "須為「回訪免簽旅客」（已核准 ESTA 且曾入境過美國）"
+      ],
+      [
+       "同行人數與 App 效期",
+       "每人皆須各自具備會員資格（含兒童）",
+       "單次送出最多 12 人；空路有效 4 小時、陸路 8 小時"
+      ],
+      [
+       "是否含 TSA PreCheck",
+       "包含（訂位填入 PASSID 即可走國內線快速安檢）",
+       "不包含（TSA PreCheck 另申請約 85 美元以下／5 年）"
+      ]
+     ],
+     "sources": [
+      "cbp-ge-tw",
+      "cbp-ttp-faq",
+      "cbp-mpc"
+     ]
+    }
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "第一次持 ESTA 去美國可以用免費的 MPC App 嗎？",
+   "a": "依 CBP MPC 官方規定，免簽證計畫（VWP）旅客僅限「回訪旅客（returning Visa Waiver Program travelers）」使用，也就是必須曾持有效 ESTA 入境過美國並已錄存生物特徵者；若是人生首次使用 ESTA 入境美國，請走一般訪客查驗櫃檯。",
+   "sources": [
+    "cbp-mpc"
+   ]
+  },
+  {
+   "q": "帶未滿 18 歲的台灣小孩申請 Global Entry 要另外付 120 美元嗎？",
+   "a": "自 2024 年 10 月 1 日起 CBP 實施新費率，只要父母或法定監護人已是 Global Entry 會員，或已送出申請且狀態為待審核／有條件核准，未滿 18 歲（17 歲及以下）的子女申請費皆為 0 美元免費；但兒童本人仍須經父母同意、獨立建檔並親自出席面試。",
+   "sources": [
+    "cbp-ttp-faq",
+    "cbp-ge-elig"
+   ]
+  },
+  {
+   "q": "Global Entry 審核還沒通過，可以先改用 MPC 通關嗎？",
+   "a": "可以。CBP 明確建議，在等待 Global Entry 審核或面試排程期間，只要符合 MPC 資格（例如持有效 ESTA 的回訪免簽旅客），即可先免費使用 MPC App 縮短入境排隊時間；兩者不衝突。",
+   "sources": [
+    "cbp-mpc"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "cbp-ge-tw",
+   "name": "美國海關及邊境保衛局（CBP：台灣護照持有者申請 Global Entry 說明）",
+   "url": "https://www.cbp.gov/travel/trusted-traveler-programs/global-entry/international-arrangements/taiwan",
+   "official": true,
+   "quotes": [
+    "In order to apply for Global Entry, passport holders of Taiwan must first obtain a Police Criminal Record Certificate from their local Taiwan Police Department.",
+    "The certificate must be issued within 12 months of submitting your Global Entry Application.",
+    "Membership in the Global Entry program lasts for five years."
+   ]
+  },
+  {
+   "id": "cbp-ge-elig",
+   "name": "美國海關及邊境保衛局（CBP：Global Entry 申請資格與未成年規定）",
+   "url": "https://www.cbp.gov/travel/trusted-traveler-programs/global-entry/eligibility",
+   "official": true,
+   "quotes": [
+    "Pay a $120 non-refundable application fee, the only exception is for minors (under 18) with a legal guardian enrolled in the program or in pending status the fee for the minor is waived; and"
+   ]
+  },
+  {
+   "id": "cbp-ttp-faq",
+   "name": "美國海關及邊境保衛局（CBP：Trusted Traveler Program 常見問答）",
+   "url": "https://www.cbp.gov/travel/trusted-traveler-programs/frequently-asked-questions",
+   "official": true,
+   "quotes": [
+    "Minor Children 17 years or younger are free if their parent or legal guardian is an enrolled member or have submitted a Trusted Traveler Program application.",
+    "The new fee, and fee exemption for applicants under 18 years of age, will only be applied to applications received on or after October 1, 2024."
+   ]
+  },
+  {
+   "id": "cbp-mpc",
+   "name": "美國海關及邊境保衛局（CBP：Mobile Passport Control 官方說明）",
+   "url": "https://www.cbp.gov/travel/us-citizens/mobile-passport-control",
+   "official": true,
+   "quotes": [
+    "MPC is currently available at the following 64 sites, including 38 U.S. International Airports, 15 Preclearance locations, 4 land border ports of entry, 4 seaports of entry and 3 departure locations:",
+    "Your submission is active for 4 hours for the air environment and 8 hours for the land environment.",
+    "If you are traveling with a group, you can add up to 12 people to a submission from one device.",
+    "Available to U.S. citizens, U.S. lawful permanent residents, Canadian B1/B2 citizen visitors and returning Visa Waiver Program travelers with approved ESTA"
+   ]
+  }
+ ],
+ "related": [
+  "usa-esta",
+  "usa-cbp-food-tcm-declaration",
+  "taiwan-egate"
+ ]
+}

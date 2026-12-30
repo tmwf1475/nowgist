@@ -1,0 +1,259 @@
+{
+ "slug": "korea-tmoney-climate-card-wowpass",
+ "title": "首爾交通卡怎麼選？T-money、氣候同行卡（Climate Card）與 WOWPASS 費用回本試算",
+ "description": "首爾旅遊交通卡怎麼挑？整理 T-money、氣候同行卡短期券（1/2/3/5/7 日）與 WOWPASS 售價、儲值限制、退款手續費與 2026 年 9 月轉型後的適用路線及回本趟數。",
+ "region": "韓國",
+ "topic": "transport",
+ "checked": "2026-12-30",
+ "summary": [
+  "2026 年 9 月起首爾月票型氣候同行卡已整併轉型為居民適用的「Climate Pass（Everyone's Card）」，但外國旅客常用的短期券（1 日 5,000、2 日 8,000、3 日 10,000、5 日 15,000、7 日 20,000 韓元）繼續販售，10 月 1 日起路線限縮為首爾市內與仁川機場下車。",
+  "首爾地鐵成人刷卡單趟基本車資為 1,550 韓元（公車 1,400 韓元），短期氣候同行卡不含 3,000 韓元空卡成本時，1 日券搭 4 趟地鐵即回本，3 日券需搭 7 趟以上；跨市（京畿道、水原等）或頻繁換乘公車地鐵享轉乘優惠者，用 T-money 更彈性。",
+  "T-money 空卡費不退，便利商店退款手續費每筆 500 韓元（GS25 限 20,000 韓元以下、7-Eleven 限 20,000 韓元以內、CU 與 emart24 限 30,000 韓元以內）；WOWPASS 整合外幣換匯消費卡與獨立的 T-money 交通餘額，機台提領韓元現金每次上限 100,000 韓元且收 1,000 韓元手續費。"
+ ],
+ "sections": [
+  {
+   "heading": "2026 年最新制度：氣候同行卡月票退場，旅客短期券仍可用",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "首爾市政府於 2026 年 9 月 1 日將原本的 30 日月票型氣候同行卡（Climate Card）與全國性的 Everyone's Card（K-Pass）整併推出「Climate Pass」；既有預付型 30 日卡已於 8 月 31 日停止儲值，後付卡則於 10 月 1 日轉為一般交通卡。由於新制須具備韓國居民或外國人登錄證號碼才能申辦，一般短期觀光客仍可購買「氣候同行卡短期券（1、2、3、5、7 日券）」。",
+     "sources": [
+      "seoul-climate-news"
+     ]
+    },
+    {
+     "type": "warn",
+     "text": "自 2026 年 10 月 1 日起，氣候同行卡短期券適用範圍調整為首爾市內（含金浦機場站），以及於首爾內上車並於仁川國際機場 T1／T2 下車；原適用之金浦、高陽、果川、九里、城南、河南與南楊州等京畿道區間已移出範圍，且自仁川機場進站上車、新盆唐線、京畿／仁川／廣域公車仍不適用，也不含首爾公共自行車 Ttareungi。",
+     "sources": [
+      "seoul-climate-news",
+      "seoul-climate-archive"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "T-money、氣候同行卡短期券、WOWPASS 規格與退款比較",
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "比較項目",
+      "T-money 交通卡",
+      "氣候同行卡短期券",
+      "WOWPASS 卡"
+     ],
+     "rows": [
+      [
+       "空卡售價",
+       "約 3,000–5,000 韓元（不退費）",
+       "空卡 3,000 韓元＋指定天數券（不退卡費）",
+       "約 5,000 韓元（機場套組約 5,500 韓元）"
+      ],
+      [
+       "儲值與幣別",
+       "韓元現金儲值，單卡上限 500,000 韓元",
+       "地鐵站儲值機購買 1/2/3/5/7 日券（限當日啟用）",
+       "機台支援 16 種外幣或 App 刷卡儲值；T-money 交通額度須另行儲值"
+      ],
+      [
+       "使用範圍",
+       "全韓國地鐵、公車、計程車與超商",
+       "首爾市內地鐵、首爾牌照市內／社區公車（仁川機場僅限下車）",
+       "韓國實體商店 IC 卡消費＋內建 T-money 全國搭車"
+      ],
+      [
+       "餘額退費規定",
+       "扣 500 韓元手續費；CU／emart24 退 30,000 韓元以內、GS25／7-Eleven 限 20,000 韓元內",
+       "短期券售出啟用後不退剩餘天數費用",
+       "WOWPASS 餘額可於機台提領現金（單次上限 100,000 韓元、手續費 1,000 韓元）；T-money 餘額須依超商規定退費"
+      ]
+     ],
+     "sources": [
+      "visitkorea-cards",
+      "seoul-climate-archive",
+      "tmoney-refund",
+      "wowpass"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "若同時持有兩張餘額未滿 20,000 韓元的 T-money 卡，可至首爾地鐵顧客服務中心、GS25 或 Tmoney Town 免費合併餘額再辦理退款，就能只被扣一次 500 韓元手續費；餘額超過 30,000 韓元則須前往地鐵顧客服務中心或 Tmoney 總部辦理。",
+     "sources": [
+      "tmoney-refund"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "氣候同行卡短期券售價與 2026 回本趟數試算",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "首爾地鐵成人交通卡基本單程票價為 1,550 韓元（現金單程 1,650 韓元），首爾市內公車成人基本車資為 1,400 韓元。下表以地鐵基本車資 1,550 韓元計算，分別列出「僅計入票券儲值費」與「計入 3,000 韓元空卡費」的回本最低搭乘次數：",
+     "sources": [
+      "seoul-subway",
+      "seoul-climate-archive"
+     ]
+    },
+    {
+     "type": "table",
+     "head": [
+      "短期券方案",
+      "儲值券價格",
+      "僅計券價回本地鐵趟數",
+      "含 3,000 韓元空卡回本趟數"
+     ],
+     "rows": [
+      [
+       "1 日券",
+       "5,000 韓元",
+       "4 趟（1 天內）",
+       "6 趟（合計 8,000 韓元）"
+      ],
+      [
+       "2 日券",
+       "8,000 韓元",
+       "6 趟（平均每天 3 趟）",
+       "8 趟（合計 11,000 韓元）"
+      ],
+      [
+       "3 日券",
+       "10,000 韓元",
+       "7 趟（平均每天約 2.3 趟）",
+       "9 趟（合計 13,000 韓元）"
+      ],
+      [
+       "5 日券",
+       "15,000 韓元",
+       "10 趟（平均每天 2 趟）",
+       "12 趟（合計 18,000 韓元）"
+      ],
+      [
+       "7 日券",
+       "20,000 韓元",
+       "13 趟（平均每天約 1.9 趟）",
+       "15 趟（合計 23,000 韓元）"
+      ]
+     ],
+     "sources": [
+      "seoul-climate-archive",
+      "seoul-climate-news",
+      "seoul-subway"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "選氣候同行卡短期券：停留 3 至 7 天、行程集中在首爾市區（弘大、明洞、聖水、江南、漢南洞等），且每天搭車達 3 趟以上時最划算，回程搭機場鐵道普通車直達仁川機場 T1／T2 也可使用。",
+      "選 T-money 或 WOWPASS：行程會前往釜山、水原、坡州或愛寶樂園等首爾外區域，或搭乘新盆唐線、機場快線直達列車、計程車與頻繁使用超商小額付款，以 T-money 配合轉乘優惠反而更省且無須換卡。"
+     ],
+     "sources": [
+      "seoul-climate-news",
+      "visitkorea-cards",
+      "wowpass"
+     ]
+    }
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "氣候同行卡短期券可以在仁川機場入境時就買並直接搭機場鐵道進首爾嗎？",
+   "a": "不能用氣候同行卡從仁川機場進站上車。官方規定短期券於仁川國際機場 T1 與 T2 僅支援「出站下車」，若從仁川機場出發前往首爾市區，須另購單程票或刷 T-money／WOWPASS，抵達首爾市區後再啟用氣候同行卡；但金浦機場站自 2026 年 10 月 1 日起已納入首爾範圍可直接使用。",
+   "sources": [
+    "seoul-climate-news",
+    "seoul-climate-archive"
+   ]
+  },
+  {
+   "q": "氣候同行卡短期券的「1 日」是算 24 小時，還是到當天末班車？",
+   "a": "依首爾市政府規定，短期券從儲值啟用當日起算至該期間最後一天的末班車為止，並非從刷卡起計 24 小時，且無法提前預先儲值未來日期的方案；建議實際開始跑首爾市區行程當天早上再到地鐵站儲值機加值啟用。",
+   "sources": [
+    "seoul-climate-archive"
+   ]
+  },
+  {
+   "q": "WOWPASS 儲值外幣後，為什麼還是不能直接感應搭地鐵？",
+   "a": "WOWPASS 卡內分為「消費扣款餘額」與「T-money 交通餘額」兩個獨立錢包，不能共用。即使已在機台存入外幣或透過 App 儲值 WOWPASS 餘額，首次搭地鐵或公車前仍須使用韓元現金在地鐵站儲值機或超商幫卡內的 T-money 交通餘額加值。",
+   "sources": [
+    "wowpass"
+   ]
+  },
+  {
+   "q": "離開韓國前 T-money 剩不到 30,000 韓元，去哪家便利商店退費最方便？",
+   "a": "只要持實體 T-money 卡到 CU 或 emart24 即可退款至 30,000 韓元以下（GS25 限未滿 20,000 韓元、7-Eleven 限 20,000 韓元以內），店員會從餘額扣除 500 韓元手續費後退還韓元現金，但空卡本身購買費用不退；若只剩幾百韓元，建議直接在超商買零食花完最划算。",
+   "sources": [
+    "tmoney-refund"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "seoul-climate-news",
+   "name": "首爾市政府（2026 年 9 月 Climate Pass 轉型與短期券公告）",
+   "url": "https://english.seoul.go.kr/smg-steps-up-outreach-ahead-of-climate-pass-launch-on-september-1-encouraging-early-card-conversion/",
+   "official": true,
+   "quotes": [
+    "If you have a prepaid 30-day Climate Card, you can recharge it through August 31. Any pass recharged by then can be used through September 29, the final day of its validity period.",
+    "However, Climate Card short-term passes (1-, 2-, 3-, 5-, and 7-day passes) will continue to be available.",
+    "Going forward, the short-term passes will be valid for travel within Seoul and for trips ending at Incheon International Airport. The existing service areas of Gimpo, Goyang, Gwacheon, Guri, Seongnam, Hanam, and Namyangju will no longer be included.*The updated service areas for the Climate Card short-term pass takes effect on October 1, allowing the pass to be used at Gimpo Airport Station in Seoul.",
+    "Only foreigners with a Foreign Resident Registration Number can sign up."
+   ]
+  },
+  {
+   "id": "seoul-climate-archive",
+   "name": "首爾市政府政策檔案（Climate Card 短期券價格與適用路線）",
+   "url": "https://english.seoul.go.kr/seoul-policy-archive/climate-card/",
+   "official": true,
+   "quotes": [
+    "Available in 5 types: (1, 2, 3, 5, and 7-day passes)",
+    "Not valid on the Shinbundang Line, buses licensed outside of Seoul, or metropolitan express buses",
+    "AREX (Incheon Int’l Airport T1 to T2) (* However, boarding is not valid at these stations.)"
+   ]
+  },
+  {
+   "id": "seoul-subway",
+   "name": "首爾市政府地鐵票價資訊（2026 修訂版指南）",
+   "url": "https://english.seoul.go.kr/policy/transportation/modes-of-transport/subway/",
+   "official": true,
+   "quotes": [
+    "Fare hike from ₩1,250 to ₩1,400 effective as of Sat, Oct. 7."
+   ]
+  },
+  {
+   "id": "tmoney-refund",
+   "name": "Tmoney 官方指南（實體卡餘額退款地點與手續費說明）",
+   "url": "https://blog.tmoney.co.kr/en/tmoney-guide/tmoney-refund",
+   "official": true,
+   "quotes": [
+    "Fee: Each refund costs KRW 500, taken from your balance.Card price: The price you paid for the card itself is not refundable.Up to KRW 20,000: Any of the major convenience stores (GS25, 7-Eleven, CU, emart24).Up to KRW 30,000: CU or emart24.",
+    "Condition: The card you are moving money from must have less than KRW 20,000."
+   ]
+  },
+  {
+   "id": "wowpass",
+   "name": "WOWPASS 官方英語指南",
+   "url": "https://www.wowpass.io/en",
+   "official": true,
+   "quotes": [
+    "Cash top up supports 16 currencies, Mobile top-up with International Cards & e-walletsMastercard, JCB, VISA(Paypal) supported",
+    "Withdraw cash from machines anytime. Max 100k KRW per withdrawal, as frequently as needed. (1,000 KRW fee per withdrawal)"
+   ]
+  },
+  {
+   "id": "visitkorea-cards",
+   "name": "韓國觀光公社 VISITKOREA（韓國交通卡指南）",
+   "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=140663",
+   "official": true,
+   "quotes": [
+    "Tmoney cards can be reloaded at subway ticket machines up to 500,000 won."
+   ]
+  }
+ ],
+ "related": [
+  "korea-transport-card",
+  "korea-ktx-korail-pass-seat-reservation",
+  "korea-e-arrival",
+  "korea-customs"
+ ]
+}

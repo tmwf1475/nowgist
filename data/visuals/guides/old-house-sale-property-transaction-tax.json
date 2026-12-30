@@ -1,0 +1,99 @@
+{
+ "source": "dae4abf7669be060",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "2015 年底前買入房屋舊制報稅順序",
+    "items": [
+     [
+      "1. 確認取得日",
+      "2015 年 12 月 31 日前取得屬舊制，過戶次年 5 月併綜所稅報"
+     ],
+     [
+      "2. 優先核實計算",
+      "有買賣合約及單據須減除成本費用，不可自選較低設算"
+     ],
+     [
+      "3. 無成本依標準設算",
+      "達豪宅或單坪門檻按房地總價占比 20%；未達則依各區現值比率"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Old-system tax filing order for homes bought in 2015 or earlier",
+    "items": [
+     [
+      "1. Verify acquisition date",
+      "Acquired by December 31, 2015 uses old system; file in May next year"
+     ],
+     [
+      "2. Actual calculation first",
+      "With contracts and receipts, must deduct actual costs—no optional preset"
+     ],
+     [
+      "3. Presumptive fallback",
+      "High-price/per-ping hits 20% house-share formula; others use area ratios"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "compare",
+   "zh": {
+    "title": "114 年度舊制高總價／單坪 20% 設算門檻",
+    "items": [
+     [
+      "臺北市",
+      "總價 6,000 萬元以上，或不含車位每坪 120 萬元以上"
+     ],
+     [
+      "新北市",
+      "總價 4,000 萬元以上，或不含車位每坪 75 萬元以上"
+     ],
+     [
+      "桃竹中南高五都及新竹",
+      "總價 3,000 萬元以上，或不含車位每坪 50 萬元以上"
+     ],
+     [
+      "其他縣市地區",
+      "總價 2,200 萬元以上，或不含車位每坪 35 萬元以上"
+     ]
+    ],
+    "values": [
+     6000,
+     4000,
+     3000,
+     2200
+    ]
+   },
+   "en": {
+    "title": "2025 (ROC 114) luxury 20% presumptive thresholds",
+    "items": [
+     [
+      "Taipei City",
+      "NT$60,000,000+ total price, or NT$1,200,000+/ping excl. parking"
+     ],
+     [
+      "New Taipei City",
+      "NT$40,000,000+ total price, or NT$750,000+/ping excl. parking"
+     ],
+     [
+      "Taoyuan, Hsinchu, Taichung, Tainan, Kaohsiung",
+      "NT$30,000,000+ total price, or NT$500,000+/ping excl. parking"
+     ],
+     [
+      "Other counties/cities",
+      "NT$22,000,000+ total price, or NT$350,000+/ping excl. parking"
+     ]
+    ],
+    "values": [
+     6000,
+     4000,
+     3000,
+     2200
+    ]
+   }
+  }
+ ]
+}

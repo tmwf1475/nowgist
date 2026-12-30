@@ -1,0 +1,83 @@
+{
+ "source": "1076254824c875f0",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "早期療育每月合併補助上限",
+    "items": [
+     [
+      "一般戶（含中低收入戶）",
+      "交通費＋自費訓練合計最高 4,000 元／月"
+     ],
+     [
+      "低收入戶",
+      "交通費＋自費訓練合計最高 6,000 元／月"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Early Intervention Monthly Combined Caps",
+    "items": [
+     [
+      "General / Lower-middle",
+      "Up to NT$4,000 / mo (transport + therapy)"
+     ],
+     [
+      "Low-income household",
+      "Up to NT$6,000 / mo (transport + therapy)"
+     ]
+    ]
+   },
+   "values": [
+    4000,
+    6000
+   ]
+  },
+  {
+   "type": "flow",
+   "zh": {
+    "title": "早療評估與補助申請 4 步驟",
+    "items": [
+     [
+      "1. 發展篩檢轉介",
+      "未滿 7 歲 6 次篩檢發現疑似異常，開立轉介評估"
+     ],
+     [
+      "2. 聯評中心評估",
+      "全國 88 家聯評中心開立報告書（或 1 年內診斷書）"
+     ],
+     [
+      "3. 確認通報建檔",
+      "洽 36 處通報轉介中心與 58 處個管中心完成通報"
+     ],
+     [
+      "4. 核章收據申報",
+      "次月起 3 個月內或按季 1–15 日檢附核章單據申請"
+     ]
+    ]
+   },
+   "en": {
+    "title": "4 Steps to Early Intervention Diagnosis & Subsidy",
+    "items": [
+     [
+      "1. Screening referral",
+      "6 screenings under age 7 flag suspected delays for referral"
+     ],
+     [
+      "2. Joint Evaluation",
+      "88 centers issue comprehensive reports (or 1-year certificate)"
+     ],
+     [
+      "3. Referral filing",
+      "Register with 36 referral centers and 58 case centers"
+     ],
+     [
+      "4. Stamped claim",
+      "File stamped logs/receipts within 3 months or quarterly (1–15)"
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "source": "ef7a9764ceffda7d",
+ "visuals": [
+  {
+   "type": "timeline",
+   "zh": {
+    "title": "新加坡 SGAC 送出與通關時間軸",
+    "items": [
+     [
+      "抵達前 3 天內（含當天）",
+      "於 ICA 官網或 MyICA App 免費送出 SGAC（例如 6/30 入境最早 6/28 可填）"
+     ],
+     [
+      "出發前若改期或生病",
+      "記錄過期前用 Update SGAC 或 Edit 更新資料"
+     ],
+     [
+      "抵星機場或陸路關卡",
+      "6 歲以上免事前註冊直接走自動通道；帶 6 歲以下兒童（最多 4 人）走 SAL"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Singapore SGAC & clearance timeline",
+    "items": [
+     [
+      "Within 3 days before arrival",
+      "Submit SGAC free via ICA e-Service or MyICA (e.g., June 28 for June 30 arrival)"
+     ],
+     [
+      "If plans or health change",
+      "Update via Update SGAC or Edit before the record expires"
+     ],
+     [
+      "At Singapore checkpoints",
+      "Ages 6+ use automated lanes with no prior enrolment; families under 6 (up to 4) use SAL"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "compare",
+   "zh": {
+    "title": "SGAC 兩種申報模式人數上限",
+    "items": [
+     [
+      "個人申報（Individual）",
+      "1 人，單次最多填報 3 趟入境行程"
+     ],
+     [
+      "團體申報（Group）",
+      "最多 10 人同組，限同一趟行程且須同為訪客或居民"
+     ]
+    ]
+   },
+   "en": {
+    "title": "SGAC submission caps by mode",
+    "items": [
+     [
+      "Individual submission",
+      "1 traveler, up to 3 trips per submission"
+     ],
+     [
+      "Group submission",
+      "Up to 10 people on 1 trip, same residency type only"
+     ]
+    ]
+   },
+   "values": [
+    3,
+    10
+   ]
+  }
+ ]
+}

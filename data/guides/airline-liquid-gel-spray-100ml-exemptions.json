@@ -1,0 +1,214 @@
+{
+ "slug": "airline-liquid-gel-spray-100ml-exemptions",
+ "title": "100ml 液體隨身攜帶豁免清單：處方藥水、嬰兒食品與免稅店防拆封袋規定",
+ "description": "搭機隨身液體、膠狀與噴霧（LAGs）100ml 原則與豁免完整整理：處方藥水、隱形眼鏡藥水與嬰兒奶水副食品申報可豁免；轉機免稅品防拆封袋（STEB）在美國限 48 小時收據、台灣轉機則禁止攜帶逾 100ml 免稅液體。",
+ "region": "行李規定",
+ "topic": "customs",
+ "checked": "2026-12-30",
+ "summary": [
+  "國際線隨身液體、膠狀與噴霧（LAGs）以「容器標示容量」100ml（3.4oz）為限，即使 120ml 瓶身只剩一半也不可帶進客艙；全部須裝入每人 1 個、1 公升（約 20×20 公分）內可完全密封的透明夾鏈袋。",
+  "「醫療所需液體（含處方藥水、胰島素、隱形眼鏡保養液與藥用保冷劑）」以及「嬰兒奶水與副食品」享 100ml 豁免，安檢時主動取出並向檢查人員申報即可攜帶航程所需份量。",
+  "「果醬、泡菜、辣醬、牙膏、刮鬍泡、定型噴霧」均計入 LAGs 液體規範；固體藥物與非液態食品不計，而託運之非放射性噴霧罐每瓶限 0.5 公升、每人總量限 2 公升。",
+  "機場免稅店購買的酒類或化妝品若超過 100ml 且後續仍須轉機過安檢，必須密封於完整防拆封袋（STEB）並附購買收據；美國 TSA 限 48 小時內購買，但台灣航警局規定過境／轉機國際線旅客不得隨身攜帶超過 100ml 的免稅液體。"
+ ],
+ "sections": [
+  {
+   "heading": "基本原則：為什麼 120ml 剩一半也不行？",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "多數旅客誤以為只要液體總量沒超過 100ml 就能帶上機，但台灣航空警察局與日本國土交通省皆明文以「容器本身標示之容積」為準：只要瓶身標示超過 100ml（如 120ml），就算裡面只剩幾滴也不可隨身攜帶。固體標示改看克數時，日本與韓國等安檢多採 1g＝1ml 換算（例如 90g 凝膠可視同 90ml）。所有非豁免容器必須裝入單一 1 公升以下、可重複密封的無色透明塑膠袋（長寬約 20×20 公分）且能完整拉上拉鍊，每人限帶 1 袋。",
+     "sources": [
+      "apb",
+      "mlit-faq",
+      "uk-liq"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "四大隨身豁免項目與非豁免對照表",
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "物品類別",
+      "是否豁免 100ml",
+      "安檢與攜帶條件"
+     ],
+     "rows": [
+      [
+       "處方藥水、藥膏與隱形眼鏡藥水",
+       "可豁免（航程必需量）",
+       "免裝入 1 公升透明袋，安檢時主動取出並口頭或附處方／藥袋說明申報"
+      ],
+      [
+       "嬰兒牛奶、母乳與副食品",
+       "可豁免（旅程必需量）",
+       "主動申報單獨受檢；英國機場限單瓶母乳 2,000ml 以下且禁冷凍結冰狀態隨身"
+      ],
+      [
+       "醫療／母乳用保冷劑或冰袋",
+       "隨藥品或奶品可豁免",
+       "日本須連同需冷藏之處方藥一併作為「醫藥品」申報；一般食品保冷劑超過 100g 仍禁止手提"
+      ],
+      [
+       "特殊飲食需求液體",
+       "可豁免（視各國機場）",
+       "英國機場允許因特殊飲食需要攜帶最高 2 公升液體；申報時應說明用途"
+      ],
+      [
+       "泡菜、辣椒醬、蜂蜜、果醬、牙膏",
+       "不可豁免",
+       "皆視同液體或膠狀物，隨身僅能裝 100ml 以下容器並入袋，建議放託運行李"
+      ],
+      [
+       "壓縮噴霧罐（防曬、定型、止汗噴霧）",
+       "不可豁免",
+       "隨身限 100ml 以下；放託運亦須遵守單瓶 500ml（0.5kg）以下、每人合計 2 公升（2kg）內"
+      ]
+     ],
+     "sources": [
+      "apb",
+      "mlit-faq",
+      "uk-liq",
+      "caa-dg",
+      "icn-liq"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "免稅店液體與防拆封袋（STEB）的轉機地雷",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "在機場管制區免稅店購買超過 100ml 的酒類、香水或保養品，若是直飛目的地可直接提上機；但一旦行程包含中轉並須再次通過轉機機場安檢，能否繼續隨身攜帶取決於該國是否承認防拆封袋（STEB，Security Tamper-Evident Bag）及收據規範。",
+     "sources": [
+      "mlit-steb",
+      "tsa-lags",
+      "apb"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "日本／英國／歐盟承認 STEB 機場：購買時須由店員放入專用防拆封袋並將收據封入袋內明顯處，抵達最終目的地前絕對不可拆封；一旦袋口出現開封痕跡即無法通過轉機安檢。",
+      "美國（TSA）轉機規定：國外購入帶入美國轉機的免稅液體，須封於完整透明 STEB 內、未見拆封跡象，且附有 48 小時內購買之原始收據；即使合規仍須通過單獨儀器檢查，TSA 亦建議若可託運仍先託運較保險。",
+      "台灣機場（桃園／松山等）過境轉機：內政部警政署航空警察局公告明確規範，於我國境內過境、轉機之國際線旅客，所攜帶之 LAGs 單一容器容積超過 100 毫升者（含免稅商品），不得隨身攜帶上機，買免稅酒水經台灣轉機時務必留意。"
+     ],
+     "sources": [
+      "mlit-steb",
+      "uk-liq",
+      "tsa-lags",
+      "apb"
+     ]
+    },
+    {
+     "type": "warn",
+     "text": "近年部分英國等少數機場雖陸續導入 3D CT 安檢儀器放寬至 2 公升，但多數全球機場及回程／轉機機場仍嚴格執行 100ml 限制；出發前務必以全程所有轉機與回程機場中最嚴格的 100ml 規定為準。",
+     "sources": [
+      "uk-liq",
+      "apb"
+     ]
+    }
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "隱形眼鏡保存液或生理食鹽水（350ml）可以豁免 100ml 帶上飛機嗎？",
+   "a": "依日本國土交通省航空局常見問答，隱形眼鏡保存液與洗淨液視同「醫藥品」處理，免裝入 1 公升透明袋，但須主動向安檢員申報且以「機內必要使用量」為限；長途航線建議帶小瓶裝或主瓶放託運較不易有爭議。",
+   "sources": [
+    "mlit-faq"
+   ]
+  },
+  {
+   "q": "把 10 瓶 100ml 液體分裝成 10 瓶剛好 1 公升，但夾鏈袋拉不起來可以帶嗎？",
+   "a": "不行。台灣航警局與日本國土交通省均強調，除了單一袋子容量不能超過 1 公升（約 20×20 公分），所有容器放進去後夾鏈袋必須能「完全密封」，拉不起來的容器須現場棄置或改託運。",
+   "sources": [
+    "apb",
+    "mlit-faq"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "apb",
+   "name": "內政部警政署航空警察局：轉機 LAGs 物品管制措施",
+   "url": "https://www.apb.npa.gov.tw/ch/app/artwebsite/view?module=artwebsite&id=1607&serno=9b78befc-87d2-49bc-bba1-a1cc1aa3de6f",
+   "official": true,
+   "quotes": [
+    "於我國境內過境、轉機之國際線旅客，其攜帶之液態、膠狀及噴霧類物品（LAGs）單一容器容積超過100毫升者（含免稅商品）不得隨身攜帶上機。",
+    "所有液體、膠狀及噴霧類物品容器均應裝於不超過1公升(1000c.c.)且可重複密封之透明塑膠袋(長寬各約20公分)內，所有容器裝於塑膠袋內時，塑膠袋應可完全密封。",
+    "旅客攜帶搭機時所必要但未符合前述限量規定之嬰兒牛奶/食品、藥物或其他醫療所需之液體、膠狀及噴霧類物品，應先向航空公司洽詢，並於通過安檢線時，向安全檢查人員申報，於獲得同意後，可不受前揭規定之限制。"
+   ]
+  },
+  {
+   "id": "tsa-lags",
+   "name": "美國運輸安全管理局（TSA）：液體、噴霧與膠狀物規定",
+   "url": "https://www.tsa.gov/travel/security-screening/liquids-rule",
+   "official": true,
+   "quotes": [
+    "The duty free liquids were purchased internationally and you are traveling to the United States with a connecting flight.",
+    "The liquids are packed in a transparent, secure, tamper-evident bag by the retailer and do not show signs of tampering when presented to TSA for screening.",
+    "The original receipt for the liquids is present and the purchase was made within 48 hours."
+   ]
+  },
+  {
+   "id": "mlit-faq",
+   "name": "日本國土交通省航空局：國際線機內液體物攜帶限制常見問題",
+   "url": "https://www.mlit.go.jp/common/001105374.pdf",
+   "official": true,
+   "quotes": [
+    "個々の容器が１００ｍｌ以下でなければ中に入っているものがごく少量であっても持ち込みができません。",
+    "密度の違いはありますが、1ｇ＝1ｍｌと読み替えることとしています。",
+    "コンタクトレンズの保存液や洗浄液は、「医薬品」として扱われますので、検査員に申し出ていただくことにより、機内で必要な量に限り持込みが可能です。"
+   ]
+  },
+  {
+   "id": "mlit-steb",
+   "name": "日本國土交通省航空局：機場免稅店液體物 STEBs 處理方式變更",
+   "url": "https://www.mlit.go.jp/common/001106737.pdf",
+   "official": true,
+   "quotes": [
+    "購入時に酒・化粧品等の液体物をSTEBs*2に入れ、乗継空港で保安検査を受けるまで開封しないことが必要です。",
+    "STEBsを乗継空港の保安検査前に開封すると、STEBsに開封した痕跡が残り"
+   ]
+  },
+  {
+   "id": "uk-liq",
+   "name": "英國政府 GOV.UK：機場隨身行李液體限制與豁免",
+   "url": "https://www.gov.uk/hand-luggage-restrictions/liquids",
+   "official": true,
+   "quotes": [
+    "You can take liquid containers up to 2 litres through security at all UK airports if they: are for essential medical purposes are for special dietary requirements contain baby food or baby milk",
+    "You must not open the security bag until you reach your final destination."
+   ]
+  },
+  {
+   "id": "caa-dg",
+   "name": "交通部民用航空局：非放射性醫療與梳妝噴劑限量規定",
+   "url": "https://www.caa.gov.tw/FileAtt.ashx?lang=1&id=40793",
+   "official": true,
+   "quotes": [
+    "1. 單一物品不超過淨重 0.5 公斤或淨容量 0.5 公升 ；",
+    "2. 每人攜帶不超過淨總量 2 公斤或 2 公升 ( 如攜帶 4 個 500 毫升之壓縮噴罐 ) ；"
+   ]
+  },
+  {
+   "id": "icn-liq",
+   "name": "韓國仁川國際機場：液體與噴霧類物品攜帶限制",
+   "url": "https://www.airport.kr/ap_en/1433/subview.do",
+   "official": true,
+   "quotes": [
+    "Non-flammable sprays can be carried within a limit of 500 g (500 ml) per item and a total of 2 kg (2 L) according to aviation hazardous materials transport standards."
+   ]
+  }
+ ],
+ "related": [
+  "power-bank-on-planes",
+  "hakodate-airport-duty-free-liquor-connecting-flights",
+  "taiwan-duty-free"
+ ]
+}

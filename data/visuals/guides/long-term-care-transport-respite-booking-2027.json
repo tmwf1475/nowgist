@@ -1,0 +1,83 @@
+{
+ "source": "e908e84b60ba4d2c",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "交通與喘息預約流程",
+    "items": [
+     [
+      "打 1966 評估",
+      "核定第 2 至 8 級額度"
+     ],
+     [
+      "個管員配搭",
+      "擬定 DA01 與 GA 計畫"
+     ],
+     [
+      "提前預約車班",
+      "DA01 至少前 1 日訂車"
+     ],
+     [
+      "依身分別自付",
+      "按比率負擔差額與自費"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Transport & Respite Booking Flow",
+    "items": [
+     [
+      "Call 1966",
+      "Confirm CMS Level 2 to 8 quotas"
+     ],
+     [
+      "Case Manager Plan",
+      "Set up DA01 and GA respite codes"
+     ],
+     [
+      "Book Ahead",
+      "Reserve DA01 at least 1 day prior"
+     ],
+     [
+      "Pay Copay",
+      "Pay income-based share and excess"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "compare",
+   "zh": {
+    "title": "喘息服務全年額度",
+    "items": [
+     [
+      "第 2 至 6 級",
+      "可換機構喘息 14 天或居家喘息 84 小時"
+     ],
+     [
+      "第 7 至 8 級",
+      "可換機構喘息 21 天或居家喘息 126 小時"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Annual Respite Quota by Level",
+    "items": [
+     [
+      "Levels 2 to 6",
+      "Equals 14 residential days or 84 home hours"
+     ],
+     [
+      "Levels 7 to 8",
+      "Equals 21 residential days or 126 home hours"
+     ]
+    ]
+   },
+   "values": [
+    32340,
+    48510
+   ]
+  }
+ ]
+}

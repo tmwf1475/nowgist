@@ -1,0 +1,87 @@
+{
+ "source": "d36b4ff6ef28ecf8",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "雙重國籍出境護照檢核流程",
+    "items": [
+     [
+      "1. 確認是否為台灣出生／首出",
+      "在臺出生或剛設籍定居首次出國，須拿台灣護照"
+     ],
+     [
+      "2. 檢查是否具役男身分",
+      "有戶籍雙重國籍役男（19–36 歲）應持台灣護照"
+     ],
+     [
+      "3. 航空公司報到看目的地",
+      "櫃檯出示符合目的地國入境資格的那一本護照"
+     ],
+     [
+      "4. 移民署查驗拿入境同一本",
+      "過台灣出境查驗時，務必交出當初入境的那一本"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Dual-Citizen Exit Passport Check Flow",
+    "items": [
+     [
+      "1. Check Taiwan-Born / First Exit",
+      "First exit after Taiwan birth or settlement requires ROC passport"
+     ],
+     [
+      "2. Check Conscript Status",
+      "Registered dual-citizen men (19 to 36) must use ROC passport"
+     ],
+     [
+      "3. Airline Check-In: Destination",
+      "Show airline the passport required by your destination country"
+     ],
+     [
+      "4. NIA Border: Entry Passport",
+      "Present the exact passport used when entering Taiwan at exit"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "timeline",
+   "zh": {
+    "title": "僑民役男返台重要天數節點（2025 新制）",
+    "items": [
+     [
+      "入境前：僑居地 4 個月紀錄",
+      "備妥返國前 4 個月內曾居住僑居地證明與證明書"
+     ],
+     [
+      "出境前：上傳 4 項審查文件",
+      "離境前上傳至僑民役男審查平臺，未辦限 4 個月返國"
+     ],
+     [
+      "連續／年度累計 183 日徵兵",
+      "兩本護照合併計算，連續或任一年度滿 183 日即徵兵"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Key Day Milestones for Overseas Conscripts (2025 Rule)",
+    "items": [
+     [
+      "Pre-Arrival: 4-Month Residence",
+      "Prepare OCAC certificate and proof of living abroad within 4 months"
+     ],
+     [
+      "Pre-Exit: Upload 4 Documents",
+      "Upload to Review Platform before exit (else 4-month return cap)"
+     ],
+     [
+      "183-Day Combined Stay Trigger",
+      "183 continuous or annual cumulative days (both passports) triggers draft"
+     ]
+    ]
+   }
+  }
+ ]
+}

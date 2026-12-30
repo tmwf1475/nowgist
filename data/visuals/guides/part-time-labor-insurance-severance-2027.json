@@ -1,0 +1,84 @@
+{
+ "source": "c721f26d7b737284",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "2027 部分工時整月勞就保自付 vs 雇主負擔（元）",
+    "items": [
+     [
+      "11,100 元級距（員工／雇主）",
+      "員工自付 288 元、雇主負擔 1,010 元"
+     ],
+     [
+      "12,540 元級距（員工／雇主）",
+      "員工自付 326 元、雇主負擔 1,141 元"
+     ],
+     [
+      "13,500 元級距（員工／雇主）",
+      "員工自付 351 元、雇主負擔 1,229 元"
+     ]
+    ]
+   },
+   "en": {
+    "title": "2027 Part-Time Full-Month LI+EI Employee vs. Employer Share (NT$)",
+    "items": [
+     [
+      "NT$11,100 tier (emp / er)",
+      "Employee NT$288, employer NT$1,010"
+     ],
+     [
+      "NT$12,540 tier (emp / er)",
+      "Employee NT$326, employer NT$1,141"
+     ],
+     [
+      "NT$13,500 tier (emp / er)",
+      "Employee NT$351, employer NT$1,229"
+     ]
+    ]
+   },
+   "values": [
+    1010,
+    1141,
+    1229
+   ]
+  },
+  {
+   "type": "flow",
+   "zh": {
+    "title": "兼職工讀生 4 項法定保險檢核流程",
+    "items": [
+     [
+      "1. 到職當日：就保＋職災必保",
+      "不論店內幾人一律加保；職災下限 30,900 元全額由雇主出"
+     ],
+     [
+      "2. 滿 5 人單位：加保勞保與 6% 勞退",
+      "月薪 11,100 元以下報 11,100 級，12,540 元以下報 12,540 級"
+     ],
+     [
+      "3. 健保門檻：每日到工或週滿 12 小時",
+      "達標視同專任員工，按 30,900 元下限加保健保（草案内自付 479 元）"
+     ]
+    ]
+   },
+   "en": {
+    "title": "4-Check Social Insurance Flow for Part-Time Workers",
+    "items": [
+     [
+      "1. Day 1: EI + OIA always mandatory",
+      "Applies at any headcount; OIA has NT$30,900 floor, 100% employer-paid"
+     ],
+     [
+      "2. 5+ staff: add LI + 6% Labor Pension",
+      "Report NT$11,100 or NT$12,540 part-time tier below NT$12,541"
+     ],
+     [
+      "3. NHI check: every workday or 12+ hrs/wk",
+      "If met, enroll at NT$30,900 floor (NT$479 draft employee share)"
+     ]
+    ]
+   }
+  }
+ ]
+}

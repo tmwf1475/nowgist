@@ -1,0 +1,272 @@
+{
+ "slug": "schengen-airport-egate-passport-stamp",
+ "title": "歐洲各國機場自動通關 E-Gate 與護照蓋章規則：哪些申根國開放台灣護照使用",
+ "description": "整理台灣晶片護照在義大利、德國 EasyPASS-RTP、法國 PARAFE、荷蘭史基浦與英國 Registered Traveller 的自動通關資格，以及 2026 年 EES 上線後護照免蓋章實務。",
+ "region": "歐洲",
+ "topic": "entry",
+ "checked": "2026-12-30",
+ "summary": [
+  "自 2026 年 4 月 10 日起，歐盟「出入境系統（EES）」已在所有申根國家全面運作，以數位入出境紀錄（含臉部影像、指紋與護照資料）取代傳統護照人工蓋章；但非申根國（如英國）與部分個別口岸仍依當地作業方式處理。",
+  "申根區內對台灣護照的 E-Gate 並非全歐通用：義大利 6 座機場開放年滿 14 歲（羅馬機場官網標示 12 歲以上）持台灣晶片護照免事先註冊直接入出境；德國 8 座機場（255 座閘門）開放 12 歲以上免費註冊 EasyPASS-RTP，首次效期 1 年可延長 5 年。",
+  "法國 PARAFE 僅開放台灣旅客「出境離開法國前往非申根國」使用（入境不可）；荷蘭史基浦機場非歐盟 E-Gate 名單則未包含台灣，須於 EES 自助機預登後走人工櫃檯。",
+  "英國屬非申根區（赴英須辦 UK ETA），台灣旅客可付費申請 Registered Traveller（年滿 18 歲、24 個月內曾訪英 4 次以上或持合格簽證，年費 70 英鎊、續期 50 英鎊），通過後可使用 14 座英國機場與 3 座歐洲之星車站自動閘門。"
+ ],
+ "sections": [
+  {
+   "heading": "2026 年 4 月 EES 全面上線後，護照還會蓋章嗎？",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "歐盟執委會（European Commission）宣布，自 2026 年 4 月 10 日起，歐盟「出入境系統（Entry/Exit System, EES）」於所有申根國家外部邊境全面正式啟用。非歐盟旅客（含台灣免簽旅客）每次短期進出申根區，都會以數位紀錄取代傳統紙本護照蓋章，並登錄護照個資、臉部影像與指紋。",
+     "sources": [
+      "ec-ees"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "數位紀錄取代人工蓋章：過去走自動閘門最怕「漏蓋入境章」被誤判逾期停留，在 EES 全面運作後，系統已改以電子紀錄自動計算 180 天內累計 90 天停留天數，無須再執著索取傳統墨水章。",
+      "德國 EasyPASS-RTP 後方人工櫃檯流程：即便已註冊德國 EasyPASS-RTP 並通過電子閘門，德國聯邦警察（Bundespolizei）仍要求旅客前往閘門後方的人工監控櫃檯簡短詢問或核對（部分法規指引仍標註由官員確認放行或依規定補蓋章），請依現場閘門螢幕指示辦理，切勿直接離去。",
+      "ETIAS 尚未正式實施：截至 2026 年底，歐盟 ETIAS 電子旅行許可仍未開始運作，台灣人短期免簽進出申根區無須申請 ETIAS，但護照離開申根區時仍須保有足夠效期（建議 6 個月以上）。"
+     ],
+     "sources": [
+      "ec-ees",
+      "de-easypass",
+      "boca-egate"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "歐洲各國機場台灣晶片護照 E-Gate 資格總整理",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "外交部領事事務局與內政部移民署互惠專區指出，目前歐洲與台灣建立正式互惠自動通關合作的申根國為「義大利」與「德國」；法國、荷蘭與英國則依各國單邊規定或付費註冊制開放。下表整理最新實務資格：",
+     "sources": [
+      "boca-egate",
+      "nia-ita",
+      "nia-deu",
+      "adr-egate",
+      "de-easypass",
+      "de-sites",
+      "fr-parafe",
+      "nl-egate",
+      "uk-rt"
+     ]
+    },
+    {
+     "type": "table",
+     "head": [
+      "國家／地區",
+      "台灣護照可用方向與條件",
+      "是否需註冊／費用",
+      "適用機場或口岸"
+     ],
+     "rows": [
+      [
+       "義大利（申根）",
+       "入境、出境及轉機皆可；移民署載明需年滿 14 歲（羅馬機場 ADR 公告為 12 歲以上）並持有效台灣晶片護照",
+       "免事前註冊、免費（0 元）",
+       "羅馬達文西（FCO）、米蘭（MXP）、威尼斯（VCE）、特里維索（TSF）、波隆納（BLQ）、歐比亞（OLB）共 6 機場（羅馬兩機場設 89 座閘門）"
+      ],
+      [
+       "德國（申根）",
+       "入境與出境可用；年滿 12 歲、持載有身分證字號之台灣晶片護照且無不良紀錄",
+       "須現場免費註冊 EasyPASS-RTP（首次效期 1 年，可延長 5 年）",
+       "法蘭克福、慕尼黑、科隆波恩、杜塞道夫、柏林布蘭登堡、斯圖加特、漢諾威、漢堡共 8 座機場（共 255 座閘門）"
+      ],
+      [
+       "法國（申根）",
+       "僅限「出境離開法國前往非申根國」使用 PARAFE 閘門；入境法國不開放台灣護照走自動閘門",
+       "免事前註冊、免費（0 元）",
+       "戴高樂（CDG）、奧利（ORY）、巴塞爾－米盧斯、波爾多、里昂、馬賽、尼斯等機場及歐洲之星等口岸"
+      ],
+      [
+       "荷蘭（申根）",
+       "台灣不在史基浦機場（AMS）非歐盟 E-Gate 適用名單內；入境先於 EES 自助機預登後走人工櫃檯",
+       "不適用 E-Gate（免費人工通關）",
+       "阿姆斯特丹史基浦機場（AMS）人工查驗櫃檯"
+      ],
+      [
+       "英國（非申根）",
+       "年滿 18 歲、持載有身分證字號的台灣晶片護照，且過去 24 個月內入境英國至少 4 次或持合格簽證（另須具備 UK ETA）",
+       "須線上付費註冊 Registered Traveller：首年 70 英鎊／12 個月、續期 50 英鎊",
+       "希斯洛、蓋威克等 14 座英國機場及布魯塞爾、里爾、巴黎 3 座歐洲之星車站"
+      ]
+     ],
+     "sources": [
+      "nia-ita",
+      "nia-deu",
+      "adr-egate",
+      "de-easypass",
+      "de-sites",
+      "fr-parafe",
+      "nl-egate",
+      "uk-rt"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "義大利免註冊 vs 德國 EasyPASS-RTP 現場申請細節",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "義大利 6 機場免註冊直接走：抵達羅馬達文西（2025 年夏啟用 77 座、連同錢皮諾共 89 座 eGates）、米蘭或威尼斯機場時，只要將台灣晶片護照有照片那頁朝下平推掃描器，取下眼鏡、帽子與口罩直視鏡頭即可完成通關；轉機或搭離境航班同樣適用。",
+      "德國 EasyPASS-RTP 現場申辦步驟：可先從 EasyPASS 官網下載並填寫紙本申請表印出，抵達法蘭克福（第 1 航廈 B 廳 3 樓及第 3 航廈出發層服務處）或慕尼黑等 8 座機場的聯邦警察服務處（多數無須預約，斯圖加特可預約）辦理身分與資料庫查核；通過後立即生效，首次效期 1 年、可延長 5 年（受限於護照或居留效期）。",
+      "使用 EasyPASS 後的後方櫃檯：德國聯邦警察規定，EasyPASS-RTP 旅客通過人臉辨識閘門後，若螢幕出現出口與人工查驗提示符號，必須前往緊接在閘門後的邊境管制櫃檯接受官員簡短核對後方算完成通關。"
+     ],
+     "sources": [
+      "de-easypass",
+      "de-sites",
+      "nia-deu",
+      "nia-ita",
+      "adr-egate"
+     ]
+    },
+    {
+     "type": "warn",
+     "text": "搭乘歐洲之星（Eurostar）從巴黎或布魯塞爾前往倫敦時，同時涉及申根出境與英國入境雙重查驗：出境申根區（法國 PARAFE）雖支援台灣護照離境，但後方英國邊境若未加入英國 Registered Traveller，仍須排人工「Other Passports」通道並事先備妥有效 UK ETA。",
+     "sources": [
+      "fr-parafe",
+      "uk-rt"
+     ]
+    }
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "為什麼網路上有人說在法國戴高樂機場走過自動通關，入境卻不能走？",
+   "a": "依法國政府 Service-Public 官方規定，PARAFE 自動閘門將第三國護照分為「僅限離境（Leaving France）」與「入出境皆可（Arriving and leaving）」兩份名單：台灣列於「離開法國前往非申根國」名單，因此搭機離境法國時可免費走 PARAFE，但入境法國時仍須走人工櫃檯。",
+   "sources": [
+    "fr-parafe"
+   ]
+  },
+  {
+   "q": "2026 年 EES 上線後，在義大利走 E-Gate 還需要排隊找官員補蓋入境章嗎？",
+   "a": "自 2026 年 4 月 10 日起，歐盟出入境系統（EES）已在所有申根國全面運作，官方明確以數位出入境紀錄（包含臉部影像、指紋與護照資料）取代護照蓋章。若為首次在 EES 全面啟用後進入申根區，系統會要求先採集生物特徵；後續依現場指標與官員引導通關即可。",
+   "sources": [
+    "ec-ees"
+   ]
+  },
+  {
+   "q": "台灣護照可以使用英國機場的免費 ePassport gates 嗎？",
+   "a": "不能免費直接走。英國免費 ePassport gates 目前僅限英國、歐盟／歐洲經濟區、美加澳紐日韓星等指定國籍；台灣護照持有人必須年滿 18 歲、符合過去 24 個月訪英 4 次以上（或持合格簽證），並支付 70 英鎊註冊「Registered Traveller」且首次經人工審核確認後，才能使用英國 14 座機場與 3 座歐洲之星車站的電子閘門。",
+   "sources": [
+    "uk-rt"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "ec-ees",
+   "name": "歐盟執委會移民與內政總署（Entry/Exit System 全面啟用公告）",
+   "url": "https://home-affairs.ec.europa.eu/news/entryexit-system-ees-fully-operational-2026-04-10_en",
+   "official": true,
+   "quotes": [
+    "10 April 2026 marks a significant milestone in European border security as the Entry/Exit System (EES) becomes fully operational across all Schengen countries.",
+    "Passport stamps are being replaced with digital records of entries and exits of non-EU nationals coming for short stays. Travellers’ facial images, fingerprints and personal data from the travel document are also recorded."
+   ]
+  },
+  {
+   "id": "de-easypass",
+   "name": "德國聯邦警察（Bundespolizei：EasyPASS-RTP 申辦與使用說明）",
+   "url": "https://www.bundespolizei.de/en/border-control/easypass/easypass-rtp",
+   "official": true,
+   "quotes": [
+    "The Federal Republic of Germany has concluded the necessary cooperation agreements with the United States of America, the Hong Kong Special Administrative Region of the People's Republic of China, the Republic of Korea, Taiwan, with the United Kingdom of Great Britain and Northern Ireland.",
+    "Participation in EasyPASS-RTP is free.",
+    "The use of EasyPASS is possible for RTP participants aged 12 and over.",
+    "Then proceed to the border control desk directly behind the eGates. You will be briefly questioned again there and receive your entry or exit stamp."
+   ]
+  },
+  {
+   "id": "de-sites",
+   "name": "德國聯邦警察（Bundespolizei：EasyPASS 適用機場據點）",
+   "url": "https://www.bundespolizei.de/en/border-control/easypass/where-do-i-find-easypass",
+   "official": true,
+   "quotes": [
+    "At the airports of Frankfurt am Main, Munich, Cologne/Bonn, Düsseldorf, Berlin Brandenburg, Stuttgart, Hanover and Hamburg you will find the (partially) automated EasyPASS border control system. Currently, a total of 255 control lanes (eGates) are used across the sites."
+   ]
+  },
+  {
+   "id": "nia-deu",
+   "name": "內政部移民署（國人使用德國自動查驗通關系統 E-Gate 說明）",
+   "url": "https://egate.immigration.gov.tw/egate-frontend/deu/instruction",
+   "official": true,
+   "quotes": [
+    "（五）註冊免費。",
+    "（六）依據歐盟法令，首次使用EasyPASS效期1年，可以再延長5年，或根據旅行文件、多次簽證、長期簽證或居留許可效期而定。"
+   ]
+  },
+  {
+   "id": "nia-ita",
+   "name": "內政部移民署（國人使用義大利自動查驗通關系統 E-Gate 說明）",
+   "url": "https://egate.immigration.gov.tw/egate-frontend/ita/instruction",
+   "official": true,
+   "quotes": [
+    "義大利於該國境內羅馬（Fiumicino，別名達文西）、米蘭（Malpensa/Milan）、威尼斯(Marco Polo/ Venezia)、特里維索(Treviso)、波隆納(Gugliemo Marconi/Bologna) ，以及西部薩丁尼亞島之歐比亞(Costa Smeralda/Olbia)共6處機場開放我國國民於入境、出境暨轉機時，使用義大利自動查驗通關系統。",
+    "持我國有效晶片護照之14歲以上國人，可以申根免簽，或持工作、學生等簽證，於進出義大利時使用該系統，不需事前申請註冊，現階段亦無其他限制條件。"
+   ]
+  },
+  {
+   "id": "adr-egate",
+   "name": "羅馬機場管理局 ADR（Aeroporti di Roma：E-gates 適用國籍與閘門數量）",
+   "url": "https://www.adr.it/web/aeroporti-di-roma-en/e-gates",
+   "official": true,
+   "quotes": [
+    "Electronic gates (eGates) are available for European and Italian passengers of at least 12 years of age, but also for holders of electronic passports issued by the following countries:",
+    "Rome’s airports currently feature the largest number of eGates: 89 in total activated in the summer of 2025 by ADR - 77 at Fiumicino and 12 at Ciampino."
+   ]
+  },
+  {
+   "id": "fr-parafe",
+   "name": "法國政府公共服務入口（Service-Public：PARAFE 快速通關資格）",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F35295?lang=en",
+   "official": true,
+   "quotes": [
+    "Leaving France for a country outside the Schengen area",
+    "You can use the Parafe lock if you are a citizen of one of the following countries:",
+    "Taiwan"
+   ]
+  },
+  {
+   "id": "nl-egate",
+   "name": "荷蘭皇家憲兵隊（Marechaussee：史基浦機場 E-Gate 說明）",
+   "url": "https://english.marechaussee.nl/topics/s/self-service-passport-control",
+   "official": true,
+   "quotes": [
+    "You can use the eGate if you are 14 years of age or older and have a passport with a chip.",
+    "Australia, Canada, Hong Kong, Japan, Malaysia, New Zealand, Singapore, South Korea, the United Kingdom, and the United States."
+   ]
+  },
+  {
+   "id": "uk-rt",
+   "name": "英國政府官網（GOV.UK：Registered Traveller 快速通關方案）",
+   "url": "https://www.gov.uk/registered-traveller/print",
+   "official": true,
+   "quotes": [
+    "To apply for Registered Traveller membership, you must be 18 or older and have an eligible passport.",
+    "have visited the UK at least 4 times in the last 24 months - and do not need a visa to travel",
+    "Apply online for Registered Traveller membership. It costs £70 and lasts 12 months."
+   ]
+  },
+  {
+   "id": "boca-egate",
+   "name": "外交部領事事務局（持我國晶片護照申請外國自動通關 Q&A）",
+   "url": "https://www.boca.gov.tw/cp-35-8020-73836-1.html",
+   "official": true,
+   "quotes": [
+    "目前已完成互惠使用的國家包括美國、韓國、澳大利亞、義大利、德國、新加坡、馬來西亞及紐西蘭等國"
+   ]
+  }
+ ],
+ "related": [
+  "europe-ees-etias",
+  "uk-eta",
+  "taiwan-egate"
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "source": "cb71802a14c9d664",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "外籍人士健保加保等待期",
+    "items": [
+     [
+      "受僱者／專業人才與眷屬",
+      "免等（合於條件 3 日內投保）"
+     ],
+     [
+      "在台出生持證新生兒",
+      "免等（出生領證即保）"
+     ],
+     [
+      "外籍學生／一般依親",
+      "連續居留滿 6 個月"
+     ]
+    ]
+   },
+   "en": {
+    "title": "NHI waiting periods for foreigners",
+    "items": [
+     [
+      "Employees & pro dependents",
+      "None (enroll within 3 days)"
+     ],
+     [
+      "Taiwan-born ARC newborns",
+      "None (enroll upon ARC issuance)"
+     ],
+     [
+      "Students & general dependents",
+      "6 months continuous residency"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "flow",
+   "zh": {
+    "title": "6 個月計算與出境退保判斷",
+    "items": [
+     [
+      "連續居留計算",
+      "僅限出境 1 次且未逾 30 日，扣除後滿 6 個月"
+     ],
+     [
+      "出境超過規定",
+      "出境逾 30 日或達 2 次以上須重算"
+     ],
+     [
+      "已取消停復保",
+      "2024 年 12 月 23 日起仍具資格須續繳"
+     ],
+     [
+      "喪失資格退保",
+      "離職且無居留資格於 3 日內退保"
+     ]
+    ]
+   },
+   "en": {
+    "title": "6-month count and departure rules",
+    "items": [
+     [
+      "Continuous stay count",
+      "Max 1 exit up to 30 days, net 6 months"
+     ],
+     [
+      "Exceeding exit limit",
+      "Over 30 days or 2+ exits resets clock"
+     ],
+     [
+      "Suspension abolished",
+      "Since December 23, 2024, keep paying if eligible"
+     ],
+     [
+      "Loss of eligibility",
+      "Disenroll within 3 days when ARC/status ends"
+     ]
+    ]
+   }
+  }
+ ]
+}

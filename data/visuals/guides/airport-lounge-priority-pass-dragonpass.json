@@ -1,0 +1,75 @@
+{
+ "source": "95ebe182e1d2b11c",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "Priority Pass 2027 年調漲前後單次付費比一比（英鎊計價）",
+    "items": [
+     [
+      "2027 年 1 月 6 日前舊費率",
+      "每次 £24（含會員付費與攜伴入場）"
+     ],
+     [
+      "2027 年 1 月 6 日起新費率",
+      "調漲為每次 £28（美元 $38／歐元 €35）"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Priority Pass chargeable visit fee before vs. from Jan 6, 2027",
+    "items": [
+     [
+      "Before Jan 6, 2027",
+      "£24 per member or guest visit"
+     ],
+     [
+      "From Jan 6, 2027",
+      "Raised to £28 per visit ($38 USD / €35 EUR)"
+     ]
+    ]
+   },
+   "values": [
+    24,
+    28
+   ]
+  },
+  {
+   "type": "flow",
+   "zh": {
+    "title": "出國用信用卡免費進貴賓室必看步驟",
+    "items": [
+     [
+      "查消費門檻與入帳日",
+      "確認台灣與海外門檻不同（如任一筆 vs. NT$30,000）"
+     ],
+     [
+      "提前申請會員憑證",
+      "龍騰／U.First 須先申辦並拿電子二維碼，無法現場刷信用卡"
+     ],
+     [
+      "帶對證件核對同行費用",
+      "出示當日登機證＋憑證，攜伴留意 £28 或 NT$900 等收費"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Checklist before using a credit card airport lounge",
+    "items": [
+     [
+      "Verify spend & posting window",
+      "Check domestic vs. overseas thresholds (e.g., 1 charge vs. NT$30,000)"
+     ],
+     [
+      "Request lounge e-card early",
+      "DragonPass/U.First need pre-issued QR codes; no card swipe at door"
+     ],
+     [
+      "Check boarding pass & guest fee",
+      "Bring same-day boarding pass; confirm guest rates (£28 or NT$900)"
+     ]
+    ]
+   }
+  }
+ ]
+}

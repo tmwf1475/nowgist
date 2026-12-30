@@ -1,0 +1,95 @@
+{
+ "source": "040f9b3aa2315680",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "房東不修繕時房客自修扣抵租金 4 步驟",
+    "items": [
+     [
+      "步驟 1：書面定相當期限催告",
+      "依契約第 20 點約定通訊方式或存證信函限期房東修繕"
+     ],
+     [
+      "步驟 2：留存逾期未修證據",
+      "期限屆滿仍不修，拍下故障現況與逾期未回覆對話"
+     ],
+     [
+      "步驟 3：自修留發票或請求減租",
+      "找廠商維修留存發票；修繕致不能住可請求扣減租金"
+     ],
+     [
+      "步驟 4：扣抵租金或 30 日解約",
+      "依民法第 430 條扣抵租金，或危急安全依第 424 條免先期通知解約"
+     ]
+    ]
+   },
+   "en": {
+    "title": "4 Steps for Tenants When a Landlord Refuses to Repair",
+    "items": [
+     [
+      "Step 1: Written notice with deadline",
+      "Send repair notice with a clear deadline via contract Art. 20 channel"
+     ],
+     [
+      "Step 2: Save non-response proof",
+      "After deadline passes, photograph defects and unread/unreplied chats"
+     ],
+     [
+      "Step 3: Self-repair & request cut",
+      "Keep vendor invoices; claim rent deduction if unit was uninhabitable"
+     ],
+     [
+      "Step 4: Offset rent or 30-day exit",
+      "Deduct from rent under Civil Code Art. 430 or exit immediately under Art. 424"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "compare",
+   "zh": {
+    "title": "提前解約與擅闖關鍵天數及罰則比較",
+    "items": [
+     [
+      "法定事由（長期療養／不修繕）",
+      "應於終止前 30 日檢附事證書面通知，免違約金"
+     ],
+     [
+      "危及安全或健康之重大瑕疵",
+      "情況危急者得不先期通知，立即免賠解約"
+     ],
+     [
+      "約定任意終止未提前通知",
+      "應於 1 個月前通知；未通知最高賠 1 個月租金違約金"
+     ],
+     [
+      "房東無故持備用鑰匙擅闖",
+      "涉刑法第 306 條最重處 1 年有期徒刑或 9,000 元罰金"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Early Termination Notice Days & Landlord Trespass Penalties",
+    "items": [
+     [
+      "Statutory Cause (Medical / Unrepaired)",
+      "30 days' written notice with proof required; zero penalty"
+     ],
+     [
+      "Urgent Safety or Health Defect",
+      "No advance notice needed in urgent cases; zero penalty"
+     ],
+     [
+      "Arbitrary Exit Without Notice",
+      "1 month notice required; failing to notify caps penalty at 1 month rent"
+     ],
+     [
+      "Unauthorized Entry With Spare Key",
+      "Criminal Code Art. 306: up to 1 year prison or NT$9,000 fine"
+     ]
+    ]
+   }
+  }
+ ]
+}

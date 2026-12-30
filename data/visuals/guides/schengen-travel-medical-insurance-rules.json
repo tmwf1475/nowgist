@@ -1,0 +1,92 @@
+{
+ "source": "113586d306f6314a",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "申根旅遊醫療保險準備與檢核流程",
+    "items": [
+     [
+      "確認保額達 30,000 歐元",
+      "海外突發疾病醫療實支實付建議新台幣 120 萬元以上"
+     ],
+     [
+      "核對轉送與送返條款",
+      "保單須涵蓋緊急醫療轉送回國與遺體送返費用"
+     ],
+     [
+      "申請英文投保證明",
+      "核對英文拼音、護照號碼、全申根區與完整停留天數"
+     ],
+     [
+      "備妥邊境抽查文件",
+      "連同 6 個月效期護照、機票、訂房與財力證明隨身攜帶"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Schengen medical insurance checklist flow",
+    "items": [
+     [
+      "Verify EUR 30,000+ limit",
+      "Recommend NTD 1,200,000+ for overseas sudden illness coverage"
+     ],
+     [
+      "Confirm repatriation clauses",
+      "Ensure emergency medical evacuation and remains repatriation are included"
+     ],
+     [
+      "Get English certificate",
+      "Check passport name, number, Schengen territory, and exact travel dates"
+     ],
+     [
+      "Carry border documents",
+      "Pack with 6-month valid passport, return flights, hotel bookings & funds"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "compare",
+   "zh": {
+    "title": "申根免簽停留與保險關鍵門檻",
+    "items": [
+     [
+      "歐盟規定最低醫療保額",
+      "30,000 歐元（涵蓋全申根區與醫療／遺體送返）"
+     ],
+     [
+      "免簽單次／累計停留上限",
+      "每 6 個月內累計最多 90 天"
+     ],
+     [
+      "台灣建議保額（新台幣）",
+      "建議投保新台幣 1,200,000 元以上支應匯率與急診費用"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Schengen stay & insurance thresholds",
+    "items": [
+     [
+      "EU minimum coverage",
+      "EUR 30,000 (all Schengen states + medical/remains repatriation)"
+     ],
+     [
+      "Visa-free stay limit",
+      "Up to 90 days within any 6-month period"
+     ],
+     [
+      "Advised policy cover (NTD)",
+      "At least NTD 1,200,000 recommended to cover FX and hospital costs"
+     ]
+    ]
+   },
+   "values": [
+    30000,
+    90,
+    1200000
+   ]
+  }
+ ]
+}

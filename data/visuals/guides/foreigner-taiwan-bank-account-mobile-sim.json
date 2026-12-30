@@ -1,0 +1,71 @@
+{
+ "source": "bf554cdd96516d84",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "銀行開戶雙證件比較",
+    "items": [
+     [
+      "持有 ARC／永久居留證",
+      "居留證＋護照、健保卡、駕照或學生證"
+     ],
+     [
+      "尚未取得居留證者",
+      "具入境簽證或戳記護照＋統一證號基資表"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Bank account dual-ID comparison",
+    "items": [
+     [
+      "ARC / APRC holders",
+      "ARC + passport, NHI card, license, or student ID"
+     ],
+     [
+      "Without an ARC yet",
+      "Passport with visa/stamp + Record of ID No."
+     ]
+    ]
+   }
+  },
+  {
+   "type": "flow",
+   "zh": {
+    "title": "新來台辦門號與開戶順序",
+    "items": [
+     [
+      "確認統一證號",
+      "新式 1 碼英文＋9 碼數字，無 ARC 辦基資表"
+     ],
+     [
+      "臨櫃辦門號",
+      "本人或代理人到場核對證件並留影像"
+     ],
+     [
+      "臨櫃開銀行戶",
+      "帶雙證件與在職、在學或住址資料"
+     ]
+    ]
+   },
+   "en": {
+    "title": "SIM and bank setup order",
+    "items": [
+     [
+      "Get UI No.",
+      "1-letter + 9-digit ID, or Record of ID No."
+     ],
+     [
+      "Apply for SIM",
+      "In-person ID check and photo capture"
+     ],
+     [
+      "Open bank account",
+      "Bring dual IDs plus work, study, or address proof"
+     ]
+    ]
+   }
+  }
+ ]
+}

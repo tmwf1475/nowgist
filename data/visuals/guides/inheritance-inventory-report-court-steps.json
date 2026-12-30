@@ -1,0 +1,95 @@
+{
+ "source": "19b7aba0ebda09fc",
+ "visuals": [
+  {
+   "type": "timeline",
+   "zh": {
+    "title": "向法院陳報遺產清冊與清償關鍵期程",
+    "items": [
+     [
+      "知悉得繼承 3 個月內",
+      "向亡者住所地法院遞交遺產清冊並繳 1,500 元規費（可聲請延展）"
+     ],
+     [
+      "公示催告 6 個月以上",
+      "法院公告命債權人報明債權，期間內全面禁止償還任何債務"
+     ],
+     [
+      "催告期滿後",
+      "先滿足有優先權債權，其餘已知與報明債權依遺產按比例償還"
+     ],
+     [
+      "期滿後 6 個月內",
+      "檢附清償收據與分配表向法院陳報償還遺產債務狀況（免徵規費）"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Court Estate Inventory and Debt Settlement Timeline",
+    "items": [
+     [
+      "Within 3 months of notice",
+      "File inventory at decedent's domicile court with NT$1,500 fee (extension allowed)"
+     ],
+     [
+      "6+ month public summons",
+      "Court posts creditor notice; all debt repayments are strictly frozen"
+     ],
+     [
+      "After summons expires",
+      "Pay priority claims first, then repay declared and known debts proportionally"
+     ],
+     [
+      "Within 6 months after expiry",
+      "File debt repayment report and receipts with the court (fee-exempt)"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "flow",
+   "zh": {
+    "title": "遞狀陳報遺產清冊前應備資料與執行步驟",
+    "items": [
+     [
+      "查遺產與債務",
+      "向國稅局查金融遺產、向聯徵中心查借款與保證紀錄"
+     ],
+     [
+      "備齊戶籍系統表",
+      "死亡證明、除戶謄本、全體繼承人現戶謄本與繼承系統表"
+     ],
+     [
+      "一人代表陳報",
+      "依司法院 6-052 範例造冊遞狀，1 人陳報全體繼承人皆生效"
+     ],
+     [
+      "嚴守禁止清償期",
+      "等法院 6 個月以上公示催告期滿再統一比例還款，切勿漏列遺產"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Preparation and Filing Steps for Court Estate Inventory",
+    "items": [
+     [
+      "Audit assets & debts",
+      "Pull tax bureau estate lists and credit bureau loan or guarantee records"
+     ],
+     [
+      "Gather household files",
+      "Death certificate, household transcripts, and signed inheritance chart"
+     ],
+     [
+      "Single-heir filing",
+      "Draft using form 6-052; 1 heir filing covers all co-heirs legally"
+     ],
+     [
+      "Respect payout freeze",
+      "Wait out the 6+ month summons before proportional payouts; conceal nothing"
+     ]
+    ]
+   }
+  }
+ ]
+}

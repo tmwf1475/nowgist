@@ -1,0 +1,87 @@
+{
+ "source": "26aa8bc362ea40d2",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "2027 海外所得最低稅負（AMT）檢核流程",
+    "items": [
+     [
+      "統計全戶海外所得",
+      "彙整美股、境外基金與外幣債息（不含大陸所得）"
+     ],
+     [
+      "未達 100 萬元免計",
+      "全戶合計未滿 100 萬元不需計入基本所得額"
+     ],
+     [
+      "750 萬元免稅關卡",
+      "計入國內所得等項目後，750 萬元以下免繳基本稅額"
+     ],
+     [
+      "超出部分 × 20%",
+      "超過 750 萬部分算 20%，僅補高出一般綜所稅之差額"
+     ]
+    ]
+   },
+   "en": {
+    "title": "2027 Overseas Income AMT Check Flow",
+    "items": [
+     [
+      "Sum household foreign income",
+      "Combine US stocks, offshore funds & bond interest (exclude China)"
+     ],
+     [
+      "Under NT$1,000,000: excluded",
+      "Annual household totals below NT$1,000,000 are left out"
+     ],
+     [
+      "NT$7,500,000 deduction gate",
+      "Combined basic income of NT$7,500,000 or less owes zero AMT"
+     ],
+     [
+      "20% on the excess",
+      "Tax 20% above NT$7,500,000; pay only excess over regular tax"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "compare",
+   "zh": {
+    "title": "海外投資所得關鍵門檻與扣除上限",
+    "items": [
+     [
+      "海外所得免計門檻",
+      "單一申報戶全年未達 100 萬元免計入"
+     ],
+     [
+      "個人基本所得額扣除額",
+      "115 與 116 年度均維持 750 萬元免稅"
+     ],
+     [
+      "無成本證明推計比率",
+      "有價證券按實際成交價 20% 核計（查得高者從高）"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Key Overseas Income Thresholds & Deemed Ratio",
+    "items": [
+     [
+      "Inclusion threshold",
+      "Exempt if annual household overseas income is under NT$1,000,000"
+     ],
+     [
+      "Individual AMT deduction",
+      "Maintained at NT$7,500,000 for both 2026 and 2027 tax years"
+     ],
+     [
+      "Deemed gain without proof",
+      "Assessed at 20% of sale price unless higher actual gain is found"
+     ]
+    ]
+   }
+  }
+ ]
+}

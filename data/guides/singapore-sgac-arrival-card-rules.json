@@ -1,0 +1,176 @@
+{
+ "slug": "singapore-sgac-arrival-card-rules",
+ "title": "新加坡 SGAC 入境卡填寫教學與常見誤區：3 天前規定、家人合併申報與自動通關",
+ "description": "新加坡電子入境卡（SGAC）完全免費，出發前 3 天內（含抵達日）須線上送出。整理 Group Submission 最多 10 人限制、健康聲明修改、兒童自動通關與 SAL 通道。",
+ "region": "東南亞",
+ "topic": "entry",
+ "checked": "2026-12-30",
+ "summary": [
+  "外籍旅客（含持台灣護照免簽停留 30 天者）須於抵達新加坡前 3 天內（含抵達當日）至 ICA 官網或 MyICA App 免費提交 SGAC，例如 6 月 30 日抵達，最早 6 月 28 日起可填寫。",
+  "SGAC 只是入境與電子健康申報，並非簽證；不實健康申報可依新加坡《傳染病法》起訴，若送出後健康狀況有變，須在記錄過期前透過「Update SGAC」更新。",
+  "使用「Group Submission」合併申報每次上限 10 人，且同一組內必須全為外籍訪客或全為新加坡居民，不可混填；單一訪客若 3 天內多次往返，個人申報最多可一次填報 3 趟行程。",
+  "持效期 6 個月以上台灣護照且年滿 6 歲者，首次訪星無須事前註冊即可直接走自動通道（Automated Lanes）通關；有輪椅需求或帶未滿 6 歲兒童的家庭（最多 4 人）可走寬敞的特殊協助通道（SAL）。"
+ ],
+ "sections": [
+  {
+   "heading": "3 天前怎麼算？SGAC 免費官網與常見誤區",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "新加坡移民暨關卡局（ICA）規定，所有搭乘海、空交通工具入境的外籍旅客，以及經陸路關卡入境的外籍旅客，均須於抵達新加坡前 3 天內（計算方式包含抵達當天）提交 SG Arrival Card 暨電子健康申報；送出後無須列印紙本，現場出示護照即可由系統核對。",
+     "sources": [
+      "ica-sgac",
+      "boca-sg"
+     ]
+    },
+    {
+     "type": "warn",
+     "text": "SGAC 官方申報完全免費（eservices.ica.gov.sg/sgarrivalcard 或 MyICA Mobile App）。切勿點擊付費代辦網站；此外，新加坡自 2026 年 1 月 30 日起實施「禁載令」，曾逾期居留、非法工作或有犯罪紀錄者可能遭禁止登機。",
+     "sources": [
+      "ica-sgac",
+      "boca-sg"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "個人多趟 vs. 家人合併申報（Group Submission）怎麼選",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "多數同行親友以為所有情況都能合併填寫，但 ICA 對「團體申報」與「個人多趟」有明確分流規則，選錯模式會導致航班或身分無法送出。",
+     "sources": [
+      "ica-sgac",
+      "ica-askgov"
+     ]
+    },
+    {
+     "type": "table",
+     "head": [
+      "申報模式",
+      "人數／趟次上限",
+      "關鍵限制與資料修改方式"
+     ],
+     "rows": [
+      [
+       "個人申報（Individual）",
+       "1 人；單次最多可預填 3 趟入境行程",
+       "適合 3 天內快閃往返新馬（例如當天來回新山）的外籍旅客"
+      ],
+      [
+       "團體申報（Group Submission）",
+       "每次最多 10 人（僅限同一趟行程）",
+       "同組須為相同居民身分（不可把新加坡居民／PR 與外籍訪客混在同一組）；航班、抵達／離境日與新加坡住址會自動套用至全組"
+      ],
+      [
+       "送出後資料異動（Update）",
+       "記錄未過期前皆可更新",
+       "只要尚未過抵達日且尚未入境，可在網站「Update a Submission」或 App「Edit」更改並下載更新 PDF"
+      ]
+     ],
+     "sources": [
+      "ica-sgac",
+      "ica-askgov"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "台灣護照自動通關（6 歲以上）與親子 SAL 特殊協助通道",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "依 ICA 現行規定與外交部說明，年滿 6 歲且符合入境資格的首次外籍訪客（含持台灣護照旅客）免事先登記即可於樟宜機場、大士（Tuas）及兀蘭（Woodlands）陸路關卡直接使用自動通道（Automated Lanes），以臉部、虹膜或指紋生物辨識通關。",
+     "sources": [
+      "ica-auto",
+      "boca-sg"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "未滿 6 歲兒童與同行家庭：6 歲以下兒童無法掃描一般自動通道，請改走特殊協助通道（Special Assistance Lanes, SAL），允許輪椅使用者及最多 4 人的家庭成員一同通關。",
+      "生物辨識配合事項：進入通道前須摘下太陽眼鏡、帽子與口罩，並勿配戴變色或放大片隱形眼鏡；離境時於海空關卡可享免掃護照（Token-less）臉部／虹膜通關，但仍須隨身攜帶護照備查。"
+     ],
+     "sources": [
+      "ica-auto"
+     ]
+    }
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "送出 SGAC 後班機延誤或改搭下一班，還來得及改嗎？",
+   "a": "只要原本填報的「抵達日期」尚未過去且人尚未實際入境，記錄就尚未過期，可透過 ICA 網站「Update a Submission」或 MyICA App 的「Edit」更新航班與抵達日期。",
+   "sources": [
+    "ica-askgov"
+   ]
+  },
+  {
+   "q": "從新加坡搭巴士或火車去馬來西亞新山玩一天再回來，SGAC 要填兩次嗎？",
+   "a": "可以在出發前一次填好！SGAC 個人申報（Individual Submission）單次最多支援輸入 3 趟於 3 天內抵達新加坡的行程，或於再入境新加坡前 3 天內補充送出即可。",
+   "sources": [
+    "ica-sgac"
+   ]
+  },
+  {
+   "q": "我已經超過 6 歲但第一次去新加坡，沒有申請過生物辨識也能走自動通關嗎？",
+   "a": "可以。依 ICA 最新規定，包括首次入境的外籍旅客在內，只要年滿 6 歲且已事先送出 SGAC，無須任何事前申請或登記手續，即可直接排外籍訪客自動通道（Automated Lanes）。",
+   "sources": [
+    "ica-auto"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "ica-sgac",
+   "name": "新加坡移民暨關卡局 SG Arrival Card 官方頁面（ICA）",
+   "url": "https://www.ica.gov.sg/enter-transit-depart/entering-singapore/sg-arrival-card",
+   "official": true,
+   "quotes": [
+    "Submit your SG Arrival Card and electronic health declaration for free before arriving in Singapore.",
+    "You must submit the SGAC within 3 days (including the day of arrival) before you arrive in Singapore. For example, if you are arriving in Singapore on 30 June, you can submit your declaration from 28 June onwards.",
+    "If there is a change in your health status after you have submitted your declaration, you must update it using the \"Update SGAC\" feature on the SGAC e-Service.",
+    "Yes, you can submit up to 3 trips per individual submission.",
+    "Those who make false declarations may face prosecution under the Infectious Diseases Act."
+   ]
+  },
+  {
+   "id": "ica-askgov",
+   "name": "新加坡政府 AskGov ICA 官方問答平台（SGAC 功能與修改說明）",
+   "url": "https://ask.gov.sg/ica/questions/clos83fv8019f5k0wj9top13o",
+   "official": true,
+   "quotes": [
+    "Travellers arriving to Singapore in small groups can make a 1-time group submission for up to a maximum of 10 people in a submission. Each group submission is capped at a maximum of 10 persons of the same residency type (i.e. residents or visitors). It is not possible to submit a group submission for a mixture of residents and visitors.",
+    "Travellers can also update their SG Arrival Card information, provided the record has not expired."
+   ]
+  },
+  {
+   "id": "ica-auto",
+   "name": "新加坡移民暨關卡局自動通關與 SAL 官方頁面（ICA）",
+   "url": "https://www.ica.gov.sg/enter-transit-depart/at-our-checkpoints/for-travellers/automated-lanes-at-the-passenger-halls",
+   "official": true,
+   "quotes": [
+    "All travellers, including first-time foreign visitors, are eligible to use the automated lanes at the Passenger Halls, without the need for prior enrolment before arrival.",
+    "The automated lanes at the passenger halls use the Multi-Modal Biometrics System (MMBS) to provide secure immigration clearance by capturing facial, iris and/or fingerprints of arriving and departing travellers aged 6 and above.",
+    "SALs are wider automated lanes that allow wheelchair users and family groups of up to 4 people (for instance, parents with children below 6 years old) to clear immigration together."
+   ]
+  },
+  {
+   "id": "boca-sg",
+   "name": "外交部領事事務局（新加坡簽證及入境須知）",
+   "url": "https://www.boca.gov.tw/sp-foof-countrycp-03-10-fa952-02-1.html",
+   "official": true,
+   "quotes": [
+    "自2023年4月10日起，凡符合入境資格持臺灣護照的旅客（6歲以上），均可於新加坡樟宜機場、大士（Tuas）及兀蘭（Woodlands）陸路關卡使用指定之「自動通道」（Automated Lanes）以自動通關方式入境。",
+    "新加坡政府自2026年1月30日起實施「禁載令」，新加坡移民暨關卡局得針對在新加坡有犯罪紀錄、曾逾期居留或非法工作、有危國家利益或安全之外籍人士，發出「禁載令」，要求航空公司不得允許此類旅客登機前往新加坡"
+   ]
+  }
+ ],
+ "related": [
+  "southeast-asia-visas",
+  "singapore-transport-simplygo",
+  "malaysia-mdac-indonesia-all-indonesia"
+ ]
+}

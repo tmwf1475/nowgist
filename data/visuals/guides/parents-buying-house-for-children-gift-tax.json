@@ -1,0 +1,83 @@
+{
+ "source": "10237250e4e9a073",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "2026 與 2027 父母協助新婚子女購屋免稅上限對照",
+    "items": [
+     [
+      "2026 單年雙親＋婚嫁上限",
+      "父母各 244 萬加上婚嫁各 100 萬，單年共 688 萬元免贈與稅"
+     ],
+     [
+      "2027 單年雙親＋婚嫁上限",
+      "父母各 273 萬加上婚嫁各 100 萬，單年共 746 萬元免贈與稅"
+     ]
+    ]
+   },
+   "en": {
+    "title": "2026 vs. 2027 Tax-Free Parental + Wedding Gift Caps for Homebuying",
+    "items": [
+     [
+      "2026 annual parents + wedding cap",
+      "NT$2,440,000 x 2 plus NT$1,000,000 x 2 = NT$6,880,000 tax-free"
+     ],
+     [
+      "2027 annual parents + wedding cap",
+      "NT$2,730,000 x 2 plus NT$1,000,000 x 2 = NT$7,460,000 tax-free"
+     ]
+    ]
+   },
+   "values": [
+    6880000,
+    7460000
+   ]
+  },
+  {
+   "type": "flow",
+   "zh": {
+    "title": "父母資助買房與二親等買賣避開贈與稅罰則步驟",
+    "items": [
+     [
+      "分別匯給子女帳戶",
+      "父母各自從本人戶頭匯出，避免直接匯給建商踩第 5 條第 3 款"
+     ],
+     [
+      "善用跨年與婚嫁額",
+      "把握 12 月＋ 1 月跨年及結婚登記前後 6 個月內婚嫁 100 萬額度"
+     ],
+     [
+      "子女自籌房貸還款",
+      "確認子女有收入自繳房貸，切勿由父母長期代償本息"
+     ],
+     [
+      "二親等買賣先報稅",
+      "檢附獨立金流與無賣方擔保證明，30 日內向國稅局申報取證明書"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Steps to Fund a Child's Home Purchase or Relative Sale Safely",
+    "items": [
+     [
+      "Wire to child's account",
+      "Each parent wires from own account; avoid wiring developers directly under Art. 5(3)"
+     ],
+     [
+      "Stack year-end & wedding",
+      "Use December + January gifts and NT$1,000,000 wedding allowance within 6 months"
+     ],
+     [
+      "Child pays own mortgage",
+      "Ensure child services loan with own income; avoid parental repayments"
+     ],
+     [
+      "File relative sale early",
+      "Submit independent payment proof within 30 days for transfer consent certificate"
+     ]
+    ]
+   }
+  }
+ ]
+}

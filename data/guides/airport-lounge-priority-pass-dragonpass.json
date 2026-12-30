@@ -1,0 +1,211 @@
+{
+ "slug": "airport-lounge-priority-pass-dragonpass",
+ "title": "信用卡免費機場貴賓室怎麼用？龍騰出行、Priority Pass 門檻、帶人收費與桃園比較",
+ "description": "出國刷卡換免費貴賓室常踩雷？整理 Priority Pass、龍騰卡／U.First 入場方式、2027 年 PP 單次調漲費率、台新 2027 年台灣與海外消費門檻，以及桃園機場環亞與東方宇逸規則。",
+ "region": "通用",
+ "topic": "rights",
+ "checked": "2026-12-30",
+ "summary": [
+  "銀行贈送的機場貴賓室並非全年度無條件使用：以台新銀行 2027 年（2027/1/1～2027/12/31）昇恆昌無限卡公告為例，台灣環亞／東方宇逸僅需前 6 個月任刷一筆當次機票或團費，海外環亞卻須刷滿 NT$30,000 以上（全年各上限 12 次）。",
+  "Priority Pass 官網公告，自 2027 年 1 月 6 日起所有付費入場（含超出免費次數及攜帶同行親友）單次收費將從 £24 調漲至 £28、$38 或 €35；自購年費方案 Standard 為 £69、Standard Plus £229、Prestige £419。",
+  "龍騰卡（DragonPass）與 U.First 全球貴賓室在台灣多由肯驛國際代理（如玉山銀行、國泰世華合作案），入場時須出示龍騰／U.First 實體卡或手機電子二維碼條碼與登機證，現場「無提供刷信用卡入場」服務。",
+  "以國泰世華長榮航空聯名卡 U.First 專案為例，指定正卡付費優惠價為 NT$850／次、同行貴賓為每人每次 NT$900，且自 2018 年 4 月起台灣發行之 U.First 卡已不提供長榮與中華航空自營貴賓室；銀行變更權益應於 60 日前通知。"
+ ],
+ "sections": [
+  {
+   "heading": "為什麼進不去？台灣貴賓室 vs. 海外貴賓室消費門檻差異",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "許多持卡人出發前只看「年度幾次免費」卻忽略單次消費門檻與國內外差異。依台新銀行公布的 2027 年全年（2027/1/1 至 2027/12/31）機場貴賓室權益範例，同張頂級卡在「台灣境內」與「海外據點」的刷卡門檻就完全不同。",
+     "sources": [
+      "taishin-2027"
+     ]
+    },
+    {
+     "type": "table",
+     "head": [
+      "通路／銀行範例",
+      "入場憑證與核對方式",
+      "常見門檻與限制",
+      "攜伴或超次參考費用"
+     ],
+     "rows": [
+      [
+       "Priority Pass（PP 卡／App）",
+       "PP 會員卡或數位條碼＋當日登機證",
+       "依發卡行規範或自購會籍（Standard £69／Standard Plus £229 含 10 次免費／Prestige £419 全免費）",
+       "2027 年 1 月 6 日起調漲為每次 £28、$38 或 €35（調漲前為 £24）"
+      ],
+      [
+       "龍騰出行／U.First（肯驛代理）",
+       "事先線上／電話申請，出示手機電子二維碼或實體卡＋登機證（不接受現場刷信用卡）",
+       "多限正卡人適用；電子卡會籍效期一年；部分聯名方案不含長榮／華航自營貴賓室",
+       "國泰長榮聯名專案範例：正卡優惠 NT$850／次、同行貴賓 NT$900／次（也可改換機場餐廳套餐 1 客）"
+      ],
+      [
+       "銀行直營合作（以台新 2027 年昇恆昌無限卡為例）",
+       "實體信用卡＋當日登機證",
+       "台灣環亞／東方宇逸：前 6 個月任刷一筆機票或團費；海外環亞：前 6 個月機票或團費合計達 NT$30,000 以上；全年上限 12 次",
+       "正附卡次數分開計算；超出或攜伴依各行公告計費"
+      ]
+     ],
+     "sources": [
+      "pp-join",
+      "pp-2027",
+      "dragonpass-cathay",
+      "esun-dp",
+      "taishin-2027"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "桃園機場貴賓室（環亞、東方宇逸）與航空自營貴賓室怎麼分",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "在桃園機場出境，信用卡免費貴賓室主要對應「環亞機場貴賓室（Plaza Premium Lounge）」與「東方宇逸貴賓室（Oriental Club Lounge）」，而非航空聯盟會員專屬的自營貴賓室。肯驛國際 U.First 專案也明確公告，台灣地區發行之會籍卡暫不提供長榮與中華航空自營貴賓室。",
+     "sources": [
+      "taishin-2027",
+      "dragonpass-cathay"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "龍騰卡無須額外個資：玉山銀行公告說明，持卡人可向發卡行線上或致電申請龍騰實體卡，或下載龍騰出行 App 登錄龍騰卡卡號，入場僅需出示實體卡或條碼及英文姓名即可核對。",
+      "U.First 電子卡需先綁定：以國泰世華專案為例，須於出發前透過專屬網頁或客服申請，完成後 24 小時內收到 16 碼簡訊卡號並以手機出示二維碼。",
+      "餐廳套餐替代選項：部分龍騰或 U.First 合作機場餐廳可用 1 次免費貴賓室額度兌換 1 客指定套餐，適合轉機時間較短或不進管制區貴賓室的旅客。"
+     ],
+     "sources": [
+      "esun-dp",
+      "dragonpass-cathay"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "銀行縮水免費次數怎麼辦？金管會 60 日前通知規定",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "近年各銀行常調整年度貴賓室免費次數或拉高消費門檻。依金管會《信用卡業務機構管理辦法》第 19 條、第 40 條與第 41 條規定，發卡機構於核發新卡所提供之權益或優惠，在約定提供期間內未經持卡人同意不得變更；若符合變更條件，或調整適用期間與條件，應於 60 日前以書面或約定電子文件顯著通知持卡人，持卡人如有異議得終止契約。",
+     "sources": [
+      "fsc-g0380055"
+     ]
+    },
+    {
+     "type": "warn",
+     "text": "出發前務必再次核對兩件事：（1）該次消費是否已「入帳」且落在前 6 個月計算區間；（2）Priority Pass 自 2027 年 1 月 6 日起調升付費入場與帶人費用至 £28／$38／€35，切勿再用舊價估算攜伴成本。",
+     "sources": [
+      "taishin-2027",
+      "pp-2027"
+     ]
+    }
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "到桃園機場環亞或東方宇逸貴賓室，直接拿聯名信用卡給櫃檯刷就能免費進去嗎？",
+   "a": "不一定。如果是銀行與貴賓室直接簽約的權益（如台新昇恆昌無限卡配合台灣環亞／東方宇逸），現場確實可憑合格信用卡與登機證查驗；但若是透過龍騰出行或 U.First 專案取得的貴賓室額度，官方規範明確指出現場「無提供刷信用卡使用貴賓室的方式」，必須事先申請電子卡並出示二維碼或實體會員卡才能入場。",
+   "sources": [
+    "taishin-2027",
+    "dragonpass-cathay"
+   ]
+  },
+  {
+   "q": "2027 年帶家人一起進 Priority Pass 貴賓室，但家人沒有附卡，現場扣多少錢？",
+   "a": "Priority Pass 官方公告自 2027 年 1 月 6 日起調漲所有全球網路的付費入場費（包含自購會員超次與帶人費用），新費率為每人每次 £28、$38 或 €35（視會籍計價幣別而定）；實際發卡銀行代扣金額若另有新台幣約定費率，仍以各發卡行最新公告為準。",
+   "sources": [
+    "pp-2027"
+   ]
+  },
+  {
+   "q": "發卡銀行在年度中途突然把機場貴賓室免費次數砍半，合規定嗎？",
+   "a": "依金管會《信用卡業務機構管理辦法》第 19 條與第 41 條，銀行在約定權益提供期間內，除不可歸責事由外不得擅自變更優惠；即使符合變更條件，也必須在 60 日前以書面或約定電子文件顯著通知持卡人，持卡人若有異議可依約終止契約。",
+   "sources": [
+    "fsc-g0380055"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "pp-join",
+   "name": "Priority Pass 官方網站（Standard / Standard Plus / Prestige 會籍方案）",
+   "url": "https://www.prioritypass.com/en-GB/join-prioritypass",
+   "official": true,
+   "quotes": [
+    "£69 Annual fee",
+    "£24 Member visit fee",
+    "£24 Guest visit fee",
+    "£229 Annual fee",
+    "10 FREE visits, then £24 Member visit fee",
+    "£419 Annual fee",
+    "All Free Member visits"
+   ]
+  },
+  {
+   "id": "pp-2027",
+   "name": "Priority Pass 官方公告（2027 年 1 月 6 日起貴賓室入場費調漲說明）",
+   "url": "https://www.prioritypass.com/en-GB/visitfeeincrease",
+   "official": true,
+   "quotes": [
+    "Any chargeable visits taken from 6 January 2027 will be charged at the new rate of £28 , $38 or €35 , as applicable.",
+    "The new visit fees will apply from 6 January 2027 . Visits taken before this date will be charged at the previous rate.",
+    "The new visit fee will apply to any chargeable visits across the Priority Pass network, including airport lounges and travel experiences worldwide."
+   ]
+  },
+  {
+   "id": "taishin-2027",
+   "name": "台新銀行官網（2027 年昇恆昌無限卡機場貴賓室優惠）",
+   "url": "https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/future/8fc3e00f-762f-11e9-90fc-0050568c09e3",
+   "official": true,
+   "quotes": [
+    "活動期間：2027/1/1-2027/12/31",
+    "臺灣環亞/東方宇逸貴賓室 需使用前六個月內(含使用當月)同卡號任刷一筆，當次旅遊之機票或旅遊團費，即可持卡免費使用乙次。2027全年度次數上限12次(正附卡分開計算)。",
+    "海外環亞機場貴賓室 Plaza Premium Lounge 需使用前六個月內(含使用當月)同卡號刷卡支付，當次旅遊之機票/旅遊團費金額合計達30,000元以上。2027全年度次數上限12次(正附卡分開計算)。"
+   ]
+  },
+  {
+   "id": "dragonpass-cathay",
+   "name": "肯驛國際／國泰世華合作專案（U.First 全球貴賓室使用規範）",
+   "url": "https://www.dragonpass.com.tw/cathaybank/",
+   "official": true,
+   "quotes": [
+    "2018/04/01起，台灣地區發行之U.First全球貴賓室會員卡，暫不提供長榮/中華航空貴賓室。",
+    "無限卡/極致御璽卡/御璽卡：享付費使用NT$850/次。",
+    "同行貴賓收費方式為每人每次NT$900",
+    "無提供刷信用卡使用貴賓室的方式",
+    "申請完成後由肯驛國際於24小時內發送簡訊通知16碼U.First電子卡號簡訊至持卡人手機，持卡人須出示有效的U.First電子卡(為電子卡二維條碼畫面)及登機證方可進入貴賓室。"
+   ]
+  },
+  {
+   "id": "esun-dp",
+   "name": "玉山銀行公告（龍騰卡貴賓室服務說明）",
+   "url": "https://www.esunbank.com/zh-tw/about/announcement/announcement?i=oHwsO8PRcE-0cU2vCKhMkw",
+   "official": true,
+   "quotes": [
+    "玉山銀行提供之機場貴賓室服務係與台灣廠商肯驛國際合作簽約，而肯驛國際為龍騰卡全球貴賓室的合作商，代為提供「龍騰卡貴賓室」服務。",
+    "指定信用卡會員可申請實體龍騰卡或自行下載龍騰出行APP並登錄龍騰卡卡號，於龍騰卡貴賓室出示實體卡或條碼及英文姓名即可入場使用，無須提供其他額外個資。"
+   ]
+  },
+  {
+   "id": "fsc-g0380055",
+   "name": "全國法規資料庫（信用卡業務機構管理辦法第 19、40、41 條）",
+   "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0380055",
+   "official": true,
+   "quotes": [
+    "發卡機構於核發新卡時所提供之權益或優惠，除有不可歸責於發卡機構之事由外，於約定之提供期間內未經持卡人同意不得變更，且於符合前開變更條件時，亦應於六十日前以書面或事先",
+    "五、提供持卡人之各項權益、優惠或服務之期間及適用條件。",
+    "發卡機構應受前條第一項告知內容之拘束，倘有下列情形者，應於六十日前以顯著方式標示於書面或事先與持卡人約定之電子文件通知持卡人，持卡人如有異議得終止契約："
+   ]
+  }
+ ],
+ "related": [
+  "travel-delay-certificate-airline-claim",
+  "credit-card-statement-basics",
+  "eu-flight-rights"
+ ]
+}

@@ -1,0 +1,92 @@
+{
+ "source": "fecfa6867bd3b65f",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "預售屋合法換約與報稅流程",
+    "items": [
+     [
+      "1. 確認例外資格",
+      "配偶二親等免核准，或屬 6 款事由先向縣市申請核准"
+     ],
+     [
+      "2. 認定取得與交易日",
+      "兩端皆以「簽訂買賣契約日」起算持有期間"
+     ],
+     [
+      "3. 核算所得與費用",
+      "扣除成本與單據費用，無單據按成交價 3% 上限 30 萬"
+     ],
+     [
+      "4. 次日起 30 日申報",
+      "賺錢、平轉或賠售一律於 30 日內向國稅局申報"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Presale Legal Transfer & Tax Filing Flow",
+    "items": [
+     [
+      "1. Verify exception",
+      "Spouse/2-degree relative exempt, or obtain permit for 6 hardships"
+     ],
+     [
+      "2. Set holding dates",
+      "Both acquisition and sale use contract signing dates"
+     ],
+     [
+      "3. Compute gain & expenses",
+      "Deduct cost & receipts, or 3% of price capped at NT$300,000"
+     ],
+     [
+      "4. File within 30 days",
+      "Mandatory filing within 30 days even at breakeven or loss"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "compare",
+   "zh": {
+    "title": "預售屋換約房地合一 2.0 適用稅率",
+    "items": [
+     [
+      "持有 2 年以內",
+      "45%（多數短期換約）"
+     ],
+     [
+      "持有 2 至 5 年",
+      "35%（中長期換約）"
+     ],
+     [
+      "非自願因素且 5 年以下",
+      "20%（如非自願離職、重大傷病）"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Presale Transfer Tax 2.0 Rate Comparison",
+    "items": [
+     [
+      "Held 2 years or less",
+      "45% (most short-term transfers)"
+     ],
+     [
+      "Held 2 to 5 years",
+      "35% (mid-term transfers)"
+     ],
+     [
+      "Involuntary & up to 5 yrs",
+      "20% (layoff, severe illness, etc.)"
+     ]
+    ]
+   },
+   "values": [
+    45,
+    35,
+    20
+   ]
+  }
+ ]
+}

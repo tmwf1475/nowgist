@@ -1,0 +1,87 @@
+{
+ "source": "9a8c38088ba6a4f7",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "資遣預告期間與不足日數預告工資對照",
+    "items": [
+     [
+      "年資 3 個月至未滿 1 年：10 日",
+      "不足日數乘以 1 日工資（月薪÷30）或平均工資取高"
+     ],
+     [
+      "年資 1 年至未滿 3 年：20 日",
+      "預告期內每 7 日可請 2 日有薪謀職假，免附面試證明"
+     ],
+     [
+      "年資 3 年以上：30 日",
+      "自通知次日起依曆含假日計算；資遣費須 30 日內發給"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Layoff Notice Tiers, Job-Search Leave & Notice Pay",
+    "items": [
+     [
+      "3 mos to under 1 yr: 10 days",
+      "Shortfall days × higher of regular daily wage (÷30) or avg wage"
+     ],
+     [
+      "1 yr to under 3 yrs: 20 days",
+      "Up to 2 paid job-search days per 7 days; no interview proof needed"
+     ],
+     [
+      "3 yrs or more: 30 days",
+      "Counted from next calendar day incl. holidays; severance due in 30d"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "flow",
+   "zh": {
+    "title": "收到資遣通知後的關鍵自保 4 步驟",
+    "items": [
+     [
+      "保留通知與拒簽自願離職書",
+      "要求書面載明第 11 條資遣與最後工作日，拒簽自願離職"
+     ],
+     [
+      "預告期申請有薪謀職假",
+      "每 7 日請 2 日，不足 1 週仍可請 2 日（剩 1 日則請 1 日）"
+     ],
+     [
+      "核對預告工資與 30 日資遣費",
+      "比對月薪÷30 與平均工資取高，離職 30 日內須入帳資遣費"
+     ],
+     [
+      "領取服務證明與非自願離職證明",
+      "5 年內可領 4 項服務證明；憑非自願證明辦理失業給付"
+     ]
+    ]
+   },
+   "en": {
+    "title": "4 Key Steps After Receiving a Layoff Notice",
+    "items": [
+     [
+      "Keep proof & refuse resigning",
+      "Get LSA Art. 11 notice in writing; never sign voluntary resignation"
+     ],
+     [
+      "Use paid job-search leave",
+      "2 days per 7-day block; partial weeks still grant 2 (1 if 1d left)"
+     ],
+     [
+      "Verify notice pay & 30d severance",
+      "Use higher of pay÷30 or avg wage; severance due within 30 days"
+     ],
+     [
+      "Get certificates for UI claim",
+      "4-item service certificate within 5 yrs; involuntary proof for UI"
+     ]
+    ]
+   }
+  }
+ ]
+}

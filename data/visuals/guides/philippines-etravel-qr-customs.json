@@ -1,0 +1,79 @@
+{
+ "source": "16cf71f05e4bbe85",
+ "visuals": [
+  {
+   "type": "flow",
+   "zh": {
+    "title": "菲律賓 eTravel 登記與除錯步驟",
+    "items": [
+     [
+      "72 小時內登入官網",
+      "於起飛／抵達前 72 小時內進入 etravel.gov.ph 免費填寫"
+     ],
+     [
+      "檢查 QR Code 顏色",
+      "綠碼可直接通關；紅碼先赴檢疫局（BOQ）櫃檯複檢"
+     ],
+     [
+      "填錯就用 Edit 修正",
+      "在過海關前至 etravel.gov.ph/search 改資料或重領截圖"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Philippines eTravel filing & fix steps",
+    "items": [
+     [
+      "File within 72 hours",
+      "Submit for free on etravel.gov.ph within 72 hours before arrival"
+     ],
+     [
+      "Check QR code color",
+      "Green goes straight to immigration; red stops at BOQ first"
+     ],
+     [
+      "Fix via Edit Registration",
+      "Before border verification, edit or retrieve at etravel.gov.ph/search"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "compare",
+   "zh": {
+    "title": "菲律賓入境申報與免簽門檻",
+    "items": [
+     [
+      "台灣護照免簽停留",
+      "14 天免簽（試辦至 2027/6/30），超過可辦 30 天 ETA"
+     ],
+     [
+      "非消耗品免稅上限",
+      "200 美元，超額或非自用須先申報海關"
+     ],
+     [
+      "外幣免申報上限",
+      "10,000 美元（披索現金上限 50,000 披索）"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Philippines visa-free & customs limits",
+    "items": [
+     [
+      "Taiwan visa-free stay",
+      "14 days (trial to 2027/6/30); 30-day ETA for longer stays"
+     ],
+     [
+      "Non-consumables limit",
+      "USD 200 duty-free; declare excess or commercial items"
+     ],
+     [
+      "Foreign cash limit",
+      "USD 10,000 (or PHP 50,000 in local cash) before declaring"
+     ]
+    ]
+   }
+  }
+ ]
+}

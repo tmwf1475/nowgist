@@ -1,0 +1,154 @@
+{
+ "slug": "philippines-etravel-qr-customs",
+ "title": "菲律賓 eTravel 填寫步驟與 QR Code 錯誤修正：72 小時規定與海關申報",
+ "description": "赴菲律賓前必看 eTravel（etravel.gov.ph）72 小時內免費登記教學：綠碼與紅碼差別、Edit Registration 修正錯誤、同行家人海關申報及 14 天免簽效期。",
+ "region": "東南亞",
+ "topic": "entry",
+ "checked": "2026-12-30",
+ "summary": [
+  "所有入境菲律賓的外籍旅客須於抵達前 72 小時（3 天）內，透過唯一官方網站 etravel.gov.ph 或 eGovPH App 免費完成登記，切勿在收費代辦假網站付款。",
+  "登記完成後務必截圖或下載 QR Code 供登機前查驗：綠色 QR Code 可直接前往移民局通關；紅色 QR Code 則須先經檢疫局（BOQ）進一步檢查。",
+  "填錯資料或遺失 QR Code 可於邊境查驗前透過網站「Edit Registration」（etravel.gov.ph/search）輸入參考編號與出生日期修正或找回。",
+  "依外交部公告，台灣護照享 14 天免簽證待遇試辦至 2027 年 6 月 30 日（停留 30 天可辦 ETA）；出入境攜帶超過 5 萬披索現金或等值 1 萬美元外幣須申報。"
+ ],
+ "sections": [
+  {
+   "heading": "誰要填、何時填？72 小時窗口與台灣 14 天免簽提醒",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "菲律賓 eTravel 整合邊境入境登記與電子健康申報（eHDC），所有入境菲律賓的外籍旅客與機組員（外交與公務護照等特定豁免對象除外）皆須於抵達前 72 小時內完成填報；若持台灣護照入境，目前享 14 天免簽待遇（試辦至 2027 年 6 月 30 日），預計停留超過 14 天至 30 天者可事先申請電子旅遊憑證（ETA）。",
+     "sources": [
+      "etravel",
+      "boca-ph"
+     ]
+    },
+    {
+     "type": "warn",
+     "text": "eTravel 官方全程免費（etravel.gov.ph），不收取任何線上刷卡費用。若搜尋引擎跳出要求付費的網站，請立刻關閉並勿輸入護照或信用卡資料。",
+     "sources": [
+      "etravel"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "綠色 vs. 紅色 QR Code 差別，以及填錯怎麼改？",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "送出 eTravel 後系統會即時產出個人專屬 QR Code，登機前航空公司地勤會查驗此畫面，建議同時截圖與下載離線備份，避免機場網路不穩。",
+     "sources": [
+      "etravel"
+     ]
+    },
+    {
+     "type": "table",
+     "head": [
+      "QR Code 顏色／情境",
+      "官方判定條件",
+      "通關與處理方式"
+     ],
+     "rows": [
+      [
+       "綠色 QR Code",
+       "資料填寫正確完整，且過去 30 天內無發病或接觸傳染病史",
+       "可直接前往移民局證照查驗櫃檯通關"
+      ],
+      [
+       "紅色 QR Code",
+       "填報資料不完整或有誤，或過去 30 天內有不適／傳染病接觸史",
+       "入境後須先接受菲律賓檢疫局（BOQ）進一步檢查，再辦移民通關"
+      ],
+      [
+       "填錯／重複登記／遺失截圖",
+       "尚未經 BOQ 與移民局查驗處理前",
+       "至 etravel.gov.ph/search 的 Edit Registration 分頁修改或取回；若重複填寫產生多組 QR Code，現場只擇一出示以免延誤"
+      ]
+     ],
+     "sources": [
+      "etravel"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "同行家人與菲律賓海關申報額度（現金、非消耗品、肉品禁令）",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "在 eTravel 系統為家人代填或合併進行同行海關申報時，務必留意菲律賓海關（BOC）對貨幣與攜帶物品的法定免稅門檻，未如實申報可能面臨沒收或罰則。",
+     "sources": [
+      "boca-ph"
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "現金與外幣：入出境攜帶超過 50,000 菲律賓披索現金，或外幣現鈔及有價證券總值超過等值 10,000 美元，須於海關申報。",
+      "非消耗品免稅額：攜帶非消耗品（non-consumable item）免課稅價值上限為不超過 200 美元；超過額度或個人合理自用範圍之物品須先申報。",
+      "非洲豬瘟肉品禁令：菲律賓農業部嚴禁旅客攜帶來自非洲豬瘟疫區（包含台灣以外多國及越南、中國等）之豬肉及其製品，違者肉品沒收並可處 20 萬披索罰款；非疫區肉品亦須事先取得進口許可。"
+     ],
+     "sources": [
+      "boca-ph"
+     ]
+    }
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "之前註冊過菲律賓 eTravel 帳號，下次再去還要重新註冊嗎？",
+   "a": "不必重辦全新帳號。依官方 FAQ，曾註冊過的旅客每次旅行只需登入並透過「Edit Registration」更新該趟航班與住宿等行程資料即可取得新 QR Code。",
+   "sources": [
+    "etravel"
+   ]
+  },
+  {
+   "q": "只拿台胞證或台灣護照去馬尼拉／宿霧轉機，要填 eTravel 嗎？",
+   "a": "只要行程需要入境菲律賓（例如分開買機票領行李或過夜）就必須在 72 小時內填寫 eTravel；若持台灣護照在菲國轉機，目前同樣適用試辦至 2027 年 6 月 30 日的轉機免簽證待遇，實際航廈管制區轉機細節請依菲律賓移民局與航空公司規定辦理。",
+   "sources": [
+    "etravel",
+    "boca-ph"
+   ]
+  },
+  {
+   "q": "不小心按了兩次送出拿到兩張綠色 QR Code，會不會被拒入境？",
+   "a": "不會因此直接被拒。官方說明若重複登記取得多組 QR Code，通關時任選其中一組最新正確的 QR Code 出示即可，切勿同時拿不同組碼給人員掃描以免延誤時間。",
+   "sources": [
+    "etravel"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "etravel",
+   "name": "菲律賓移民局 eTravel 官方常見問答（etravel.gov.ph）",
+   "url": "https://etravel.gov.ph/frequently-asked-questions",
+   "official": true,
+   "quotes": [
+    "The https://etravel.gov.ph is the only official website of eTravel.",
+    "No. eTravel regisration/update is absolutely free of charge, hence, it does not collect or require any form of online payment.",
+    "Yes. You may register within 72 hours (3 days) prior to your arrival into or departure from the Philippines. Travelers are enjoined to present their proof of eTravel registration prior to boarding their flight.",
+    "The green QR code is issued when your submission of required information is proper and complete. On the other hand, the red QR code is issued when the data submitted is incomplete/incorrect, and/or if for the past 30 days, you are sick or have a history of exposure to a person who is sick or known to have communicable/infectious disease prior to travel.",
+    "As long as you have not been processed and verified by border control authorities (BOQ and Bureau of Immigration), you may still change some of your data through the “Edit Registration” tab in the eTravel website."
+   ]
+  },
+  {
+   "id": "boca-ph",
+   "name": "外交部領事事務局（菲律賓簽證及入境須知）",
+   "url": "https://www.boca.gov.tw/sp-foof-countrycp-03-11-6fcbf-02-1.html",
+   "official": true,
+   "quotes": [
+    "依據馬尼拉經濟文化辦事處(MECO)2026年6月30日公告，我國人入境菲國免簽證措施試辦至2027年6月30日。",
+    "入出境旅客攜入或攜出超過5萬披索現金，或者攜帶外幣現鈔及有價證券總值超過等值1萬美元須申報，否則將遭刑罰。",
+    "入出境旅客攜帶非消耗品(non-consumable item)免予課稅之價值為不超過200美元"
+   ]
+  }
+ ],
+ "related": [
+  "southeast-asia-visas",
+  "taiwan-passport-visa-free",
+  "singapore-sgac-arrival-card-rules"
+ ]
+}

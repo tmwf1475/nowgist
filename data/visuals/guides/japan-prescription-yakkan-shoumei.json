@@ -1,0 +1,103 @@
+{
+ "source": "8125aebf06e61f85",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "赴日自用藥品與器材免申請上限",
+    "items": [
+     [
+      "處方藥／毒藥／劇藥",
+      "1 個月份以內免申請"
+     ],
+     [
+      "自用注射筆與針具（含藥液）",
+      "1 個月份以內（單獨空針 1 支即須申辦）"
+     ],
+     [
+      "一般成藥與指定醫藥部外品",
+      "2 個月份以內免申請"
+     ],
+     [
+      "外用藥（非處方）與化妝品",
+      "每品項 24 個以內免申請"
+     ],
+     [
+      "拋棄式隱形眼鏡",
+      "2 個月份以內免申請（家用醫材限 1 組）"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Exempt personal limits for medicines & devices entering Japan",
+    "items": [
+     [
+      "Prescription / potent drugs",
+      "Up to 1-month supply exempt"
+     ],
+     [
+      "Self-injection kits (with drug)",
+      "Up to 1-month supply (1 empty syringe requires permit)"
+     ],
+     [
+      "Other OTC drugs & quasi-drugs",
+      "Up to 2-month supply exempt"
+     ],
+     [
+      "External OTC & cosmetics",
+      "Up to 24 units per item exempt"
+     ],
+     [
+      "Disposable contact lenses",
+      "Up to 2-month supply exempt (1 household device set)"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "flow",
+   "zh": {
+    "title": "台灣旅客帶藥赴日判斷步驟",
+    "items": [
+     [
+      "先查禁止成分",
+      "含安非他命或大麻絕對禁止攜帶"
+     ],
+     [
+      "核對麻藥與覺醒劑原料",
+      "含嗎啡、可待因或偽麻黃鹼須提前 14 天辦 NCD 許可"
+     ],
+     [
+      "盤點攜帶天數與支數",
+      "處方藥或針劑超 1 個月份、成藥超 2 個月份須辦確認書"
+     ],
+     [
+      "線上送件並於海關出示",
+      "至 impconf.mhlw.go.jp 取得 PDF，入境主動申報查驗"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Step-by-step check before bringing medicine to Japan",
+    "items": [
+     [
+      "Screen banned substances",
+      "Amphetamine and cannabis are strictly forbidden"
+     ],
+     [
+      "Check Narcotics / Raw Materials",
+      "Morphine, codeine, or pseudoephedrine need NCD permit >=14 days ahead"
+     ],
+     [
+      "Count supply & syringes",
+      "Over 1 month (Rx/kits) or 2 months (OTC) needs Import Certificate"
+     ],
+     [
+      "Apply online & show customs",
+      "Get PDF via impconf.mhlw.go.jp and present upon arrival"
+     ]
+    ]
+   }
+  }
+ ]
+}

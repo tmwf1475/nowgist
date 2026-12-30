@@ -1,0 +1,79 @@
+{
+ "source": "dd3c4acf11acec58",
+ "visuals": [
+  {
+   "type": "compare",
+   "zh": {
+    "title": "返台植物與木製品檢疫 3 分類",
+    "items": [
+     [
+      "免檢疫：茶葉／果乾／乾燥花",
+      "含乾香菇、乾燥香料、塗漆或 6 公厘內加工木器"
+     ],
+     [
+      "須附證申報：植物／種子／原木",
+      "植物限 6 公斤、種球 3 公斤、種子 1 公斤，須紅線查驗"
+     ],
+     [
+      "禁止帶入：鮮果／土壤／活蟲",
+      "違規未申報處 3,000 至 15,000 元罰鍰並銷毀退運"
+     ]
+    ]
+   },
+   "en": {
+    "title": "3 Quarantine Tiers for Plants & Wood",
+    "items": [
+     [
+      "Exempt: Tea / dried fruit & flowers",
+      "Includes dried mushrooms, spices, painted or <=6 mm wood"
+     ],
+     [
+      "Certified: Plants / seeds / raw wood",
+      "Max 6 kg plants, 3 kg bulbs, 1 kg seeds; red channel check"
+     ],
+     [
+      "Banned: Fresh fruit / soil / insects",
+      "Undeclared items carry NT$3,000–15,000 fine & disposal"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "flow",
+   "zh": {
+    "title": "不確定能否帶回國？機場處理順序",
+    "items": [
+     [
+      "1. 下機後核對是否含生鮮或原木",
+      "未吃完鮮果或帶土盆栽立即投入農畜產品棄置箱"
+     ],
+     [
+      "2. 檢查加工木器與乾燥包裝",
+      "厚度 6 公厘內、塗漆木雕及純果乾茶葉可安心保留"
+     ],
+     [
+      "3. 有疑慮或 5 項以上主動申報",
+      "走紅線檯洽防檢署詢問；桃園超量須先辦存關臨檢"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Unsure at the Airport? Clearance Steps",
+    "items": [
+     [
+      "1. Check for fresh fruit or raw wood",
+      "Drop leftover fresh fruit or soil plants in amnesty bins"
+     ],
+     [
+      "2. Verify wood finish & dried goods",
+      "Painted or <=6 mm wood, pure dried fruit, and tea are fine"
+     ],
+     [
+      "3. Ask & declare if unsure or 5+ items",
+      "Use red channel; TPE stores 5+ or over-limit items first"
+     ]
+    ]
+   }
+  }
+ ]
+}
